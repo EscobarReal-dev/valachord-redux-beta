@@ -1,0 +1,294 @@
+add_namespace = tibrin
+
+country_event = {
+	id = tibrin.1
+	title = tibrin.1.t
+	desc = tibrin.1.d
+	picture = GFX_report_event_ouster_kalikeedan
+	
+	is_triggered_only = yes
+	
+	option = {
+		name = tibrin.1.a
+		add_country_leader_role = {
+			character = TIB_mersil_mai
+			promote_leader = yes
+			country_leader = {
+				ideology = republican_subtype
+				traits = { regent_admiral }
+			}
+		}
+		set_country_leader_description = { desc = mai_description }
+	}
+}
+
+country_event = {
+	id = tibrin.2
+	title = tibrin.2.t
+	desc = tibrin.2.d
+	picture = GFX_event_valachord_event_17
+	
+	is_triggered_only = yes
+	
+	option = {
+		name = tibrin.2.a
+		damage_units = {
+			state = 254
+			damage = 0.5
+			army = yes
+			navy = yes
+		}
+		254 = {
+			damage_building = {
+				type = naval_base
+				damage = 2
+			}
+		}
+		diplomatic_relation = {
+			country = KOT
+			relation = docking_rights
+			active = yes
+		}
+		army_experience = 25
+		custom_effect_tooltip = TIB_bombing
+	}
+	option = {
+		name = tibrin.2.b
+		damage_units = {
+			state = 254
+			damage = 0.5
+			army = yes
+			navy = yes
+		}
+		254 = {
+			damage_building = {
+				type = naval_base
+				damage = 2
+			}
+		}
+		diplomatic_relation = {
+			country = CRL
+			relation = docking_rights
+			active = yes
+		}
+		navy_experience = 25
+		custom_effect_tooltip = TIB_bombing
+	}
+}
+
+country_event = {
+	id = tibrin.3
+	title = tibrin.3.t
+	desc = tibrin.3.d
+	picture = GFX_report_event_generic_planet_ajan_kloss
+	
+	is_triggered_only = yes
+	
+	option = {
+		name = tibrin.3.a
+		add_political_power = 150
+		navy_experience = 50
+	}
+	
+	option = {
+		name = tibrin.3.b
+		add_country_leader_role = {
+			character = TIB_divina_slayne
+			promote_leader = yes
+			country_leader = {
+				ideology = republican_subtype
+				traits = { regent_admiral }
+			}
+		}
+		navy_experience = 25
+		set_country_leader_description = { desc = barbed_description }
+	}
+
+	option = {
+		name = tibrin.3.c
+		add_country_leader_role = {
+			character = TIB_alkudi_dak
+			promote_leader = yes
+			country_leader = {
+				ideology = republican_subtype
+				traits = { regent_general }
+			}
+		}
+		army_experience = 25
+		set_country_leader_description = { desc = dak_description }
+	}
+
+	option = {
+		name = tibrin.3.e
+		add_country_leader_role = {
+			character = TIB_snibi_thout
+			promote_leader = yes
+			country_leader = {
+				ideology = republican_subtype
+				traits = { prudent_senator }
+			}
+		}
+		add_political_power = 75
+		set_country_leader_description = { desc = thout_description }
+	}
+}
+
+news_event = {
+	id = tibrin.4
+	title = tibrin.4.t
+	desc = tibrin.4.d
+	picture = GFX_event_valachord_010
+	
+	is_triggered_only = yes
+	
+	major = yes
+	
+	option = {
+		name = tibrin.4.a
+		trigger = {
+			NOT = {
+				OR = {
+					TAG = EMP
+					is_puppet_of = EMP
+				}
+			}
+		}
+	}
+	option = {
+		name = tibrin.4.b
+		trigger = { OR = { TAG = EMP is_puppet_of = EMP }  }
+	}
+}
+
+country_event = {
+	id = tibrin.5
+	title = tibrin.5.t
+	desc = tibrin.5.d
+	picture = GFX_report_event_annexation_of_kamino
+	
+	is_triggered_only = yes
+	
+	option = {
+		name = tibrin.5.a
+		hidden_effect = {
+			country_event = tibrin.6
+		}
+	}
+	option = {
+		name = tibrin.5.b
+		hidden_effect = {
+			country_event = tibrin.7
+		}
+	}
+}
+
+country_event = {
+	id = tibrin.6
+	title = tibrin.6.t
+	desc = tibrin.6.d
+	picture = GFX_report_event_annexation_of_kamino
+	
+	is_triggered_only = yes
+	
+	option = {
+		name = tibrin.6.a
+		custom_effect_tooltip = TIB_mai_retire
+		hidden_effect = {
+			retire_character = TIB_mersil_mai
+		}
+		add_political_power = -75
+		navy_experience = -50
+
+	}
+}
+
+country_event = {
+	id = tibrin.7
+	title = tibrin.7.t
+	desc = tibrin.7.d
+	picture = GFX_report_event_annexation_of_kamino
+	
+	is_triggered_only = yes
+	
+	option = {
+		name = tibrin.7.a
+		custom_effect_tooltip = TIB_mai_killed
+		hidden_effect = {
+			retire_character = TIB_mersil_mai
+		}
+		add_timed_idea = {
+			idea = officer_uproar
+			months = 6
+		}
+	}
+}
+
+country_event = {
+	id = tibrin.8
+	title = tibrin.8.t
+	desc = tibrin.8.d
+	picture = GFX_report_event_generic_planet_ord_pardron
+	
+	is_triggered_only = yes
+	
+	option = {
+		name = tibrin.8.a
+		hidden_effect = {
+			random_list = {
+				65 = {
+					country_event = tibrin.9
+				}
+				35 = {
+					country_event = tibrin.10
+				}
+			}
+		}
+	}
+}
+
+country_event = {
+	id = tibrin.9
+	title = tibrin.9.t
+	desc = tibrin.9.d
+	picture = GFX_report_event_generic_planet_ord_pardron
+	
+	is_triggered_only = yes
+	
+	option = {
+		name = tibrin.9.a
+		navy_experience = 50
+	}
+}
+
+country_event = {
+	id = tibrin.10
+	title = tibrin.10.t
+	desc = tibrin.10.d
+	picture = GFX_report_event_generic_planet_ord_pardron
+	
+	is_triggered_only = yes
+	
+	option = {
+		name = tibrin.10.a
+		hidden_effect = {
+			load_oob = TIB_bothan
+		}
+		custom_effect_tooltip = TIB_bothan_captured
+	}
+}
+
+country_event = {
+	id = tibrin.11
+	title = tibrin.11.t
+	desc = tibrin.11.d
+	picture = GFX_report_event_ouster_kalikeedan
+	
+	is_triggered_only = yes
+	
+	option = {
+		name = tibrin.11.a
+		add_command_power = -50
+		add_stability = 0.2
+	}
+}
+

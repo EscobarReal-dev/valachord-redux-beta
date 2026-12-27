@@ -1,0 +1,23 @@
+state={
+	id=139
+	name="STATE_139"
+	provinces={
+		10 93 192 460 502 664 781 996 1125 1127 
+	}
+	history = {
+		owner = BLS
+		add_claim_by = ORA
+		buildings = {
+			infrastructure = 1
+			1127 = {
+				naval_base = 2
+				coastal_bunker = 1
+			}
+		}
+		victory_points = { 1127 5 }
+		victory_points = { 10 1 }
+	}
+	manpower=14835
+	state_category=rural
+	buildings_max_level_factor=1.000
+}

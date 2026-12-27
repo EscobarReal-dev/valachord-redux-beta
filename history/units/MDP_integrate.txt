@@ -1,0 +1,44 @@
+units = {
+	division= {
+		name = "Monel's Militia Group"
+		location = 662
+		division_template = "Police Group"
+		start_experience_factor = 0.1
+		start_equipment_factor = 1.0
+	}
+	division= {
+		name = "Paxon's Militia Group"
+		location = 444
+		division_template = "Police Group"
+		start_experience_factor = 0.1
+		start_equipment_factor = 1.0
+	}
+	division= {
+		name = "Garven's Militia Group"
+		location = 444
+		division_template = "Police Group"
+		start_experience_factor = 0.1
+		start_equipment_factor = 1.0
+	}
+	division= {
+		name = "Krix's Militia Group"
+		location = 444
+		division_template = "Police Group"
+		start_experience_factor = 0.1
+		start_equipment_factor = 1.0
+	}
+	division= {
+		name = "Loric's Militia Group"
+		location = 444
+		division_template = "Police Group"
+		start_experience_factor = 0.1
+		start_equipment_factor = 1.0
+	}
+	division= {
+		name = "Jaro's Militia Group"
+		location = 444
+		division_template = "Police Group"
+		start_experience_factor = 0.1
+		start_equipment_factor = 1.0
+	}
+}

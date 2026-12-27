@@ -1,0 +1,24 @@
+state={
+	id=269
+	name="STATE_269"
+	provinces={
+		13315 13316 13317 13318 13319 13320 13321 13322 13323 13324 13325 13326
+	}
+	history = {
+		owner = ORA
+		buildings = {
+			infrastructure = 3
+			dockyard = 9
+			13319 = {
+				naval_base = 1
+			}
+			13323 = {
+				naval_base = 1
+			}
+		}
+		add_dynamic_modifier = { modifier = kuat_drive_yards }
+	}
+	manpower=101545
+	state_category=orbital_ring
+	buildings_max_level_factor=1.5
+}

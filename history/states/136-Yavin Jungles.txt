@@ -1,0 +1,23 @@
+state={
+	id=136
+	name="STATE_136"
+	provinces={
+		33 110 339 826 864 1093 1099 1101 1102 1105 1106 1112 
+	}
+	
+	history = {
+		owner = MAS
+		add_core_of = MAS
+		buildings = {
+			infrastructure = 1
+		}
+		victory_points = { 826 5 }
+	}
+	resources = {
+		rubber = 20
+		oil = 6
+	}
+	manpower=27
+	state_category=pastoral
+	buildings_max_level_factor=1.000
+}

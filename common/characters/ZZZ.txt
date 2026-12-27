@@ -1,0 +1,35 @@
+characters={
+	ZZZ_unclaimed_territories={
+		name="Unclaimed Territories"
+		portraits={
+			civilian={
+				large="gfx/leaders/ZZZ/Unclaimed_Territories.png"
+			}
+		}
+		country_leader={
+			desc="POLITICS_UNCLAIMED_DESC"
+			ideology=uninhabited
+		}
+		country_leader={
+			desc="POLITICS_UNCLAIMED_DESC"
+			ideology=imperial_subtype
+		}
+		country_leader={
+			desc="POLITICS_UNCLAIMED_DESC"
+			ideology=republican_subtype
+		}
+	}
+	ZZZ_crewmate_council={
+		name="Crewmate Council"
+		portraits={
+			civilian={
+				large="gfx/leaders/ZZZ/Skeld.png"
+			}
+		}
+		country_leader={
+			desc="POLITICS_CREWMATES_DESC"
+			ideology=workers_guilds
+			traits={ sussy_amogus }
+		}
+	}
+}

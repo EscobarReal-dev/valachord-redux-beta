@@ -1,0 +1,143 @@
+characters = {	
+	VIR_alignment_council = {
+		country_leader = {
+			ideology = republican_subtype
+			traits = { }
+			
+			desc = POLITICS_ALIGNMENT_DESC
+		}
+		name = "Alignment Council"
+		portraits = {
+			civilian = {
+				large = "gfx/leaders/VIR/alignment_council.png"
+			}
+		}
+	}
+	VIR_porro_tillie = {
+		name = "Porro Tillie"
+		corps_commander = {
+			skill = 2
+			attack_skill = 1
+			defense_skill = 2
+			planning_skill = 1
+			logistics_skill = 2
+		}
+	}
+	VIR_tessa_manchiso = {
+		name = "Tessa Manchisco"
+		gender = female
+		navy_leader = {
+			traits = { aviation_enthusiast bold fly_swatter emp_captain }
+			skill = 3
+			attack_skill = 3
+			defense_skill = 2
+			maneuvering_skill = 2
+			coordination_skill = 3
+		}
+		advisor = {
+			slot = navy_chief
+			idea_token = VIR_tessa_manchiso_idea
+			ledger = navy
+			cost = 150
+				allowed = {
+					original_tag = VIR
+				}
+				traits = {
+					navy_chief_naval_aviation_2
+				}
+				ai_will_do = {
+					factor = 1.000
+				}
+		}
+		portraits = {
+			army = {
+				large = "gfx/leaders/VIR/tessa_manchisco.png"
+				small = "gfx/interface/ideas/Minister_Manchisco.png"
+			}
+		}
+	}
+	VIR_monnda_tebbo = {
+		name = "Monnda Tebbo"
+		navy_leader = {
+			traits = { blockade_runner emp_commmander }
+			skill = 2
+			attack_skill = 1
+			defense_skill = 1
+			maneuvering_skill = 2
+			coordination_skill = 2
+		}
+		advisor = {
+			slot = high_command
+			idea_token = VIR_monnda_tebbo_idea
+			ledger = navy
+			cost = 150
+				allowed = {
+					original_tag = VIR
+				}
+				traits = {
+					navy_fleet_logistics_1
+				}
+				ai_will_do = {
+					factor = 1.000
+				}
+		}
+		portraits = {
+			army = {
+				large = "gfx/leaders/VIR/monnda_tebbo.png"
+				small = "gfx/interface/ideas/Minister_Tebbo.png"
+			}
+		}
+	}
+	VIR_rannd_delckis = {
+		name = "Rannd Delckis"
+		navy_leader = {
+			traits = { fly_swatter emp_commmander }
+			skill = 1
+			attack_skill = 1
+			defense_skill = 1
+			maneuvering_skill = 2
+			coordination_skill = 1
+		}
+		advisor = {
+			slot = high_command
+			idea_token = VIR_rannd_delckis_idea
+			ledger = navy
+			cost = 150
+				allowed = {
+					original_tag = VIR
+				}
+				traits = {
+					navy_carrier_1
+				}
+				ai_will_do = {
+					factor = 1.000
+				}
+		}
+		portraits = {
+			army = {
+				large = "gfx/leaders/Generics/HumanSenator8.png"
+				small = "gfx/interface/ideas/Minister_Generic17.png"
+			}
+		}
+	}
+	VIR_U3PO = {
+		name = "U-3PO"
+		advisor = {
+			slot = political_advisor
+			idea_token = VIR_U3P0_advisor
+			ledger = civilian
+			cost = 150
+			allowed = {
+				original_tag = VIR
+			}
+			traits = {
+				droid_trait
+			}
+		}
+		portraits = {
+			civilian = {
+				small = "gfx/interface/ideas/Minister_3PO-4.png"
+			}
+		}
+	}
+}

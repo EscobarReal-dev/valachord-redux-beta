@@ -1,0 +1,32 @@
+state={
+	id=121
+	name="STATE_121"
+	provinces={
+		2 132 338 435 663 1026 1161 
+	}
+	resources = {
+		tungsten = 2
+		steel = 32
+		aluminium = 10
+	}
+	history = {
+		owner = MDP
+		add_core_of = MDP
+		buildings = {
+			infrastructure = 1
+			industrial_complex = 1
+			1026 = {
+				coastal_bunker = 2
+				naval_base = 3
+			}
+			338 = {
+				bunker = 2
+			}
+		}
+		victory_points = { 1026 5 }
+		victory_points = { 338 3 }
+	}
+	manpower=478412
+	state_category=rural
+	buildings_max_level_factor=1.000
+}

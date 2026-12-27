@@ -1,0 +1,25 @@
+
+state={
+	id=241
+	name="STATE_241"
+	provinces={
+		13015 13016 13017 13018 13022 13021 13020 13019
+	}
+	history = {
+		owner = EMP
+		buildings = {
+			infrastructure = 3
+			dockyard = 9
+			13019 = {
+				naval_base = 1
+			}
+			13018 = {
+				naval_base = 1
+			}
+		}
+		add_dynamic_modifier = { modifier = kuat_drive_yards }
+	}
+	manpower=200894
+	state_category=orbital_ring
+	buildings_max_level_factor=1.5
+}

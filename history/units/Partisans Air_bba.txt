@@ -1,0 +1,16 @@
+air_wings = {
+	261 = {
+		small_plane_airframe_1 =  {
+			owner = "PAR" version_name = "A-wing" 
+			amount = 100
+		}
+		name = "D'Qar Cavern Angels"
+	}
+	260 = {
+		small_plane_airframe_1 =  {
+			owner = "PAR" version_name = "A-wing" 
+			amount = 100
+		}
+		name = "Corlus Cavern Angels"
+	}
+}

@@ -1,0 +1,105 @@
+characters = {
+	AKJ_popara = {
+		name = "Popara Anjiliac Diresto"
+		portraits = {
+			civilian = {
+				large = "gfx/leaders/AKJ/Popara.png"
+				small = "gfx/interface/ideas/AKJ/Minister_Popara.png"
+			}
+		}
+		country_leader = {
+			desc = "POLITICS_POPARA_DESC"
+			ideology = despotism
+		}
+	}
+	AKJ_morkbog = {
+		name = "Morkbog"
+		corps_commander = {
+			traits = { trickster swamp_fox }
+			skill = 1
+			attack_skill = 2
+			defense_skill = 1
+			planning_skill = 1
+			logistics_skill = 1
+		}
+		advisor = {
+			slot = high_command
+			idea_token = AKJ_morkbog_advisor
+			ledger = army
+			cost = 150
+			allowed = {
+				original_tag = AKJ
+			}
+			traits = {
+				army_commando_1
+			}
+		}
+		portraits = {
+			civilian = {
+				large = "gfx/leaders/AKJ/Morkbog.png"
+				small = "gfx/interface/ideas/AKJ/Minister_Morkbog.png"
+			}
+		}
+	}
+	AKJ_segundo_gonzal = {
+		name = "Segundo Gonzal"
+		corps_commander = {
+			traits = {  }
+			skill = 1
+			attack_skill = 1
+			defense_skill = 1
+			planning_skill = 2
+			logistics_skill = 1
+		}
+		advisor = {
+			slot = high_command
+			idea_token = AKJ_segundo_gonzal_advisor
+			ledger = army
+			cost = 150
+			allowed = {
+				original_tag = AKJ
+			}
+			traits = {
+				army_concealment_1
+			}
+		}
+		portraits = {
+			civilian = {
+				large = "gfx/leaders/AKJ/Segundo_Gonzal.png"
+				small = "gfx/interface/ideas/AKJ/Minister_Segundo.png"
+			}
+		}
+	}
+	AKJ_andro_hick = {
+		name = "Andro Hick"
+		navy_leader = {
+			traits = { aviation_enthusiast }
+			skill = 1
+			attack_skill = 1
+			defense_skill = 1
+			maneuvering_skill = 1
+			coordination_skill = 1
+		}
+		advisor = {
+			slot = air_chief
+			idea_token = AKJ_andro_hick_idea
+			ledger = air
+			cost = 150
+				allowed = {
+					original_tag = AKJ
+				}
+				traits = {
+					air_chief_safety_2
+				}
+				ai_will_do = {
+					factor = 1.000
+				}
+		}
+		portraits = {
+			army = {
+				large = "gfx/leaders/AKJ/Andro_Hick.png"
+				small = "gfx/interface/ideas/AKJ/Minister_Andro.png"
+			}
+		}
+	}
+}

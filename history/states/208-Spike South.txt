@@ -1,0 +1,18 @@
+state={
+	id=208
+	name="STATE_208"
+	provinces={
+		12774 12784 12791 12797 
+	}
+	history = {
+		owner = SHU
+		add_core_of = SHU
+		buildings = {
+			infrastructure = 5
+		}
+		add_dynamic_modifier = { modifier = subterranean_cities }
+	}
+	manpower=9143
+	state_category = rural
+	buildings_max_level_factor=1.000
+}

@@ -1,0 +1,210 @@
+ideas = {
+
+	country = {
+				Under_developed_Planets = {
+			allowed = {
+				always = no
+			}
+			
+			allowed_civil_war = {
+				always = no
+			}
+			
+			removal_cost = -1
+			
+			picture = underdeveloped_worlds_icon
+			
+			modifier = {
+				consumer_goods_factor = 0.20
+			}
+		}
+
+                	Tarkin_DoctrineORA1 = {
+			allowed = {
+				always = no
+			}
+			
+			allowed_civil_war = {
+				always = no
+			}
+			
+			removal_cost = -1
+			
+			picture = tarkin_doctrine
+			
+			modifier = {
+				stability_factor = -0.1
+                                war_support_factor = 0.20
+                                army_morale_factor = 0.05
+			}
+		}
+		ORA_outer_rim_volunteers = {
+			allowed = { always = no }
+			allowed_civil_war = { always = no }
+			removal_cost = -1
+			picture = send_volunteers
+			modifier = {
+				# e porcentagem: -33,4% de 30 = 10 divisoes a menos (minimo 20)
+				send_volunteer_divisions_required = -0.334
+				send_volunteer_size = 1
+			}
+		}
+		ORA_non_intervention = {
+			allowed = {
+				always = no
+			}
+			allowed_civil_war = {
+				always = no
+			}
+			removal_cost = -1
+			picture = neutral_nation_icon
+			modifier = {
+				ai_join_ally_desire_factor = -10000
+			}
+			rule = {
+				can_not_declare_war = yes
+				can_decline_call_to_war = yes
+			}
+		}
+		ORA_expeditionary_corps_idea = {
+			allowed = {
+				always = no
+			}
+			allowed_civil_war = {
+				always = yes
+			}
+			removal_cost = -1
+			picture = stormtrooper_legions
+			modifier = {
+				send_volunteer_size = 4
+			}
+		}
+		# Imperial Morale: 4 niveis, so um ativo por vez (trocar com swap_ideas)
+		ORA_imperial_morale_high = {
+			allowed = {
+				always = no
+			}
+			allowed_civil_war = {
+				always = yes
+			}
+			removal_cost = -1
+			picture = imperial_army_good
+			modifier = {
+				army_org_factor = 0.10
+				land_reinforce_rate = 0.02
+			}
+		}
+		ORA_imperial_morale_medium = {
+			allowed = {
+				always = no
+			}
+			allowed_civil_war = {
+				always = yes
+			}
+			removal_cost = -1
+			picture = stormtrooper_helmet_good
+			modifier = {
+				army_org_factor = 0.05
+				land_reinforce_rate = 0.01
+			}
+		}
+		ORA_imperial_morale_low = {
+			allowed = {
+				always = no
+			}
+			allowed_civil_war = {
+				always = yes
+			}
+			removal_cost = -1
+			picture = imperial_army_bad
+			modifier = {
+				army_morale_factor = -0.03
+			}
+		}
+		ORA_imperial_morale_crumbling = {
+			allowed = {
+				always = no
+			}
+			allowed_civil_war = {
+				always = yes
+			}
+			removal_cost = -1
+			picture = flag_imperial_burning
+			modifier = {
+				army_morale_factor = -0.05
+			}
+		}
+		ORA_isb_cooperation = {
+			allowed = {
+				always = no
+			}
+			allowed_civil_war = {
+				always = yes
+			}
+			removal_cost = -1
+			picture = isb_survelliance
+			modifier = {
+				political_power_factor = 0.10
+				operative_slot = 1
+				stability_factor = 0.05
+			}
+		}
+		# alien_population com 20 pontos a menos de penalidade (-40% para -20%)
+		ORA_alien_population_enlisted = {
+			name = alien_population
+			allowed = {
+				always = no
+			}
+			allowed_civil_war = {
+				always = yes
+			}
+			removal_cost = -1
+			picture = alien_population
+			modifier = {
+				conscription_factor = -0.2
+			}
+		}
+		ORA_core_recruits = {
+			allowed = {
+				always = no
+			}
+			allowed_civil_war = {
+				always = yes
+			}
+			removal_cost = -1
+			picture = imperial_officer_salute
+			modifier = {
+				weekly_manpower = 1000
+			}
+		}
+		ORA_enslaved_non_humans = {
+			allowed = {
+				always = no
+			}
+			allowed_civil_war = {
+				always = yes
+			}
+			removal_cost = -1
+			picture = slavery_profits
+			modifier = {
+				conscription_factor = -0.2
+				consumer_goods_factor = -0.15
+			}
+		}
+		ORA_imperial_army_base = {
+			allowed = {
+				always = no
+			}
+			allowed_civil_war = {
+				always = yes
+			}
+			removal_cost = -1
+			picture = stormtrooper_salute
+			modifier = {
+				conscription = 0.01
+			}
+		}
+         }
+}
+
+                      

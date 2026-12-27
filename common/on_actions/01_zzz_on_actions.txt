@@ -1,0 +1,31 @@
+on_actions = {
+	on_unit_leader_created = { # This uses the UNIT LEADER sub scope of a character, FROM == country
+		effect = {
+			character = {
+				if = {
+					limit = {
+						is_navy_leader = yes
+						FROM = { 
+							OR = {
+								original_tag = EMP
+								is_subject_of = EMP
+							}					
+						}
+					}	
+					ROOT = {
+						add_unit_leader_trait = emp_commander
+					}					
+				}
+			}
+		}	
+	}
+	on_startup = {
+		effect = {
+			every_possible_country = {
+				set_rule = {
+					can_generate_female_aces = yes
+				}
+			}
+		}
+	}	
+}

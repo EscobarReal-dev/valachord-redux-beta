@@ -1,0 +1,35 @@
+objectTypes = {
+	pdxmesh = {
+		name = "EMP_plane_light_mesh"
+		file = "gfx/models/units/planes/EMP_plane_light.mesh"
+		animation = { id = "idle" type = "fighter_default_idle_animation" }
+	}
+	pdxmesh = {
+		name = "EMP_plane_light_2_mesh"
+		file = "gfx/models/units/planes/tie_interceptor.mesh"
+		animation = { id = "idle" type = "fighter_default_idle_animation" }
+	}
+	pdxmesh = {
+		name = "EMP_plane_light_3_mesh"
+		file = "gfx/models/units/planes/tie_advanced.mesh"
+		animation = { id = "idle" type = "fighter_default_idle_animation" }
+	}
+	
+	pdxmesh = {
+		name = "EMP_plane_medium_mesh"
+		file = "gfx/models/units/planes/phantom.mesh"
+		animation = { id = "idle" type = "bomber_default_idle_animation" }
+	}
+	
+	pdxmesh = {
+		name = "EMP_plane_heavy_mesh"
+		file = "gfx/models/units/planes/tie_bomber.mesh"
+		animation = { id = "idle" type = "bomber_default_idle_animation" }
+	}
+	
+	pdxmesh = {
+		name = "EMP_plane_jet_mesh"
+		file = "gfx/models/units/planes/tie_defender.mesh"
+		animation = { id = "idle" type = "fighter_default_idle_animation" }
+	}
+}

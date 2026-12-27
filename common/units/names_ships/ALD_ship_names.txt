@@ -1,0 +1,141 @@
+ALD_DD_HISTORICAL = {
+	name = "Rebel Corvettes"
+	
+	for_countries = { ALD ZZZ SPE CHA MNR KAR MAS MIM RYL CRL PAR }
+	
+	type = ship
+	ship_types = { ship_hull_light destroyer }
+	can_use = { always = yes }
+	fallback_name = "AD-%d"
+	
+	unique = {
+		"Agara" "Agitator" "Amber Star" "Assassin" "Ast'ria" "Astin" "Aurora" "Backstab" "Badlands"
+		"Bail Organa" "Beecon" "Bilbringi" "Blast Radius" "Borealis" "Candor" "Chandrila"
+		"Chiller" "Chip" "Clavier" "Claw" "Control" "Dodonna's Pride" "Dragon" "Emancipator"
+		"Empire's Twilight" "Falcon" "Firestorm" "Freedom of Sullust" "Gaaltura V" "Galaxy Chance"
+		"Ghost" "Gotal" "Grapler" "Hornet" "Horse" "Howlrunner" "Jaina's Light" "Jeffrey"
+		"Kern's Pride" "Korolev" "Lance" "Last Hope" "Leach" "Malice" "Mar Duun" "Masanya"
+		"Notz" "Oramac" "Petor" "Phalanx" "Phazer" "Pit Bull" "Pride of Selonia" "Purple Claw"
+		"Ram's Head" "Rancor's Tooth" "Ranger" "Raze" "Razor" "Renthal's Fist" "Ryloth"
+		"Safonne's Sword" "Scarlet Thranta" "Shotgun" "Shredder" "Smokeswimmer" "Sonnel"
+		"Spiral" "Star Ravager" "Starfall" "Starlight Wanderer" "Stellar Damsel"
+		"Stormstrike" "Marano" "Sundog" "Talon" "Tantive I" "Tantive II" "Tantive III"
+		"Thunder" "Thunderstrike" "Tiger" "Trigger" "Tyed's Valiant" "Typhoon"
+	}
+}
+ALD_C_HISTORICAL = {
+	name = "Rebel Frigates"
+	
+	for_countries = { ALD ZZZ SPE CHA MNR KAR MAS MIM RYL CRL PAR }
+	can_use = { always = yes }
+	type = ship
+	ship_types = { ship_hull_cruiser light_cruiser heavy_cruiser }
+	
+	fallback_name = "Frigate %s"
+	
+	unique = {
+		"Akaga" "Angelus" "Antares Six" "Anvil" "Avenger" "Benevolence" "Bird of Prey" "Blue Fox"
+		"Boash'ua" "Boltthrower" "Daedlus" "Damocles" "Dark Eye" "Darkness" "Defector" "Divad"
+		"Dodger" "Drammel" "Elite" "Endeavor" "Enforcer" "Fang" "Far Orbit" "Feline" "Feral"
+		"Firelance" "Fogger" "Free Lance" "Furious" "Gorgon" "Growler" "Guardian" "Hunter"
+		"Huntress" "Inamo" "Kalla's Stanchion" "Lendova" "Lucky Star" "Malevolence" "Maru Ki"
+		"Mayhem" "Melisse" "Mephitis" "Meteor" "Monitor" "New Star" "Opportunity" "Patience"
+		"Peacemaker" "Priam" "Pride of Eiattu" "Provocateur" "Rapier" "Rebel Star" "Red Wind"
+		"Redemption" "Rehz'nor" "Remembrance" "Reprieve" "Resurgence" "Revenant" "Riptide"
+	}
+}
+
+ALD_BB_HISTORICAL = {
+	name = "Rebel Star Cruisers"
+	
+	for_countries = { ALD ZZZ SPE CHA MNR KAR MAS MIM RYL CRL PAR }
+	can_use = { always = yes }
+	type = ship
+	ship_types = { ship_hull_heavy ship_hull_dreadnought battleship battle_cruiser }
+	
+	fallback_name = "Star Cruiser %s"
+	
+	unique = {
+		"Abrogator" "Anat" "Atrisian Iron" "Dargon" "Disorver" "Famulus" "Flash Fire"
+		"Harrier" "Kala'din" "Karei" "Leviathan" "Longshot" "Mas Ramdar" "Mercury"
+		"Mersel Kebir" "Neva" "New Hope" "Nomad City" "Peacekeeper" "Pride of the Senate"
+		"Prominence" "Rahmat" "Reprisal" "Starsider" "Tal'cara" "Vendetta" "Vengeance"
+		"Vigilance" "Warlover"
+	}
+}
+
+ALD_BB_MONCALA = {
+	name = "Mon Calamari Cruisers"
+	
+	for_countries = { ALD ZZZ SPE CHA MNR KAR MAS MIM RYL CRL PAR }
+	
+	type = ship
+	ship_types = { ship_hull_heavy ship_hull_dreadnought battleship battle_cruiser }
+	can_use = { always = yes }
+	fallback_name = "MC/sc %d"
+	
+	unique = {
+		"Champion" "Echo of Hope" "Grey Damsel" "Poesy" "Silent Water" "Stella Vista"
+		"Tradewyn" "Vortex Wind" "Wavesong" "Mon Casima" "Amalthea" "Columbia"
+		"Excelsior" "Freedom's Run" "Knight" "Link" "Odysseus" "Solidarity" "Striking Distance"
+		"Accordance" "Aspiration" "Silver Coronet" "Temperance"
+	}
+}
+
+ALD_CV_HISTORICAL = {
+	name = "Rebel Carriers"
+	
+	for_countries = { ALD ZZZ SPE CHA MNR KAR MAS MIM RYL CRL PAR }
+	
+	type = ship
+	ship_types = { ship_hull_carrier carrier }
+	can_use = { always = yes }
+	fallback_name = "Carrier %s"
+	
+	unique = {
+		"Aerie" "Allegiance" "Exigent" "Pursuant" "Squall" "Stronghold" "Summit" "Swoop"
+		"Battle Dog" "Thurse" "Ballarat" "Intrepid" "Starpoint" "Venture"
+	}
+}
+
+ALD_SS_HISTORICAL = {
+	name = "Rebel Freighters"
+	
+	for_countries = { ALD ZZZ SPE CHA MNR KAR MAS MIM RYL CRL PAR }
+	
+	type = ship
+	ship_types = { ship_hull_submarine submarine }
+	can_use = { always = yes }
+	fallback_name = "Freighter %s"
+	
+	unique = {
+		"Archai" "Blackjack" "Chalcedony" "Century Hawk" "Chaser" "Choora" "Clean Sweep" "Corellia Star"
+		"Coronet Rapier" "Courageous" "Crystal Runner" "Dessin's Dagger" "Eclipse Rider" "Fariso"
+		"Firebrand" "Flying Fish" "Frontier Hawk" "Geddawai" "Glorious Spectrum" "Glory" "Goldhawk"
+		"Hatch" "Helping Hand" "Heroc's Slayer" "Hopskip" "Hornclaw" "Hut" "Inacc's Crate" "Kaar"
+		"Kierra" "Kimogila's Claw" "Knight Errant" "Krayt Fang" "Lanigiro" "Lazy Katarn" "Lucky Day"
+		"Madersim" "Majestic Gundark" "The Maker" "Makhlouf" "Martinette" "Meandering Star" "Metron Burner"
+		"Millennium Falsehood" "Millennium Fist" "Miss Chance" "Moondrake" "Muvon II" "Nahosos" "Neenoc"
+		"Nerf's Pride" "Night Havok" "Nomannic" "Olendahu" "Onderon Sky" "One Liner" "Opos" "Outlaw"
+		"Personal Profit" "Reddit's Karma" "Personal Profit" "Prodigal" "Prowling Wolf" "Ranger"
+		"Reckoning" "Sabra" "Second Breath" "Seeker" "Seldom Different" "Selu" "Solar Flare" "Squit"
+		"Star of the Tion" "Starlight Red" "Steel Fist" "Storm Killer" "Sureshot" "Timber" "Tower"
+		"Twi'lek Dancer" "Whirling Stars"
+	}
+}
+
+starhawk_name_group = {
+	name = "Starhawk Battleships"
+	
+	for_countries = { ALD ZZZ SPE CHA MNR KAR MAS MIM RYL CRL PAR }
+	can_use = { always = yes }
+	type = ship
+	ship_types = { ship_hull_heavy battleship battle_cruiser }
+	
+	fallback_name = "SH/sc %d"
+	
+	unique = {
+		"Amity" "Celestial" "Concord" "Echelon" "Odyssey" "Phoenix" "Pinnacle" "Serenity" "Sovereign"
+		"Unity" "Valor" "Vanguard"
+	}
+}

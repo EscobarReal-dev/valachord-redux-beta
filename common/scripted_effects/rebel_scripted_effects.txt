@@ -1,0 +1,218 @@
+
+kill_massassi_command_effect = {
+	random_country = {
+		limit = {
+			has_character = MAS_jan_dodonna
+			OR = {
+				tag = ALD
+				is_in_faction_with = ALD
+			}
+		}
+		retire_character = MAS_jan_dodonna
+		MAS = {
+			MAS_massassi_council = {
+				add_country_leader_role = {
+					promote_leader = yes
+					country_leader = {
+						ideology = republican_subtype
+						traits = {  }
+					}
+				}
+			}
+		}
+	}
+	random_country = {
+		limit = {
+			has_character = MAS_bob_hudsol
+			OR = {
+				tag = ALD
+				is_in_faction_with = ALD
+			}
+		}
+		retire_character = MAS_bob_hudsol
+	}
+	random_country = {
+		limit = {
+			has_character = MAS_davits_draven
+			OR = {
+				tag = ALD
+				is_in_faction_with = ALD
+			}
+		}
+		retire_character = MAS_davits_draven
+	}
+	random_country = {
+		limit = {
+			has_character = ALD_vanden_willard
+			OR = {
+				tag = ALD
+				is_in_faction_with = ALD
+			}
+		}
+		retire_character = ALD_vanden_willard
+	}
+}
+
+##################################
+### Twilight Company Variables ###
+##################################
+
+#here for modding, never uncomment in this block
+#add_to_variable = { var = imperial_awareness value = 1 }
+#add_to_variable = { var = operational_success value = 1 }
+#add_to_variable = { var = twilightcr90s value = 1 }
+#add_to_variable = { var = twilightbrahatoks value = 1 }
+#add_to_variable = { var = twilightxwings value = 2 }
+#add_to_variable = { var = twilightywings value = 0 }
+#add_to_variable = { var = twilightpersonnel value = 400 }
+#subtract_from_variable = { var = twilightcr90s value = 1 }
+
+## Imperial Awareness
+REB_add_imperial_awareness_1_effect = {
+	custom_effect_tooltip = REB_add_imperial_awareness_1_tt
+	add_to_variable = { var = imperial_awareness value = 1 }
+}
+
+REB_add_imperial_awareness_2_effect = {
+	custom_effect_tooltip = REB_add_imperial_awareness_2_tt
+	add_to_variable = { var = imperial_awareness value = 2 }
+}
+
+REB_add_imperial_awareness_5_effect = {
+	custom_effect_tooltip = REB_add_imperial_awareness_5_tt
+	add_to_variable = { var = imperial_awareness value = 5 }
+}
+
+REB_add_imperial_awareness_10_effect = {
+	custom_effect_tooltip = REB_add_imperial_awareness_10_tt
+	add_to_variable = { var = imperial_awareness value = 10 }
+}
+
+REB_remove_imperial_awareness_1_effect = {
+	custom_effect_tooltip = REB_remove_imperial_awareness_1_tt
+	subtract_from_variable = { var = imperial_awareness value = 1 }
+}
+
+REB_remove_imperial_awareness_2_effect = {
+	custom_effect_tooltip = REB_remove_imperial_awareness_2_tt
+	subtract_from_variable = { var = imperial_awareness value = 2 }
+}
+
+REB_remove_imperial_awareness_5_effect = {
+	custom_effect_tooltip = REB_remove_imperial_awareness_5_tt
+	subtract_from_variable = { var = imperial_awareness value = 5 }
+}
+
+REB_remove_imperial_awareness_10_effect = {
+	custom_effect_tooltip = REB_remove_imperial_awareness_10_tt
+	subtract_from_variable = { var = imperial_awareness value = 10 }
+}
+
+## Operational Success
+REB_add_operational_success_1_effect = {
+	custom_effect_tooltip = REB_add_operational_success_1_tt
+	add_to_variable = { var = operational_success value = 1 }
+}
+
+REB_add_operational_success_2_effect = {
+	custom_effect_tooltip = REB_add_operational_success_2_tt
+	add_to_variable = { var = operational_success value = 2 }
+}
+
+REB_add_operational_success_5_effect = {
+	custom_effect_tooltip = REB_add_operational_success_5_tt
+	add_to_variable = { var = operational_success value = 5 }
+}
+
+REB_add_operational_success_10_effect = {
+	custom_effect_tooltip = REB_add_operational_success_10_tt
+	add_to_variable = { var = operational_success value = 10 }
+}
+
+REB_remove_operational_success_1_effect = {
+	custom_effect_tooltip = REB_remove_operational_success_1_tt
+	subtract_from_variable = { var = operational_success value = 1 }
+}
+
+REB_remove_operational_success_2_effect = {
+	custom_effect_tooltip = REB_remove_operational_success_2_tt
+	subtract_from_variable = { var = operational_success value = 2 }
+}
+
+REB_remove_operational_success_5_effect = {
+	custom_effect_tooltip = REB_remove_operational_success_5_tt
+	subtract_from_variable = { var = operational_success value = 5 }
+}
+
+REB_remove_operational_success_10_effect = {
+	custom_effect_tooltip = REB_remove_operational_success_10_tt
+	subtract_from_variable = { var = operational_success value = 10 }
+}
+
+## Personnel
+
+REB_add_personnel_5_effect = {
+	custom_effect_tooltip = REB_add_personnel_5_tt
+	add_to_variable = { var = twilightpersonnel value = 5 }
+}
+
+REB_add_personnel_10_effect = {
+	custom_effect_tooltip = REB_add_personnel_10_tt
+	add_to_variable = { var = twilightpersonnel value = 10 }
+}
+
+REB_add_personnel_20_effect = {
+	custom_effect_tooltip = REB_add_personnel_20_tt
+	add_to_variable = { var = twilightpersonnel value = 20 }
+}
+
+REB_add_personnel_50_effect = {
+	custom_effect_tooltip = REB_add_personnel_50_tt
+	add_to_variable = { var = twilightpersonnel value = 50 }
+}
+
+REB_add_personnel_100_effect = {
+	custom_effect_tooltip = REB_add_personnel_100_tt
+	add_to_variable = { var = twilightpersonnel value = 100 }
+}
+
+REB_add_personnel_200_effect = {
+	custom_effect_tooltip = REB_add_personnel_200_tt
+	add_to_variable = { var = twilightpersonnel value = 200 }
+}
+
+REB_remove_personnel_5_effect = {
+	custom_effect_tooltip = REB_remove_personnel_5_tt
+	subtract_from_variable = { var = twilightpersonnel value = 5 }
+}
+
+REB_remove_personnel_10_effect = {
+	custom_effect_tooltip = REB_remove_personnel_10_tt
+	subtract_from_variable = { var = twilightpersonnel value = 10 }
+}
+
+REB_remove_personnel_20_effect = {
+	custom_effect_tooltip = REB_remove_personnel_20_tt
+	subtract_from_variable = { var = twilightpersonnel value = 20 }
+}
+
+REB_remove_personnel_50_effect = {
+	custom_effect_tooltip = REB_remove_personnel_50_tt
+	subtract_from_variable = { var = twilightpersonnel value = 50 }
+}
+
+REB_remove_personnel_100_effect = {
+	custom_effect_tooltip = REB_remove_personnel_100_tt
+	subtract_from_variable = { var = twilightpersonnel value = 100 }
+}
+
+REB_remove_personnel_200_effect = {
+	custom_effect_tooltip = REB_remove_personnel_200_tt
+	subtract_from_variable = { var = twilightpersonnel value = 200 }
+}
+
+#Sullust Loss
+REB_remove_personnel_120_effect = {
+	custom_effect_tooltip = REB_remove_personnel_120_tt
+	subtract_from_variable = { var = twilightpersonnel value = 120 }
+}

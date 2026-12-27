@@ -1,0 +1,2936 @@
+add_namespace = kota
+
+country_event = {
+	id = kota.1
+	title = kota.1.t
+	desc = kota.1.d
+	picture = GFX_report_event_kota_bail_discuss
+	
+	fire_only_once = yes
+	is_triggered_only = yes
+	
+	option = {
+		name = kota.1.a
+		
+		ALD = {
+			add_opinion_modifier = {
+				target = KOT
+				modifier = small_increase
+			}
+		}
+	}
+}
+
+country_event = {
+	id = kota.2
+	title = kota.2.t
+	desc = kota.2.d
+	picture = GFX_report_event_kota_bail_discuss
+	
+	fire_only_once = yes
+	is_triggered_only = yes
+	
+	option = {
+		name = kota.2.a
+		
+		#hidden_effect = {
+			set_variable = {
+				var = KOT_changus
+				value = 1
+			}
+		#}
+	}
+}
+
+country_event = {
+	id = kota.3
+	title = kota.3.t
+	desc = kota.3.d
+	#picture = GFX_news_event_005
+	
+	fire_only_once = yes
+	
+	#is_trigger_only = yes
+	
+	trigger = {
+		check_variable = {
+			var = KOT_changus
+			value = 1
+			compare = equals
+		}
+	}
+	
+	mean_time_to_happen = {
+		days = 3
+	}
+	
+	option = {
+		name = kota.3.a
+		
+		#hidden_effect = {
+			set_variable = {
+				var = KOT_final_decision
+				value = 1
+			}
+		#}
+	}
+}
+
+country_event = {
+	id = kota.4
+	title = kota.4.t
+	desc = kota.4.d
+	picture = GFX_report_event_rebel_meeting
+	
+	fire_only_once = yes
+	
+	#is_trigger_only = yes
+	
+	trigger = {
+		check_variable = {
+			var = KOT_final_decision
+			value = 1
+			compare = equals
+		}
+	}
+	
+	mean_time_to_happen = {
+		days = 3
+	}
+	
+	option = {
+		name = kota.4.a
+		
+		complete_national_focus = kot_lone_jedi
+	}
+	
+	option = {
+		name = kota.4.b
+		
+		complete_national_focus = kot_remnants_of_republic
+	}
+}
+
+country_event = {
+	id = kota.5
+	title = kota.5.t
+	desc = kota.5.d
+	picture = GFX_report_event_kota_fit
+	
+	fire_only_once = yes
+	is_triggered_only = yes
+
+	#Yes
+	
+	option = {
+		name = kota.5.a
+		KOT = {
+			if = {
+				limit = { has_dlc = "By Blood Alone" }
+				add_equipment_to_stockpile = {
+					type = medium_plane_fighter_airframe_1
+					variant_name = "Heavy Starfighter"
+					amount = 100
+					producer = LOK
+				}
+			}
+			else = {
+				add_equipment_to_stockpile = {
+					type = heavy_fighter_equipment_1
+					amount = 100
+					producer = LOK
+				}
+			}
+		}
+		hidden_effect = {
+			KOT = {
+				country_event = kota.6
+			}
+		}
+		ai_chance = {
+			factor = 1
+		}
+	}
+	
+	#No
+	
+	option = {
+		name = kota.5.b
+		
+		KOT = {
+			add_opinion_modifier = {
+				target = LOK
+				modifier = small_decrease
+			}
+		}
+		
+		hidden_effect = {
+			KOT = {
+				country_event = {
+					id = kota.7
+				}
+			}
+		}
+		
+		ai_chance = {
+			factor = 0
+		}
+	}
+}
+
+country_event = {
+	id = kota.6
+	title = kota.6.t
+	desc = kota.6.d
+	picture = GFX_report_event_nym_deal_success
+	
+	fire_only_once = yes
+	is_triggered_only = yes
+
+	
+	
+	option = {
+		name = kota.6.a
+		
+	}
+}
+
+country_event = {
+	id = kota.7
+	title = kota.7.t
+	desc = kota.7.d
+	picture = GFX_report_event_kota_fit
+	
+	fire_only_once = yes
+	is_triggered_only = yes
+	
+	
+	option = {
+		name = kota.7.a
+		
+	}
+}
+
+#Establish Lessu Senate
+country_event = {
+	id = kota.8
+	title = kota.8.t
+	desc = kota.8.d
+	picture = GFX_news_event_005
+	
+	fire_only_once = yes
+	is_triggered_only = yes
+
+	#Yes
+	
+	option = {
+		name = kota.8.a
+		
+		hidden_effect = {
+			KOT = {
+				country_event = {
+					id = kota.9
+				}
+			}
+		}
+		custom_effect_tooltip = KOT_rye_annex_tooltip
+		
+		ai_chance = {
+			factor = 1
+		}
+	}
+	
+	#No
+	
+	option = {
+		name = kota.8.b
+		
+		hidden_effect = {
+			KOT = {
+				country_event = {
+					id = kota.10
+				}
+			}
+		}
+		custom_effect_tooltip = KOT_rye_annex_tooltip_no
+		
+		ai_chance = {
+			factor = 0
+		}
+	}
+}
+
+#Response Event (Yes)
+country_event = {
+	id = kota.9
+	title = kota.9.t
+	desc = kota.9.d
+	
+	fire_only_once = yes
+	is_triggered_only = yes
+	
+	
+	option = {
+		name = kota.9.a
+		
+		RYL = {
+			every_unit_leader = {
+				limit = {
+					NOT = {
+						has_character_flag = generic_advisor
+					}
+				}
+				set_nationality = {
+					target_country = KOT
+					character = PREV
+				}
+			}
+		}
+		add_advisor_role = {
+			character = RYL_cham_syndulla
+			advisor = {
+				slot = political_advisor
+				idea_token = RYL_cham_syndulla_idea
+				traits = {
+					captain_of_industry
+				}
+			}
+		}
+		annex_country = {
+			target = RYL
+			transfer_troops = yes
+		}
+	}
+}
+
+#Response Event (No)
+country_event = {
+	id = kota.10
+	title = kota.10.t
+	desc = kota.10.d
+	picture = GFX_report_event_kota_fit
+	
+	fire_only_once = yes
+	is_triggered_only = yes
+	
+	
+	option = {
+		name = kota.10.a
+		
+	}
+}
+
+
+
+
+#Invite Lok
+country_event = {
+	id = kota.11
+	title = kota.11.t
+	desc = kota.11.d
+	picture = GFX_news_event_005
+	
+	fire_only_once = yes
+	is_triggered_only = yes
+
+	#Yes
+	
+	option = {
+		name = kota.11.a
+		
+		hidden_effect = {
+			KOT = {
+				country_event = {
+					id = kota.12
+				}
+			}
+		}
+		custom_effect_tooltip = KOT_rye_annex_tooltip
+		
+		ai_chance = {
+			factor = 1
+		}
+	}
+	
+	#No
+	
+	option = {
+		name = kota.11.b
+		
+		hidden_effect = {
+			KOT = {
+				country_event = {
+					id = kota.13
+				}
+			}
+		}
+		custom_effect_tooltip = KOT_rye_annex_tooltip_no
+		
+		ai_chance = {
+			factor = 0
+		}
+	}
+}
+
+#Response Event (Yes)
+country_event = {
+	id = kota.12
+	title = kota.12.t
+	desc = kota.12.d
+	
+	fire_only_once = yes
+	is_triggered_only = yes
+	
+	
+	option = {
+		name = kota.12.a
+		
+		LOK = {
+			every_unit_leader = {
+				limit = {
+					NOT = {
+						has_character_flag = generic_advisor
+					}
+				}
+				set_nationality = {
+					target_country = KOT
+					character = PREV
+				}
+			}
+		}
+		
+		retire_character = LOK_jinkins
+		
+		annex_country = {
+			target = LOK
+			transfer_troops = yes
+		}
+		113 = {
+			add_core_of = KOT
+		}
+	}
+}
+
+#Response Event (No)
+country_event = {
+	id = kota.13
+	title = kota.13.t
+	desc = kota.13.d
+	picture = GFX_report_event_kota_fit
+	
+	fire_only_once = yes
+	is_triggered_only = yes
+	
+	
+	option = {
+		name = kota.13.a
+		
+	}
+}
+
+#Countries join our Cause
+country_event = {
+	id = kota.14
+	title = kota.14.t
+	desc = kota.14.d
+	picture = GFX_report_event_hologram
+	
+	fire_only_once = yes
+	is_triggered_only = yes
+	
+	
+	option = {
+		name = kota.14.a
+		
+		custom_effect_tooltip = KOT_rodia_joins
+		custom_effect_tooltip = KOT_utapau_joins
+		
+		#Custom Effect Tooltips
+		if = {
+				limit = {
+					check_variable = {
+						var = KOT_planet_numbers
+						value = 4
+						compare = greater_than_or_equals
+					}
+				}
+				custom_effect_tooltip = KOT_teth_joins
+				custom_effect_tooltip = KOT_hypori_joins
+				custom_effect_tooltip = KOT_malastare_joins
+				custom_effect_tooltip = KOT_rugosa_joins
+				custom_effect_tooltip = KOT_gungan_joins
+			}
+			else_if = {
+				limit = {
+					check_variable = {
+						var = KOT_planet_numbers
+						value = 3
+						compare = greater_than_or_equals
+					}
+				}
+				custom_effect_tooltip = KOT_teth_joins
+				custom_effect_tooltip = KOT_hypori_joins
+				custom_effect_tooltip = KOT_rugosa_joins
+				custom_effect_tooltip = KOT_malastare_joins
+			}
+			else_if = {
+				limit = {
+					check_variable = {
+						var = KOT_planet_numbers
+						value = 2
+						compare = greater_than_or_equals
+					}
+				}
+				custom_effect_tooltip = KOT_hypori_joins
+				custom_effect_tooltip = KOT_rugosa_joins
+				custom_effect_tooltip = KOT_teth_joins
+			}
+			else_if = {
+				limit = {
+					check_variable = {
+						var = KOT_planet_numbers
+						value = 1
+						compare = greater_than_or_equals
+					}
+				}
+				custom_effect_tooltip = KOT_hypori_joins
+				custom_effect_tooltip = KOT_rugosa_joins
+			}
+			else_if = {
+				limit = {
+					check_variable = {
+						var = KOT_planet_numbers
+						value = 1
+						compare = less_than
+					}
+				}
+				custom_effect_tooltip = KOT_rugosa_joins
+			}
+		
+		
+		#Hidden Effects
+		hidden_effect = {
+			UTA = {
+				every_unit_leader = {
+					set_nationality = {
+						target_country = KOT
+						character = PREV
+					}
+				}
+				
+				add_advisor_role = {
+					character = UTA_tion_medon
+					advisor = {
+						slot = political_advisor
+						idea_token = UTA_tion_medon_idea
+						traits = {
+							
+						}
+					}
+				}
+			}
+		
+			transfer_state = 41
+			transfer_state = 28
+			transfer_state = 29
+			transfer_state = 30
+			41 = {
+				add_core_of = KOT
+			}
+			28 = {
+				add_core_of = KOT
+			}
+			29 = {
+				add_core_of = KOT
+			}
+			30 = {
+				add_core_of = KOT
+			}
+			
+			
+			
+			if = {
+				limit = {
+					check_variable = {
+						var = KOT_planet_numbers
+						value = 4
+						compare = greater_than_or_equals
+					}
+				}
+				#Teth
+				transfer_state = 165
+				165 = {
+					add_core_of = KOT
+				}
+				#Hypori
+				transfer_state = 50
+				50 = {
+					add_core_of = KOT
+				}
+				#Malastare
+				transfer_state = 33
+				transfer_state = 32
+				33 = {
+					add_core_of = KOT
+				}
+				32 = {
+					add_core_of = KOT
+				}
+				#Rugosa
+				transfer_state = 40
+				40 = {
+					add_core_of = KOT
+				}
+				#Gungans
+				transfer_state = 37
+				37 = {
+					add_core_of = KOT
+				}
+			}
+			else_if = {
+				limit = {
+					check_variable = {
+						var = KOT_planet_numbers
+						value = 3
+						compare = greater_than_or_equals
+					}
+				}
+				#Teth
+				transfer_state = 165
+				165 = {
+					add_core_of = KOT
+				}
+				#Hypori
+				transfer_state = 50
+				50 = {
+					add_core_of = KOT
+				}
+				#Malastare
+				transfer_state = 33
+				transfer_state = 32
+				33 = {
+					add_core_of = KOT
+				}
+				32 = {
+					add_core_of = KOT
+				}
+				#Rugosa
+				transfer_state = 40
+				40 = {
+					add_core_of = KOT
+				}
+			}
+			else_if = {
+				limit = {
+					check_variable = {
+						var = KOT_planet_numbers
+						value = 2
+						compare = greater_than_or_equals
+					}
+				}
+				#Teth
+				transfer_state = 165
+				165 = {
+					add_core_of = KOT
+				}
+				#Hypori
+				transfer_state = 50
+				50 = {
+					add_core_of = KOT
+				}
+				#Rugosa
+				transfer_state = 40
+				40 = {
+					add_core_of = KOT
+				}
+			}
+			else_if = {
+				limit = {
+					check_variable = {
+						var = KOT_planet_numbers
+						value = 1
+						compare = greater_than_or_equals
+					}
+				}
+				#Hypori
+				transfer_state = 50
+				50 = {
+					add_core_of = KOT
+				}
+				#Rugosa
+				transfer_state = 40
+				40 = {
+					add_core_of = KOT
+				}
+			}
+			else_if = {
+				limit = {
+					check_variable = {
+						var = KOT_planet_numbers
+						value = 1
+						compare = less_than
+					}
+				}
+				#Rugosa
+				transfer_state = 40
+				40 = {
+					add_core_of = KOT
+				}
+			}
+		}
+	}
+}
+
+#Rothana Vote Beginning Event
+country_event = {
+	id = kota.15
+	title = kota.15.t
+	desc = kota.15.d
+	picture = GFX_report_event_generic_planet_rothana
+	
+	fire_only_once = yes
+	is_triggered_only = yes
+	
+	option = {
+		name = kota.15.a
+		ALD = {
+			country_event = {
+				id = kota.16
+				days = 1
+			}
+		}
+	}
+}
+
+#Rothana Vote Return Event
+country_event = {
+	id = kota.16
+	title = kota.16.t
+	desc = kota.16.d
+	picture = GFX_report_event_generic_planet_rothana
+	
+	fire_only_once = yes
+	is_triggered_only = yes
+	
+	option = {
+		name = kota.16.a
+		KOT = {
+			country_event = {
+				id = kota.17
+				days = 1
+			}
+		}
+	}
+}
+
+#Rothana Vote Return Event
+country_event = {
+	id = kota.17
+	title = kota.17.t
+	desc = kota.17.d
+	picture = GFX_report_event_generic_planet_rothana
+	
+	fire_only_once = yes
+	is_triggered_only = yes
+	
+	option = {
+		name = kota.17.a
+		set_country_flag = rothana_go
+	}
+}
+
+#(Imperial) Kamino Returns Event
+country_event = {
+	id = kota.18
+	title = kota.18.t
+	desc = kota.18.d
+	picture = GFX_report_event_kota_fit
+	
+	fire_only_once = yes
+	is_triggered_only = yes
+	
+	option = {
+		name = kota.18.a
+		set_country_flag = rothana_go
+	}
+}
+
+#(Kota) Kamino Returns Event
+country_event = {
+	id = kota.20
+	title = kota.20.t
+	desc = kota.20.d
+	picture = GFX_report_event_kota_fit
+	
+	fire_only_once = yes
+	is_triggered_only = yes
+	
+	option = {
+		name = kota.20.a
+		set_country_flag = rothana_go
+	}
+}
+
+#Annex Country Event
+country_event = {
+	id = kota.21
+	title = kota.21.t
+	desc = kota.21.d
+	picture = GFX_report_event_kota_fit
+	
+	is_triggered_only = yes
+	
+	option = {
+		name = kota.21.a
+		
+		KOT = {
+			annex_country = {
+				target = ROOT
+				transfer_troops = yes
+			}
+			country_event = {
+				id = kota.22
+			}
+		}
+		if = {
+			limit = { ROOT = { has_war_with = EMP NOT = { tag = BAT } } }
+			EMP = {
+				declare_war_on = {
+					target = KOT
+					type = annex_everything
+				}
+			}
+		}
+		ai_chance = {
+			factor = 1
+		}
+	}
+	option = {
+		name = kota.21.b
+		
+		KOT = {
+			country_event = {
+				id = kota.23
+			}
+		}
+		ai_chance = {
+			factor = 0
+		}
+	}
+}
+
+#Annex Country Event (Yes)
+country_event = {
+	id = kota.22
+	title = kota.22.t
+	desc = kota.22.d
+	picture = GFX_report_event_kota_fit
+	
+	is_triggered_only = yes
+	
+	option = {
+		name = kota.22.a
+		
+		if = {
+			limit = {
+				check_variable = {
+					var = eated_country
+					value = BAT
+				}
+			}
+			add_stability = -0.15
+			add_popularity = {
+				ideology = radical
+				popularity = 0.13
+			}
+		}
+		if = {
+			limit = {
+				check_variable = {
+					var = eated_country
+					value = MAA
+				}
+			}
+			KOT = {
+				add_state_core = 188
+			}
+		}
+	}
+}
+
+#Annex Country Event (No)
+country_event = {
+	id = kota.23
+	title = kota.23.t
+	desc = kota.23.d
+	picture = GFX_report_event_kota_fit
+	
+	is_triggered_only = yes
+	
+	option = {
+		name = kota.23.a
+	}
+}
+
+#Invite Pantora
+country_event = {
+	id = kota.24
+	title = kota.24.t
+	desc = kota.24.d
+	picture = GFX_report_event_kota_fit
+	
+	fire_only_once = yes
+	is_triggered_only = yes
+	
+	option = {
+		name = kota.24.a
+		
+		KOT = {
+			country_event = {
+				id = kota.25
+				days = 2
+			}
+		}
+		KOT = {
+			add_to_faction = PAN
+		}
+		
+		ai_chance = {
+			
+			base = 1
+		}
+	}
+	option = {
+		name = kota.24.b
+		
+		KOT = {
+			country_event = {
+				id = kota.26
+				days = 2
+			}
+		}
+		
+		ai_chance = {
+			factor = 1 
+			modifier = {
+				186 = {
+					is_owned_and_controlled_by = KOT
+				}
+				41 = {
+					is_owned_and_controlled_by = KOT
+				}
+				213 = {
+					is_owned_and_controlled_by = KOT
+				}
+				214 = {
+					is_owned_and_controlled_by = KOT
+				}
+				factor = 0
+			}
+		}
+	}
+}
+
+#Invite Pantora (Yes)
+country_event = {
+	id = kota.25
+	title = kota.25.t
+	desc = kota.25.d
+	picture = GFX_report_event_kota_fit
+	
+	fire_only_once = yes
+	is_triggered_only = yes
+	
+	option = {
+		name = kota.25.a
+	}
+}
+
+#Invite Pantora (No)
+country_event = {
+	id = kota.26
+	title = kota.26.t
+	desc = kota.26.d
+	picture = GFX_report_event_kota_fit
+	
+	fire_only_once = yes
+	is_triggered_only = yes
+	
+	option = {
+		name = kota.26.a
+	}
+}
+
+#Without Sight or Hope
+country_event = {
+	id = kota.27
+	title = kota.27.t
+	desc = kota.27.d
+	picture = GFX_report_event_soto_yarrin
+	
+	fire_only_once = yes
+	is_triggered_only = yes
+	
+	immediate = {
+		hidden_effect = {
+			set_country_flag = KOT_soto_yarrin_found_flag
+		}
+	}
+	
+	option = {
+		name = kota.27.a
+		ai_chance = {
+			
+			base = 1
+		}
+	}
+}
+
+#Archaeologist in Hiding
+country_event = {
+	id = kota.28
+	title = kota.28.t
+	desc = kota.28.d
+	picture = GFX_report_event_rachi_sitra
+	
+	fire_only_once = yes
+	is_triggered_only = yes
+	
+	immediate = {
+		hidden_effect = {
+			set_country_flag = KOT_rachi_sitra_found_flag
+		}
+	}
+	
+	option = {
+		name = kota.28.a
+		
+		set_country_flag = jedi_located
+		show_unit_leaders_tooltip = KOT_rachi_sitra
+		set_country_flag = KOT_archaelogist_hiding_flag
+		mark_focus_tree_layout_dirty = yes
+		
+		ai_chance = {
+			
+			base = 1
+		}
+	}
+}
+
+#An Abandoned Padawan
+country_event = {
+	id = kota.29
+	title = kota.29.t
+	desc = kota.29.d
+	picture = GFX_report_event_maris_brood
+	
+	fire_only_once = yes
+	is_triggered_only = yes
+	
+	immediate = {
+		hidden_effect = {
+			set_country_flag = KOT_maris_brood_found_flag
+		}
+	}
+	
+	option = {
+		name = kota.29.a
+		
+		KOT = {
+			set_country_flag = jedi_located
+			add_corps_commander_role = {
+				character = KOT_maris_brood
+				traits = { padawan red_lightsaber }
+				skill = 2
+				attack_skill = 3
+				defense_skill = 3
+				planning_skill = 1
+				logistics_skill = 2
+			}
+			mark_focus_tree_layout_dirty = yes
+		}
+		
+		ai_chance = {
+			
+			base = 1
+		}
+	}
+}
+
+#Supply Depot Found
+country_event = {
+	id = kota.30
+	title = kota.30.t
+	desc = kota.30.d
+	picture = GFX_report_event_kota_fit
+	
+	fire_only_once = yes
+	is_triggered_only = yes
+	
+	immediate = {
+		hidden_effect = {
+			set_country_flag = KOT_ryloth_search_over_flag
+		}
+	}
+	
+	option = {
+		name = kota.30.a
+		
+		KOT = {
+			add_equipment_to_stockpile = {
+				type = infantry_equipment
+				amount = 1500
+				producer = EMP
+			}
+		}
+		
+		ai_chance = {
+			base = 1
+		}
+	}
+}
+#Sand in our Boots
+country_event = {
+	id = kota.31
+	title = kota.31.t
+	desc = kota.31.d
+	picture = GFX_report_event_kota_fit
+	
+	fire_only_once = yes
+	is_triggered_only = yes
+	
+	immediate = {
+		hidden_effect = {
+			set_country_flag = KOT_tatooine_search_over_flag
+		}
+	}
+	
+	option = {
+		name = kota.31.a
+		
+		ai_chance = {
+			
+			base = 1
+		}
+	}
+}
+#Aid from Locals
+country_event = {
+	id = kota.32
+	title = kota.32.t
+	desc = kota.32.d
+	picture = GFX_report_event_kota_fit
+	
+	fire_only_once = yes
+	is_triggered_only = yes
+	
+	immediate = {
+		hidden_effect = {
+			set_country_flag = KOT_mon_cala_search_over_flag
+		}
+	}
+	
+	option = {
+		name = kota.32.a
+		
+		KOT = {
+			add_equipment_to_stockpile = {
+				type = infantry_equipment
+				amount = 500
+				producer = KOT
+			}
+		}
+		
+		ai_chance = {
+			
+			base = 1
+		}
+	}
+}
+#Kota Assembles Shadow Council
+country_event = {
+	id = kota.33
+	title = kota.33.t
+	desc = kota.33.d
+	picture = GFX_report_event_kota_fit
+	
+	fire_only_once = yes
+	is_triggered_only = yes
+	
+	option = {
+		name = kota.33.a
+		
+		trigger = {
+			has_country_flag = KOT_soto_yarrin_found_flag
+		}
+		
+		set_country_flag = soto_yarrin_selected
+		
+		ai_chance = {
+			base = 1
+		}
+	}
+	option = {
+		name = kota.33.b
+		
+		trigger = {
+			has_country_flag = KOT_rachi_sitra_found_flag
+		}
+		
+		set_country_flag = rachi_sitra_selected
+		
+		ai_chance = {
+			base = 1
+		}
+	}
+	option = {
+		name = kota.33.c
+		
+		trigger = {
+			has_country_flag = KOT_maris_brood_found_flag
+		}
+		
+		set_country_flag = maris_brood_selected
+		
+		ai_chance = {
+			base = 1
+		}
+	}
+}
+#Assembling Strike Team
+country_event = {
+	id = kota.34
+	title = kota.34.t
+	desc = kota.34.d
+	picture = GFX_report_event_kota_fit
+	
+	fire_only_once = yes
+	is_triggered_only = yes
+	
+	option = {
+		name = kota.34.a
+		
+		add_equipment_to_stockpile = {
+			type = infantry_equipment
+			amount = -1000
+		}
+		add_equipment_to_stockpile = {
+			type = support_equipment
+			amount = -300
+		}
+		
+		set_country_flag = strike_team_assembled
+		
+		ai_chance = {
+			base = 1
+		}
+	}
+	option = {
+		name = kota.34.b
+		
+		trigger = {
+			has_equipment = {
+				amphibious_tank_chassis > 149
+			}
+			has_equipment = {
+				infantry_equipment > 499
+			}
+		}
+		
+		add_equipment_to_stockpile = {
+			type = amphibious_tank_chassis
+			amount = -150
+		}
+		add_equipment_to_stockpile = {
+			type = infantry_equipment
+			amount = -500
+		}
+		
+		set_country_flag = strike_team_assembled
+		
+		ai_chance = {
+			base = 1
+		}
+	}
+	option = {
+		name = kota.34.c
+		
+		trigger = {
+			has_equipment = {
+				medium_tank_chassis > 199
+			}
+			has_equipment = {
+				infantry_equipment > 499
+			}
+		}
+		
+		add_equipment_to_stockpile = {
+			type = medium_tank_chassis
+			amount = -200
+		}
+		add_equipment_to_stockpile = {
+			type = infantry_equipment
+			amount = -500
+		}
+		
+		set_country_flag = strike_team_assembled
+		
+		ai_chance = {
+			base = 1
+		}
+	}
+}
+#Recon Missions to Mustafar
+country_event = {
+	id = kota.35
+	title = kota.35.t
+	desc = kota.35.d
+	picture = GFX_report_event_kota_fit
+	
+	fire_only_once = yes
+	is_triggered_only = yes
+	
+	option = {
+		name = kota.35.a
+		
+		set_country_flag = gahenn_plains_approach
+		set_country_flag = mustafar_scouted
+		
+		ai_chance = {
+			base = 1
+		}
+	}
+	option = {
+		name = kota.35.b
+		
+		set_country_flag = fortress_hangar_approach
+		set_country_flag = mustafar_scouted
+		
+		ai_chance = {
+			base = 1
+		}
+	}
+	option = {
+		name = kota.35.c
+		
+		set_country_flag = corvax_underground_approach
+		set_country_flag = mustafar_scouted
+		
+		ai_chance = {
+			base = 1
+		}
+	}
+}
+#Frontier of a New Command
+country_event = {
+	id = kota.36
+	title = kota.36.t
+	desc = kota.36.d
+	picture = GFX_report_event_kota_fit
+	
+	fire_only_once = yes
+	is_triggered_only = yes
+	
+	option = {
+		name = kota.36.a
+		
+		retire_country_leader = yes
+		
+		add_country_leader_role = {
+			character = DSW_halliot_sern
+			promote_leader = yes
+			country_leader = {
+				ideology = jedi_order
+				traits = { lord_protector_of_the_rim }
+			}
+		}
+		
+		trigger = {
+			has_character = DSW_halliot_sern
+		}
+		
+		ai_chance = {
+			factor = 2
+		}
+	}
+	option = {
+		name = kota.36.b
+		
+		retire_country_leader = yes
+		
+		add_country_leader_role = {
+			character = KOT_shack
+			promote_leader = yes
+			country_leader = {
+				ideology = jedi_order
+				traits = { captain_of_liberation }
+			}
+		}
+		
+		ai_chance = {
+			factor = 1
+		}
+	}
+}
+#Frontier of a New Command
+country_event = {
+	id = kota.37
+	title = kota.37.t
+	desc = kota.37.d
+	picture = GFX_report_event_kota_fit
+	
+	fire_only_once = yes
+	is_triggered_only = yes
+	
+	option = {
+		name = kota.37.a
+		
+		retire_country_leader = yes
+		
+		add_country_leader_role = {
+			character = KOT_shack
+			promote_leader = yes
+			country_leader = {
+				ideology = jedi_order
+				traits = { captain_of_liberation }
+			}
+		}
+		
+		ai_chance = {
+			base = 1
+		}
+	}
+}
+#Shared Interests With Kota
+country_event = {
+	id = kota.38
+	title = kota.38.t
+	desc = kota.38.d
+	picture = GFX_report_event_kota_fit
+	
+	fire_only_once = yes
+	is_triggered_only = yes
+	
+	option = {
+		name = kota.38.a
+		
+		KOT = {
+			hidden_effect = {
+				country_event = {
+					id = kota.39
+				}
+			}
+			add_to_faction = MIM
+		}
+		
+		ai_chance = {
+			factor = 1
+		}
+	}
+	
+	option = {
+		name = kota.38.a
+		
+		hidden_effect = {
+			KOT = {
+				country_event = {
+					id = kota.40
+				}
+			}
+		}
+		
+		ai_chance = {
+			factor = 0
+		}
+	}
+}
+#Shared Interests With Mimban (Accept)
+country_event = {
+	id = kota.39
+	title = kota.39.t
+	desc = kota.39.d
+	picture = GFX_report_event_kota_fit
+	
+	fire_only_once = yes
+	is_triggered_only = yes
+	
+	option = {
+		name = kota.39.a
+		
+		effect_tooltip = {
+			KOT = {
+				add_to_faction = MIM
+			}
+		}
+		
+		ai_chance = {
+			factor = 1
+		}
+	}
+}
+#Shared Interests With Mimban (Decline)
+country_event = {
+	id = kota.40
+	title = kota.40.t
+	desc = kota.40.d
+	picture = GFX_report_event_kota_fit
+	
+	fire_only_once = yes
+	is_triggered_only = yes
+	
+	option = {
+		name = kota.40.a
+		
+		ai_chance = {
+			factor = 1
+		}
+	}
+}
+#Talks with the Second Son
+country_event = {
+	id = kota.41
+	title = kota.41.t
+	desc = kota.41.d
+	picture = GFX_report_event_kota_fit
+	
+	fire_only_once = yes
+	is_triggered_only = yes
+	
+	option = {
+		name = kota.41.a
+		
+		add_offsite_building = { type = arms_factory level = 2 }
+		add_offsite_building = { type = industrial_complex level = 2 }
+		
+		ai_chance = {
+			factor = 1
+		}
+	}
+}
+#Kamino Landing Zone
+country_event = {
+	id = kota.42
+	title = kota.42.t
+	desc = kota.42.d
+	picture = GFX_report_event_kota_fit
+	
+	fire_only_once = yes
+	is_triggered_only = yes
+	
+	option = {
+		name = kota.42.a
+		
+		set_country_flag = derrem_picked
+		
+		ai_chance = {
+			factor = 5
+		}
+	}
+	option = {
+		name = kota.42.b
+		
+		set_country_flag = vosa_picked
+		
+		ai_chance = {
+			factor = 5
+		}
+	}
+	option = {
+		name = kota.42.c
+		
+		set_country_flag = timira_picked
+		
+		ai_chance = {
+			factor = 1
+		}
+	}
+}
+#Depots on Savareen Event
+country_event = {
+	id = kota.43
+	title = kota.43.t
+	desc = kota.43.d
+	picture = GFX_report_event_kota_fit
+	
+	fire_only_once = yes
+	is_triggered_only = yes
+	
+	#Yes
+	option = {
+		name = kota.43.a
+		
+		KOT = {
+			hidden_effect = {
+				country_event = {
+					id = kota.44
+				}
+			}
+			set_autonomy = {
+				target = CLR
+				autonomy_state = autonomy_aligned_sector
+				end_wars = no
+				end_civil_wars = no
+			}
+		}
+		give_resource_rights = {
+			receiver = KOT
+			state = 187
+			resources = { oil }
+		}
+		
+		ai_chance = {
+			factor = 1
+		}
+	}
+	#No
+	option = {
+		name = kota.43.b
+		
+		KOT = {
+			hidden_effect = {
+				country_event = {
+					id = kota.45
+				}
+			}
+		}
+		
+		ai_chance = {
+			factor = 0
+		}
+	}
+}
+#Savareen annex (YES)
+country_event = {
+	id = kota.44
+	title = kota.44.t
+	desc = kota.44.d
+	picture = GFX_report_event_kota_fit
+	
+	fire_only_once = yes
+	is_triggered_only = yes
+	
+	option = {
+		name = kota.44.a
+		ai_chance = {
+			factor = 1
+		}
+	}
+}
+#Savareen Annex (NO)
+country_event = {
+	id = kota.45
+	title = kota.45.t
+	desc = kota.45.d
+	picture = GFX_report_event_kota_fit
+	
+	fire_only_once = yes
+	is_triggered_only = yes
+	
+	option = {
+		name = kota.45.a
+		
+		ai_chance = {
+			factor = 1
+		}
+	}
+}
+#Invite Revenants
+country_event = {
+	id = kota.46
+	title = kota.46.t
+	desc = kota.46.d
+	picture = GFX_report_event_kota_fit
+	
+	fire_only_once = yes
+	is_triggered_only = yes
+	
+	#Yes
+	option = {
+		name = kota.46.a
+		
+		KOT = {
+			hidden_effect = {
+				country_event = {
+					id = kota.47
+				}
+			}
+			annex_country = {
+				target = LOK
+				transfer_troops = yes
+			}
+		}
+		
+		ai_chance = {
+			factor = 1
+		}
+	}
+	#No
+	option = {
+		name = kota.46.a
+		
+		KOT = {
+			hidden_effect = {
+				country_event = {
+					id = kota.48
+				}
+			}
+		}
+		
+		ai_chance = {
+			factor = 0
+		}
+	}
+}
+#Lok annex (YES)
+country_event = {
+	id = kota.47
+	title = kota.47.t
+	desc = kota.47.d
+	picture = GFX_report_event_kota_fit
+	
+	fire_only_once = yes
+	is_triggered_only = yes
+	
+	option = {
+		name = kota.47.a
+		
+		effect_tooltip = {
+			annex_country = {
+				target = LOK
+				transfer_troops = yes
+			}
+		}
+		
+		ai_chance = {
+			factor = 1
+		}
+	}
+}
+#Lok Annex (NO)
+country_event = {
+	id = kota.48
+	title = kota.48.t
+	desc = kota.48.d
+	picture = GFX_report_event_kota_fit
+	
+	fire_only_once = yes
+	is_triggered_only = yes
+	
+	option = {
+		name = kota.48.a
+		
+		ai_chance = {
+			factor = 1
+		}
+	}
+}
+
+country_event = {
+	id = kota.49
+	title = kota.49.t
+	desc = kota.49.d
+	picture = GFX_report_event_kota_fit
+	
+	fire_only_once = yes
+	is_triggered_only = yes
+	
+	option = {
+		name = kota.49.a
+		
+		ai_chance = {
+			factor = 1
+		}
+	}
+}
+
+country_event = {
+	id = kota.50
+	title = kota.50.t
+	desc = kota.50.d
+	picture = GFX_report_event_kota_fit
+	
+	fire_only_once = yes
+	is_triggered_only = yes
+	
+	immediate = {
+		hidden_effect = {
+			MAA = {
+				start_civil_war = {
+					ideology = imperial
+					ruling_party = republican
+					states = {
+						223 226
+					}
+				}
+			}
+			news_event = {
+				id = valachord.25
+			}
+			set_global_flag = manaan_civil_war
+		}
+	}
+	
+	option = {
+		name = kota.50.a
+		
+		add_war_support = 0.05
+
+		ai_chance = {
+			factor = 1
+		}
+	}
+}
+
+country_event = {
+	id = kota.51
+	title = kota.51.t
+	desc = kota.51.d
+	picture = GFX_report_event_kota_fit
+	
+	fire_only_once = yes
+	is_triggered_only = yes
+	
+	
+	
+	option = {
+		name = kota.51.a
+		
+		retire_country_leader = yes
+		
+		add_country_leader_role = {
+			character = KOT_shack
+			promote_leader = yes
+			country_leader = {
+				ideology = jedi_order
+				traits = { captain_of_liberation }
+			}
+		}
+		
+		ai_chance = {
+			factor = 2
+		}
+	}
+	option = {
+		name = kota.51.b
+		
+		retire_country_leader = yes
+		
+		add_country_leader_role = {
+			character = RYL_cham_syndulla
+			promote_leader = yes
+			country_leader = {
+				ideology = jedi_order
+				traits = {  }
+			}
+		}
+		
+		ai_chance = {
+			factor = 1
+		}
+	}
+	option = {
+		name = kota.51.c
+		
+		retire_country_leader = yes
+		
+		add_country_leader_role = {
+			character = DSW_halliot_sern
+			promote_leader = yes
+			country_leader = {
+				ideology = jedi_order
+				traits = { lord_protector_of_the_rim }
+			}
+		}
+		
+		trigger = {
+			has_character = DSW_halliot_sern
+		}
+		
+		ai_chance = {
+			factor = 3
+		}
+	}
+	option = {
+		name = kota.51.d
+		
+		retire_country_leader = yes
+		
+		add_country_leader_role = {
+			character = ROD_navik
+			promote_leader = yes
+			country_leader = {
+				ideology = jedi_order
+				traits = {  }
+			}
+		}
+		
+		trigger = {
+			has_character = ROD_navik
+		}
+		
+		ai_chance = {
+			factor = 1
+		}
+	}
+	option = {
+		name = kota.51.e
+		
+		retire_country_leader = yes
+		
+		add_country_leader_role = {
+			character = KOT_bebel_beneric
+			promote_leader = yes
+			country_leader = {
+				ideology = jedi_order
+				traits = {  }
+			}
+		}
+		
+		trigger = {
+			has_character = KOT_bebel_beneric
+		}
+		
+		ai_chance = {
+			factor = 2
+		}
+	}
+}
+
+#Kota's Retinue Arrives
+country_event = {
+	id = kota.52
+	title = kota.52.t
+	desc = kota.52.d
+	picture = GFX_report_event_pantoran_delegation
+	
+	fire_only_once = yes
+	is_triggered_only = yes
+	
+	option = {
+		name = kota.52.a
+		
+		KOT = {
+			country_event = {
+				id = kota.53
+				days = 3
+			}
+			
+			effect_tooltip = {
+				KOT = {
+					add_State_core = 184
+					add_state_core = 185
+					annex_country = {
+						target = PAN
+						transfer_troops = yes
+					}
+					add_ideas = {
+						pantoran_civil_autonomy
+					}
+				}
+			}
+		}
+
+		ai_chance = {
+			factor = 1
+		}
+	}
+	
+	option = {
+		name = kota.52.b
+		
+		KOT = {
+			country_event = {
+				id = kota.54
+				days = 3
+			}
+		}
+
+		ai_chance = {
+			factor = 0
+		}
+	}
+}
+
+#Pantoran Counter-Offer
+country_event = {
+	id = kota.53
+	title = kota.53.t
+	desc = kota.53.d
+	picture = GFX_report_event_pantoran_delegation
+	
+	fire_only_once = yes
+	is_triggered_only = yes
+	
+	option = {
+		name = kota.52.a
+		
+		KOT = {
+			add_State_core = 184
+			add_state_core = 185
+			annex_country = {
+				target = PAN
+				transfer_troops = yes
+			}
+			add_ideas = {
+				pantoran_civil_autonomy
+			}
+		}
+		
+		ai_chance = {
+			factor = 1
+		}
+	}
+	
+	option = {
+		name = kota.52.b
+		
+		KOT = {
+			country_event = {
+				id = kota.55
+				days = 3
+			}
+		}
+
+		ai_chance = {
+			factor = 0
+		}
+	}
+}
+
+#Pantora Declines
+country_event = {
+	id = kota.54
+	title = kota.54.t
+	desc = kota.54.d
+	picture = GFX_report_event_hologram
+	
+	fire_only_once = yes
+	is_triggered_only = yes
+	
+	option = {
+		name = kota.54.a
+
+		ai_chance = {
+			factor = 1
+		}
+	}
+}
+
+#Kota declines
+country_event = {
+	id = kota.55
+	title = kota.55.t
+	desc = kota.55.d
+	picture = GFX_report_event_hologram
+	
+	fire_only_once = yes
+	is_triggered_only = yes
+	
+	option = {
+		name = kota.55.a
+
+		ai_chance = {
+			factor = 1
+		}
+	}
+}
+
+#########################
+# RAIDING SYSTEM EVENTS #
+#########################
+
+#Nar Shadaa Raid
+country_event = {
+	id = kota.56
+	title = kota.56.t
+	desc = kota.56.d
+	picture = GFX_report_event_pantoran_delegation
+	
+	fire_only_once = yes
+	is_triggered_only = yes
+	
+	option = {
+		name = kota.56.a
+		
+		set_temp_variable_to_random = {
+			var = kot_var_inf_equ_raid
+			min = 1250
+			max = 1500
+			integer = yes
+		}
+		add_equipment_to_stockpile = {
+			type = infantry_equipment
+			amount = kot_var_inf_equ_raid
+			producer = HUT
+		}
+		
+		add_offsite_building = { type = industrial_complex level = 2 }
+		KOT_return_commandos_medium = yes
+		
+		ai_chance = {
+			factor = 1
+		}
+	}
+}
+
+#Sluis Van Raid
+country_event = {
+	id = kota.57
+	title = kota.57.t
+	desc = kota.57.d
+	picture = GFX_report_event_kota_fit
+	
+	fire_only_once = yes
+	is_triggered_only = yes
+	
+	option = {
+		name = kota.57.a
+		
+		hidden_effect = {
+			division_template = {
+				name = "22nd Infantry Division"
+				division_names_group = KOT_MIL_01
+				#override_model = MON_infantry_entity
+
+				regiments = {
+					infantry = { x = 0 y = 0 }
+					infantry = { x = 1 y = 0 }
+					infantry = { x = 2 y = 0 }
+					infantry = { x = 0 y = 1 }
+					infantry = { x = 1 y = 1 }
+					infantry = { x = 2 y = 1 }
+				}
+				support = {
+					engineer = { x = 0 y = 0 }
+				}
+			}
+		}
+		
+		capital_scope = {
+			create_unit = { division = "name = \"22nd Infantry Division\" division_template = \"22nd Infantry Division\" start_experience_factor = 1.0"  owner = KOT }
+		}
+		
+		#HotD character commander
+		KOT_return_commandos_medium = yes
+
+		ai_chance = {
+			factor = 1
+		}
+	}
+}
+
+#Cato Raid
+country_event = {
+	id = kota.58
+	title = kota.58.t
+	desc = kota.58.d
+	picture = GFX_otto_andii_death
+	
+	fire_only_once = yes
+	is_triggered_only = yes
+	
+	option = {
+		name = kota.58.a
+		
+		if = {
+			limit = {
+				FED = {
+					has_countrY_leader = {
+						character = FED_otto_andii
+					}
+				}
+			}
+			FED = {
+				kill_country_leader = yes
+				promote_character = FED_greeni
+			}
+            FED = {
+                country_event = { 
+                    id = cato.1
+                }
+            }
+		}
+		else = {
+			set_temp_variable_to_random = {
+				var = kot_var_cato_experience_raid
+				min = 40
+				max = 50
+				integer = yes
+			}
+			army_experience = kot_var_cato_experience_raid
+			navy_experience = kot_var_cato_experience_raid
+		}
+		
+		set_temp_variable_to_random = {
+			var = kot_var_inf_equ_raid
+			min = 500
+			max = 750
+			integer = yes
+		}
+		
+		add_equipment_to_stockpile = {
+			type = infantry_equipment
+			amount = kot_var_inf_equ_raid
+			producer = EMP
+		}
+		
+		set_temp_variable_to_random = {
+			var = kot_var_support_equ_raid
+			min = 500
+			max = 750
+			integer = yes
+		}
+		
+		add_equipment_to_stockpile = {
+			type = support_equipment
+			amount = kot_var_support_equ_raid
+			producer = EMP
+		}
+		
+		KOT_return_commandos_medium = yes
+
+		ai_chance = {
+			factor = 1
+		}
+	}
+}
+
+#Gun Raid
+country_event = {
+	id = kota.59
+	title = kota.59.t
+	desc = kota.59.d
+	picture = GFX_event_valachord_event_17
+	
+	fire_only_once = no
+	is_triggered_only = yes
+	
+	option = {
+		name = kota.59.a
+		
+		set_temp_variable_to_random = {
+			var = kot_var_inf_equ_raid
+			min = 750
+			max = 1500
+			integer = yes
+		}
+		
+		add_equipment_to_stockpile = {
+			type = infantry_equipment
+			amount = kot_var_inf_equ_raid
+			producer = EMP
+		}
+		KOT_return_commandos_small = yes
+
+		ai_chance = {
+			factor = 1
+		}
+	}
+}
+
+#Army Experience Raid
+country_event = {
+	id = kota.60
+	title = kota.60.t
+	desc = kota.60.d
+	picture = GFX_event_valachord_event_17
+	
+	fire_only_once = no
+	is_triggered_only = yes
+	
+	option = {
+		name = kota.60.a
+		
+		set_temp_variable_to_random = {
+			var = kot_var_army_experience_raid
+			min = 25
+			max = 50
+			integer = yes
+		}
+		
+		army_experience = kot_var_army_experience_raid
+		KOT_return_commandos_small = yes
+
+		ai_chance = {
+			factor = 1
+		}
+	}
+}
+
+#Navy Experience Raid
+country_event = {
+	id = kota.61
+	title = kota.61.t
+	desc = kota.61.d
+	picture = GFX_event_valachord_event_17
+	
+	fire_only_once = no
+	is_triggered_only = yes
+	
+	option = {
+		name = kota.61.a
+		
+		set_temp_variable_to_random = {
+			var = kot_var_navy_experience_raid
+			min = 25
+			max = 50
+			integer = yes
+		}
+		
+		navy_experience = kot_var_navy_experience_raid
+		KOT_return_commandos_small = yes
+
+		ai_chance = {
+			factor = 1
+		}
+	}
+}
+
+#Support Equipment Raid
+country_event = {
+	id = kota.62
+	title = kota.62.t
+	desc = kota.62.d
+	picture = GFX_event_valachord_event_17
+	
+	fire_only_once = no
+	is_triggered_only = yes
+	
+	option = {
+		name = kota.62.a
+		
+		set_temp_variable_to_random = {
+			var = kot_var_support_equ_raid
+			min = 750
+			max = 1250
+			integer = yes
+		}
+		
+		add_equipment_to_stockpile = {
+			type = support_equipment
+			amount = kot_var_support_equ_raid
+			producer = EMP
+		}
+		KOT_return_commandos_small = yes
+
+		ai_chance = {
+			factor = 1
+		}
+	}
+}
+
+#meeting with Cham
+country_event = {
+	id = kota.63
+	title = kota.63.t
+	desc = kota.63.d
+	picture = GFX_report_event_kota_cham_meeting
+	
+	fire_only_once = yes
+	is_triggered_only = yes
+	
+	option = {
+		name = kota.63.a
+		
+		army_experience = 15
+		add_equipment_to_stockpile = {
+			type = infantry_equipment
+			amount = 1000
+			producer = EMP
+		}
+		add_equipment_to_stockpile = {
+			type = support_equipment
+			amount = 750
+			producer = EMP
+		}
+
+		ai_chance = {
+			factor = 1
+		}
+	}
+}
+
+#Iasento Thanks Kota
+country_event = {
+	id = kota.64
+	title = kota.64.t
+	desc = kota.64.d
+	picture = GFX_report_event_kota_fit
+	
+	fire_only_once = yes
+	is_triggered_only = yes
+	
+	option = {
+		name = kota.64.a
+		
+		add_political_power = 15
+
+		ai_chance = {
+			factor = 1
+		}
+	}
+}
+
+#Iasento Thanks Kota
+country_event = {
+	id = kota.69
+	title = kota.69.t
+	desc = kota.69.d
+	picture = GFX_event_valachord_event_17
+	
+	fire_only_once = yes
+	is_triggered_only = yes
+	
+	option = {
+		name = kota.69.a
+		
+		add_political_power = 15
+
+		ai_chance = {
+			factor = 1
+		}
+	}
+}
+
+#Discussions with Cham Syndulla
+country_event = {
+	id = kota.65
+	title = kota.65.t
+	desc = kota.65.d
+	picture = GFX_event_valachord_event_17
+	
+	fire_only_once = yes
+	is_triggered_only = yes
+	
+	option = {
+		name = kota.65.a
+		
+		add_political_power = -75
+
+		ai_chance = {
+			factor = 1
+		}
+		country_event = {
+			id = kota.66
+			days = 15
+		}
+	}
+	option = {
+		name = kota.65.b
+		
+		add_political_power = 15
+
+		ai_chance = {
+			factor = 1
+		}
+	}
+}
+
+#Powerful Cooperation
+country_event = {
+	id = kota.66
+	title = kota.66.t
+	desc = kota.66.d
+	picture = GFX_report_event_kota_fit
+	
+	fire_only_once = yes
+	is_triggered_only = yes
+	
+	option = {
+		name = kota.66.a
+		
+		add_ideas = {
+			kota_idea_free_ryloth_trade
+		}
+
+		ai_chance = {
+			factor = 1
+		}
+	}
+}
+
+##############################
+# OPERATION LIGHTFALL EVENTS #
+##############################
+
+#Strike Team Enters Undetected
+country_event = {
+	id = kota.500
+	title = kota.500.t
+	desc = kota.500.d
+	picture = GFX_report_event_generic_industry
+	
+	fire_only_once = yes
+	is_triggered_only = yes
+	
+	option = {
+		name = kota.500.a
+		
+		random_list = {
+			1 = {
+				#Team Enters Main Complex
+				country_event = {
+					id = kota.503
+					days = 1
+				}
+			}
+			1 = {
+				#Stormtroopers Defending Interior
+				country_event = {
+					id = kota.504
+					days = 1
+				}
+			}
+		}
+
+		ai_chance = {
+			factor = 1
+		}
+	}
+}
+
+#Strike Team Under Fire
+country_event = {
+	id = kota.501
+	title = kota.501.t
+	desc = kota.501.d
+	picture = GFX_report_event_generic_industry
+	
+	fire_only_once = yes
+	is_triggered_only = yes
+	
+	option = {
+		name = kota.501.a
+		
+		random_list = {
+			1 = {
+				#Stormtroopers Defending Interior
+				country_event = {
+					id = kota.504
+					days = 1
+				}
+			}
+			1 = {
+				#Team Battles to Main Complex
+				country_event = {
+					id = kota.505
+					days = 1
+				}
+			}
+		}
+
+		ai_chance = {
+			factor = 1
+		}
+	}
+}
+
+#Vader Meets Strike Team
+country_event = {
+	id = kota.502
+	title = kota.502.t
+	desc = kota.502.d
+	picture = GFX_report_event_generic_industry
+	
+	fire_only_once = yes
+	is_triggered_only = yes
+	
+	option = {
+		name = kota.502.a
+		
+		random_list = {
+			1 = {
+				#Team Battles to Main Complex
+				country_event = {
+					id = kota.505
+					days = 1
+				}
+			}
+			1 = {
+				#Vader Advances
+				country_event = {
+					id = kota.506
+					days = 1
+				}
+			}
+		}
+
+		ai_chance = {
+			factor = 1
+		}
+	}
+}
+
+#Kota's Team Enters Main Complex
+country_event = {
+	id = kota.503
+	title = kota.503.t
+	desc = kota.503.d
+	picture = GFX_event_valachord_event_15
+	
+	fire_only_once = yes
+	is_triggered_only = yes
+	
+	option = {
+		name = kota.503.a
+		
+			#Team Faces Vader Alone
+				country_event = {
+					id = kota.507
+					days = 1
+				}
+			
+
+
+		ai_chance = {
+			factor = 1
+		}
+	}
+}
+
+#Stormtroopers Defend Interior
+country_event = {
+	id = kota.504
+	title = kota.504.t
+	desc = kota.504.d
+	picture = GFX_event_valachord_event_15
+	
+	fire_only_once = yes
+	is_triggered_only = yes
+	
+	option = {
+		name = kota.504.a
+		
+		random_list = {
+			1 = {
+				#Team Faces Vader Alone
+				country_event = {
+					id = kota.507
+					days = 1
+				}
+			}
+			1 = {
+				#Vader Joins Main Battle
+				country_event = {
+					id = kota.508
+					days = 1
+				}
+			}
+		}
+
+		ai_chance = {
+			factor = 1
+		}
+	}
+}
+
+#Strike Team Battles to Main Complex
+country_event = {
+	id = kota.505
+	title = kota.505.t
+	desc = kota.505.d
+	picture = GFX_event_valachord_event_15
+	
+	fire_only_once = yes
+	is_triggered_only = yes
+	
+	option = {
+		name = kota.505.a
+		
+		random_list = {
+			1 = {
+				#Vader Joins Main Battle
+				country_event = {
+					id = kota.508
+					days = 1
+				}
+			}
+			1 = {
+				#Vader Assaults Kota's Position
+				country_event = {
+					id = kota.509
+					days = 1
+				}
+			}
+		}
+
+		ai_chance = {
+			factor = 1
+		}
+	}
+}
+
+#Vader Advances
+country_event = {
+	id = kota.506
+	title = kota.506.t
+	desc = kota.506.d
+	picture = GFX_event_valachord_event_15
+	
+	fire_only_once = yes
+	is_triggered_only = yes
+	
+	option = {
+		name = kota.506.a
+		
+				#Vader Assaults Kota's Position
+				country_event = {
+					id = kota.509
+					days = 1
+				}
+
+		ai_chance = {
+			factor = 1
+		}
+	}
+}
+
+#Strike Team Faces Vader Alone
+country_event = {
+	id = kota.507
+	title = kota.507.t
+	desc = kota.507.d
+	picture = GFX_report_event_KOT_operation_lightfall
+	
+	fire_only_once = yes
+	is_triggered_only = yes
+	
+	option = {
+		name = kota.507.a
+		
+		random_list = {
+			1 = {
+				#Kota Defeats Vader
+				country_event = {
+					id = kota.510
+					days = 1
+				}
+			}
+			1 = {
+				#Vader Captured
+				country_event = {
+					id = kota.511
+					days = 1
+				}
+			}
+		}
+
+		ai_chance = {
+			factor = 1
+		}
+	}
+}
+
+#Vader Joins Battle
+country_event = {
+	id = kota.508
+	title = kota.508.t
+	desc = kota.508.d
+	picture = GFX_report_event_KOT_operation_lightfall
+	
+	fire_only_once = yes
+	is_triggered_only = yes
+	
+	option = {
+		name = kota.508.a
+		
+		random_list = {
+			1 = {
+				#Vader Captured
+				country_event = {
+					id = kota.511
+					days = 1
+				}
+			}
+			1 = {
+				#Vader Wounded
+				country_event = {
+					id = kota.512
+					days = 1
+				}
+			}
+		}
+
+		ai_chance = {
+			factor = 1
+		}
+	}
+}
+
+#Vader Assaults Kota
+country_event = {
+	id = kota.509
+	title = kota.509.t
+	desc = kota.509.d
+	picture = GFX_report_event_KOT_operation_lightfall
+	
+	fire_only_once = yes
+	is_triggered_only = yes
+	
+	option = {
+		name = kota.509.a
+		
+		random_list = {
+			1 = {
+				#Vader Wounded
+				country_event = {
+					id = kota.512
+					days = 1
+				}
+			}
+			1 = {
+				#Team Slaughtered
+				country_event = {
+					id = kota.513
+					days = 1
+				}
+			}
+		}
+
+		ai_chance = {
+			factor = 1
+		}
+	}
+}
+
+#Kota Defeats Vader
+country_event = {
+	id = kota.510
+	title = kota.510.t
+	desc = kota.510.d
+	picture = GFX_report_event_kota_fit
+	
+	fire_only_once = yes
+	is_triggered_only = yes
+	
+	option = {
+		name = kota.510.a
+		
+		custom_effect_tooltip = kota_kills_vader_tt
+		set_country_flag = KOT_kota_kills_vader
+		hidden_effect = {
+			EMP = {
+			retire_character = EMP_darth_vader
+			}
+		}	
+		
+		KOT_return_commandos_large = yes
+		
+		ai_chance = {
+			factor = 1
+		}
+	}
+}
+
+#Vader Captured
+country_event = {
+	id = kota.511
+	title = kota.511.t
+	desc = kota.511.d
+	picture = GFX_report_event_kota_fit
+	
+	fire_only_once = yes
+	is_triggered_only = yes
+	
+	option = {
+		name = kota.511.a
+
+		custom_effect_tooltip = kota_captures_vader_tt
+		hidden_effect = {
+			EMP = {
+			retire_character = EMP_darth_vader
+			}
+		}	
+
+
+		country_event = {
+			id = kota.514
+			days = 1
+		}
+		
+		KOT_return_commandos_large = yes
+
+		ai_chance = {
+			factor = 1
+		}
+	}
+}
+
+#Vader Wounded and Retreats
+country_event = {
+	id = kota.512
+	title = kota.512.t
+	desc = kota.512.d
+	picture = GFX_report_event_kota_fit
+	
+	fire_only_once = yes
+	is_triggered_only = yes
+	
+	option = {
+		name = kota.512.a
+		
+		country_event = {
+			id = kota.514
+			days = 1
+		}
+		
+		KOT_return_commandos_large = yes
+
+		ai_chance = {
+			factor = 1
+		}
+	}
+}
+
+#Strike Team Slaughtered
+country_event = {
+	id = kota.513
+	title = kota.513.t
+	desc = kota.513.d
+	picture = GFX_report_event_kota_fit
+	
+	fire_only_once = yes
+	is_triggered_only = yes
+	
+	option = {
+		name = kota.513.a
+		add_political_power = -150
+		KOT_return_commandos_large_slaughtered = yes
+		country_event = {
+			id = kota.514
+			days = 1
+		}
+
+		ai_chance = {
+			factor = 1
+		}
+	}
+}
+
+#Kota Blinded
+country_event = {
+	id = kota.514
+	title = kota.514.t
+	desc = kota.514.d
+	picture = GFX_report_event_kota_fit
+	
+	fire_only_once = yes
+	is_triggered_only = yes
+	
+	option = {
+		name = kota.514.a
+
+		set_portraits = {
+			character = KOT_rahm_kota
+			civilian = {
+				large = "gfx/leaders/KOT/kota_blind.png"
+				small = "gfx/interface/ideas/KOT/Minister_Rahm_Kota.png"
+			}
+		}
+		custom_effect_tooltip = KOT_operation_lightfall_total_failures_tt
+		
+		ai_chance = {
+			factor = 1
+		}
+	}
+}

@@ -1,0 +1,69 @@
+characters = {
+	SHU_trios = {
+		name = "Trios"
+		gender = female
+		country_leader = {
+			desc = "POLITICS_TRIOS_DESC"
+			ideology = monarchy
+			traits = { monarchist_puppet }
+		}
+		portraits = {
+			civilian = {
+				small = "gfx/interface/ideas/SHU/Minister_Trios.png"
+				large = "gfx/leaders/SHU/Trios.png"
+			}
+		}
+	}
+	SHU_udenta = {
+		name = "Udenta"
+		corps_commander = {
+			traits = { infantry_officer stormtrooper_officer }
+			skill = 2
+			attack_skill = 1
+			defense_skill = 2
+			planning_skill = 1
+			logistics_skill = 2
+		}
+		advisor = {
+			slot = army_chief
+			idea_token = SHU_udenta_advisor
+			ledger = army
+			cost = 150
+				allowed = {
+					original_tag = SHU
+				}
+				traits = {
+					army_chief_entrenchment_1
+				}
+				ai_will_do = {
+					factor = 5.000
+				}
+		}
+		portraits = {
+			navy = {
+				small = "gfx/interface/ideas/SHU/Minister_Udenta.png"
+				large = "gfx/leaders/SHU/Udenta.png"
+			}
+		}
+	}
+	SHU_S3PO = {
+		name = "S-3PO"
+		advisor = {
+			slot = political_advisor
+			idea_token = SHU_S3PO_advisor
+			ledger = civilian
+			cost = 150
+			allowed = {
+				original_tag = SHU
+			}
+			traits = {
+				droid_trait
+			}
+		}
+		portraits = {
+			civilian = {
+				small = "gfx/interface/ideas/Minister_3PO-6.png"
+			}
+		}
+	}
+}

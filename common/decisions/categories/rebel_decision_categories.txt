@@ -1,0 +1,127 @@
+imperial_senate_decisions = {
+	icon = GFX_Decision_Category_Icon_Senate
+	picture = GFX_decision_category_dsw
+	priority = 5
+	allowed = {
+		OR = {
+			original_tag = CHA
+			original_tag = ALD
+		}
+	}
+	visible = {
+		EMP = {
+			has_power_balance = {
+				id = EMP_power_balance
+			}
+			OR = {
+				has_country_leader = {
+					character = EMP_sheev_palpatine
+					ruling_only = yes
+				}
+				has_country_leader = {
+					character = EMP_wilhuff_tarkin
+					ruling_only = yes
+				}
+				has_country_leader = {
+					character = EMP_director_krennic
+					ruling_only = yes
+				}
+			}
+		}
+	}
+}
+
+REB_expanding_the_movement_decisions = {
+	icon = GFX_Decision_Category_Icon_Fleetrooper
+	picture = GFX_decision_category_dsw
+	priority = 10
+	allowed = {
+		tag = ALD
+	}
+	visible = {
+		has_completed_focus = REB_expanding_the_movement
+	}
+	#visible_when_empty = yes
+}
+
+REB_territory_liberation_operations = {
+	icon = GFX_Decision_Category_Icon_Rebel
+	picture = GFX_decision_category_dsw
+	priority = 10
+	allowed = {
+		tag = ALD
+	}
+	visible = {
+		has_completed_focus = REB_territory_liberation_operations
+	}
+	#visible_when_empty = yes
+}
+
+deep_space_shipworks = {
+	
+	icon = GFX_Decision_Category_Icon_Dockyard
+	picture = GFX_decision_category_ship_salvage_picture
+	priority = 10
+	allowed = {
+		OR = {
+			original_tag = KOT
+			original_tag = CHA
+			original_tag = ALD
+			original_tag = CRL
+			original_tag = MAS
+			original_tag = SPE
+		}
+		is_ai = no
+	}
+	visible = {
+		has_country_flag = deep_space_shipworks_unlocked
+	}
+}
+
+REB_recruit_loyal_resistance_leaders = {
+	icon = GFX_Decision_Category_Icon_People
+	picture = GFX_decision_category_dsw
+	priority = 10
+	allowed = {
+		tag = ALD
+	}
+	visible = {
+		has_completed_focus = REB_recruit_loyal_resistance_leaders
+	}
+}
+
+operation_ringbreaker_categories = {
+	icon = GFX_Decision_Category_Icon_Blaster
+	picture = GFX_decision_category_dsw
+	priority = 10
+	allowed = {
+		tag = ALD
+		always = no #MECHANICS INCOMPLETE
+	}
+	visible = {
+		has_completed_focus = REB_operation_ringbreaker
+	}
+}
+
+new_republic_formable = {
+	icon = GFX_Decision_Category_Icon_Rebel
+	picture = GFX_decision_category_dsw
+	priority = 10
+	allowed = {
+		tag = ALD
+	}
+	visible = {
+		has_completed_focus = REB_invasion_of_the_core
+	}
+}
+
+REB_alliance_infiltrators_category = {
+	icon = GFX_Decision_Category_Icon_People
+	priority = 10
+	allowed = {
+		tag = ALD
+	}
+	visible = {
+		has_completed_focus = REB_the_alliance_infiltrators
+	}
+}

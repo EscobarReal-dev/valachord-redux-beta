@@ -1,0 +1,33 @@
+
+state={
+	id=42
+	name="STATE_42"
+	provinces={
+		130 234 293 747 1528 13078 
+	}
+	resources = {
+		steel = 16
+		chromium = 4
+		tungsten = 2
+	}
+	history = {
+		owner = DKJ
+		buildings = {
+			infrastructure = 1
+			air_base = 2
+			1528 = {
+				naval_base = 3
+				coastal_bunker = 2
+			}
+			747 = {
+				naval_base = 2
+				coastal_bunker = 1
+			}
+		}
+		victory_points = { 1528 20 }
+		victory_points = { 747 10 }
+	}
+	manpower=87451
+	state_category=town
+	buildings_max_level_factor=1.000
+}

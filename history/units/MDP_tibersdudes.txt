@@ -1,0 +1,30 @@
+units = {
+	division= {
+		name = "Viceroyal 1st Supercommando Brigade"
+		location = 662
+		division_template = "Stormtrooper Legion"
+		start_experience_factor = 0.6
+		start_equipment_factor = 1.0
+	}
+	division= {
+		name = "Viceroyal 2nd Supercommando Brigade"
+		location = 662
+		division_template = "Stormtrooper Legion"
+		start_experience_factor = 0.6
+		start_equipment_factor = 1.0
+	}
+	division= {
+		name = "Viceroyal 3rd Supercommando Brigade"
+		location = 662
+		division_template = "Stormtrooper Legion"
+		start_experience_factor = 0.6
+		start_equipment_factor = 1.0
+	}
+	division= {
+		name = "Viceroyal 4th Supercommando Brigade"
+		location = 662
+		division_template = "Stormtrooper Legion"
+		start_experience_factor = 0.6
+		start_equipment_factor = 1.0
+	}
+}

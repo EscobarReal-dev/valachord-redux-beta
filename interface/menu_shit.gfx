@@ -1,0 +1,76 @@
+spriteTypes = {
+	frameAnimatedSpriteType = {
+		name = "GFX_Achievements_icon_01"
+		texturefile = "gfx//menu//AchievementsIcon.dds"
+		noOfFrames = 1
+	}
+	frameAnimatedSpriteType = {
+		name = "GFX_Discord_icon_01"
+		texturefile = "gfx//menu//DiscordIcon.dds"
+		noOfFrames = 1
+	}
+	frameAnimatedSpriteType = {
+		name = "GFX_Facebook_icon_01"
+		texturefile = "gfx//menu//FacebookIcon.dds"
+		noOfFrames = 1
+	}
+	frameAnimatedSpriteType = {
+		name = "GFX_Forum_icon_01"
+		texturefile = "gfx//menu//ForumIcon.dds"
+		noOfFrames = 1
+	}
+	frameAnimatedSpriteType = {
+		name = "GFX_Steam_icon_01"
+		texturefile = "gfx//menu//SteamIcon.dds"
+		noOfFrames = 1
+	}
+	frameAnimatedSpriteType = {
+		name = "GFX_Twitter_icon_01"
+		texturefile = "gfx//menu//TwitterIcon.dds"
+		noOfFrames = 1
+	}
+	frameAnimatedSpriteType = {
+		name = "GFX_Napstagroup_icon_01"
+		texturefile = "gfx//menu//NapstagroupLogo.dds"
+		noOfFrames = 1
+	}
+	frameAnimatedSpriteType = {
+		name = "GFX_PDX_logo_01"
+		texturefile = "gfx//menu//PDX_Logo1.dds"
+		noOfFrames = 1
+	}
+	frameAnimatedSpriteType = {
+		name = "GFX_Reddit_icon_01"
+		texturefile = "gfx//menu//RedditIcon.dds"
+		noOfFrames = 1
+	}
+	frameAnimatedSpriteType = {
+		name = "GFX_BlackBackground_01"
+		texturefile = "gfx//menu//BlackBackground.png"
+	}
+	frameAnimatedSpriteType = {
+		name = "GFX_can_form_alliance"
+		texturefile = "gfx//interface//country_selection_rebel.dds"
+		noOfFrames = 1
+	}
+	frameAnimatedSpriteType = {
+		name = "GFX_new_focus_tree"
+		texturefile = "gfx//interface//country_selection_new.dds"
+		noOfFrames = 1
+	}
+	frameAnimatedSpriteType = {
+		name = "GFX_rebel_tree_frame"
+		texturefile = "gfx//interface//country_selection_entry_rebel.dds"
+		noOfFrames = 1
+	}
+	frameAnimatedSpriteType = {
+		name = "GFX_new_tree_frame"
+		texturefile = "gfx//interface//country_selection_entry_new.dds"
+		noOfFrames = 1
+	}
+	frameAnimatedSpriteType = {
+		name = "GFX_minor_new_tree_frame"
+		texturefile = "gfx//interface//country_selection_minor_entry_new.dds"
+		noOfFrames = 1
+	}
+}

@@ -1,0 +1,25 @@
+state = {
+	id = 263
+	name = "STATE_263"
+	provinces = {
+		13257	13258	13259	13260	13261	13262	13263	13264	13265	13266	13267	13268	13269	13270	13271	13272	13273	13274	13275	13276	13277
+	}
+	resources = {
+		rubber=10
+		steel=6
+	}
+	history = {
+		owner = PAR
+		add_core_of = PAR
+		buildings = {
+			industrial_complex = 1
+			13261 = {
+				naval_base = 1
+			}
+		}
+		victory_points = { 13268 3 }
+	}
+	manpower = 30257
+	state_category=rural
+	buildings_max_level_factor = 1.000
+}

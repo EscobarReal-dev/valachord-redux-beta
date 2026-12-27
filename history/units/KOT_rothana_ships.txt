@@ -1,0 +1,33 @@
+units = {
+	##### NAVAL UNITS #####
+	fleet = {
+		name = "Rothana Shipyards"			
+		naval_base = 1556 # Clydebank
+		task_force = {
+			name = "Rothana Shipyards"
+			location = 1556 # Clydebank
+			ship = {
+				name = "Pride of Rothana"
+				definition = battle_cruiser
+				equipment = {
+					ship_hull_heavy_1 = {
+						amount = 1
+						owner = KOT
+						version_name = "Liberation Class"
+					}
+				}
+			}
+			ship = {
+				name = "Kuat Servant"
+				definition = battle_cruiser
+				equipment = {
+					ship_hull_heavy_1 = {
+						amount = 1
+						owner = KOT
+						version_name = "Liberation Class"
+					}
+				}
+			}
+		}
+	}
+}

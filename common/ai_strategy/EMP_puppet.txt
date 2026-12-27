@@ -1,0 +1,168 @@
+EMP_puppet_build_troops = {
+	allowed = { 
+		is_in_faction_with = EMP
+		is_subject_of = EMP		
+	}
+	
+	enable = {
+		num_divisions < 50
+	}
+	abort = {
+		num_divisions > 50
+	}
+	
+	ai_strategy = {
+		type = role_ratio
+		id = infantry
+		value = 50
+	}
+	ai_strategy = {
+		type = role_ratio
+		id = marines
+		value = 10
+	}
+}
+
+EMP_puppet_stop_build_troops = {
+	allowed = { 
+		is_in_faction_with = EMP
+		is_subject_of = EMP		
+	}
+	
+	enable = {
+		num_divisions > 50
+	}
+	abort = {
+		num_divisions < 50
+	}
+	
+	ai_strategy = {
+		type = role_ratio
+		id = infantry
+		value = -500
+	}
+	ai_strategy = {
+		type = role_ratio
+		id = marines
+		value = -500
+	}
+}
+
+EMP_puppet_stockpile_equipment = {
+	allowed = { 
+		is_in_faction_with = EMP
+		is_subject_of = EMP		
+	}
+	
+	enable = {
+		always = yes
+	}
+	
+	abort = {
+		always = no
+	}
+	
+	ai_strategy = {
+		type = equipment_stockpile_surplus_ratio
+		value = 5
+	}
+}
+
+EMP_puppet_unit_production = {
+	allowed = { 
+		is_in_faction_with = EMP
+		is_subject_of = EMP		
+	}
+	
+	enable = {
+		always = yes
+	}
+	
+	abort = {
+		always = no
+	}
+	
+	
+	
+	ai_strategy = {
+		type = equipment_production_factor
+		id = fighter
+		value = 10
+	}
+	
+	ai_strategy = {
+		type = equipment_production_factor
+		id = infantry
+		value = 30
+	}
+	
+	ai_strategy = {
+		type = equipment_production_factor
+		id = artillery
+		value = 20
+	}
+	
+	ai_strategy = {
+		type = equipment_production_factor
+		id = armor
+		value = 10
+	}
+
+	ai_strategy = {
+		type = equipment_production_factor
+		id = cas
+		value = 10
+	}
+
+	ai_strategy = {
+		type = equipment_production_factor
+		id = tactical_bomber
+		value = -15
+	}
+
+	ai_strategy = {
+		type = equipment_production_factor
+		id = naval_bomber
+		value = 5
+	}
+}
+
+EMP_puppet_selfish_but_supportive = {
+
+	allowed = {
+		NOT = { tag = EMP }
+		#is_in_faction_with = EMP
+		#is_subject_of = EMP
+	}
+
+	enable = {
+		#always = yes
+		is_in_faction_with = EMP
+		is_subject_of = EMP
+	}
+    abort_when_not_enabled = yes
+	
+	#abort = {
+	#	always = no
+	#}
+
+	ai_strategy = {
+		type = dont_defend_ally_borders
+		id = EMP
+		value = 100
+	}
+	ai_strategy = {
+		type = garrison
+		value = 75
+	}
+	ai_strategy = {
+		type = support
+		id = EMP
+		value = 80
+	}
+	ai_strategy = {
+		type = spare_unit_factor
+		value = -25
+	}
+
+}

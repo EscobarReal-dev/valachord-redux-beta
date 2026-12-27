@@ -1,0 +1,7 @@
+spriteTypes = {
+	#Ideas
+	SpriteType = {
+		name = "GFX_idea_Tibanna_Rich_World"
+		texturefile = "gfx/interface/ideas/BSP/Tibanna_Rich_World.png"
+	}
+}

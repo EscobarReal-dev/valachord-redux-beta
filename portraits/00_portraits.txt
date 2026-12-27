@@ -1,0 +1,3636 @@
+default = {
+	#navy = {
+		#male = {
+		#}
+		#female = {
+		#}
+	#}
+
+	#army = {
+		#male = {
+		#}
+		#female = {
+		#}
+	#}
+
+	operative = {
+		male = {
+			"GFX_Portrait_operative_unknown"
+		}
+		female = {
+			"GFX_Portrait_operative_unknown"
+		}
+	}
+
+	male = {
+		"GFX_Portrait_leader_unknown"
+	}
+	female = {
+		"GFX_portrait_unknown_female"
+	}
+}
+
+continent = {
+	name = deep_core
+	political = {
+		radical = {
+			male = {
+				"GFX_portrait_Mazzer_portrait"
+				"gfx/leaders/Generics/Generic_Slug_Reaction.png"
+				"GFX_portrait_Generic_Therm_Scissorpunch"
+			}
+			
+			female = {
+				"GFX_portrait_Generic_Droid_Lady"
+			}
+		}
+		republican = {
+			male = {
+				"GFX_portrait_Generic_Rebel_1"
+				"GFX_portrait_Generic_Rebel_2_Urban"
+				"GFX_portrait_Generic_Rebel_2_Desert"
+				"GFX_portrait_Generic_Rebel_2_Forest"
+				"GFX_portrait_Generic_Rebel_3_Urban"
+				"GFX_portrait_Generic_Rebel_3_Desert"
+				"GFX_portrait_Generic_Rebel_3_Forest"	
+				
+				"gfx/leaders/Generics/Generic_Tethi_blue.png"
+				"gfx/leaders/Generics/Generic_Tethi_gold.png"
+				"gfx/leaders/Generics/Generic_Tethi_orange.png"
+				"gfx/leaders/Generics/Generic_Tethi_purple.png"
+				"gfx/leaders/Generics/Generic_Tethi_red.png"
+				
+				"gfx/leaders/Generics/Generic_IshTib_Blue.png"
+				"gfx/leaders/Generics/Generic_IshTib_Grey.png"
+				"gfx/leaders/Generics/Generic_IshTib_Purple.png"
+				"gfx/leaders/Generics/Generic_IshTib_Red.png"
+				"gfx/leaders/TIB/TIB_IshTibSenator1.png"
+				"gfx/leaders/TIB/TIB_IshTibSenator2.png"
+				"gfx/leaders/TIB/TIB_IshTibSenator3.png"
+				"gfx/leaders/TIB/TIB_IshTibSenator5.png"
+				
+				"gfx/leaders/Generics/Generic_Slug_Reaction.png"
+				"gfx/leaders/Generics/Generic_Gran_1.png"
+				"gfx/leaders/Generics/Generic_Gran_2.png"
+				"gfx/leaders/Generics/Generic_Gran_3.png"
+				
+				"gfx/leaders/Generics/Sateen_Vestswe.png"
+				
+				"GFX_portrait_Generic_Human_Senator_1"
+				"gfx/leaders/Generics/HumanSenator2.png"
+				"gfx/leaders/Generics/HumanSenator4.png"
+				"gfx/leaders/Generics/HumanSenator5.png"
+			}
+			female = {
+				"gfx/leaders/Generics/HumanSenator6.png"
+				"GFX_portrait_Generic_Rebel_2_Urban"
+				"GFX_portrait_Generic_Rebel_2_Desert"
+				"GFX_portrait_Generic_Rebel_2_Forest"
+			}	
+		}
+		imperial = {
+			male = { 
+				"GFX_portrait_Generic_Imperial_1"
+				"GFX_portrait_Generic_Imperial_2"
+				"GFX_portrait_Generic_Imperial_3"
+				
+				"GFX_portrait_Generic_Imperial_8"
+			}
+			female = {
+				"GFX_portrait_Generic_Imperial_Female_1"
+			}	
+		}
+		neutrality = {
+			male = {
+				"gfx/leaders/Generics/Generic_Tethi_blue.png"
+				"gfx/leaders/Generics/Generic_Tethi_gold.png"
+				"gfx/leaders/Generics/Generic_Tethi_orange.png"
+				"gfx/leaders/Generics/Generic_Tethi_purple.png"
+				"gfx/leaders/Generics/Generic_Tethi_red.png"
+				
+				"gfx/leaders/Generics/Generic_IshTib_Blue.png"
+				"gfx/leaders/Generics/Generic_IshTib_Grey.png"
+				"gfx/leaders/Generics/Generic_IshTib_Purple.png"
+				"gfx/leaders/Generics/Generic_IshTib_Red.png"	
+				"gfx/leaders/TIB/TIB_IshTibSenator1.png"
+				"gfx/leaders/TIB/TIB_IshTibSenator2.png"
+				"gfx/leaders/TIB/TIB_IshTibSenator3.png"
+				"gfx/leaders/TIB/TIB_IshTibSenator5.png"
+				
+				"gfx/leaders/Generics/Generic_Slug_Reaction.png"
+				"GFX_portrait_Generic_Therm_Scissorpunch"
+				"gfx/leaders/Generics/Generic_Gran_1.png"
+				"gfx/leaders/Generics/Generic_Gran_2.png"
+				"gfx/leaders/Generics/Generic_Gran_3.png"
+				
+				"GFX_portrait_Generic_Glup_Shitto_1"
+				"GFX_portrait_Generic_Glup_Shitto_2"
+				"GFX_portrait_Generic_Glup_Shitto_3"
+				
+				"gfx/leaders/Generics/Sateen_Vestswe.png"
+				
+				"GFX_portrait_Generic_Human_Senator_1"
+				"gfx/leaders/Generics/HumanSenator2.png"
+				"gfx/leaders/Generics/HumanSenator4.png"
+				"gfx/leaders/Generics/HumanSenator5.png"
+				
+			}
+			female = {
+				"gfx/leaders/Generics/HumanSenator6.png"
+				"GFX_portrait_Generic_Droid_Lady"
+			}
+		}
+	}
+	
+	army = {
+		male = {
+			"GFX_portrait_Generic_Therm_Scissorpunch"
+			
+			"GFX_portrait_Generic_Quarren_Gray"
+			"GFX_portrait_Generic_Quarren_Blue"
+			"GFX_portrait_Generic_Quarren_Red"
+			
+			"GFX_portrait_Generic_Gran_Scum_1"
+			"GFX_portrait_Generic_Gran_Scum_2"
+			"GFX_portrait_Generic_Gran_Scum_3"
+			
+			"GFX_portrait_Generic_Human_Scum_1"
+		}
+		female = {
+			"GFX_portrait_Generic_Droid_Lady"
+		}
+	}
+	
+	navy = {
+		male = {
+			"GFX_portrait_Generic_Therm_Scissorpunch"	
+			
+			"GFX_portrait_Generic_Quarren_Gray"
+			"GFX_portrait_Generic_Quarren_Blue"
+			"GFX_portrait_Generic_Quarren_Red"
+			
+			"GFX_portrait_Generic_Gran_Scum_1"
+			"GFX_portrait_Generic_Gran_Scum_2"
+			"GFX_portrait_Generic_Gran_Scum_3"
+			
+			"GFX_portrait_Generic_Human_Scum_1"
+		}
+		
+		female = {
+			"GFX_portrait_Generic_Droid_Lady"
+		}
+	}
+}
+continent = {
+	name = galactic_core
+	political = {
+		radical = {
+			male = {
+				"GFX_portrait_Mazzer_portrait"
+				"gfx/leaders/Generics/Generic_Slug_Reaction.png"
+				"GFX_portrait_Generic_Therm_Scissorpunch"
+			}
+			
+			female = {
+				"GFX_portrait_Generic_Droid_Lady"
+			}
+		}
+		republican = {
+			male = {
+				"GFX_portrait_Generic_Rebel_1"
+				"GFX_portrait_Generic_Rebel_2_Urban"
+				"GFX_portrait_Generic_Rebel_2_Desert"
+				"GFX_portrait_Generic_Rebel_2_Forest"
+				"GFX_portrait_Generic_Rebel_3_Urban"
+				"GFX_portrait_Generic_Rebel_3_Desert"
+				"GFX_portrait_Generic_Rebel_3_Forest"	
+				
+				"gfx/leaders/Generics/Generic_Tethi_blue.png"
+				"gfx/leaders/Generics/Generic_Tethi_gold.png"
+				"gfx/leaders/Generics/Generic_Tethi_orange.png"
+				"gfx/leaders/Generics/Generic_Tethi_purple.png"
+				"gfx/leaders/Generics/Generic_Tethi_red.png"
+				"gfx/leaders/TIB/TIB_IshTibSenator1.png"
+				"gfx/leaders/TIB/TIB_IshTibSenator2.png"
+				"gfx/leaders/TIB/TIB_IshTibSenator3.png"
+				"gfx/leaders/TIB/TIB_IshTibSenator5.png"
+				
+				"gfx/leaders/Generics/Generic_IshTib_Blue.png"
+				"gfx/leaders/Generics/Generic_IshTib_Grey.png"
+				"gfx/leaders/Generics/Generic_IshTib_Purple.png"
+				"gfx/leaders/Generics/Generic_IshTib_Red.png"
+				
+				"gfx/leaders/Generics/Generic_Slug_Reaction.png"
+				"gfx/leaders/Generics/Generic_Gran_1.png"
+				"gfx/leaders/Generics/Generic_Gran_2.png"
+				"gfx/leaders/Generics/Generic_Gran_3.png"
+				
+				"gfx/leaders/Generics/Sateen_Vestswe.png"
+				
+				"GFX_portrait_Generic_Human_Senator_1"
+				"gfx/leaders/Generics/HumanSenator2.png"
+				"gfx/leaders/Generics/HumanSenator4.png"
+				"gfx/leaders/Generics/HumanSenator5.png"
+			}
+			female = {
+				"gfx/leaders/Generics/HumanSenator6.png"
+				"GFX_portrait_Generic_Rebel_2_Urban"
+				"GFX_portrait_Generic_Rebel_2_Desert"
+				"GFX_portrait_Generic_Rebel_2_Forest"
+			}	
+		}
+		imperial = {
+			male = { 
+				"GFX_portrait_Generic_Imperial_1"
+				"GFX_portrait_Generic_Imperial_2"
+				"GFX_portrait_Generic_Imperial_3"
+				
+				"GFX_portrait_Generic_Imperial_8"
+			}
+			female = {
+				"GFX_portrait_Generic_Imperial_Female_1"
+			}
+		}
+		neutrality = {
+			male = {
+				"gfx/leaders/Generics/Generic_Tethi_blue.png"
+				"gfx/leaders/Generics/Generic_Tethi_gold.png"
+				"gfx/leaders/Generics/Generic_Tethi_orange.png"
+				"gfx/leaders/Generics/Generic_Tethi_purple.png"
+				"gfx/leaders/Generics/Generic_Tethi_red.png"
+				
+				"gfx/leaders/Generics/Generic_IshTib_Blue.png"
+				"gfx/leaders/Generics/Generic_IshTib_Grey.png"
+				"gfx/leaders/Generics/Generic_IshTib_Purple.png"
+				"gfx/leaders/Generics/Generic_IshTib_Red.png"	
+				
+				"gfx/leaders/TIB/TIB_IshTibSenator1.png"
+				"gfx/leaders/TIB/TIB_IshTibSenator2.png"
+				"gfx/leaders/TIB/TIB_IshTibSenator3.png"
+				"gfx/leaders/TIB/TIB_IshTibSenator5.png"
+				
+				"gfx/leaders/Generics/Generic_Slug_Reaction.png"
+				"GFX_portrait_Generic_Therm_Scissorpunch"
+				"gfx/leaders/Generics/Generic_Gran_1.png"
+				"gfx/leaders/Generics/Generic_Gran_2.png"
+				"gfx/leaders/Generics/Generic_Gran_3.png"
+				
+				"GFX_portrait_Generic_Glup_Shitto_1"
+				"GFX_portrait_Generic_Glup_Shitto_2"
+				"GFX_portrait_Generic_Glup_Shitto_3"
+				
+				"gfx/leaders/Generics/Sateen_Vestswe.png"
+				
+				"GFX_portrait_Generic_Human_Senator_1"
+				"gfx/leaders/Generics/HumanSenator2.png"
+				"gfx/leaders/Generics/HumanSenator4.png"
+				"gfx/leaders/Generics/HumanSenator5.png"
+				
+			}
+			female = {
+				"gfx/leaders/Generics/HumanSenator6.png"
+				"GFX_portrait_Generic_Droid_Lady"
+			}
+		}
+	}
+	
+	army = {
+		male = {
+			"GFX_portrait_Generic_Therm_Scissorpunch"
+			
+			"GFX_portrait_Generic_Quarren_Gray"
+			"GFX_portrait_Generic_Quarren_Blue"
+			"GFX_portrait_Generic_Quarren_Red"
+			
+			"GFX_portrait_Generic_Gran_Scum_1"
+			"GFX_portrait_Generic_Gran_Scum_2"
+			"GFX_portrait_Generic_Gran_Scum_3"
+			
+			"GFX_portrait_Generic_Human_Scum_1"
+		}
+
+		female = {
+			"GFX_portrait_Generic_Droid_Lady"
+		}
+	}
+	
+	navy = {
+		male = {
+			"GFX_portrait_Generic_Therm_Scissorpunch"	
+			
+			"GFX_portrait_Generic_Quarren_Gray"
+			"GFX_portrait_Generic_Quarren_Blue"
+			"GFX_portrait_Generic_Quarren_Red"
+			
+			"GFX_portrait_Generic_Gran_Scum_1"
+			"GFX_portrait_Generic_Gran_Scum_2"
+			"GFX_portrait_Generic_Gran_Scum_3"
+			
+			"GFX_portrait_Generic_Human_Scum_1"
+		}
+		
+		female = {
+			"GFX_portrait_Generic_Droid_Lady"
+		}
+	}
+}
+continent = {
+	name = colonies
+	political = {
+		radical = {
+			male = {
+				"GFX_portrait_Mazzer_portrait"
+				"gfx/leaders/Generics/Generic_Slug_Reaction.png"
+				"GFX_portrait_Generic_Therm_Scissorpunch"
+			}
+			
+			female = {
+				"GFX_portrait_Generic_Droid_Lady"
+			}
+		}
+		republican = {
+			male = {
+				"GFX_portrait_Generic_Rebel_1"
+				"GFX_portrait_Generic_Rebel_2_Urban"
+				"GFX_portrait_Generic_Rebel_2_Desert"
+				"GFX_portrait_Generic_Rebel_2_Forest"
+				"GFX_portrait_Generic_Rebel_3_Urban"
+				"GFX_portrait_Generic_Rebel_3_Desert"
+				"GFX_portrait_Generic_Rebel_3_Forest"	
+				
+				"gfx/leaders/Generics/Generic_Tethi_blue.png"
+				"gfx/leaders/Generics/Generic_Tethi_gold.png"
+				"gfx/leaders/Generics/Generic_Tethi_orange.png"
+				"gfx/leaders/Generics/Generic_Tethi_purple.png"
+				"gfx/leaders/Generics/Generic_Tethi_red.png"
+				
+				"gfx/leaders/Generics/Generic_IshTib_Blue.png"
+				"gfx/leaders/Generics/Generic_IshTib_Grey.png"
+				"gfx/leaders/Generics/Generic_IshTib_Purple.png"
+				"gfx/leaders/Generics/Generic_IshTib_Red.png"
+				
+				"gfx/leaders/TIB/TIB_IshTibSenator1.png"
+				"gfx/leaders/TIB/TIB_IshTibSenator2.png"
+				"gfx/leaders/TIB/TIB_IshTibSenator3.png"
+				"gfx/leaders/TIB/TIB_IshTibSenator5.png"
+				
+				"gfx/leaders/Generics/Generic_Slug_Reaction.png"
+				"gfx/leaders/Generics/Generic_Gran_1.png"
+				"gfx/leaders/Generics/Generic_Gran_2.png"
+				"gfx/leaders/Generics/Generic_Gran_3.png"
+				
+				"gfx/leaders/Generics/Sateen_Vestswe.png"
+				
+				"GFX_portrait_Generic_Human_Senator_1"
+				"gfx/leaders/Generics/HumanSenator2.png"
+				"gfx/leaders/Generics/HumanSenator4.png"
+				"gfx/leaders/Generics/HumanSenator5.png"
+			}
+			female = {
+				"gfx/leaders/Generics/HumanSenator6.png"
+				"GFX_portrait_Generic_Rebel_2_Urban"
+				"GFX_portrait_Generic_Rebel_2_Desert"
+				"GFX_portrait_Generic_Rebel_2_Forest"
+			}	
+		}
+		imperial = {
+			male = { 
+				"GFX_portrait_Generic_Imperial_1"
+				"GFX_portrait_Generic_Imperial_2"
+				"GFX_portrait_Generic_Imperial_3"
+				
+				"GFX_portrait_Generic_Imperial_8"
+			}
+			female = {
+				"GFX_portrait_Generic_Imperial_Female_1"
+			}
+		}
+		neutrality = {
+			male = {
+				"gfx/leaders/Generics/Generic_Tethi_blue.png"
+				"gfx/leaders/Generics/Generic_Tethi_gold.png"
+				"gfx/leaders/Generics/Generic_Tethi_orange.png"
+				"gfx/leaders/Generics/Generic_Tethi_purple.png"
+				"gfx/leaders/Generics/Generic_Tethi_red.png"
+				
+				"gfx/leaders/Generics/Generic_IshTib_Blue.png"
+				"gfx/leaders/Generics/Generic_IshTib_Grey.png"
+				"gfx/leaders/Generics/Generic_IshTib_Purple.png"
+				"gfx/leaders/Generics/Generic_IshTib_Red.png"	
+				
+				"gfx/leaders/TIB/TIB_IshTibSenator1.png"
+				"gfx/leaders/TIB/TIB_IshTibSenator2.png"
+				"gfx/leaders/TIB/TIB_IshTibSenator3.png"
+				"gfx/leaders/TIB/TIB_IshTibSenator5.png"
+				
+				"gfx/leaders/Generics/Generic_Slug_Reaction.png"
+				"GFX_portrait_Generic_Therm_Scissorpunch"
+				"gfx/leaders/Generics/Generic_Gran_1.png"
+				"gfx/leaders/Generics/Generic_Gran_2.png"
+				"gfx/leaders/Generics/Generic_Gran_3.png"
+				
+				"GFX_portrait_Generic_Glup_Shitto_1"
+				"GFX_portrait_Generic_Glup_Shitto_2"
+				"GFX_portrait_Generic_Glup_Shitto_3"
+				
+				"gfx/leaders/Generics/Sateen_Vestswe.png"
+				
+				"GFX_portrait_Generic_Human_Senator_1"
+				"gfx/leaders/Generics/HumanSenator2.png"
+				"gfx/leaders/Generics/HumanSenator4.png"
+				"gfx/leaders/Generics/HumanSenator5.png"
+				
+			}
+			female = {
+				"gfx/leaders/Generics/HumanSenator6.png"
+				"GFX_portrait_Generic_Droid_Lady"
+			}
+		}
+	}
+	
+	army = {
+		male = {
+			"GFX_portrait_Generic_Therm_Scissorpunch"
+			
+			"GFX_portrait_Generic_Quarren_Gray"
+			"GFX_portrait_Generic_Quarren_Blue"
+			"GFX_portrait_Generic_Quarren_Red"
+			
+			"GFX_portrait_Generic_Gran_Scum_1"
+			"GFX_portrait_Generic_Gran_Scum_2"
+			"GFX_portrait_Generic_Gran_Scum_3"
+			
+			"GFX_portrait_Generic_Human_Scum_1"
+		}
+
+		female = {
+			"GFX_portrait_Generic_Droid_Lady"
+		}
+	}
+	
+	navy = {
+		male = {
+			"GFX_portrait_Generic_Therm_Scissorpunch"	
+			
+			"GFX_portrait_Generic_Quarren_Gray"
+			"GFX_portrait_Generic_Quarren_Blue"
+			"GFX_portrait_Generic_Quarren_Red"
+			
+			"GFX_portrait_Generic_Gran_Scum_1"
+			"GFX_portrait_Generic_Gran_Scum_2"
+			"GFX_portrait_Generic_Gran_Scum_3"
+			
+			"GFX_portrait_Generic_Human_Scum_1"			
+		}
+		
+		female = {
+			"GFX_portrait_Generic_Droid_Lady"
+		}
+	}
+}
+continent = {
+	name = inner_rim
+	political = {
+		radical = {
+			male = {
+				"GFX_portrait_Mazzer_portrait"
+				"gfx/leaders/Generics/Generic_Slug_Reaction.png"
+				"GFX_portrait_Generic_Therm_Scissorpunch"
+			}
+			
+			female = {
+				"GFX_portrait_Generic_Droid_Lady"
+			}
+		}
+		republican = {
+			male = {
+				"GFX_portrait_Generic_Rebel_1"
+				"GFX_portrait_Generic_Rebel_2_Urban"
+				"GFX_portrait_Generic_Rebel_2_Desert"
+				"GFX_portrait_Generic_Rebel_2_Forest"
+				"GFX_portrait_Generic_Rebel_3_Urban"
+				"GFX_portrait_Generic_Rebel_3_Desert"
+				"GFX_portrait_Generic_Rebel_3_Forest"	
+				
+				"gfx/leaders/Generics/Generic_Tethi_blue.png"
+				"gfx/leaders/Generics/Generic_Tethi_gold.png"
+				"gfx/leaders/Generics/Generic_Tethi_orange.png"
+				"gfx/leaders/Generics/Generic_Tethi_purple.png"
+				"gfx/leaders/Generics/Generic_Tethi_red.png"
+				
+				"gfx/leaders/Generics/Generic_IshTib_Blue.png"
+				"gfx/leaders/Generics/Generic_IshTib_Grey.png"
+				"gfx/leaders/Generics/Generic_IshTib_Purple.png"
+				"gfx/leaders/Generics/Generic_IshTib_Red.png"
+				
+				"gfx/leaders/TIB/TIB_IshTibSenator1.png"
+				"gfx/leaders/TIB/TIB_IshTibSenator2.png"
+				"gfx/leaders/TIB/TIB_IshTibSenator3.png"
+				"gfx/leaders/TIB/TIB_IshTibSenator5.png"
+				
+				"gfx/leaders/Generics/Generic_Slug_Reaction.png"
+				"gfx/leaders/Generics/Generic_Gran_1.png"
+				"gfx/leaders/Generics/Generic_Gran_2.png"
+				"gfx/leaders/Generics/Generic_Gran_3.png"
+				
+				"gfx/leaders/Generics/Sateen_Vestswe.png"
+				
+				"GFX_portrait_Generic_Human_Senator_1"
+				"gfx/leaders/Generics/HumanSenator2.png"
+				"gfx/leaders/Generics/HumanSenator4.png"
+				"gfx/leaders/Generics/HumanSenator5.png"
+			}
+			female = {
+				"gfx/leaders/Generics/HumanSenator6.png"
+				"GFX_portrait_Generic_Rebel_2_Urban"
+				"GFX_portrait_Generic_Rebel_2_Desert"
+				"GFX_portrait_Generic_Rebel_2_Forest"
+			}	
+		}
+		imperial = {
+			male = { 
+				"GFX_portrait_Generic_Imperial_1"
+				"GFX_portrait_Generic_Imperial_2"
+				"GFX_portrait_Generic_Imperial_3"
+				
+				"GFX_portrait_Generic_Imperial_8"
+			}
+			female = {
+				"GFX_portrait_Generic_Imperial_Female_1"
+			}
+		}
+		neutrality = {
+			male = {
+				"gfx/leaders/Generics/Generic_Tethi_blue.png"
+				"gfx/leaders/Generics/Generic_Tethi_gold.png"
+				"gfx/leaders/Generics/Generic_Tethi_orange.png"
+				"gfx/leaders/Generics/Generic_Tethi_purple.png"
+				"gfx/leaders/Generics/Generic_Tethi_red.png"
+				
+				"gfx/leaders/Generics/Generic_IshTib_Blue.png"
+				"gfx/leaders/Generics/Generic_IshTib_Grey.png"
+				"gfx/leaders/Generics/Generic_IshTib_Purple.png"
+				"gfx/leaders/Generics/Generic_IshTib_Red.png"	
+				
+				"gfx/leaders/TIB/TIB_IshTibSenator1.png"
+				"gfx/leaders/TIB/TIB_IshTibSenator2.png"
+				"gfx/leaders/TIB/TIB_IshTibSenator3.png"
+				"gfx/leaders/TIB/TIB_IshTibSenator5.png"
+				
+				"gfx/leaders/Generics/Generic_Slug_Reaction.png"
+				"GFX_portrait_Generic_Therm_Scissorpunch"
+				"gfx/leaders/Generics/Generic_Gran_1.png"
+				"gfx/leaders/Generics/Generic_Gran_2.png"
+				"gfx/leaders/Generics/Generic_Gran_3.png"
+				
+				"GFX_portrait_Generic_Glup_Shitto_1"
+				"GFX_portrait_Generic_Glup_Shitto_2"
+				"GFX_portrait_Generic_Glup_Shitto_3"
+				
+				"gfx/leaders/Generics/Sateen_Vestswe.png"
+				
+				"GFX_portrait_Generic_Human_Senator_1"
+				"gfx/leaders/Generics/HumanSenator2.png"
+				"gfx/leaders/Generics/HumanSenator4.png"
+				"gfx/leaders/Generics/HumanSenator5.png"
+				
+			}
+			female = {
+				"gfx/leaders/Generics/HumanSenator6.png"
+				"GFX_portrait_Generic_Droid_Lady"
+			}
+		}
+	}
+	
+	army = {
+		male = {
+			"GFX_portrait_Generic_Therm_Scissorpunch"
+			
+			"GFX_portrait_Generic_Quarren_Gray"
+			"GFX_portrait_Generic_Quarren_Blue"
+			"GFX_portrait_Generic_Quarren_Red"
+			
+			"GFX_portrait_Generic_Gran_Scum_1"
+			"GFX_portrait_Generic_Gran_Scum_2"
+			"GFX_portrait_Generic_Gran_Scum_3"
+			
+			
+			"GFX_portrait_Generic_Human_Scum_1"
+		}
+
+		female = {
+			"GFX_portrait_Generic_Droid_Lady"
+		}
+	}
+	
+	navy = {
+		male = {
+			"GFX_portrait_Generic_Therm_Scissorpunch"	
+			
+			"GFX_portrait_Generic_Quarren_Gray"
+			"GFX_portrait_Generic_Quarren_Blue"
+			"GFX_portrait_Generic_Quarren_Red"
+			
+			"GFX_portrait_Generic_Gran_Scum_1"
+			"GFX_portrait_Generic_Gran_Scum_2"
+			"GFX_portrait_Generic_Gran_Scum_3"
+			
+			
+			"GFX_portrait_Generic_Human_Scum_1"
+		}
+		
+		female = {
+			"GFX_portrait_Generic_Droid_Lady"
+		}
+	}
+}
+continent = {
+	name = expansion_region
+	political = {
+		radical = {
+			male = {
+				"GFX_portrait_Mazzer_portrait"
+				"gfx/leaders/Generics/Generic_Slug_Reaction.png"
+				"GFX_portrait_Generic_Therm_Scissorpunch"
+			}
+			
+			female = {
+				"GFX_portrait_Generic_Droid_Lady"
+			}
+		}
+		republican = {
+			male = {
+				"GFX_portrait_Generic_Rebel_1"
+				"GFX_portrait_Generic_Rebel_2_Urban"
+				"GFX_portrait_Generic_Rebel_2_Desert"
+				"GFX_portrait_Generic_Rebel_2_Forest"
+				"GFX_portrait_Generic_Rebel_3_Urban"
+				"GFX_portrait_Generic_Rebel_3_Desert"
+				"GFX_portrait_Generic_Rebel_3_Forest"	
+				
+				"gfx/leaders/Generics/Generic_Tethi_blue.png"
+				"gfx/leaders/Generics/Generic_Tethi_gold.png"
+				"gfx/leaders/Generics/Generic_Tethi_orange.png"
+				"gfx/leaders/Generics/Generic_Tethi_purple.png"
+				"gfx/leaders/Generics/Generic_Tethi_red.png"
+				
+				"gfx/leaders/Generics/Generic_IshTib_Blue.png"
+				"gfx/leaders/Generics/Generic_IshTib_Grey.png"
+				"gfx/leaders/Generics/Generic_IshTib_Purple.png"
+				"gfx/leaders/Generics/Generic_IshTib_Red.png"
+				
+				"gfx/leaders/TIB/TIB_IshTibSenator1.png"
+				"gfx/leaders/TIB/TIB_IshTibSenator2.png"
+				"gfx/leaders/TIB/TIB_IshTibSenator3.png"
+				"gfx/leaders/TIB/TIB_IshTibSenator5.png"
+				
+				"gfx/leaders/Generics/Generic_Slug_Reaction.png"
+				"gfx/leaders/Generics/Generic_Gran_1.png"
+				"gfx/leaders/Generics/Generic_Gran_2.png"
+				"gfx/leaders/Generics/Generic_Gran_3.png"
+				
+				"gfx/leaders/Generics/Sateen_Vestswe.png"
+				
+				"GFX_portrait_Generic_Human_Senator_1"
+				"gfx/leaders/Generics/HumanSenator2.png"
+				"gfx/leaders/Generics/HumanSenator4.png"
+				"gfx/leaders/Generics/HumanSenator5.png"
+			}
+			female = {
+				"gfx/leaders/Generics/HumanSenator6.png"
+				"GFX_portrait_Generic_Rebel_2_Urban"
+				"GFX_portrait_Generic_Rebel_2_Desert"
+				"GFX_portrait_Generic_Rebel_2_Forest"
+			}	
+		}
+		imperial = {
+			male = { 
+				"GFX_portrait_Generic_Imperial_1"
+				"GFX_portrait_Generic_Imperial_2"
+				"GFX_portrait_Generic_Imperial_3"
+				
+				"GFX_portrait_Generic_Imperial_8"
+			}
+			female = {
+				"GFX_portrait_Generic_Imperial_Female_1"
+			}
+		}
+		neutrality = {
+			male = {
+				"gfx/leaders/Generics/Generic_Tethi_blue.png"
+				"gfx/leaders/Generics/Generic_Tethi_gold.png"
+				"gfx/leaders/Generics/Generic_Tethi_orange.png"
+				"gfx/leaders/Generics/Generic_Tethi_purple.png"
+				"gfx/leaders/Generics/Generic_Tethi_red.png"
+				
+				"gfx/leaders/Generics/Generic_IshTib_Blue.png"
+				"gfx/leaders/Generics/Generic_IshTib_Grey.png"
+				"gfx/leaders/Generics/Generic_IshTib_Purple.png"
+				"gfx/leaders/Generics/Generic_IshTib_Red.png"	
+				
+				"gfx/leaders/TIB/TIB_IshTibSenator1.png"
+				"gfx/leaders/TIB/TIB_IshTibSenator2.png"
+				"gfx/leaders/TIB/TIB_IshTibSenator3.png"
+				"gfx/leaders/TIB/TIB_IshTibSenator5.png"
+				
+				"gfx/leaders/Generics/Generic_Slug_Reaction.png"
+				"GFX_portrait_Generic_Therm_Scissorpunch"
+				"gfx/leaders/Generics/Generic_Gran_1.png"
+				"gfx/leaders/Generics/Generic_Gran_2.png"
+				"gfx/leaders/Generics/Generic_Gran_3.png"
+				
+				"GFX_portrait_Generic_Glup_Shitto_1"
+				"GFX_portrait_Generic_Glup_Shitto_2"
+				"GFX_portrait_Generic_Glup_Shitto_3"
+				
+				"gfx/leaders/Generics/Sateen_Vestswe.png"
+				
+				"GFX_portrait_Generic_Human_Senator_1"
+				"gfx/leaders/Generics/HumanSenator2.png"
+				"gfx/leaders/Generics/HumanSenator4.png"
+				"gfx/leaders/Generics/HumanSenator5.png"
+				
+			}
+			female = {
+				"gfx/leaders/Generics/HumanSenator6.png"
+				"GFX_portrait_Generic_Droid_Lady"
+			}
+		}
+	}
+	
+	army = {
+		male = {
+			"GFX_portrait_Generic_Therm_Scissorpunch"
+			
+			"GFX_portrait_Generic_Quarren_Gray"
+			"GFX_portrait_Generic_Quarren_Blue"
+			"GFX_portrait_Generic_Quarren_Red"
+			
+			"GFX_portrait_Generic_Gran_Scum_1"
+			"GFX_portrait_Generic_Gran_Scum_2"
+			"GFX_portrait_Generic_Gran_Scum_3"
+			
+			"GFX_portrait_Generic_Human_Scum_1"
+		}
+
+		female = {
+			"GFX_portrait_Generic_Droid_Lady"
+		}
+	}
+	
+	navy = {
+		male = {
+			"GFX_portrait_Generic_Therm_Scissorpunch"	
+			
+			"GFX_portrait_Generic_Quarren_Gray"
+			"GFX_portrait_Generic_Quarren_Blue"
+			"GFX_portrait_Generic_Quarren_Red"
+			
+			"GFX_portrait_Generic_Gran_Scum_1"
+			"GFX_portrait_Generic_Gran_Scum_2"
+			"GFX_portrait_Generic_Gran_Scum_3"
+			
+			"GFX_portrait_Generic_Human_Scum_1"
+		}
+		
+		female = {
+			"GFX_portrait_Generic_Droid_Lady"
+		}
+	}
+}
+continent = {
+	name = mid_rim
+	political = {
+		radical = {
+			male = {
+				"GFX_portrait_Mazzer_portrait"
+				"gfx/leaders/Generics/Generic_Slug_Reaction.png"
+				"GFX_portrait_Generic_Therm_Scissorpunch"
+			}
+			
+			female = {
+				"GFX_portrait_Generic_Droid_Lady"
+			}
+		}
+		republican = {
+			male = {
+				"GFX_portrait_Generic_Rebel_1"
+				"GFX_portrait_Generic_Rebel_2_Urban"
+				"GFX_portrait_Generic_Rebel_2_Desert"
+				"GFX_portrait_Generic_Rebel_2_Forest"
+				"GFX_portrait_Generic_Rebel_3_Urban"
+				"GFX_portrait_Generic_Rebel_3_Desert"
+				"GFX_portrait_Generic_Rebel_3_Forest"	
+				
+				"gfx/leaders/Generics/Generic_Tethi_blue.png"
+				"gfx/leaders/Generics/Generic_Tethi_gold.png"
+				"gfx/leaders/Generics/Generic_Tethi_orange.png"
+				"gfx/leaders/Generics/Generic_Tethi_purple.png"
+				"gfx/leaders/Generics/Generic_Tethi_red.png"
+				
+				"gfx/leaders/Generics/Generic_IshTib_Blue.png"
+				"gfx/leaders/Generics/Generic_IshTib_Grey.png"
+				"gfx/leaders/Generics/Generic_IshTib_Purple.png"
+				"gfx/leaders/Generics/Generic_IshTib_Red.png"
+				
+				"gfx/leaders/TIB/TIB_IshTibSenator1.png"
+				"gfx/leaders/TIB/TIB_IshTibSenator2.png"
+				"gfx/leaders/TIB/TIB_IshTibSenator3.png"
+				"gfx/leaders/TIB/TIB_IshTibSenator5.png"
+				
+				"gfx/leaders/Generics/Generic_Slug_Reaction.png"
+				"gfx/leaders/Generics/Generic_Gran_1.png"
+				"gfx/leaders/Generics/Generic_Gran_2.png"
+				"gfx/leaders/Generics/Generic_Gran_3.png"
+				
+				"gfx/leaders/Generics/Sateen_Vestswe.png"
+				
+				"GFX_portrait_Generic_Human_Senator_1"
+				"gfx/leaders/Generics/HumanSenator2.png"
+				"gfx/leaders/Generics/HumanSenator4.png"
+				"gfx/leaders/Generics/HumanSenator5.png"
+			}
+			female = {
+				"gfx/leaders/Generics/HumanSenator6.png"
+				"GFX_portrait_Generic_Rebel_2_Urban"
+				"GFX_portrait_Generic_Rebel_2_Desert"
+				"GFX_portrait_Generic_Rebel_2_Forest"
+			}	
+		}
+		imperial = {
+			male = { 
+				"GFX_portrait_Generic_Imperial_1"
+				"GFX_portrait_Generic_Imperial_2"
+				"GFX_portrait_Generic_Imperial_3"
+				
+				"GFX_portrait_Generic_Imperial_8"
+			}
+			female = {
+				"GFX_portrait_Generic_Imperial_Female_1"
+			}
+		}
+		neutrality = {
+			male = {
+				"gfx/leaders/Generics/Generic_Tethi_blue.png"
+				"gfx/leaders/Generics/Generic_Tethi_gold.png"
+				"gfx/leaders/Generics/Generic_Tethi_orange.png"
+				"gfx/leaders/Generics/Generic_Tethi_purple.png"
+				"gfx/leaders/Generics/Generic_Tethi_red.png"
+				
+				"gfx/leaders/Generics/Generic_IshTib_Blue.png"
+				"gfx/leaders/Generics/Generic_IshTib_Grey.png"
+				"gfx/leaders/Generics/Generic_IshTib_Purple.png"
+				"gfx/leaders/Generics/Generic_IshTib_Red.png"
+
+				"gfx/leaders/TIB/TIB_IshTibSenator1.png"
+				"gfx/leaders/TIB/TIB_IshTibSenator2.png"
+				"gfx/leaders/TIB/TIB_IshTibSenator3.png"
+				"gfx/leaders/TIB/TIB_IshTibSenator5.png"				
+				
+				"gfx/leaders/Generics/Generic_Slug_Reaction.png"
+				"GFX_portrait_Generic_Therm_Scissorpunch"
+				"gfx/leaders/Generics/Generic_Gran_1.png"
+				"gfx/leaders/Generics/Generic_Gran_2.png"
+				"gfx/leaders/Generics/Generic_Gran_3.png"
+				
+				"GFX_portrait_Generic_Glup_Shitto_1"
+				"GFX_portrait_Generic_Glup_Shitto_2"
+				"GFX_portrait_Generic_Glup_Shitto_3"
+				
+				"gfx/leaders/Generics/Sateen_Vestswe.png"
+				
+				"GFX_portrait_Generic_Human_Senator_1"
+				"gfx/leaders/Generics/HumanSenator2.png"
+				"gfx/leaders/Generics/HumanSenator4.png"
+				"gfx/leaders/Generics/HumanSenator5.png"
+				
+			}
+			female = {
+				"gfx/leaders/Generics/HumanSenator6.png"
+				"GFX_portrait_Generic_Droid_Lady"
+			}
+		}
+	}
+	
+	army = {
+		male = {
+			"GFX_portrait_Generic_Therm_Scissorpunch"
+			
+			"GFX_portrait_Generic_Quarren_Gray"
+			"GFX_portrait_Generic_Quarren_Blue"
+			"GFX_portrait_Generic_Quarren_Red"
+			
+			"GFX_portrait_Generic_Gran_Scum_1"
+			"GFX_portrait_Generic_Gran_Scum_2"
+			"GFX_portrait_Generic_Gran_Scum_3"
+			
+			"GFX_portrait_Generic_Human_Scum_1"
+		}
+
+		female = {
+			"GFX_portrait_Generic_Droid_Lady"
+		}
+	}
+	
+	navy = {
+		male = {
+			"GFX_portrait_Generic_Therm_Scissorpunch"	
+			
+			"GFX_portrait_Generic_Quarren_Gray"
+			"GFX_portrait_Generic_Quarren_Blue"
+			"GFX_portrait_Generic_Quarren_Red"
+			
+			"GFX_portrait_Generic_Gran_Scum_1"
+			"GFX_portrait_Generic_Gran_Scum_2"
+			"GFX_portrait_Generic_Gran_Scum_3"
+			
+			"GFX_portrait_Generic_Human_Scum_1"
+		}
+		
+		female = {
+			"GFX_portrait_Generic_Droid_Lady"
+		}
+	}
+}
+continent = {
+	name = outer_rim
+	political = {
+		radical = {
+			male = {
+				"GFX_portrait_Mazzer_portrait"
+				"gfx/leaders/Generics/Generic_Slug_Reaction.png"
+				"GFX_portrait_Generic_Therm_Scissorpunch"
+			}
+			
+			female = {
+				"GFX_portrait_Generic_Droid_Lady"
+			}
+		}
+		republican = {
+			male = {
+				"GFX_portrait_Generic_Rebel_1"
+				"GFX_portrait_Generic_Rebel_2_Urban"
+				"GFX_portrait_Generic_Rebel_2_Desert"
+				"GFX_portrait_Generic_Rebel_2_Forest"
+				"GFX_portrait_Generic_Rebel_3_Urban"
+				"GFX_portrait_Generic_Rebel_3_Desert"
+				"GFX_portrait_Generic_Rebel_3_Forest"	
+				
+				"gfx/leaders/Generics/Generic_Tethi_blue.png"
+				"gfx/leaders/Generics/Generic_Tethi_gold.png"
+				"gfx/leaders/Generics/Generic_Tethi_orange.png"
+				"gfx/leaders/Generics/Generic_Tethi_purple.png"
+				"gfx/leaders/Generics/Generic_Tethi_red.png"
+				
+				"gfx/leaders/Generics/Generic_IshTib_Blue.png"
+				"gfx/leaders/Generics/Generic_IshTib_Grey.png"
+				"gfx/leaders/Generics/Generic_IshTib_Purple.png"
+				"gfx/leaders/Generics/Generic_IshTib_Red.png"
+				
+				"gfx/leaders/TIB/TIB_IshTibSenator1.png"
+				"gfx/leaders/TIB/TIB_IshTibSenator2.png"
+				"gfx/leaders/TIB/TIB_IshTibSenator3.png"
+				"gfx/leaders/TIB/TIB_IshTibSenator5.png"
+				
+				"gfx/leaders/Generics/Generic_Slug_Reaction.png"
+				"gfx/leaders/Generics/Generic_Gran_1.png"
+				"gfx/leaders/Generics/Generic_Gran_2.png"
+				"gfx/leaders/Generics/Generic_Gran_3.png"
+				
+				"gfx/leaders/Generics/Sateen_Vestswe.png"
+				
+				"GFX_portrait_Generic_Human_Senator_1"
+				"gfx/leaders/Generics/HumanSenator2.png"
+				"gfx/leaders/Generics/HumanSenator4.png"
+				"gfx/leaders/Generics/HumanSenator5.png"
+			}
+			female = {
+				"gfx/leaders/Generics/HumanSenator6.png"
+				"GFX_portrait_Generic_Rebel_2_Urban"
+				"GFX_portrait_Generic_Rebel_2_Desert"
+				"GFX_portrait_Generic_Rebel_2_Forest"
+			}	
+		}
+		imperial = {
+			male = { 
+				"GFX_portrait_Generic_Imperial_1"
+				"GFX_portrait_Generic_Imperial_2"
+				"GFX_portrait_Generic_Imperial_3"
+				
+				"GFX_portrait_Generic_Imperial_8"
+			}
+			female = {
+				"GFX_portrait_Generic_Imperial_Female_1"
+			}
+		}
+		neutrality = {
+			male = {
+				"gfx/leaders/Generics/Generic_Tethi_blue.png"
+				"gfx/leaders/Generics/Generic_Tethi_gold.png"
+				"gfx/leaders/Generics/Generic_Tethi_orange.png"
+				"gfx/leaders/Generics/Generic_Tethi_purple.png"
+				"gfx/leaders/Generics/Generic_Tethi_red.png"
+				
+				"gfx/leaders/Generics/Generic_IshTib_Blue.png"
+				"gfx/leaders/Generics/Generic_IshTib_Grey.png"
+				"gfx/leaders/Generics/Generic_IshTib_Purple.png"
+				"gfx/leaders/Generics/Generic_IshTib_Red.png"
+
+				"gfx/leaders/TIB/TIB_IshTibSenator1.png"
+				"gfx/leaders/TIB/TIB_IshTibSenator2.png"
+				"gfx/leaders/TIB/TIB_IshTibSenator3.png"
+				"gfx/leaders/TIB/TIB_IshTibSenator5.png"				
+				
+				"gfx/leaders/Generics/Generic_Slug_Reaction.png"
+				"GFX_portrait_Generic_Therm_Scissorpunch"
+				"gfx/leaders/Generics/Generic_Gran_1.png"
+				"gfx/leaders/Generics/Generic_Gran_2.png"
+				"gfx/leaders/Generics/Generic_Gran_3.png"
+				
+				"GFX_portrait_Generic_Glup_Shitto_1"
+				"GFX_portrait_Generic_Glup_Shitto_2"
+				"GFX_portrait_Generic_Glup_Shitto_3"
+				
+				"gfx/leaders/Generics/Sateen_Vestswe.png"
+				
+				"GFX_portrait_Generic_Human_Senator_1"
+				"gfx/leaders/Generics/HumanSenator2.png"
+				"gfx/leaders/Generics/HumanSenator4.png"
+				"gfx/leaders/Generics/HumanSenator5.png"
+				
+			}
+			female = {
+				"gfx/leaders/Generics/HumanSenator6.png"
+				"GFX_portrait_Generic_Droid_Lady"
+			}
+		}
+	}
+	
+	army = {
+		male = {
+			"GFX_portrait_Generic_Therm_Scissorpunch"
+			
+			"GFX_portrait_Generic_Quarren_Gray"
+			"GFX_portrait_Generic_Quarren_Blue"
+			"GFX_portrait_Generic_Quarren_Red"
+			
+			"GFX_portrait_Generic_Gran_Scum_1"
+			"GFX_portrait_Generic_Gran_Scum_2"
+			"GFX_portrait_Generic_Gran_Scum_3"
+			
+			"GFX_portrait_Generic_Human_Scum_1"
+		}
+
+		female = {
+			"GFX_portrait_Generic_Droid_Lady"
+		}
+	}
+	
+	navy = {
+		male = {
+			"GFX_portrait_Generic_Therm_Scissorpunch"	
+			
+			"GFX_portrait_Generic_Quarren_Gray"
+			"GFX_portrait_Generic_Quarren_Blue"
+			"GFX_portrait_Generic_Quarren_Red"
+			
+			"GFX_portrait_Generic_Gran_Scum_1"
+			"GFX_portrait_Generic_Gran_Scum_2"
+			"GFX_portrait_Generic_Gran_Scum_3"
+			
+			"GFX_portrait_Generic_Human_Scum_1"
+		}
+		
+		female = {
+			"GFX_portrait_Generic_Droid_Lady"
+		}
+	}
+}
+
+EMP = {
+	army = {
+		male = {
+			"GFX_portrait_Generic_Imperial_1"
+			"GFX_portrait_Generic_Imperial_2"
+			"GFX_portrait_Generic_Imperial_3"
+			
+			"GFX_portrait_Generic_Imperial_5"
+			"GFX_portrait_Generic_Imperial_6"
+			"GFX_portrait_Generic_Imperial_7"
+			"GFX_portrait_Generic_Imperial_8"
+			
+			"GFX_portrait_Generic_Stormtrooper_1" 
+			"GFX_portrait_Generic_Stormtrooper_2" 
+			"GFX_portrait_Generic_Stormtrooper_3" 
+			"GFX_portrait_Generic_Stormtrooper_4" 
+			"GFX_portrait_Generic_Stormtrooper_5" 			
+			"GFX_portrait_Generic_Stormtrooper_6"
+		}
+		female = {
+			"GFX_portrait_Generic_Imperial_Female_1"
+		}	
+	}
+	
+	navy = {
+		male = {
+			"GFX_portrait_Generic_Imperial_1"
+			"GFX_portrait_Generic_Imperial_2"
+			"GFX_portrait_Generic_Imperial_3"
+			"GFX_portrait_Generic_Imperial_8"
+			
+			"GFX_portrait_Generic_Tie_Pilot"
+		}
+		female = {					
+			"GFX_portrait_Generic_Imperial_Female_1"
+			
+			"GFX_portrait_Generic_Tie_Pilot"
+		}	
+	}
+}
+
+SUL = {
+	army = {
+		male = {
+			"GFX_portrait_Generic_Imperial_1"
+			"GFX_portrait_Generic_Imperial_2"
+			"GFX_portrait_Generic_Imperial_3"
+			"GFX_portrait_Generic_Imperial_5"
+			"GFX_portrait_Generic_Imperial_6"
+			"GFX_portrait_Generic_Imperial_7"
+			"GFX_portrait_Generic_Imperial_8"
+			
+			"GFX_portrait_Generic_Stormtrooper_1" 
+			"GFX_portrait_Generic_Stormtrooper_2" 
+			"GFX_portrait_Generic_Stormtrooper_4" 
+			"GFX_portrait_Generic_Stormtrooper_5"		
+			"GFX_portrait_Generic_Stormtrooper_6"
+			
+			"GFX_portrait_Generic_Magmatrooper"
+		}
+		female = {
+			"GFX_portrait_Generic_Imperial_Female_1"
+		}	
+	}
+	
+	navy = {
+		male = {
+			"GFX_portrait_Generic_Imperial_1"
+			"GFX_portrait_Generic_Imperial_2"
+			"GFX_portrait_Generic_Imperial_3"
+			"GFX_portrait_Generic_Imperial_8"
+			
+			"GFX_portrait_Generic_Tie_Pilot"
+		}
+		female = {
+			"GFX_portrait_Generic_Imperial_Female_1"
+			
+			"GFX_portrait_Generic_Tie_Pilot"	
+		}	
+	}
+}
+
+ORA = {
+	army = {
+		male = {
+			"GFX_portrait_Generic_Imperial_1"
+			"GFX_portrait_Generic_Imperial_2"
+			"GFX_portrait_Generic_Imperial_3"
+			
+			"GFX_portrait_Generic_Imperial_5"
+			"GFX_portrait_Generic_Imperial_6"
+			"GFX_portrait_Generic_Imperial_7"
+			"GFX_portrait_Generic_Imperial_8"
+			
+			"GFX_portrait_Generic_Stormtrooper_1" 
+			"GFX_portrait_Generic_Stormtrooper_2" 
+			"GFX_portrait_Generic_Stormtrooper_3" 
+			"GFX_portrait_Generic_Stormtrooper_4" 
+			"GFX_portrait_Generic_Stormtrooper_5" 			
+			"GFX_portrait_Generic_Stormtrooper_6"
+			
+			"GFX_portrait_Generic_PatrolTrooper"
+		}
+		female = {					
+			"GFX_portrait_Generic_Imperial_Female_1"
+		}	
+	}
+	
+	navy = {
+		male = {
+			"GFX_portrait_Generic_Imperial_1"
+			"GFX_portrait_Generic_Imperial_2"
+			"GFX_portrait_Generic_Imperial_3"
+			"GFX_portrait_Generic_Imperial_8"
+			
+			"GFX_portrait_Generic_Tie_Pilot"
+		}
+		female = {
+			"GFX_portrait_Generic_Imperial_Female_1"
+			
+			"GFX_portrait_Generic_Tie_Pilot"
+		}	
+	}
+}
+
+RYE = {
+	army = {
+		male = {
+			"GFX_portrait_Generic_Imperial_1"
+			"GFX_portrait_Generic_Imperial_2"
+			"GFX_portrait_Generic_Imperial_3"
+			"GFX_portrait_Generic_Imperial_5"
+			"GFX_portrait_Generic_Imperial_6"
+			"GFX_portrait_Generic_Imperial_7"
+			"GFX_portrait_Generic_Imperial_8"
+			
+			"GFX_portrait_Generic_Stormtrooper_1" 
+			"GFX_portrait_Generic_Stormtrooper_2" 
+			"GFX_portrait_Generic_Stormtrooper_5" 			
+			"GFX_portrait_Generic_Stormtrooper_6"
+		}
+		female = {
+			"GFX_portrait_Generic_Imperial_Female_1"
+		}	
+	}
+	
+	navy = {
+		male = {
+			"GFX_portrait_Generic_Imperial_1"
+			"GFX_portrait_Generic_Imperial_2"
+			"GFX_portrait_Generic_Imperial_3"
+			"GFX_portrait_Generic_Imperial_8"
+			
+			"GFX_portrait_Generic_Tie_Pilot"
+		}
+		female = {
+			"GFX_portrait_Generic_Imperial_Female_1"
+			
+			"GFX_portrait_Generic_Tie_Pilot"
+		}	
+	}
+}
+
+KAE = {
+	army = {
+		male = {
+			"GFX_portrait_Generic_Imperial_1"
+			"GFX_portrait_Generic_Imperial_2"
+			"GFX_portrait_Generic_Imperial_3"
+			"GFX_portrait_Generic_Imperial_8"
+			
+			"GFX_portrait_Generic_Stormtrooper_1" 
+			"GFX_portrait_Generic_Stormtrooper_2"
+			"GFX_portrait_Generic_Stormtrooper_4" 
+			"GFX_portrait_Generic_Stormtrooper_5" 			
+			"GFX_portrait_Generic_Stormtrooper_6"
+		}
+		female = {
+			"GFX_portrait_Generic_Imperial_Female_1"
+		}	
+	}
+	
+	navy = {
+		male = {
+			"GFX_portrait_Generic_Imperial_Kashyyyk"
+			
+			"GFX_portrait_Generic_Imperial_1"
+			"GFX_portrait_Generic_Imperial_2"
+			"GFX_portrait_Generic_Imperial_3"
+			"GFX_portrait_Generic_Imperial_8"
+			
+			"GFX_portrait_Generic_Tie_Pilot"
+		}
+		female = {
+			"GFX_portrait_Generic_Imperial_Female_1"
+			
+			"GFX_portrait_Generic_Tie_Pilot"
+		}	
+	}
+}
+
+LOT = {
+	army = {
+		male = {
+			"GFX_portrait_Generic_Imperial_1"
+			"GFX_portrait_Generic_Imperial_2"
+			"GFX_portrait_Generic_Imperial_3"
+			"GFX_portrait_Generic_Imperial_5"
+			"GFX_portrait_Generic_Imperial_6"
+			"GFX_portrait_Generic_Imperial_7"
+			
+			"GFX_portrait_Generic_Stormtrooper_1"
+			"GFX_portrait_Generic_Stormtrooper_5"
+			"GFX_portrait_Generic_Stormtrooper_6"
+			
+			"GFX_portrait_Generic_PatrolTrooper" 
+		}
+		female = {
+			"GFX_portrait_Generic_Imperial_Female_1"
+		}	
+	}
+	
+	navy = {
+		male = {
+			"GFX_portrait_Generic_Imperial_1"
+			"GFX_portrait_Generic_Imperial_2"
+			"GFX_portrait_Generic_Imperial_3"
+			"GFX_portrait_Generic_Imperial_8"
+			
+			"GFX_portrait_Generic_Tie_Pilot"
+		}
+		female = {
+			"GFX_portrait_Generic_Imperial_Female_1"
+			
+			"GFX_portrait_Generic_Tie_Pilot"
+		}	
+	}
+}
+
+KAM = {
+	army = {
+		male = {
+			"GFX_portrait_Generic_Imperial_1"
+			"GFX_portrait_Generic_Imperial_2"
+			"GFX_portrait_Generic_Imperial_3"
+			"GFX_portrait_Generic_Imperial_5"
+			"GFX_portrait_Generic_Imperial_6"
+			"GFX_portrait_Generic_Imperial_7"
+			"GFX_portrait_Generic_Imperial_8"
+			
+			"GFX_portrait_Generic_Stormtrooper_1"
+			"GFX_portrait_Generic_Stormtrooper_2"
+			"GFX_portrait_Generic_Stormtrooper_5"
+		}
+		female = {
+			"GFX_portrait_Generic_Imperial_Female_1"
+		}	
+	}
+	
+	navy = {
+		male = {
+			"GFX_portrait_Generic_Imperial_1"
+			"GFX_portrait_Generic_Imperial_2"
+			"GFX_portrait_Generic_Imperial_3"
+			"GFX_portrait_Generic_Imperial_8"
+			
+			"GFX_portrait_Generic_Tie_Pilot"
+		}
+		female = {
+			"GFX_portrait_Generic_Imperial_Female_1"
+			
+			"GFX_portrait_Generic_Tie_Pilot"
+		}	
+	}
+}
+
+MUN = {
+	army = {
+		male = {
+			"GFX_portrait_Generic_Imperial_5"
+			"GFX_portrait_Generic_Imperial_6"
+			"GFX_portrait_Generic_Imperial_7"
+			
+			"GFX_portrait_Generic_Stormtrooper_1" 
+			"GFX_portrait_Generic_Stormtrooper_3" 
+			"GFX_portrait_Generic_Stormtrooper_4"
+			
+			"GFX_portrait_Generic_PatrolTrooper"
+			
+			"GFX_portrait_Generic_Snowtrooper"
+		}
+		female = {
+			"GFX_portrait_Generic_Imperial_Female_1"	
+			
+			"GFX_portrait_Generic_Stormtrooper_1" 
+			"GFX_portrait_Generic_Stormtrooper_3" 
+			"GFX_portrait_Generic_Stormtrooper_4"
+			
+			"GFX_portrait_Generic_PatrolTrooper"
+			
+			"GFX_portrait_Generic_Snowtrooper"
+		}	
+	}
+	
+	navy = {
+		male = {
+			"GFX_portrait_Generic_Imperial_1"
+			"GFX_portrait_Generic_Imperial_2"
+			"GFX_portrait_Generic_Imperial_3"
+			"GFX_portrait_Generic_Imperial_8"
+			
+			"GFX_portrait_Generic_Tie_Pilot"
+		}
+		female = {
+			"GFX_portrait_Generic_Imperial_Female_1"
+			
+			"GFX_portrait_Generic_Tie_Pilot"
+		}	
+	}
+}
+
+SCA = {
+	army = {
+		male = {
+			"GFX_portrait_Generic_Imperial_1"
+			"GFX_portrait_Generic_Imperial_2"
+			"GFX_portrait_Generic_Imperial_8"
+			
+			"GFX_portrait_Generic_Stormtrooper_1" 
+			"GFX_portrait_Generic_Stormtrooper_2"
+			
+			"GFX_portrait_Generic_Shoretrooper_1"
+			"GFX_portrait_Generic_Shoretrooper_2"
+		}
+		female = {
+			"GFX_portrait_Generic_Imperial_Female_1"
+			
+			"GFX_portrait_Generic_Stormtrooper_1" 
+			"GFX_portrait_Generic_Stormtrooper_2"
+			
+			"GFX_portrait_Generic_Shoretrooper_1"
+			"GFX_portrait_Generic_Shoretrooper_2"
+		}	
+	}
+	
+	navy = {
+		male = {
+			"GFX_portrait_Generic_Imperial_1"
+			"GFX_portrait_Generic_Imperial_2"
+			"GFX_portrait_Generic_Imperial_3"
+			"GFX_portrait_Generic_Imperial_8"
+			
+			"GFX_portrait_Generic_Tie_Pilot"
+		}
+		female = {
+			"GFX_portrait_Generic_Imperial_Female_1"
+			
+			"GFX_portrait_Generic_Tie_Pilot"
+		}	
+	}
+}
+
+PAR = {
+	army = {
+		male = {
+			"GFX_portrait_Mazzer_portrait"
+			"GFX_portrait_Generic_Rebel_1"
+			"GFX_portrait_Generic_Rebel_2"
+			"GFX_portrait_Generic_Rebel_4"	
+			"GFX_portrait_Generic_Quarren_Scum_1"
+		}
+		female = {
+			"GFX_portrait_Generic_Rebel_2_Desert"
+		}	
+	}
+	
+	navy = {
+		male = {
+			"GFX_portrait_Mazzer_portrait"
+			"GFX_portrait_Generic_Rebel_4"	
+			"GFX_portrait_Generic_Rebel_5"	
+			"GFX_portrait_Generic_Quarren_Scum_1"
+		}
+		female = {
+			"GFX_portrait_Generic_Rebel_2_Desert"
+		}
+	}
+}
+
+NAB = {
+	political = {
+		radical = {
+			male = {
+				"GFX_portrait_Generic_Human_Senator_1"
+				"gfx/leaders/Generics/HumanSenator2.png"
+				"gfx/leaders/Generics/HumanSenator4.png"
+				"gfx/leaders/Generics/HumanSenator5.png"
+				"GFX_portrait_Generic_Glup_Shitto_1"
+				"GFX_portrait_Generic_Glup_Shitto_2"
+				"GFX_portrait_Generic_Glup_Shitto_3"
+			}
+			
+			female = {
+				"gfx/leaders/Generics/HumanSenator6.png"
+			}
+		}
+		republican = {
+			male = { 
+				"GFX_portrait_Generic_Human_Senator_1"
+				"gfx/leaders/Generics/HumanSenator2.png"
+				"gfx/leaders/Generics/HumanSenator4.png"
+				"gfx/leaders/Generics/HumanSenator5.png"
+				"GFX_portrait_Generic_Glup_Shitto_1"
+				"GFX_portrait_Generic_Glup_Shitto_2"
+				"GFX_portrait_Generic_Glup_Shitto_3"
+			}
+			
+			female = {
+				"gfx/leaders/Generics/HumanSenator6.png"
+			}
+		}
+		neutrality = {
+			male = { 
+				"GFX_portrait_Generic_Human_Senator_1"
+				"gfx/leaders/Generics/HumanSenator2.png"
+				"gfx/leaders/Generics/HumanSenator4.png"
+				"gfx/leaders/Generics/HumanSenator5.png"
+				"GFX_portrait_Generic_Glup_Shitto_1"
+				"GFX_portrait_Generic_Glup_Shitto_2"
+				"GFX_portrait_Generic_Glup_Shitto_3"
+			}
+			
+			female = {
+				"gfx/leaders/Generics/HumanSenator6.png"
+			}
+		}
+		imperial = {
+			male = { 
+				"GFX_portrait_Generic_Imperial_1"
+				"GFX_portrait_Generic_Imperial_2"
+				"GFX_portrait_Generic_Imperial_3"
+				"GFX_portrait_Generic_Imperial_4"
+				"GFX_portrait_Generic_Imperial_5"
+				"GFX_portrait_Generic_Imperial_6"
+				
+				"GFX_portrait_Generic_Imperial_8"
+			}
+			female = {
+				"GFX_portrait_Generic_Imperial_Female_1"
+			}	
+		}
+	}
+	army = {
+		male = {
+			
+		}
+		female = {
+
+		}
+	}
+	
+	navy = {
+		male = {
+			
+		}
+		female = {
+
+		}
+	}
+}
+
+REB_alliance = {
+	political = {
+		radical = {
+			male = { 
+				"GFX_portrait_Generic_Human_Senator_1"
+				"gfx/leaders/Generics/HumanSenator2.png"
+				"gfx/leaders/Generics/HumanSenator4.png"
+				"gfx/leaders/Generics/HumanSenator5.png"
+				"GFX_portrait_Generic_Glup_Shitto_1"
+				"GFX_portrait_Generic_Glup_Shitto_2"
+				"GFX_portrait_Generic_Glup_Shitto_3"
+			}
+			
+			female = {
+				"gfx/leaders/Generics/HumanSenator6.png"
+			}
+		}
+		republican = {
+			male = { 
+				"GFX_portrait_Generic_Human_Senator_1"
+				"gfx/leaders/Generics/HumanSenator2.png"
+				"gfx/leaders/Generics/HumanSenator4.png"
+				"gfx/leaders/Generics/HumanSenator5.png"
+				"GFX_portrait_Generic_Glup_Shitto_1"
+				"GFX_portrait_Generic_Glup_Shitto_2"
+				"GFX_portrait_Generic_Glup_Shitto_3"
+			}
+			
+			female = {
+				"gfx/leaders/Generics/HumanSenator6.png"
+			}
+		}
+	}
+	army = {
+		male = {
+			"GFX_portrait_Generic_Rebel_1"
+			"GFX_portrait_Generic_Rebel_2"
+			"GFX_portrait_Generic_Rebel_3"
+			"GFX_portrait_Generic_Rebel_4"
+			"GFX_portrait_Generic_Rebel_Officer1"
+			"GFX_portrait_Generic_Rebel_Officer2"
+			"GFX_portrait_Generic_Rebel_Officer3"
+		}
+		female = {
+
+		}
+	}
+	
+	navy = {
+		male = {
+			"GFX_portrait_Generic_Rebel_Officer1"
+			"GFX_portrait_Generic_Rebel_Officer2"
+			"GFX_portrait_Generic_Rebel_Officer3"
+		}
+		female = {
+
+		}
+	}
+}
+ALD = {
+	political = {
+		radical = {
+			male = { 
+				"GFX_portrait_Generic_Human_Senator_1"
+				"gfx/leaders/Generics/HumanSenator2.png"
+				"gfx/leaders/Generics/HumanSenator4.png"
+				"gfx/leaders/Generics/HumanSenator5.png"
+				"GFX_portrait_Generic_Glup_Shitto_1"
+				"GFX_portrait_Generic_Glup_Shitto_2"
+				"GFX_portrait_Generic_Glup_Shitto_3"
+			}
+			
+			female = {
+				"gfx/leaders/Generics/HumanSenator6.png"
+			}
+		}
+		republican = {
+			male = { 
+				"GFX_portrait_Generic_Human_Senator_1"
+				"gfx/leaders/Generics/HumanSenator2.png"
+				"gfx/leaders/Generics/HumanSenator4.png"
+				"gfx/leaders/Generics/HumanSenator5.png"
+				"GFX_portrait_Generic_Glup_Shitto_1"
+				"GFX_portrait_Generic_Glup_Shitto_2"
+				"GFX_portrait_Generic_Glup_Shitto_3"
+			}
+			
+			female = {
+				"gfx/leaders/Generics/HumanSenator6.png"
+			}
+		}
+	}
+	army = {
+		male = {
+			"GFX_portrait_Generic_Rebel_Officer1"
+			"GFX_portrait_Generic_Rebel_Officer2"
+			"GFX_portrait_Generic_Rebel_Officer3"
+			
+		}
+		female = {
+
+		}
+	}
+	
+	navy = {
+		male = {
+			"GFX_portrait_Generic_Rebel_Officer1"
+			"GFX_portrait_Generic_Rebel_Officer2"
+			"GFX_portrait_Generic_Rebel_Officer3"
+		}
+		female = {
+
+		}
+	}
+}
+CHA = {
+	political = {
+		radical = {
+			male = { 
+				"GFX_portrait_Generic_Human_Senator_1"
+				"gfx/leaders/Generics/HumanSenator2.png"
+				"gfx/leaders/Generics/HumanSenator4.png"
+				"gfx/leaders/Generics/HumanSenator5.png"
+				"GFX_portrait_Generic_Glup_Shitto_1"
+				"GFX_portrait_Generic_Glup_Shitto_2"
+				"GFX_portrait_Generic_Glup_Shitto_3"
+			}
+			
+			female = {
+				"gfx/leaders/Generics/HumanSenator6.png"
+			}
+		}
+		republican = {
+			male = { 
+				"GFX_portrait_Generic_Human_Senator_1"
+				"gfx/leaders/Generics/HumanSenator2.png"
+				"gfx/leaders/Generics/HumanSenator4.png"
+				"gfx/leaders/Generics/HumanSenator5.png"
+				"GFX_portrait_Generic_Glup_Shitto_1"
+				"GFX_portrait_Generic_Glup_Shitto_2"
+				"GFX_portrait_Generic_Glup_Shitto_3"
+			}
+			
+			female = {
+				"gfx/leaders/Generics/HumanSenator6.png"
+			}
+		}
+	}
+	army = {
+		male = {
+			"GFX_portrait_Generic_Rebel_Officer1"
+			"GFX_portrait_Generic_Rebel_Officer2"
+			"GFX_portrait_Generic_Rebel_Officer3"
+		}
+		female = {
+
+		}	
+	}
+	
+	navy = {
+		male = {
+			"GFX_portrait_Generic_Rebel_Officer1"
+			"GFX_portrait_Generic_Rebel_Officer2"
+			"GFX_portrait_Generic_Rebel_Officer3"
+		}
+		female = {
+
+		}
+	}
+}
+MAS = {
+	political = {
+		radical = {
+			male = { 
+				"GFX_portrait_Generic_Human_Senator_1"
+				"gfx/leaders/Generics/HumanSenator2.png"
+				"gfx/leaders/Generics/HumanSenator4.png"
+				"gfx/leaders/Generics/HumanSenator5.png"
+				"GFX_portrait_Generic_Glup_Shitto_1"
+				"GFX_portrait_Generic_Glup_Shitto_2"
+				"GFX_portrait_Generic_Glup_Shitto_3"
+			}
+			
+			female = {
+				"gfx/leaders/Generics/HumanSenator6.png"
+			}
+		}
+		republican = {
+			male = { 
+				"GFX_portrait_Generic_Human_Senator_1"
+				"gfx/leaders/Generics/HumanSenator2.png"
+				"gfx/leaders/Generics/HumanSenator4.png"
+				"gfx/leaders/Generics/HumanSenator5.png"
+				"GFX_portrait_Generic_Glup_Shitto_1"
+				"GFX_portrait_Generic_Glup_Shitto_2"
+				"GFX_portrait_Generic_Glup_Shitto_3"
+			}
+			
+			female = {
+				"gfx/leaders/Generics/HumanSenator6.png"
+			}
+		}
+	}
+	army = {
+		male = {
+			"GFX_portrait_Generic_Rebel_1"
+			"GFX_portrait_Generic_Rebel_2"
+			"GFX_portrait_Generic_Rebel_3"
+			"GFX_portrait_Generic_Rebel_4"
+			"GFX_portrait_Generic_Rebel_5"
+			"GFX_portrait_Generic_Rebel_2_Desert"
+			"GFX_portrait_Generic_Rebel_3_Desert"
+		}
+		female = {
+			"GFX_portrait_Generic_Rebel_2_Urban"
+		}	
+	}
+	
+	navy = {
+		male = {
+			"GFX_portrait_Generic_Rebel_Officer1"
+			"GFX_portrait_Generic_Rebel_Officer2"
+			"GFX_portrait_Generic_Rebel_Officer3"
+		}
+		female = {
+
+		}
+	}
+}
+CRL = {
+	political = {
+		radical = {
+			male = { 
+				"GFX_portrait_Generic_Human_Senator_1"
+				"gfx/leaders/Generics/HumanSenator2.png"
+				"gfx/leaders/Generics/HumanSenator4.png"
+				"gfx/leaders/Generics/HumanSenator5.png"
+				"GFX_portrait_Generic_Glup_Shitto_1"
+				"GFX_portrait_Generic_Glup_Shitto_2"
+				"GFX_portrait_Generic_Glup_Shitto_3"
+			}
+			
+			female = {
+				"gfx/leaders/Generics/HumanSenator6.png"
+			}
+		}
+		republican = {
+			male = { 
+				"GFX_portrait_Generic_Human_Senator_1"
+				"gfx/leaders/Generics/HumanSenator2.png"
+				"gfx/leaders/Generics/HumanSenator4.png"
+				"gfx/leaders/Generics/HumanSenator5.png"
+				"GFX_portrait_Generic_Glup_Shitto_1"
+				"GFX_portrait_Generic_Glup_Shitto_2"
+				"GFX_portrait_Generic_Glup_Shitto_3"
+			}
+			
+			female = {
+				"gfx/leaders/Generics/HumanSenator6.png"
+			}
+		}
+	}
+	army = {
+		male = {
+			"GFX_portrait_Generic_Rebel_1"
+			"GFX_portrait_Generic_Rebel_2"
+			"GFX_portrait_Generic_Rebel_3"
+			"GFX_portrait_Generic_Rebel_4"
+			"GFX_portrait_Generic_Rebel_5"
+			"GFX_portrait_Generic_Rebel_2_Desert"
+			"GFX_portrait_Generic_Rebel_3_Desert"
+		}
+		female = {
+			"GFX_portrait_Generic_Rebel_2_Urban"
+		}	
+	}
+	
+	navy = {
+		male = {
+			"GFX_portrait_Generic_Rebel_Officer1"
+			"GFX_portrait_Generic_Rebel_Officer2"
+			"GFX_portrait_Generic_Rebel_Officer3"
+		}
+		female = {
+
+		}
+	}
+}
+KOT = {
+	political = {
+		radical = {
+			male = { 
+				"GFX_portrait_Generic_Human_Senator_1"
+				"gfx/leaders/Generics/HumanSenator2.png"
+				"gfx/leaders/Generics/HumanSenator4.png"
+				"gfx/leaders/Generics/HumanSenator5.png"
+				"GFX_portrait_Generic_Glup_Shitto_1"
+				"GFX_portrait_Generic_Glup_Shitto_2"
+				"GFX_portrait_Generic_Glup_Shitto_3"
+			}
+			
+			female = {
+				"gfx/leaders/Generics/HumanSenator6.png"
+			}
+		}
+		republican = {
+			male = { 
+				"GFX_portrait_Generic_Human_Senator_1"
+				"gfx/leaders/Generics/HumanSenator2.png"
+				"gfx/leaders/Generics/HumanSenator4.png"
+				"gfx/leaders/Generics/HumanSenator5.png"
+				"GFX_portrait_Generic_Glup_Shitto_1"
+				"GFX_portrait_Generic_Glup_Shitto_2"
+				"GFX_portrait_Generic_Glup_Shitto_3"
+			}
+			
+			female = {
+				"gfx/leaders/Generics/HumanSenator6.png"
+			}
+		}
+	}
+	army = {
+		male = {
+			"GFX_portrait_Generic_Rebel_1"
+			"GFX_portrait_Generic_Rebel_2"
+			"GFX_portrait_Generic_Rebel_4"
+			"GFX_portrait_Generic_Rebel_2_Urban"
+			"GFX_portrait_Generic_Rebel_3_Urban"
+			"GFX_portrait_Generic_Kota_Milita_1"
+		}
+		female = {
+			"GFX_portrait_Generic_Rebel_2_Urban"
+		}
+	}
+	
+	navy = {
+		male = {
+			"GFX_portrait_Generic_Rebel_2_Urban"
+			"GFX_portrait_Generic_Rebel_3_Urban"
+			"GFX_portrait_Generic_Kota_Milita_1"
+			"GFX_portrait_Generic_Rebel_3_Urban"
+		}
+		female = {
+			"GFX_portrait_Generic_Rebel_2_Urban"
+		}
+	}
+}
+SPE = {
+	political = {
+		radical = {
+			male = { 
+				"GFX_portrait_Generic_Human_Senator_1"
+				"gfx/leaders/Generics/HumanSenator2.png"
+				"gfx/leaders/Generics/HumanSenator4.png"
+				"gfx/leaders/Generics/HumanSenator5.png"
+				"GFX_portrait_Generic_Glup_Shitto_1"
+				"GFX_portrait_Generic_Glup_Shitto_2"
+				"GFX_portrait_Generic_Glup_Shitto_3"
+			}
+			
+			female = {
+				"gfx/leaders/Generics/HumanSenator6.png"
+			}
+		}
+		republican = {
+			male = { 
+				"GFX_portrait_Generic_Human_Senator_1"
+				"gfx/leaders/Generics/HumanSenator2.png"
+				"gfx/leaders/Generics/HumanSenator4.png"
+				"gfx/leaders/Generics/HumanSenator5.png"
+				"GFX_portrait_Generic_Glup_Shitto_1"
+				"GFX_portrait_Generic_Glup_Shitto_2"
+				"GFX_portrait_Generic_Glup_Shitto_3"
+			}
+			
+			female = {
+				"gfx/leaders/Generics/HumanSenator6.png"
+			}
+		}
+	}
+	army = {
+		male = {
+			"GFX_portrait_Generic_Rebel_1"
+			"GFX_portrait_Generic_Rebel_2_Urban"
+			"GFX_portrait_Generic_Rebel_3_Urban"
+			"GFX_portrait_Generic_Spectre_Cell_1"
+		}
+		female = {
+			"GFX_portrait_Generic_Spectre_Cell_1"
+			"GFX_portrait_Generic_Rebel_2_Urban"
+		}
+	}
+	
+	navy = {
+		male = {
+			"GFX_portrait_Generic_Spectre_Cell_1"
+			"GFX_portrait_Generic_Rebel_2_Urban"
+			"GFX_portrait_Generic_Rebel_3_Urban"
+			"GFX_portrait_Generic_Rebel_3_Urban"
+		}
+		female = {
+			"GFX_portrait_Generic_Spectre_Cell_1"
+			"GFX_portrait_Generic_Rebel_2_Urban"
+		}
+	}
+}
+
+	### MANDALORIAN GENERICS ###
+
+MDP = {
+	political = {
+		radical = {
+			male = {
+				"GFX_portrait_Generic_Mandalorian_1"
+				"GFX_portrait_Generic_Mandalorian_2"				
+			}
+			
+			female = {
+				"GFX_portrait_Generic_Mandalorian_Fem_1"
+				"GFX_portrait_Generic_Mandalorian_Fem_2"
+			}
+		}
+		republican = {
+			male = { 
+				"GFX_portrait_Generic_Mandalorian_1"
+				"GFX_portrait_Generic_Mandalorian_2"
+			}
+			female = {
+				"GFX_portrait_Generic_Mandalorian_Fem_1"
+				"GFX_portrait_Generic_Mandalorian_Fem_2"
+			}
+		}
+		imperial = {
+			male = { 
+				"GFX_portrait_Generic_Imperial_Mandalorian_1" 
+			}
+			female = {
+				"GFX_portrait_Generic_Imperial_Mandalorian_1" 
+			}
+		}
+		neutrality = {
+			male = {
+				"GFX_portrait_Generic_Mandalorian_1"
+				"GFX_portrait_Generic_Mandalorian_2"
+				
+			}
+			female = {
+				"GFX_portrait_Generic_Mandalorian_Fem_1"
+				"GFX_portrait_Generic_Mandalorian_Fem_2"
+			}
+		}
+	}
+	army = {
+		male = {
+			"GFX_portrait_Generic_Mandalorian_1"
+			"GFX_portrait_Generic_Mandalorian_2"
+		}
+		female = {
+			"GFX_portrait_Generic_Mandalorian_Fem_1"
+			"GFX_portrait_Generic_Mandalorian_Fem_2"
+		}
+	}
+	
+	navy = {
+		male = {
+			"GFX_portrait_Generic_Mandalorian_1"
+			"GFX_portrait_Generic_Mandalorian_2"
+		}
+		female = {
+			"GFX_portrait_Generic_Mandalorian_Fem_1"
+			"GFX_portrait_Generic_Mandalorian_Fem_2"
+		}
+	}
+}
+MDP_EMP = {
+	political = {
+		radical = {
+			male = {
+				"GFX_portrait_Generic_Mandalorian_1"
+				"GFX_portrait_Generic_Mandalorian_2"				
+			}
+			
+			female = {
+				"GFX_portrait_Generic_Mandalorian_Fem_1"
+				"GFX_portrait_Generic_Mandalorian_Fem_2"
+			}
+		}
+		republican = {
+			male = { 
+				"GFX_portrait_Generic_Mandalorian_1"
+				"GFX_portrait_Generic_Mandalorian_2"
+			}
+			female = {
+				"GFX_portrait_Generic_Mandalorian_Fem_1"
+				"GFX_portrait_Generic_Mandalorian_Fem_2"
+			}
+		}
+		imperial = {
+			male = { 
+				"GFX_portrait_Generic_Imperial_Mandalorian_1" 
+			}
+			female = {
+				"GFX_portrait_Generic_Imperial_Mandalorian_1" 
+			}
+		}
+		neutrality = {
+			male = {
+				"GFX_portrait_Generic_Mandalorian_1"
+				"GFX_portrait_Generic_Mandalorian_2"
+				
+			}
+			female = {
+				"GFX_portrait_Generic_Mandalorian_Fem_1"
+				"GFX_portrait_Generic_Mandalorian_Fem_2"
+			}
+		}
+	}
+	army = {
+		male = {
+			"GFX_portrait_Generic_Imperial_1"
+			"GFX_portrait_Generic_Imperial_2"
+			"GFX_portrait_Generic_Imperial_3"
+			
+			"GFX_portrait_Generic_Imperial_8"
+			
+			"GFX_portrait_Generic_Imperial_Mandalorian_1" 
+			
+			"GFX_portrait_Generic_Mandalorian_1"
+			"GFX_portrait_Generic_Mandalorian_2"
+			
+			"GFX_portrait_Generic_Stormtrooper_1" 
+			"GFX_portrait_Generic_Stormtrooper_2" 
+			"GFX_portrait_Generic_Stormtrooper_3" 
+			"GFX_portrait_Generic_Stormtrooper_4" 
+			"GFX_portrait_Generic_Stormtrooper_5" 
+			"GFX_portrait_Generic_Stormtrooper_6"
+		}
+		female = {
+			"GFX_portrait_Generic_Imperial_Mandalorian_1" 
+			
+			"GFX_portrait_Generic_Mandalorian_Fem_1"
+			"GFX_portrait_Generic_Mandalorian_Fem_2"
+		}
+	}
+	
+	navy = {
+		male = {
+			"GFX_portrait_Generic_Imperial_1"
+			"GFX_portrait_Generic_Imperial_2"
+			"GFX_portrait_Generic_Imperial_3"
+			
+			"GFX_portrait_Generic_Imperial_8"
+			"GFX_portrait_Generic_Tie_Pilot"
+			"GFX_portrait_Generic_Imperial_Mandalorian_1" 
+		}
+		female = {
+			"GFX_portrait_Generic_Imperial_Mandalorian_1"
+			"GFX_portrait_Generic_Tie_Pilot"
+		}
+	}
+}
+MND = {
+	political = {
+		radical = {
+			male = {
+				"GFX_portrait_Generic_MandalorianMND1"
+				"GFX_portrait_Generic_MandalorianMND2"			
+			}
+		}
+		republican = {
+			male = { 
+				"GFX_portrait_Generic_MandalorianMND1"
+				"GFX_portrait_Generic_MandalorianMND2"	
+				"GFX_portrait_Generic_MandalorianKLV2"		
+			}
+		}
+		imperial = {
+			male = { 
+				"GFX_portrait_Generic_Imperial_Mandalorian_1" 
+			}
+		}
+		neutrality = {
+			male = {
+				"GFX_portrait_Generic_MandalorianMND1"
+				"GFX_portrait_Generic_MandalorianMND2"	
+			}
+		}
+	}
+	army = {
+		male = {
+			"GFX_portrait_Generic_MandalorianMND1"
+			"GFX_portrait_Generic_MandalorianMND2"
+			"GFX_portrait_Generic_MandalorianKLV2"		
+		}
+		female = {
+			"GFX_portrait_Generic_MandalorianMND1"
+			"GFX_portrait_Generic_MandalorianMND2"
+		}
+	}
+	
+	navy = {
+		male = {
+			"GFX_portrait_Generic_MandalorianKLV2"
+		}
+
+	}
+}
+
+	### CRD ###
+
+CRD = {
+	political = {
+		radical = {
+			male = {
+				"GFX_portrait_Generic_MandalorianCRD3"
+				"GFX_portrait_Generic_MandalorianCRD4"			
+			}
+		}
+		republican = {
+			male = { 
+				"GFX_portrait_Generic_MandalorianCRD1"
+				"GFX_portrait_Generic_MandalorianCRD2"
+			}
+		}
+		imperial = {
+			male = { 
+				"GFX_portrait_Generic_Imperial_Mandalorian_1" 
+			}
+
+		}
+		neutrality = {
+			male = {
+				"GFX_portrait_Generic_MandalorianCRD1"
+				"GFX_portrait_Generic_MandalorianCRD2"
+				"GFX_portrait_Generic_MandalorianCRD3"
+				"GFX_portrait_Generic_MandalorianCRD4"		
+			}
+		}
+	}
+	army = {
+		male = {
+			"GFX_portrait_Generic_MandalorianCRD1"
+			"GFX_portrait_Generic_MandalorianCRD2"
+			"GFX_portrait_Generic_MandalorianCRD3"
+			"GFX_portrait_Generic_MandalorianCRD4"
+		}
+	}
+	navy = {
+		male = {
+			"GFX_portrait_Generic_MandalorianCRD1"
+			"GFX_portrait_Generic_MandalorianCRD2"
+			"GFX_portrait_Generic_MandalorianCRD3"
+			"GFX_portrait_Generic_MandalorianCRD4"
+		}
+	}
+}
+
+	### KLV ###
+
+KLV = {
+	political = {
+		radical = {
+			male = {
+				"GFX_portrait_Generic_MandalorianKLV1"
+				"GFX_portrait_Generic_MandalorianKLV2"				
+			}
+		}
+		republican = {
+			male = { 
+				"GFX_portrait_Generic_MandalorianKLV1"
+				"GFX_portrait_Generic_MandalorianKLV2"
+			}
+		}
+		imperial = {
+			male = { 
+				"GFX_portrait_Generic_Imperial_Mandalorian_1" 
+			}
+
+		}
+		neutrality = {
+			male = {
+				"GFX_portrait_Generic_MandalorianKLV1"
+				"GFX_portrait_Generic_MandalorianKLV2"
+			}
+		}
+	}
+	army = {
+		male = {
+			"GFX_portrait_Generic_MandalorianKLV1"
+			"GFX_portrait_Generic_MandalorianKLV2"
+		}
+	}
+	navy = {
+		male = {
+			"GFX_portrait_Generic_MandalorianKLV1"
+			"GFX_portrait_Generic_MandalorianKLV2"
+		}
+	}
+}
+
+	### GRG ###
+
+GRG = {
+	political = {
+		radical = {
+			male = {
+				"GFX_portrait_Generic_MandalorianGRG1"
+				"GFX_portrait_Generic_MandalorianGRG2"	
+				"GFX_portrait_Generic_MandalorianCRD1"
+				"GFX_portrait_Generic_MandalorianCRD2"				
+			}
+		}
+		republican = {
+			male = { 
+				"GFX_portrait_Generic_MandalorianGRG1"
+				"GFX_portrait_Generic_MandalorianGRG2"	
+				"GFX_portrait_Generic_MandalorianCRD1"
+				"GFX_portrait_Generic_MandalorianCRD2"
+			}
+		}
+		imperial = {
+			male = { 
+				"GFX_portrait_Generic_Imperial_Mandalorian_1" 
+			}
+
+		}
+		neutrality = {
+			male = {
+				"GFX_portrait_Generic_MandalorianGRG1"
+				"GFX_portrait_Generic_MandalorianGRG2"	
+				"GFX_portrait_Generic_MandalorianCRD1"
+				"GFX_portrait_Generic_MandalorianCRD2"
+			}
+		}
+	}
+	army = {
+		male = {
+			"GFX_portrait_Generic_MandalorianGRG1"
+			"GFX_portrait_Generic_MandalorianGRG2"	
+			"GFX_portrait_Generic_MandalorianCRD1"
+			"GFX_portrait_Generic_MandalorianCRD2"
+		}
+	}
+	navy = {
+		male = {
+			"GFX_portrait_Generic_MandalorianGRG1"
+			"GFX_portrait_Generic_MandalorianGRG2"	
+			"GFX_portrait_Generic_MandalorianCRD1"
+			"GFX_portrait_Generic_MandalorianCRD2"
+		}
+	}
+}
+
+	### KWN ###
+
+KWN = {
+	political = {
+		radical = {
+			male = {
+				"GFX_portrait_Generic_MandalorianKWN1"
+				"GFX_portrait_Generic_MandalorianKWN2"				
+			}
+		}
+		republican = {
+			male = { 
+				"GFX_portrait_Generic_MandalorianKWN1"
+				"GFX_portrait_Generic_MandalorianKWN2"
+			}
+		}
+		imperial = {
+			male = { 
+				"GFX_portrait_Generic_Imperial_Mandalorian_1" 
+			}
+
+		}
+		neutrality = {
+			male = {
+				"GFX_portrait_Generic_MandalorianKWN1"
+				"GFX_portrait_Generic_MandalorianKWN2"
+			}
+		}
+	}
+	army = {
+		male = {
+			"GFX_portrait_Generic_MandalorianKWN1"
+			"GFX_portrait_Generic_MandalorianKWN2"
+		}
+	}
+	navy = {
+		male = {
+			"GFX_portrait_Generic_MandalorianKWN1"
+			"GFX_portrait_Generic_MandalorianKWN2"
+		}
+	}
+}
+
+BSP = {
+	army = {
+		male = {
+			"GFX_portrait_Generic_Bespin_Pilot_1"
+			"GFX_portrait_Generic_Rebel_2_Urban"
+			"GFX_portrait_Generic_Rebel_3_Urban"
+			
+			"GFX_portrait_Generic_Human_Scum_1"
+		}
+		female = {
+			"GFX_portrait_Generic_Bespin_Pilot_1"
+			"GFX_portrait_Generic_Rebel_2_Urban"
+		}
+	}
+	
+	navy = {
+		male = {
+			"GFX_portrait_Generic_Bespin_Pilot_1"
+			"GFX_portrait_Generic_Rebel_2_Urban"
+			"GFX_portrait_Generic_Rebel_3_Urban"
+			
+			"GFX_portrait_Generic_Human_Scum_1"
+		}
+		female = {
+			"GFX_portrait_Generic_Bespin_Pilot_1"
+			"GFX_portrait_Generic_Rebel_2_Urban"
+		}
+	}
+}
+
+MON = {
+	army = {
+		male = {
+			"GFX_portrait_Generic_Mon_Calamari_1"
+			"GFX_portrait_Generic_Mon_Calamari_2"
+			"GFX_portrait_Generic_Mon_Calamari_3"
+			"GFX_portrait_Generic_Mon_Calamari_4"
+			
+			"GFX_portrait_Generic_Quarren_Gray"
+			"GFX_portrait_Generic_Quarren_Blue"
+			"GFX_portrait_Generic_Quarren_Red"
+		}
+		female = {
+			"GFX_portrait_Generic_Mon_Calamari_2"
+			"GFX_portrait_Generic_Mon_Calamari_3"
+		}
+	}
+	
+	navy = {
+		male = {
+			"GFX_portrait_Generic_Mon_Calamari_1"
+			"GFX_portrait_Generic_Mon_Calamari_2"
+			"GFX_portrait_Generic_Mon_Calamari_3"
+			"GFX_portrait_Generic_Mon_Calamari_4"
+		}
+		female = {
+			"GFX_portrait_Generic_Mon_Calamari_2"
+			"GFX_portrait_Generic_Mon_Calamari_3"
+		}
+	}
+	
+	political = {
+		radical = {
+			male = {
+				"GFX_portrait_Generic_Mon_Calamari_1"
+				"GFX_portrait_Generic_Mon_Calamari_2"
+				"GFX_portrait_Generic_Mon_Calamari_3"
+				"GFX_portrait_Generic_Mon_Calamari_4"
+				
+				"GFX_portrait_Generic_Quarren_Gray"
+				"GFX_portrait_Generic_Quarren_Blue"
+				"GFX_portrait_Generic_Quarren_Red"
+			}
+			female = {
+				"GFX_portrait_Generic_Mon_Calamari_2"
+				"GFX_portrait_Generic_Mon_Calamari_3"
+			}
+		}
+		republican = {
+			male = {
+				"GFX_portrait_Generic_Mon_Calamari_1"
+				"GFX_portrait_Generic_Mon_Calamari_2"
+				"GFX_portrait_Generic_Mon_Calamari_3"
+				"GFX_portrait_Generic_Mon_Calamari_4"
+			
+				"GFX_portrait_Generic_Quarren_Gray"
+				"GFX_portrait_Generic_Quarren_Blue"
+				"GFX_portrait_Generic_Quarren_Red"
+			}
+			female = {
+				"GFX_portrait_Generic_Mon_Calamari_2"
+				"GFX_portrait_Generic_Mon_Calamari_3"
+			}
+		}
+		imperial = {
+			male = {
+				"GFX_portrait_Generic_Mon_Calamari_1"
+				"GFX_portrait_Generic_Mon_Calamari_2"
+				"GFX_portrait_Generic_Mon_Calamari_3"
+				"GFX_portrait_Generic_Mon_Calamari_4"
+			
+				"GFX_portrait_Generic_Quarren_Gray"
+				"GFX_portrait_Generic_Quarren_Blue"
+				"GFX_portrait_Generic_Quarren_Red"
+			}
+			female = {
+				"GFX_portrait_Generic_Mon_Calamari_2"
+				"GFX_portrait_Generic_Mon_Calamari_3"
+			}
+		}
+		neutrality = {
+			male = {
+				"GFX_portrait_Generic_Mon_Calamari_1"
+				"GFX_portrait_Generic_Mon_Calamari_2"
+				"GFX_portrait_Generic_Mon_Calamari_3"
+				"GFX_portrait_Generic_Mon_Calamari_4"
+			}
+			female = {
+				"GFX_portrait_Generic_Mon_Calamari_2"
+				"GFX_portrait_Generic_Mon_Calamari_3"
+			}
+		}
+	}
+}
+MNR = {
+	army = {
+		male = {
+			"GFX_portrait_Generic_Mon_Calamari_1"
+			"GFX_portrait_Generic_Mon_Calamari_2"
+			"GFX_portrait_Generic_Mon_Calamari_3"
+			"GFX_portrait_Generic_Mon_Calamari_4"
+			
+			"GFX_portrait_Generic_Quarren_Gray"
+			"GFX_portrait_Generic_Quarren_Blue"
+			"GFX_portrait_Generic_Quarren_Red"
+		}
+		female = {
+			"GFX_portrait_Generic_Mon_Calamari_2"
+			"GFX_portrait_Generic_Mon_Calamari_3"
+		}
+	}
+	
+	navy = {
+		male = {
+			"GFX_portrait_Generic_Mon_Calamari_1"
+			"GFX_portrait_Generic_Mon_Calamari_2"
+			"GFX_portrait_Generic_Mon_Calamari_3"
+			"GFX_portrait_Generic_Mon_Calamari_4"
+		}
+		female = {
+			"GFX_portrait_Generic_Mon_Calamari_2"
+			"GFX_portrait_Generic_Mon_Calamari_3"
+		}
+	}
+	
+	political = {
+		radical = {
+			male = {
+				"GFX_portrait_Generic_Mon_Calamari_1"
+				"GFX_portrait_Generic_Mon_Calamari_2"
+				"GFX_portrait_Generic_Mon_Calamari_3"
+				"GFX_portrait_Generic_Mon_Calamari_4"
+				
+				"GFX_portrait_Generic_Quarren_Gray"
+				"GFX_portrait_Generic_Quarren_Blue"
+				"GFX_portrait_Generic_Quarren_Red"
+			}
+			female = {
+				"GFX_portrait_Generic_Mon_Calamari_2"
+				"GFX_portrait_Generic_Mon_Calamari_3"
+			}
+		}
+		republican = {
+			male = {
+				"GFX_portrait_Generic_Mon_Calamari_1"
+				"GFX_portrait_Generic_Mon_Calamari_2"
+				"GFX_portrait_Generic_Mon_Calamari_3"
+				"GFX_portrait_Generic_Mon_Calamari_4"
+			
+				"GFX_portrait_Generic_Quarren_Gray"
+				"GFX_portrait_Generic_Quarren_Blue"
+				"GFX_portrait_Generic_Quarren_Red"
+			}
+			female = {
+				"GFX_portrait_Generic_Mon_Calamari_2"
+				"GFX_portrait_Generic_Mon_Calamari_3"
+			}
+		}
+		imperial = {
+			male = {
+				"GFX_portrait_Generic_Mon_Calamari_1"
+				"GFX_portrait_Generic_Mon_Calamari_2"
+				"GFX_portrait_Generic_Mon_Calamari_3"
+				"GFX_portrait_Generic_Mon_Calamari_4"
+			
+				"GFX_portrait_Generic_Quarren_Gray"
+				"GFX_portrait_Generic_Quarren_Blue"
+				"GFX_portrait_Generic_Quarren_Red"
+			}
+			female = {
+				"GFX_portrait_Generic_Mon_Calamari_2"
+				"GFX_portrait_Generic_Mon_Calamari_3"
+			}
+		}
+		neutrality = {
+			male = {
+				"GFX_portrait_Generic_Mon_Calamari_1"
+				"GFX_portrait_Generic_Mon_Calamari_2"
+				"GFX_portrait_Generic_Mon_Calamari_3"
+				"GFX_portrait_Generic_Mon_Calamari_4"
+			}
+			female = {
+				"GFX_portrait_Generic_Mon_Calamari_2"
+				"GFX_portrait_Generic_Mon_Calamari_3"
+			}
+		}
+	}
+}
+
+PYK = {
+	army = {
+		male = {
+			"GFX_portrait_Generic_Pyke_1"
+			"GFX_portrait_Generic_Pyke_2"
+			"GFX_portrait_Generic_Pyke_Helmet_1"
+			"GFX_portrait_Generic_Pyke_Helmet_2"
+			"GFX_portrait_Generic_Pyke_Kessel_Guard_1"
+		}
+		female = {
+			"GFX_portrait_Generic_Pyke_Helmet_1"
+			"GFX_portrait_Generic_Pyke_Helmet_2"
+			"GFX_portrait_Generic_Pyke_Kessel_Guard_1"
+		}	
+	}
+	
+	navy = {
+		male = {
+			"GFX_portrait_Generic_Pyke_1"
+			"GFX_portrait_Generic_Pyke_2"
+			"GFX_portrait_Generic_Pyke_3"
+			"GFX_portrait_Generic_Pyke_4"
+			"GFX_portrait_Generic_Pyke_Helmet_1"
+			"GFX_portrait_Generic_Pyke_Helmet_2"
+			"GFX_portrait_Generic_Pyke_Kessel_Guard_1"
+		}
+		female = {
+			"GFX_portrait_Generic_Pyke_Helmet_1"
+			"GFX_portrait_Generic_Pyke_Kessel_Guard_1"
+		}
+	}
+	
+	political = {
+		radical = {
+			male = { 
+				"GFX_portrait_Generic_Pyke_1"
+				"GFX_portrait_Generic_Pyke_2"
+				"GFX_portrait_Generic_Pyke_3"
+				"GFX_portrait_Generic_Pyke_4"
+				"GFX_portrait_Generic_Pyke_Helmet_1"
+				"GFX_portrait_Generic_Pyke_Helmet_2"
+			}
+			female = {
+				"GFX_portrait_Generic_Pyke_Helmet_1"
+				"GFX_portrait_Generic_Pyke_Helmet_2"
+				"GFX_portrait_Generic_Pyke_Kessel_Guard_1"
+			}
+		}
+		republican = {
+			male = { 
+				"GFX_portrait_Generic_Pyke_1"
+				"GFX_portrait_Generic_Pyke_2"
+				"GFX_portrait_Generic_Pyke_3"
+				"GFX_portrait_Generic_Pyke_4"
+				"GFX_portrait_Generic_Pyke_Helmet_1"
+				"GFX_portrait_Generic_Pyke_Helmet_2"
+			}
+			female = {
+				"GFX_portrait_Generic_Pyke_Helmet_1"
+				"GFX_portrait_Generic_Pyke_Helmet_2"
+				"GFX_portrait_Generic_Pyke_Kessel_Guard_1"
+			}
+		}
+		imperial = {
+			male = { 
+				"GFX_portrait_Generic_Pyke_1"
+				"GFX_portrait_Generic_Pyke_2"
+				"GFX_portrait_Generic_Pyke_3"
+				"GFX_portrait_Generic_Pyke_4"
+				"GFX_portrait_Generic_Pyke_Helmet_1"
+				"GFX_portrait_Generic_Pyke_Helmet_2"
+			}
+			female = {
+				"GFX_portrait_Generic_Pyke_Helmet_1"
+				"GFX_portrait_Generic_Pyke_Helmet_2"
+				"GFX_portrait_Generic_Pyke_Kessel_Guard_1"
+			}
+		}
+		neutrality = {
+			male = {
+				"GFX_portrait_Generic_Pyke_1"
+				"GFX_portrait_Generic_Pyke_2"
+				"GFX_portrait_Generic_Pyke_3"
+				"GFX_portrait_Generic_Pyke_4"
+				"GFX_portrait_Generic_Pyke_Helmet_1"
+				"GFX_portrait_Generic_Pyke_Helmet_2"
+			}
+			female = {
+				"GFX_portrait_Generic_Pyke_Helmet_1"
+				"GFX_portrait_Generic_Pyke_Helmet_2"
+				"GFX_portrait_Generic_Pyke_Kessel_Guard_1"
+			}
+		}
+	}
+}
+
+CRI = {
+	army = {
+		male = {
+			"GFX_portrait_Generic_Pyke_Helmet_1"
+			"GFX_portrait_Generic_Pyke_Helmet_2"
+			"GFX_portrait_Generic_Quarren_Scum_1"
+			"GFX_portrait_Generic_Quarren_Scum_2"
+			
+			"GFX_portrait_Generic_Gran_Scum_1"
+			"GFX_portrait_Generic_Gran_Scum_2"
+			"GFX_portrait_Generic_Gran_Scum_3"
+			
+			"GFX_portrait_Generic_Human_Scum_1"
+		}
+		female = {
+			"GFX_portrait_Generic_Pyke_Helmet_1"
+			"GFX_portrait_Generic_Pyke_Helmet_2"
+			"GFX_portrait_Generic_Droid_Lady"
+			
+			"GFX_portrait_Generic_Gran_Scum_1"
+			"GFX_portrait_Generic_Gran_Scum_2"
+			"GFX_portrait_Generic_Gran_Scum_3"
+		}
+	}
+	
+	navy = {
+		male = {
+			"GFX_portrait_Generic_Pyke_Helmet_1"
+			"GFX_portrait_Generic_Quarren_Scum_1"
+			"GFX_portrait_Generic_Quarren_Scum_2"
+			
+			"GFX_portrait_Generic_Gran_Scum_1"
+			"GFX_portrait_Generic_Gran_Scum_2"
+			"GFX_portrait_Generic_Gran_Scum_3"
+			
+			"GFX_portrait_Generic_Human_Scum_1"
+		}
+		female = {
+			"GFX_portrait_Generic_Pyke_Helmet_1"
+			"GFX_portrait_Generic_Pyke_Helmet_2"
+			"GFX_portrait_Generic_Droid_Lady"
+			
+			"GFX_portrait_Generic_Gran_Scum_1"
+			"GFX_portrait_Generic_Gran_Scum_2"
+			"GFX_portrait_Generic_Gran_Scum_3"
+		}
+	}
+}
+
+HUT = {
+	army = {
+		male = {
+			"GFX_portrait_Generic_Quarren_Scum_1"
+			"GFX_portrait_Generic_Rodian_1"
+			"GFX_portrait_Generic_Gran_Scum_1"
+			"GFX_portrait_Generic_Human_Scum_1"
+		}
+		female = {
+			"GFX_portrait_Generic_Quarren_Scum_1"
+			"GFX_portrait_Generic_Rodian_1"
+			"GFX_portrait_Generic_Gran_Scum_1"
+		}
+	}
+	navy = {
+		male = {
+			"GFX_portrait_Generic_Quarren_Scum_1"
+			"GFX_portrait_Generic_Rodian_1"
+			"GFX_portrait_Generic_Gran_Scum_1"
+			"GFX_portrait_Generic_Human_Scum_1"
+		}
+		female = {
+			"GFX_portrait_Generic_Quarren_Scum_1"
+			"GFX_portrait_Generic_Rodian_1"
+			"GFX_portrait_Generic_Gran_Scum_1"
+		}
+	}
+}
+
+BLS = {
+	army = {
+		male = {
+			"GFX_portrait_Generic_Quarren_Scum_1"
+			"GFX_portrait_Generic_Rodian_1"
+			"GFX_portrait_Generic_Gran_Scum_1"
+			"GFX_portrait_Generic_Human_Scum_1"
+		}
+		female = {
+			"GFX_portrait_Generic_Quarren_Scum_1"
+			"GFX_portrait_Generic_Rodian_1"
+			"GFX_portrait_Generic_Gran_Scum_1"
+		}
+	}
+	navy = {
+		male = {
+			"GFX_portrait_Generic_Quarren_Scum_1"
+			"GFX_portrait_Generic_Rodian_1"
+			"GFX_portrait_Generic_Gran_Scum_1"
+			"GFX_portrait_Generic_Human_Scum_1"
+		}
+		female = {
+			"GFX_portrait_Generic_Quarren_Scum_1"
+			"GFX_portrait_Generic_Rodian_1"
+			"GFX_portrait_Generic_Gran_Scum_1"
+		}
+	}	
+}
+LOK = {
+	army = {
+		male = {
+			"GFX_portrait_Generic_Quarren_Scum_1"
+			"GFX_portrait_Generic_Gran_Scum_1"
+			"GFX_portrait_Generic_Human_Scum_1"
+		}
+		female = {
+			"GFX_portrait_Generic_Quarren_Scum_1"
+			"GFX_portrait_Generic_Gran_Scum_1"
+		}
+	}
+	navy = {
+		male = {
+			"GFX_portrait_Generic_Quarren_Scum_1"
+			"GFX_portrait_Generic_Gran_Scum_1"
+			"GFX_portrait_Generic_Human_Scum_1"
+		}
+		female = {
+			"GFX_portrait_Generic_Quarren_Scum_1"
+
+			"GFX_portrait_Generic_Gran_Scum_1"
+		}
+	}
+}
+CLR = {
+	army = {
+		male = {
+			"GFX_portrait_Mazzer_portrait"
+			"GFX_portrait_Generic_Quarren_Scum_1"
+			"GFX_portrait_Generic_Gran_Scum_1"
+			"GFX_portrait_Generic_Human_Scum_1"
+			"GFX_portrait_Generic_Rebel_1"
+			"GFX_portrait_Generic_Rebel_2"
+			"GFX_portrait_Generic_Rebel_4"	
+		}
+		female = {
+			"GFX_portrait_Generic_Droid_Lady"
+		}
+	}
+	navy = {
+		male = {
+			"GFX_portrait_Generic_Quarren_Scum_1"
+			"GFX_portrait_Generic_Gran_Scum_1"
+			"GFX_portrait_Generic_Human_Scum_1"
+			"GFX_portrait_Generic_Rebel_1"
+			"GFX_portrait_Generic_Rebel_2"
+			"GFX_portrait_Generic_Rebel_4"	
+		}
+		female = {
+			"GFX_portrait_Generic_Droid_Lady"
+		}
+	}
+}
+
+KAR = {
+	political = {
+		radical = {
+			male = { 
+				"GFX_portrait_Generic_Wookiee_1"
+				"GFX_portrait_Generic_Wookiee_2"
+			}
+			female = {
+				"GFX_portrait_Generic_Wookiee_1"
+				"GFX_portrait_Generic_Wookiee_2"
+			}
+		}
+		republican = {
+			male = { 
+				"GFX_portrait_Generic_Wookiee_1"
+				"GFX_portrait_Generic_Wookiee_2"
+			}
+			female = {
+				"GFX_portrait_Generic_Wookiee_1"
+				"GFX_portrait_Generic_Wookiee_2"
+			}
+		}
+		imperial = {
+			male = { 
+				"GFX_portrait_Generic_Wookiee_1"
+				"GFX_portrait_Generic_Wookiee_2"
+			}
+			female = {
+				"GFX_portrait_Generic_Wookiee_1"
+				"GFX_portrait_Generic_Wookiee_2"
+			}
+		}
+		neutrality = {
+			male = {
+				"GFX_portrait_Generic_Wookiee_1"
+				"GFX_portrait_Generic_Wookiee_2"
+			}
+			female = {
+				"GFX_portrait_Generic_Wookiee_1"
+				"GFX_portrait_Generic_Wookiee_2"
+			}
+		}
+	}
+	army = {
+		male = {
+			"GFX_portrait_Generic_Wookiee_1"
+			"GFX_portrait_Generic_Wookiee_2"
+		}
+		female = {
+			"GFX_portrait_Generic_Wookiee_1"
+			"GFX_portrait_Generic_Wookiee_2"
+		}
+	}
+	navy = {
+		male = {
+			"GFX_portrait_Generic_Wookiee_1"
+			"GFX_portrait_Generic_Wookiee_2"
+		}
+		female = {
+			"GFX_portrait_Generic_Wookiee_1"
+			"GFX_portrait_Generic_Wookiee_2"
+		}
+	}
+}
+
+MAL = {
+	political = {
+		radical = {
+			male = {
+				"gfx/leaders/Generics/Generic_Gran_1.png"
+				"gfx/leaders/Generics/Generic_Gran_2.png"
+				"gfx/leaders/Generics/Generic_Gran_3.png"				
+				"GFX_portrait_Generic_Gran_Scum_1"
+				"GFX_portrait_Generic_Gran_Scum_2"
+				"GFX_portrait_Generic_Gran_Scum_3"
+			}
+			female = {
+				"gfx/leaders/Generics/Generic_Gran_1.png"
+				"gfx/leaders/Generics/Generic_Gran_2.png"
+				"gfx/leaders/Generics/Generic_Gran_3.png"
+				"GFX_portrait_Generic_Gran_Scum_1"
+				"GFX_portrait_Generic_Gran_Scum_2"
+				"GFX_portrait_Generic_Gran_Scum_3"
+			}
+		}
+		republican = {
+			male = { 
+				"gfx/leaders/Generics/Generic_Gran_1.png"
+				"gfx/leaders/Generics/Generic_Gran_2.png"
+				"gfx/leaders/Generics/Generic_Gran_3.png"
+			}
+			female = {
+				"gfx/leaders/Generics/Generic_Gran_1.png"
+				"gfx/leaders/Generics/Generic_Gran_2.png"
+				"gfx/leaders/Generics/Generic_Gran_3.png"
+			}
+		}
+		imperial = {
+			male = { 
+				"gfx/leaders/Generics/Generic_Gran_1.png"
+				"gfx/leaders/Generics/Generic_Gran_2.png"
+				"gfx/leaders/Generics/Generic_Gran_3.png"
+			}
+			female = {
+				"gfx/leaders/Generics/Generic_Gran_1.png"
+				"gfx/leaders/Generics/Generic_Gran_2.png"
+				"gfx/leaders/Generics/Generic_Gran_3.png"
+			}
+		}
+		neutrality = {
+			male = {
+				"gfx/leaders/Generics/Generic_Gran_1.png"
+				"gfx/leaders/Generics/Generic_Gran_2.png"
+				"gfx/leaders/Generics/Generic_Gran_3.png"
+				"GFX_portrait_Generic_Gran_Scum_1"
+				"GFX_portrait_Generic_Gran_Scum_2"
+				"GFX_portrait_Generic_Gran_Scum_3"
+			}
+			female = {
+				"gfx/leaders/Generics/Generic_Gran_1.png"
+				"gfx/leaders/Generics/Generic_Gran_2.png"
+				"gfx/leaders/Generics/Generic_Gran_3.png"
+				"GFX_portrait_Generic_Gran_Scum_1"
+				"GFX_portrait_Generic_Gran_Scum_2"
+				"GFX_portrait_Generic_Gran_Scum_3"
+			}
+		}
+	}
+	army = {
+		male = {
+			"GFX_portrait_Generic_Gran_Scum_1"
+			"GFX_portrait_Generic_Gran_Scum_2"
+			"GFX_portrait_Generic_Gran_Scum_3"
+		}
+		female = {
+			"GFX_portrait_Generic_Gran_Scum_1"
+			"GFX_portrait_Generic_Gran_Scum_2"
+			"GFX_portrait_Generic_Gran_Scum_3"
+		}
+	}
+	navy = {
+		male = {
+			"GFX_portrait_Generic_Gran_Scum_1"
+			"GFX_portrait_Generic_Gran_Scum_2"
+			"GFX_portrait_Generic_Gran_Scum_3"
+		}
+		female = {
+			"GFX_portrait_Generic_Gran_Scum_1"
+			"GFX_portrait_Generic_Gran_Scum_2"
+			"GFX_portrait_Generic_Gran_Scum_3"
+		}
+	}
+}
+
+
+
+VIE = {
+	political = {
+		radical = {
+			male = { 
+				"GFX_portrait_Generic_Glup_Shitto_1"
+				"GFX_portrait_Generic_Glup_Shitto_2"
+				"GFX_portrait_Generic_Glup_Shitto_3"
+				
+				"GFX_portrait_Generic_Human_Senator_1"
+				"gfx/leaders/Generics/HumanSenator2.png"
+				"gfx/leaders/Generics/HumanSenator4.png"
+				"gfx/leaders/Generics/HumanSenator5.png"
+			}
+			female = {
+				"GFX_portrait_Generic_Lorde"
+				"gfx/leaders/Generics/HumanSenator6.png"
+			}
+		}
+		republican = {
+			male = { 
+				"GFX_portrait_Generic_Glup_Shitto_1"
+				"GFX_portrait_Generic_Glup_Shitto_2"
+				"GFX_portrait_Generic_Glup_Shitto_3"
+				
+				"GFX_portrait_Generic_Human_Senator_1"
+				"gfx/leaders/Generics/HumanSenator2.png"
+				"gfx/leaders/Generics/HumanSenator4.png"
+				"gfx/leaders/Generics/HumanSenator5.png"
+			}
+			female = {
+				"GFX_portrait_Generic_Lorde"
+				"gfx/leaders/Generics/HumanSenator6.png"
+			}
+		}
+		imperial = {
+			male = { 
+				"GFX_portrait_Generic_Glup_Shitto_1"
+				"GFX_portrait_Generic_Glup_Shitto_2"
+				"GFX_portrait_Generic_Glup_Shitto_3"
+				
+				"GFX_portrait_Generic_Human_Senator_1"
+				"gfx/leaders/Generics/HumanSenator2.png"
+				"gfx/leaders/Generics/HumanSenator4.png"
+				"gfx/leaders/Generics/HumanSenator5.png"
+			}
+			female = {
+				"GFX_portrait_Generic_Lorde"
+				"gfx/leaders/Generics/HumanSenator6.png"
+			}
+		}
+		neutrality = {
+			male = {
+				"GFX_portrait_Generic_Glup_Shitto_1"
+				"GFX_portrait_Generic_Glup_Shitto_2"
+				"GFX_portrait_Generic_Glup_Shitto_3"
+				
+				"GFX_portrait_Generic_Human_Senator_1"
+				"gfx/leaders/Generics/HumanSenator2.png"
+				"gfx/leaders/Generics/HumanSenator4.png"
+				"gfx/leaders/Generics/HumanSenator5.png"
+			}
+			female = {
+				"GFX_portrait_Generic_Lorde"
+				"gfx/leaders/Generics/HumanSenator6.png"
+			}
+		}
+	}	
+	army = {
+		male = {
+			"GFX_portrait_Generic_Glup_Shitto_1"
+			"GFX_portrait_Generic_Glup_Shitto_2"
+			"GFX_portrait_Generic_Glup_Shitto_3"
+		}
+		female = {
+			"GFX_portrait_Generic_Lorde"
+		}
+	}
+	navy = {
+		male = {
+			"GFX_portrait_Generic_Glup_Shitto_1"
+			"GFX_portrait_Generic_Glup_Shitto_2"
+			"GFX_portrait_Generic_Glup_Shitto_3"
+		}
+		female = {
+			"GFX_portrait_Generic_Lorde"
+		}
+	}
+}
+
+VIR = {
+	political = {
+		radical = {
+			male = { 
+				"GFX_portrait_Generic_Human_Senator_1"
+				"gfx/leaders/Generics/HumanSenator2.png"
+				"gfx/leaders/Generics/HumanSenator4.png"
+				"gfx/leaders/Generics/HumanSenator5.png"
+				"GFX_portrait_Generic_Glup_Shitto_1"
+				"GFX_portrait_Generic_Glup_Shitto_2"
+				"GFX_portrait_Generic_Glup_Shitto_3"
+			}
+			female = {
+				"GFX_portrait_Generic_Lorde"
+				"gfx/leaders/Generics/HumanSenator6.png"
+			}
+		}
+		republican = {
+			male = { 
+				"GFX_portrait_Generic_Human_Senator_1"
+				"gfx/leaders/Generics/HumanSenator2.png"
+				"gfx/leaders/Generics/HumanSenator4.png"
+				"gfx/leaders/Generics/HumanSenator5.png"
+				"GFX_portrait_Generic_Glup_Shitto_1"
+				"GFX_portrait_Generic_Glup_Shitto_2"
+				"GFX_portrait_Generic_Glup_Shitto_3"
+			}
+			female = {
+				"GFX_portrait_Generic_Lorde"
+				"gfx/leaders/Generics/HumanSenator6.png"
+			}
+		}
+		imperial = {
+			male = { 
+				"GFX_portrait_Generic_Human_Senator_1"
+				"gfx/leaders/Generics/HumanSenator2.png"
+				"gfx/leaders/Generics/HumanSenator4.png"
+				"gfx/leaders/Generics/HumanSenator5.png"
+				"GFX_portrait_Generic_Glup_Shitto_1"
+				"GFX_portrait_Generic_Glup_Shitto_2"
+				"GFX_portrait_Generic_Glup_Shitto_3"
+			}
+			female = {
+				"GFX_portrait_Generic_Lorde"
+				"gfx/leaders/Generics/HumanSenator6.png"
+			}
+		}
+		neutrality = {
+			male = { 
+				"GFX_portrait_Generic_Human_Senator_1"
+				"gfx/leaders/Generics/HumanSenator2.png"
+				"gfx/leaders/Generics/HumanSenator4.png"
+				"gfx/leaders/Generics/HumanSenator5.png"
+				"GFX_portrait_Generic_Glup_Shitto_1"
+				"GFX_portrait_Generic_Glup_Shitto_2"
+				"GFX_portrait_Generic_Glup_Shitto_3"
+			}
+			female = {
+				"GFX_portrait_Generic_Lorde"
+				"gfx/leaders/Generics/HumanSenator6.png"
+			}
+		}
+	}	
+	army = {
+		male = {
+			"GFX_portrait_Generic_Glup_Shitto_1"
+			"GFX_portrait_Generic_Glup_Shitto_2"
+			"GFX_portrait_Generic_Glup_Shitto_3"
+			
+			"GFX_portrait_Generic_Human_Scum_1"
+		}
+		female = {
+			"GFX_portrait_Generic_Lorde"
+		}
+	}
+	navy = {
+		male = {
+			"GFX_portrait_Generic_Glup_Shitto_1"
+			"GFX_portrait_Generic_Glup_Shitto_2"
+			"GFX_portrait_Generic_Glup_Shitto_3"
+			
+			"GFX_portrait_Generic_Human_Scum_1"
+		}
+		female = {
+			"GFX_portrait_Generic_Lorde"
+		}
+	}
+}
+BKR = {
+	political = {
+		radical = {
+			male = {
+				"GFX_portrait_Generic_Human_Senator_1"
+				"GFX_portrait_Generic_Human_Senator2"
+				"GFX_portrait_Generic_Human_Senator3"
+				"GFX_portrait_Generic_Human_Senator4"
+				"GFX_portrait_Generic_Human_Senator5"
+				"GFX_portrait_Generic_Human_Senator6"
+				"GFX_portrait_Generic_Human_Senator7"
+				"GFX_portrait_Generic_Human_Senator8"
+				"GFX_portrait_Generic_Human_Senator9"
+			}
+			female = {
+				"GFX_portrait_Generic_Lorde"
+			}
+		}
+		republican = {
+			male = {
+				"GFX_portrait_Generic_Human_Senator_1"
+				"GFX_portrait_Generic_Human_Senator2"
+				"GFX_portrait_Generic_Human_Senator3"
+				"GFX_portrait_Generic_Human_Senator4"
+				"GFX_portrait_Generic_Human_Senator5"
+				"GFX_portrait_Generic_Human_Senator6"
+				"GFX_portrait_Generic_Human_Senator7"
+				"GFX_portrait_Generic_Human_Senator8"
+				"GFX_portrait_Generic_Human_Senator9"
+			}
+			female = {
+				"GFX_portrait_Generic_Lorde"
+			}
+		}
+		imperial = {
+			male = {
+				"GFX_portrait_Generic_Human_Senator_1"
+				"GFX_portrait_Generic_Human_Senator2"
+				"GFX_portrait_Generic_Human_Senator3"
+				"GFX_portrait_Generic_Human_Senator4"
+				"GFX_portrait_Generic_Human_Senator5"
+				"GFX_portrait_Generic_Human_Senator6"
+				"GFX_portrait_Generic_Human_Senator7"
+				"GFX_portrait_Generic_Human_Senator8"
+				"GFX_portrait_Generic_Human_Senator9"
+			}
+			female = {
+				"GFX_portrait_Generic_Lorde"
+			}
+		}
+		neutrality = {
+			male = {
+				"GFX_portrait_Generic_Human_Senator_1"
+				"GFX_portrait_Generic_Human_Senator2"
+				"GFX_portrait_Generic_Human_Senator3"
+				"GFX_portrait_Generic_Human_Senator4"
+				"GFX_portrait_Generic_Human_Senator5"
+				"GFX_portrait_Generic_Human_Senator6"
+				"GFX_portrait_Generic_Human_Senator7"
+				"GFX_portrait_Generic_Human_Senator8"
+				"GFX_portrait_Generic_Human_Senator9"
+			}
+			female = {
+				"GFX_portrait_Generic_Lorde"
+			}
+		}
+	}	
+	army = {
+		male = {
+			"GFX_portrait_Generic_Rebel_1"
+			"GFX_portrait_Generic_Rebel_4"
+			"GFX_portrait_Generic_Rebel_5"
+			"GFX_portrait_Generic_Rebel_6"
+			
+			"GFX_portrait_Generic_Bespin_Pilot_1"
+			"GFX_portrait_Generic_Pyke_Kessel_Guard_1"
+			"GFX_portrait_Generic_Spectre_Cell_1"
+			
+			"GFX_portrait_Generic_Imperial_1"
+			"GFX_portrait_Generic_Imperial_2"
+			"GFX_portrait_Generic_Imperial_4"
+			"GFX_portrait_Generic_Imperial_6"
+		}
+		female = {
+			"GFX_portrait_Generic_Lorde"
+		}
+	}
+	navy = {
+		male = {
+			"GFX_portrait_Generic_Rebel_Officer_1"
+			
+			"GFX_portrait_Generic_Bespin_Pilot_1"
+			"GFX_portrait_Generic_Pyke_Kessel_Guard_1"
+			"GFX_portrait_Generic_Spectre_Cell_1"
+			
+			"GFX_portrait_Generic_Imperial_1"
+			"GFX_portrait_Generic_Imperial_2"
+			"GFX_portrait_Generic_Imperial_4"
+			"GFX_portrait_Generic_Imperial_7"
+			"GFX_portrait_Generic_Imperial_8"
+		}
+		female = {
+			"GFX_portrait_Generic_Lorde"
+		}
+	}
+}
+HAP = {
+	political = {
+		radical = {
+			male = { 
+				"GFX_portrait_Generic_Glup_Shitto_1"
+				"GFX_portrait_Generic_Glup_Shitto_2"
+				"GFX_portrait_Generic_Glup_Shitto_3"
+			}
+			female = {
+				"GFX_portrait_Generic_Lorde"
+			}
+		}
+		republican = {
+			male = { 
+				"GFX_portrait_Generic_Glup_Shitto_1"
+				"GFX_portrait_Generic_Glup_Shitto_2"
+				"GFX_portrait_Generic_Glup_Shitto_3"
+			}
+			female = {
+				"GFX_portrait_Generic_Lorde"
+			}
+		}
+		imperial = {
+			male = { 
+				"GFX_portrait_Generic_Glup_Shitto_1"
+				"GFX_portrait_Generic_Glup_Shitto_2"
+				"GFX_portrait_Generic_Glup_Shitto_3"
+			}
+			female = {
+				"GFX_portrait_Generic_Lorde"
+			}
+		}
+		neutrality = {
+			male = {
+				"GFX_portrait_Generic_Glup_Shitto_1"
+				"GFX_portrait_Generic_Glup_Shitto_2"
+				"GFX_portrait_Generic_Glup_Shitto_3"
+			}
+			female = {
+				"GFX_portrait_Generic_Lorde"
+			}
+		}
+	}	
+	army = {
+		male = {
+			"GFX_portrait_Generic_Glup_Shitto_1"
+			"GFX_portrait_Generic_Glup_Shitto_2"
+			"GFX_portrait_Generic_Glup_Shitto_3"
+		}
+		female = {
+			"GFX_portrait_Generic_Lorde"
+		}
+	}
+	navy = {
+		male = {
+			"GFX_portrait_Generic_Glup_Shitto_1"
+			"GFX_portrait_Generic_Glup_Shitto_2"
+			"GFX_portrait_Generic_Glup_Shitto_3"
+		}
+		female = {
+			"GFX_portrait_Generic_Lorde"
+		}
+	}
+}
+FED = {
+	army = {
+		male = {
+			"GFX_portrait_Generic_Nemoidian_1"
+		}
+	}
+}
+TIB = {
+	political = {
+		radical = {
+			male = { 
+				"GFX_portrait_Generic_Ishi_1"
+				"GFX_portrait_Generic_Ishi_2"
+				"GFX_portrait_Generic_Ishi_3"
+				"GFX_portrait_Generic_Ishi_4"
+			}
+			female = { 
+				"GFX_portrait_Generic_Ishi_1"
+				"GFX_portrait_Generic_Ishi_2"
+				"GFX_portrait_Generic_Ishi_3"
+				"GFX_portrait_Generic_Ishi_4"
+			}
+		}
+		republican = {
+			male = { 
+				"GFX_portrait_Generic_Ishi_1"
+				"GFX_portrait_Generic_Ishi_2"
+				"GFX_portrait_Generic_Ishi_3"
+				"GFX_portrait_Generic_Ishi_4"
+			}
+			female = { 
+				"GFX_portrait_Generic_Ishi_1"
+				"GFX_portrait_Generic_Ishi_2"
+				"GFX_portrait_Generic_Ishi_3"
+				"GFX_portrait_Generic_Ishi_4"
+			}
+		}
+		imperial = {
+			male = { 
+				"GFX_portrait_Generic_Ishi_1"
+				"GFX_portrait_Generic_Ishi_2"
+				"GFX_portrait_Generic_Ishi_3"
+				"GFX_portrait_Generic_Ishi_4"
+			}
+			female = { 
+				"GFX_portrait_Generic_Ishi_1"
+				"GFX_portrait_Generic_Ishi_2"
+				"GFX_portrait_Generic_Ishi_3"
+				"GFX_portrait_Generic_Ishi_4"
+			}
+		}
+		neutrality = {
+			male = {
+				"GFX_portrait_Generic_Ishi_1"
+				"GFX_portrait_Generic_Ishi_2"
+				"GFX_portrait_Generic_Ishi_3"
+				"GFX_portrait_Generic_Ishi_4"
+			}
+			female = { 
+				"GFX_portrait_Generic_Ishi_1"
+				"GFX_portrait_Generic_Ishi_2"
+				"GFX_portrait_Generic_Ishi_3"
+				"GFX_portrait_Generic_Ishi_4"
+			}
+		}
+	}	
+	army = {
+		male = {
+			"GFX_portrait_Generic_Ishi_1"
+			"GFX_portrait_Generic_Ishi_2"
+			"GFX_portrait_Generic_Ishi_3"
+			"GFX_portrait_Generic_Ishi_4"
+		}
+		female = { 
+			"GFX_portrait_Generic_Ishi_1"
+			"GFX_portrait_Generic_Ishi_2"
+			"GFX_portrait_Generic_Ishi_3"
+			"GFX_portrait_Generic_Ishi_4"
+		}
+	}
+	navy = {
+		male = {
+			"GFX_portrait_Generic_Ishi_1"
+			"GFX_portrait_Generic_Ishi_2"
+			"GFX_portrait_Generic_Ishi_3"
+			"GFX_portrait_Generic_Ishi_4"
+		}
+		female = { 
+			"GFX_portrait_Generic_Ishi_1"
+			"GFX_portrait_Generic_Ishi_2"
+			"GFX_portrait_Generic_Ishi_3"
+			"GFX_portrait_Generic_Ishi_4"
+		}
+	}
+}	
+RYL = {
+	political = {
+		radical = {
+			male = { 
+				"GFX_portrait_Generic_Twilek_2"
+				"GFX_portrait_Generic_Twilek_4"
+			}
+			female = { 
+				"GFX_portrait_Generic_Twilek_1"
+				"GFX_portrait_Generic_Twilek_3"
+				"GFX_portrait_Generic_Twilek_5"
+			}
+		}
+		republican = {
+			male = { 
+				"GFX_portrait_Generic_Twilek_2"
+				"GFX_portrait_Generic_Twilek_4"
+			}
+			female = { 
+				"GFX_portrait_Generic_Twilek_1"
+				"GFX_portrait_Generic_Twilek_3"
+				"GFX_portrait_Generic_Twilek_5"
+			}
+		}
+		imperial = {
+			male = { 
+				"GFX_portrait_Generic_Twilek_2"
+				"GFX_portrait_Generic_Twilek_4"
+			}
+			female = { 
+				"GFX_portrait_Generic_Twilek_1"
+				"GFX_portrait_Generic_Twilek_3"
+				"GFX_portrait_Generic_Twilek_5"
+			}
+		}
+		neutrality = {
+			male = { 
+				"GFX_portrait_Generic_Twilek_2"
+				"GFX_portrait_Generic_Twilek_4"
+			}
+			female = { 
+				"GFX_portrait_Generic_Twilek_1"
+				"GFX_portrait_Generic_Twilek_3"
+				"GFX_portrait_Generic_Twilek_5"
+			}
+		}
+	}	
+	army = {
+		male = {
+			"GFX_portrait_Generic_Twilek_2"
+			"GFX_portrait_Generic_Twilek_4"
+		}
+		female = { 
+			"GFX_portrait_Generic_Twilek_1"
+			"GFX_portrait_Generic_Twilek_3"
+			"GFX_portrait_Generic_Twilek_5"
+		}
+	}
+	navy = {
+		male = {
+			"GFX_portrait_Generic_Twilek_2"
+			"GFX_portrait_Generic_Twilek_4"
+		}
+		female = { 
+			"GFX_portrait_Generic_Twilek_1"
+			"GFX_portrait_Generic_Twilek_3"
+			"GFX_portrait_Generic_Twilek_5"
+		}
+	}
+}	
+MIM = {
+	political = {
+		radical = {
+			male = { 
+				"GFX_portrait_Generic_Mimban_1"
+				"GFX_portrait_Generic_Mimban_2"
+				"GFX_portrait_Generic_Mimban_3"
+			}
+			female = { 
+				"GFX_portrait_Generic_Mimban_1"
+				"GFX_portrait_Generic_Mimban_2"
+				"GFX_portrait_Generic_Mimban_3"
+			}
+		}
+		republican = {
+			male = { 
+				"GFX_portrait_Generic_Mimban_1"
+				"GFX_portrait_Generic_Mimban_2"
+				"GFX_portrait_Generic_Mimban_3"
+			}
+			female = { 
+				"GFX_portrait_Generic_Mimban_1"
+				"GFX_portrait_Generic_Mimban_2"
+				"GFX_portrait_Generic_Mimban_3"
+			}
+		}
+		imperial = {
+			male = { 
+				"GFX_portrait_Generic_Mimban_1"
+				"GFX_portrait_Generic_Mimban_2"
+				"GFX_portrait_Generic_Mimban_3"
+			}
+			female = { 
+				"GFX_portrait_Generic_Mimban_1"
+				"GFX_portrait_Generic_Mimban_2"
+				"GFX_portrait_Generic_Mimban_3"
+			}
+		}
+		neutrality = {
+			male = {
+				"GFX_portrait_Generic_Mimban_1"
+				"GFX_portrait_Generic_Mimban_2"
+				"GFX_portrait_Generic_Mimban_3"
+			}
+			female = { 
+				"GFX_portrait_Generic_Mimban_1"
+				"GFX_portrait_Generic_Mimban_2"
+				"GFX_portrait_Generic_Mimban_3"
+			}
+		}
+	}	
+	army = {
+		male = {
+			"GFX_portrait_Generic_Mimban_1"
+			"GFX_portrait_Generic_Mimban_2"
+			"GFX_portrait_Generic_Mimban_3"
+		}
+		female = { 
+			"GFX_portrait_Generic_Mimban_1"
+			"GFX_portrait_Generic_Mimban_2"
+			"GFX_portrait_Generic_Mimban_3"
+		}
+	}
+	navy = {
+		male = {
+			"GFX_portrait_Generic_Mimban_1"
+			"GFX_portrait_Generic_Mimban_2"
+			"GFX_portrait_Generic_Mimban_3"
+		}
+		female = { 
+			"GFX_portrait_Generic_Mimban_1"
+			"GFX_portrait_Generic_Mimban_2"
+			"GFX_portrait_Generic_Mimban_3"
+		}
+	}
+}
+WIL = {
+	army = {
+		male = {
+			"GFX_portrait_Generic_Imperial_1"
+			"GFX_portrait_Generic_Imperial_2"
+			"GFX_portrait_Generic_Imperial_3"
+			"GFX_portrait_Generic_Imperial_5"
+			"GFX_portrait_Generic_Imperial_6"
+			"GFX_portrait_Generic_Imperial_7"
+			"GFX_portrait_Generic_Imperial_8"
+			
+			"GFX_portrait_Generic_Stormtrooper_1" 
+			"GFX_portrait_Generic_Stormtrooper_2" 
+			"GFX_portrait_Generic_Stormtrooper_4" 
+			"GFX_portrait_Generic_Stormtrooper_5"		
+			"GFX_portrait_Generic_Stormtrooper_6"
+			
+			"GFX_portrait_Generic_Magmatrooper"
+		}
+		female = {
+			"GFX_portrait_Generic_Imperial_Female_1"
+		}	
+	}
+	
+	navy = {
+		male = {
+			"GFX_portrait_Generic_Imperial_1"
+			"GFX_portrait_Generic_Imperial_2"
+			"GFX_portrait_Generic_Imperial_3"
+			"GFX_portrait_Generic_Imperial_8"
+			
+			"GFX_portrait_Generic_Tie_Pilot"
+		}
+		female = {
+			"GFX_portrait_Generic_Imperial_Female_1"
+			
+			"GFX_portrait_Generic_Tie_Pilot"	
+		}	
+	}
+}

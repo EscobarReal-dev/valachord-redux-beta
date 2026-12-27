@@ -1,0 +1,2009 @@
+add_namespace = saws_partisans
+
+#Raid on Spellhaus Concluded
+country_event = {
+	id = saws_partisans.1
+	title = saws_partisans.1.t
+	desc = saws_partisans.1.d
+	picture = GFX_report_event_generic_planet_hoth
+	
+	mean_time_to_happen = {
+		days = 1
+	}
+	
+	fire_only_once = yes
+	
+	trigger = {
+		has_country_flag = spellhaus_raid_underway
+		if = {
+			limit = {
+				country_exists = GAR
+			}
+			NOT = {
+				GAR = {
+					has_war_with = PAR
+				}
+			}
+		}
+		else_if = {
+			limit = {
+				NOT = {
+					country_exists = GAR
+				}
+			}
+			PAR = {
+				controls_state = 264
+			}
+		}
+	}
+	
+	immediate = {
+		hidden_effect = {
+			264 = {
+				remove_core_of = GAR
+			}
+			GAR = {
+				drop_cosmetic_tag = yes
+			}
+		}
+	}
+	
+	#Stupid Player Puppeted GAR
+	option = {
+		name = saws_partisans.1.a
+		trigger = {
+			country_exists = GAR
+		}
+		custom_effect_tooltip = spellhaus_raid_pending_tt
+		hidden_effect = {
+			WIL = {
+				annex_country = {
+					target = GAR
+					transfer_troops = no
+				}
+			}
+			random_list = {
+				1 = {
+					set_country_flag = failed_spellhaus
+				}
+				1 = {
+					set_country_flag = won_spellhaus
+				}
+			}
+			country_event = {
+				id = saws_partisans.2
+				days = 3
+			}
+		}
+		clr_country_flag = spellhaus_raid_underway
+	}
+	
+	#Normal People
+	option = {
+		name = saws_partisans.1.b
+		trigger = {
+			NOT = {
+				country_exists = GAR
+			}
+		}
+		custom_effect_tooltip = spellhaus_raid_pending_tt
+		add_state_core = 264
+		hidden_effect = {
+			random_list = {
+				1 = {
+					set_country_flag = failed_spellhaus
+				}
+				1 = {
+					set_country_flag = won_spellhaus
+				}
+			}
+			country_event = {
+				id = saws_partisans.2
+				random_days = 3
+			}
+		}
+		clr_country_flag = spellhaus_raid_underway
+	}
+}
+
+country_event = {
+	id = saws_partisans.2
+	title = saws_partisans.2.t
+	desc = saws_partisans.2.d
+	picture = GFX_report_event_generic_planet_hoth
+	
+	is_triggered_only = yes
+	
+	#Twas a Trap
+	option = {
+		name = saws_partisans.2.a
+		trigger = {
+			has_country_flag = failed_spellhaus
+		}
+		if = {
+			limit = {
+				controls_state = 264
+			}
+			custom_effect_tooltip = spellhaus_controlled_tt
+		}
+		add_equipment_to_stockpile = {
+			type = infantry_equipment
+			amount = -500
+			producer = PAR
+		}
+		damage_units = {
+			region = 508
+			damage = 0.4
+			army = yes
+			navy = no
+		}
+		damage_units = {
+			region = 504
+			damage = 0.4
+			army = yes
+			navy = no
+		}
+	}
+	#Not a Trap
+	option = {
+		name = saws_partisans.2.b
+		trigger = {
+			has_country_flag = won_spellhaus
+		}
+		if = {
+			limit = {
+				controls_state = 264
+			}
+			custom_effect_tooltip = spellhaus_controlled_tt
+		}
+		set_fuel_ratio = 1
+		every_army_leader = {
+			gain_xp = 200
+		}
+		air_experience = 50
+		army_experience = 30
+		add_equipment_to_stockpile = {
+			type = infantry_equipment
+			amount = 2000
+			producer = EMP
+		}
+	}
+}
+
+#Luthen Wants You Bad For Spellhaus
+country_event = {
+	id = saws_partisans.3
+	title = saws_partisans.3.t
+	desc = saws_partisans.3.d
+	picture = GFX_report_event_generic_planet_hoth
+	
+	fire_only_once = yes
+	is_triggered_only = yes
+	
+
+	option = {
+		name = saws_partisans.3.a
+		set_country_flag = spellhaus_raid_proposed
+	}
+}
+
+#Cham Deal
+country_event = {
+	id = saws_partisans.4
+	title = saws_partisans.4.t
+	desc = saws_partisans.4.d
+	picture = GFX_report_event_kota_cham_meeting
+	
+	fire_only_once = yes
+	is_triggered_only = yes
+	
+
+	option = {
+		name = saws_partisans.4.a
+		RYL = {
+			country_event = saws_partisans.5
+		}
+	}
+}
+
+#RYL Reaction to Cham Deal
+country_event = {
+	id = saws_partisans.5
+	title = saws_partisans.5.t
+	desc = saws_partisans.5.d
+	picture = GFX_report_event_kota_cham_meeting
+	
+	fire_only_once = yes
+	is_triggered_only = yes
+	
+
+	option = {
+		name = saws_partisans.5.a
+		add_equipment_to_stockpile = {
+			type = infantry_equipment
+			amount = 2000
+			producer = PAR
+		}
+		PAR = {
+			country_event = {
+				id = saws_partisans.6
+				days = 2
+			}
+		}
+	}
+}
+
+#Cham Sends You The Goods
+country_event = {
+	id = saws_partisans.6
+	title = saws_partisans.6.t
+	desc = saws_partisans.6.d
+	picture = GFX_report_event_kota_cham_meeting
+	
+	fire_only_once = yes
+	is_triggered_only = yes
+	
+
+	option = {
+		name = saws_partisans.6.a
+		add_resource = {
+			type = steel
+			amount = 12
+			state = 258
+		}
+		add_resource = {
+			type = oil
+			amount = 14
+			state = 260
+		}
+	}
+}
+
+#Network Mission Failed
+country_event = {
+	id = saws_partisans.7
+	title = saws_partisans.7.t
+	desc = saws_partisans.7.d
+	picture = GFX_event_valachord_event_17
+	
+	is_triggered_only = yes
+
+	option = {
+		name = saws_partisans.7.a
+		custom_effect_tooltip = cell_mission_failure_tt
+		add_political_power = -100
+		hidden_effect = {
+			add_to_variable = {
+				var = gererra_devil_shoulder_var
+				value = 1
+			}
+		}
+
+		#Mission
+		clr_country_flag = network_mission_active
+		clr_country_flag = cell_wants_guns
+		clr_country_flag = cell_wants_fighters
+		clr_country_flag = cell_wants_mission_help
+		clr_country_flag = cell_wants_disappearing
+		clr_country_flag = cell_wants_training
+		
+		#Cells
+		clr_country_flag = maya_pei_mission
+		clr_country_flag = wookie_underground_mission
+		clr_country_flag = phoenix_squadron_mission
+	}
+}
+
+#Network Mission Trap
+country_event = {
+	id = saws_partisans.8
+	title = saws_partisans.8.t
+	desc = saws_partisans.8.d
+	picture = GFX_event_valachord_event_17
+	
+	is_triggered_only = yes
+
+	option = {
+		name = saws_partisans.8.a
+		add_political_power = -50
+		add_manpower = -800
+		hidden_effect = {
+			add_to_variable = {
+				var = gererra_angel_shoulder_var
+				value = 1
+			}
+		}
+
+		#Mission
+		clr_country_flag = network_mission_active
+		clr_country_flag = cell_wants_guns
+		clr_country_flag = cell_wants_fighters
+		clr_country_flag = cell_wants_mission_help
+		clr_country_flag = cell_wants_disappearing
+		clr_country_flag = cell_wants_training
+		clr_country_flag = cell_is_bait
+		
+		#Cells
+		clr_country_flag = maya_pei_mission
+		clr_country_flag = wookie_underground_mission
+		clr_country_flag = phoenix_squadron_mission
+	}
+}
+
+#Network Mission Betrayal
+country_event = {
+	id = saws_partisans.9
+	title = saws_partisans.9.t
+	desc = saws_partisans.9.d
+	picture = GFX_event_valachord_event_17
+	
+	is_triggered_only = yes
+
+	option = {
+		name = saws_partisans.9.a
+		add_political_power = -75
+		hidden_effect = {
+			add_to_variable = {
+				var = gererra_angel_shoulder_var
+				value = 1
+			}
+		}
+
+		#Mission
+		clr_country_flag = network_mission_active
+		clr_country_flag = cell_wants_guns
+		clr_country_flag = cell_wants_fighters
+		clr_country_flag = cell_wants_mission_help
+		clr_country_flag = cell_wants_disappearing
+		clr_country_flag = cell_wants_training
+		clr_country_flag = cell_is_tricking
+		
+		#Cells
+		clr_country_flag = maya_pei_mission
+		clr_country_flag = wookie_underground_mission
+		clr_country_flag = phoenix_squadron_mission
+	}
+}
+
+#Network Mission Succeeds
+country_event = {
+	id = saws_partisans.10
+	title = saws_partisans.10.t
+	desc = saws_partisans.10.d
+	picture = GFX_event_valachord_event_17
+	
+	is_triggered_only = yes
+	
+	option = {
+		name = saws_partisans.10.a
+		custom_effect_tooltip = cell_success_reward_tt
+		add_political_power = 50
+		hidden_effect = {
+			add_to_variable = {
+				var = gererra_angel_shoulder_var
+				value = 2
+			}
+		}
+
+		if = {
+			limit = {
+				has_country_flag = cell_wants_guns
+			}
+			army_experience = 25
+			add_manpower = 4500
+			random_army_leader = {
+				gain_xp = 300
+				add_max_trait = 1
+			}
+			random_army_leader = {
+				gain_xp = 150
+			}
+		}
+		else_if = {
+			limit = {
+				has_country_flag = cell_wants_fighters
+			}
+			air_experience = 50
+			add_manpower = 2000
+			add_tech_bonus = {
+				bonus = 0.75
+				uses = 2
+				category = air_equipment
+			}
+		}
+		else_if = {
+			limit = {
+				has_country_flag = cell_wants_mission_help
+			}
+			army_experience = 15
+			navy_experience = 15
+			air_experience = 15
+			add_manpower = 1500
+			add_equipment_to_stockpile = {
+				type = infantry_equipment
+				amount = 2000
+				producer = PAR
+			}
+			add_equipment_to_stockpile = {
+				type = support_equipment
+				amount = 500
+				producer = PAR
+			}
+			add_equipment_to_stockpile = {
+				type = rotary_blaster_cannon
+				amount = 400
+				producer = KOT
+			}
+		}
+		else_if = {
+			limit = {
+				has_country_flag = cell_wants_disappearing
+			}
+			add_manpower = 2500
+			add_offsite_building = {
+				type = arms_factory
+				level = 1
+			}
+			add_offsite_building = {
+				type = industrial_complex
+				level = 1
+			}
+			add_equipment_to_stockpile = {
+				type = convoy
+				amount = 45
+				producer = EMP
+			}
+		}
+		else_if = {
+			limit = {
+				has_country_flag = cell_wants_training
+			}
+			add_manpower = 2000
+			add_command_power = 50
+			army_experience = 25
+			air_experience = 25
+			add_equipment_to_stockpile = {
+				type = infantry_equipment
+				amount = 1000
+				producer = PAR
+			}
+			add_equipment_to_stockpile = {
+				type = support_equipment
+				amount = 250
+				producer = PAR
+			}
+			add_tech_bonus = {
+				bonus = 0.75
+				uses = 1
+				category = infantry_weapons
+			}
+		}
+		clr_country_flag = network_mission_active
+		clr_country_flag = cell_wants_guns
+		clr_country_flag = cell_wants_fighters
+		clr_country_flag = cell_wants_mission_help
+		clr_country_flag = cell_wants_disappearing
+		clr_country_flag = cell_wants_training
+		
+		#Cells
+		clr_country_flag = maya_pei_mission
+		clr_country_flag = wookie_underground_mission
+		clr_country_flag = phoenix_squadron_mission
+	}
+}
+
+#PAR Naboo Bombing
+country_event = {
+	id = saws_partisans.11
+	title = saws_partisans.11.t
+	desc = saws_partisans.11.d
+	picture = GFX_report_event_generic_planet_naboo
+	
+	fire_only_once = yes
+	is_triggered_only = yes
+	
+
+	option = {
+		name = saws_partisans.11.a
+		effect_tooltip = {
+			NAB = {
+				kill_country_leader = yes
+			}
+		}
+		hidden_effect = {
+			add_to_variable = {
+				var = gererra_devil_shoulder_var
+				value = 5
+			}
+		}
+		NAB = {
+			country_event = saws_partisans.12
+		}
+	}
+}
+
+#NAB Naboo Bombing
+country_event = {
+	id = saws_partisans.12
+	title = saws_partisans.12.t
+	desc = saws_partisans.12.d
+	picture = GFX_report_event_generic_planet_naboo
+	
+	fire_only_once = yes
+	is_triggered_only = yes
+	
+
+	option = {
+		name = saws_partisans.12.a
+		kill_country_leader = yes
+		set_politics = {
+			ruling_party = neutrality
+			elections_allowed = no
+		}
+		set_autonomy = {
+			target = NAB
+			autonomy_state = autonomy_free
+		}
+		remove_ideas = {
+			imperial_dependency
+		}
+		add_popularity = {
+			ideology = republican
+			popularity = 0.15
+		}
+		EMP = {
+			remove_from_faction = NAB
+			country_event = saws_partisans.13
+		}
+	}
+}
+
+#EMP Naboo Bombing
+country_event = {
+	id = saws_partisans.13
+	title = saws_partisans.13.t
+	desc = saws_partisans.13.d
+	picture = GFX_report_event_generic_planet_naboo
+	
+	fire_only_once = yes
+	is_triggered_only = yes
+	
+
+	option = {
+		name = saws_partisans.13.a
+		declare_war_on = {
+			target = NAB
+			type = annex_everything
+		}
+	}
+}
+
+#Raiding Theed Hangar
+country_event = {
+	id = saws_partisans.14
+	title = saws_partisans.14.t
+	desc = saws_partisans.14.d
+	picture = GFX_report_event_generic_n1_starfighter
+	
+	fire_only_once = yes
+	is_triggered_only = yes
+	
+
+	option = {
+		name = saws_partisans.14.a
+		add_equipment_to_stockpile = {
+			type = infantry_equipment
+			amount = 2500
+			producer = EMP
+		}
+		if = {
+			limit = { has_dlc = "By Blood Alone" }
+			add_equipment_to_stockpile = {
+				type = small_plane_airframe_1
+				variant_name = "TIE Fighter"
+				amount = 200
+				producer = NAB
+			}
+		}
+		else = {
+			add_equipment_to_stockpile = {
+				type = fighter_equipment_1
+				amount = 200
+				producer = NAB
+			}
+		}
+		hidden_effect = {
+			add_to_variable = {
+				var = gererra_angel_shoulder_var
+				value = 3
+			}
+		}
+	}
+}
+
+#Raid on Jalindi Concluded
+country_event = {
+	id = saws_partisans.15
+	title = saws_partisans.15.t
+	desc = saws_partisans.15.d
+	picture = GFX_report_event_generic_planet_hoth
+	
+	mean_time_to_happen = {
+		days = 1
+	}
+	
+	fire_only_once = yes
+	
+	trigger = {
+		has_country_flag = jalindi_raid_underway
+		if = {
+			limit = {
+				country_exists = GAR
+			}
+			NOT = {
+				GAR = {
+					has_war_with = PAR
+				}
+			}
+		}
+		else_if = {
+			limit = {
+				NOT = {
+					country_exists = GAR
+				}
+			}
+			PAR = {
+				controls_state = 262
+			}
+		}
+	}
+	
+	immediate = {
+		hidden_effect = {
+			262 = {
+				remove_core_of = GAR
+			}
+			GAR = {
+				drop_cosmetic_tag = yes
+			}
+		}
+	}
+	
+	#Stupid Player Puppeted GAR
+	option = {
+		name = saws_partisans.15.a
+		trigger = {
+			country_exists = GAR
+		}
+		hidden_effect = {
+			WIL = {
+				annex_country = {
+					target = GAR
+					transfer_troops = no
+				}
+			}
+		}
+		clr_country_flag = jalindi_raid_underway
+		clr_country_flag = network_mission_active
+		random_state = {
+			limit = {
+				OR = {
+					state = 258
+					state = 260
+				}
+			}
+			add_building_construction = {
+				type = radar_station
+				level = 1
+				instant_build = yes
+			}
+		}
+		add_tech_bonus = {
+			bonus = 0.75
+			uses = 2
+			category = radar_tech
+		}
+	}
+	
+	#Normal People
+	option = {
+		name = saws_partisans.15.b
+		trigger = {
+			NOT = {
+				country_exists = GAR
+			}
+		}
+		if = {
+			limit = {
+				controls_state = 262
+			}
+			custom_effect_tooltip = jalindi_controlled_tt
+			262 = {
+				add_core_of = PAR
+			}
+		}
+		clr_country_flag = jalindi_raid_underway
+		clr_country_flag = network_mission_active
+		random_state = {
+			limit = {
+				OR = {
+					state = 258
+					state = 260
+				}
+			}
+			add_building_construction = {
+				type = radar_station
+				level = 1
+				instant_build = yes
+			}
+		}
+		add_tech_bonus = {
+			bonus = 0.75
+			uses = 2
+			category = radar_tech
+		}
+	}
+}
+
+#Raid on Faos Station Concluded
+country_event = {
+	id = saws_partisans.16
+	title = saws_partisans.16.t
+	desc = saws_partisans.16.d
+	picture = GFX_report_event_generic_planet_hoth
+	
+	mean_time_to_happen = {
+		days = 1
+	}
+	
+	fire_only_once = yes
+	
+	trigger = {
+		has_country_flag = faos_raid_underway
+		if = {
+			limit = {
+				country_exists = GAR
+			}
+			NOT = {
+				GAR = {
+					has_war_with = PAR
+				}
+			}
+		}
+		else_if = {
+			limit = {
+				NOT = {
+					country_exists = GAR
+				}
+			}
+			PAR = {
+				controls_state = 265
+			}
+		}
+	}
+	
+	immediate = {
+		hidden_effect = {
+			265 = {
+				remove_core_of = GAR
+			}
+			GAR = {
+				drop_cosmetic_tag = yes
+			}
+		}
+	}
+	
+	#Stupid Player Puppeted GAR
+	option = {
+		name = saws_partisans.16.a
+		trigger = {
+			country_exists = GAR
+		}
+		hidden_effect = {
+			WIL = {
+				annex_country = {
+					target = GAR
+					transfer_troops = no
+				}
+			}
+		}
+		clr_country_flag = faos_raid_underway
+		clr_country_flag = network_mission_active
+		random_state = {
+			limit = {
+				OR = {
+					state = 258
+					state = 260
+				}
+			}
+			add_building_construction = {
+				type = radar_station
+				level = 1
+				instant_build = yes
+			}
+		}
+		add_tech_bonus = {
+			bonus = 0.75
+			uses = 2
+			category = radar_tech
+		}
+	}
+	
+	#Normal People
+	option = {
+		name = saws_partisans.16.b
+		trigger = {
+			NOT = {
+				country_exists = GAR
+			}
+		}
+		if = {
+			limit = {
+				controls_state = 265
+			}
+			custom_effect_tooltip = jalindi_controlled_tt
+			265 = {
+				add_core_of = PAR
+			}
+		}
+		clr_country_flag = faos_raid_underway
+		clr_country_flag = network_mission_active
+		add_equipment_to_stockpile = {
+			type = infantry_equipment
+			amount = 2000
+			producer = EMP
+		}
+		if = {
+			limit = { has_dlc = "By Blood Alone" }
+			add_equipment_to_stockpile = {
+				type = small_plane_airframe_1
+				variant_name = "TIE Fighter"
+				amount = 100
+				producer = EMP
+			}
+		}
+		else = {
+			add_equipment_to_stockpile = {
+				type = fighter_equipment_2
+				amount = 100
+				producer = EMP
+			}
+		}
+	}
+}
+
+#Summit of Rebellions
+country_event = {
+	id = saws_partisans.17
+	title = saws_partisans.17.t
+	desc = saws_partisans.17.d
+	picture = GFX_report_event_rebel_meeting
+	
+	fire_only_once = yes
+	is_triggered_only = yes
+	
+
+	option = {
+		name = saws_partisans.17.a
+		custom_effect_tooltip = summit_awaiting_results_tt
+		if = {
+			limit = {
+				check_variable = {
+					var = gererra_angel_shoulder_var
+					value = gererra_devil_shoulder_var
+					compare = greater_than_or_equals
+				}
+			}
+			hidden_effect = {
+				country_event = {
+					id = saws_partisans.18
+					days = 7
+				}
+			}
+		}
+		if = {
+			limit = {
+				check_variable = {
+					var = gererra_angel_shoulder_var
+					value = gererra_devil_shoulder_var
+					compare = less_than
+				}
+			}
+			hidden_effect = {
+				country_event = {
+					id = saws_partisans.19
+					days = 7
+				}
+			}
+		}
+	}
+}
+
+#Summit Goes Well
+country_event = {
+	id = saws_partisans.18
+	title = saws_partisans.18.t
+	desc = saws_partisans.18.d
+	picture = GFX_report_event_rebel_meeting
+	
+	fire_only_once = yes
+	is_triggered_only = yes
+	
+
+	option = {
+		name = saws_partisans.18.a
+		add_ideas = PAR_rebellion_summit
+		custom_effect_tooltip = saw_good_path_tt
+		set_country_flag = PAR_rebel_approval_flag
+	}
+}
+
+#Summit Goes Poorly
+country_event = {
+	id = saws_partisans.19
+	title = saws_partisans.19.t
+	desc = saws_partisans.19.d
+	picture = GFX_report_event_rebel_meeting
+	
+	fire_only_once = yes
+	is_triggered_only = yes
+	
+
+	option = {
+		name = saws_partisans.19.a
+		add_ideas = PAR_rebellion_summit
+		custom_effect_tooltip = saw_evil_path_tt
+		set_country_flag = PAR_rebel_rejection_flag
+	}
+}
+
+#Kyber Raid Uno
+country_event = {
+	id = saws_partisans.20
+	title = saws_partisans.20.t
+	desc = saws_partisans.20.d
+	picture = GFX_report_event_martial_law_jedha
+	
+	fire_only_once = yes
+	is_triggered_only = yes
+	
+
+	option = {
+		name = saws_partisans.20.a
+		set_country_flag = completed_kyber_raid_flag
+	}
+}
+
+#Kyber Raid Dos
+country_event = {
+	id = saws_partisans.21
+	title = saws_partisans.21.t
+	desc = saws_partisans.21.d
+	picture = GFX_report_event_generic_planet_ilum
+	
+	fire_only_once = yes
+	is_triggered_only = yes
+	
+
+	option = {
+		name = saws_partisans.21.a
+		hidden_effect = {
+			damage_building = {
+				type = infrastructure
+				damage = 1
+				state = 68
+			}
+		}
+		add_offsite_building = {
+			type = industrial_complex
+			level = 2
+		}
+		add_offsite_building = {
+			type = arms_factory
+			level = 2
+		}
+	}
+}
+
+#Jedha City Destroyed
+country_event = {
+	id = saws_partisans.22
+	title = saws_partisans.22.t
+	desc = saws_partisans.22.d
+	picture = GFX_report_event_generic_isd
+	
+	fire_only_once = yes
+	is_triggered_only = yes
+	
+
+	option = {
+		name = saws_partisans.22.a
+		if = {
+			limit = {
+				has_country_leader = {
+					character = PAR_saw_gerrera
+					ruling_only = yes
+				}
+				NOT = {
+					has_completed_focus = PAR_the_forces_guidance
+				}
+			}
+			kill_country_leader = yes
+			add_country_leader_role = {
+				character = PAR_leaderless
+				promote_leader = yes
+				country_leader = {
+					ideology = liberation_movement
+					traits = {
+						no_leader
+					}
+				}
+			}
+			clr_country_flag = saw_alive
+		}
+	}
+	option = {
+		name = saws_partisans.22.a
+		if = {
+			limit = {
+				NOT = {
+					has_country_leader = {
+						character = PAR_saw_gerrera
+						ruling_only = yes
+					}
+				}
+			}
+		}
+	}
+}
+
+#Purge the Frosthawks
+country_event = {
+	id = saws_partisans.23
+	title = saws_partisans.23.t
+	desc = saws_partisans.23.d
+	picture = GFX_report_event_generic_fighting
+	
+	fire_only_once = yes	
+	
+	trigger = {
+		tag = PAR
+		OR = {
+			focus_progress = {
+				focus = PAR_dreamers_in_dark
+				progress > 0.2
+			}
+			focus_progress = {
+				focus = PAR_angels_in_stars
+				progress > 0.2
+			}
+		}
+	}
+
+	option = {
+		name = saws_partisans.23.a
+		hidden_effect = {
+			every_character = {
+				limit = {
+					has_trait = frosthawk
+				}
+				retire = yes
+			}
+		}
+		custom_effect_tooltip = purge_frosthawks_tt
+	}
+}
+
+#Overthrow Saw Gererra
+country_event = {
+	id = saws_partisans.24
+	title = saws_partisans.24.t
+	desc = saws_partisans.24.d
+	picture = GFX_report_event_generic_fighting
+	
+	fire_only_once = yes	
+	
+	trigger = {
+		tag = PAR
+		has_country_flag = saw_alive
+		OR = {
+			focus_progress = {
+				focus = PAR_dreamers_in_dark
+				progress > 0.6
+			}
+			focus_progress = {
+				focus = PAR_angels_in_stars
+				progress > 0.6
+			}
+		}
+	}
+
+	option = {
+		name = saws_partisans.24.a
+		kill_country_leader = yes
+		add_country_leader_role = {
+			character = PAR_leaderless
+			promote_leader = yes
+			country_leader = {
+				ideology = liberation_movement
+				traits = {
+					no_leader
+				}
+			}
+		}
+		clr_country_flag = saw_alive
+	}
+}
+
+#Consolidate Power
+country_event = {
+	id = saws_partisans.25
+	title = saws_partisans.25.t
+	desc = saws_partisans.25.d
+	picture = GFX_report_event_generic_fighting
+	
+	fire_only_once = yes	
+	
+	trigger = {
+		tag = PAR
+		has_country_flag = saw_alive
+		OR = {
+			focus_progress = {
+				focus = PAR_dreamers_in_dark
+				progress > 0.8
+			}
+			focus_progress = {
+				focus = PAR_angels_in_stars
+				progress > 0.8
+			}
+		}
+	}
+
+	option = {
+		trigger = {
+			focus_progress = {
+				focus = PAR_dreamers_in_dark
+				progress > 0.8
+			}
+		}
+		name = saws_partisans.25.a
+		258 = {
+			BUILD_FACTORIES_CIVILIAN_1_STATE_DECMOD = yes
+			add_building_construction = {
+				type = bunker
+				province = 13208
+				level = 2
+				instant_build = yes
+			}
+			add_building_construction = {
+				type = bunker
+				province = 13207
+				level = 2
+				instant_build = yes
+			}
+			add_building_construction = {
+				type = air_base
+				level = 3
+				instant_build = yes
+			}
+		}
+		every_state = {
+			limit = {
+				state = 259
+			}
+			BUILD_FACTORIES_MILITARY_1_STATE_DECMOD = yes
+			add_building_construction = {
+				type = air_base
+				level = 3
+				instant_build = yes
+			}
+		}
+	}
+	option = {
+		trigger = {
+			focus_progress = {
+				focus = PAR_angels_in_stars
+				progress > 0.8
+			}
+		}
+		name = saws_partisans.25.a
+		260 = {
+			BUILD_FACTORIES_MILITARY_2_STATE_DECMOD = yes
+			add_building_construction = {
+				type = bunker
+				province = 13225
+				level = 2
+				instant_build = yes
+			}
+			add_building_construction = {
+				type = bunker
+				province = 13219
+				level = 2
+				instant_build = yes
+			}
+			add_building_construction = {
+				type = bunker
+				province = 13232
+				level = 2
+				instant_build = yes
+			}
+			add_building_construction = {
+				type = air_base
+				level = 3
+				instant_build = yes
+			}
+		}
+	}
+}
+
+#Unify the Cells
+country_event = {
+	id = saws_partisans.26
+	title = saws_partisans.26.t
+	desc = saws_partisans.26.d
+	picture = GFX_report_event_generic_fighting
+	
+	fire_only_once = yes
+	is_triggered_only = yes
+	
+	#Exile Staven and Benthic
+	option = {
+		name = saws_partisans.26.a
+		custom_effect_tooltip = PAR_exile_leaders_tt
+		add_ideas = PAR_mended_fracture
+		hidden_effect = {
+			random_list = {
+				60 = {
+					every_character = {
+						limit = {
+							OR = {
+								is_character = PAR_benthic
+								is_character = PAR_staven
+							}
+						}
+						retire = yes
+					}
+				}
+				40 = {
+					every_character = {
+						limit = {
+							OR = {
+								has_trait = dreamer
+							}
+						}
+						set_nationality = PER
+					}
+					PER = {
+						transfer_state = 260
+						transfer_state = 258
+						transfer_state = 259
+						set_capital = {
+							state = 258
+						}
+						every_state = {
+							limit = {
+								is_core_of = PAR
+							}
+							add_core_of = PER
+						}
+						set_cosmetic_tag = PAR_dreamers
+						add_ideas = PAR_rebellious_daydreams
+						add_country_leader_role = {
+							character = PAR_staven
+							promote_leader = yes
+							country_leader = {
+								ideology = liberation_movement
+								traits = { }
+								desc = POLITICS_STAVEN_DESC
+							}
+						}
+						declare_war_on = {
+							target = PAR
+							type = civil_war
+							generator = { 257 }
+						}
+						country_event = saws_partisans.29
+					}
+					create_dynamic_country = {
+						original_tag = PER
+						transfer_state = 260
+						set_capital = {
+							state = 260
+						}
+						set_cosmetic_tag = PAR_angels
+						add_ideas = PAR_partisan_morals
+						set_politics = {
+							ruling_party = radical
+							elections_allowed = no
+						}
+						country_event = saws_partisans.27
+						declare_war_on = {
+							target = PAR
+							type = civil_war
+							generator = { 257 }
+						}
+						declare_war_on = {
+							target = PER
+							type = civil_war
+							generator = { 258 }
+						}
+						country_event = {
+							id = saws_partisans.29
+							days = 1
+						}
+					}
+				}
+			}
+		}
+	}
+
+	#Purge Dreamers
+	option = {
+		name = saws_partisans.26.b
+		custom_effect_tooltip = PAR_purges_no_civil_war_tt
+		every_character = {
+			limit = {
+				has_trait = dreamer
+			}
+			retire = yes
+		}
+		add_ideas = PAR_mended_fracture
+	}
+	#Purge Angels
+	option = {
+		name = saws_partisans.26.c
+		custom_effect_tooltip = PAR_purges_no_civil_war_tt
+		every_character = {
+			limit = {
+				has_trait = cavern_angel
+			}
+			retire = yes
+		}
+		add_ideas = PAR_mended_fracture
+	}
+}
+
+#Benthic Goes Abroad
+country_event = {
+	id = saws_partisans.27
+	title = saws_partisans.27.t
+	desc = saws_partisans.27.d
+	picture = GFX_report_event_generic_fighting
+	
+	fire_only_once = yes	
+	is_triggered_only = yes
+
+	hidden = yes
+
+
+	option = {
+		name = saws_partisans.27.a
+		PAR = {
+			every_character = {
+				limit = {
+					OR = {
+						has_trait = cavern_angel
+					}
+				}
+				set_nationality = ROOT
+			}
+		}
+		add_country_leader_role = {
+			character = PAR_benthic
+			promote_leader = yes
+			country_leader = {
+				ideology = liberation_movement
+				traits = { }
+				desc = POLITICS_BENTHIC_DESC
+			}
+		}
+		
+	}
+}
+
+#Choosing One to Lead Us
+country_event = {
+	id = saws_partisans.28
+	title = saws_partisans.28.t
+	desc = saws_partisans.28.d
+	picture = GFX_report_event_generic_fighting
+	
+	fire_only_once = yes	
+	is_triggered_only = yes
+
+	#DREAMERS Staven Remains
+	option = {
+		name = "Staven may remain."
+		trigger = {
+			has_completed_focus = PAR_dreamers_in_dark
+		}
+	}
+	#DREAMERS Dahna
+	option = {
+		name = "Dahna shall serve."
+		trigger = {
+			has_completed_focus = PAR_dreamers_in_dark
+			has_completed_focus = PAR_ryloth_conspiracy
+		}
+		add_country_leader_role = {
+			character = PAR_dahna
+			promote_leader = yes
+			country_leader = {
+				ideology = liberation_movement
+				traits = { }
+				desc = POLITICS_DAHNA_DESC
+			}
+		}
+	}
+	#DREAMERS Lux Bonteri
+	option = {
+		name = "Summon the Mentor."
+		trigger = {
+			has_completed_focus = PAR_dreamers_in_dark
+		}
+		add_country_leader_role = {
+			character = PAR_lux_bonteri
+			promote_leader = yes
+			country_leader = {
+				ideology = liberation_movement
+				traits = { }
+				desc = POLITICS_BONTERI_DESC
+			}
+		}
+		mark_focus_tree_layout_dirty = yes
+	}
+	#ANGELS Benthic Remains
+	option = {
+		name = "Benthic may remain."
+		trigger = {
+			has_completed_focus = PAR_angels_in_stars
+		}
+	}
+	#ANGELS Edrio
+	option = {
+		name = "Edrio shall serve."
+		trigger = {
+			has_completed_focus = PAR_angels_in_stars
+		}
+		add_country_leader_role = {
+			character = PAR_edrio
+			promote_leader = yes
+			country_leader = {
+				ideology = liberation_movement
+				traits = { }
+				desc = POLITICS_EDRIO_DESC
+			}
+		}
+	}
+	#UNIVERSAL Moroff
+	option = {
+		name = "Why not Moroff?"
+		add_country_leader_role = {
+			character = PAR_Moroff
+			promote_leader = yes
+			country_leader = {
+				ideology = liberation_movement
+				traits = { }
+				desc = POLITICS_MOROFF_DESC
+			}
+		}
+	}
+}
+
+#PAR Breakaways Spawn Troops
+country_event = {
+	id = saws_partisans.29
+	title = saws_partisans.29.t
+	desc = saws_partisans.29.d
+	picture = GFX_report_event_generic_fighting
+	
+	is_triggered_only = yes
+
+	hidden = yes
+
+
+	option = {
+		name = saws_partisans.29.a
+		ROOT = {
+			division_template = {
+				name = "Breakaway Band"
+				regiments = {
+					irregular_infantry = { x = 0 y = 0 }
+					irregular_infantry = { x = 0 y = 1 }
+					irregular_infantry = { x = 1 y = 0 }
+					irregular_infantry = { x = 1 y = 1 }
+				}
+			}
+			capital_scope = {
+				create_unit = {
+					division = "name = \"Partisan Breakaways\" division_template = \"Breakaway Band\" start_experience_factor = 0.3 start_equipment_factor = 1"
+					owner = ROOT
+					count = 4
+				}
+			}
+			if = {
+				limit = {
+					owns_state = 260
+				}
+				260 = {
+					create_unit = {
+						division = "name = \"Angel Camp Defenders\" division_template = \"Camp Defenders\" start_experience_factor = 0.3 start_equipment_factor = 1"
+						owner = ROOT
+						count = 1
+					}
+				}
+			}
+			if = {
+				limit = {
+					owns_state = 259
+				}
+				259 = {
+					create_unit = {
+						division = "name = \"Dreamer Camp Defenders\" division_template = \"Camp Defenders\" start_experience_factor = 0.3 start_equipment_factor = 1"
+						owner = ROOT
+						count = 1
+					}
+				}
+			}
+		}
+	}
+}
+
+add_namespace = PAR_jedha_border_war
+
+#partisans win border war
+country_event = {
+	id = PAR_jedha_border_war.1
+	title = PAR_jedha_border_war.1.t
+	desc = PAR_jedha_border_war.1.desc
+	#picture = GFX_report_event_france_victory_syria
+	is_triggered_only = yes
+	immediate = {
+		hidden_effect = {
+			if = {
+				limit = { has_template = "Partisan Insurgents" }
+				delete_unit_template_and_units = { division_template = "Partisan Insurgents" }
+			}
+			if = {
+				limit = { has_template = "Jedha Garrison Force" }
+				delete_unit_template_and_units = { division_template = "Jedha Garrison Force" }
+			}
+			#if = {
+			#	limit = {
+			#		NOT = { tag = PAR }
+			#	}
+			#	#due to border wars being weird, we might end up in a situation where another country is fighting the border war on Partisan behalf. This ensures that the Partisans are kept in the loop
+			#	PAR = { country_event = PAR_jedha_border_war.11 } 
+			#}
+		}
+	}
+	option = {
+		name = PAR_jedha_border_war.1.a
+		#event_target:free_france = {
+		#	transfer_state = 670
+		#	transfer_state = 671
+		#	transfer_state = 741
+		#}
+		army_experience = 25
+	}
+}
+#partisans win border war
+country_event = {
+	id = PAR_jedha_border_war.11
+	title = PAR_jedha_border_war.1.t
+	desc = PAR_jedha_border_war.1.desc
+	#picture = GFX_report_event_france_victory_syria
+	is_triggered_only = yes
+	fire_only_once = yes
+	option = {
+		name = PAR_jedha_border_war.1.a
+		#effect_tooltip = {
+		#	event_target:free_france = {
+		#		transfer_state = 670
+		#		transfer_state = 671
+		#		transfer_state = 741
+		#	}
+		#}
+		army_experience = 25
+	}
+}
+
+#imperials win border war
+country_event = {
+	id = PAR_jedha_border_war.2
+	title = PAR_jedha_border_war.2.t
+	desc = PAR_jedha_border_war.2.desc
+	#picture = GFX_report_event_romanian_soldiers
+	is_triggered_only = yes
+	immediate = {
+		hidden_effect = {
+			if = {
+				limit = { has_template = "Partisan Insurgents" }
+				delete_unit_template_and_units = { division_template = "Partisan Insurgents" }
+			}
+			if = {
+				limit = { has_template = "Jedha Garrison Force" }
+				delete_unit_template_and_units = { division_template = "Jedha Garrison Force" }
+			}
+			#if = {
+			#	limit = {
+			#		NOT = { tag = PAR }
+			#	}
+			#	#due to border wars being weird, we might end up in a situation where another country is fighting the border war on Partisan behalf. This ensures that the Partisans are kept in the loop
+			#	PAR = { country_event = PAR_jedha_border_war.21 }
+			#}
+		}
+	}
+	option = {
+		name = PAR_jedha_border_war.2.a
+		army_experience = 5
+	}
+}
+#imperials win border war
+country_event = {
+	id = PAR_jedha_border_war.21
+	title = PAR_jedha_border_war.2.t
+	desc = PAR_jedha_border_war.2.desc
+	#picture = GFX_report_event_romanian_soldiers
+	is_triggered_only = yes
+	fire_only_once = yes
+	option = {
+		name = PAR_jedha_border_war.2.a
+		army_experience = 5
+	}
+}
+
+#insurgency stalls out
+country_event = {
+	id = PAR_jedha_border_war.3
+	title = PAR_jedha_border_war.3.t
+	desc = PAR_jedha_border_war.3.desc
+	#picture = GFX_report_event_soldiers_in_france
+	is_triggered_only = yes
+	immediate = {
+		hidden_effect = {
+			if = {
+				limit = { has_template = "Partisan Insurgents" }
+				delete_unit_template_and_units = { division_template = "Partisan Insurgents" }
+			}
+			if = {
+				limit = { has_template = "Jedha Garrison Force" }
+				delete_unit_template_and_units = { division_template = "Jedha Garrison Force" }
+			}
+			#if = {
+			#	limit = {
+			#		NOT = { tag = PAR }
+			#	}
+			#	#due to border wars being weird, we might end up in a situation where another country is fighting the border war on French behalf. This ensures that the French are kept in the loop
+			#	PAR = { country_event = PAR_jedha_border_war.31 }
+			#}
+		}
+	}
+	option = {
+		name = PAR_jedha_border_war.3.a
+	}
+}
+#insurgency stalls out
+country_event = {
+	id = PAR_jedha_border_war.31
+	title = PAR_jedha_border_war.3.t
+	desc = PAR_jedha_border_war.3.desc
+	#picture = GFX_report_event_soldiers_in_france
+	is_triggered_only = yes
+	fire_only_once = yes
+	option = {
+		name = PAR_jedha_border_war.3.a
+	}
+}
+
+add_namespace = saws_partisans_holy_city_defenders
+
+#Bounty Hunters
+country_event = {
+	id = saws_partisans_holy_city_defenders.1
+	title = saws_partisans_holy_city_defenders.1.t
+	desc = saws_partisans_holy_city_defenders.1.d
+	picture = GFX_report_event_generic_planet_hoth
+	
+	fire_only_once = yes
+	
+	is_triggered_only = yes
+	
+	option = {
+		name = saws_partisans_holy_city_defenders.1.a
+		
+		set_country_flag = has_bounty_hunters
+		
+		show_unit_leaders_tooltip = BHG_nik_hepho
+		show_unit_leaders_tooltip = BHG_tam_posla
+	}
+}
+
+#Guardians of the Whills
+country_event = {
+	id = saws_partisans_holy_city_defenders.2
+	title = saws_partisans_holy_city_defenders.2.t
+	desc = saws_partisans_holy_city_defenders.2.d
+	picture = GFX_report_event_generic_planet_hoth
+	
+	fire_only_once = yes
+	
+	is_triggered_only = yes
+	
+	option = {
+		name = saws_partisans_holy_city_defenders.2.a
+		
+		set_country_flag = has_guardians_of_the_whills
+		
+		add_ideas = PAR_guardians_of_the_whills
+		custom_effect_tooltip = generic_skip_one_line_tt
+		
+		show_unit_leaders_tooltip = PAR_chirrut_imwe
+		custom_effect_tooltip = available_military_high_command
+		show_ideas_tooltip = PAR_chirrut_imwe_idea
+		show_unit_leaders_tooltip = PAR_baze_malbus
+		custom_effect_tooltip = available_military_high_command
+		show_ideas_tooltip = PAR_baze_malbus_idea
+	}
+}
+
+add_namespace = saws_partisans_star_destroyer_raid
+
+#Star Destroyer Raid
+country_event = {
+	id = saws_partisans_star_destroyer_raid.1
+	title = saws_partisans_star_destroyer_raid.1.t
+	desc = saws_partisans_star_destroyer_raid.1.d
+	picture = GFX_report_event_generic_planet_hoth
+	
+	fire_only_once = yes
+	
+	is_triggered_only = yes
+	
+	#Start Raid
+	option = {
+		name = saws_partisans_star_destroyer_raid.1.a
+		random_list = {
+			60 = {
+				country_event = { id = saws_partisans_star_destroyer_raid.2 days = 2 }
+				#event_option_tooltip = saws_partisans_star_destroyer_raid.2.a
+			}
+			30 = {
+				country_event = { id = saws_partisans_star_destroyer_raid.3 days = 2 }
+				#event_option_tooltip = saws_partisans_star_destroyer_raid.3.a
+			}
+			10 = {
+				country_event = { id = saws_partisans_star_destroyer_raid.4 days = 2 }
+				#event_option_tooltip = saws_partisans_star_destroyer_raid.4.a
+			}
+		}
+	}
+}
+
+#Star Destroyer Raid - guns and men
+country_event = {
+	id = saws_partisans_star_destroyer_raid.2
+	title = saws_partisans_star_destroyer_raid.2.t
+	desc = saws_partisans_star_destroyer_raid.2.d
+	picture = GFX_report_event_generic_planet_hoth
+	
+	fire_only_once = yes
+	
+	is_triggered_only = yes
+	
+	option = {
+		name = saws_partisans_star_destroyer_raid.2.a
+		add_manpower = 2000
+		add_equipment_to_stockpile = {
+			type = infantry_equipment
+			amount = 3000
+			producer = EMP
+		}
+	}
+}
+
+#Star Destroyer Raid - fighers
+country_event = {
+	id = saws_partisans_star_destroyer_raid.3
+	title = saws_partisans_star_destroyer_raid.3.t
+	desc = saws_partisans_star_destroyer_raid.3.d
+	picture = GFX_report_event_generic_planet_hoth
+	
+	fire_only_once = yes
+	
+	is_triggered_only = yes
+	
+	option = {
+		name = saws_partisans_star_destroyer_raid.3.a
+		if = {
+			limit = {
+				EMP = {
+					OR = { has_tech = early_fighter has_tech = iw_small_airframe }
+					NOT = { OR = { has_tech = fighter1 has_tech = basic_small_airframe } }
+					NOT = { OR = { has_tech = fighter2 has_tech = improved_small_airframe } }
+					NOT = { OR = { has_tech = fighter3 has_tech = advanced_small_airframe } }
+					NOT = { OR = { has_tech = jet_fighter1 has_tech = modern_small_airframe } }
+					NOT = { OR = { has_tech = jet_fighter2 has_tech = supersonic_small_airframe } }
+				}
+			}
+			if = {
+				limit = { has_dlc = "By Blood Alone" }
+				add_equipment_to_stockpile = {
+					type = small_plane_airframe_1
+					variant_name = "TIE Fighter"
+					amount = 50
+					producer = EMP
+				}
+			}
+			else = {
+				add_equipment_to_stockpile = {
+					type = fighter_equipment_0
+					amount = 50
+					producer = EMP
+				}
+			}
+		}
+		if = {
+			limit = {
+				EMP = {
+					OR = { has_tech = early_fighter has_tech = iw_small_airframe }
+					OR = { has_tech = fighter1 has_tech = basic_small_airframe }
+					NOT = { OR = { has_tech = fighter2 has_tech = improved_small_airframe } }
+					NOT = { OR = { has_tech = fighter3 has_tech = advanced_small_airframe } }
+					NOT = { OR = { has_tech = jet_fighter1 has_tech = modern_small_airframe } }
+					NOT = { OR = { has_tech = jet_fighter2 has_tech = supersonic_small_airframe } }
+				}
+			}
+			if = {
+				limit = { has_dlc = "By Blood Alone" }
+				add_equipment_to_stockpile = {
+					type = small_plane_airframe_1
+					variant_name = "TIE Fighter"
+					amount = 50
+					producer = EMP
+				}
+			}
+			else = {
+				add_equipment_to_stockpile = {
+					type = fighter_equipment_1
+					amount = 50
+					producer = EMP
+				}
+			}
+		}
+		if = {
+			limit = {
+				EMP = {
+					OR = { has_tech = early_fighter has_tech = iw_small_airframe }
+					OR = { has_tech = fighter1 has_tech = basic_small_airframe }
+					OR = { has_tech = fighter2 has_tech = improved_small_airframe }
+					NOT = { OR = { has_tech = fighter3 has_tech = advanced_small_airframe } }
+					NOT = { OR = { has_tech = jet_fighter1 has_tech = modern_small_airframe } }
+					NOT = { OR = { has_tech = jet_fighter2 has_tech = supersonic_small_airframe } }
+				}
+			}
+			if = {
+				limit = { has_dlc = "By Blood Alone" }
+				add_equipment_to_stockpile = {
+					type = small_plane_airframe_1
+					variant_name = "TIE Fighter"
+					amount = 50
+					producer = EMP
+				}
+			}
+			else = {
+				add_equipment_to_stockpile = {
+					type = fighter_equipment_2
+					amount = 50
+					producer = EMP
+				}
+			}
+		}
+		if = {
+			limit = {
+				EMP = {
+					OR = { has_tech = early_fighter has_tech = iw_small_airframe }
+					OR = { has_tech = fighter1 has_tech = basic_small_airframe }
+					OR = { has_tech = fighter2 has_tech = improved_small_airframe }
+					OR = { has_tech = fighter3 has_tech = advanced_small_airframe }
+					NOT = { OR = { has_tech = jet_fighter1 has_tech = modern_small_airframe } }
+					NOT = { OR = { has_tech = jet_fighter2 has_tech = supersonic_small_airframe } }
+				}
+			}
+			if = {
+				limit = { has_dlc = "By Blood Alone" }
+				add_equipment_to_stockpile = {
+					type = small_plane_airframe_1
+					variant_name = "TIE Fighter"
+					amount = 50
+					producer = EMP
+				}
+			}
+			else = {
+				add_equipment_to_stockpile = {
+					type = fighter_equipment_3
+					amount = 50
+					producer = EMP
+				}
+			}
+		}
+		if = {
+			limit = {
+				EMP = {
+					OR = { has_tech = early_fighter has_tech = iw_small_airframe }
+					OR = { has_tech = fighter1 has_tech = basic_small_airframe }
+					OR = { has_tech = fighter2 has_tech = improved_small_airframe }
+					OR = { has_tech = fighter3 has_tech = advanced_small_airframe }
+					OR = { has_tech = jet_fighter1 has_tech = modern_small_airframe }
+					NOT = { OR = { has_tech = jet_fighter2 has_tech = supersonic_small_airframe } }
+				}
+			}
+			if = {
+				limit = { has_dlc = "By Blood Alone" }
+				add_equipment_to_stockpile = {
+					type = small_plane_airframe_1
+					variant_name = "TIE Fighter"
+					amount = 50
+					producer = EMP
+				}
+			}
+			else = {
+				add_equipment_to_stockpile = {
+					type = jet_fighter_equipment_1
+					amount = 50
+					producer = EMP
+				}
+			}
+		}
+		if = {
+			limit = {
+				EMP = {
+					OR = { has_tech = early_fighter has_tech = iw_small_airframe }
+					OR = { has_tech = fighter1 has_tech = basic_small_airframe }
+					OR = { has_tech = fighter2 has_tech = improved_small_airframe }
+					OR = { has_tech = fighter3 has_tech = advanced_small_airframe }
+					OR = { has_tech = jet_fighter1 has_tech = modern_small_airframe }
+					OR = { has_tech = jet_fighter2 has_tech = supersonic_small_airframe }
+				}
+			}
+			if = {
+				limit = { has_dlc = "By Blood Alone" }
+				add_equipment_to_stockpile = {
+					type = small_plane_airframe_1
+					variant_name = "TIE Fighter"
+					amount = 50
+					producer = EMP
+				}
+			}
+			else = {
+				add_equipment_to_stockpile = {
+					type = jet_fighter_equipment_2
+					amount = 50
+					producer = EMP
+				}
+			}
+		}
+	}
+}
+
+#Star Destroyer Raid - the whole thing
+country_event = {
+	id = saws_partisans_star_destroyer_raid.4
+	title = saws_partisans_star_destroyer_raid.4.t
+	desc = saws_partisans_star_destroyer_raid.4.d
+	picture = GFX_report_event_generic_planet_hoth
+	
+	fire_only_once = yes
+	
+	is_triggered_only = yes
+	
+	option = {
+		name = saws_partisans_star_destroyer_raid.4.a
+		create_ship = {
+			type = ship_hull_heavy_2
+			equipment_variant = "Imperial Class"
+			creator = EMP
+			name = "Sabre of Dust"
+		}
+	}
+}

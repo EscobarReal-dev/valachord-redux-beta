@@ -1,0 +1,33 @@
+VIE_ARM_01 = {
+	name = "Virgillian Infantry"
+	for_countries = { VIE }
+	can_use = { always = yes }
+	division_types = { "infantry" }
+	fallback_name = "%d Infantry Division"
+	ordered = {
+		1 = { "1st (Sevillan) Division" }
+		2 = { "3rd (Kifli) Division" }
+		3 = { "2nd (Sevillan) Division" }
+		4 = { "4th Infantry Division" }
+		5 = { "5th Infantry Division" }
+		6 = { "6th Infantry Division" }
+		7 = { "7th Infantry Division" }
+		8 = { "8th Infantry Division" }
+		9 = { "9th Infantry Division" }
+		10 = { "10th Infantry Division" }
+		11 = { "11th Infantry Division" }
+		12 = { "12th Infantry Division" }
+		13 = { "13th Infantry Division" }
+		14 = { "14th Infantry Division" }
+		15 = { "15th Infantry Division" }
+		16 = { "16th Infantry Division" }
+		17 = { "17th Infantry Division" }
+		18 = { "18th Infantry Division" }
+		19 = { "19th Infantry Division" }
+		20 = { "20th Infantry Division" }
+		21 = { "21st Infantry Division" }
+		22 = { "22nd Infantry Division" }
+		23 = { "23rd Infantry Division" }
+		24 = { "24th Infantry Division" }
+	}
+}

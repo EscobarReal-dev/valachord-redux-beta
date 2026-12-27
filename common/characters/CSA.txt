@@ -1,0 +1,35 @@
+characters = {
+	CSA_direx_board = {
+		name = "Direx Board"
+		portraits = {
+			civilian = {
+				large = "gfx/leaders/CSA/direx_board.png"
+			}
+		}
+		country_leader = {
+			desc = "POLITICS_DIREX_DESC"
+			ideology = trade_conglomerate
+			traits = {  }
+		}
+	}
+	CSA_E3PO = {
+		name = "E-3PO"
+		advisor = {
+			slot = political_advisor
+			idea_token = CSA_E3PO_advisor
+			ledger = civilian
+			cost = 150
+			allowed = {
+				original_tag = CSA
+			}
+			traits = {
+				droid_trait
+			}
+		}
+		portraits = {
+			civilian = {
+				small = "gfx/interface/ideas/Minister_3PO-5.png"
+			}
+		}
+	}
+}

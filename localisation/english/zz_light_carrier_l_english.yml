@@ -1,0 +1,6 @@
+﻿l_english:
+ ship_hull_light_carrier:0 "Light Carrier Hull"
+ ship_hull_light_carrier_short:0 "Light Carrier"
+ ship_hull_light_carrier_desc:0 "A converted freighter or cruiser hull built around its hangars. It carries cruiser-grade guns and armor, so it should not trade blows with a Star Destroyer."
+ light_carrier_conversion_tech:0 "Light Carrier Conversion"
+ light_carrier_conversion_tech_desc:0 "Rebel crews know how to turn freighters and light cruisers into starfighter carriers."

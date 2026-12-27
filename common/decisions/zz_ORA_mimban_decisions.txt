@@ -1,0 +1,30 @@
+ORA_mimban_campaign_category = {
+	ORA_mimban_campaign_mission = {
+		icon = GFX_decision_generic_thermal_detonator
+		priority = 200
+		allowed = {
+			original_tag = ORA
+		}
+		activation = {
+			has_war_with = MIM
+			NOT = { has_country_flag = ORA_mimban_resolved }
+		}
+		visible = {
+			NOT = { has_country_flag = ORA_mimban_resolved }
+		}
+		cancel_if_not_visible = yes
+		available = {
+			has_full_control_of_state = 146
+			has_full_control_of_state = 147
+		}
+		fire_only_once = yes
+		is_good = no
+		days_mission_timeout = 180
+		complete_effect = {
+			country_event = { id = ora_mimban.1 }
+		}
+		timeout_effect = {
+			country_event = { id = ora_mimban.2 }
+		}
+	}
+}

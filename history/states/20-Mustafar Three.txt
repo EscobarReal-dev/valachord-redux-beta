@@ -1,0 +1,20 @@
+state={
+	id=20
+	name="STATE_20"
+	provinces={
+		415 493 734 1025 1625 1630 1632 
+	}
+	history = {
+		owner = EMP
+		buildings = {
+			infrastructure = 1
+			493 = {
+				naval_base = 1
+			}
+		}
+		victory_points = { 493 5 }
+	}
+	manpower=8623
+	state_category = town
+	buildings_max_level_factor=1.000
+}

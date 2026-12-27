@@ -1,0 +1,146 @@
+spriteTypes = {	
+	
+	# Gravity Well
+	spriteType = {
+		name = "GFX_terrain_water_gravity_well_night_storm"
+		textureFile = "gfx/interface/terrains/terrain_gravity_well.dds"
+	}
+	
+	spriteType = {
+		name = "GFX_terrain_water_gravity_well_night_rain"
+		textureFile = "gfx/interface/terrains/terrain_gravity_well.dds"	
+	}
+
+	spriteType = {
+		name = "GFX_terrain_water_gravity_well_night_snow"
+		textureFile = "gfx/interface/terrains/terrain_gravity_well.dds"
+	}
+	
+	spriteType = {
+		name = "GFX_terrain_water_gravity_well_night_snow_storm"
+		textureFile = "gfx/interface/terrains/terrain_gravity_well.dds"
+	}
+	
+	spriteType = {
+		name = "GFX_terrain_water_gravity_well_day"
+		textureFile = "gfx/interface/terrains/terrain_gravity_well.dds"
+	}
+		
+	spriteType = {
+		name = "GFX_terrain_water_gravity_well_day"
+		textureFile = "gfx/interface/terrains/terrain_gravity_well.dds"
+	}
+
+	spriteType = {
+		name = "GFX_terrain_water_gravity_well_day_rain"
+		textureFile = "gfx/interface/terrains/terrain_gravity_well.dds"
+	}
+		
+	spriteType = {
+		name = "GFX_terrain_water_gravity_well_day_storm"
+		textureFile = "gfx/interface/terrains/terrain_gravity_well.dds"
+	}
+
+	spriteType = {
+		name = "GFX_terrain_water_gravity_well_day_snow"
+		textureFile = "gfx/interface/terrains/terrain_gravity_well.dds"
+	}
+
+	spriteType = {
+		name = "GFX_terrain_water_gravity_well_day_snow_storm"
+		textureFile = "gfx/interface/terrains/terrain_gravity_well.dds"
+	}
+
+	spriteType = {
+		name = "GFX_terrain_water_gravity_well_night"
+		textureFile = "gfx/interface/terrains/terrain_gravity_well.dds"
+	}
+
+	spriteType = {
+		name = "GFX_terrain_water_gravity_well_rain"
+		textureFile = "gfx/interface/terrains/terrain_gravity_well.dds"
+	}
+	
+	
+	
+	# Lava Flats
+	
+	spriteType = {
+		name = "GFX_terrain_lava_flats"
+		textureFile = "gfx/interface/terrains/terrain_lava_flats.dds"
+	}
+		
+	spriteType = {
+		name = "GFX_terrain_lava_flats_winter"
+		textureFile = "gfx/interface/terrains/terrain_lava_flats.dds"
+	}
+	
+	
+	
+	# Martime City
+	
+	spriteType = {
+		name = "GFX_terrain_maritime_city"
+		textureFile = "gfx/interface/terrains/terrain_maritime_city.dds"
+	}
+		
+	spriteType = {
+		name = "GFX_terrain_maritime_city_winter"
+		textureFile = "gfx/interface/terrains/terrain_maritime_city.dds"
+	}
+	
+	
+	
+	# Planetary Oceans
+	
+	spriteType = {
+		name = "GFX_terrain_planetary_oceans"
+		textureFile = "gfx/interface/terrains/terrain_planetary_oceans.dds"
+	}
+		
+	spriteType = {
+		name = "GFX_terrain_planetary_oceans_winter"
+		textureFile = "gfx/interface/terrains/terrain_planetary_oceans.dds"
+	}
+	
+	
+	
+	# Volcanic Range
+	
+	spriteType = {
+		name = "GFX_terrain_volcanic_range"
+		textureFile = "gfx/interface/terrains/terrain_volcanic_range.dds"
+	}
+
+	spriteType = {
+		name = "GFX_terrain_volcanic_range_winter"
+		textureFile = "gfx/interface/terrains/terrain_volcanic_range.dds"
+	}
+	
+	
+	
+	# Cratered Highlands
+	
+	spriteType = {
+		name = "GFX_terrain_cratered_highlands"
+		textureFile = "gfx/interface/terrains/terrain_cratered_highlands.dds"
+	}
+
+	spriteType = {
+		name = "GFX_terrain_cratered_highlands_winter"
+		textureFile = "gfx/interface/terrains/terrain_cratered_highlands.dds"
+	}
+
+	# Crystal Mountains
+	
+	spriteType = {
+		name = "GFX_terrain_crystal_mountain"
+		textureFile = "gfx/interface/terrains/terrain_crystal_mountain.dds"
+	}
+
+	spriteType = {
+		name = "GFX_terrain_crystal_mountain_winter"
+		textureFile = "gfx/interface/terrains/terrain_crystal_mountain.dds"
+	}
+
+}

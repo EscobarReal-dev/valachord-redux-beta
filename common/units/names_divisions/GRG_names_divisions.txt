@@ -1,0 +1,359 @@
+
+GRG_MIL_01 = {
+	name = "Spice Fiends"
+	
+	for_countries = { GRG }
+	can_use = {
+		not = {
+			has_country_flag = MANDO_GRG_nam_beroya_path
+			has_country_flag = MANDO_GRG_vera_beroya_path
+		}
+	}
+	
+	division_types = { "militia" "irregular_infantry" }
+	fallback_name = "%d. Spice Fiends"
+	
+	ordered = {
+		1 = { "Den Spice Gang" }
+		2 = { "'Scoundrel' Spice Runner Brigade" }
+		3 = { "'Credits' Fiend Brigade" }
+		4 = { "'Crime Pays' Spice Runner Brigade" }
+		5 = { "'Wealthcreators' Smuggler Brigade" }
+		6 = { "'Streetrats' Spice Runner Brigade" }
+		7 = { "'Xizor Followers' Spice Fiend Brigade" }
+		8 = { "%d. Spice Fiends" }
+		9 = { "'Deathsticks' Spice Fiends" }
+		10 = { "%d. Spice Fiends" }
+		11 = { "'Dealers' Brigade" }
+		12 = { "%d. Spice Fiends" }
+		13 = { "'Aquistion' Gunrunner Brigade" }
+		14 = { "Rico's Roughnecks Brigade" }
+		15 = { "'Blue' Spice Fiend Brigade" }
+		16 = { "'Spice Enjoyers' Spice Fiend Brigade" }
+		17 = { "'Killers' Gang Enforcer Brigade" }
+		18 = { "%d. Spice Fiends" }
+		19 = { "'Death to Hondo Ohnaka' Gang Enforcer Brigade" }
+		20 = { "%d. Bounty Hunters" }
+		21 = { "%d. Spice Fiends" }
+		22 = { "'Avenge Ziro' Spice Fiend Brigade" }
+		23 = { "'Richess' Scavenger Brigade" }
+		24 = { "'Offworlders' Spice Brigade" }
+		25 = { "'Kessel Run in 17 parsecs' Smuggler Brigade" }
+		26 = { "Freelance Shipping Redistributor Brigade" }
+		27 = { "'Crooks' Fiend Brigade" }
+		28 = { "'Moneymaker' Fiend Brigade" }
+		29 = { "'Cad Bane did nothing wrong' Fiend Brigade" }
+		30 = { "'Opportunity' Spice Runner Brigade" }
+	}
+}
+GRG_MIL_02 = {
+	name = "Clan Beroya Levies"
+	
+	for_countries = { GRG }
+	can_use = {
+		or = {
+			has_country_flag = MANDO_GRG_nam_beroya_path
+			has_country_flag = MANDO_GRG_vera_beroya_path
+		}
+	}
+	
+	division_types = { "militia" "irregular_infantry" }
+	fallback_name = "%d. Clan Beroya Levy"
+	
+	ordered = {
+		1 = { "Clan Beroya House Guard" }
+		2 = { "'Galactic Crusader' Clan Levy" }
+		3 = { "'Mandalore the Great' Clan Levy" }
+		4 = { "%d. Clan Levy" }
+		5 = { "%d. Clan Levy" }
+		6 = { "'Patriots' Clan Levy" }
+		7 = { "'Mythosaur' Clan Levy" }
+		8 = { "%d. Clan Levy" }
+		9 = { "'Powerful' Clan Levy" }
+		10 = { "'Leviathan' Clan Levy" }
+		11 = { "%d. Clan Levy" }
+		12 = { "'Legionairies' Clan Levy" }
+		13 = { "%d. Clan Levy" }
+		14 = { "%d. Clan Levy" }
+		15 = { "%d. Clan Levy" }
+		16 = { "'Oath' Clan Levy" }
+		17 = { "'Immortal' Clan Levy" }
+		18 = { "'True to House Beroya' Clan Levy" }
+		19 = { "'To Victory' Clan Levy" }
+		20 = { "'Glorious Death' Clan Levy" }
+		21 = { "%d. Clan Levy" }
+		22 = { "%d. Clan Levy" }
+		23 = { "'Vera's Own' Clan Levy" }
+		24 = { "'Arrogant' Clan Levy" }
+		25 = { "%d. Clan Levy" }
+		26 = { "'Invincible' Clan Levy" }
+		27 = { "'Creed' Clan Levy" }
+		28 = { "%d. Clan Levy" }
+		29 = { "'Bravest' Clan Levy" }
+		30 = { "'Reformed' Clan Levy" }
+	}
+}
+GRG_INF_01 = {
+	name = "Gargon Warband"
+	
+	for_countries = { GRG }
+	can_use = {
+		not = {
+			has_country_flag = MANDO_GRG_nam_beroya_path
+			has_country_flag = MANDO_GRG_vera_beroya_path
+		}
+	}
+	
+	division_types = { "infantry" "mountaineers" }
+	fallback_name = "%d. Warband"
+	
+	ordered = {
+		1 = { "'Mount Gargon' Warband" }
+		2 = { "'Gargon Valley' Warband" }
+		3 = { "'Western Hill' Warband" }
+		4 = { "'Eastern Hill' Warband" }
+		5 = { "'Nothern Hill' Warband" }
+		6 = { "'Southern Hill' Warband" }
+		7 = { "'Cerar Gargon' Warband" }
+		8 = { "'Nomads' Warband" }
+		9 = { "'Hermits' Warband" }
+		10 = { "'Central Hill' Warband" }
+		11 = { "'Asteroid Belt' Warband" }
+		12 = { "'Spicerunner' Warband" }
+		13 = { "'Mandalore Run' Warband" }
+		14 = { "'Wasteland' Warband" }
+		15 = { "'Starport' Warband" }
+		16 = { "'Spaceminer' Warband" }
+		17 = { "'Vagabonds' Warband" }
+		18 = { "'Climbers' Warband" }
+		19 = { "'Mandalorian Woodlands' Warband" }
+		20 = { "'Sundari' Warband" }
+		21 = { "'Ronion' Warband" }
+		22 = { "'Keldabe' Warband" }
+		23 = { "'Shuror' Warband" }
+		24 = { "'Kalevala' Warband" }
+		25 = { "'Shattered Core' Warband" }
+		26 = { "'Krownest' Warband" }
+		27 = { "'Concordia' Warband" }
+		28 = { "'Desert' Warband" }
+		29 = { "'Mariners' Warband" }
+		30 = { "'Hunters' Warband" }
+	}
+}
+GRG_LEGIONARY_01 = {
+	name = "Legionairy Cohort"
+	
+	for_countries = { GRG }
+	can_use = {
+		has_country_flag = MANDO_GRG_chopaa_notimo_path
+	}
+	
+	division_types = { "militia" "irregular_infantry" "infantry" "mountaineers" "marine" "paratrooper" "beskar_commando" }
+	fallback_name = "%d. Legionairy Cohort"
+	
+	ordered = {
+		1 = { "Notimo's Most Loyal Legionairies" }
+		2 = { "'Founder' Legionairy Cohort" }
+		3 = { "'Mythosaur' Legionairy Cohort" }
+		4 = { "'Mysterious' Legionairy Cohort" }
+		5 = { "'Savage' Legionairy Cohort" }
+		6 = { "'Revenge' Legionairy Cohort" }
+		7 = { "'Resolute' Legionairy Cohort" }
+		8 = { "'Fearless' Legionairy Cohort" }
+		9 = { "'Renown' Legionairy Cohort" }
+		10 = { "'Crusading' Legionairy Cohort" }
+		11 = { "'Whirlwind' Legionairy Cohort" }
+		12 = { "'Merry' Legionairy Cohort" }
+		13 = { "'Deathbringer' Legionairy Cohort" }
+		14 = { "'Doom' Legionairy Cohort" }
+		15 = { "'Purge' Legionairy Cohort" }
+		16 = { "'Tyrant' Legionairy Cohort" }
+		17 = { "'Dejarik Master' Legionairy Cohort" }
+		18 = { "'Ace' Legionairy Cohort" }
+		19 = { "'Hunter' Legionairy Cohort" }
+		20 = { "'Merciless' Legionairy Cohort" }
+		21 = { "'Fighting' Legionairy Cohort" }
+		22 = { "'Unyielding' Legionairy Cohort" }
+		23 = { "'Superior' Legionairy Cohort" }
+		24 = { "'Adventure' Legionairy Cohort" }
+		25 = { "'Abandoned' Legionairy Cohort" }
+		26 = { "'Champion' Legionairy Cohort" }
+		27 = { "'Tenacious' Legionairy Cohort" }
+		28 = { "'Dominator' Legionairy Cohort" }
+		29 = { "'Hermit' Legionairy Cohort" }
+		30 = { "'Damned' Legionairy Cohort" }
+		31 = { "'Insidious' Legionairy Cohort" }
+		32 = { "'Brooding' Legionairy Cohort" }
+	}
+}
+GRG_BANNERS_01 = {
+	name = "Clan Beroya Banners"
+	
+	for_countries = { GRG }
+	can_use = {
+		or = {
+			has_country_flag = MANDO_GRG_nam_beroya_path
+			has_country_flag = MANDO_GRG_vera_beroya_path
+		}
+	}
+	
+	division_types = { "infantry" }
+	fallback_name = "%s. Banner"
+	
+	ordered = {
+		1 = { "'Plain Orange' Banner" }
+		2 = { "'Bordered Orange' Banner" }
+		3 = { "'Bordered Red' Banner" }
+		4 = { "'Plain Red' Banner" }
+		5 = { "'Bordered Green' Banner" }
+		6 = { "'Plain Green' Banner" }
+		7 = { "'Bordered Yellow' Banner" }
+		8 = { "'Plain Yellow' Banner" }
+		9 = { "'Plain Purple' Banner" }
+		10 = { "'Bordered Purple' Banner" }
+		11 = { "'Plain Brown' Banner" }
+		12 = { "'Bordered Brown' Banner" }
+		13 = { "'Plain Black' Banner" }
+		14 = { "'Bordered Black' Banner" }
+		15 = { "'Plain Blue' Banner" }
+		16 = { "'Bordered Blue' Banner" }
+		17 = { "'Bordered White' Banner" }
+		18 = { "'Plain White' Banner" }
+		19 = { "'Bordered Cyan' Banner" }
+		20 = { "'Plain Cyan' Banner" }
+		21 = { "'Plain Magenta' Banner" }
+		22 = { "'Bordered Magenta' Banner" }
+		23 = { "'Bordered Pink' Banner" }
+		24 = { "'Plain Pink' Banner" }
+		25 = { "'Bordered Lilac' Banner" }
+		26 = { "'Plain Lilac' Banner" }
+		27 = { "'Bordered Crimson' Banner" }
+		28 = { "'Plain Crimson' Banner" }
+		29 = { "'Bordered Beige' Banner" }
+		30 = { "'Plain Beige' Banner" }
+		31 = { "'Bordered Lime' Banner" }
+		32 = { "'Plain Lime' Banner" }
+		33 = { "'Bordered Indigo' Banner" }
+		34 = { "'Plain Indigo' Banner" }
+		35 = { "'Bordered Ivory' Banner" }
+		36 = { "'Plain Ivory' Banner" }
+		37 = { "'Bordered Lavender' Banner" }
+		38 = { "'Plain Lavender' Banner" }
+		39 = { "'Bordered Sapphire' Banner" }
+		40 = { "'Plain Sapphire' Banner" }
+		41 = { "'Bordered Teal' Banner" }
+		42 = { "'Plain Teal' Banner" }
+		43 = { "'Bordered Azure' Banner" }
+		44 = { "'Plain Azure' Banner" }
+		45 = { "'Bordered Amber' Banner" }
+		46 = { "'Plain Amber' Banner" }
+		47 = { "'Bordered Cerise' Banner" }
+		48 = { "'Plain Cerise' Banner" }
+		49 = { "'Bordered Amethyst' Banner" }
+		50 = { "'Plain Amethyst' Banner" }
+		51 = { "'Bordered Onyx' Banner" }
+		52 = { "'Plain Onyx' Banner" }
+		53 = { "'Bordered Bronze' Banner" }
+		54 = { "'Plain Bronze' Banner" }
+		55 = { "'Bordered Grey' Banner" }
+		56 = { "'Plain Grey' Banner" }
+		57 = { "'Bordered Scarlet' Banner" }
+		58 = { "'Plain Scarlet' Banner" }
+		59 = { "'Bordered Vanilla' Banner" }
+		60 = { "'Plain Vanilla' Banner" }
+	}
+}
+GRG_BANNERS_02 = {
+	name = "Clan Beroya Standard Army"
+	
+	for_countries = { GRG }
+	can_use = {
+		or = {
+			has_country_flag = MANDO_GRG_nam_beroya_path
+			has_country_flag = MANDO_GRG_vera_beroya_path
+		}
+	}
+	
+	division_types = { "infantry" }
+	fallback_name = "%s. Standard Army"
+	
+	ordered = {
+		1 = { "'Orange' Standard Army" }
+		2 = { "'Red' Standard Army" }
+		3 = { "'Green' Standard Army" }
+		4 = { "'Yellow' Standard Army" }
+		5 = { "'Purple' Standard Army" }
+		6 = { "'Brown' Standard Army" }
+		7 = { "'Black' Standard Army" }
+		8 = { "'Blue' Standard Army" }
+		9 = { "'White' Standard Army" }
+		10 = { "'Cyan' Standard Army" }
+		11 = { "'Magenta' Standard Army" }
+		12 = { "'Pink' Standard Army" }
+		13 = { "'Lilac' Standard Army" }
+		14 = { "'Crimson' Standard Army" }
+		15 = { "'Beige' Standard Army" }
+		16 = { "'Lime' Standard Army" }
+		17 = { "'Indigo' Standard Army" }
+		18 = { "'Ivory' Standard Army" }
+		19 = { "'Lavender' Standard Army" }
+		20 = { "'Sapphire' Standard Army" }
+		21 = { "'Teal' Standard Army" }
+		22 = { "'Azure' Standard Army" }
+		23 = { "'Amber' Standard Army" }
+		24 = { "'Cerise' Standard Army" }
+		25 = { "'Amethyst' Standard Army" }
+		26 = { "'Onyx' Standard Army" }
+		27 = { "'Bronze' Standard Army" }
+		28 = { "'Grey' Standard Army" }
+		29 = { "'Scarlet' Standard Army" }
+		30 = { "'Vanilla' Standard Army" }
+	}
+}
+GRG_BANNERS_03 = {
+	name = "Clan Beroya Banneret"
+	
+	for_countries = { GRG }
+	can_use = {
+		or = {
+			has_country_flag = MANDO_GRG_nam_beroya_path
+			has_country_flag = MANDO_GRG_vera_beroya_path
+		}
+	}
+	
+	division_types = { "mountaineers" "marine" "paratrooper" "beskar_commando" }
+	fallback_name = "%s. Banneret"
+	
+	ordered = {
+		1 = { "'Courageous' Banneret" }
+		2 = { "'Steadfast' Banneret" }
+		3 = { "'Stalwart' Banneret" }
+		4 = { "'Spirited' Banneret" }
+		5 = { "'Determined' Banneret" }
+		6 = { "'Protector' Banneret" }
+		7 = { "'Elder' Banneret" }
+		8 = { "'Apostate' Banneret" }
+		9 = { "'Equitable' Banneret" }
+		10 = { "'Honorable' Banneret" }
+		11 = { "'Venerable' Banneret" }
+		12 = { "'Illustrious' Banneret" }
+		13 = { "'Heroic' Banneret" }
+		14 = { "'Lawgiver' Banneret" }
+		15 = { "'Guardian' Banneret" }
+		16 = { "'Harbinger' Banneret" }
+		17 = { "'Astute' Banneret" }
+		18 = { "'Majestic' Banneret" }
+		19 = { "'Distinguished' Banneret" }
+		20 = { "'Renowned' Banneret" }
+		21 = { "'Stronghold' Banneret" }
+		22 = { "'Unyielding' Banneret" }
+		23 = { "'Strong' Banneret" }
+		24 = { "'Paladin' Banneret" }
+		25 = { "'Shining' Banneret" }
+		26 = { "'Onyx' Banneret" }
+		27 = { "'Cunning' Banneret" }
+		28 = { "'Conqueror' Banneret" }
+		29 = { "'Martyr' Banneret" }
+		30 = { "'Gallant' Banneret" }
+	}
+}

@@ -1,0 +1,1521 @@
+###### Global Fleet Sounds #####
+######### SELECT FLEET #########
+sound = 
+{
+	name = "select_fleet05"
+	file = "menu/select_navy_05.WAV"
+}
+sound = 
+{
+	name = "select_fleet06"
+	file = "menu/select_navy_06.WAV"
+}
+sound = 
+{
+	name = "select_fleet07"
+	file = "menu/select_navy_07.WAV"
+}
+sound = 
+{
+	name = "select_fleet08"
+	file = "menu/select_navy_08.WAV"
+}
+sound = 
+{
+	name = "select_fleet09"
+	file = "menu/select_navy_09.WAV"
+}
+sound = 
+{
+	name = "select_fleet10"
+	file = "menu/select_navy_10.WAV"
+}
+sound = 
+{
+	name = "select_fleet11"
+	file = "menu/select_navy_11.WAV"
+}
+sound = 
+{
+	name = "select_fleet12"
+	file = "menu/select_navy_12.WAV"
+}
+
+sound = 
+{
+	name = "move_order_fleet_05"
+	file = "menu/move_order_fleet_05.WAV"
+}
+sound = 
+{
+	name = "move_order_fleet_06"
+	file = "menu/move_order_fleet_06.WAV"
+}
+sound = 
+{
+	name = "move_order_fleet_07"
+	file = "menu/move_order_fleet_07.WAV"
+}
+sound = 
+{
+	name = "move_order_fleet_08"
+	file = "menu/move_order_fleet_08.WAV"
+}
+sound = 
+{
+	name = "move_order_fleet_09"
+	file = "menu/move_order_fleet_09.WAV"
+}
+sound = 
+{
+	name = "move_order_fleet_10"
+	file = "menu/move_order_fleet_10.WAV"
+}
+sound = 
+{
+	name = "move_order_fleet_11"
+	file = "menu/move_order_fleet_11.WAV"
+}
+sound = 
+{
+	name = "move_order_fleet_12"
+	file = "menu/move_order_fleet_12.WAV"
+}
+
+#######################################
+#### Empire Infantry Sound Effects ####
+#######################################
+
+sound = 
+{
+	name = "EMP_Idle_001"
+	file = "emp/EMP_Idle_001.wav"
+}
+sound = 
+{
+	name = "EMP_Idle_002"
+	file = "emp/EMP_Idle_002.wav"
+}
+sound = 
+{
+	name = "EMP_Idle_003"
+	file = "emp/EMP_Idle_003.WAV"
+}
+sound = 
+{
+	name = "EMP_Idle_004"
+	file = "emp/EMP_Idle_004.WAV"
+}
+sound = 
+{
+	name = "EMP_Idle_005"
+	file = "emp/EMP_Idle_005.WAV"
+}
+sound = 
+{
+	name = "EMP_Idle_006"
+	file = "emp/EMP_Idle_006.WAV"
+}
+sound = 
+{
+	name = "EMP_Idle_007"
+	file = "emp/EMP_Idle_007.WAV"
+}
+sound = 
+{
+	name = "EMP_Idle_008"
+	file = "emp/EMP_Idle_008.WAV"
+}
+sound = 
+{
+	name = "EMP_Idle_009"
+	file = "emp/EMP_Idle_009.WAV"
+}
+sound = 
+{
+	name = "EMP_Idle_010"
+	file = "emp/EMP_Idle_010.WAV"
+}
+sound = 
+{
+	name = "EMP_Idle_011"
+	file = "emp/EMP_Idle_011.WAV"
+}
+sound = 
+{
+	name = "EMP_Idle_012"
+	file = "emp/EMP_Idle_012.WAV"
+}
+sound = 
+{
+	name = "EMP_Idle_013"
+	file = "emp/EMP_Idle_013.WAV"
+}
+sound = 
+{
+	name = "EMP_Idle_014"
+	file = "emp/EMP_Idle_014.WAV"
+}
+### IMPERIAL MOVE OUT ###
+sound = 
+{
+	name = "EMP_infantry_move_out_001"
+	file = "emp/EMP_Move_Out_001.WAV"
+}
+sound = 
+{
+	name = "EMP_infantry_move_out_002"
+	file = "emp/EMP_Move_Out_002.WAV"
+}
+sound = 
+{
+	name = "EMP_infantry_move_out_003"
+	file = "emp/EMP_Move_Out_003.WAV"
+}
+sound = 
+{
+	name = "EMP_infantry_move_out_004"
+	file = "emp/EMP_Move_Out_004.WAV"
+}
+sound = 
+{
+	name = "EMP_infantry_move_out_005"
+	file = "emp/EMP_Move_Out_005.WAV"
+}
+sound = 
+{
+	name = "EMP_infantry_move_out_006"
+	file = "emp/EMP_Move_Out_006.WAV"
+}
+sound = 
+{
+	name = "EMP_infantry_move_out_007"
+	file = "emp/EMP_Move_Out_007.WAV"
+}
+sound = 
+{
+	name = "EMP_infantry_move_out_008"
+	file = "emp/EMP_Move_Out_008.WAV"
+}
+sound = 
+{
+	name = "EMP_infantry_move_out_009"
+	file = "emp/EMP_Move_Out_009.WAV"
+}
+sound = 
+{
+	name = "EMP_infantry_move_out_010"
+	file = "emp/EMP_Move_Out_010.WAV"
+}
+sound = 
+{
+	name = "EMP_infantry_move_out_011"
+	file = "emp/EMP_Move_Out_011.WAV"
+}
+sound = 
+{
+	name = "EMP_infantry_move_out_012"
+	file = "emp/EMP_Move_Out_012.WAV"
+}
+sound = 
+{
+	name = "EMP_infantry_move_out_013"
+	file = "emp/EMP_Move_Out_013.WAV"
+}
+sound = 
+{
+	name = "EMP_infantry_move_out_014"
+	file = "emp/EMP_Move_Out_014.WAV"
+}
+sound = 
+{
+	name = "EMP_infantry_move_out_015"
+	file = "emp/EMP_Move_Out_015.WAV"
+}
+
+### IMPERIAL RETREAT SOUNDS ###
+sound = 
+{
+	name = "EMP_infantry_retreat_001"
+	file = "emp/EMP_Retreat_001.WAV"
+}
+sound = 
+{
+	name = "EMP_infantry_retreat_002"
+	file = "emp/EMP_Retreat_002.WAV"
+}
+
+### IMPERIAL NEUTRAL COMBAT SOUNDS ###
+sound = 
+{
+	name = "EMP_infantry_neutral_combat_001"
+	file = "emp/EMP_infantry_neutral_combat_001.WAV"
+}
+sound = 
+{
+	name = "EMP_infantry_neutral_combat_002"
+	file = "emp/EMP_infantry_neutral_combat_002.WAV"
+}
+sound = 
+{
+	name = "EMP_infantry_neutral_combat_003"
+	file = "emp/EMP_infantry_neutral_combat_003.WAV"
+}
+
+### IMPERIAL POSITIVE COMBAT SOUNDS ###
+sound = 
+{
+	name = "EMP_infantry_positive_combat_001"
+	file = "emp/EMP_infantry_positive_combat_001.WAV"
+}
+sound = 
+{
+	name = "EMP_infantry_positive_combat_002"
+	file = "emp/EMP_infantry_positive_combat_002.WAV"
+}
+sound = 
+{
+	name = "EMP_infantry_positive_combat_003"
+	file = "emp/EMP_infantry_positive_combat_003.WAV"
+}
+sound = 
+{
+	name = "EMP_infantry_positive_combat_004"
+	file = "emp/EMP_infantry_positive_combat_004.WAV"
+}
+sound = 
+{
+	name = "EMP_infantry_positive_combat_005"
+	file = "emp/EMP_infantry_positive_combat_005.WAV"
+}
+sound = 
+{
+	name = "EMP_infantry_positive_combat_006"
+	file = "emp/EMP_infantry_positive_combat_006.WAV"
+}
+sound = 
+{
+	name = "EMP_infantry_positive_combat_007"
+	file = "emp/EMP_infantry_positive_combat_007.WAV"
+}
+sound = 
+{
+	name = "EMP_infantry_positive_combat_008"
+	file = "emp/EMP_infantry_positive_combat_008.WAV"
+}
+
+
+########################################
+##### REBEL Infantry Sound Effects #####
+########################################
+
+sound = 
+{
+	name = "ALD_Idle_001"
+	file = "ald/ALD_Idle_001.wav"
+}
+sound = 
+{
+	name = "ALD_Idle_002"
+	file = "ald/ALD_Idle_002.wav"
+}
+sound = 
+{
+	name = "ALD_Idle_003"
+	file = "ald/ALD_Idle_003.WAV"
+}
+sound = 
+{
+	name = "ALD_Idle_004"
+	file = "ald/ALD_Idle_004.WAV"
+}
+sound = 
+{
+	name = "ALD_Idle_005"
+	file = "ald/ALD_Idle_005.WAV"
+}
+sound = 
+{
+	name = "ALD_Idle_006"
+	file = "ald/ALD_Idle_006.WAV"
+}
+sound = 
+{
+	name = "ALD_Idle_007"
+	file = "ald/ALD_Idle_007.WAV"
+}
+sound = 
+{
+	name = "ALD_Idle_008"
+	file = "ald/ALD_Idle_008.WAV"
+}
+sound = 
+{
+	name = "ALD_Idle_009"
+	file = "ald/ALD_Idle_009.WAV"
+}
+sound = 
+{
+	name = "ALD_Idle_010"
+	file = "ald/ALD_Idle_010.WAV"
+}
+
+### REBEL MOVE OUT ###
+
+sound = 
+{
+	name = "ALD_infantry_move_out_001"
+	file = "ald/ALD_Move_Out_001.WAV"
+}
+sound = 
+{
+	name = "ALD_infantry_move_out_002"
+	file = "ald/ALD_Move_Out_002.WAV"
+}
+sound = 
+{
+	name = "ALD_infantry_move_out_003"
+	file = "ald/ALD_Move_Out_003.WAV"
+}
+sound = 
+{
+	name = "ALD_infantry_move_out_004"
+	file = "ald/ALD_Move_Out_004.WAV"
+}
+sound = 
+{
+	name = "ALD_infantry_move_out_005"
+	file = "ald/ALD_Move_Out_005.WAV"
+}
+sound = 
+{
+	name = "ALD_infantry_move_out_006"
+	file = "ald/ALD_Move_Out_006.WAV"
+}
+sound = 
+{
+	name = "ALD_infantry_move_out_007"
+	file = "ald/ALD_Move_Out_007.WAV"
+}
+sound = 
+{
+	name = "ALD_infantry_move_out_008"
+	file = "ald/ALD_Move_Out_008.WAV"
+}
+sound = 
+{
+	name = "ALD_infantry_move_out_009"
+	file = "ald/ALD_Move_Out_009.WAV"
+}
+
+### REBEL RETREAT SOUNDS ###
+
+sound = 
+{
+	name = "ALD_infantry_retreat_001"
+	file = "ald/ALD_Retreat_001.WAV"
+}
+sound = 
+{
+	name = "ALD_infantry_retreat_002"
+	file = "ald/ALD_Retreat_002.WAV"
+}
+sound = 
+{
+	name = "ALD_infantry_retreat_003"
+	file = "ald/ALD_Retreat_003.WAV"
+}
+sound = 
+{
+	name = "ALD_infantry_retreat_004"
+	file = "ald/ALD_Retreat_004.WAV"
+}
+sound = 
+{
+	name = "ALD_infantry_retreat_005"
+	file = "ald/ALD_Retreat_005.WAV"
+}
+
+### REBEL NEUTRAL COMBAT SOUNDS ###
+
+sound = 
+{
+	name = "ALD_infantry_neutral_combat_001"
+	file = "ald/ALD_infantry_neutral_combat_001.WAV"
+}
+sound = 
+{
+	name = "ALD_infantry_neutral_combat_002"
+	file = "ald/ALD_infantry_neutral_combat_002.WAV"
+}
+sound = 
+{
+	name = "ALD_infantry_neutral_combat_003"
+	file = "ald/ALD_infantry_neutral_combat_003.WAV"
+}
+sound = 
+{
+	name = "ALD_infantry_neutral_combat_004"
+	file = "ald/ALD_infantry_neutral_combat_004.WAV"
+}
+sound = 
+{
+	name = "ALD_infantry_neutral_combat_005"
+	file = "ald/ALD_infantry_neutral_combat_005.WAV"
+}
+sound = 
+{
+	name = "ALD_infantry_neutral_combat_006"
+	file = "ald/ALD_infantry_neutral_combat_006.WAV"
+}
+
+### REBEL POSITIVE COMBAT SOUNDS ###
+
+sound = 
+{
+	name = "ALD_infantry_positive_combat_001"
+	file = "ald/ALD_infantry_positive_combat_001.WAV"
+}
+sound = 
+{
+	name = "ALD_infantry_positive_combat_002"
+	file = "ald/ALD_infantry_positive_combat_002.WAV"
+}
+sound = 
+{
+	name = "ALD_infantry_positive_combat_003"
+	file = "ald/ALD_infantry_positive_combat_003.WAV"
+}
+sound = 
+{
+	name = "ALD_infantry_positive_combat_004"
+	file = "ald/ALD_infantry_positive_combat_004.WAV"
+}
+sound = 
+{
+	name = "ALD_infantry_positive_combat_005"
+	file = "ald/ALD_infantry_positive_combat_005.WAV"
+}
+sound = 
+{
+	name = "ALD_infantry_positive_combat_006"
+	file = "ald/ALD_infantry_positive_combat_006.WAV"
+}
+
+###################################
+## 	Kota Infantry Sound Effects	 ##
+###################################
+
+sound = 
+{
+	name = "KOT_Idle_001"
+	file = "kot/KOT_Idle_001.wav"
+}
+sound = 
+{
+	name = "KOT_Idle_002"
+	file = "kot/KOT_Idle_002.wav"
+}
+sound = 
+{
+	name = "KOT_Idle_003"
+	file = "kot/KOT_Idle_003.WAV"
+}
+sound = 
+{
+	name = "KOT_Idle_004"
+	file = "kot/KOT_Idle_004.WAV"
+}
+sound = 
+{
+	name = "KOT_Idle_005"
+	file = "kot/KOT_Idle_005.WAV"
+}
+sound = 
+{
+	name = "KOT_Idle_006"
+	file = "kot/KOT_Idle_006.WAV"
+}
+sound = 
+{
+	name = "KOT_Idle_007"
+	file = "kot/KOT_Idle_007.WAV"
+}
+sound = 
+{
+	name = "KOT_Idle_008"
+	file = "kot/KOT_Idle_008.WAV"
+}
+
+### KOTA MOVE OUT ###
+
+sound = 
+{
+	name = "KOT_infantry_move_out_001"
+	file = "kot/KOT_Move_Out_001.WAV"
+}
+sound = 
+{
+	name = "KOT_infantry_move_out_002"
+	file = "kot/KOT_Move_Out_002.WAV"
+}
+sound = 
+{
+	name = "KOT_infantry_move_out_003"
+	file = "kot/KOT_Move_Out_003.WAV"
+}
+sound = 
+{
+	name = "KOT_infantry_move_out_004"
+	file = "kot/KOT_Move_Out_004.WAV"
+}
+sound = 
+{
+	name = "KOT_infantry_move_out_005"
+	file = "kot/KOT_Move_Out_005.WAV"
+}
+sound = 
+{
+	name = "KOT_infantry_move_out_006"
+	file = "kot/KOT_Move_Out_006.WAV"
+}
+sound = 
+{
+	name = "KOT_infantry_move_out_007"
+	file = "kot/KOT_Move_Out_007.WAV"
+}
+
+### KOTA RETREAT SOUNDS ###
+
+sound = 
+{
+	name = "KOT_infantry_retreat_001"
+	file = "kot/KOT_Retreat_001.WAV"
+}
+sound = 
+{
+	name = "KOT_infantry_retreat_002"
+	file = "kot/KOT_Retreat_002.WAV"
+}
+sound = 
+{
+	name = "KOT_infantry_retreat_003"
+	file = "kot/KOT_Retreat_003.WAV"
+}
+sound = 
+{
+	name = "KOT_infantry_retreat_004"
+	file = "kot/KOT_Retreat_004.WAV"
+}
+sound = 
+{
+	name = "KOT_infantry_retreat_005"
+	file = "kot/KOT_Retreat_005.WAV"
+}
+sound = 
+{
+	name = "KOT_infantry_retreat_006"
+	file = "kot/KOT_Retreat_006.WAV"
+}
+sound = 
+{
+	name = "KOT_infantry_retreat_007"
+	file = "kot/KOT_Retreat_007.WAV"
+}
+
+### KOTA NEUTRAL COMBAT SOUNDS ###
+
+sound = 
+{
+	name = "KOT_infantry_neutral_combat_001"
+	file = "kot/KOT_infantry_neutral_combat_001.WAV"
+}
+sound = 
+{
+	name = "KOT_infantry_neutral_combat_002"
+	file = "kot/KOT_infantry_neutral_combat_002.WAV"
+}
+sound = 
+{
+	name = "KOT_infantry_neutral_combat_003"
+	file = "kot/KOT_infantry_neutral_combat_003.WAV"
+}
+sound = 
+{
+	name = "KOT_infantry_neutral_combat_004"
+	file = "kot/KOT_infantry_neutral_combat_004.WAV"
+}
+sound = 
+{
+	name = "KOT_infantry_neutral_combat_005"
+	file = "kot/KOT_infantry_neutral_combat_005.WAV"
+}
+sound = 
+{
+	name = "KOT_infantry_neutral_combat_006"
+	file = "kot/KOT_infantry_neutral_combat_006.WAV"
+}
+sound = 
+{
+	name = "KOT_infantry_neutral_combat_007"
+	file = "kot/KOT_infantry_neutral_combat_007.WAV"
+}
+sound = 
+{
+	name = "KOT_infantry_neutral_combat_008"
+	file = "kot/KOT_infantry_neutral_combat_008.WAV"
+}
+
+### KOTA POSITIVE COMBAT SOUNDS ###
+
+sound = 
+{
+	name = "KOT_infantry_positive_combat_001"
+	file = "kot/KOT_infantry_positive_combat_001.WAV"
+}
+sound = 
+{
+	name = "KOT_infantry_positive_combat_002"
+	file = "kot/KOT_infantry_positive_combat_002.WAV"
+}
+sound = 
+{
+	name = "KOT_infantry_positive_combat_003"
+	file = "kot/KOT_infantry_positive_combat_003.WAV"
+}
+sound = 
+{
+	name = "KOT_infantry_positive_combat_004"
+	file = "kot/KOT_infantry_positive_combat_004.WAV"
+}
+sound = 
+{
+	name = "KOT_infantry_positive_combat_005"
+	file = "kot/KOT_infantry_positive_combat_005.WAV"
+}
+
+#######################################
+#### TIBRIN Infantry Sound Effects ####
+#######################################
+
+sound = 
+{
+	name = "TIB_Idle_001"
+	file = "tib/TIB_Idle_001.wav"
+}
+sound = 
+{
+	name = "TIB_Idle_002"
+	file = "tib/TIB_Idle_002.wav"
+}
+sound = 
+{
+	name = "TIB_Idle_003"
+	file = "tib/TIB_Idle_003.WAV"
+}
+sound = 
+{
+	name = "TIB_Idle_004"
+	file = "tib/TIB_Idle_004.WAV"
+}
+sound = 
+{
+	name = "TIB_Idle_005"
+	file = "tib/TIB_Idle_005.WAV"
+}
+sound = 
+{
+	name = "TIB_Idle_006"
+	file = "tib/TIB_Idle_006.WAV"
+}
+sound = 
+{
+	name = "TIB_Idle_007"
+	file = "tib/TIB_Idle_007.WAV"
+}
+sound = 
+{
+	name = "TIB_Idle_008"
+	file = "tib/TIB_Idle_008.WAV"
+}
+sound = 
+{
+	name = "TIB_Idle_009"
+	file = "tib/TIB_Idle_009.WAV"
+}
+sound = 
+{
+	name = "TIB_Idle_010"
+	file = "tib/TIB_Idle_010.WAV"
+}
+sound = 
+{
+	name = "TIB_Idle_011"
+	file = "tib/TIB_Idle_011.WAV"
+}
+sound = 
+{
+	name = "TIB_Idle_012"
+	file = "tib/TIB_Idle_012.WAV"
+}
+
+### TIBRIN MOVE OUT ###
+
+sound = 
+{
+	name = "TIB_infantry_move_out_001"
+	file = "tib/TIB_Move_Out_001.WAV"
+}
+sound = 
+{
+	name = "TIB_infantry_move_out_002"
+	file = "tib/TIB_Move_Out_002.WAV"
+}
+sound = 
+{
+	name = "TIB_infantry_move_out_003"
+	file = "tib/TIB_Move_Out_003.WAV"
+}
+sound = 
+{
+	name = "TIB_infantry_move_out_004"
+	file = "tib/TIB_Move_Out_004.WAV"
+}
+sound = 
+{
+	name = "TIB_infantry_move_out_005"
+	file = "tib/TIB_Move_Out_005.WAV"
+}
+sound = 
+{
+	name = "TIB_infantry_move_out_006"
+	file = "tib/TIB_Move_Out_006.WAV"
+}
+sound = 
+{
+	name = "TIB_infantry_move_out_007"
+	file = "tib/TIB_Move_Out_007.WAV"
+}
+sound = 
+{
+	name = "TIB_infantry_move_out_008"
+	file = "tib/TIB_Move_Out_008.WAV"
+}
+sound = 
+{
+	name = "TIB_infantry_move_out_009"
+	file = "tib/TIB_Move_Out_009.WAV"
+}
+sound = 
+{
+	name = "TIB_infantry_move_out_010"
+	file = "tib/TIB_Move_Out_010.WAV"
+}
+sound = 
+{
+	name = "TIB_infantry_move_out_011"
+	file = "tib/TIB_Move_Out_011.WAV"
+}
+sound = 
+{
+	name = "TIB_infantry_move_out_012"
+	file = "tib/TIB_Move_Out_012.WAV"
+}
+sound = 
+{
+	name = "TIB_infantry_move_out_013"
+	file = "tib/TIB_Move_Out_013.WAV"
+}
+sound = 
+{
+	name = "TIB_infantry_move_out_014"
+	file = "tib/TIB_Move_Out_014.WAV"
+}
+
+### TIBRIN RETREAT SOUNDS ###
+
+sound = 
+{
+	name = "TIB_infantry_retreat_001"
+	file = "tib/TIB_Retreat_001.WAV"
+}
+sound = 
+{
+	name = "TIB_infantry_retreat_002"
+	file = "tib/TIB_Retreat_002.WAV"
+}
+sound = 
+{
+	name = "TIB_infantry_retreat_003"
+	file = "tib/TIB_Retreat_003.WAV"
+}
+sound = 
+{
+	name = "TIB_infantry_retreat_004"
+	file = "tib/TIB_Retreat_004.WAV"
+}
+sound = 
+{
+	name = "TIB_infantry_retreat_005"
+	file = "tib/TIB_Retreat_005.WAV"
+}
+sound = 
+{
+	name = "TIB_infantry_retreat_006"
+	file = "tib/TIB_Retreat_006.WAV"
+}
+sound = 
+{
+	name = "TIB_infantry_retreat_007"
+	file = "tib/TIB_Retreat_007.WAV"
+}
+sound = 
+{
+	name = "TIB_infantry_retreat_008"
+	file = "tib/TIB_Retreat_008.WAV"
+}
+sound = 
+{
+	name = "TIB_infantry_retreat_009"
+	file = "tib/TIB_Retreat_009.WAV"
+}
+sound = 
+{
+	name = "TIB_infantry_retreat_010"
+	file = "tib/TIB_Retreat_010.WAV"
+}
+sound = 
+{
+	name = "TIB_infantry_retreat_011"
+	file = "tib/TIB_Retreat_011.WAV"
+}
+sound = 
+{
+	name = "TIB_infantry_retreat_012"
+	file = "tib/TIB_Retreat_012.WAV"
+}
+
+### TIBRIN NEUTRAL COMBAT SOUNDS ###
+
+sound = 
+{
+	name = "TIB_infantry_neutral_combat_001"
+	file = "tib/TIB_infantry_neutral_combat_001.WAV"
+}
+sound = 
+{
+	name = "TIB_infantry_neutral_combat_002"
+	file = "tib/TIB_infantry_neutral_combat_002.WAV"
+}
+sound = 
+{
+	name = "TIB_infantry_neutral_combat_003"
+	file = "tib/TIB_infantry_neutral_combat_003.WAV"
+}
+sound = 
+{
+	name = "TIB_infantry_neutral_combat_004"
+	file = "tib/TIB_infantry_neutral_combat_004.WAV"
+}
+sound = 
+{
+	name = "TIB_infantry_neutral_combat_005"
+	file = "tib/TIB_infantry_neutral_combat_005.WAV"
+}
+sound = 
+{
+	name = "TIB_infantry_neutral_combat_006"
+	file = "tib/TIB_infantry_neutral_combat_006.WAV"
+}
+sound = 
+{
+	name = "TIB_infantry_neutral_combat_007"
+	file = "tib/TIB_infantry_neutral_combat_007.WAV"
+}
+sound = 
+{
+	name = "TIB_infantry_neutral_combat_008"
+	file = "tib/TIB_infantry_neutral_combat_008.WAV"
+}
+sound = 
+{
+	name = "TIB_infantry_neutral_combat_009"
+	file = "tib/TIB_infantry_neutral_combat_009.WAV"
+}
+sound = 
+{
+	name = "TIB_infantry_neutral_combat_010"
+	file = "tib/TIB_infantry_neutral_combat_010.WAV"
+}
+
+### TIBRIN POSITIVE COMBAT SOUNDS ###
+
+sound = 
+{
+	name = "TIB_infantry_positive_combat_001"
+	file = "tib/TIB_infantry_positive_combat_001.WAV"
+}
+sound = 
+{
+	name = "TIB_infantry_positive_combat_002"
+	file = "tib/TIB_infantry_positive_combat_002.WAV"
+}
+sound = 
+{
+	name = "TIB_infantry_positive_combat_003"
+	file = "tib/TIB_infantry_positive_combat_003.WAV"
+}
+sound = 
+{
+	name = "TIB_infantry_positive_combat_004"
+	file = "tib/TIB_infantry_positive_combat_004.WAV"
+}
+sound = 
+{
+	name = "TIB_infantry_positive_combat_005"
+	file = "tib/TIB_infantry_positive_combat_005.WAV"
+}
+sound = 
+{
+	name = "TIB_infantry_positive_combat_006"
+	file = "tib/TIB_infantry_positive_combat_006.WAV"
+}
+sound = 
+{
+	name = "TIB_infantry_positive_combat_007"
+	file = "tib/TIB_infantry_positive_combat_007.WAV"
+}
+sound = 
+{
+	name = "TIB_infantry_positive_combat_008"
+	file = "tib/TIB_infantry_positive_combat_008.WAV"
+}
+sound = 
+{
+	name = "TIB_infantry_positive_combat_009"
+	file = "tib/TIB_infantry_positive_combat_009.WAV"
+}
+sound = 
+{
+	name = "TIB_infantry_positive_combat_010"
+	file = "tib/TIB_infantry_positive_combat_010.WAV"
+}
+sound = 
+{
+	name = "TIB_infantry_positive_combat_011"
+	file = "tib/TIB_infantry_positive_combat_011.WAV"
+}
+sound = 
+{
+	name = "TIB_infantry_positive_combat_012"
+	file = "tib/TIB_infantry_positive_combat_012.WAV"
+}
+
+#######################################
+#### RYLOTH Infantry Sound Effects ####
+#######################################
+
+sound = 
+{
+	name = "RYL_Idle_001"
+	file = "ryl/RYL_Idle_001.wav"
+}
+sound = 
+{
+	name = "RYL_Idle_002"
+	file = "ryl/RYL_Idle_002.wav"
+}
+sound = 
+{
+	name = "RYL_Idle_003"
+	file = "ryl/RYL_Idle_003.WAV"
+}
+sound = 
+{
+	name = "RYL_Idle_004"
+	file = "ryl/RYL_Idle_004.WAV"
+}
+sound = 
+{
+	name = "RYL_Idle_005"
+	file = "ryl/RYL_Idle_005.WAV"
+}
+sound = 
+{
+	name = "RYL_Idle_006"
+	file = "ryl/RYL_Idle_006.WAV"
+}
+sound = 
+{
+	name = "RYL_Idle_007"
+	file = "ryl/RYL_Idle_007.WAV"
+}
+sound = 
+{
+	name = "RYL_Idle_008"
+	file = "ryl/RYL_Idle_008.WAV"
+}
+sound = 
+{
+	name = "RYL_Idle_009"
+	file = "ryl/RYL_Idle_009.WAV"
+}
+sound = 
+{
+	name = "RYL_Idle_010"
+	file = "ryl/RYL_Idle_010.WAV"
+}
+sound = 
+{
+	name = "RYL_Idle_011"
+	file = "ryl/RYL_Idle_011.WAV"
+}
+sound = 
+{
+	name = "RYL_Idle_012"
+	file = "ryl/RYL_Idle_012.WAV"
+}
+sound = 
+{
+	name = "RYL_Idle_013"
+	file = "ryl/RYL_Idle_013.WAV"
+}
+sound = 
+{
+	name = "RYL_Idle_014"
+	file = "ryl/RYL_Idle_014.WAV"
+}
+sound = 
+{
+	name = "RYL_Idle_015"
+	file = "ryl/RYL_Idle_015.WAV"
+}
+
+### RYLOTH MOVE OUT ###
+
+sound = 
+{
+	name = "RYL_infantry_move_out_001"
+	file = "ryl/RYL_Move_Out_001.WAV"
+}
+sound = 
+{
+	name = "RYL_infantry_move_out_002"
+	file = "ryl/RYL_Move_Out_002.WAV"
+}
+sound = 
+{
+	name = "RYL_infantry_move_out_003"
+	file = "ryl/RYL_Move_Out_003.WAV"
+}
+sound = 
+{
+	name = "RYL_infantry_move_out_004"
+	file = "ryl/RYL_Move_Out_004.WAV"
+}
+sound = 
+{
+	name = "RYL_infantry_move_out_005"
+	file = "ryl/RYL_Move_Out_005.WAV"
+}
+sound = 
+{
+	name = "RYL_infantry_move_out_006"
+	file = "ryl/RYL_Move_Out_006.WAV"
+}
+sound = 
+{
+	name = "RYL_infantry_move_out_007"
+	file = "ryl/RYL_Move_Out_007.WAV"
+}
+sound = 
+{
+	name = "RYL_infantry_move_out_008"
+	file = "ryl/RYL_Move_Out_008.WAV"
+}
+sound = 
+{
+	name = "RYL_infantry_move_out_009"
+	file = "ryl/RYL_Move_Out_009.WAV"
+}
+sound = 
+{
+	name = "RYL_infantry_move_out_010"
+	file = "ryl/RYL_Move_Out_010.WAV"
+}
+sound = 
+{
+	name = "RYL_infantry_move_out_011"
+	file = "ryl/RYL_Move_Out_011.WAV"
+}
+sound = 
+{
+	name = "RYL_infantry_move_out_012"
+	file = "ryl/RYL_Move_Out_012.WAV"
+}
+sound = 
+{
+	name = "RYL_infantry_move_out_013"
+	file = "ryl/RYL_Move_Out_013.WAV"
+}
+sound = 
+{
+	name = "RYL_infantry_move_out_014"
+	file = "ryl/RYL_Move_Out_014.WAV"
+}
+sound = 
+{
+	name = "RYL_infantry_move_out_015"
+	file = "ryl/RYL_Move_Out_015.WAV"
+}
+sound = 
+{
+	name = "RYL_infantry_move_out_016"
+	file = "ryl/RYL_Move_Out_0016.WAV"
+}
+
+### RYLOTH RETREAT SOUNDS ###
+
+sound = 
+{
+	name = "RYL_infantry_retreat_001"
+	file = "ryl/RYL_Retreat_001.WAV"
+}
+sound = 
+{
+	name = "RYL_infantry_retreat_002"
+	file = "ryl/RYL_Retreat_002.WAV"
+}
+sound = 
+{
+	name = "RYL_infantry_retreat_003"
+	file = "ryl/RYL_Retreat_003.WAV"
+}
+sound = 
+{
+	name = "RYL_infantry_retreat_004"
+	file = "ryl/RYL_Retreat_004.WAV"
+}
+sound = 
+{
+	name = "RYL_infantry_retreat_005"
+	file = "ryl/RYL_Retreat_005.WAV"
+}
+sound = 
+{
+	name = "RYL_infantry_retreat_006"
+	file = "ryl/RYL_Retreat_006.WAV"
+}
+sound = 
+{
+	name = "RYL_infantry_retreat_007"
+	file = "ryl/RYL_Retreat_007.WAV"
+}
+
+### RYLOTH NEUTRAL COMBAT SOUNDS ###
+
+sound = 
+{
+	name = "RYL_infantry_neutral_combat_001"
+	file = "ryl/RYL_infantry_neutral_combat_001.WAV"
+}
+sound = 
+{
+	name = "RYL_infantry_neutral_combat_002"
+	file = "ryl/RYL_infantry_neutral_combat_002.WAV"
+}
+sound = 
+{
+	name = "RYL_infantry_neutral_combat_003"
+	file = "ryl/RYL_infantry_neutral_combat_003.WAV"
+}
+sound = 
+{
+	name = "RYL_infantry_neutral_combat_004"
+	file = "ryl/RYL_infantry_neutral_combat_004.WAV"
+}
+sound = 
+{
+	name = "RYL_infantry_neutral_combat_005"
+	file = "ryl/RYL_infantry_neutral_combat_005.WAV"
+}
+sound = 
+{
+	name = "RYL_infantry_neutral_combat_006"
+	file = "ryl/RYL_infantry_neutral_combat_006.WAV"
+}
+sound = 
+{
+	name = "RYL_infantry_neutral_combat_007"
+	file = "ryl/RYL_infantry_neutral_combat_007.WAV"
+}
+sound = 
+{
+	name = "RYL_infantry_neutral_combat_008"
+	file = "ryl/RYL_infantry_neutral_combat_008.WAV"
+}
+
+### RYLOTH POSITIVE COMBAT SOUNDS ###
+
+sound = 
+{
+	name = "RYL_infantry_positive_combat_001"
+	file = "ryl/RYL_infantry_positive_combat_001.WAV"
+}
+sound = 
+{
+	name = "RYL_infantry_positive_combat_002"
+	file = "ryl/RYL_infantry_positive_combat_002.WAV"
+}
+sound = 
+{
+	name = "RYL_infantry_positive_combat_003"
+	file = "ryl/RYL_infantry_positive_combat_003.WAV"
+}
+sound = 
+{
+	name = "RYL_infantry_positive_combat_004"
+	file = "ryl/RYL_infantry_positive_combat_004.WAV"
+}
+sound = 
+{
+	name = "RYL_infantry_positive_combat_005"
+	file = "ryl/RYL_infantry_positive_combat_005.WAV"
+}
+sound = 
+{
+	name = "RYL_infantry_positive_combat_006"
+	file = "ryl/RYL_infantry_positive_combat_006.WAV"
+}
+sound = 
+{
+	name = "RYL_infantry_positive_combat_007"
+	file = "ryl/RYL_infantry_positive_combat_007.WAV"
+}
+sound = 
+{
+	name = "RYL_infantry_positive_combat_008"
+	file = "ryl/RYL_infantry_positive_combat_008.WAV"
+}
+sound = 
+{
+	name = "RYL_infantry_positive_combat_009"
+	file = "ryl/RYL_infantry_positive_combat_009.WAV"
+}
+sound = 
+{
+	name = "RYL_infantry_positive_combat_010"
+	file = "ryl/RYL_infantry_positive_combat_010.WAV"
+}
+sound = 
+{
+	name = "RYL_infantry_positive_combat_011"
+	file = "ryl/RYL_infantry_positive_combat_011.WAV"
+}
+sound = 
+{
+	name = "RYL_infantry_positive_combat_012"
+	file = "ryl/RYL_infantry_positive_combat_012.WAV"
+}
+sound = 
+{
+	name = "RYL_infantry_positive_combat_013"
+	file = "ryl/RYL_infantry_positive_combat_013.WAV"
+}
+
+########################################
+## Mandalorian Infantry Sound Effects ##
+########################################
+
+sound = 
+{
+	name = "MND_Idle_001"
+	file = "mnd/MND_Idle_001.wav"
+}
+sound = 
+{
+	name = "MND_Idle_002"
+	file = "mnd/MND_Idle_002.wav"
+}
+sound = 
+{
+	name = "MND_Idle_003"
+	file = "mnd/MND_Idle_003.WAV"
+}
+sound = 
+{
+	name = "MND_Idle_004"
+	file = "mnd/MND_Idle_004.WAV"
+}
+sound = 
+{
+	name = "MND_Idle_005"
+	file = "mnd/MND_Idle_005.WAV"
+}
+sound = 
+{
+	name = "MND_Idle_006"
+	file = "mnd/MND_Idle_006.WAV"
+}
+sound = 
+{
+	name = "MND_Idle_007"
+	file = "mnd/MND_Idle_007.WAV"
+}
+sound = 
+{
+	name = "MND_Idle_008"
+	file = "mnd/MND_Idle_008.WAV"
+}
+
+### MANDALORIAN MOVE OUT ###
+
+sound = 
+{
+	name = "MND_infantry_move_out_001"
+	file = "mnd/MND_Move_Out_001.WAV"
+}
+sound = 
+{
+	name = "MND_infantry_move_out_002"
+	file = "mnd/MND_Move_Out_002.WAV"
+}
+sound = 
+{
+	name = "MND_infantry_move_out_003"
+	file = "mnd/MND_Move_Out_003.WAV"
+}
+sound = 
+{
+	name = "MND_infantry_move_out_004"
+	file = "mnd/MND_Move_Out_004.WAV"
+}
+sound = 
+{
+	name = "MND_infantry_move_out_005"
+	file = "mnd/MND_Move_Out_005.WAV"
+}
+sound = 
+{
+	name = "MND_infantry_move_out_006"
+	file = "mnd/MND_Move_Out_006.WAV"
+}
+sound = 
+{
+	name = "MND_infantry_move_out_007"
+	file = "mnd/MND_Move_Out_007.WAV"
+}
+sound = 
+{
+	name = "MND_infantry_move_out_008"
+	file = "mnd/MND_Move_Out_008.WAV"
+}
+sound = 
+{
+	name = "MND_infantry_move_out_009"
+	file = "mnd/MND_Move_Out_009.WAV"
+}
+sound = 
+{
+	name = "MND_infantry_move_out_010"
+	file = "mnd/MND_Move_Out_010.WAV"
+}
+sound = 
+{
+	name = "MND_infantry_move_out_011"
+	file = "mnd/MND_Move_Out_011.WAV"
+}
+
+### MANDALORIAN RETREAT SOUNDS ###
+
+sound = 
+{
+	name = "MND_infantry_retreat_001"
+	file = "mnd/MND_Retreat_001.WAV"
+}
+sound = 
+{
+	name = "MND_infantry_retreat_002"
+	file = "mnd/MND_Retreat_002.WAV"
+}
+sound = 
+{
+	name = "MND_infantry_retreat_003"
+	file = "mnd/MND_Retreat_003.WAV"
+}
+sound = 
+{
+	name = "MND_infantry_retreat_004"
+	file = "mnd/MND_Retreat_004.WAV"
+}
+sound = 
+{
+	name = "MND_infantry_retreat_005"
+	file = "mnd/MND_Retreat_005.WAV"
+}
+sound = 
+{
+	name = "MND_infantry_retreat_006"
+	file = "mnd/MND_Retreat_006.WAV"
+}
+sound = 
+{
+	name = "MND_infantry_retreat_007"
+	file = "mnd/MND_Retreat_007.WAV"
+}
+sound = 
+{
+	name = "MND_infantry_retreat_008"
+	file = "mnd/MND_Retreat_008.WAV"
+}
+sound = 
+{
+	name = "MND_infantry_retreat_009"
+	file = "mnd/MND_Retreat_009.WAV"
+}
+
+### MANDALORIAN NEUTRAL COMBAT SOUNDS ###
+
+sound = 
+{
+	name = "MND_infantry_neutral_combat_001"
+	file = "mnd/MND_infantry_neutral_combat_001.WAV"
+}
+sound = 
+{
+	name = "MND_infantry_neutral_combat_002"
+	file = "mnd/MND_infantry_neutral_combat_002.WAV"
+}
+sound = 
+{
+	name = "MND_infantry_neutral_combat_003"
+	file = "mnd/MND_infantry_neutral_combat_003.WAV"
+}
+sound = 
+{
+	name = "MND_infantry_neutral_combat_004"
+	file = "mnd/MND_infantry_neutral_combat_004.WAV"
+}
+sound = 
+{
+	name = "MND_infantry_neutral_combat_005"
+	file = "mnd/MND_infantry_neutral_combat_005.WAV"
+}
+
+### MANDALORIAN POSITIVE COMBAT SOUNDS ###
+
+sound = 
+{
+	name = "MND_infantry_positive_combat_001"
+	file = "mnd/MND_infantry_positive_combat_001.WAV"
+}
+sound = 
+{
+	name = "MND_infantry_positive_combat_002"
+	file = "mnd/MND_infantry_positive_combat_002.WAV"
+}
+sound = 
+{
+	name = "MND_infantry_positive_combat_003"
+	file = "mnd/MND_infantry_positive_combat_003.WAV"
+}

@@ -1,0 +1,122 @@
+
+division_template = {
+	name = "Imperial Police"
+	division_names_group = EMP_POL_01
+
+	regiments = {
+		cavalry = { x = 0 y = 0 }
+		cavalry = { x = 0 y = 1 }
+		cavalry = { x = 0 y = 2 }
+		cavalry = { x = 1 y = 0 }
+	}
+	support = {
+		military_police = { x = 0 y = 0 }
+	}
+}
+division_template = {
+	name = "Stormtrooper Legion"
+	division_names_group = EMP_ARM_01
+
+	regiments = {
+		stormtrooper = { x = 0 y = 0 }
+		stormtrooper = { x = 0 y = 1 }
+		stormtrooper = { x = 0 y = 2 }
+		stormtrooper = { x = 1 y = 0 }
+		stormtrooper = { x = 1 y = 1 }
+		stormtrooper = { x = 1 y = 2 }
+		stormtrooper = { x = 2 y = 0 }
+		stormtrooper = { x = 2 y = 1 }
+		stormtrooper = { x = 2 y = 2 }
+	}
+	support = {
+		engineer = { x = 0 y = 0}
+	}
+}
+division_template = {
+	name = "Imperial Regular"
+	division_names_group = EMP_ARM_02
+
+	regiments = {
+		infantry = { x = 0 y = 0 }
+		infantry = { x = 0 y = 1 }
+		infantry = { x = 0 y = 2 }
+		infantry = { x = 1 y = 0 }
+		infantry = { x = 1 y = 1 }
+		infantry = { x = 1 y = 2 }
+		infantry = { x = 2 y = 0 }
+		infantry = { x = 2 y = 1 }
+		infantry = { x = 2 y = 2 }
+	}
+	support = {
+		engineer = { x = 0 y = 0}
+	}
+}
+division_template = {
+	name = "Imperial Garrison"
+	division_names_group = EMP_ARM_03
+
+	regiments = {
+		infantry = { x = 0 y = 0 }
+		infantry = { x = 0 y = 1 }
+		infantry = { x = 0 y = 2 }
+		infantry = { x = 1 y = 0 }
+	}
+}
+division_template = {
+	name = "Stormtrooper Garrison"
+	division_names_group = EMP_ARM_04
+
+	regiments = {
+		stormtrooper = { x = 0 y = 0 }
+		stormtrooper = { x = 0 y = 1 }
+		stormtrooper = { x = 0 y = 2 }
+		stormtrooper = { x = 1 y = 0 }
+	}
+	support = {
+		military_police = { x = 0 y = 0}
+	}
+}
+
+units = {
+	division= {
+		name = "Jedha Fleet Security"
+		location = 667 # Aldera City
+		division_template = "Imperial Police"
+		start_experience_factor = 0.1
+		start_equipment_factor = 0.78
+	}
+	division= {
+		name = "144th (Jedha) Stormtrooper Legion"
+		location = 667 # Aldera City
+		division_template = "Stormtrooper Legion"
+		start_experience_factor = 0.1
+		start_equipment_factor = 0.88
+	}
+	division= {
+		name = "76th (La'Okio) Imperial Garrison"
+		location = 983 # Aldera City
+		division_template = "Imperial Garrison"
+		start_experience_factor = 0.1
+		start_equipment_factor = 1.0
+	}
+	division= {
+		name = "83rd (Valachordia) Stormtrooper Garrison"
+		location = 1262 # Aldera City
+		division_template = "Stormtrooper Garrison"
+		start_experience_factor = 0.1
+		start_equipment_factor = 1.0
+	}
+	division= {
+		name = "99th (Rakata) Imperial Garrison"
+		location = 180 # Aldera City
+		division_template = "Imperial Garrison"
+		start_experience_factor = 0.1
+		start_equipment_factor = 1.0
+	}
+}
+
+instant_effect = {
+
+	
+	
+}

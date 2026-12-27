@@ -1,0 +1,132 @@
+division_template = {
+	name = "General's Retinue"
+	division_names_group = KOT_MIL_01
+	template_counter = 9
+	
+	regiments = {
+		vanguard_infantry = { x = 0 y = 0 }
+		vanguard_infantry = { x = 0 y = 1 }
+		vanguard_infantry = { x = 0 y = 2 }
+		vanguard_infantry = { x = 0 y = 3 }
+		infantry = { x = 1 y = 0 }
+		infantry = { x = 1 y = 1 }
+		infantry = { x = 1 y = 2 }
+		infantry = { x = 1 y = 3 }
+		infantry = { x = 2 y = 0 }
+		infantry = { x = 2 y = 1 }
+	}
+	support = {
+       	engineer = { x = 0 y = 0 }
+       	recon = { x = 0 y = 1 }
+       	artillery = { x = 0 y = 2 }
+	}
+	is_locked = yes
+}
+division_template = {
+	name = "Militia Group"
+	division_names_group = KOT_MIL_01
+
+	regiments = {
+		infantry = { x = 0 y = 0 }
+		infantry = { x = 0 y = 1 }
+		infantry = { x = 0 y = 2 }
+		infantry = { x = 0 y = 3 }
+		infantry = { x = 1 y = 0 }
+	}
+	support = {
+       	engineer = { x = 0 y = 0 }
+	}
+}
+
+division_template = {
+	name = "Shore Party"
+	division_names_group = KOT_INF_divs
+	template_counter = 36
+	
+	regiments = {
+		vanguard_infantry = { x = 0 y = 0 }
+		vanguard_infantry = { x = 0 y = 1 }
+		vanguard_infantry = { x = 0 y = 2 }
+		vanguard_infantry = { x = 0 y = 3 }
+	}
+	support = {
+       	engineer = { x = 0 y = 0 }
+       	recon = { x = 0 y = 1 }
+	}
+}
+
+division_template = {
+	name = "Planetary Garrison"
+	#division_names_group = KOT_MIL_01
+
+	regiments = {
+		militia = { x = 0 y = 0 }
+		militia = { x = 0 y = 1 }
+		militia = { x = 0 y = 2 }
+	}
+}
+
+units = {
+	division= {
+		name = "General's Militia Retinue"
+		location = 538
+		division_template = "General's Retinue"
+		start_experience_factor = 0.7
+		start_equipment_factor = 1.0
+	}
+	division= {
+		name = "Outpost Militia Group"
+		location = 538
+		division_template = "Militia Group"
+		start_experience_factor = 0.4
+		start_equipment_factor = 1.0
+	}
+	division= {
+		name = "Sashasa Militia Group"
+		location = 12607
+		division_template = "Militia Group"
+		start_experience_factor = 0.4
+		start_equipment_factor = 1.0
+	}
+	division= {
+		name = "Ukio Militia Group"
+		location = 12608
+		division_template = "Militia Group"
+		start_experience_factor = 0.4
+		start_equipment_factor = 1.0
+	}
+	division= {
+		name = "Rishi Garrison"
+		location = 878
+		division_template = "Planetary Garrison"
+		start_experience_factor = 0.4
+		start_equipment_factor = 1.0
+	}
+	division= {
+		name = "Ukio Garrison"
+		location = 12617
+		division_template = "Planetary Garrison"
+		start_experience_factor = 0.4
+		start_equipment_factor = 1.0
+	}
+	division= {
+		name = "Liberation Shore Party"
+		location = 1447
+		division_template = "Shore Party"
+		start_experience_factor = 0.5
+		start_equipment_factor = 1.0
+	}
+}
+
+instant_effect = {
+	add_equipment_production = {
+		equipment = {
+			type = infantry_equipment_1
+			creator = "KOT"
+		}
+		requested_factories = 1
+		progress = 0.1
+		efficiency = 50
+	}
+	add_manpower = 15000
+}

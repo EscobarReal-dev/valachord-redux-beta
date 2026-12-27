@@ -1,0 +1,73 @@
+KOT_historical_strategy_plan = {
+	name = "Kota Historical Rebellion Route"
+	desc = "Incentivizes the AI to go down the Rebel Council Path"
+	
+	allowed = {
+		original_tag = KOT
+	}
+	
+	enable = {
+		OR = {
+			is_historical_focus_on = yes
+			has_game_rule = {
+				rule = KOT_ai_behavior
+				option = DEFAULT
+			}
+		}
+	}
+	abort = {
+	}
+	
+	ai_national_focuses = {
+		kot_lone_jedi
+		kot_rebel_saboteur_program
+		kot_organa_enforcer
+		kot_vanguard_of_the_alliance
+		kot_frontier_new_republic
+		kot_second_battle_of_kamino
+	}
+	
+	weight = {
+		factor = 1.0
+		modifier = {
+			factor = 1.0
+		}
+	}
+}
+
+KOT_alternate_strategy_plan = {
+	name = "Kota Outer Rim Commonwealth Route"
+	desc = "Incentivizes the AI to go down the non-historical Outer Rim Commonwealth path"
+	
+	allowed = {
+		original_tag = KOT
+	}
+	
+	enable = {
+		OR = {
+			is_historical_focus_on = no
+			has_game_rule = {
+				rule = KOT_ai_behavior
+				option = REPUBLICAN_COMMONWEALTH
+			}
+		}
+	}
+	abort = {
+	}
+	
+	ai_national_focuses = {
+		kot_remnants_of_republic
+		kot_establish_lessu_senate
+		kot_freedom_for_the_rim
+		kot_surrendering_the_post
+		kot_political_manuevering
+		kot_second_battle_of_kamino
+	}
+	
+	weight = {
+		factor = 1.0
+		modifier = {
+			factor = 1.0
+		}
+	}
+}

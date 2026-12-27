@@ -1,0 +1,136 @@
+spriteTypes = {
+	SpriteType = {
+		name = "GFX_goal_bold_new_thinkers"
+		texturefile = "gfx/interface/goals/Bold_New_Thinkers.png"
+	}
+	SpriteType = {
+		name = "GFX_goal_embrace_veternacy"
+		texturefile = "gfx/interface/goals/Embrace_Veterancy.png"
+	}
+	SpriteType = {
+		name = "GFX_goal_the_marsheem_fleet"
+		texturefile = "gfx/interface/goals/Finish_the_Marsheem_Fleet.png"
+	}
+	SpriteType = {
+		name = "GFX_goal_firecoral_naval_academy"
+		texturefile = "gfx/interface/goals/Firecoral_Naval_Academy.png"
+	}
+	SpriteType = {
+		name = "GFX_goal_kalikeedan_no_more"
+		texturefile = "gfx/interface/goals/Kalikeedan_No_More.png"
+	}
+	SpriteType = {
+		name = "GFX_goal_proud_fleet_of_tibrin"
+		texturefile = "gfx/interface/goals/Proud_Fleet_of_Tibrin.png"
+	}
+	SpriteType = {
+		name = "GFX_goal_mais_plot"
+		texturefile = "gfx/interface/goals/The_Admirals_Plot.png"
+	}
+	SpriteType = {
+		name = "GFX_goal_generic_tibrin_infantry"
+		texturefile = "gfx/interface/goals/Mobilize_Suribrana_Checkpoints.png"
+	}
+	SpriteType = {
+		name = "GFX_goal_ease_border_inspections"
+		texturefile = "gfx/interface/goals/Ease_Border_Inspections.png"
+	}
+	SpriteType = {
+		name = "GFX_goal_empower_altepeme"
+		texturefile = "gfx/interface/goals/Empower_the_Altepeme.png"
+	}
+	SpriteType = {
+		name = "GFX_goal_fate_of_mai"
+		texturefile = "gfx/interface/goals/Fate_of_Mai.png"
+	}
+	SpriteType = {
+		name = "GFX_goal_empire_tibrin"
+		texturefile = "gfx/interface/goals/Empire_Tibrin.png"
+	}
+	SpriteType = {
+		name = "GFX_goal_rebel_tibrin"
+		texturefile = "gfx/interface/goals/Rebel_Tibrin.png"
+	}
+	SpriteType = {
+		name = "GFX_goal_tib_mariod_levies"
+		texturefile = "gfx/interface/goals/Rally_Mariod_Levies.png"
+	}
+	SpriteType = {
+		name = "GFX_goal_tib_armed_trooper"
+		texturefile = "gfx/interface/goals/Maintain_Military_Regency.png"
+	}
+	SpriteType = {
+		name = "GFX_goal_storm_firecorals"
+		texturefile = "gfx/interface/goals/Storm_Firecoral.png"
+	}
+	SpriteType = {
+		name = "GFX_goal_tib_denounce_rebels"
+		texturefile = "gfx/interface/goals/Denounce_Galactic_Secessionists.png"
+	}
+	SpriteType = {
+		name = "GFX_goal_tib_army_of_governors"
+		texturefile = "gfx/interface/goals/Army_of_Governors.png"
+	}
+
+	### spirits ###
+
+	spriteType = {
+		name = "GFX_idea_marsheem_production_burdens"
+		texturefile = "gfx/interface/ideas/TIB/Marsheem_Production_Burdens.png"
+	}
+	spriteType = {
+		name = "GFX_idea_mandate_of_suribrana"
+		texturefile = "gfx/interface/ideas/TIB/Mandate_of_Suribrana.png"
+	}
+	spriteType = {
+		name = "GFX_idea_altempe_kalikeeda"
+		texturefile = "gfx/interface/ideas/TIB/Altepeme_Kalikeeda.png"
+	}
+	spriteType = {
+		name = "GFX_idea_beating_the_drum"
+		texturefile = "gfx/interface/ideas/TIB/beating_the_drum.png"
+	}
+	spriteType = {
+		name = "GFX_idea_blood_oath"
+		texturefile = "gfx/interface/ideas/TIB/blood_oath_spirit.png"
+	}
+	spriteType = {
+		name = "GFX_idea_firecoral"
+		texturefile = "gfx/interface/ideas/TIB/Firecoral.png"
+	}
+	spriteType = {
+		name = "GFX_idea_marsheem_doctrine"
+		texturefile = "gfx/interface/ideas/TIB/Marsheem_Doctrine.png"
+	}
+	spriteType = {
+		name = "GFX_idea_mobilize_suribrana"
+		texturefile = "gfx/interface/ideas/TIB/Mobilize_Suribrana_Checkpoints_Spirit.png"
+	}
+	spriteType = {
+		name = "GFX_idea_army_of_governors"
+		texturefile = "gfx/interface/ideas/TIB/Army_of_Governors.png"
+	}
+	spriteType = {
+		name = "GFX_idea_army_of_governors_centralized"
+		texturefile = "gfx/interface/ideas/TIB/Centralize_Field_Command.png"
+	}
+	spriteType = {
+		name = "GFX_idea_army_of_governors_ancient"
+		texturefile = "gfx/interface/ideas/TIB/Ancient_Customs.png"
+	}
+
+	### BOP ###
+
+	spriteType = {
+		name = "GFX_idea_krai_bop"
+		texturefile = "gfx/interface/bop/valabop_Krai_Pouldi.png"
+	}
+	spriteType = {
+		name = "GFX_idea_mai_bop"
+		texturefile = "gfx/interface/bop/valabop_Mersil_Mai.png"
+	}
+	spriteType = {
+		name = "GFX_idea_tibrin_officers_bop"
+		texturefile = "gfx/interface/bop/valabop_Tibrin_Officers.png"
+	}
+}

@@ -1,0 +1,9 @@
+air_wings = {
+	229 = {
+		fighter_equipment_1 =  {
+			owner = "TIB" 
+			amount = 100
+		}
+		name = "Tuuk Squadron"
+	}
+}

@@ -1,0 +1,111 @@
+characters = {
+	CLR_blon_das = {
+		name = "Blon Das"
+		country_leader = {
+			desc = "POLITICS_BLONDAS_DESC"
+			ideology = despotism
+		}
+		portraits = {
+			civilian = {
+				large = "gfx/leaders/CLR/Blon_Das.png"
+			}
+		}
+	}
+	CLR_enfys_nest = {
+		name = "Enfys Nest"
+		gender = female
+		field_marshal = {
+			traits = { adaptable cavalry_officer organizer }
+			skill = 2
+			attack_skill = 3
+			defense_skill = 1
+			planning_skill = 1
+			logistics_skill = 1
+		}
+		advisor = {
+			slot = army_chief
+			idea_token = CLR_enfys_nest_advisor
+			ledger = army
+			cost = 150
+				allowed = {
+					original_tag = CLR
+				}
+				traits = {
+					army_chief_maneuver_2
+				}
+				ai_will_do = {
+					factor = 1.000
+				}
+		}
+		portraits = {
+			army = {
+				large = "gfx/leaders/CLR/Enfys_Nest.png"
+				small = "gfx/interface/ideas/CLR/Minister_Enfys.png"
+			}
+		}
+	}
+	CLR_weazel = {
+		name = "Weazel"
+		corps_commander = {
+			traits = { cavalry_officer }
+			skill = 1
+			attack_skill = 1
+			defense_skill = 1
+			planning_skill = 1
+			logistics_skill = 1
+		}
+		advisor = {
+			slot = army_chief
+			idea_token = CLR_weazel_advisor
+			ledger = army
+			cost = 150
+				allowed = {
+					original_tag = CLR
+				}
+				traits = {
+					army_cavalry_2
+				}
+				ai_will_do = {
+					factor = 1.000
+				}
+		}
+		portraits = {
+			army = {
+				large = "gfx/leaders/CLR/Weazel.png"
+				small = "gfx/interface/ideas/CLR/Minister_Weazel.png"
+			}
+		}
+	}
+	CLR_chussido = {
+		name = "Chussido"
+		corps_commander = {
+			traits = { trait_reckless }
+			skill = 1
+			attack_skill = 1
+			defense_skill = 1
+			planning_skill = 1
+			logistics_skill = 1
+		}
+		advisor = {
+			slot = army_chief
+			idea_token = CLR_chussido_advisor
+			ledger = army
+			cost = 150
+				allowed = {
+					original_tag = CLR
+				}
+				traits = {
+					army_regrouping_1
+				}
+				ai_will_do = {
+					factor = 1.000
+				}
+		}
+		portraits = {
+			army = {
+				large = "gfx/leaders/CLR/Chussido.png"
+				small = "gfx/interface/ideas/CLR/Minister_Chussido.png"
+			}
+		}
+	}
+}

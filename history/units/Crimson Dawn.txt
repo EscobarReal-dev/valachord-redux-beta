@@ -1,0 +1,54 @@
+division_template = {
+	name = "Dathomiri Levy"
+	regiments = {
+		militia = { x = 0 y = 0 }
+		militia = { x = 0 y = 1 }
+		militia = { x = 1 y = 0 }
+	}
+}
+division_template = {
+	name = "Enforcer Squadron"
+	regiments = {
+		infantry = { x = 0 y = 0 }
+		infantry = { x = 0 y = 1 }
+		infantry = { x = 0 y = 2 }
+		infantry = { x = 1 y = 0 }
+		infantry = { x = 1 y = 1 }
+		infantry = { x = 1 y = 2 }
+	}
+}
+units = {
+	division= {
+		name = "Gremm Proprietary Squadron"
+		location = 606
+		division_template = "Enforcer Squadron"
+		start_experience_factor = 0.6
+		start_equipment_factor = 1.0
+	}
+	division= {
+		name = "Ra Proprietary Squadron"
+		location = 606
+		division_template = "Enforcer Squadron"
+		start_experience_factor = 0.6
+		start_equipment_factor = 1.0
+	}
+	division= {
+		name = "Tarpit Blaster Levy"
+		location = 771
+		division_template = "Dathomiri Levy"
+		start_experience_factor = 0.1
+		start_equipment_factor = 0.6
+	}
+}
+
+instant_effect = {
+	add_equipment_production = {
+		equipment = {
+			type = infantry_equipment_0
+			creator = "CRI"
+		}
+		requested_factories = 1
+		progress = 0.1
+		efficiency = 50
+	}
+}

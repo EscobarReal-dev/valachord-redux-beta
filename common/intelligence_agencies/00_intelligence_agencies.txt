@@ -1,0 +1,172 @@
+# List of names and logos for intelligence agencies
+# available trigger will determine if the logo is in the list of available logos or not
+# names is a list of names. Can be a localization entry, or the name directly. A random name will be picked from them.
+
+intelligence_agency = {
+
+	picture = GFX_intelligence_agency_logo_emp
+	names = { "Imperial Security Bureau" }
+	
+	default = {
+		OR = {
+			tag = EMP
+			tag = SUL
+			tag = ORA
+			tag = MDP
+			tag = KAE
+			tag = RYE
+			tag = LOT
+			tag = SCA
+			tag = FED
+			tag = KAM
+		}
+	}
+	available = {
+		has_government = imperial
+		OR = {
+			original_tag = EMP
+			original_tag = SUL
+			original_tag = ORA
+			original_tag = MDP
+			original_tag = KAE
+			original_tag = RYE
+			original_tag = LOT
+			original_tag = SCA
+			original_tag = FED
+			original_tag = KAM
+		}
+	}
+}
+
+intelligence_agency = {
+
+	picture = GFX_intelligence_agency_logo_rebel
+	names = { "Rebel Alliance Intelligence" }
+	
+	default = {
+		OR = {
+			tag = ALD
+			tag = CHA
+			tag = MAS
+			tag = SPE
+			tag = CRL
+			tag = MON
+		}
+	}
+	available = {
+		OR = {
+			has_government = republican
+			has_government = radical
+		}	
+		OR = {
+			original_tag = ALD
+			original_tag = CHA
+			original_tag = MAS
+			original_tag = SPE
+			original_tag = CRL
+			original_tag = MON
+			has_cosmetic_tag = REB_alliance
+		}
+	}
+}
+
+intelligence_agency = {
+
+	picture = GFX_intelligence_agency_logo_kota
+	names = { "Rishi Network" }
+	
+	default = { tag = KOT }
+	available = { original_tag = KOT }
+}
+
+intelligence_agency = {
+
+	picture = GFX_intelligence_agency_logo_hapes
+	names = { "Nebula Spynet" }
+	
+	default = { tag = HAP }
+	available = { original_tag = HAP }
+}
+
+intelligence_agency = {
+
+	picture = GFX_intelligence_agency_logo_cham
+	names = { "Nawar'aven" }
+	
+	default = { tag = RYL }
+	available = { original_tag = RYL }
+}
+
+
+intelligence_agency = {
+	
+	picture = GFX_intelligence_agency_logo_generic_1
+	names = { "Intelligence Service" }
+	
+	available = { always = yes }
+	
+	default = { always = yes } 
+}
+intelligence_agency = {
+	
+	picture = GFX_intelligence_agency_logo_generic_2
+	names = { "Intelligence Service" }
+	
+	available = { always = yes }
+	
+	default = { always = yes } 
+}
+intelligence_agency = {
+	
+	picture = GFX_intelligence_agency_logo_generic_3
+	names = { "Intelligence Service" }
+	
+	available = { always = yes }
+	
+	default = { always = yes } 
+}
+intelligence_agency = {
+	
+	picture = GFX_intelligence_agency_logo_generic_4
+	names = { "Intelligence Service" }
+	
+	available = { always = yes }
+	
+	default = { always = yes } 
+}
+intelligence_agency = {
+	
+	picture = GFX_intelligence_agency_logo_generic_5
+	names = { "Intelligence Service" }
+	
+	available = { always = yes }
+	
+	default = { always = yes } 
+}
+intelligence_agency = {
+	
+	picture = GFX_intelligence_agency_logo_generic_6
+	names = { "Intelligence Service" }
+	
+	available = { always = yes }
+	
+	default = { always = yes } 
+}
+intelligence_agency = {
+	
+	picture = GFX_intelligence_agency_logo_generic_7
+	names = { "Intelligence Service" }
+	
+	available = { always = yes }
+	
+	default = { always = yes } 
+}
+intelligence_agency = {
+	
+	picture = GFX_intelligence_agency_logo_generic_8
+	names = { "Intelligence Service" }
+	
+	available = { always = yes }
+	
+	default = { always = yes } 
+}

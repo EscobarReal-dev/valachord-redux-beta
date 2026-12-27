@@ -1,0 +1,36 @@
+characters = {	
+	REV_jango_eldar = {
+		name = "Jango Eldar"
+		country_leader = {
+			ideology = neutrality_subtype
+			traits = { }		
+			desc = POLITICS_ELDAR_DESC
+		}
+		corps_commander = {
+			traits = { old_guard infantry_leader beskar_officer desert_fox urban_assault_specialist adaptable }
+			skill = 3
+			attack_skill = 4
+			defense_skill = 3
+			planning_skill = 4
+			logistics_skill = 2
+		}
+		advisor = {
+			slot = high_command
+			idea_token = MND_jango_eldar_advisor
+			ledger = army
+			cost = 150
+			traits = {
+				army_infantry_2
+			}
+			ai_will_do = {
+				factor = 8.000
+			}
+		}
+		portraits = {
+			civilian = {
+				large = "gfx/leaders/MND/Jango_Eldar.png"
+				small = "gfx/interface/ideas/MND/Minister_Jango.png"
+			}
+		}
+	}
+}

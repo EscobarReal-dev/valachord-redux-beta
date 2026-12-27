@@ -1,0 +1,355 @@
+ideas = {
+
+	economy = {
+		law = yes
+		use_list_view = yes
+
+		idea_tib_overburdened_fleetworks = {
+			name = TIB_overburdened_fleetworks
+			
+
+			allowed = {
+				original_tag = TIB
+			}
+			
+			available = {
+				not = {
+					has_completed_focus = TIB_finish_marsheem_fleet
+				}
+			}
+			
+			visible = {
+				not = {
+					has_completed_focus = TIB_finish_marsheem_fleet
+				}
+			}
+			
+			picture = overburdened_fleetworks
+			
+			removal_cost = -1
+
+			modifier = {
+				consumer_goods_expected_value = 0.3
+				production_speed_industrial_complex_factor = -0.1
+				production_speed_arms_factory_factor = -0.1
+				production_speed_dockyard_factor = -0.75
+				conversion_cost_civ_to_mil_factor= 0.4
+				conversion_cost_mil_to_civ_factor = 0.4
+				conscription_factor = -0.1
+			}
+
+			allowed_to_remove = {
+				has_completed_focus = TIB_finish_marsheem_fleet
+			}
+
+			cancel_if_invalid = no
+		}
+	}
+
+	country = {
+		altepeme_kalikeeda = {
+			name = altepeme_kalikeeda
+			allowed = {
+				always = no
+			}
+			
+			allowed_civil_war = {
+				always = no
+			}
+			
+			removal_cost = -1
+
+			picture = altempe_kalikeeda
+			
+			modifier = {
+				political_power_factor = 0.5
+				stability_weekly_factor = 0.1
+				power_balance_weekly = -0.01
+			}
+		}
+
+		marsheem_production_burdens = {
+			name = marsheem_production_burdens
+			allowed = {
+				always = no
+			}
+			
+			allowed_civil_war = {
+				always = no
+			}
+			
+			removal_cost = -1
+			
+			picture = marsheem_production_burdens
+			
+			modifier = {
+				refit_speed = -0.5
+				repair_speed_factor = -0.5
+				research_speed_factor = -0.2
+				political_power_gain = -0.05
+			}
+		}
+		
+		mandate_of_suribrana = {
+			name = mandate_of_suribrana
+			allowed = {
+				always = no
+			}
+			
+			allowed_civil_war = {
+				always = no
+			}
+			
+			removal_cost = -1
+			
+			picture = mandate_of_suribrana
+			
+			modifier = {
+				war_support_factor = 0.1
+				stability_factor = -0.1
+			}
+			rule = {
+				can_join_factions = no
+			}
+		}
+		
+		firecoral_naval_academy = {
+			name = firecoral_naval_academy
+			allowed = {
+				always = no
+			}
+			
+			allowed_civil_war = {
+				always = no
+			}
+			
+			removal_cost = -1
+			
+			picture = firecoral
+			
+			modifier = {
+				max_command_power = 50
+				naval_doctrine_cost_factor = -0.15
+				experience_gain_navy_factor = 0.25
+				naval_coordination = 0.15
+			}
+		}
+		
+		old_officers = {
+			name = old_officers
+			allowed = {
+				always = no
+			}
+			
+			allowed_civil_war = {
+				always = no
+			}
+			
+			removal_cost = -1
+			
+			picture = marsheem_doctrine
+			
+			modifier = {
+				navy_capital_ship_attack_factor = 0.25
+				navy_capital_ship_defence_factor = 0.25
+				naval_heavy_gun_hit_chance_factor = 0.15
+				navy_max_range_factor = 0.15
+
+			}
+		}
+		
+		new_officers = {
+			name = new_officers
+			allowed = {
+				always = no
+			}
+			
+			allowed_civil_war = {
+				always = no
+			}
+			
+			removal_cost = -1
+			
+			picture = thorough_screening
+			
+			modifier = {
+				navy_screen_attack_factor = 0.25
+				navy_screen_defence_factor = 0.25
+				naval_light_gun_hit_chance_factor = 0.15
+				naval_speed_factor = 0.15
+
+			}
+		}
+
+		army_of_governors_i = {
+			name = army_of_governors_i
+			allowed = {
+				always = no
+			}
+			
+			allowed_civil_war = {
+				always = no
+			}
+			
+			removal_cost = -1
+
+			picture = army_of_governors
+			
+			modifier = {
+				political_power_factor = -0.15
+				army_core_defence_factor = 0.1
+				army_core_attack_factor = 0.1
+			}
+		}
+
+		army_of_governors_centralized = {
+			name = army_of_governors_centralized
+			allowed = {
+				always = no
+			}
+			
+			allowed_civil_war = {
+				always = no
+			}
+			
+			removal_cost = -1
+			
+			picture = army_of_governors_centralized
+			
+			modifier = {
+				max_command_power = 50
+				command_power_gain = 0.25
+				army_attack_speed_factor = 0.25
+				army_org_factor = 0.15
+			}
+		}
+		army_of_governors_ancient = {
+			name = army_of_governors_ancient
+			allowed = {
+				always = no
+			}
+			
+			allowed_civil_war = {
+				always = no
+			}
+			
+			removal_cost = -1
+			
+			picture = army_of_governors_ancient
+			
+			modifier = {
+				political_power_factor = -0.10
+				army_core_defence_factor = 0.15
+				army_core_attack_factor = 0.15
+				army_morale_factor = 0.15
+				conscription = 0.01
+			}
+		}
+		
+		mobilize_checkpoints = {
+			name = mobilize_checkpoints
+			allowed = {
+				always = no
+			}
+			
+			allowed_civil_war = {
+				always = no
+			}
+			
+			removal_cost = -1
+			
+			picture = mobilize_suribrana
+			
+			modifier = {
+				army_core_defence_factor = 0.10
+				army_core_attack_factor = 0.10
+				army_morale_factor = 0.05
+				dig_in_speed_factor = 0.05
+				weekly_manpower = 500
+			}
+		}
+		
+		beating_the_drum = {
+			name = beating_the_drum
+			allowed = {
+				always = no
+			}
+			
+			allowed_civil_war = {
+				always = no
+			}
+			
+			removal_cost = -1
+			
+			picture = beating_the_drum
+			
+			modifier = {
+				army_core_defence_factor = 0.1
+				stability_weekly_factor = 0.15
+				war_support_weekly_factor = 0.15
+			}
+		}
+		
+		blood_oath_sworn = {
+			name = blood_oath_sworn
+			allowed = {
+				always = no
+			}
+			
+			allowed_civil_war = {
+				always = no
+			}
+			
+			removal_cost = -1
+			
+			picture = blood_oath
+			
+			modifier = {
+				army_core_attack_factor = 0.15
+				army_breakthrough_against_major_factor = 0.15
+				initiative_factor = 0.15
+			}
+		}
+		altepeme_kalikeeda_upgraded = {
+			name = altepeme_kalikeeda_upgraded
+			allowed = {
+				always = no
+			}
+			
+			allowed_civil_war = {
+				always = no
+			}
+			
+			removal_cost = -1
+
+			picture = altempe_kalikeeda
+			
+			modifier = {
+				political_power_factor = 0.25
+				stability_weekly_factor = 0.2
+				power_balance_weekly = -0.01
+			}
+		}
+		officer_uproar = {
+			name = officer_uproar
+			allowed = {
+				always = no
+			}
+			
+			allowed_civil_war = {
+				always = no
+			}
+			
+			removal_cost = -1
+
+			picture = send_volunteers
+			
+			modifier = {
+				stability_factor = -0.4
+				war_support_factor = -0.4
+				army_morale_factor = -0.5
+				naval_morale_factor = -0.5
+			}
+		}
+	}
+}

@@ -1,0 +1,81 @@
+add_namespace = mandalore_clan_kryze_denounce_clan_saxon
+
+#Denounce Clan Saxon - event for MDP
+country_event = {
+	id = mandalore_clan_kryze_denounce_clan_saxon.1
+	title = mandalore_clan_kryze_denounce_clan_saxon.1.t
+	desc = mandalore_clan_kryze_denounce_clan_saxon.1.d
+	picture = GFX_report_event_generic_industry
+	
+	is_triggered_only = yes
+	
+	option = {
+		name = mandalore_clan_kryze_denounce_clan_saxon.1.a
+		ai_chance = {
+			factor = 0.5
+		}
+		add_timed_idea = {
+			idea = KLV_kryzes_defiance
+			days = 730
+		}
+	}
+}
+
+add_namespace = mandalore_clan_kryze_loyalists
+
+#Remember the Princess - small notification event
+country_event = {
+	id = mandalore_clan_kryze_loyalists.1
+	title = mandalore_clan_kryze_loyalists.1.t
+	desc = mandalore_clan_kryze_loyalists.1.d
+	picture = GFX_report_event_generic_industry
+	
+	is_triggered_only = yes
+	
+	option = {
+		name = mandalore_clan_kryze_loyalists.1.a
+		ai_chance = {
+			factor = 0.5
+		}
+		effect_tooltip = {
+			add_timed_idea = {
+				idea = KLV_kryze_loyalists
+				days = 365
+			}
+		}
+	}
+}
+
+country_event = {
+	id = mandalore_clan_kryze_loyalists.2
+	title = mandalore_clan_kryze_loyalists.2.t
+	desc = mandalore_clan_kryze_loyalists.2.d
+	picture = GFX_report_event_generic_planet_krownest
+	
+	is_triggered_only = yes
+	
+	trigger = {
+		ROOT = {
+			original_tag = KLV
+			has_completed_focus = KLV_countess_overtures
+			controls_state = 251
+		}
+		KWN = {
+			OR = {
+				has_capitulated = yes
+				exists = no
+			}
+		}
+	}
+	
+	option = {
+		name = mandalore_clan_kryze_loyalists.2.a
+		add_state_core = 251
+		add_manpower = 8000
+		KWN = {
+			KWN_ursa_wren = {
+				set_nationality = KLV
+			}
+		}
+	}
+}

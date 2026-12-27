@@ -1,0 +1,542 @@
+add_namespace = kotas_militia
+
+#Kamino or Ryloth Commonwealth
+country_event = {
+	id = kotas_militia.1
+	title = kotas_militia.1.t
+	desc = kotas_militia.1.d
+	picture = GFX_report_event_generic_industry
+	
+	fire_only_once = yes
+	is_triggered_only = yes
+	
+	#Kamino
+	option = {
+		name = kotas_militia.1.a
+		set_country_flag = kota_kamino_commonwealth_flag
+		if = {
+			limit = {
+				RYL = {
+					is_ai = no
+				}
+			}
+			custom_effect_tooltip = kot_kamino_extra_no_ryloth_tt
+		}
+		else = {
+			custom_effect_tooltip = kot_choosing_kamino_tt
+		}
+	}
+	
+	#Ryloth
+	option = {
+		name = kotas_militia.1.b
+		trigger = {
+			RYL = {
+				is_ai = yes
+			}
+		}
+		set_country_flag = kota_ryloth_commonwealth_flag
+		custom_effect_tooltip = kot_choosing_ryloth_tt
+	}
+}
+
+#Kamino Captured
+country_event = {
+	id = kotas_militia.2
+	title = kotas_militia.2.t
+	desc = kotas_militia.2.d
+	picture = GFX_report_event_generic_industry
+	
+	fire_only_once = yes
+	
+	trigger = {
+		has_country_flag = kota_kamino_commonwealth_flag
+		KAM = {
+			all_core_state = {
+				is_fully_controlled_by = KOT
+			}
+		}
+	}
+	
+	#Kamino
+	option = {
+		name = kotas_militia.2.a
+		hidden_effect = {
+			if = {
+				limit = {
+					KAM = {
+						is_ai = yes
+					}
+				}
+				annex_country = {
+					target = KAM
+				}
+			}
+		}
+		KAM = {
+			every_core_state = {
+				add_core_of = KOT
+				remove_core_of = KAM
+			}
+		}
+		set_capital = {
+			state = 149
+		}
+	}
+}
+
+#Ryloth Captured
+country_event = {
+	id = kotas_militia.3
+	title = kotas_militia.3.t
+	desc = kotas_militia.3.d
+	picture = GFX_report_event_generic_industry
+	
+	fire_only_once = yes
+	
+	trigger = {
+		has_country_flag = kota_ryloth_commonwealth_flag
+		RYL = {
+			all_core_state = {
+				OR = {
+					is_fully_controlled_by = RYL
+					is_fully_controlled_by = KOT
+				}
+			}
+		}
+	}
+	
+	#Ryloth
+	option = {
+		name = kotas_militia.3.a
+		hidden_effect = {
+			annex_country = {
+				target = RYL
+				transfer_troops = yes
+			}
+		}
+		RYL = {
+			every_core_state = {
+				add_core_of = KOT
+				remove_core_of = RYL
+			}
+			every_character = {
+				set_nationality = KOT
+			}
+		}
+		set_capital = {
+			state = 47
+		}
+		custom_effect_tooltip = twilek_political_situation_tt
+		add_ideas = twilek_chafing
+		set_country_flag = ryloth_political_situation
+	}
+}
+
+#Manaan Puppet
+country_event = {
+	id = kotas_militia.4
+	title = kotas_militia.4.t
+	desc = kotas_militia.4.d
+	picture = GFX_report_event_generic_industry
+	
+	fire_only_once = yes
+	
+	trigger = {
+		tag = KOT
+		has_completed_focus = kot_selkath_popular_uprising
+		has_global_flag = manaan_civil_war
+		MAA = {
+			has_civil_war = no
+		}
+	}
+	
+	option = {
+		name = kotas_militia.4.a
+		clr_global_flag = manaan_civil_war
+		set_autonomy = {
+			target = MAA
+			autonomous_state = autonomy_aligned_sector
+			end_wars = no
+			end_civil_wars = no
+		}
+	}
+}
+
+#Rodia Puppet
+country_event = {
+	id = kotas_militia.5
+	title = kotas_militia.5.t
+	desc = kotas_militia.5.d
+	picture = GFX_report_event_generic_planet_dagobah
+	
+	fire_only_once = yes
+	
+	trigger = {
+		tag = KOT
+		has_completed_focus = kot_summon_delegates
+		41 = {
+			is_fully_controlled_by = KOT
+		}
+	}
+	
+	option = {
+		name = kotas_militia.5.a
+		ROD = {
+			transfer_state = 41
+		}
+		set_autonomy = {
+			target = ROD
+			autonomy_state = autonomy_aligned_sector
+			end_wars = no
+			end_civil_wars = no
+		}
+		ROD_navik = {
+			set_nationality = ROD
+		}
+		add_country_leader_role = {
+			character = ROD_navik
+			promote_leader = yes
+			country_leader = {
+				ideology = republican_subtype
+				desc = "POLITICS_NAVIK_DESC"
+				traits = { triumphant_revolutionary }
+			}
+		}
+		custom_effect_tooltip = governors_squadron_tt
+		hidden_effect = {
+			create_colonial_division_template = {
+				subject = ROD
+				division_template = {
+					name = "Governor's Squadron"
+					is_locked = yes
+					template_counter = 8
+					
+					regiments = {
+						vanguard_infantry = { x = 0 y = 0 }
+						vanguard_infantry = { x = 0 y = 1 }
+						vanguard_infantry = { x = 0 y = 2 }
+						infantry = { x = 1 y = 0 }
+						infantry = { x = 1 y = 1 }
+						infantry = { x = 1 y = 2 }
+						infantry = { x = 1 y = 3 }
+						infantry = { x = 2 y = 0 }
+						infantry = { x = 2 y = 1 }
+					}
+					support = {
+						military_police = { x = 0 y = 0 }
+					}
+				}
+			}
+			ROD = {
+				capital_scope = {
+					create_unit = {
+						division = "name = \"Navik's Governor Squadron\" division_template = \"Governor's Squadron\" start_experience_factor = 0.3 start_equipment_factor = 1"
+						owner = KOT
+						#prioritize_location = province_id # optional
+						count = 1
+					}
+				}
+			}
+		}
+	}
+}
+
+#Duro Liberated
+country_event = {
+	id = kotas_militia.6
+	title = kotas_militia.6.t
+	desc = kotas_militia.6.d
+	picture = GFX_report_event_generic_planet_duro
+	
+	fire_only_once = yes
+	
+	trigger = {
+		tag = KOT
+		has_completed_focus = kot_summon_delegates
+		181 = {
+			is_fully_controlled_by = KOT
+		}
+	}
+	
+	option = {
+		name = kotas_militia.6.a
+		DRO = {
+			transfer_state = 181
+		}
+		set_autonomy = {
+			target = DRO
+			autonomy_state = autonomy_aligned_sector
+			end_wars = no
+			end_civil_wars = no
+		}
+		DRO_jenssar_sobilles = {
+			set_nationality = DRO
+		}
+		add_country_leader_role = {
+			character = DRO_jenssar_sobilles
+			promote_leader = yes
+			country_leader = {
+				ideology = republican_subtype
+				desc = "POLITICS_JENSSAR_DESC"
+				traits = { professional_crisis_solver }
+			}
+		}
+		custom_effect_tooltip = governors_squadron_tt
+		hidden_effect = {
+			create_colonial_division_template = {
+				subject = DRO
+				division_template = {
+					name = "Governor's Squadron"
+					is_locked = yes
+					template_counter = 8
+					
+					regiments = {
+						vanguard_infantry = { x = 0 y = 0 }
+						vanguard_infantry = { x = 0 y = 1 }
+						vanguard_infantry = { x = 0 y = 2 }
+						infantry = { x = 1 y = 0 }
+						infantry = { x = 1 y = 1 }
+						infantry = { x = 1 y = 2 }
+						infantry = { x = 1 y = 3 }
+						infantry = { x = 2 y = 0 }
+						infantry = { x = 2 y = 1 }
+					}
+					support = {
+						military_police = { x = 0 y = 0 }
+					}
+				}
+			}
+			DRO = {
+				capital_scope = {
+					create_unit = {
+						division = "name = \"SoBilles's Governor Squadron\" division_template = \"Governor's Squadron\" start_experience_factor = 0.3 start_equipment_factor = 1"
+						owner = KOT
+						#prioritize_location = province_id # optional
+						count = 1
+					}
+				}
+			}
+		}
+	}
+}
+
+#Council Upgrade 1
+country_event = {
+	id = kotas_militia.7
+	title = kotas_militia.7.t
+	desc = kotas_militia.7.d
+	picture = GFX_report_event_generic_industry
+	
+	fire_only_once = yes
+	
+	trigger = {
+		tag = KOT
+		has_completed_focus = kot_summon_delegates
+		has_idea = council_of_worlds1
+		num_subjects > 1
+	}
+	
+	option = {
+		name = kotas_militia.7.a
+		swap_ideas = {
+			remove_idea = council_of_worlds1
+			add_idea = council_of_worlds2
+		}
+	}
+}
+
+#council upgrade 2
+country_event = {
+	id = kotas_militia.8
+	title = kotas_militia.8.t
+	desc = kotas_militia.8.d
+	picture = GFX_report_event_generic_industry
+	
+	fire_only_once = yes
+	
+	trigger = {
+		tag = KOT
+		has_completed_focus = kot_summon_delegates
+		has_idea = council_of_worlds2
+		num_subjects > 2
+	}
+	
+	option = {
+		name = kotas_militia.8.a
+		swap_ideas = {
+			remove_idea = council_of_worlds2
+			add_idea = council_of_worlds3
+		}
+	}
+}
+
+#council upgrade 3
+country_event = {
+	id = kotas_militia.9
+	title = kotas_militia.9.t
+	desc = kotas_militia.9.d
+	picture = GFX_report_event_generic_industry
+	
+	fire_only_once = yes
+	
+	trigger = {
+		tag = KOT
+		has_completed_focus = kot_summon_delegates
+		has_idea = council_of_worlds3
+		num_subjects > 4
+	}
+	
+	option = {
+		name = kotas_militia.9.a
+		swap_ideas = {
+			remove_idea = council_of_worlds3
+			add_idea = council_of_worlds4
+		}
+	}
+}
+
+#surrender that post baby girl
+country_event = {
+	id = kotas_militia.10
+	title = kotas_militia.10.t
+	desc = kotas_militia.10.d
+	picture = GFX_report_event_kota_fit
+	
+	fire_only_once = yes
+	is_triggered_only = yes
+	
+	
+	#RYL Shack
+	option = {
+		name = "Shack will lead."
+		trigger = {
+			has_country_flag = ryloth_political_situation
+		}
+		add_country_leader_role = {
+			character = KOT_shack
+			promote_leader = yes
+			country_leader = {
+				ideology = republican_subtype
+				desc = "POLITICS_SHACK_DESC"
+				traits = { captain_of_liberation }
+			}
+		}
+		remove_ideas = twilek_chafing
+	}
+	#RYL Numa
+	option = {
+		name = "Numa shall ascend."
+		trigger = {
+			has_country_flag = ryloth_political_situation
+		}
+		add_country_leader_role = {
+			character = RYL_numa
+			promote_leader = yes
+			country_leader = {
+				ideology = republican_subtype
+				desc = "POLITICS_NUMA_DESC"
+				traits = {  }
+			}
+		}
+		remove_ideas = twilek_chafing
+	}
+	#RYL Halliot
+	option = {
+		name = "Sern shall succeed."
+		trigger = {
+			has_country_flag = ryloth_political_situation
+			UMB = {
+				all_core_state = {
+					is_controlled_by_ROOT_or_ally = yes
+				}
+			}
+		}
+		add_country_leader_role = {
+			character = DSW_halliot_sern
+			promote_leader = yes
+			country_leader = {
+				ideology = republican_subtype
+				desc = "POLITICS_SERN_DESC"
+				traits = { lord_protector_of_the_rim }
+			}
+		}
+		remove_ideas = twilek_chafing
+	}
+	
+	#KAM Shack
+	option = {
+		name = "Shack will lead."
+		trigger = {
+			has_country_flag = cloning_facilities_are_straight_up_online
+		}
+		add_country_leader_role = {
+			character = KOT_shack
+			promote_leader = yes
+			country_leader = {
+				ideology = republican_subtype
+				desc = "POLITICS_SHACK_DESC"
+				traits = { captain_of_liberation }
+			}
+		}
+		remove_ideas = kota_hates_cloning
+	}
+	#KAM Juno
+	option = {
+		name = "Juno will lead."
+		trigger = {
+			has_country_flag = cloning_facilities_are_straight_up_online
+		}
+		add_country_leader_role = {
+			character = KOT_juno_eclipse
+			promote_leader = yes
+			country_leader = {
+				ideology = republican_subtype
+				desc = "POLITICS_JUNO_DESC"
+				traits = {  }
+			}
+		}
+		remove_ideas = kota_hates_cloning
+	}
+	#KAM Halliot
+	option = {
+		name = "Sern shall succeed."
+		trigger = {
+			has_country_flag = cloning_facilities_are_straight_up_online
+			UMB = {
+				all_core_state = {
+					is_controlled_by_ROOT_or_ally = yes
+				}
+			}
+		}
+		add_country_leader_role = {
+			character = DSW_halliot_sern
+			promote_leader = yes
+			country_leader = {
+				ideology = republican_subtype
+				desc = "POLITICS_SERN_DESC"
+				traits = { lord_protector_of_the_rim }
+			}
+		}
+		remove_ideas = kota_hates_cloning
+	}
+}
+
+#Clone Commander Promoted
+country_event = {
+	id = kotas_militia.11
+	title = kotas_militia.11.t
+	desc = kotas_militia.11.d
+	picture = GFX_report_event_annexation_of_kamino
+	
+	fire_only_once = yes
+	is_triggered_only = yes
+
+	option = {
+		name = kotas_militia.11.a
+		show_unit_leaders_tooltip = KOT_kc_1229
+		set_country_flag = KOT_clone_commander_recruited
+	}
+}
+
+

@@ -1,0 +1,487 @@
+spriteTypes = {
+	SpriteType = {
+		name = "GFX_event_valachord_001"
+		texturefile = "gfx/event_pictures/valachord_event_001.png"
+	}
+	SpriteType = {
+		name = "GFX_event_valachord_003"
+		texturefile = "gfx/event_pictures/valachord_event_003.png"
+	}
+	SpriteType = {
+		name = "GFX_event_valachord_006"
+		texturefile = "gfx/event_pictures/valachord_event_006.png"
+	}
+	SpriteType = {
+		name = "GFX_event_valachord_007"
+		texturefile = "gfx/event_pictures/valachord_event_007.png"
+	}
+	SpriteType = {
+		name = "GFX_event_valachord_008"
+		texturefile = "gfx/event_pictures/valachord_event_008.png"
+	}
+	SpriteType = {
+		name = "GFX_event_valachord_009"
+		texturefile = "gfx/event_pictures/valachord_event_009.png"
+	}
+	SpriteType = {
+		name = "GFX_event_valachord_010"
+		texturefile = "gfx/event_pictures/valachord_event_010.png"
+	}
+	SpriteType = {
+		name = "GFX_event_valachord_011"
+		texturefile = "gfx/event_pictures/valachord_event_011.png"
+	}
+	SpriteType = {
+		name = "GFX_event_liberation_of_coruscant"
+		texturefile = "gfx/event_pictures/valachord_liberation_coruscant.png"
+	}
+	SpriteType = {
+		name = "GFX_event_princess_on_lothal"
+		texturefile = "gfx/event_pictures/valachord_princess_lothal.png"
+	}
+	SpriteType = {
+		name = "GFX_event_fall_of_yavin"
+		texturefile = "gfx/event_pictures/valachord_fall_of_yavin.png"
+	}
+	SpriteType = {
+		name = "GFX_event_battle_of_naboo"
+		texturefile = "gfx/event_pictures/valachord_battle_naboo.png"
+	}
+	SpriteType = {
+		name = "GFX_event_battle_of_kamino"
+		texturefile = "gfx/event_pictures/valachord_assault_on_kamino.png"
+	}
+	SpriteType = {
+		name = "GFX_event_battle_of_kuat"
+		texturefile = "gfx/event_pictures/valachord_battle_kuat.png"
+	}
+	SpriteType = {
+		name = "GFX_event_generic_planet_fall"
+		texturefile = "gfx/event_pictures/valachord_fall_of_generic.png"
+	}
+	SpriteType = {
+		name = "GFX_event_mando_unification"
+		texturefile = "gfx/event_pictures/valachord_mando_unification.png"
+	}
+	SpriteType = {
+		name = "GFX_event_valachord_deathstar_plans"
+		texturefile = "gfx/event_pictures/valachord_deathstar_plans.png"
+	}
+	SpriteType = {
+		name = "GFX_event_valachord_palpys_gamble2"
+		texturefile = "gfx/event_pictures/valachord_palpys_gamble2.png"
+	}
+	SpriteType = {
+		name = "GFX_event_valachord_aldhani"
+		texturefile = "gfx/event_pictures/valachord_aldhani.png"
+	}
+	SpriteType = {
+		name = "GFX_event_senator_taa"
+		texturefile = "gfx/event_pictures/valachord_senator_orn_free_taa.png"
+	}
+	SpriteType = {
+		name = "GFX_event_valachord_event_15"
+		texturefile = "gfx/event_pictures/generic_event_15.png"
+	}
+	SpriteType = {
+		name = "GFX_event_valachord_event_16"
+		texturefile = "gfx/event_pictures/generic_event_16.png"
+	}
+	SpriteType = {
+		name = "GFX_event_valachord_event_17"
+		texturefile = "gfx/event_pictures/generic_event_17.png"
+	}
+	SpriteType = {
+		name = "GFX_event_valachord_event_19"
+		texturefile = "gfx/event_pictures/generic_event_19.png"
+	}
+	SpriteType = {
+		name = "GFX_event_valachord_event_14"
+		texturefile = "gfx/event_pictures/generic_event_14.png"
+	}
+	SpriteType = {
+		name = "GFX_event_valachord_event_33"
+		texturefile = "gfx/event_pictures/generic_event_33.png"
+	}
+	SpriteType = {
+		name = "GFX_event_valachord_event_32"
+		texturefile = "gfx/event_pictures/generic_event_32.png"
+	}
+	SpriteType = {
+		name = "GFX_event_valachord_meeting_with_saw"
+		texturefile = "gfx/event_pictures/ALD_meeting_with_saw.png"
+	}
+	SpriteType = {
+		name = "GFX_event_valachord_jedha_KABOOM"
+		texturefile = "gfx/event_pictures/valachord_jedha_KABOOM.png"
+	}
+	SpriteType = {
+		name = "GFX_event_valachord_admiral_raddus_join"
+		texturefile = "gfx/event_pictures/ALD_admiral_raddus_joins.png"
+	}
+	spriteType = {
+		name = "GFX_event_battle_of_yavin"
+		texturefile = "gfx/event_pictures/valachord_battle_yavin.png"
+	}
+	spriteType = {
+		name = "GFX_event_battle_of_tatooine"
+		texturefile = "gfx/event_pictures/valachord_battle_of_tatooine.png"
+	}
+	spriteType = {
+		name = "GFX_event_valachord_senate_confrontation"
+		texturefile = "gfx/event_pictures/valachord_senate_confrontation.png"
+	}
+	spriteType = {
+		name = "GFX_event_valachord_discovery_stardust"
+		texturefile = "gfx/event_pictures/valachord_discovery_stardust.png"
+	}
+	spriteType = {
+		name = "GFX_event_valachord_battle_endor_imp"
+		texturefile = "gfx/event_pictures/valachord_battle_endor.png"
+	}
+	spriteType = {
+		name = "GFX_report_event_incursion_for_gerrera"
+		texturefile = "gfx/event_pictures/incursion_for_gerrera.png"
+	}
+	spriteType = {
+		name = "GFX_report_event_annexation_of_kamino"
+		texturefile = "gfx/event_pictures/annexation_of_kamino.png"
+	}
+	spriteType = {
+		name = "GFX_report_event_martial_law_jedha"
+		texturefile = "gfx/event_pictures/martial_law_jedha.png"
+	}
+	spriteType = {
+		name = "GFX_report_event_hutt"
+		texturefile = "gfx/event_pictures/generic_evil_daimyo.png"
+	}
+	spriteType = {
+		name = "GFX_report_event_hologram"
+		texturefile = "gfx/event_pictures/generic_hologram.png"
+	}
+	spriteType = {
+		name = "GFX_report_event_shipyard"
+		texturefile = "gfx/event_pictures/generic_shipyard.png"
+	}
+	spriteType = {
+		name = "GFX_report_event_MDP_saxons_decree"
+		texturefile = "gfx/event_pictures/MDP_saxons_decree.png"
+	}	
+	spriteType = {
+		name = "GFX_report_event_rebel_meeting"
+		texturefile = "gfx/event_pictures/rebels_meeting.png"
+	}
+	spriteType = {
+		name = "GFX_report_event_kota_fit"
+		texturefile = "gfx/event_pictures/kota_planning.png"
+	}
+	spriteType = {
+		name = "GFX_report_event_nym_deal_success"
+		texturefile = "gfx/event_pictures/nym_havoc_fighter.png"
+	}
+	spriteType = {
+		name = "GFX_report_event_sus_1"
+		texturefile = "gfx/event_pictures/sus_1.png"
+	}
+	spriteType = {
+		name = "GFX_report_event_sus_2"
+		texturefile = "gfx/event_pictures/sus_2.png"
+	}
+	spriteType = {
+		name = "GFX_report_event_boowomp"
+		texturefile = "gfx/event_pictures/boowomp.png"
+	}
+	spriteType = {
+		name = "GFX_report_event_generic_isb"
+		texturefile = "gfx/event_pictures/generic_event_31.png"
+	}
+	spriteType = {
+		name = "GFX_report_event_generic_spaceport"
+		texturefile = "gfx/event_pictures/generic_spaceport.png"
+	}
+	spriteType = {
+		name = "GFX_report_event_generic_imperial_senate"
+		texturefile = "gfx/event_pictures/generic_imperial_senate.png"
+	}
+	spriteType = {
+		name = "GFX_report_event_generic_two_imperials"
+		texturefile = "gfx/event_pictures/generic_two_imperials_less_than_five_feet_apart.png"
+	}
+	spriteType = {
+		name = "GFX_report_event_generic_coruscant"
+		texturefile = "gfx/event_pictures/generic_coruscant.png"
+	}
+	spriteType = {
+		name = "GFX_report_event_alderaan_kaboom"
+		texturefile = "gfx/event_pictures/ALD_alderaan_kaboomed.png"
+	}
+	spriteType = {
+		name = "GFX_report_event_fall_of_hoth"
+		texturefile = "gfx/event_pictures/valachord_fall_of_hoth.png"
+	}
+	spriteType = {
+		name = "GFX_report_event_rugosa_fall"
+		texturefile = "gfx/event_pictures/rugosa_assault.png"
+	}
+	spriteType = {
+		name = "GFX_report_event_generic_fighting"
+		texturefile = "gfx/event_pictures/generic_fighting.png"
+	}
+	spriteType = {
+		name = "GFX_report_event_hangout_with_palpy"
+		texturefile = "gfx/event_pictures/EMP_hangout_with_palpy.png"
+	}
+	spriteType = {
+		name = "GFX_report_event_battle_of_batonn"
+		texturefile = "gfx/event_pictures/battle_of_batonn.png"
+	}
+	spriteType = {
+		name = "GFX_report_event_ferrix_incident"
+		texturefile = "gfx/event_pictures/EMP_ferrix.png"
+	}
+	spriteType = {
+		name = "GFX_report_event_generic_industry"
+		texturefile = "gfx/event_pictures/generic_industry.png"
+	}
+	spriteType = {
+		name = "GFX_report_event_generic_isd"
+		texturefile = "gfx/event_pictures/generic_isd.png"
+	}
+	spriteType = {
+		name = "GFX_report_event_generic_lightsaber_crate"
+		texturefile = "gfx/event_pictures/generic_event_lightsaber_box.png"
+	}
+	spriteType = {
+		name = "GFX_report_event_generic_darksaber"
+		texturefile = "gfx/event_pictures/generic_event_darksaber.png"
+	}
+	spriteType = {
+		name = "GFX_report_event_generic_darksaber2"
+		texturefile = "gfx/event_pictures/generic_event_darksaber2.png"
+	}
+	spriteType = {
+		name = "GFX_report_event_generic_blaster"
+		texturefile = "gfx/event_pictures/generic_blaster.png"
+	}
+	spriteType = {
+		name = "GFX_report_event_generic_comlink"
+		texturefile = "gfx/event_pictures/generic_comlink.png"
+	}
+	spriteType = {
+		name = "GFX_report_event_generic_explosion"
+		texturefile = "gfx/event_pictures/generic_explosion.png"
+	}
+
+	### GENERIC PLANETS ###
+
+	spriteType = {
+		name = "GFX_report_event_generic_planet_ajan_kloss"
+		texturefile = "gfx/event_pictures/generic_planet_ajan_kloss.png"
+	}
+	spriteType = {
+		name = "GFX_report_event_generic_planet_dagobah"
+		texturefile = "gfx/event_pictures/generic_planet_dagobah.png"
+	}
+	spriteType = {
+		name = "GFX_report_event_generic_planet_dqar"
+		texturefile = "gfx/event_pictures/generic_planet_dqar.png"
+	}
+	spriteType = {
+		name = "GFX_report_event_generic_planet_hoth"
+		texturefile = "gfx/event_pictures/generic_planet_hoth.png"
+	}
+	spriteType = {
+		name = "GFX_report_event_generic_planet_ord_pardron"
+		texturefile = "gfx/event_pictures/generic_planet_ord_pardron.png"
+	}
+	spriteType = {
+		name = "GFX_report_event_generic_planet_rugosa"
+		texturefile = "gfx/event_pictures/generic_planet_rugosa.png"
+	}
+	spriteType = {
+		name = "GFX_report_event_generic_planet_shili"
+		texturefile = "gfx/event_pictures/generic_planet_shili.png"
+	}
+	spriteType = {
+		name = "GFX_report_event_generic_planet_shu_torun"
+		texturefile = "gfx/event_pictures/generic_planet_shu_torun.png"
+	}
+	spriteType = {
+		name = "GFX_report_event_generic_planet_azzameen_station"
+		texturefile = "gfx/event_pictures/generic_planet_azzameen_station.png"
+	}
+	spriteType = {
+		name = "GFX_report_event_generic_planet_dantooine"
+		texturefile = "gfx/event_pictures/generic_planet_dantooine.png"
+	}
+	spriteType = {
+		name = "GFX_report_event_generic_planet_nal_hutta"
+		texturefile = "gfx/event_pictures/generic_planet_nal_hutta.png"
+	}
+	spriteType = {
+		name = "GFX_report_event_generic_planet_rothana"
+		texturefile = "gfx/event_pictures/generic_planet_rothana.png"
+	}
+	spriteType = {
+		name = "GFX_report_event_generic_planet_concord_dawn"
+		texturefile = "gfx/event_pictures/generic_planet_concord_dawn.png"
+	}
+	spriteType = {
+		name = "GFX_report_event_generic_planet_concordia"
+		texturefile = "gfx/event_pictures/generic_planet_concordia.png"
+	}
+	spriteType = {
+		name = "GFX_report_event_generic_planet_kalevala"
+		texturefile = "gfx/event_pictures/generic_planet_kalevala.png"
+	}
+	spriteType = {
+		name = "GFX_report_event_generic_planet_krownest"
+		texturefile = "gfx/event_pictures/generic_planet_krownest.png"
+	}
+	spriteType = {
+		name = "GFX_report_event_generic_planet_mandalore"
+		texturefile = "gfx/event_pictures/generic_planet_mandalore.png"
+	}
+	spriteType = {
+		name = "GFX_report_event_generic_planet_ilum"
+		texturefile = "gfx/event_pictures/generic_planet_ilum.png"
+	}
+	spriteType = {
+		name = "GFX_report_event_generic_planet_duro"
+		texturefile = "gfx/event_pictures/generic_planet_duro.png"
+	}	
+	### USED FOR GARGON AS WELL ####
+	spriteType = {
+		name = "GFX_report_event_generic_planet_mimban"  
+		texturefile = "gfx/event_pictures/generic_planet_mimban.png"
+	}			
+	spriteType = {
+		name = "GFX_report_event_generic_planet_naboo"
+		texturefile = "gfx/event_pictures/generic_planet_naboo.png"
+	}
+
+	#####################
+	### EMPIRE EVENTS ###
+	#####################
+
+	#######################
+	### ALDERAAN EVENTS ###
+	#######################
+
+	########################
+	### REBELLION EVENTS ###
+	########################
+
+	spriteType = {
+		name = "GFX_report_event_tantive_iv_departs"
+		texturefile = "gfx/event_pictures/REB_id_trust_her_with_my_life.png"
+	}
+	spriteType = {
+		name = "GFX_report_event_barkhi_tactical_screen"
+		texturefile = "gfx/event_pictures/barkhi_joins_event.png"
+	}
+	spriteType = {
+		name = "GFX_report_event_mon_cala_fleet"
+		texturefile = "gfx/event_pictures/REB_mon_cala_fleet_joins.png"
+	} 
+	spriteType = {
+		name = "GFX_report_event_jyn_erso"
+		texturefile = "gfx/event_pictures/REB_jyn_erso.png"
+	}
+	spriteType = {
+		name = "GFX_report_event_jan_dodonna"
+		texturefile = "gfx/event_pictures/ALD_jan_dodonna.png"
+	}
+	spriteType = {
+		name = "GFX_report_event_galen_erso"
+		texturefile = "gfx/event_pictures/REB_galen_erso.png"
+	}
+	spriteType = {
+		name = "GFX_report_event_yavin_gambit"
+		texturefile = "gfx/event_pictures/REB_yavin_yippie_yahooo_waaahhhhhgoooo.png"
+	}
+
+	###################
+	### KOTA EVENTS ###
+	###################
+
+	spriteType = {
+		name = "GFX_report_event_kota_bail_discuss"
+		texturefile = "gfx/event_pictures/kota_bail_discussions.png"
+	}
+	spriteType = {
+		name = "GFX_report_event_rachi_sitra"
+		texturefile = "gfx/event_pictures/rachi_sitra_located.png"
+	}
+	spriteType = {
+		name = "GFX_report_event_maris_brood"
+		texturefile = "gfx/event_pictures/maris_brood_located.png"
+	}
+	spriteType = {
+		name = "GFX_report_event_soto_yarrin"
+		texturefile = "gfx/event_pictures/soto_yarrin_located.png"
+	}
+	spriteType = {
+		name = "GFX_report_event_kota_cham_meeting"
+		texturefile = "gfx/event_pictures/kota_meeting_cham.png"
+	}
+	spriteType = {
+		name = "GFX_report_event_pantoran_delegation"
+		texturefile = "gfx/event_pictures/pantoran_delegation.png"
+	}
+	spriteType = {
+		name = "GFX_report_event_death_of_tomen"
+		texturefile = "gfx/event_pictures/death_of_tomen.png"
+	}
+	spriteType = {
+		name = "GFX_otto_andii_death"
+		texturefile = "gfx/event_pictures/KOT_Otto_Andii_Death.png"
+	}
+	spriteType = {
+		name = "GFX_report_event_KOT_operation_lightfall"
+		texturefile = "gfx/event_pictures/KOT_operation_lightfall.png"
+	}
+
+	########################
+	### PARTISANS EVENTS ###
+	########################
+
+	spriteType = {
+		name = "GFX_report_event_generic_faos_station"
+		texturefile = "gfx/event_pictures/PAR_faos_station.png"
+	}
+	spriteType = {
+		name = "GFX_report_event_generic_planet_jalindi"
+		texturefile = "gfx/event_pictures/PAR_jalindi.png"
+	}
+	spriteType = {
+		name = "GFX_report_event_generic_n1_starfighter"
+		texturefile = "gfx/event_pictures/PAR_n1_starfighter.png"
+	}
+
+	#####################
+	### TIBRIN EVENTS ###
+	#####################
+
+	spriteType = {
+		name = "GFX_report_event_ouster_kalikeedan"
+		texturefile = "gfx/event_pictures/TIB_ouster_kalikeedan.png"
+	}
+
+	########################
+	### MANDALORE EVENTS ###
+	########################
+
+	spriteType = {
+		name = "GFX_report_event_mandalorian_helmet"
+		texturefile = "gfx/event_pictures/MND_fallen_warriors.png"
+	}
+	spriteType = {
+		name = "GFX_report_event_fang_fighter"
+		texturefile = "gfx/event_pictures/MND_fang_fighter.png"
+	}
+	spriteType = {
+		name = "GFX_report_event_mandalorian_warrior"
+		texturefile = "gfx/event_pictures/MND_warriors.png"
+	}
+}

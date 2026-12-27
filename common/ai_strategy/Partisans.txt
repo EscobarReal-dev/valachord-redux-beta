@@ -1,0 +1,132 @@
+PAR_build_troops = {
+	allowed = { original_tag = PAR }
+	
+	enable = {
+		PAR = {
+			OR = {
+				num_divisions < 50
+				manpower_per_military_factory > 1125
+			}
+			NOT = { has_idea = neglected_military }
+		}
+	}
+	abort = {
+		PAR = {
+			OR = {
+				num_divisions > 100
+				manpower_per_military_factory < 1125
+			}
+		}
+	}
+	
+	ai_strategy = {
+		type = role_ratio
+		id = infantry
+		value = 80
+	}
+	ai_strategy = {
+		type = role_ratio
+		id = mountaineers
+		value = 20
+	}
+}
+
+PAR_stop_build_troops = {
+	allowed = { original_tag = PAR }
+	
+	enable = {
+		PAR = {
+			OR = {
+				num_divisions > 50
+				manpower_per_military_factory < 1125
+			}
+		}
+	}
+	abort = {
+		PAR = {
+			OR = {
+				num_divisions < 100
+				manpower_per_military_factory > 1125
+			}
+		}
+	}
+	
+	ai_strategy = {
+		type = role_ratio
+		id = infantry
+		value = -250
+	}
+	ai_strategy = {
+		type = role_ratio
+		id = mountaineers
+		value = -250
+	}
+}
+
+PAR_befriend_ryloth = {
+	allowed = { original_tag = PAR }
+	
+	enable = {
+		country_exists = RYL
+	}
+	
+	abort = {
+		OR = {
+			NOT = { country_exists = RYL }
+			has_war_with = RYL
+			RYL = {
+				is_subject_of = EMP
+			}
+		}
+	}
+	
+	ai_strategy = {
+		type = befriend
+		id = RYL
+		value = 200
+	}
+}
+
+PAR_contain_empire = {
+	allowed = { original_tag = PAR }
+	
+	enable = {
+		EMP = { 
+			exists = yes
+			has_government = imperial
+		}
+	}
+	
+	abort = {
+		OR = {
+			NOT = { country_exists = EMP }
+			NOT = { EMP = { has_government = imperial } }
+		}
+	}
+	
+	ai_strategy = {
+		type = contain
+		id = EMP
+		value = 100
+	}
+}
+
+PAR_destroy_garrison = {
+	allowed = { original_tag = PAR }
+	
+	enable = {
+		always = yes
+	}
+	abort_when_not_enabled = yes
+	
+	ai_strategy = {
+		type = invade
+		id = GAR
+		value = 500
+	}
+	ai_strategy = {
+		type = invasion_unit_request
+		id = GAR
+		value = 500
+	}
+}

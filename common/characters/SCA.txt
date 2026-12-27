@@ -1,0 +1,465 @@
+characters = {
+	SCA_orson_krennic = {
+		name = "Orson Krennic"
+		country_leader = {
+			ideology = technocracy
+			traits = { imperial_architect }		
+			desc = POLITICS_KRENNIC_DESC
+		}
+		field_marshal = {
+			traits = { politically_connected }
+			skill = 1
+			attack_skill = 2
+			defense_skill = 1
+			planning_skill = 1
+			logistics_skill = 1
+		}
+		advisor = {
+			slot = navy_chief
+			idea_token = SCA_orson_krennic_advisor
+			ledger = army
+			cost = 150
+			traits = {
+				army_chief_defensive_1
+			}
+			ai_will_do = {
+				factor = 15.000
+			}
+		}
+		portraits = {
+			civilian = {
+				large = "gfx/leaders/EMP/Orson_Krennic.png"
+				small = "gfx/interface/ideas/EMP/Minister_Orson_Krennic.png"
+			}
+		}
+	}
+	SCA_roth_bonsord = {
+		name = "Roth Bonsord"
+		advisor = {
+			slot = political_advisor
+			idea_token = SCA_roth_bonsord_advisor
+			ledger = civilian
+			cost = 150
+			traits = {
+				salvage_engineer
+			}
+			ai_will_do = {
+				factor = 1.000
+			}
+		}
+		portraits = {
+			civilian = {
+				small = "gfx/interface/ideas/SCA/Minister_Bonsord.png"
+			}
+		}
+	}
+	SCA_balanhai_savit = {
+		name = "Balanhai Savit"
+		navy_leader = {
+			traits = { navy_media_personality battleship_adherent spotter emp_grand_admiral }
+			skill = 4
+			attack_skill = 3
+			defense_skill = 3
+			maneuvering_skill = 4
+			coordination_skill = 3
+		}
+		advisor = {
+			slot = navy_chief
+			idea_token = SCA_balanhai_savit_advisor
+			ledger = navy
+			cost = 150
+				allowed = {
+					original_tag = SCA
+				}
+				traits = {
+					navy_chief_commerce_raiding_2
+				}
+				ai_will_do = {
+					factor = 3.000
+				}
+		}
+		portraits = {
+			navy  = {
+				large = "gfx/leaders/SCA/Balanhai_Savit.png"
+				small = "gfx/interface/ideas/SCA/Minister_Savit.png"
+			}
+		}
+	}
+	SCA_bevel_lemelisk = {
+		name = "Bevel Lemelisk"
+		country_leader = {
+			ideology = imperial_subtype
+			traits = { master_of_projects }		
+			desc = POLITICS_BEVEL_LEMELISK_DESC
+		}
+		advisor = {
+			slot = political_advisor
+			idea_token = SCA_bevel_lemelisk_advisor
+			ledger = civilian
+			cost = 150
+			allowed = {
+				NOT = {
+					has_country_leader = {
+						character = SCA_bevel_lemelisk
+					}
+				}
+			}
+			traits = {
+				master_of_projects
+			}
+			ai_will_do = {
+				factor = 10.000
+			}
+		}
+		portraits = {
+			civilian = {
+				large = "gfx/leaders/SCA/bevel_lemelisk.png"
+				small = "gfx/interface/ideas/SCA/Minister_Lemelisk.png"
+			}
+		}
+	}
+	SCA_sotorus_ramda = {
+		name = "Sotorus Ramda"
+		corps_commander = {
+			traits = { infantry_officer }
+			skill = 2
+			attack_skill = 1
+			defense_skill = 2
+			planning_skill = 1
+			logistics_skill = 2
+		}
+		advisor = {
+			slot = high_command
+			idea_token = SCA_sotorus_ramda_advisor
+			ledger = army
+			cost = 150
+			allowed = {
+				original_tag = SCA
+			}
+			traits = {
+				army_entrenchment_2
+			}
+			ai_will_do = {
+				factor = 1.000
+			}
+		}
+		portraits = {
+			army = {
+				large="gfx/leaders/SCA/Sotorus_Ramda.png"
+				small="gfx/interface/ideas/SCA/Minister_Ramda.png"
+			}
+		}
+	}
+	SCA_DT_S01 = {
+		name = "Dytsoi"
+		corps_commander = {
+			traits = { commando death_trooper }
+			skill = 1
+			attack_skill = 3
+			defense_skill = 2
+			planning_skill = 2
+			logistics_skill = 1
+		}
+		advisor = {
+			slot = high_command
+			idea_token = SCA_Death_Trooper_advisor
+			ledger = army
+			cost = 150
+			allowed = {
+				original_tag = SCA
+			}
+			traits = {
+				army_drill_1
+			}
+		}
+		portraits = {
+			army = {
+				large = "gfx/leaders/SCA/Death_Trooper.png"
+				small = "gfx/interface/ideas/SCA/Minister_Death_Trooper.png"
+			}
+		}
+	}
+	SCA_tigris_gorin = {
+		name = "Tigris Gorin"
+		navy_leader = {
+			traits = { battleship_adherent navy_career_officer tarkinist_officer emp_admiral }
+			skill = 3
+			attack_skill = 2
+			defense_skill = 3
+			maneuvering_skill = 1
+			coordination_skill = 1
+		}
+		advisor = {
+			slot = navy_chief
+			idea_token = SCA_tigris_gorin_advisor
+			ledger = navy
+			cost = 150
+			allowed = {
+				original_tag = SCA
+			}
+			traits = {
+				navy_chief_decisive_battle_1
+			}
+			ai_will_do = {
+				factor = 5.000
+			}
+		}
+		portraits = {
+			navy = {
+				large = "gfx/leaders/SCA/Tigris_Gorin.png"
+				small = "gfx/interface/ideas/SCA/Minister_Gorin.png"
+			}
+		}
+	}
+	SCA_ella_lani = {
+		name = "Ella Lani"
+		gender = female
+		navy_leader = {
+			traits = { navy_media_personality gunnery_expert battleship_adherent emp_commander }
+			skill = 2
+			attack_skill = 2
+			defense_skill = 2
+			maneuvering_skill = 1
+			coordination_skill = 1
+		}
+		advisor = {
+			slot = high_command
+			idea_token = SCA_ella_lani_advisor
+			ledger = navy
+			cost = 150
+			allowed = {
+				original_tag = SCA
+			}
+			traits = {
+				navy_chief_commerce_raiding_2
+			}
+			ai_will_do = {
+				factor = 3.000
+			}
+		}
+		portraits = {
+			navy = {
+				large = "gfx/leaders/SCA/Sith_Lorde.png"
+				small = "gfx/interface/ideas/SCA/Minister_Lorde.png"
+			}
+		}
+	}
+	SCA_K9B2 = {
+		name = "K-9B2"
+		advisor = {
+			slot = political_advisor
+			idea_token = SCA_K9B2_advisor
+			ledger = civilian
+			cost = 150
+			allowed = {
+				original_tag = SCA
+			}
+			traits = {
+				droid_trait
+			}
+			ai_will_do = {
+				factor = 1.000
+			}
+		}
+		portraits = {
+			civilian = {
+				small = "gfx/interface/ideas/EMP_idea_advisor_generic1.png"
+			}
+		}
+	}
+	SCA_glyn_dillon = {
+		name = "Glyn Dillon"
+		corps_commander = {
+			traits = {  }
+			skill = 1
+			attack_skill = 1
+			defense_skill = 1
+			planning_skill = 1
+			logistics_skill = 1
+		}
+		advisor = {
+			slot = high_command
+			idea_token = SCA_glyn_dillon_advisor
+			ledger = army
+			cost = 150
+			allowed = {
+				original_tag = SCA
+			}
+			traits = {
+				army_chief_entrenchment_1
+			}
+			ai_will_do = {
+				factor = 1.000
+			}
+		}
+		portraits = {
+			army = {
+				large = "gfx/leaders/SCA/Generic_Shoretrooper_1.png"
+			}
+			civilian = {
+				small = "gfx/interface/ideas/Minister_Generic_Shoretrooper_1.png"
+			}
+		}
+	}
+	SCA_nej_horne = {
+		name = "Nej Horne"
+		advisor = {
+			slot = army_chief
+			idea_token = SCA_nej_horne_advisor
+			ledger = army
+			cost = 150
+			allowed = {
+				original_tag = SCA
+			}
+			traits = {
+				army_chief_organizational_1
+			}
+			ai_will_do = {
+				factor = 1.000
+			}
+		}
+		portraits = {
+			civilian = {
+				small = "gfx/interface/ideas/Minister_Generic_Shoretrooper_2.png"
+			}
+		}
+	}
+	SCA_drona_olen = {
+		name = "Drona Olen"
+		gender = female
+		advisor = {
+			slot = political
+			idea_token = SCA_drona_olen_advisor
+			ledger = civilian
+			cost = 150
+			allowed = {
+				original_tag = SCA
+			}
+			traits = {
+				imperial_engineer
+			}
+			ai_will_do = {
+				factor = 1.000
+			}
+		}
+		portraits = {
+			civilian = {
+				small = "gfx/interface/ideas/Minister_Generic_Imp_Fem_1.png"
+			}
+		}
+	}
+	SCA_maro_melne = {
+		name = "Maro Melne"
+		advisor = {
+			slot = political
+			idea_token = SCA_maro_melne_advisor
+			ledger = army
+			cost = 150
+			allowed = {
+				original_tag = SCA
+			}
+			traits = {
+				mastermind_code_cracker
+			}
+			ai_will_do = {
+				factor = 1.000
+			}
+		}
+		portraits = {
+			civilian = {
+				small = "gfx/interface/ideas/Minister_ISBOfficer3.png"
+			}
+		}
+	}
+	SCA_tylo_courte = {
+		name = "Tylo Courte"
+		advisor = {
+			slot = political
+			idea_token = SCA_tylo_courte_advisor
+			cost = 150
+			allowed = {
+				original_tag = SCA
+			}
+			traits = {
+				fortification_armchair_general
+			}
+			ai_will_do = {
+				factor = 1.000
+			}
+		}
+		portraits = {
+			civilian = {
+				small = "gfx/interface/ideas/Minister_Generic_Imp_3.png"
+			}
+		}
+	}
+	SCA_jerodi_forde = {
+		name = "Jerodi Forde"
+		advisor = {
+			slot = navy_chief
+			idea_token = SCA_jerodi_forde_advisor
+			ledger = navy
+			cost = 150
+			allowed = {
+				original_tag = SCA
+			}
+			traits = {
+				navy_submarine_1
+			}
+			ai_will_do = {
+				factor = 1.000
+			}
+		}
+		portraits = {
+			civilian = {
+				small = "gfx/interface/ideas/Minister_Generic_Imp_1.png"
+			}
+		}
+	}
+	SCA_baron_of_empire = {
+		advisor = {
+			slot = air_chief
+			idea_token = SCA_baron_of_empire_advisor
+			ledger = air
+			cost = 150
+				allowed = {
+					original_tag = EMP
+				}
+				traits = {
+					air_air_superiority_2
+				}
+				ai_will_do = {
+					factor = 1.000
+				}
+		}
+		name = "Baron of the Empire"
+		portraits = {
+			army = {
+				small = "gfx/interface/ideas/Minister_Baron.png"
+			}
+		}
+	}
+	SCA_rafan_thif = {
+		name = "Commander Thif"
+		advisor={
+			slot = high_command
+			idea_token = SCA_rafan_thif_advisor
+			ledger = army
+			cost = 150
+			allowed = {
+				original_tag = SCA
+			}
+			traits = {
+				army_chief_drill_1
+			}
+			ai_will_do = {
+				factor = 1.000
+			}
+		}
+		portraits = {
+			civilian = {
+				small = "gfx/interface/ideas/Minister_Generic_Shoretrooper_2.png"
+			}
+		}
+	}
+}

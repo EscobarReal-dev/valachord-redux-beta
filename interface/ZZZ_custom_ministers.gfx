@@ -1,0 +1,52 @@
+spriteTypes = {	
+	
+	spriteType = {
+		name = "GFX_idea_bail_organa"
+		textureFile = "gfx/interface/ideas/Minister_Bail_Organa.png"
+	}
+	spriteType = {
+		name = "GFX_idea_jan_dodonna"
+		textureFile = "gfx/interface/ideas/Minister_jan_dodonna.png"
+	}
+	spriteType = {
+		name = "GFX_idea_sheev_palpatine"
+		textureFile = "gfx/interface/ideas/Palpatine.png"
+	}
+	spriteType = {
+		name = "GFX_idea_rahm_kota"
+		textureFile = "gfx/interface/ideas/Minister_Rahm_Kota.png"
+	}
+	spriteType = {
+		name = "GFX_idea_saw_gerrara"
+		textureFile = "gfx/interface/ideas/Minister_Saw_Gerrara.png"
+	}
+	spriteType = {
+		name = "GFX_idea_captain_shack"
+		textureFile = "gfx/interface/ideas/Minister_shack.png"
+	}
+	spriteType = {
+		name = "GFX_idea_wullf_yularen"
+		textureFile = "gfx/interface/ideas/Minister_Wulff_Yularen.png"
+	}
+	spriteType = {
+		name = "GFX_idea_ackbar"
+		textureFile = "gfx/interface/ideas/Minister_Ackbar.png"
+	}
+	spriteType = {
+		name = "GFX_idea_hurst_romodi"
+		textureFile = "gfx/interface/ideas/Minister_Hurst_Romodi.png"
+	}
+	spriteType = {
+		name = "GFX_idea_maximilian_veers"
+		textureFile = "gfx/interface/ideas/Minister_Maximilian_Veers.png"
+	}
+	spriteType = {
+		name = "GFX_idea_moradmin_bast"
+		textureFile = "gfx/interface/ideas/Minister_Moradmin_Bast.png"
+	}
+	spriteType = {
+		name = "GFX_idea_rebel_generic"
+		textureFile = "gfx/interface/ideas/Minister_Rebel_Generic.png"
+	}
+
+}

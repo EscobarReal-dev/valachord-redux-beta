@@ -1,0 +1,272 @@
+spriteTypes = {
+		
+	SpriteType = {	
+		name = "GFX_HAP_early_ship_hull_light_medium"
+		texturefile = "gfx/interface/technologies/Baidam.png"
+	}
+	SpriteType = {
+		name = "GFX_HAP_basic_ship_hull_light_medium"
+		texturefile = "gfx/interface/technologies/Flare.png"
+	}
+	SpriteType = {
+		name = "GFX_HAP_improved_ship_hull_light_medium"
+		texturefile = "gfx/interface/technologies/Beta.png"
+	}
+	SpriteType = {
+		name = "GFX_HAP_advanced_ship_hull_light_medium"
+		texturefile = "gfx/interface/technologies/Olanji.png"
+	}
+
+
+### HAPAN CRUISERS ###
+	
+	SpriteType = {
+		name = "GFX_HAP_early_ship_hull_cruiser_medium"
+		texturefile = "gfx/interface/technologies/Galder.png"
+	}
+	SpriteType = {
+		name = "GFX_HAP_basic_ship_hull_cruiser_medium"
+		texturefile = "gfx/interface/technologies/Nova.png"
+	}
+	SpriteType = {
+		name = "GFX_HAP_ship_hull_cruiser_1_medium"
+		texturefile = "gfx/interface/technologies/Galder.png"
+	}	
+	SpriteType = {
+		name = "GFX_HAP_ship_hull_cruiser_2_medium"
+		texturefile = "gfx/interface/technologies/Nova.png"
+	}		
+	SpriteType = {
+		name = "GFX_HAP_ship_hull_cruiser_3_medium"
+		texturefile = "gfx/interface/technologies/Stella.png"
+	}		
+	SpriteType = {
+		name = "GFX_HAP_ship_hull_cruiser_4_medium"
+		texturefile = "gfx/interface/technologies/Charubah.png"
+	}	
+	SpriteType = {
+		name = "GFX_HAP_ship_hull_cruiser_1_capital_medium"
+		texturefile = "gfx/interface/technologies/Galder.png"
+	}	
+	SpriteType = {
+		name = "GFX_HAP_ship_hull_cruiser_2_capital_medium"
+		texturefile = "gfx/interface/technologies/Nova.png"
+	}		
+	SpriteType = {
+		name = "GFX_HAP_ship_hull_cruiser_3_capital_medium"
+		texturefile = "gfx/interface/technologies/Stella.png"
+	}		
+	SpriteType = {
+		name = "GFX_HAP_ship_hull_cruiser_4_capital_medium"
+		texturefile = "gfx/interface/technologies/Charubah.png"
+	}		
+	SpriteType = {
+		name = "GFX_HAP_improved_ship_hull_cruiser_medium"
+		texturefile = "gfx/interface/technologies/Stella.png"
+	}
+	SpriteType = {
+		name = "GFX_HAP_advanced_ship_hull_cruiser_medium"
+		texturefile = "gfx/interface/technologies/Charubah.png"
+	}
+	
+
+### HAPAN BATTLESHIPS ###
+
+	SpriteType = {	
+		name = "GFX_HAP_early_ship_hull_heavy_medium"
+		texturefile = "gfx/interface/technologies/Pulsar.png"
+	}
+	SpriteType = {	
+		name = "GFX_HAP_basic_ship_hull_heavy_medium"
+		texturefile = "gfx/interface/technologies/Hapes.png"
+	}
+	SpriteType = {	
+		name = "GFX_HAP_improved_ship_hull_heavy_medium"
+		texturefile = "gfx/interface/technologies/Terephon.png"
+	}
+	SpriteType = {	
+		name = "GFX_HAP_advanced_ship_hull_heavy_medium"
+		texturefile = "gfx/interface/technologies/Neutron.png"
+	}
+	SpriteType = {
+		name = "GFX_HAP_ship_hull_super_heavy_medium"
+		texturefile = "gfx/interface/technologies/Chumeda.png"
+	}
+
+### HAPAN CARRIERS ###
+	
+	SpriteType = {	
+		name = "GFX_HAP_early_ship_hull_carrier_medium"
+		texturefile = "gfx/interface/technologies/Andalia.png"
+	}
+	SpriteType = {	
+		name = "GFX_HAP_basic_ship_hull_carrier_medium"
+		texturefile = "gfx/interface/technologies/Coronal.png"
+	}
+	SpriteType = {	
+		name = "GFX_HAP_improved_ship_hull_carrier_medium"
+		texturefile = "gfx/interface/technologies/Magnetar.png"
+	}
+	SpriteType = {	
+		name = "GFX_HAP_advanced_ship_hull_carrier_medium"
+		texturefile = "gfx/interface/technologies/Mist.png"
+	}
+	
+### HAPAN SUBMARINES ###
+
+	SpriteType = {	
+		name = "GFX_HAP_early_ship_hull_submarine_medium"
+		texturefile = "gfx/interface/technologies/YT1300.png"
+	}
+	SpriteType = {	
+		name = "GFX_HAP_basic_ship_hull_submarine_medium"
+		texturefile = "gfx/interface/technologies/YT2400.png"
+	}
+	SpriteType = {	
+		name = "GFX_HAP_improved_ship_hull_submarine_medium"
+		texturefile = "gfx/interface/technologies/YKL-37R_Nova_Courier.png"
+	}
+	SpriteType = {	
+		name = "GFX_HAP_advanced_ship_hull_submarine_medium"
+		texturefile = "gfx/interface/technologies/YV929.png"
+	}
+	
+### HAPAN FIGHTER TECH ###
+
+	SpriteType = {	
+		name = "GFX_early_fighter_medium"
+		texturefile = "gfx/interface/technologies/Z-95 Headhunter.png"
+	}
+	SpriteType = {	
+		name = "GFX_fighter1_medium"
+		texturefile = "gfx/interface/technologies/R-60 T-Wing.png"
+	}
+	SpriteType = {	
+		name = "GFX_fighter2_medium"
+		texturefile = "gfx/interface/technologies/R-22 Spearhead.png"
+	}
+	SpriteType = {	
+		name = "GFX_fighter3_medium"
+		texturefile = "gfx/interface/technologies/T-65B X-Wing.png"
+	}
+	SpriteType = {	
+		name = "GFX_jet_fighter1_medium"
+		texturefile = "gfx/interface/technologies/RZ-1 A-Wing.png"
+	}
+	SpriteType = {	
+		name = "GFX_jet_fighter2_medium"
+		texturefile = "gfx/interface/technologies/E-7 E-Wing.png"
+	}
+	
+### HAPAN CAS TECH ###
+
+	SpriteType = {	
+		name = "GFX_CAS1_medium"
+		texturefile = "gfx/interface/technologies/LAATi.png"
+	}
+	SpriteType = {	
+		name = "GFX_CAS2_medium"
+		texturefile = "gfx/interface/technologies/BT-45 U-Wing.png"
+	}
+	SpriteType = {	
+		name = "GFX_CAS3_medium"
+		texturefile = "gfx/interface/technologies/UT-60D U-Wing.png"
+	}
+	
+### HAPAN NAVAL BOMBER TECH ###
+
+	SpriteType = {
+		name = "GFX_naval_bomber1_medium"
+		texturefile = "gfx/interface/technologies/R-41-2 Starbomber.png"
+	}
+	SpriteType = {
+		name = "GFX_naval_bomber2_medium"
+		texturefile = "gfx/interface/technologies/BTL-A5 Y-Wing.png"
+	}
+	SpriteType = {
+		name = "GFX_naval_bomber3_medium"
+		texturefile = "gfx/interface/technologies/ASF-01 n 02 B-Wing.png"
+	}
+
+### HAPAN HEAVY FIGHTERS ###
+
+	SpriteType = {
+		name = "GFX_HAP_heavy_fighter1_medium"
+		texturefile = "gfx/interface/technologies/R-41 Starchaser.png"
+	}
+	SpriteType = {
+		name = "GFX_HAP_heavy_fighter2_medium"
+		texturefile = "gfx/interface/technologies/ARC-170_Starfighter.png"
+	}
+	SpriteType = {
+		name = "GFX_HAP_heavy_fighter3_medium"
+		texturefile = "gfx/interface/technologies/Toscan 8-Q Starfighter.png"
+	}
+
+### HAPAN TACTICAL BOMBERS ###
+
+	SpriteType = {
+		name = "GFX_HAP_early_bomber_medium"
+		texturefile = "gfx/interface/technologies/BTL-B Y-Wing.png"
+	}
+	SpriteType = {
+		name = "GFX_HAP_tactical_bomber1_medium"
+		texturefile = "gfx/interface/technologies/BTL-A4 Y-Wing.png"
+	}
+	SpriteType = {
+		name = "GFX_HAP_tactical_bomber2_medium"
+		texturefile = "gfx/interface/technologies/B-6 Blade Wing.png"
+	}
+	SpriteType = {
+		name = "GFX_HAP_tactical_bomber3_medium"
+		texturefile = "gfx/interface/technologies/ASF-01 n 02 B-Wing.png"
+	}
+	SpriteType = {
+		name = "GFX_HAP_jet_tactical_bomber1_medium"
+		texturefile = "gfx/interface/technologies/ASF-01 n 02 B-Wing.png"
+	}
+	SpriteType = {
+		name = "GFX_HAP_jet_tactical_bomber2_medium"
+		texturefile = "gfx/interface/technologies/BTL-S8 K-Wing.png"
+	}
+	
+### HAPAN STRATEGIC BOMBERS ###
+
+	SpriteType = {
+		name = "GFX_HAP_strat_bomber_equipment_1"
+		texturefile = "gfx/interface/technologies/BTL-A6 Y-Wing.png"
+	}
+	SpriteType = {
+		name = "GFX_HAP_strat_bomber_equipment_2"
+		texturefile = "gfx/interface/technologies/ASF-01 n 02 B-Wing.png"
+	}
+	SpriteType = {
+		name = "GFX_HAP_strat_bomber_equipment_3"
+		texturefile = "gfx/interface/technologies/B-6 Blade Wing.png"
+	}
+	SpriteType = {
+		name = "GFX_HAP_jet_strat_bomber_equipment_1"
+		texturefile = "gfx/interface/technologies/ASF-01 n 02 B-Wing.png"
+	}
+	
+	SpriteType = {
+		name = "GFX_HAP_amphibious_mechanized_infantry_2_medium"
+		texturefile = "gfx/interface/technologies/maat.png"
+	}
+	
+### HAPAN INFANTRY EQUIPMENT ###
+
+	SpriteType = {	
+		name = "GFX_HAP_infantry_weapons1_medium"
+		texturefile = "gfx/interface/technologies/hap_infantry_weapons1.png"
+	}
+	SpriteType = {	
+		name = "GFX_HAP_improved_infantry_weapons_medium"
+		texturefile = "gfx/interface/technologies/hap_improved_infantry_weapons.png"
+	}
+	SpriteType = {	
+		name = "GFX_HAP_advanced_infantry_weapons_medium"
+		texturefile = "gfx/interface/technologies/hap_advanced_infantry_weapons.png"
+	}	
+	
+}

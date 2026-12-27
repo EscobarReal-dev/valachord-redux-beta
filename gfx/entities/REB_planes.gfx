@@ -1,0 +1,38 @@
+objectTypes = {
+	pdxmesh = {
+		name = "REB_plane_light_0_mesh"
+		file = "gfx/models/units/planes/z95.mesh"
+		animation = { id = "idle" type = "fighter_default_idle_animation" }
+	}
+	pdxmesh = {
+		name = "REB_plane_light_2_mesh"
+		file = "gfx/models/units/planes/a_wing.mesh"
+		animation = { id = "idle" type = "fighter_default_idle_animation" }
+	}
+	pdxmesh = {
+		name = "REB_plane_light_mesh"
+		file = "gfx/models/units/planes/xwang.mesh"
+		animation = { id = "idle" type = "fighter_default_idle_animation" }
+	}
+	pdxmesh = {
+		name = "REB_plane_medium_mesh"
+		file = "gfx/models/units/planes/havok.mesh"
+		animation = { id = "idle" type = "bomber_default_idle_animation" }
+	}
+	pdxmesh = {
+		name = "REB_plane_heavy_mesh"
+		file = "gfx/models/units/planes/ywang.mesh"
+		animation = { id = "idle" type = "bomber_default_idle_animation" }
+	}
+	pdxmesh = {
+		name = "REB_plane_heavy_2_mesh"
+		file = "gfx/models/units/planes/b_wing.mesh"
+		animation = { id = "idle" type = "bomber_default_idle_animation" }
+	}
+	
+	pdxmesh = {
+		name = "REB_plane_jet_mesh"
+		file = "gfx/models/units/planes/e_wing.mesh"
+		animation = { id = "idle" type = "fighter_default_idle_animation" }
+	}
+}

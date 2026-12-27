@@ -1,0 +1,67 @@
+on_actions = {
+	on_weekly_ZZZ = {
+		effect = {
+			if = {
+				limit = {
+					ZZZ = {
+						check_variable = {
+							var = sus_mode
+							value = 1
+							compare = equals
+						}
+						check_variable = {
+							var = sus_mode_active
+							value = 0
+							compare = equals
+						}
+					}
+				}
+				ZZZ = {
+					set_politics = {
+						ruling_party = radical
+						elections_allowed = no
+					}
+					set_variable = {
+						var = sus_mode_active
+						value = 1
+					}
+				}
+			}
+		}
+	}
+	on_weekly_FED = {
+		effect = {
+			if = {
+				limit = {
+					ZZZ = {
+						check_variable = {
+							var = sus_mode
+							value = 1
+							compare = equals
+						}
+						check_variable = {
+							var = sus_mode_active
+							value = 1
+							compare = equals
+						}
+					}
+				}
+				FED = {
+					set_politics = {
+						ruling_party = republican
+						elections_allowed = no
+					}
+				}
+				ZZZ = {
+					set_variable = {
+						var = sus_mode_active
+						value = 2
+					}
+				}
+				EMP = {
+					end_puppet = FED
+				}
+			}
+		}
+	}
+}

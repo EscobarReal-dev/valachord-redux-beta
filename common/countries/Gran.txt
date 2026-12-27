@@ -1,0 +1,3 @@
+
+graphical_culture = galactic_gfx
+graphical_culture_2d = gran_2d

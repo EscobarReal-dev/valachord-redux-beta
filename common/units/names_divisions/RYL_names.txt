@@ -1,0 +1,75 @@
+﻿RYL_ARM_01 = {
+	name = "Twi'lek War Party"
+
+	for_countries = { RYL }
+
+	division_types = { "infantry" "mountaineers" "marine" "paratrooper" }
+
+	fallback_name = "%d. Twi'lek War Party"
+	
+	ordered = {
+		1 = { "%d. Twi'lek War Party" }
+		2 = { "%d. Twi'lek War Party" }
+		3 = { "%d. Twi'lek War Party" }
+		4 = { "%d. Twi'lek War Party" }
+		5 = { "%d. Twi'lek War Party" }
+		6 = { "%d. Twi'lek War Party" }
+		7 = { "%d. Twi'lek War Party" }
+		8 = { "%d. Twi'lek War Party" }
+		10 = { "%d. Twi'lek War Party" }
+		11 = { "%d. Twi'lek War Party" }
+		12 = { "%d. Twi'lek War Party" }
+		13 = { "%d. Twi'lek War Party" }
+		14 = { "%d. Twi'lek War Party" }
+	}
+}
+RYL_ARM_02 = {
+	name = "Free Twi'lek Company"
+
+	for_countries = { RYL }
+
+	division_types = { "infantry" "mountaineers" "marine" "paratrooper" }
+
+	fallback_name = "%d. Free Twi'lek Company"
+	
+	ordered = {
+		1 = { "%d. Free Twi'lek Company" }
+		2 = { "%d. Free Twi'lek Company" }
+		3 = { "%d. Free Twi'lek Company" }
+		4 = { "%d. Free Twi'lek Company" }
+		5 = { "%d. Free Twi'lek Company" }
+		6 = { "%d. Free Twi'lek Company" }
+		7 = { "%d. Free Twi'lek Company" }
+		8 = { "%d. Free Twi'lek Company" }
+		10 = { "%d. Free Twi'lek Company" }
+		11 = { "%d. Free Twi'lek Company" }
+		12 = { "%d. Free Twi'lek Company" }
+		13 = { "%d. Free Twi'lek Company" }
+		14 = { "%d. Free Twi'lek Company" }
+	}
+}
+RYL_CAV_01 = {
+	name = "Blurrg Lance"
+
+	for_countries = { RYL }
+
+	division_types = { "cavalry" "camelry" }
+
+	fallback_name = "%d. Blurrg Lance"
+	
+	ordered = {
+		1 = { "%d. Blurrg Lance" }
+		2 = { "%d. Blurrg Lance" }
+		3 = { "%d. Blurrg Lance" }
+		4 = { "%d. Blurrg Lance" }
+		5 = { "%d. Blurrg Lance" }
+		6 = { "%d. Blurrg Lance" }
+		7 = { "%d. Blurrg Lance" }
+		8 = { "%d. Blurrg Lance" }
+		10 = { "%d. Blurrg Lance" }
+		11 = { "%d. Blurrg Lance" }
+		12 = { "%d. Blurrg Lance" }
+		13 = { "%d. Blurrg Lance" }
+		14 = { "%d. Blurrg Lance" }
+	}
+}

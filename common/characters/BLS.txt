@@ -1,0 +1,183 @@
+characters = {
+	BLS_sun_ruling_council = {
+		name = "Sun Ruling Council"
+		country_leader = {
+			desc = "POLITICS_BLACK_SUN_DESC"
+			ideology = republican_subtype
+			traits = { crime_syndicate }
+		}
+		portraits = {
+			civilian = {
+				large = "gfx/leaders/BLS/Sun_Council.png"
+			}
+		}
+	}
+	BLS_xizor = {
+		name = "Xizor"
+		country_leader = {
+			desc = "POLITICS_XIZOR_DESC"
+			ideology = crime_syndicate
+			traits = { prince_of_the_underworld }
+		}
+		corps_commander = {
+			traits = { politically_connected trickster guerilla_fighter trait_cautious }
+			skill = 2
+			attack_skill = 3
+			defense_skill = 2
+			planning_skill = 2
+			logistics_skill = 4
+		}
+		advisor = {
+			slot = army_chief
+			idea_token = BLS_xizor_advisor
+			ledger = army
+			cost = 150
+				allowed = {
+					original_tag = BLS
+				}
+				traits = {
+					army_chief_planning_3
+				}
+				ai_will_do = {
+					factor = 15.000
+				}
+		}
+		portraits = {
+			army = {
+				large = "gfx/leaders/BLS/Xizor.png"
+				small = "gfx/interface/ideas/BLS/Minister_Xizor.png"
+			}
+		}
+	}
+	BLS_tyber_zann = {
+		name = "Tyber Zann"
+		country_leader = {
+			ideology = liberation_movement
+			traits = {  }		
+			desc = POLITICS_TYBER_DESC
+		}
+		navy_leader = {
+			traits = { bold spotter superior_tactician search_pattern_expert emp_captain }
+			skill = 4
+			attack_skill = 2
+			defense_skill = 2
+			maneuvering_skill = 4
+			coordination_skill = 4
+		}
+		advisor = {
+			slot = navy_chief
+			idea_token = BLS_tyber_zann_advisor
+			ledger = navy
+			cost = 150
+				allowed = {
+					original_tag = BLS
+				}
+				traits = {
+					navy_chief_maneuver_2
+				}
+				available = {
+					NOT = {
+						has_country_leader = {
+							character = BLS_tyber_zann
+						}
+					}
+				}
+				ai_will_do = {
+					factor = 10.000
+				}
+		}
+		portraits = {
+			army = {
+				large = "gfx/leaders/BLS/Tyber_ZAMN.png"
+				small = "gfx/interface/ideas/BLS/Minister_Tyber.png"
+			}
+		}
+	}
+	BLS_urai_fen = {
+		name = "Urai Fen"
+		corps_commander = {
+			traits = { bounty_hunter ranger trickster trait_reckless }
+			skill = 3
+			attack_skill = 4
+			defense_skill = 2
+			planning_skill = 3
+			logistics_skill = 2
+		}
+		advisor = {
+			slot = high_command
+			idea_token = BLS_urai_fen_advisor
+			ledger = army
+			cost = 150
+			allowed = {
+				original_tag = BLS
+			}
+			traits = {
+				army_concealment_3
+			}
+			ai_will_do = {
+				factor = 5.000
+			}
+		}
+		portraits = {
+			army = {
+				large = "gfx/leaders/BLS/Urai_Fen.png"
+				small = "gfx/interface/ideas/BLS/Minister_Urai.png"
+			}
+		}
+	}
+	BLS_igg88c = {
+		name = "IG-88C"
+		corps_commander = {
+			traits = { bounty_hunter  trait_engineer combat_droid }
+			skill = 2
+			attack_skill = 3
+			defense_skill = 1
+			planning_skill = 2
+			logistics_skill = 2
+		}
+		advisor = {
+			slot = high_command
+			idea_token = BLS_igg88c_advisor
+			ledger = army
+			cost = 150
+			allowed = {
+				original_tag = BLS
+			}
+			traits = {
+				hired_gun
+			}
+			ai_will_do = {
+				factor = 5.000
+			}
+		}
+		portraits = {
+			army = {
+				large = "gfx/leaders/BLS/IG88C.png"
+				small = "gfx/interface/ideas/BLS/Minister_IG88C.png"
+			}
+		}
+	}
+	BLS_D3PO = {
+		name = "D-3PO"
+		advisor = {
+			slot = political_advisor
+			idea_token = BLS_D3P0_advisor
+			ledger = civilian
+			cost = 150
+			allowed = {
+				original_tag = BLS
+			}
+			traits = {
+				droid_trait
+			}
+			ai_will_do = {
+				factor = 1.000
+			}
+		}
+		portraits = {
+			civilian = {
+				small = "gfx/interface/ideas/Minister_3PO-3.png"
+			}
+		}
+	}
+}

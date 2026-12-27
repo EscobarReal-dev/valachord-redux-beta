@@ -1,0 +1,18 @@
+state={
+	id=268
+	name="STATE_268"
+	provinces={
+		1358 490 1350 1349
+	}
+	history = {
+		owner = WIL
+		add_core_of = JED
+		buildings = {
+			infrastructure = 1
+		}
+
+	}
+	manpower=13524
+	state_category=rural
+	buildings_max_level_factor=1.000
+}

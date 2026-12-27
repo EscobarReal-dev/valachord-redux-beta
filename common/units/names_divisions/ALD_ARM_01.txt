@@ -1,0 +1,58 @@
+ALD_ROY_01 = {
+	name = "Royal Guard"
+	for_countries = { ALD }
+	can_use = { always = yes }
+	division_types = { "infantry" }
+	fallback_name = "%d Royal Guard"
+	ordered = {
+		1 = { "Alderan Royal Guard" }
+		2 = { "Crevasse Royal Guard" }
+	}
+}
+ALD_INF_01 = {
+	name = "Consular Security"
+	for_countries = { ALD }
+	can_use = { always = yes }
+	division_types = { "infantry" }
+	fallback_name = "Security Group %d"
+}
+
+DRO_INF_01 = {
+	name = "Duro Militia"
+	for_countries = { ALD }
+	can_use = { always = yes }
+	division_types = { "infantry" }
+	fallback_name = "%d Militia"
+	ordered = {
+		1 = { "%dst Militia" }
+		2 = { "%dnd Militia" }
+		3 = { "%drd Militia" }
+		4 = { "%dth Militia" }
+		5 = { "%dth Militia" }
+		6 = { "%dth Militia" }
+		7 = { "%dth Militia" }
+		8 = { "%dth Militia" }
+		9 = { "%dth Militia" }
+		10 = { "%dth Militia" }
+	}   
+}  
+   
+SUL_INF_01 = {
+	name = "Sullust Militia"
+	for_countries = { ALD }
+	can_use = { always = yes }
+	division_types = { "infantry" }
+	fallback_name = "%d Militia"
+	ordered = {
+		1 = { "%dst Militia" }
+		2 = { "%dnd Militia" }
+		3 = { "%drd Militia" }
+		4 = { "%dth Militia" }
+		5 = { "%dth Militia" }
+		6 = { "%dth Militia" }
+		7 = { "%dth Militia" }
+		8 = { "%dth Militia" }
+		9 = { "%dth Militia" }
+		10 = { "%dth Militia" }
+	}   
+}         

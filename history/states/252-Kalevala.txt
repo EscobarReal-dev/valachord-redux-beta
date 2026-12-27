@@ -1,0 +1,44 @@
+state={
+	id=252
+	name="STATE_252"
+
+	state_category = town
+
+	resources = {
+		steel = 22
+		aluminium = 5
+		chromium = 2
+	}
+
+	history={
+		owner = KLV
+		add_core_of = KLV
+		add_claim_by = MDP
+		buildings = {
+			infrastructure = 2
+			industrial_complex = 1
+			arms_factory = 2
+			dockyard = 1
+			air_base = 1
+			13116 = {
+				naval_base = 1
+			}
+		}
+		victory_points = {
+			13124 5
+		}
+		victory_points = {
+			13116 1
+		}
+		victory_points = {
+			13121 1
+		}
+
+	}
+	provinces={
+		13116 13117 13119 13120 13121 4997 13130 13125 13124 11135 11306
+	}
+	manpower=277954
+	buildings_max_level_factor=1.000
+	local_supplies=0.000
+}

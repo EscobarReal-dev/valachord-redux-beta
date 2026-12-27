@@ -1,0 +1,468 @@
+spriteTypes = {
+	SpriteType = {
+		name = "GFX_goal_military_diplomacy"
+		texturefile = "gfx/interface/goals/Military_Diplomacy.png"
+	}
+	SpriteType = {
+		name = "GFX_goal_yavin_gambit"
+		texturefile = "gfx/interface/goals/The_Yavin_Gambit.png"
+	}
+	SpriteType = {
+		name = "GFX_goal_new_generation_officers"
+		texturefile = "gfx/interface/goals/New_Generation_Officers.png"
+	}
+	SpriteType = {
+		name = "GFX_goal_mon_mothma_of_chandrila"
+		texturefile = "gfx/interface/goals/Mon_Mothma_of_Chandrila.png"
+	}
+	SpriteType = {
+		name = "GFX_goal_crush_imperial_shipyards"
+		texturefile = "gfx/interface/goals/Crush_Imperial_Shipyards.png"
+	}
+	SpriteType = {
+		name = "GFX_goal_secure_hutt_neutrality"
+		texturefile = "gfx/interface/goals/Secure_Hutt_Neutrality.png"
+	}
+	SpriteType = {
+		name = "GFX_goal_authorize_operation_fracture"
+		texturefile = "gfx/interface/goals/Authorize_Operation_Fracture.png"
+	}
+	SpriteType = {
+		name = "GFX_goal_recover_erso_alive"
+		texturefile = "gfx/interface/goals/Recover_Erso_Alive.png"
+	}
+	SpriteType = {
+		name = "GFX_goal_test_blockade_buster"
+		texturefile = "gfx/interface/goals/Test_the_Blockade_Buster.png"
+	}
+	SpriteType = {
+		name = "GFX_goal_corellian_treaty"
+		texturefile = "gfx/interface/goals/The_Corellian_Treaty.png"
+	}
+	SpriteType = {
+		name = "GFX_goal_impromptu_intel_agency"
+		texturefile = "gfx/interface/goals/Impromptu_Intelligence_Agency.png"
+	}
+	SpriteType = {
+		name = "GFX_goal_rogue_one"
+		texturefile = "gfx/interface/goals/Rogue_One.png"
+	}
+	SpriteType = {
+		name = "GFX_goal_establish_proper_chain_of_command"
+		texturefile = "gfx/interface/goals/Establish_a_Proper_Chain_of_Command.png"
+	}
+	SpriteType = {
+		name = "GFX_goal_deal_with_incom"
+		texturefile = "gfx/interface/goals/Deal_Incom_Corporation.png"
+	}
+	SpriteType = {
+		name = "GFX_goal_recruit_loyal_resistance_leaders"
+		texturefile = "gfx/interface/goals/Recruit_Loyal_Resistance_Leaders.png"
+	}
+	SpriteType = {
+		name = "GFX_goal_bribe_frontier_governors"
+		texturefile = "gfx/interface/goals/Bribe_Frontier_Governors.png"
+	}
+	SpriteType = {
+		name = "GFX_goal_invasion_of_the_core"
+		texturefile = "gfx/interface/goals/The_Invasion_of_the_Core.png"
+	}
+	SpriteType = {
+		name = "GFX_goal_generic_rebel_infantry"
+		texturefile = "gfx/interface/goals/Generic_Rebel_Infantry.png"
+	}
+	SpriteType = {
+		name = "GFX_goal_generic_fighter_focus"
+		texturefile = "gfx/interface/goals/Generic_Fighter_Focus.png"
+	}
+	SpriteType = {
+		name = "GFX_goal_generic_military_factory1"
+		texturefile = "gfx/interface/goals/Generic_Military_Factory1.png"
+	}
+	SpriteType = {
+		name = "GFX_goal_generic_military1"
+		texturefile = "gfx/interface/goals/Generic_Military1.png"
+	}
+	SpriteType = {
+		name = "GFX_goal_generic_no"
+		texturefile = "gfx/interface/goals/Generic_No.png"
+	}
+	SpriteType = {
+		name = "GFX_goal_generic_yes"
+		texturefile = "gfx/interface/goals/Generic_Yes.png"
+	}
+	SpriteType = {
+		name = "GFX_goal_generic_fighter_focus2"
+		texturefile = "gfx/interface/goals/Generic_Fighter_Focus2.png"
+	}
+	SpriteType = {
+		name = "GFX_goal_generic_shield"
+		texturefile = "gfx/interface/goals/Generic_Shield.png"
+	}
+	SpriteType = {
+		name = "GFX_goal_why_we_fight"
+		texturefile = "gfx/interface/goals/Why_We_Fight.png"
+	}
+	SpriteType = {
+		name = "GFX_goal_flexible_navy"
+		texturefile = "gfx/interface/goals/Rebel_Flexible_Navy.png"
+	}
+	SpriteType = {
+		name = "GFX_goal_starfighter_tactics"
+		texturefile = "gfx/interface/goals/Treatise_on_Starfighter_Tactics.png"
+	}
+	SpriteType = {
+		name = "GFX_goal_rebel_governors"
+		texturefile = "gfx/interface/goals/Rebel_Governors.png"
+	}
+	SpriteType = {
+		name = "GFX_goal_establish_trade_networks"
+		texturefile = "gfx/interface/goals/Establish_Trade_Networks.png"
+	}
+	SpriteType = {
+		name = "GFX_goal_alliance_civil_government"
+		texturefile = "gfx/interface/goals/Alliance_Civil_Government.png"
+	}
+	SpriteType = {
+		name = "GFX_goal_generic_rebel_construction"
+		texturefile = "gfx/interface/goals/Generic_Rebel_Construction.png"
+	}
+	SpriteType = {
+		name = "GFX_goal_approve_starhawk"
+		texturefile = "gfx/interface/goals/Approve_Project_Starhawk.png"
+	}
+	SpriteType = {
+		name = "GFX_goal_organas_network"
+		texturefile = "gfx/interface/goals/Incorporate_Organas_Networks.png"
+	}
+	SpriteType = {
+		name = "GFX_goal_mission_to_wecacoe"
+		texturefile = "gfx/interface/goals/Mission_to_Wecacoe.png"
+	}
+	SpriteType = {
+		name = "GFX_goal_sian_tevv"
+		texturefile = "gfx/interface/goals/Sian_Tevv.png"
+	}
+	SpriteType = {
+		name = "GFX_goal_sian_tevv"
+		texturefile = "gfx/interface/goals/Sian_Tevv.png"
+	}
+	SpriteType = {
+		name = "GFX_goal_dauntless_class_cruiser"
+		texturefile = "gfx/interface/goals/Dauntless_Class_Cruiser.png"
+	}
+	SpriteType = {
+		name = "GFX_goal_call_for_defectors"
+		texturefile = "gfx/interface/goals/Call_for_Defectors.png"
+	}
+	SpriteType = {
+		name = "GFX_goal_appoint_supreme_commander"
+		texturefile = "gfx/interface/goals/Appoint_a_Supreme_Commander.png"
+	}
+	SpriteType = {
+		name = "GFX_goal_central_command"
+		texturefile = "gfx/interface/goals/Central_Command.png"
+	}
+	SpriteType = {
+		name = "GFX_goal_stormtrooper_surrender"
+		texturefile = "gfx/interface/goals/Generic_Stormtrooper_Surrender.png"
+	}
+	SpriteType = {
+		name = "GFX_goal_establish_research_division"
+		texturefile = "gfx/interface/goals/Establish_Research_Division.png"
+	}
+	SpriteType = {
+		name = "GFX_goal_full_strategic_integration"
+		texturefile = "gfx/interface/goals/Full_Strategic_Integration.png"
+	}
+	SpriteType = {
+		name = "GFX_goal_extraction_team_bravo"
+		texturefile = "gfx/interface/goals/Extraction_Team_Bravo.png"
+	}
+	SpriteType = {
+		name = "GFX_goal_shantipole_project"
+		texturefile = "gfx/interface/goals/The_Shantipole_Project.png"
+	}
+	SpriteType = {
+		name = "GFX_goal_operation_ringbreaker"
+		texturefile = "gfx/interface/goals/Operation_Ringbreaker.png"
+	}
+	SpriteType = {
+		name = "GFX_goal_mission_to_shu_torun"
+		texturefile = "gfx/interface/goals/Mission_to_Shu-Torun.png"
+	}
+	SpriteType = {
+		name = "GFX_goal_starhawk_ii"
+		texturefile = "gfx/interface/goals/Starhawk_2.png"
+	}
+	SpriteType = {
+		name = "GFX_goal_starhawk_iii"
+		texturefile = "gfx/interface/goals/Starhawk_3.png"
+	}
+	SpriteType = {
+		name = "GFX_goal_quarrie_of_mon_cala"
+		texturefile = "gfx/interface/goals/Quarrie_of_Mon_Cala.png"
+	}
+	SpriteType = {
+		name = "GFX_goal_new_class_modernization_project"
+		texturefile = "gfx/interface/goals/New_Class_Modernization_Project.png"
+	}
+	SpriteType = {
+		name = "GFX_goal_fund_gunship_manufacturing"
+		texturefile = "gfx/interface/goals/Fund_Gunship_Manufacturing.png"
+	}
+	SpriteType = {
+		name = "GFX_goal_further_interceptor_development"
+		texturefile = "gfx/interface/goals/Further_Interceptor_Development.png"
+	}
+	SpriteType = {
+		name = "GFX_goal_huoba_neva"
+		texturefile = "gfx/interface/goals/Huoba_Neva_Bust.png"
+	}
+	SpriteType = {
+		name = "GFX_goal_end_the_occupations"
+		texturefile = "gfx/interface/goals/End_the_Partial_Occupations.png"
+	}
+	SpriteType = {
+		name = "GFX_goal_borsk"
+		texturefile = "gfx/interface/goals/Side_with_Borsk_Feylya.png"
+	}
+	SpriteType = {
+		name = "GFX_goal_garm_bel"
+		texturefile = "gfx/interface/goals/Side_with_Garm_Bel_Iblis.png"
+	}
+	SpriteType = {
+		name = "GFX_goal_solving_gyrica_problem"
+		texturefile = "gfx/interface/goals/Solving_the_Gyrica_Problem.png"
+	}
+	SpriteType = {
+		name = "GFX_goal_voon_massa"
+		texturefile = "gfx/interface/goals/Voon_Massa_Bust.png"
+	}
+	SpriteType = {
+		name = "GFX_goal_demand_galactic_recognition"
+		texturefile = "gfx/interface/goals/Demand_Galactic_Recognition.png"
+	}
+	SpriteType = {
+		name = "GFX_goal_61st_mobile_infantry"
+		texturefile = "gfx/interface/goals/Rally_the_61st_Mobile_Infantry.png"
+	}
+	SpriteType = {
+		name = "GFX_goal_an_old_friend"
+		texturefile = "gfx/interface/goals/An_Old_Friend.png"
+	}
+	SpriteType = {
+		name = "GFX_goal_diplomats_of_peace"
+		texturefile = "gfx/interface/goals/Diplomats_of_Peace.png"
+	}
+	SpriteType = {
+		name = "GFX_goal_propaganda_and_recruitment"
+		texturefile = "gfx/interface/goals/Propaganda_and_Recruitment_Efforts.png"
+	}
+	SpriteType = {
+		name = "GFX_goal_remember_alderaan"
+		texturefile = "gfx/interface/goals/Remember_Alderaan.png"
+	}
+	SpriteType = {
+		name = "GFX_goal_restore_jedi_generals"
+		texturefile = "gfx/interface/goals/Restore_the_Jedi_Generals.png"
+	}
+	SpriteType = {
+		name = "GFX_goal_territory_liberation_operations"
+		texturefile = "gfx/interface/goals/Territory_Liberation_Operations.png"
+	}
+	SpriteType = {
+		name = "GFX_goal_yavin_jedi_academy"
+		texturefile = "gfx/interface/goals/Yavin_Jedi_Academy.png"
+	}
+	SpriteType = {
+		name = "GFX_goal_61st_mobile_infantry"
+		texturefile = "gfx/interface/goals/Rally_the_61st_Mobile_Infantry.png"
+	}
+	SpriteType = {
+		name = "GFX_goal_cultivating_a_rebellion"
+		texturefile = "gfx/interface/goals/Cultivating_a_Rebellion.png"
+	}
+	SpriteType = {
+		name = "GFX_goal_propaganda_and_recruitment_efforts"
+		texturefile = "gfx/interface/goals/Propaganda_and_Recruitment_Efforts.png"
+	}
+	SpriteType = {
+		name = "GFX_goal_territory_liberation_operations"
+		texturefile = "gfx/interface/goals/Territory_Liberation_Operations.png"
+	}
+	SpriteType = {
+		name = "GFX_goal_an_old_friend"
+		texturefile = "gfx/interface/goals/An_Old_Friend.png"
+	}
+	SpriteType = {
+		name = "GFX_goal_yavin_jedi_academy"
+		texturefile = "gfx/interface/goals/Yavin_Jedi_Academy.png"
+	}
+	SpriteType = {
+		name = "GFX_goal_remember_alderaan"
+		texturefile = "gfx/interface/goals/Remember_Alderaan.png"
+	}
+	SpriteType = {
+		name = "GFX_goal_restore_the_jedi_generals"
+		texturefile = "gfx/interface/goals/Restore_the_Jedi_Generals.png"
+	}
+	SpriteType = {
+		name = "GFX_goal_diplomats_of_peace"
+		texturefile = "gfx/interface/goals/Diplomats_of_Peace.png"
+	}
+	SpriteType = {
+		name = "GFX_goal_kerritharr_kashyyyk"
+		texturefile = "gfx/interface/goals/Kerrithrarr of Kashyyyk.png"
+	}
+	SpriteType = {
+		name = "GFX_goal_sobilles_duros"
+		texturefile = "gfx/interface/goals/SoBilles of Duro.png"
+	}
+	SpriteType = {
+		name = "GFX_goal_elect_supreme_commander"
+		texturefile = "gfx/interface/goals/Elect_a_Supreme_Commander.png"
+	}
+	SpriteType = {
+		name = "GFX_goal_steal_an_isd"
+		texturefile = "gfx/interface/goals/Steal_an_ISD.png"
+	}
+	SpriteType = {
+		name = "GFX_goal_tibrin_fleet"
+		texturefile = "gfx/interface/goals/Tibrin_Fleet_Acquisition.png"
+	}
+	SpriteType = {
+		name = "GFX_goal_dornean_fleet"
+		texturefile = "gfx/interface/goals/Dornean_Fleet_Joins.png"
+	}
+	SpriteType = {
+		name = "GFX_goal_rebel_infiltrators"
+		texturefile = "gfx/interface/goals/Rebel_Infiltrators.png"
+	}
+	SpriteType = {
+		name = "GFX_goal_alliance_support_council"
+		texturefile = "gfx/interface/goals/Alliance_Support_Council.png"
+	}
+	SpriteType = {
+		name = "GFX_goal_information_warfare"
+		texturefile = "gfx/interface/goals/Information_Warfare.png"
+	}
+	SpriteType = {
+		name = "GFX_goal_generic_rebel_bespin"
+		texturefile = "gfx/interface/goals/Generic_Rebel_Bespin.png"
+	}
+	SpriteType = {
+		name = "GFX_goal_liberation_mon_cala"
+		texturefile = "gfx/interface/goals/Liberation_of_Mon_Cala.png"
+	}
+	SpriteType = {
+		name = "GFX_goal_liberation_sullust"
+		texturefile = "gfx/interface/goals/Liberation_of_Sullust.png"
+	}
+	SpriteType = {
+		name = "GFX_goal_generic_rebel_sullustan"
+		texturefile = "gfx/interface/goals/Generic_Rebel_Sullustan1.png"
+	}
+	SpriteType = {
+		name = "GFX_goal_generic_bothan_spy"
+		texturefile = "gfx/interface/goals/Bothan_Spies.png"
+	}
+	SpriteType = {
+		name = "GFX_goal_declaration_of_new_republic"
+		texturefile = "gfx/interface/goals/Declaration_of_the_New_Republic.png"
+	}
+	SpriteType = {
+		name = "GFX_goal_reformation_the_republic"
+		texturefile = "gfx/interface/goals/Reformation_of_the_Republic.png"
+	}
+	SpriteType = {
+		name = "GFX_goal_generic_gr75"
+		texturefile = "gfx/interface/goals/Generic_GR75s.png"
+	}
+	SpriteType = {
+		name = "GFX_goal_generic_nebulon_b"
+		texturefile = "gfx/interface/goals/Generic_NebulonB.png"
+	}
+	SpriteType = {
+		name = "GFX_goal_rebel_raiding_force_program"
+		texturefile = "gfx/interface/goals/Raiding_Force_Program.png"
+	}
+	SpriteType = {
+		name = "GFX_goal_intelligent_risks"
+		texturefile = "gfx/interface/goals/Intelligent_Risks.png"
+	}
+	SpriteType = {
+		name = "GFX_goal_generic_rebel_endor"
+		texturefile = "gfx/interface/goals/Generic_Rebel_Endor.png"
+	}
+	SpriteType = {
+		name = "GFX_goal_bail_organa_of_alderaan"
+		texturefile = "gfx/interface/goals/Bail_Organa_of_Alderaan.png"
+	}
+	SpriteType = {
+		name = "GFX_goal_wookie_marines"
+		texturefile = "gfx/interface/goals/Wookie_Marines.png"
+	}	
+	SpriteType = {
+		name = "GFX_goal_luthen_spy_network"
+		texturefile = "gfx/interface/goals/Luthen_Spy_Network.png"
+	}	
+
+	### SPIRITS ###
+
+	spriteType = {
+		name = "GFX_idea_bothan_spies"
+		texturefile = "gfx/interface/ideas/REB/Bothan_Spies.png"
+	}	
+	spriteType = {
+		name = "GFX_idea_bothan_spies"
+		texturefile = "gfx/interface/ideas/REB/New_Grand_Army.png"
+	}	
+	spriteType = {
+		name = "GFX_idea_clemency_for_deserters"
+		texturefile = "gfx/interface/ideas/REB/Clemency_for_Deserters.png"
+	}
+	spriteType = {
+		name = "GFX_idea_effective_chain_of_command"
+		texturefile = "gfx/interface/ideas/REB/Effective_Chain_of_Command.png"
+	}
+	spriteType = {
+		name = "GFX_idea_fulcrum_intelligence"
+		texturefile = "gfx/interface/ideas/REB/Fulcrum_Intelligence.png"
+	}
+	spriteType = {
+		name = "GFX_idea_the_alliance_army"
+		texturefile = "gfx/interface/ideas/REB/the_alliance_army.png"
+	}
+	spriteType = {
+		name = "GFX_idea_rebel_intelligence_logo"
+		texturefile = "gfx/interface/ideas/REB/rebel_intelligence_logo.png"
+	}
+	spriteType = {
+		name = "GFX_idea_full_strat_integration"
+		texturefile = "gfx/interface/ideas/REB/Full_Strategic_Integration.png"
+	}
+	spriteType = {
+		name = "GFX_idea_rebel_trade_network"
+		texturefile = "gfx/interface/ideas/REB/Rebel_Trade_Network.png"
+	}
+	spriteType = {
+		name = "GFX_idea_central_command"
+		texturefile = "gfx/interface/ideas/REB/REB_Central_Command.png"
+	}
+	spriteType = {
+		name = "GFX_idea_reb_legitimacy_low"
+		texturefile = "gfx/interface/ideas/REB/REB_Legitmacy_1.png"
+	}
+	spriteType = {
+		name = "GFX_idea_reb_legitimacy_med"
+		texturefile = "gfx/interface/ideas/REB/REB_Legitmacy_2.png"
+	}
+
+	### TECH SHARING ###
+
+	SpriteType = {
+		name = "GFX_tech_sharing_rebel_research"
+		texturefile = "gfx/interface/goals/rebel_research.png"
+	}
+}

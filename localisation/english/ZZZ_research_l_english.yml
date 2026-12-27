@@ -1,0 +1,16 @@
+﻿l_english:
+ NAVAL_TITLE_DREADNOUGHTS:0 "DREADNOUGHTS"
+ dreadnought_desc:0 "Dreadnoughts are a type of heavily armed and armored warship characterized by their huge size, immense firepower and advanced technology."
+ early_ship_hull_dreadnought:0 "Dreadnought"
+
+ #Tooltips
+  # FOR BLOCKING EXPERIMENTAL FACILITIES TAB  
+ EXPERIMENTAL_FACILITIES_COMING_SOON_TT:0 "§RComing soon!§"
+ 
+ AIR_TITLE_CAS:0 "SUPPORT\nStarfighter"
+ AIR_TITLE_FIGHTER:1 "SUPERIORITY\nStarfighter"
+ AIR_TITLE_NAV:0 "FLEET\nStarfighter"
+ AIR_TITLE_HEAVY_FIGHTER:0 "ESCORT\nStarfighter"
+ AIR_TITLE_MEDIUM_BOMBER:0 "ASSAULT\nBomber"
+ AIR_TITLE_STRAT_BOMBER:0 "HEAVY\nBomber"
+ AIR_TITLE_SCOUT_PLANE:0 "LONGPROBE\nStarfighter"

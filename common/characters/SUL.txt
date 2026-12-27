@@ -1,0 +1,236 @@
+characters = {
+	SUL_ulysses_randd = {
+		name = "Ulysses Randd"
+		country_leader = {
+			desc = "POLITICS_RANDD_DESC"
+			ideology = imperial_subtype
+		}
+		field_marshal = {
+			traits = { career_officer politically_connected tarkinist_officer }
+			skill = 3
+			attack_skill = 2
+			defense_skill = 3
+			planning_skill = 3
+			logistics_skill = 3
+		}
+		advisor = {
+			slot = army_chief
+			idea_token = SUL_ulysses_randd_idea
+			ledger = army
+			cost = 150
+			allowed = {
+				original_tag = SUL
+			}
+			traits = {
+				army_chief_defensive_2
+			}
+			ai_will_do = {
+				factor = 5.000
+			}
+		}
+		portraits = {
+			civilian = {
+				large = "gfx/leaders/SUL/Ulysses_Rand.png"
+				small = "gfx/interface/ideas/SUL/Minister_Randd.png"
+			}
+		}
+	}
+	SUL_siin_suub = {
+		name = "Siin Suub"
+		country_leader = {
+			desc = "POLITICS_SIIN_SUUB_DESC"
+			traits = { lieutenant_of_industry }
+			ideology = corporatism
+		}
+		advisor = {
+			slot = political_advisor
+			idea_token = SUL_siin_suub_advisor
+			ledger = civilian
+			cost = 150
+			allowed = {
+				original_tag = SUL
+			}
+			traits = {
+				lieutenant_of_industry
+			}
+			ai_will_do = {
+				factor = 10.000
+			}
+		}
+		portraits = {
+			civilian = {
+				large = "gfx/leaders/SUL/Siin_Suub.png"
+				small = "gfx/interface/ideas/SUL/Minister_Siin_Suub.png"
+			}
+		}
+	}
+	SUL_ubrik_adelhard = {
+		name = "Ubrik Adelhard"
+		navy_leader = {
+			traits = { battleship_adherent ironside spotter emp_admiral }
+			skill = 3
+			attack_skill = 2
+			defense_skill = 2
+			maneuvering_skill = 3
+			coordination_skill = 3
+		}
+		advisor = {
+			slot = navy_chief
+			idea_token = SUL_ubrik_adelhard_advisor
+			ledger = navy
+			cost = 150
+				allowed = {
+					original_tag = SUL
+				}
+				traits = {
+					navy_chief_decisive_battle_2
+				}
+				ai_will_do = {
+					factor = 15.000
+				}
+		}
+		portraits = {
+			navy = {
+				large = "gfx/leaders/ANO/Ubrik_Adelhard.png"
+				small = "gfx/interface/ideas/ANO/Minister_Ubrik.png"
+			}
+		}
+	}
+	SUL_ketchup = {
+		name = "Ketch"
+		corps_commander = {
+			traits = { harsh_leader infantry_officer }
+			skill = 2
+			attack_skill = 3
+			defense_skill = 2
+			planning_skill = 2
+			logistics_skill = 1
+		}
+		advisor = {
+			slot = army_chief
+			idea_token = SUL_ketchup_advisor
+			ledger = army
+			cost = 150
+			allowed = {
+				original_tag = SUL
+			}
+			traits = {
+				army_chief_offensive_2
+			}
+			ai_will_do = {
+				factor = 8.000
+			}
+		}
+		portraits = {
+			civilian = {
+				large = "gfx/leaders/SUL/Captain_Ketchup.png"
+			}
+			army = {
+				small = "gfx/interface/ideas/SUL/Minister_Ketchup.png"
+			}
+		}
+	}
+	SUL_gable_karius = {
+		name = "Gable Karius"
+		navy_leader = {
+			traits = { ironside gunnery_expert emp_admiral }
+			skill = 1
+			attack_skill = 1
+			defense_skill = 2
+			maneuvering_skill = 1
+			coordination_skill = 2
+		}
+		advisor = {
+			slot = high_command
+			idea_token = SUL_gable_karius_advisor
+			ledger = navy
+			cost = 150
+				allowed = {
+					original_tag = SUL
+				}
+				traits = {
+					navy_capital_ship_2
+				}
+				ai_will_do = {
+					factor = 5.000
+				}
+		}
+		portraits = {
+			navy = {
+				small = "gfx/interface/ideas/SUL/Minister_Karius.png"
+				large = "gfx/leaders/SUL/Gable_Karius.png"
+			}
+		}
+	}
+	SUL_bane_nothos = {
+		name = "Bane Nothos"
+		advisor = {
+			slot = high_command
+			idea_token = SUL_bane_nothos_advisor
+			ledger = navy
+			cost = 150
+				allowed = {
+					original_tag = SUL
+				}
+				traits = {
+					navy_anti_submarine_1
+				}
+				ai_will_do = {
+					factor = 1.000
+				}
+		}
+		portraits = {
+			navy = {
+				small = "gfx/interface/ideas/SUL/Minister_Nothos.png"
+				large = "gfx/leaders/SUL/Bane_Nothos.png"
+			}
+		}
+	}
+	SUL_baron_of_empire = {
+		name = "Baron of the Empire"
+		advisor = {
+			slot = air_chief
+			idea_token = SUL_baron_of_empire_advisor
+			ledger = air
+			cost = 150
+				allowed = {
+					original_tag = SUL
+				}
+				traits = {
+					air_air_superiority_1
+				}
+				ai_will_do = {
+					factor = 1.000
+				}
+		}
+		portraits = {
+			navy = {
+				large = "gfx/leaders/ORA/Baron_of_the_Empire.png"
+				small = "gfx/interface/ideas/Minister_Baron.png"
+			}
+		}
+	}
+	SUL_K6R3 = {
+		name = "K-6R3"
+		advisor = {
+			slot = political_advisor
+			idea_token = SUL_K6R3_advisor
+			ledger = civilian
+			cost = 150
+				allowed = {
+					original_tag = SUL
+				}
+				traits = {
+					droid_trait
+				}
+				ai_will_do = {
+					factor = 6.000
+				}
+		}
+		portraits = {
+			civilian = {
+				small = "gfx/interface/ideas/EMP_idea_advisor_generic1.png"
+			}
+		}
+	}
+}

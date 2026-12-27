@@ -1,0 +1,36 @@
+state={
+	id=168
+	name="STATE_168"
+	resources={
+		chromium=4.000
+		steel = 11
+		aluminium = 4
+	}
+	provinces={
+		643 753 1185 1187 1188 
+	}
+	history = {
+		owner = LOT
+		add_core_of = LOT
+		add_claim_by = SPE
+		buildings = {
+			infrastructure = 2
+			industrial_complex = 1
+			arms_factory = 1
+			643 = {
+				naval_base = 2
+				coastal_bunker = 1
+				supply_node = 1
+			}
+			1187 = {
+				bunker = 2
+			}
+		}
+		
+		victory_points = {	643 5 }
+		victory_points = { 1187 3 }
+	}
+	manpower=611278
+	state_category=town
+	buildings_max_level_factor=1.000
+}

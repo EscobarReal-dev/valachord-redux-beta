@@ -1,0 +1,2091 @@
+EMP = {
+
+	light_tank_chassis_0 = {
+		pool = {
+			icons = { 
+				GFX_imperial_2d_gwtank_medium
+			 }
+		}
+	}
+	light_tank_chassis_1 = {
+		pool = {
+			icons = { 
+				GFX_imperial_2d_basic_light_tank_medium
+			 }
+			models = {
+				
+				"imperial_gfx_light_armor_entity"
+				
+			}
+		}
+	}
+
+	light_tank_chassis_2 = {
+		pool = {
+			icons = { 
+				GFX_imperial_2d_improved_light_tank_medium
+			 }
+			models = {
+				
+				
+				"imperial_gfx_light_armor_entity"
+			}
+		}
+	}
+
+	light_tank_chassis_3 = {
+		pool = {
+			icons = { 
+				GFX_imperial_2d_advanced_light_tank_medium
+			 }
+			models = {
+				"imperial_gfx_light_armor_entity"
+				
+				
+			}
+		}
+	}
+	medium_tank_chassis_0 = {
+		pool = {
+			icons = { 
+				GFX_imperial_2d_basic_medium_tank_medium
+			 }
+			models = {
+				
+				"imperial_gfx_medium_armor_entity"
+				
+			}
+		}
+	}
+	medium_tank_chassis_1 = {
+		pool = {
+			icons = { 
+				GFX_imperial_2d_basic_medium_tank_medium
+			 }
+			models = {
+				
+				"imperial_gfx_medium_armor_entity"
+				
+			}
+		}
+	}
+
+	medium_tank_chassis_2 = {
+		pool = {
+			icons = { 
+				GFX_imperial_2d_improved_medium_tank_medium
+			 }
+			models = {
+				
+				
+				"imperial_gfx_medium_armor_entity"
+			}
+		}
+	}
+
+	medium_tank_chassis_3 = {
+		pool = {
+			icons = { 
+				GFX_imperial_2d_advanced_medium_tank_medium
+			 }
+			models = {
+				"imperial_gfx_medium_armor_entity"
+				
+				
+			}
+		}
+	}
+	heavy_tank_chassis_0 = {
+		pool = {
+			icons = { 
+				GFX_imperial_2d_basic_heavy_tank_medium
+			 }
+			models = {
+				"imperial_gfx_heavy_armor_entity"
+				
+			}
+		}
+	}
+	heavy_tank_chassis_1 = {
+		pool = {
+			icons = { 
+				GFX_imperial_2d_basic_heavy_tank_medium
+			 }
+			models = {
+				
+				"imperial_gfx_heavy_armor_entity"
+				
+			}
+		}
+	}
+
+	heavy_tank_chassis_2 = {
+		pool = {
+			icons = { 
+				GFX_imperial_2d_improved_heavy_tank_medium
+			 }
+			models = {
+				
+				
+				"imperial_gfx_heavy_armor_entity"
+			}
+		}
+	}
+
+	heavy_tank_chassis_3 = {
+		pool = {
+			icons = { 
+				GFX_imperial_2d_advanced_heavy_tank_chassis_medium
+			 }
+			models = {
+				"imperial_gfx_heavy_armor_entity"
+				
+				
+			}
+		}
+	}
+	
+	modern_tank_chassis = {
+		pool = {
+			icons = { 
+				GFX_imperial_2d_modern_tank_chassis_medium
+			 }
+			models = {
+				"imperial_gfx_light_armor_entity"
+				
+				
+			}
+		}
+	}
+
+	super_heavy_tank_chassis_1 = {
+		pool = {
+			icons = { 
+				GFX_imperial_2d_super_heavy_tank_medium
+			}
+		}
+	}
+	
+	land_cruiser_chassis_1 = {
+		pool = {
+			icons = {
+				GFX_imperial_2d_super_heavy_tank_medium
+			}
+		}
+	}
+	
+	amphibious_tank_chassis = { # No need to check for MTG, these chassis won't show up without the DLC, (But it throws errors, so please still do or the error dog will be sad!)
+		pool = {
+			limit = { has_dlc = "Man the Guns"}
+			icons = {
+				GFX_imperial_2d_amphibious_tank_chassis_medium
+			}
+			models = {
+				imperial_gfx_light_armor_entity
+			}
+		}
+	}
+	
+}
+
+### empire's mindless vassals ###
+
+WIL = {
+
+	light_tank_chassis_0 = {
+		pool = {
+			icons = { 
+				GFX_imperial_2d_gwtank_medium
+			 }
+		}
+	}
+	light_tank_chassis_1 = {
+		pool = {
+			icons = { 
+				GFX_imperial_2d_basic_light_tank_medium
+			 }
+			models = {
+				
+				"imperial_gfx_light_armor_entity"
+				
+			}
+		}
+	}
+
+	light_tank_chassis_2 = {
+		pool = {
+			icons = { 
+				GFX_imperial_2d_improved_light_tank_medium
+			 }
+			models = {
+				
+				
+				"imperial_gfx_light_armor_entity"
+			}
+		}
+	}
+
+	light_tank_chassis_3 = {
+		pool = {
+			icons = { 
+				GFX_imperial_2d_advanced_light_tank_medium
+			 }
+			models = {
+				"imperial_gfx_light_armor_entity"
+				
+				
+			}
+		}
+	}
+	medium_tank_chassis_0 = {
+		pool = {
+			icons = { 
+				GFX_imperial_2d_basic_medium_tank_medium
+			 }
+			models = {
+				
+				"imperial_gfx_medium_armor_entity"
+				
+			}
+		}
+	}
+	medium_tank_chassis_1 = {
+		pool = {
+			icons = { 
+				GFX_imperial_2d_basic_medium_tank_medium
+			 }
+			models = {
+				
+				"imperial_gfx_medium_armor_entity"
+				
+			}
+		}
+	}
+
+	medium_tank_chassis_2 = {
+		pool = {
+			icons = { 
+				GFX_imperial_2d_improved_medium_tank_medium
+			 }
+			models = {
+				
+				
+				"imperial_gfx_medium_armor_entity"
+			}
+		}
+	}
+
+	medium_tank_chassis_3 = {
+		pool = {
+			icons = { 
+				GFX_imperial_2d_advanced_medium_tank_medium
+			 }
+			models = {
+				"imperial_gfx_medium_armor_entity"
+				
+				
+			}
+		}
+	}
+	heavy_tank_chassis_0 = {
+		pool = {
+			icons = { 
+				GFX_imperial_2d_basic_heavy_tank_medium
+			 }
+			models = {
+				"imperial_gfx_heavy_armor_entity"
+				
+			}
+		}
+	}
+	heavy_tank_chassis_1 = {
+		pool = {
+			icons = { 
+				GFX_imperial_2d_basic_heavy_tank_medium
+			 }
+			models = {
+				
+				"imperial_gfx_heavy_armor_entity"
+				
+			}
+		}
+	}
+
+	heavy_tank_chassis_2 = {
+		pool = {
+			icons = { 
+				GFX_imperial_2d_improved_heavy_tank_medium
+			 }
+			models = {
+				
+				
+				"imperial_gfx_heavy_armor_entity"
+			}
+		}
+	}
+
+	heavy_tank_chassis_3 = {
+		pool = {
+			icons = { 
+				GFX_imperial_2d_advanced_heavy_tank_chassis_medium
+			 }
+			models = {
+				"imperial_gfx_heavy_armor_entity"
+				
+				
+			}
+		}
+	}
+	
+	modern_tank_chassis = {
+		pool = {
+			icons = { 
+				GFX_imperial_2d_modern_tank_chassis_medium
+			 }
+			models = {
+				"imperial_gfx_light_armor_entity"
+				
+				
+			}
+		}
+	}
+
+	super_heavy_tank_chassis_1 = {
+		pool = {
+			icons = { 
+				GFX_imperial_2d_super_heavy_tank_medium
+			}
+		}
+	}
+	
+	land_cruiser_chassis_1 = {
+		pool = {
+			icons = {
+				GFX_imperial_2d_super_heavy_tank_medium
+			}
+		}
+	}
+	
+	amphibious_tank_chassis = { # No need to check for MTG, these chassis won't show up without the DLC, (But it throws errors, so please still do or the error dog will be sad!)
+		pool = {
+			limit = { has_dlc = "Man the Guns"}
+			icons = {
+				GFX_imperial_2d_amphibious_tank_chassis_medium
+			}
+			models = {
+				imperial_gfx_light_armor_entity
+			}
+		}
+	}
+	
+}
+
+KAM = {
+
+	light_tank_chassis_0 = {
+		pool = {
+			icons = { 
+				GFX_imperial_2d_gwtank_medium
+			 }
+		}
+	}
+	light_tank_chassis_1 = {
+		pool = {
+			icons = { 
+				GFX_imperial_2d_basic_light_tank_medium
+			 }
+			models = {
+				
+				"imperial_gfx_light_armor_entity"
+				
+			}
+		}
+	}
+
+	light_tank_chassis_2 = {
+		pool = {
+			icons = { 
+				GFX_imperial_2d_improved_light_tank_medium
+			 }
+			models = {
+				
+				
+				"imperial_gfx_light_armor_entity"
+			}
+		}
+	}
+
+	light_tank_chassis_3 = {
+		pool = {
+			icons = { 
+				GFX_imperial_2d_advanced_light_tank_medium
+			 }
+			models = {
+				"imperial_gfx_light_armor_entity"
+				
+				
+			}
+		}
+	}
+	medium_tank_chassis_0 = {
+		pool = {
+			icons = { 
+				GFX_imperial_2d_basic_medium_tank_medium
+			 }
+			models = {
+				
+				"imperial_gfx_medium_armor_entity"
+				
+			}
+		}
+	}
+	medium_tank_chassis_1 = {
+		pool = {
+			icons = { 
+				GFX_imperial_2d_basic_medium_tank_medium
+			 }
+			models = {
+				
+				"imperial_gfx_medium_armor_entity"
+				
+			}
+		}
+	}
+
+	medium_tank_chassis_2 = {
+		pool = {
+			icons = { 
+				GFX_imperial_2d_improved_medium_tank_medium
+			 }
+			models = {
+				
+				
+				"imperial_gfx_medium_armor_entity"
+			}
+		}
+	}
+
+	medium_tank_chassis_3 = {
+		pool = {
+			icons = { 
+				GFX_imperial_2d_advanced_medium_tank_medium
+			 }
+			models = {
+				"imperial_gfx_medium_armor_entity"
+				
+				
+			}
+		}
+	}
+	heavy_tank_chassis_0 = {
+		pool = {
+			icons = { 
+				GFX_imperial_2d_basic_heavy_tank_medium
+			 }
+			models = {
+				"imperial_gfx_heavy_armor_entity"
+				
+			}
+		}
+	}
+	heavy_tank_chassis_1 = {
+		pool = {
+			icons = { 
+				GFX_imperial_2d_basic_heavy_tank_medium
+			 }
+			models = {
+				
+				"imperial_gfx_heavy_armor_entity"
+				
+			}
+		}
+	}
+
+	heavy_tank_chassis_2 = {
+		pool = {
+			icons = { 
+				GFX_imperial_2d_improved_heavy_tank_medium
+			 }
+			models = {
+				
+				
+				"imperial_gfx_heavy_armor_entity"
+			}
+		}
+	}
+
+	heavy_tank_chassis_3 = {
+		pool = {
+			icons = { 
+				GFX_imperial_2d_advanced_heavy_tank_chassis_medium
+			 }
+			models = {
+				"imperial_gfx_heavy_armor_entity"
+				
+				
+			}
+		}
+	}
+	
+	modern_tank_chassis = {
+		pool = {
+			icons = { 
+				GFX_imperial_2d_modern_tank_chassis_medium
+			 }
+			models = {
+				"imperial_gfx_light_armor_entity"
+				
+				
+			}
+		}
+	}
+
+	super_heavy_tank_chassis_1 = {
+		pool = {
+			icons = { 
+				GFX_imperial_2d_super_heavy_tank_medium
+			}
+		}
+	}
+	
+	land_cruiser_chassis_1 = {
+		pool = {
+			icons = {
+				GFX_imperial_2d_super_heavy_tank_medium
+			}
+		}
+	}
+	
+	amphibious_tank_chassis = { # No need to check for MTG, these chassis won't show up without the DLC, (But it throws errors, so please still do or the error dog will be sad!)
+		pool = {
+			limit = { has_dlc = "Man the Guns"}
+			icons = {
+				GFX_imperial_2d_amphibious_tank_chassis_medium
+			}
+			models = {
+				imperial_gfx_light_armor_entity
+			}
+		}
+	}
+	
+}
+
+FED = {
+
+	light_tank_chassis_0 = {
+		pool = {
+			icons = { 
+				GFX_imperial_2d_gwtank_medium
+			 }
+		}
+	}
+	light_tank_chassis_1 = {
+		pool = {
+			icons = { 
+				GFX_imperial_2d_basic_light_tank_medium
+			 }
+			models = {
+				
+				"imperial_gfx_light_armor_entity"
+				
+			}
+		}
+	}
+
+	light_tank_chassis_2 = {
+		pool = {
+			icons = { 
+				GFX_imperial_2d_improved_light_tank_medium
+			 }
+			models = {
+				
+				
+				"imperial_gfx_light_armor_entity"
+			}
+		}
+	}
+
+	light_tank_chassis_3 = {
+		pool = {
+			icons = { 
+				GFX_imperial_2d_advanced_light_tank_medium
+			 }
+			models = {
+				"imperial_gfx_light_armor_entity"
+				
+				
+			}
+		}
+	}
+	medium_tank_chassis_0 = {
+		pool = {
+			icons = { 
+				GFX_imperial_2d_basic_medium_tank_medium
+			 }
+			models = {
+				
+				"imperial_gfx_medium_armor_entity"
+				
+			}
+		}
+	}
+	medium_tank_chassis_1 = {
+		pool = {
+			icons = { 
+				GFX_imperial_2d_basic_medium_tank_medium
+			 }
+			models = {
+				
+				"imperial_gfx_medium_armor_entity"
+				
+			}
+		}
+	}
+
+	medium_tank_chassis_2 = {
+		pool = {
+			icons = { 
+				GFX_imperial_2d_improved_medium_tank_medium
+			 }
+			models = {
+				
+				
+				"imperial_gfx_medium_armor_entity"
+			}
+		}
+	}
+
+	medium_tank_chassis_3 = {
+		pool = {
+			icons = { 
+				GFX_imperial_2d_advanced_medium_tank_medium
+			 }
+			models = {
+				"imperial_gfx_medium_armor_entity"
+				
+				
+			}
+		}
+	}
+	heavy_tank_chassis_0 = {
+		pool = {
+			icons = { 
+				GFX_imperial_2d_basic_heavy_tank_medium
+			 }
+			models = {
+				"imperial_gfx_heavy_armor_entity"
+				
+			}
+		}
+	}
+	heavy_tank_chassis_1 = {
+		pool = {
+			icons = { 
+				GFX_imperial_2d_basic_heavy_tank_medium
+			 }
+			models = {
+				
+				"imperial_gfx_heavy_armor_entity"
+				
+			}
+		}
+	}
+
+	heavy_tank_chassis_2 = {
+		pool = {
+			icons = { 
+				GFX_imperial_2d_improved_heavy_tank_medium
+			 }
+			models = {
+				
+				
+				"imperial_gfx_heavy_armor_entity"
+			}
+		}
+	}
+
+	heavy_tank_chassis_3 = {
+		pool = {
+			icons = { 
+				GFX_imperial_2d_advanced_heavy_tank_chassis_medium
+			 }
+			models = {
+				"imperial_gfx_heavy_armor_entity"
+				
+				
+			}
+		}
+	}
+	
+	modern_tank_chassis = {
+		pool = {
+			icons = { 
+				GFX_imperial_2d_modern_tank_chassis_medium
+			 }
+			models = {
+				"imperial_gfx_light_armor_entity"
+				
+				
+			}
+		}
+	}
+
+	super_heavy_tank_chassis_1 = {
+		pool = {
+			icons = { 
+				GFX_imperial_2d_super_heavy_tank_medium
+			}
+		}
+	}
+	
+	land_cruiser_chassis_1 = {
+		pool = {
+			icons = {
+				GFX_imperial_2d_super_heavy_tank_medium
+			}
+		}
+	}
+	
+	amphibious_tank_chassis = { # No need to check for MTG, these chassis won't show up without the DLC, (But it throws errors, so please still do or the error dog will be sad!)
+		pool = {
+			limit = { has_dlc = "Man the Guns"}
+			icons = {
+				GFX_imperial_2d_amphibious_tank_chassis_medium
+			}
+			models = {
+				imperial_gfx_light_armor_entity
+			}
+		}
+	}
+	
+}
+
+SUL = {
+
+	light_tank_chassis_0 = {
+		pool = {
+			icons = { 
+				GFX_imperial_2d_gwtank_medium
+			 }
+		}
+	}
+	light_tank_chassis_1 = {
+		pool = {
+			icons = { 
+				GFX_imperial_2d_basic_light_tank_medium
+			 }
+			models = {
+				
+				"imperial_gfx_light_armor_entity"
+				
+			}
+		}
+	}
+
+	light_tank_chassis_2 = {
+		pool = {
+			icons = { 
+				GFX_imperial_2d_improved_light_tank_medium
+			 }
+			models = {
+				
+				
+				"imperial_gfx_light_armor_entity"
+			}
+		}
+	}
+
+	light_tank_chassis_3 = {
+		pool = {
+			icons = { 
+				GFX_imperial_2d_advanced_light_tank_medium
+			 }
+			models = {
+				"imperial_gfx_light_armor_entity"
+				
+				
+			}
+		}
+	}
+	medium_tank_chassis_0 = {
+		pool = {
+			icons = { 
+				GFX_imperial_2d_basic_medium_tank_medium
+			 }
+			models = {
+				
+				"imperial_gfx_medium_armor_entity"
+				
+			}
+		}
+	}
+	medium_tank_chassis_1 = {
+		pool = {
+			icons = { 
+				GFX_imperial_2d_basic_medium_tank_medium
+			 }
+			models = {
+				
+				"imperial_gfx_medium_armor_entity"
+				
+			}
+		}
+	}
+
+	medium_tank_chassis_2 = {
+		pool = {
+			icons = { 
+				GFX_imperial_2d_improved_medium_tank_medium
+			 }
+			models = {
+				
+				
+				"imperial_gfx_medium_armor_entity"
+			}
+		}
+	}
+
+	medium_tank_chassis_3 = {
+		pool = {
+			icons = { 
+				GFX_imperial_2d_advanced_medium_tank_medium
+			 }
+			models = {
+				"imperial_gfx_medium_armor_entity"
+				
+				
+			}
+		}
+	}
+	heavy_tank_chassis_0 = {
+		pool = {
+			icons = { 
+				GFX_imperial_2d_basic_heavy_tank_medium
+			 }
+			models = {
+				"imperial_gfx_heavy_armor_entity"
+				
+			}
+		}
+	}
+	heavy_tank_chassis_1 = {
+		pool = {
+			icons = { 
+				GFX_imperial_2d_basic_heavy_tank_medium
+			 }
+			models = {
+				
+				"imperial_gfx_heavy_armor_entity"
+				
+			}
+		}
+	}
+
+	heavy_tank_chassis_2 = {
+		pool = {
+			icons = { 
+				GFX_imperial_2d_improved_heavy_tank_medium
+			 }
+			models = {
+				
+				
+				"imperial_gfx_heavy_armor_entity"
+			}
+		}
+	}
+
+	heavy_tank_chassis_3 = {
+		pool = {
+			icons = { 
+				GFX_imperial_2d_advanced_heavy_tank_chassis_medium
+			 }
+			models = {
+				"imperial_gfx_heavy_armor_entity"
+				
+				
+			}
+		}
+	}
+	
+	modern_tank_chassis = {
+		pool = {
+			icons = { 
+				GFX_imperial_2d_modern_tank_chassis_medium
+			 }
+			models = {
+				"imperial_gfx_light_armor_entity"
+				
+				
+			}
+		}
+	}
+
+	super_heavy_tank_chassis_1 = {
+		pool = {
+			icons = { 
+				GFX_imperial_2d_super_heavy_tank_medium
+			}
+		}
+	}
+	
+	land_cruiser_chassis_1 = {
+		pool = {
+			icons = {
+				GFX_imperial_2d_super_heavy_tank_medium
+			}
+		}
+	}
+	
+	amphibious_tank_chassis = { # No need to check for MTG, these chassis won't show up without the DLC, (But it throws errors, so please still do or the error dog will be sad!)
+		pool = {
+			limit = { has_dlc = "Man the Guns"}
+			icons = {
+				GFX_imperial_2d_amphibious_tank_chassis_medium
+			}
+			models = {
+				imperial_gfx_light_armor_entity
+			}
+		}
+	}
+	
+}
+
+ORA = {
+
+	light_tank_chassis_0 = {
+		pool = {
+			icons = { 
+				GFX_imperial_2d_gwtank_medium
+			 }
+		}
+	}
+	light_tank_chassis_1 = {
+		pool = {
+			icons = { 
+				GFX_imperial_2d_basic_light_tank_medium
+			 }
+			models = {
+				
+				"imperial_gfx_light_armor_entity"
+				
+			}
+		}
+	}
+
+	light_tank_chassis_2 = {
+		pool = {
+			icons = { 
+				GFX_imperial_2d_improved_light_tank_medium
+			 }
+			models = {
+				
+				
+				"imperial_gfx_light_armor_entity"
+			}
+		}
+	}
+
+	light_tank_chassis_3 = {
+		pool = {
+			icons = { 
+				GFX_imperial_2d_advanced_light_tank_medium
+			 }
+			models = {
+				"imperial_gfx_light_armor_entity"
+				
+				
+			}
+		}
+	}
+	medium_tank_chassis_0 = {
+		pool = {
+			icons = { 
+				GFX_imperial_2d_basic_medium_tank_medium
+			 }
+			models = {
+				
+				"imperial_gfx_medium_armor_entity"
+				
+			}
+		}
+	}
+	medium_tank_chassis_1 = {
+		pool = {
+			icons = { 
+				GFX_imperial_2d_basic_medium_tank_medium
+			 }
+			models = {
+				
+				"imperial_gfx_medium_armor_entity"
+				
+			}
+		}
+	}
+
+	medium_tank_chassis_2 = {
+		pool = {
+			icons = { 
+				GFX_imperial_2d_improved_medium_tank_medium
+			 }
+			models = {
+				
+				
+				"imperial_gfx_medium_armor_entity"
+			}
+		}
+	}
+
+	medium_tank_chassis_3 = {
+		pool = {
+			icons = { 
+				GFX_imperial_2d_advanced_medium_tank_medium
+			 }
+			models = {
+				"imperial_gfx_medium_armor_entity"
+				
+				
+			}
+		}
+	}
+	heavy_tank_chassis_0 = {
+		pool = {
+			icons = { 
+				GFX_imperial_2d_basic_heavy_tank_medium
+			 }
+			models = {
+				"imperial_gfx_heavy_armor_entity"
+				
+			}
+		}
+	}
+	heavy_tank_chassis_1 = {
+		pool = {
+			icons = { 
+				GFX_imperial_2d_basic_heavy_tank_medium
+			 }
+			models = {
+				
+				"imperial_gfx_heavy_armor_entity"
+				
+			}
+		}
+	}
+
+	heavy_tank_chassis_2 = {
+		pool = {
+			icons = { 
+				GFX_imperial_2d_improved_heavy_tank_medium
+			 }
+			models = {
+				
+				
+				"imperial_gfx_heavy_armor_entity"
+			}
+		}
+	}
+
+	heavy_tank_chassis_3 = {
+		pool = {
+			icons = { 
+				GFX_imperial_2d_advanced_heavy_tank_chassis_medium
+			 }
+			models = {
+				"imperial_gfx_heavy_armor_entity"
+				
+				
+			}
+		}
+	}
+	
+	modern_tank_chassis = {
+		pool = {
+			icons = { 
+				GFX_imperial_2d_modern_tank_chassis_medium
+			 }
+			models = {
+				"imperial_gfx_light_armor_entity"
+				
+				
+			}
+		}
+	}
+
+	super_heavy_tank_chassis_1 = {
+		pool = {
+			icons = { 
+				GFX_imperial_2d_super_heavy_tank_medium
+			}
+		}
+	}
+	
+	land_cruiser_chassis_1 = {
+		pool = {
+			icons = {
+				GFX_imperial_2d_super_heavy_tank_medium
+			}
+		}
+	}
+	
+	amphibious_tank_chassis = { # No need to check for MTG, these chassis won't show up without the DLC, (But it throws errors, so please still do or the error dog will be sad!)
+		pool = {
+			limit = { has_dlc = "Man the Guns"}
+			icons = {
+				GFX_imperial_2d_amphibious_tank_chassis_medium
+			}
+			models = {
+				imperial_gfx_light_armor_entity
+			}
+		}
+	}
+	
+}
+
+MDP = {
+
+	light_tank_chassis_0 = {
+		pool = {
+			icons = { 
+				GFX_imperial_2d_gwtank_medium
+			 }
+		}
+	}
+	light_tank_chassis_1 = {
+		pool = {
+			icons = { 
+				GFX_imperial_2d_basic_light_tank_medium
+			 }
+			models = {
+				
+				"imperial_gfx_light_armor_entity"
+				
+			}
+		}
+	}
+
+	light_tank_chassis_2 = {
+		pool = {
+			icons = { 
+				GFX_imperial_2d_improved_light_tank_medium
+			 }
+			models = {
+				
+				
+				"imperial_gfx_light_armor_entity"
+			}
+		}
+	}
+
+	light_tank_chassis_3 = {
+		pool = {
+			icons = { 
+				GFX_imperial_2d_advanced_light_tank_medium
+			 }
+			models = {
+				"imperial_gfx_light_armor_entity"
+				
+				
+			}
+		}
+	}
+	medium_tank_chassis_0 = {
+		pool = {
+			icons = { 
+				GFX_imperial_2d_basic_medium_tank_medium
+			 }
+			models = {
+				
+				"imperial_gfx_medium_armor_entity"
+				
+			}
+		}
+	}
+	medium_tank_chassis_1 = {
+		pool = {
+			icons = { 
+				GFX_imperial_2d_basic_medium_tank_medium
+			 }
+			models = {
+				
+				"imperial_gfx_medium_armor_entity"
+				
+			}
+		}
+	}
+
+	medium_tank_chassis_2 = {
+		pool = {
+			icons = { 
+				GFX_imperial_2d_improved_medium_tank_medium
+			 }
+			models = {
+				
+				
+				"imperial_gfx_medium_armor_entity"
+			}
+		}
+	}
+
+	medium_tank_chassis_3 = {
+		pool = {
+			icons = { 
+				GFX_imperial_2d_advanced_medium_tank_medium
+			 }
+			models = {
+				"imperial_gfx_medium_armor_entity"
+				
+				
+			}
+		}
+	}
+	heavy_tank_chassis_0 = {
+		pool = {
+			icons = { 
+				GFX_imperial_2d_basic_heavy_tank_medium
+			 }
+			models = {
+				"imperial_gfx_heavy_armor_entity"
+				
+			}
+		}
+	}
+	heavy_tank_chassis_1 = {
+		pool = {
+			icons = { 
+				GFX_imperial_2d_basic_heavy_tank_medium
+			 }
+			models = {
+				
+				"imperial_gfx_heavy_armor_entity"
+				
+			}
+		}
+	}
+
+	heavy_tank_chassis_2 = {
+		pool = {
+			icons = { 
+				GFX_imperial_2d_improved_heavy_tank_medium
+			 }
+			models = {
+				
+				
+				"imperial_gfx_heavy_armor_entity"
+			}
+		}
+	}
+
+	heavy_tank_chassis_3 = {
+		pool = {
+			icons = { 
+				GFX_imperial_2d_advanced_heavy_tank_chassis_medium
+			 }
+			models = {
+				"imperial_gfx_heavy_armor_entity"
+				
+				
+			}
+		}
+	}
+	
+	modern_tank_chassis = {
+		pool = {
+			icons = { 
+				GFX_imperial_2d_modern_tank_chassis_medium
+			 }
+			models = {
+				"imperial_gfx_light_armor_entity"
+				
+				
+			}
+		}
+	}
+
+	super_heavy_tank_chassis_1 = {
+		pool = {
+			icons = { 
+				GFX_imperial_2d_super_heavy_tank_medium
+			}
+		}
+	}
+	
+	land_cruiser_chassis_1 = {
+		pool = {
+			icons = {
+				GFX_imperial_2d_super_heavy_tank_medium
+			}
+		}
+	}
+	
+	amphibious_tank_chassis = { # No need to check for MTG, these chassis won't show up without the DLC, (But it throws errors, so please still do or the error dog will be sad!)
+		pool = {
+			limit = { has_dlc = "Man the Guns"}
+			icons = {
+				GFX_imperial_2d_amphibious_tank_chassis_medium
+			}
+			models = {
+				imperial_gfx_light_armor_entity
+			}
+		}
+	}
+	
+}
+
+KAE = {
+
+	light_tank_chassis_0 = {
+		pool = {
+			icons = { 
+				GFX_imperial_2d_gwtank_medium
+			 }
+		}
+	}
+	light_tank_chassis_1 = {
+		pool = {
+			icons = { 
+				GFX_imperial_2d_basic_light_tank_medium
+			 }
+			models = {
+				
+				"imperial_gfx_light_armor_entity"
+				
+			}
+		}
+	}
+
+	light_tank_chassis_2 = {
+		pool = {
+			icons = { 
+				GFX_imperial_2d_improved_light_tank_medium
+			 }
+			models = {
+				
+				
+				"imperial_gfx_light_armor_entity"
+			}
+		}
+	}
+
+	light_tank_chassis_3 = {
+		pool = {
+			icons = { 
+				GFX_imperial_2d_advanced_light_tank_medium
+			 }
+			models = {
+				"imperial_gfx_light_armor_entity"
+				
+				
+			}
+		}
+	}
+	medium_tank_chassis_0 = {
+		pool = {
+			icons = { 
+				GFX_imperial_2d_basic_medium_tank_medium
+			 }
+			models = {
+				
+				"imperial_gfx_medium_armor_entity"
+				
+			}
+		}
+	}
+	medium_tank_chassis_1 = {
+		pool = {
+			icons = { 
+				GFX_imperial_2d_basic_medium_tank_medium
+			 }
+			models = {
+				
+				"imperial_gfx_medium_armor_entity"
+				
+			}
+		}
+	}
+
+	medium_tank_chassis_2 = {
+		pool = {
+			icons = { 
+				GFX_imperial_2d_improved_medium_tank_medium
+			 }
+			models = {
+				
+				
+				"imperial_gfx_medium_armor_entity"
+			}
+		}
+	}
+
+	medium_tank_chassis_3 = {
+		pool = {
+			icons = { 
+				GFX_imperial_2d_advanced_medium_tank_medium
+			 }
+			models = {
+				"imperial_gfx_medium_armor_entity"
+				
+				
+			}
+		}
+	}
+	heavy_tank_chassis_0 = {
+		pool = {
+			icons = { 
+				GFX_imperial_2d_basic_heavy_tank_medium
+			 }
+			models = {
+				"imperial_gfx_heavy_armor_entity"
+				
+			}
+		}
+	}
+	heavy_tank_chassis_1 = {
+		pool = {
+			icons = { 
+				GFX_imperial_2d_basic_heavy_tank_medium
+			 }
+			models = {
+				
+				"imperial_gfx_heavy_armor_entity"
+				
+			}
+		}
+	}
+
+	heavy_tank_chassis_2 = {
+		pool = {
+			icons = { 
+				GFX_imperial_2d_improved_heavy_tank_medium
+			 }
+			models = {
+				
+				
+				"imperial_gfx_heavy_armor_entity"
+			}
+		}
+	}
+
+	heavy_tank_chassis_3 = {
+		pool = {
+			icons = { 
+				GFX_imperial_2d_advanced_heavy_tank_chassis_medium
+			 }
+			models = {
+				"imperial_gfx_heavy_armor_entity"
+				
+				
+			}
+		}
+	}
+	
+	modern_tank_chassis = {
+		pool = {
+			icons = { 
+				GFX_imperial_2d_modern_tank_chassis_medium
+			 }
+			models = {
+				"imperial_gfx_light_armor_entity"
+				
+				
+			}
+		}
+	}
+
+	super_heavy_tank_chassis_1 = {
+		pool = {
+			icons = { 
+				GFX_imperial_2d_super_heavy_tank_medium
+			}
+		}
+	}
+	
+	land_cruiser_chassis_1 = {
+		pool = {
+			icons = {
+				GFX_imperial_2d_super_heavy_tank_medium
+			}
+		}
+	}
+	
+	amphibious_tank_chassis = { # No need to check for MTG, these chassis won't show up without the DLC, (But it throws errors, so please still do or the error dog will be sad!)
+		pool = {
+			limit = { has_dlc = "Man the Guns"}
+			icons = {
+				GFX_imperial_2d_amphibious_tank_chassis_medium
+			}
+			models = {
+				imperial_gfx_light_armor_entity
+			}
+		}
+	}
+	
+}
+
+LOT = {
+
+	light_tank_chassis_0 = {
+		pool = {
+			icons = { 
+				GFX_imperial_2d_gwtank_medium
+			 }
+		}
+	}
+	light_tank_chassis_1 = {
+		pool = {
+			icons = { 
+				GFX_imperial_2d_basic_light_tank_medium
+			 }
+			models = {
+				
+				"imperial_gfx_light_armor_entity"
+				
+			}
+		}
+	}
+
+	light_tank_chassis_2 = {
+		pool = {
+			icons = { 
+				GFX_imperial_2d_improved_light_tank_medium
+			 }
+			models = {
+				
+				
+				"imperial_gfx_light_armor_entity"
+			}
+		}
+	}
+
+	light_tank_chassis_3 = {
+		pool = {
+			icons = { 
+				GFX_imperial_2d_advanced_light_tank_medium
+			 }
+			models = {
+				"imperial_gfx_light_armor_entity"
+				
+				
+			}
+		}
+	}
+	medium_tank_chassis_0 = {
+		pool = {
+			icons = { 
+				GFX_imperial_2d_basic_medium_tank_medium
+			 }
+			models = {
+				
+				"imperial_gfx_medium_armor_entity"
+				
+			}
+		}
+	}
+	medium_tank_chassis_1 = {
+		pool = {
+			icons = { 
+				GFX_imperial_2d_basic_medium_tank_medium
+			 }
+			models = {
+				
+				"imperial_gfx_medium_armor_entity"
+				
+			}
+		}
+	}
+
+	medium_tank_chassis_2 = {
+		pool = {
+			icons = { 
+				GFX_imperial_2d_improved_medium_tank_medium
+			 }
+			models = {
+				
+				
+				"imperial_gfx_medium_armor_entity"
+			}
+		}
+	}
+
+	medium_tank_chassis_3 = {
+		pool = {
+			icons = { 
+				GFX_imperial_2d_advanced_medium_tank_medium
+			 }
+			models = {
+				"imperial_gfx_medium_armor_entity"
+				
+				
+			}
+		}
+	}
+	heavy_tank_chassis_0 = {
+		pool = {
+			icons = { 
+				GFX_imperial_2d_basic_heavy_tank_medium
+			 }
+			models = {
+				"imperial_gfx_heavy_armor_entity"
+				
+			}
+		}
+	}
+	heavy_tank_chassis_1 = {
+		pool = {
+			icons = { 
+				GFX_imperial_2d_basic_heavy_tank_medium
+			 }
+			models = {
+				
+				"imperial_gfx_heavy_armor_entity"
+				
+			}
+		}
+	}
+
+	heavy_tank_chassis_2 = {
+		pool = {
+			icons = { 
+				GFX_imperial_2d_improved_heavy_tank_medium
+			 }
+			models = {
+				
+				
+				"imperial_gfx_heavy_armor_entity"
+			}
+		}
+	}
+
+	heavy_tank_chassis_3 = {
+		pool = {
+			icons = { 
+				GFX_imperial_2d_advanced_heavy_tank_chassis_medium
+			 }
+			models = {
+				"imperial_gfx_heavy_armor_entity"
+				
+				
+			}
+		}
+	}
+	
+	modern_tank_chassis = {
+		pool = {
+			icons = { 
+				GFX_imperial_2d_modern_tank_chassis_medium
+			 }
+			models = {
+				"imperial_gfx_light_armor_entity"
+				
+				
+			}
+		}
+	}
+
+	super_heavy_tank_chassis_1 = {
+		pool = {
+			icons = { 
+				GFX_imperial_2d_super_heavy_tank_medium
+			}
+		}
+	}
+	
+	land_cruiser_chassis_1 = {
+		pool = {
+			icons = {
+				GFX_imperial_2d_super_heavy_tank_medium
+			}
+		}
+	}
+	
+	amphibious_tank_chassis = { # No need to check for MTG, these chassis won't show up without the DLC, (But it throws errors, so please still do or the error dog will be sad!)
+		pool = {
+			limit = { has_dlc = "Man the Guns"}
+			icons = {
+				GFX_imperial_2d_amphibious_tank_chassis_medium
+			}
+			models = {
+				imperial_gfx_light_armor_entity
+			}
+		}
+	}
+	
+}
+
+SCA = {
+
+	light_tank_chassis_0 = {
+		pool = {
+			icons = { 
+				GFX_imperial_2d_gwtank_medium
+			 }
+		}
+	}
+	light_tank_chassis_1 = {
+		pool = {
+			icons = { 
+				GFX_imperial_2d_basic_light_tank_medium
+			 }
+			models = {
+				
+				"imperial_gfx_light_armor_entity"
+				
+			}
+		}
+	}
+
+	light_tank_chassis_2 = {
+		pool = {
+			icons = { 
+				GFX_imperial_2d_improved_light_tank_medium
+			 }
+			models = {
+				
+				
+				"imperial_gfx_light_armor_entity"
+			}
+		}
+	}
+
+	light_tank_chassis_3 = {
+		pool = {
+			icons = { 
+				GFX_imperial_2d_advanced_light_tank_medium
+			 }
+			models = {
+				"imperial_gfx_light_armor_entity"
+				
+				
+			}
+		}
+	}
+	medium_tank_chassis_0 = {
+		pool = {
+			icons = { 
+				GFX_imperial_2d_basic_medium_tank_medium
+			 }
+			models = {
+				
+				"imperial_gfx_medium_armor_entity"
+				
+			}
+		}
+	}
+	medium_tank_chassis_1 = {
+		pool = {
+			icons = { 
+				GFX_imperial_2d_basic_medium_tank_medium
+			 }
+			models = {
+				
+				"imperial_gfx_medium_armor_entity"
+				
+			}
+		}
+	}
+
+	medium_tank_chassis_2 = {
+		pool = {
+			icons = { 
+				GFX_imperial_2d_improved_medium_tank_medium
+			 }
+			models = {
+				
+				
+				"imperial_gfx_medium_armor_entity"
+			}
+		}
+	}
+
+	medium_tank_chassis_3 = {
+		pool = {
+			icons = { 
+				GFX_imperial_2d_advanced_medium_tank_medium
+			 }
+			models = {
+				"imperial_gfx_medium_armor_entity"
+				
+				
+			}
+		}
+	}
+	heavy_tank_chassis_0 = {
+		pool = {
+			icons = { 
+				GFX_imperial_2d_basic_heavy_tank_medium
+			 }
+			models = {
+				"imperial_gfx_heavy_armor_entity"
+				
+			}
+		}
+	}
+	heavy_tank_chassis_1 = {
+		pool = {
+			icons = { 
+				GFX_imperial_2d_basic_heavy_tank_medium
+			 }
+			models = {
+				
+				"imperial_gfx_heavy_armor_entity"
+				
+			}
+		}
+	}
+
+	heavy_tank_chassis_2 = {
+		pool = {
+			icons = { 
+				GFX_imperial_2d_improved_heavy_tank_medium
+			 }
+			models = {
+				
+				
+				"imperial_gfx_heavy_armor_entity"
+			}
+		}
+	}
+
+	heavy_tank_chassis_3 = {
+		pool = {
+			icons = { 
+				GFX_imperial_2d_advanced_heavy_tank_chassis_medium
+			 }
+			models = {
+				"imperial_gfx_heavy_armor_entity"
+				
+				
+			}
+		}
+	}
+	
+	modern_tank_chassis = {
+		pool = {
+			icons = { 
+				GFX_imperial_2d_modern_tank_chassis_medium
+			 }
+			models = {
+				"imperial_gfx_light_armor_entity"
+				
+				
+			}
+		}
+	}
+
+	super_heavy_tank_chassis_1 = {
+		pool = {
+			icons = { 
+				GFX_imperial_2d_super_heavy_tank_medium
+			}
+		}
+	}
+	
+	land_cruiser_chassis_1 = {
+		pool = {
+			icons = {
+				GFX_imperial_2d_super_heavy_tank_medium
+			}
+		}
+	}
+	
+	amphibious_tank_chassis = { # No need to check for MTG, these chassis won't show up without the DLC, (But it throws errors, so please still do or the error dog will be sad!)
+		pool = {
+			limit = { has_dlc = "Man the Guns"}
+			icons = {
+				GFX_imperial_2d_amphibious_tank_chassis_medium
+			}
+			models = {
+				imperial_gfx_light_armor_entity
+			}
+		}
+	}
+	
+}
+
+MON = {
+
+	light_tank_chassis_0 = {
+		pool = {
+			icons = { 
+				GFX_imperial_2d_gwtank_medium
+			 }
+		}
+	}
+	light_tank_chassis_1 = {
+		pool = {
+			icons = { 
+				GFX_imperial_2d_basic_light_tank_medium
+			 }
+			models = {
+				
+				"imperial_gfx_light_armor_entity"
+				
+			}
+		}
+	}
+
+	light_tank_chassis_2 = {
+		pool = {
+			icons = { 
+				GFX_imperial_2d_improved_light_tank_medium
+			 }
+			models = {
+				
+				
+				"imperial_gfx_light_armor_entity"
+			}
+		}
+	}
+
+	light_tank_chassis_3 = {
+		pool = {
+			icons = { 
+				GFX_imperial_2d_advanced_light_tank_medium
+			 }
+			models = {
+				"imperial_gfx_light_armor_entity"
+				
+				
+			}
+		}
+	}
+	medium_tank_chassis_0 = {
+		pool = {
+			icons = { 
+				GFX_imperial_2d_basic_medium_tank_medium
+			 }
+			models = {
+				
+				"imperial_gfx_medium_armor_entity"
+				
+			}
+		}
+	}
+	medium_tank_chassis_1 = {
+		pool = {
+			icons = { 
+				GFX_imperial_2d_basic_medium_tank_medium
+			 }
+			models = {
+				
+				"imperial_gfx_medium_armor_entity"
+				
+			}
+		}
+	}
+
+	medium_tank_chassis_2 = {
+		pool = {
+			icons = { 
+				GFX_imperial_2d_improved_medium_tank_medium
+			 }
+			models = {
+				
+				
+				"imperial_gfx_medium_armor_entity"
+			}
+		}
+	}
+
+	medium_tank_chassis_3 = {
+		pool = {
+			icons = { 
+				GFX_imperial_2d_advanced_medium_tank_medium
+			 }
+			models = {
+				"imperial_gfx_medium_armor_entity"
+				
+				
+			}
+		}
+	}
+	heavy_tank_chassis_0 = {
+		pool = {
+			icons = { 
+				GFX_imperial_2d_basic_heavy_tank_medium
+			 }
+			models = {
+				"imperial_gfx_heavy_armor_entity"
+				
+			}
+		}
+	}
+	heavy_tank_chassis_1 = {
+		pool = {
+			icons = { 
+				GFX_imperial_2d_basic_heavy_tank_medium
+			 }
+			models = {
+				
+				"imperial_gfx_heavy_armor_entity"
+				
+			}
+		}
+	}
+
+	heavy_tank_chassis_2 = {
+		pool = {
+			icons = { 
+				GFX_imperial_2d_improved_heavy_tank_medium
+			 }
+			models = {
+				
+				
+				"imperial_gfx_heavy_armor_entity"
+			}
+		}
+	}
+
+	heavy_tank_chassis_3 = {
+		pool = {
+			icons = { 
+				GFX_imperial_2d_advanced_heavy_tank_chassis_medium
+			 }
+			models = {
+				"imperial_gfx_heavy_armor_entity"
+				
+				
+			}
+		}
+	}
+	
+	modern_tank_chassis = {
+		pool = {
+			icons = { 
+				GFX_imperial_2d_modern_tank_chassis_medium
+			 }
+			models = {
+				"imperial_gfx_light_armor_entity"
+				
+				
+			}
+		}
+	}
+
+	super_heavy_tank_chassis_1 = {
+		pool = {
+			icons = { 
+				GFX_imperial_2d_super_heavy_tank_medium
+			}
+		}
+	}
+	
+	land_cruiser_chassis_1 = {
+		pool = {
+			icons = {
+				GFX_imperial_2d_super_heavy_tank_medium
+			}
+		}
+	}
+	
+	amphibious_tank_chassis = { # No need to check for MTG, these chassis won't show up without the DLC, (But it throws errors, so please still do or the error dog will be sad!)
+		pool = {
+			limit = { has_dlc = "Man the Guns"}
+			icons = {
+				GFX_imperial_2d_amphibious_tank_chassis_medium
+			}
+			models = {
+				imperial_gfx_light_armor_entity
+			}
+		}
+	}
+	
+}

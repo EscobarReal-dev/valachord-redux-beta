@@ -1,0 +1,29 @@
+state={
+	id=160
+	name="STATE_160"
+	provinces={
+		166 212 315 530 723 768 1060 1155 1166 1170 
+	}
+	resources = {
+		steel = 24
+		aluminium = 16
+		chromium = 4
+		tungsten = 8
+	}
+	history = {
+		owner = JAB
+		add_core_of = JAB
+		buildings = {
+			infrastructure = 2
+			industrial_complex = 2
+			212 = {
+				naval_base = 3
+				coastal_bunker = 2
+			}
+		}
+		victory_points = { 212 10 }
+	}
+	manpower=1256842
+	state_category=large_city
+	buildings_max_level_factor=1.000
+}

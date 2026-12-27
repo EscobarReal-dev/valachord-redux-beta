@@ -1,0 +1,46 @@
+characters = {	
+	MAL_ask_aak = {
+		country_leader = {
+			ideology = neutrality_subtype
+			traits = { seasoned_senator }			
+			desc = POLITICS_AAK_DESC
+		}
+		country_leader = {
+			ideology = centrism
+			traits = { seasoned_senator }		
+			desc = POLITICS_AAK_DESC
+		}
+		country_leader = {
+			ideology = imperial_subtype
+			traits = { seasoned_senator }		
+			desc = POLITICS_AAK_DESC
+		}
+		name = "Ask Aak"
+		portraits = {
+			civilian = {
+				large = "gfx/leaders/MAL/Ass_Aak.png"
+				small = "gfx/interface/ideas/Minister_Generic_Gran_3.png"
+			}
+		}
+	}
+	MAL_O3PO = {
+		name = "O-3PO"
+		advisor = {
+			slot = political_advisor
+			idea_token = MAL_O3P0_advisor
+			ledger = civilian
+			cost = 150
+			allowed = {
+				original_tag = MAL
+			}
+			traits = {
+				droid_trait
+			}
+		}
+		portraits = {
+			civilian = {
+				small = "gfx/interface/ideas/Minister_3PO-4.png"
+			}
+		}
+	}
+}

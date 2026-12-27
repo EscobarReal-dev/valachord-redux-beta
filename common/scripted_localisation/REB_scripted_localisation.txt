@@ -1,0 +1,48 @@
+defined_text = { #
+	name = GetImperialAwarenessLevel
+	text = {
+		trigger = {
+			original_tag = ALD
+			check_variable = { var = imperial_awareness value = 0 compare = greater_than_or_equals }
+			check_variable = { var = imperial_awareness value = 10 compare = less_than }
+
+		}
+		localization_key = EMP_unaware
+	}
+	text = {
+		trigger = {
+			original_tag = ALD
+			check_variable = { var = imperial_awareness value = 10 compare = greater_than_or_equals }
+			check_variable = { var = imperial_awareness value = 20 compare = less_than }
+
+		}
+		localization_key = EMP_curious
+	}
+	text = {
+		trigger = {
+			original_tag = ALD
+			check_variable = { var = imperial_awareness value = 20 compare = greater_than_or_equals }
+			check_variable = { var = imperial_awareness value = 30 compare = less_than }
+
+		}
+		localization_key = EMP_suspicious
+	}
+	text = {
+		trigger = {
+			original_tag = ALD
+			check_variable = { var = imperial_awareness value = 30 compare = greater_than_or_equals }
+			check_variable = { var = imperial_awareness value = 40 compare = less_than }
+
+		}
+		localization_key = SS_worried
+	}
+	text = {
+		trigger = {
+			original_tag = ALD
+			check_variable = { var = imperial_awareness value = 40 compare = greater_than_or_equals }
+			#check_variable = { var = imperial_awareness value = 50 compare = less_than }
+
+		}
+		localization_key = EMP_aware
+	}
+}

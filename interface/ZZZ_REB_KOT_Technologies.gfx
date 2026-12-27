@@ -1,0 +1,120 @@
+spriteTypes = {
+	
+# # # # # # # # # # # # # # # # # # # # # # # # #
+#                                               #
+#        # # #  # # #  # # #  # # #  #          #
+#        #   #  #      #   #  #      #          #
+#        # # #  # #    # #    # #    #          #
+#        # #    #      #   #  #      #          #
+#        #   #  # # #  # # #  # # #  # # #      #
+#                                               #
+# # # # # # # # # # # # # # # # # # # # # # # #	#
+	
+	
+	### Puppets
+	SpriteType = {
+		name = "GFX_autonomy_aligned_sector_icon"
+		texturefile = "gfx/interface/autonomy/autonomy_aligned_sector_icon.dds"
+	}
+	
+	###Yummers
+	SpriteType = {	
+		name = "GFX_KOT_early_ship_hull_light_medium"
+		texturefile = "gfx/interface/technologies/Dornean_Gunship.png"
+	}
+	SpriteType = {
+		name = "GFX_KOT_basic_ship_hull_light_medium"
+		texturefile = "gfx/interface/technologies/DP20_Corellian_Gunship.png"
+	}
+	SpriteType = {
+		name = "GFX_KOT_improved_ship_hull_light_medium"
+		texturefile = "gfx/interface/technologies/CR90.png"
+	}
+	SpriteType = {
+		name = "GFX_KOT_advanced_ship_hull_light_medium"
+		texturefile = "gfx/interface/technologies/MC40A.png"
+	}
+
+
+### REBEL CRUISERS ###
+	
+	SpriteType = {
+		name = "GFX_KOT_early_ship_hull_cruiser_medium"
+		texturefile = "gfx/interface/technologies/Pelta_Frigate.png"
+	}
+	SpriteType = {
+		name = "GFX_KOT_basic_ship_hull_cruiser_medium"
+		texturefile = "gfx/interface/technologies/Dreadnought_Cruiser.png"
+	}
+	SpriteType = {
+		name = "GFX_KOT_improved_ship_hull_cruiser_medium"
+		texturefile = "gfx/interface/technologies/Nebulon_B.png"
+	}
+	SpriteType = {
+		name = "GFX_KOT_advanced_ship_hull_cruiser_medium"
+		texturefile = "gfx/interface/technologies/Dreadnought_Frigate.png"
+	}
+	
+
+### REBEL BATTLESHIPS ###
+
+	SpriteType = {	
+		name = "GFX_KOT_early_ship_hull_heavy_medium"
+		texturefile = "gfx/interface/technologies/Venator_Cruiser.png"
+	}
+	SpriteType = {	
+		name = "GFX_KOT_basic_ship_hull_heavy_medium"
+		texturefile = "gfx/interface/technologies/Star_Cruiser.png"
+	}
+	SpriteType = {	
+		name = "GFX_KOT_improved_ship_hull_heavy_medium"
+		texturefile = "gfx/interface/technologies/MC80B.png"
+	}
+	SpriteType = {	
+		name = "GFX_KOT_advanced_ship_hull_heavy_medium"
+		texturefile = "gfx/interface/technologies/Home_One.png"
+	}
+	SpriteType = {
+		name = "GFX_KOT_ship_hull_super_heavy_medium"
+		texturefile = "gfx/interface/technologies/Mediator_Battlecruiser.png"
+	}
+
+### REBEL CARRIERS ###
+	
+	SpriteType = {	
+		name = "GFX_KOT_early_ship_hull_carrier_medium"
+		texturefile = "gfx/interface/technologies/GR75.png"
+	}
+	SpriteType = {	
+		name = "GFX_KOT_basic_ship_hull_carrier_medium"
+		texturefile = "gfx/interface/technologies/Neutron_Star_Carrier.png"
+	}
+	SpriteType = {	
+		name = "GFX_KOT_improved_ship_hull_carrier_medium"
+		texturefile = "gfx/interface/technologies/Quasar.png"
+	}
+	SpriteType = {	
+		name = "GFX_KOT_advanced_ship_hull_carrier_medium"
+		texturefile = "gfx/interface/technologies/Liberator.png"
+	}
+	
+### REBEL SUBMARINES ###
+
+	SpriteType = {	
+		name = "GFX_KOT_early_ship_hull_submarine_medium"
+		texturefile = "gfx/interface/technologies/YT1300.png"
+	}
+	SpriteType = {	
+		name = "GFX_KOT_basic_ship_hull_submarine_medium"
+		texturefile = "gfx/interface/technologies/YT2400.png"
+	}
+	SpriteType = {	
+		name = "GFX_KOT_improved_ship_hull_submarine_medium"
+		texturefile = "gfx/interface/technologies/YKL-37R_Nova_Courier.png"
+	}
+	SpriteType = {	
+		name = "GFX_KOT_advanced_ship_hull_submarine_medium"
+		texturefile = "gfx/interface/technologies/Rogue_Shadow.png"
+	}
+	
+}

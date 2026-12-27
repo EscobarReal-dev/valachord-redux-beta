@@ -1,0 +1,20 @@
+state={
+	id=23
+	name="STATE_23"
+	provinces={
+		18 39 340 386 710 736 801 887 961 1576 1589 
+	}
+	history = {
+		owner = SUL
+		add_core_of = SUL
+		add_core_of = SLR
+		buildings = {
+			infrastructure = 4
+			industrial_complex = 5
+		}
+		victory_points = { 18 5 }
+	}
+	manpower=36142684
+	state_category = large_city
+	buildings_max_level_factor=1.000
+}

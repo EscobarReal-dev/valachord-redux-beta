@@ -1,0 +1,33 @@
+state={
+	id=127
+	name="STATE_127"
+	provinces={
+		24 137 186 253 271 407 528 910 1392 1394 1398 1399 1402 
+	}
+	resources = {
+		steel = 16
+		aluminium = 12
+		tungsten = 2
+		rubber = 8
+	}
+	history = {
+		owner = ALD
+		add_core_of = BOT
+		buildings = {
+			infrastructure = 2
+			910 = {
+				naval_base = 3
+				coastal_bunker = 2
+			}
+			24 = {
+				naval_base = 2
+			}
+		}
+		victory_points = { 271 10 }
+		victory_points = { 407 10 }
+		victory_points = { 910 10 }
+	}
+	manpower=11947651
+	state_category=large_city
+	buildings_max_level_factor=1.000
+}

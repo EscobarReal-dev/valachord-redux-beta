@@ -1,0 +1,315 @@
+characters={
+	#change code when we come up with character, retires definitely
+	MON_mon_cala_moff_1 = {
+		#name=""
+		portraits = {
+			navy = {
+				large = "gfx/leaders/EMP/Generic_Imperial_7.png"
+				small = "gfx/interface/ideas/Minister_Generic_Imp_7.png"
+			}
+		}
+		country_leader = {
+			desc = "POLITICS_MON_CALA_MOFF_1_DESC"
+			ideology = imperial_subtype
+			traits = {  }
+		}
+	}
+	MON_tan_hubi = {
+		name = "Tan Hubi"
+		portraits = {
+			navy = {
+				large = "gfx/leaders/EMP/Generic_Imperial_4.png"
+				small = "gfx/interface/ideas/Minister_Generic_Imp_4.png"
+			}
+		}
+		country_leader = {
+			desc = "POLITICS_TAN_HUBI_DESC"
+			ideology = imperial_subtype
+			traits = {  }
+		}
+	}
+	MON_tyrus_meori = {
+		name = "Tyrus Meori"
+		portraits = {
+			navy = {
+				large = "gfx/leaders/EMP/Generic_Imperial_1.png"
+				small = "gfx/interface/ideas/Minister_Generic_Imp_1.png"
+			}
+		}
+		navy_leader = {
+			traits = { ironside emp_admiral }
+			skill = 2
+			attack_skill = 2
+			defense_skill = 1
+			maneuvering_skill = 1
+			coordination_skill = 1
+			visible = {
+				OR = {
+					has_government = imperial
+					is_subject_of = EMP
+				}	
+			}
+		}
+	}
+	MON_dors_urtya ={
+		name = "Dors Urtya"
+		country_leader = {
+			desc = "POLITICS_DORS_DESC"
+			ideology = imperial_subtype
+			traits = {  }
+		}
+		field_marshal = {
+			traits = { politically_connected organizer logistics_wizard defensive_doctrine }
+			skill = 3
+			attack_skill = 3
+			defense_skill = 2
+			planning_skill = 1
+			logistics_skill = 3
+		}
+		advisor = {
+			slot = political_advisor
+			idea_token = MON_dors_advisor
+			ledger = civilian
+			cost = 150
+				allowed = {
+					original_tag = MON
+				}
+				traits = {
+					prince_of_terror
+				}
+				available = {
+					has_government = imperial
+					is_subject_of = EMP
+				}
+				ai_will_do = {
+					factor = 10.000
+				}
+		}
+		portraits = {
+			army = {
+				large = "gfx/leaders/MON/Dors_Urtya.png"
+				small = "gfx/interface/ideas/MON/Minister_Dors.png"
+			}
+		}
+	}
+	MON_kleklack ={
+		name = "Kleklack"
+		corps_commander = {
+			traits = { organizer desert_fox organizer trident_leader }
+			skill = 3
+			attack_skill = 3 
+			defense_skill = 2
+			planning_skill = 3
+			logistics_skill = 2
+			visible = {
+				#NOT = { has_character = MON_mon_cala_moff_1 }
+				OR = {
+					has_government = imperial
+					is_subject_of = EMP
+				}	
+			}
+		}
+		advisor = {
+			slot = air_chief
+			idea_token = MON_kleklack_advisor
+			ledger = air
+			cost = 150
+				allowed = {
+					original_tag = MON
+				}
+				traits = {
+					air_chief_all_weather_3
+				}
+				available = {
+					has_government = imperial
+					is_subject_of = EMP
+				}
+				ai_will_do = {
+					factor = 10.000
+				}
+		}
+		portraits = {
+			navy = {
+				large = "gfx/leaders/MON/Kleklack.png"
+				small = "gfx/interface/ideas/MON/Minister_Kleklack.png"
+			}
+		}
+	}
+	MON_suleiman_bilby = {
+		name = "Suleiman Bilby"
+		advisor = {
+			slot = political_advisor
+			idea_token = MON_Q3P0_advisor
+			ledger = civilian
+			cost = 150
+				allowed = {
+					original_tag = MON
+				}
+				traits = {
+					captain_of_industry
+				}
+				available = {
+					has_government = imperial
+				}
+				ai_will_do = {
+					factor = 5.000
+				}
+		}
+		portraits = {
+			navy = {
+				large = "gfx/leaders/MON/suleiman_bilby.png"
+				small = "gfx/interface/ideas/MON/Minister_Suleiman_Bilby.png"
+			}
+		}
+	}
+	MON_crunch_bar = {
+		name = "Crunch-Bar"
+		advisor = {
+			slot = political_advisor
+			idea_token = MON_Q3P0_advisor
+			ledger = civilian
+			cost = 150
+				allowed = {
+					original_tag = MON
+				}
+				traits = {
+					silent_workhorse
+				}
+				available = {
+					has_government = imperial
+				}
+				ai_will_do = {
+					factor = 5.000
+				}
+		}
+		portraits = {
+			navy = {
+				large = "gfx/leaders/MON/crunch-bar.png"
+				small = "gfx/interface/ideas/MON/Minister_Crunch-Bar.png"
+			}
+		}
+	}
+	MON_tipai = {
+		name = "Tipai"
+		navy_leader = {
+			traits = { aviation_enthusiast naval_lineage emp_commander }
+			skill = 2
+			attack_skill = 2
+			defense_skill = 1
+			maneuvering_skill = 1
+			coordination_skill = 2
+			visible = {
+				#NOT = { has_character = MON_mon_cala_moff_1 }
+				OR = {
+					has_government = imperial
+					is_subject_of = EMP
+				}	
+			}
+		}
+		advisor = {
+			slot = high_command
+			idea_token = MON_tipai_advisor
+			ledger = air
+			cost = 150
+				allowed = {
+					original_tag = MON
+				}
+				traits = {
+					air_naval_strike_2
+				}
+				available = {
+					has_government = imperial
+					is_subject_of = EMP
+				}
+				visible = {
+					has_country_leader = {
+						character = MON_kleklack
+					}
+				}
+				ai_will_do = {
+					factor = 3.000
+				}
+		}
+		portraits = {
+			navy = {
+				large = "gfx/leaders/MON/tipai.png"
+				small = "gfx/interface/ideas/MON/Minister_Tipai.png"
+			}
+		}
+	}
+	MON_igosta_coates = {
+		name = "Igosta Coates"
+		corps_commander = {
+			traits = { politically_connected commando }
+			skill = 3
+			attack_skill = 3
+			defense_skill = 2
+			planning_skill = 1
+			logistics_skill = 3
+		}
+		advisor = {
+			slot = high_command
+			idea_token = MON_igosta_coates_advisor
+			ledger = army
+			cost = 150
+				allowed = {
+					original_tag = MON
+				}
+				traits = {
+					army_commando_2
+				}
+				available = {
+					has_government = imperial
+					is_subject_of = EMP
+				}
+				visible = {
+					has_country_leader = {
+						character = MON_kleklack
+					}
+				}
+				ai_will_do = {
+					factor = 3.000
+				}
+		}
+		portraits = {
+			army = {
+				large = "gfx/leaders/MON/igosta.png"
+				small = "gfx/interface/ideas/MON/Minister_Igosta.png"
+			}
+		}
+	}
+	MON_Q3PO = {
+		name = "Q-3PO"
+		advisor = {
+			slot = political_advisor
+			idea_token = MON_Q3P0_advisor
+			ledger = civilian
+			cost = 150
+			allowed = {
+				original_tag = MON
+			}
+			traits = {
+				droid_trait
+			}
+		}
+		portraits = {
+			civilian = {
+				small = "gfx/interface/ideas/Minister_3PO-5.png"
+			}
+		}
+	}
+	MON_regency_council = {
+		name = "Regency Council"
+		portraits = {
+			navy = {
+				large = "gfx/leaders/MON/regency_council.png"
+				#small = "gfx/interface/ideas/Minister_Kleklack.png"
+			}
+		}
+		country_leader = {
+			desc = "POLITICS_REGENCY_COUNCIL_DESC"
+			ideology = elective_monarchy
+			traits = {  }
+		}
+	}
+}

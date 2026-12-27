@@ -1,0 +1,31 @@
+air_wings = {
+	146 = {
+		fighter_equipment_1 = {
+			owner = "ORA" 
+			amount = 100
+		}
+		name = "Delta Squadron"
+		fighter_equipment_0 = {
+			owner = "ORA" 
+			amount = 100
+		}
+		name = "Omega Squadron"
+		air_support_equipment_1 = {
+			owner = "ORA" 
+			amount = 22
+		}
+		name = "Upsilon Squadron"
+	}
+	114 = {
+		fighter_equipment_1 = {
+			owner = "ORA" 
+			amount = 100
+		}
+		name = "Dark Blade Squadron"
+		fighter_equipment_1 = {
+			owner = "ORA" 
+			amount = 100
+		}
+		name = "Frontier Squadron"
+	}
+}

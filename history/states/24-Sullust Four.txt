@@ -1,0 +1,26 @@
+state={
+	id=24
+	name="STATE_24"
+	provinces={
+		78 245 250 282 416 467 1068 1581 1587 
+	}
+	resources = {
+		steel = 16
+	}
+	history = {
+		owner = SUL
+		add_core_of = SUL
+		add_core_of = SLR
+		buildings = {
+			infrastructure = 4
+			industrial_complex = 3
+			250 = {
+				naval_base = 4
+			}
+		}
+		victory_points = { 78 5 }
+	}
+	manpower=25024567
+	state_category = city
+	buildings_max_level_factor=1.000
+}

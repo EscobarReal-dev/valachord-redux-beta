@@ -1,0 +1,308 @@
+debug_decisions = {
+	icon = GFX_Decision_Category_Icon_Datapad
+	visible = {
+		is_debug = yes
+	}
+}
+propaganda_efforts = {
+	icon = GFX_Decision_Category_Icon_Datacard
+
+	visible = {
+		
+	}
+}
+
+war_measures = {
+	icon = GFX_Decision_Category_Icon_ISD
+
+	visible = {
+		has_war = yes
+	}
+}
+operations = {
+	icon = GFX_Decision_Category_Icon_Blaster
+
+}
+
+foreign_support = {
+	icon = GFX_Decision_Category_Icon_Blaster
+	
+}
+
+prestigious_projects = {
+	
+}
+
+foreign_politics = {
+	icon = GFX_Decision_Category_Icon_Datapad
+}
+
+political_actions = {
+	icon = GFX_Decision_Category_Icon_Senate
+
+	allowed = {
+		
+	}
+}
+
+foreign_influence = {
+	icon = GFX_Decision_Category_Icon_Datapad
+}
+
+fascism_on_the_rise = {
+	icon = GFX_Decision_Category_Icon_Empire
+
+	allowed = {
+		tag = ZZZ
+	}
+	
+	#visible = {
+	#	NOT = { has_government = imperial }
+	#	has_idea_with_trait = imperial_demagogue
+	#}
+}
+
+democratic_on_the_rise = {
+	icon = GFX_Decision_Category_Icon_Rebel
+
+	allowed = {
+		tag = ZZZ
+	}
+	
+	#visible = {
+	#	NOT = { has_government = republican }
+	#	has_idea_with_trait = republican_reformer
+	#}
+}
+
+communism_on_the_rise = {
+	icon = GFX_Decision_Category_Icon_People
+
+	allowed = {
+		tag = ZZZ
+	}
+	
+	#visible = {
+	#	NOT = { has_government = radical }
+	#	has_idea_with_trait = radical_revolutionary
+	#}
+}
+
+crisis = {
+	icon = GFX_Decision_Category_Icon_People
+	priority = 100
+
+	visible = {
+		OR = {
+			has_country_flag = crisis_in_progress
+			has_civil_war = yes
+		}
+		tag = ZZZ
+	}
+}
+
+demobilization = {
+	icon = GFX_Decision_Category_Icon_ISD
+	priority = 100
+	
+	visible = {
+		has_war = no
+		tag = ZZZ
+	}
+}
+
+economy_decisions = {
+	icon = GFX_Decision_Category_Icon_Factories
+
+}
+
+prospect_for_resources = {
+	icon = GFX_Decision_Category_Icon_Hammers
+	picture = GFX_decision_category_space_mines
+	allowed = {
+		has_dlc = "Waking the Tiger"
+		
+		if = {
+			limit = {
+				tag = RYL
+			}
+			RYL = {
+				has_completed_focus = ryl_develop_doonium_mines
+			}
+		}
+	}
+}
+
+special_projects = {
+	
+	icon = GFX_Decision_Category_Icon_Hammers
+
+	allowed = {
+		has_dlc = "Waking the Tiger"
+		tag = ZZZ
+	}
+}
+
+governments_in_exile = {
+	
+	icon = generic_formable_nations
+	picture = GFX_decision_cat_picture_government_in_exile
+	allowed = {
+		has_dlc = "Man the Guns"
+		tag = ZZZ
+	}
+}
+
+category_exile_forces = {
+	
+	icon = infiltration
+	picture = GFX_decision_cat_picture_government_in_exile
+	allowed = {
+		has_dlc = "Man the Guns"
+	}
+	
+	visible = {
+		tag = ZZZ
+	}
+}
+category_test_decisions = {
+	priority = 110
+	visible = {
+		is_debug = yes
+	}
+	icon = GFX_Decision_Category_Icon_Datapad
+}
+
+lar_local_recruitment = {
+	allowed = { has_dlc = "La Resistance" }
+
+	visible = { has_done_agency_upgrade = upgrade_training_centers }
+
+	visibility_type = map_and_decisions_view
+	
+	icon = GFX_Decision_Category_Icon_DeathstarPlans
+}
+
+EMP_death_star = {
+	visible = { has_idea = EMP_has_death_star }
+	
+	picture = GFX_decision_category_deathstar_picture
+	
+	icon = GFX_Decision_Category_Icon_DeathstarPlans
+	
+	priority = 1500
+	
+	visibility_type = map_and_decisions_view
+	
+	on_map_area = {
+		state = 4
+		state = 3
+		state = 2
+		state = 5
+		state = 6
+		name = EMP_use_on_coruscant
+		zoom = 400
+	}
+	
+	on_map_area = {
+		state = 96
+		name = EMP_use_on_anaxes
+		zoom = 250
+	}
+	
+	on_map_area = {
+		state = 75
+		state = 74
+		state = 73
+		name = EMP_use_on_vardos
+		zoom = 250
+	}
+	
+	on_map_area = {
+		state = 98
+		state = 97
+		name = EMP_use_on_ord_mantell
+		zoom = 250
+	}
+	on_map_area = {
+		state = 15
+		name = EMP_use_on_bilbringi
+		zoom = 250
+	}
+	on_map_area = {
+		state = 7
+		state = 8
+		state = 9
+		state = 10
+		state = 11
+		name = EMP_use_on_mon_cala
+		zoom = 250
+	}
+	on_map_area = {
+		state = 108
+		name = EMP_use_on_chandrila
+		zoom = 250
+	}
+}
+
+send_peace_deal = {
+	allowed = {
+		NOT = {
+			OR = {
+				tag = ALD
+				tag = KOT
+				tag = CRL
+				tag = PAR
+				tag = MIM
+			}
+		}
+	}
+	visible = {  }
+	
+	picture = GFX_decision_cat_picture_spr_civil_war_offensives
+	
+	icon = GFX_Decision_Category_Icon_DeathstarPlans
+	
+	priority = 1500
+}
+
+bounty_hunter_hiring = {
+	icon = GFX_Decision_Category_Icon_Credits
+	picture = GFX_decision_category_bounty_hunter_picture
+	allowed = {
+		OR = {
+			tag = EMP
+			tag = HUT
+			tag = PYK
+			tag = BLS
+			tag = CRI
+			tag = BSP
+			tag = GRG
+		}
+	}
+	visible = {
+		if = {
+			limit = {
+				tag = EMP
+			}
+			has_completed_focus = EMP_deal_with_the_hutts
+		}
+		if = {
+			limit = {
+				tag = GRG
+			}
+			has_country_flag = GRG_unlocked_bounty_hunter_hiring
+		}
+	}
+}
+
+military_affairs = {
+	icon = GFX_Decision_Category_Icon_Stormtrooper
+	picture = GFX_decision_category_bounty_hunter_picture
+	allowed = {
+		
+	}
+	visible = {
+		
+	}
+}

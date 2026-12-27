@@ -1,0 +1,203 @@
+characters = {
+	CHA_mon_mothma = {
+		name = "Mon Mothma"
+		gender = female
+		country_leader = {
+			desc = "POLITICS_MOTHMA_DESC"
+			ideology = republican_subtype
+			traits = { seasoned_senator }
+		}
+		advisor = {
+			slot = political_advisor
+			idea_token = CHA_mon_mothma_advisor
+			ledger = civilian
+			cost = 150
+			allowed = {
+				has_cosmetic_tag = REB_alliance
+			}
+			available = {
+				NOT = {
+					has_country_leader = {
+						character = CHA_mon_mothma
+					}
+				}
+			}
+			visible = {
+				has_cosmetic_tag = REB_alliance
+				NOT = {
+					has_country_leader = {
+						character = CHA_mon_mothma
+					}
+				}
+			}
+			traits = {
+				unbowed_senator
+			}
+			ai_will_do = {
+				factor = 1.000
+			}
+		}
+		portraits = {
+			civilian = {
+				large = "gfx/leaders/CHA/Mon_Mothma.png"
+				small = "gfx/interface/ideas/CHA/Minister_Mothma.png"
+			}
+		}
+	}
+
+	CHA_hiram_drayson = {
+		name = "Hiram Drayson"
+		navy_leader = {
+			skill = 2
+			traits = { navy_clonewars_veteran navy_career_officer ironside }
+			attack_skill = 2
+			defense_skill = 3
+			maneuvering_skill = 1
+			coordination_skill = 2
+		}
+		advisor = {
+			slot = navy_chief
+			idea_token = CHA_hiram_drayson_idea
+			ledger = navy
+			cost = 150
+			allowed = {
+				OR = {
+					original_tag = CHA
+					has_cosmetic_tag = REB_alliance
+				}
+			}
+				traits = {
+					navy_chief_decisive_battle_2
+				}
+				ai_will_do = {
+					factor = 5.000
+				}
+		}
+		portraits = {
+			navy = {
+				large = "gfx/leaders/CHA/Hiram_Drayson.png"
+				small = "gfx/interface/ideas/CHA/Minister_Hiram.png"
+			}
+		}
+	}
+
+	CHA_krysta_agate = {
+		name = "Kyrsta Agate"
+		gender = female
+		navy_leader = {
+			traits = { navy_career_officer superior_tactician ironside }
+			skill = 3
+			attack_skill = 4
+			defense_skill = 3
+			maneuvering_skill = 2
+			coordination_skill = 2
+		}
+		advisor = {
+			slot = high_command
+			idea_token = CHA_krysta_agate_idea
+			ledger = navy
+			cost = 150
+			allowed = {
+				OR = {
+					original_tag = CHA
+					has_cosmetic_tag = REB_alliance
+				}
+			}
+				traits = {
+					navy_capital_ship_3
+				}
+				ai_will_do = {
+					factor = 4.000
+				}
+		}
+		portraits = {
+			navy = {
+				large = "gfx/leaders/CHA/krysta_agate.png"
+				small = "gfx/interface/ideas/CHA/Minister_Agate.png"
+			}
+		}
+	}
+
+	CHA_kado_oquone = {
+		name = "Kado Oquone"
+		navy_leader = {
+			traits = { bold blockade_runner }
+			skill = 2
+			attack_skill = 3
+			defense_skill = 1
+			maneuvering_skill = 2
+			coordination_skill = 2
+		}
+		advisor = {
+			slot = high_command
+			idea_token = CHA_kado_oquone_idea
+			ledger = navy
+			cost = 150
+				allowed = {
+					OR = {
+						original_tag = CHA
+						has_cosmetic_tag = REB_alliance
+					}
+				}
+				traits = {
+					navy_screen_2
+				}
+				ai_will_do = {
+					factor = 1.000
+				}
+		}	
+		portraits = {
+			navy = {
+				large = "gfx/leaders/CHA/Kado_Oquone.png"
+				small = "gfx/interface/ideas/CHA/Minister_Kado_Oquone.png"
+			}
+		}
+	}
+
+	CHA_luthen_rael = {
+		name = "Luthen Rael"
+		advisor = {
+			slot = political_advisor
+			idea_token = CHA_luthen_rael
+			ledger = civilian
+			cost = 150
+				allowed = {
+					OR = {
+						original_tag = CHA
+					}
+				}
+				traits = {
+					luthen_emissary
+				}
+				ai_will_do = {
+					factor = 2.000
+				}
+		}	
+		portraits = {
+			army = {
+				small = "gfx/interface/ideas/ALD/Minister_Luthen.png"
+			}
+		}
+	}
+
+	CHA_P3P0 = {
+		name = "P-3PO"
+		advisor = {
+			slot = political_advisor
+			idea_token = CHA_P3P0_advisor
+			ledger = civilian
+			cost = 150
+			allowed = {
+				original_tag = CHA
+			}
+			traits = {
+				droid_trait
+			}
+		}
+		portraits={
+			civilian={
+				small="gfx/interface/ideas/Minister_3PO-4.png"
+			}
+		}
+	}
+}

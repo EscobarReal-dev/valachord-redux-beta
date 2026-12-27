@@ -1,0 +1,105 @@
+capital = 145
+
+oob = "KashyyykResistance"
+
+set_politics = {
+	ruling_party = republican
+	elections_allowed = no
+}
+
+set_popularities = {
+	republican = 27
+	neutrality = 43
+	radical = 30
+}
+
+set_convoys = 1
+
+set_research_slots = 1
+
+set_stability = 0.35
+set_war_support = 0.45
+
+set_technology = {
+	infantry_weapons = 1
+	gw_artillery = 1
+	interwar_antiair = 1
+	tech_recon = 1
+	tech_support = 1		
+	tech_engineers = 1
+	basic_naval_mines = 1
+	submarine_mine_laying = 1
+	early_ship_hull_light = 1
+	basic_ship_hull_light = 1
+	early_ship_hull_submarine = 1
+	basic_ship_hull_submarine = 1
+	early_ship_hull_cruiser = 1
+	basic_battery = 1
+	basic_dp_light_battery = 1
+	basic_cruiser_armor_scheme = 1
+	basic_torpedo = 1
+	basic_depth_charges = 1
+	coastal_defense_ships = 1
+	mtg_transport = 1
+	kar_bowcasters = 1
+}
+
+
+set_variable = { KAR_construction_speed_modifier = -0.3 }
+set_variable = { KAR_factory_bomb_damage_modifier = -0.25}
+set_variable = { KAR_efficiency_gain_modifier = -0.15}
+set_variable = { KAR_efficiency_max_modifier = -0.1}
+
+set_variable = { KAR_resource_penalty_modifier = 0.1 }
+set_variable = { KAR_industrial_output = 0 }
+set_variable = { KAR_building_slots_modifier = 0 }
+set_variable = { KAR_resources_modifier = 0 }
+set_variable = { KAR_military_factory_modifier = 0 }
+set_variable = { KAR_civilian_factory_modifier = 0 }
+
+add_dynamic_modifier = { modifier = KAR_hidden_industry_dynamic_modifier }
+
+set_variable = { KAR_army_org_modifier = -0.2 }
+set_variable = { KAR_entrenchment_modifier = -0.15 }
+set_variable = { KAR_supply_modifier = 0.1 }
+set_variable = { KAR_land_doctrine_cost_modifier = 0.2 }
+set_variable = { KAR_war_support_modifier = -0.30 }
+set_variable = { KAR_recruiment_speed_modifier = -0.5 }
+
+set_variable = { KAR_surrender_limit_modifier = 0 }
+set_variable = { KAR_max_planning_modifier = 0 }
+set_variable = { KAR_planning_speed_modifier = 0 }
+set_variable = { KAR_attack_modifier = 0 }
+set_variable = { KAR_defense_modifier = 0 }
+set_variable = { KAR_salvage_modifier = 0 }
+add_dynamic_modifier = { modifier = KAR_exhausted_militia_dynamic_modifier }
+
+set_variable = { KAR_air_ace_generation_chance_factor_modifier = -0.1 }
+set_variable = { KAR_air_superiority_bonus_in_combat_modifier = -0.2 }
+set_variable = { KAR_air_doctrine_cost_factor_modifier = 0.2 }
+set_variable = { KAR_air_night_penalty_modifier = -0.25 }
+set_variable = { KAR_air_accidents_factor_modifier = 0.1 }
+
+set_variable = { KAR_anti_air_modifier = 0 }
+set_variable = { KAR_air_mission_efficiency_modifier = 0 }
+set_variable = { KAR_cas_damage_reduction_modifier = 0 }
+set_variable = { KAR_air_training_modifier = 0 }
+add_dynamic_modifier = { modifier = KAR_shadowed_airforce_dynamic_modifier }
+
+add_ideas = {
+	limited_conscription
+	kar_kashyyyk_in_chains
+	kar_question_of_leadership
+	kar_wookiee_toughness
+}
+
+recruit_character = KAR_tarfful
+recruit_character = KAR_choyyssyk
+recruit_character = KAR_kerrithrarr
+recruit_character = KAR_gungi
+recruit_character = KAR_krrsantan
+recruit_character = KAR_snoova
+recruit_character = KAR_salporin
+
+
+###

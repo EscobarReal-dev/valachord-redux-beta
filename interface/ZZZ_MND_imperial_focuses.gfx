@@ -1,0 +1,282 @@
+spriteTypes = {
+	SpriteType = {
+		name = "GFX_goal_generic_mythosaur"
+		texturefile = "gfx/interface/goals/Generic_Mythosaur.png"
+	}
+	SpriteType = {
+		name = "GFX_goal_disband_supercommandos"
+		texturefile = "gfx/interface/goals/Disband_the_Supercommandos.png"
+	}
+	SpriteType = {
+		name = "GFX_goal_clear_spice_fields"
+		texturefile = "gfx/interface/goals/Clear_the_Spice_Fields.png"
+	}
+	SpriteType = {
+		name = "GFX_goal_melting_beskar"
+		texturefile = "gfx/interface/goals/Melt_the_Holy_Beskar.png"
+	}
+	SpriteType = {
+		name = "GFX_goal_moff_gideon_bust"
+		texturefile = "gfx/interface/goals/Moff_Gideon_Bust.png"
+	}
+	SpriteType = {
+		name = "GFX_goal_generic_darksaber"
+		texturefile = "gfx/interface/goals/Darksaber.png"
+	}
+	SpriteType = {
+		name = "GFX_goal_duchess"
+		texturefile = "gfx/interface/goals/The_Duchess.png"
+	}
+	SpriteType = {
+		name = "GFX_goal_screed_bust"
+		texturefile = "gfx/interface/goals/The_Veterans_Dictat.png"
+	}
+	SpriteType = {
+		name = "GFX_goal_generic_beskar"
+		texturefile = "gfx/interface/goals/Generic_Beskar.png"
+	}
+	SpriteType = {
+		name = "GFX_goal_thrawns_chair"
+		texturefile = "gfx/interface/goals/Thrawns_Guidance.png"
+	}
+	SpriteType = {
+		name = "GFX_goal_kessel_miner"
+		texturefile = "gfx/interface/goals/Rebel_Spice_Miners.png"
+	}
+	SpriteType = {
+		name = "GFX_goal_seize_concordia"
+		texturefile = "gfx/interface/goals/Seize_Concordia.png"
+	}
+	SpriteType = {
+		name = "GFX_goal_emperors_hand"
+		texturefile = "gfx/interface/goals/The_Emperors_Hand.png"
+	}
+	SpriteType = {
+		name = "GFX_goal_integrate_mandalorian_forces"
+		texturefile = "gfx/interface/goals/Integrate_Mandalorian_Forces.png"
+	}
+	SpriteType = {
+		name = "GFX_goal_bombard_concord_dawn"
+		texturefile = "gfx/interface/goals/Bombardment_of_Concord_Dawn.png"
+	}
+	SpriteType = {
+		name = "GFX_goal_mando_feudal_clans"
+		texturefile = "gfx/interface/goals/Break_the_Feudal_Clans.png"
+	}
+	SpriteType = {
+		name = "GFX_goal_promote_old_comrades"
+		texturefile = "gfx/interface/goals/Promote_Old_Comrades.png"
+	}
+	SpriteType = {
+		name = "GFX_goal_showdown_on_krownest"
+		texturefile = "gfx/interface/goals/Showdown_on_Krownest.png"
+	}
+	SpriteType = {
+		name = "GFX_goal_emperors_appointee"
+		texturefile = "gfx/interface/goals/The_Emperors_Appointee.png"
+	}
+	SpriteType = {
+		name = "GFX_goal_viceroys_decree"
+		texturefile = "gfx/interface/goals/The_Viceroys_Decree.png"
+	}		
+	SpriteType = {
+		name = "GFX_goal_stormtrooper_armor"
+		texturefile = "gfx/interface/goals/Stormtrooper_Armor_Trials.png"
+	}		
+	SpriteType = {
+		name = "GFX_goal_spice_jars"
+		texturefile = "gfx/interface/goals/Monopolize_Glitterstim.png"
+	}		
+	SpriteType = {
+		name = "GFX_goal_fear_and_strength"
+		texturefile = "gfx/interface/goals/Fear_and_Strength.png"
+	}		
+	SpriteType = {
+		name = "GFX_goal_arc_generator"
+		texturefile = "gfx/interface/goals/Arc_Generator_Testing.png"
+	}	
+	SpriteType = {
+		name = "GFX_goal_evacuation_from_sundari"
+		texturefile = "gfx/interface/goals/Evacuation_from_Sundari.png"
+	}
+	SpriteType = {
+		name = "GFX_goal_fund_weapon_innovations"
+		texturefile = "gfx/interface/goals/Fund_Weapon_Innovations.png"
+	}
+	SpriteType = {
+		name = "GFX_goal_hangar_architecture"
+		texturefile = "gfx/interface/goals/Hangar_Architecture.png"
+	}
+	SpriteType = {
+		name = "GFX_goal_k2_droid"
+		texturefile = "gfx/interface/goals/Imperial_Droid_Analysts.png"
+	}
+	SpriteType = {
+		name = "GFX_goal_ipv_icon"
+		texturefile = "gfx/interface/goals/Corvette_Production.png"
+	}
+	SpriteType = {
+		name = "GFX_goal_wren_peace"
+		texturefile = "gfx/interface/goals/wren_peace.png"
+	}
+	SpriteType = {
+		name = "GFX_goal_wren_war"
+		texturefile = "gfx/interface/goals/wren_war.png"
+	}
+	SpriteType = {
+		name = "GFX_goal_gargon_peace"
+		texturefile = "gfx/interface/goals/gargon_peace.png"
+	}
+	SpriteType = {
+		name = "GFX_goal_gargon_war"
+		texturefile = "gfx/interface/goals/gargon_war.png"
+	}
+	SpriteType = {
+		name = "GFX_goal_imperial_base"
+		texturefile = "gfx/interface/goals/imperial_bases.png"
+	}
+	SpriteType = {
+		name = "GFX_goal_quarantine_concord_dawn"
+		texturefile = "gfx/interface/goals/Quarantine_the_Protectors.png"
+	}
+	SpriteType = {
+		name = "GFX_goal_bestowal_of_viceroyalty"
+		texturefile = "gfx/interface/goals/Bestowal_of_Viceroyalty.png"
+	}
+	SpriteType = {
+		name = "GFX_goal_leverage_count_wren"
+		texturefile = "gfx/interface/goals/Leverage_Count_Alrich.png"
+	}
+	SpriteType = {
+		name = "GFX_goal_tiber_saxon_bust"
+		texturefile = "gfx/interface/goals/The_Brothers_Ascent.png"
+	}
+	SpriteType = {
+		name = "GFX_goal_planetary_mobilization"
+		texturefile = "gfx/interface/goals/Commence_Planetary_Mobilization.png"
+	}
+	SpriteType = {
+		name = "GFX_goal_compliance_of_countess"
+		texturefile = "gfx/interface/goals/Compliance_of_the_Countess.png"
+	}
+	SpriteType = {
+		name = "GFX_goal_punish_turncloak_protector"
+		texturefile = "gfx/interface/goals/Punish_the_Turncloak_Protector.png"
+	}
+	SpriteType = {
+		name = "GFX_goal_test_governors_men"
+		texturefile = "gfx/interface/goals/Test_the_Governors_Men.png"
+	}
+	SpriteType = {
+		name = "GFX_goal_supercommando_training"
+		texturefile = "gfx/interface/goals/Accelerate_Supercommando_Training.png"
+	}
+	SpriteType = {
+		name = "GFX_goal_imperial_offense"
+		texturefile = "gfx/interface/goals/Desperate_Offensives.png"
+	}
+	SpriteType = {
+		name = "GFX_goal_repulsor_lift_deployments"
+		texturefile = "gfx/interface/goals/Repulsorlift_Deployments.png"
+	}
+	SpriteType = {
+		name = "GFX_goal_summon_imperial_raiders"
+		texturefile = "gfx/interface/goals/Summon_Imperial_Raiders.png"
+	}
+	SpriteType = {
+		name = "GFX_goal_fleet_from_nothing"
+		texturefile = "gfx/interface/goals/A_Fleet_From_Nothing.png"
+	}
+	SpriteType = {
+		name = "GFX_goal_night_of_thousand_tears"
+		texturefile = "gfx/interface/goals/Night_of_Thousand_Tears.png"
+	}
+	SpriteType = {
+		name = "GFX_goal_kalevala_gambit"
+		texturefile = "gfx/interface/goals/Kalevala_Gambit.png"
+	}
+	SpriteType = {
+		name = "GFX_goal_mandalore_orbital_wall"
+		texturefile = "gfx/interface/goals/Orbital_Wall.png"
+	}	
+
+	### spirits ###
+
+	spriteType = {
+		name = "GFX_idea_thrawn_chair"
+		texturefile = "gfx/interface/ideas/MDP/Thrawns_Guidance_Spirit.png"
+	}
+	spriteType = {
+		name = "GFX_idea_security_bureau_monitoring"
+		texturefile = "gfx/interface/ideas/MDP/Security_Bureau_Monitoring.png"
+	}
+	spriteType = {
+		name = "GFX_idea_mythosaur"
+		texturefile = "gfx/interface/ideas/mythosaur_spirit.png"
+	}
+	spriteType = {
+		name = "GFX_idea_mandalore_civil_war"
+		texturefile = "gfx/interface/ideas/MDP_Civil_War_Scars.png"
+	}
+	spriteType = {
+		name = "GFX_idea_tyranny_imposed"
+		texturefile = "gfx/interface/ideas/MDP/Tyranny_Imposed.png"
+	}
+	spriteType = {
+		name = "GFX_idea_mandalore_subservient"
+		texturefile = "gfx/interface/ideas/MDP/Mandalore_Subservient.png"
+	}
+	spriteType = {
+		name = "GFX_idea_mandalore_supercommando_training"
+		texturefile = "gfx/interface/ideas/MDP/Supercommando_Accelerated_Training.png"
+	}
+	spriteType = {
+		name = "GFX_idea_spice_hyperspace_lanes"
+		texturefile = "gfx/interface/ideas/MDP/Charting_Spice_Routes.png"
+	}
+	spriteType = {
+		name = "GFX_idea_beskar_tax"
+		texturefile = "gfx/interface/ideas/MDP/Beskar_Tax.png"
+	}
+	spriteType = {
+		name = "GFX_idea_takels_grandd_offensive"
+		texturefile = "gfx/interface/ideas/MDP/Takels_Grand_Offensive.png"
+	}
+	spriteType = {
+		name = "GFX_idea_isd_bow"
+		texturefile = "gfx/interface/ideas/MDP/ISD_Bow.png"
+	}
+	spriteType = {
+		name = "GFX_idea_duchess_deployed"
+		texturefile = "gfx/interface/ideas/MDP/Duchess_Deployed.png"
+	}
+	spriteType = {
+		name = "GFX_idea_duchess_deployed1"
+		texturefile = "gfx/interface/ideas/MDP/Duchess_Deployed1.png"
+	}
+	spriteType = {
+		name = "GFX_idea_duchess_deployed2"
+		texturefile = "gfx/interface/ideas/MDP/Duchess_Deployed2.png"
+	}	
+	spriteType = {
+		name = "GFX_idea_duchess_deployed3"
+		texturefile = "gfx/interface/ideas/MDP/Duchess_Deployed3.png"
+	}
+	spriteType = {
+		name = "GFX_idea_duchess_deployed4"
+		texturefile = "gfx/interface/ideas/MDP/Duchess_Deployed4.png"
+	}
+	spriteType = {
+		name = "GFX_idea_clanship_abolished"
+		texturefile = "gfx/interface/ideas/MDP/Clanship_Abolished.png"
+	}
+	spriteType = {
+		name = "GFX_idea_blockaded_mandalore"
+		texturefile = "gfx/interface/ideas/GENERIC_IDEAS/Planet_Blockaded_Mandalore.png"
+	}
+
+
+	### BOP ###
+
+
+}

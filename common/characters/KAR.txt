@@ -1,0 +1,135 @@
+characters = {	
+	KAR_tarfful = {
+		name = "Tarfful"
+		country_leader = {
+			ideology = liberation_movement	
+			desc = "POLITICS_TARFFUL_DESC"
+		}
+		field_marshal = {
+			traits = { land_clonewars_vet war_hero trait_reckless }
+			skill = 2
+			attack_skill = 3
+			defense_skill = 2
+			planning_skill = 2
+			logistics_skill = 1
+		}
+		advisor = {
+			slot = army_chief
+			idea_token = KAR_tarfful
+			ledger = army
+			cost = 150
+				allowed = {
+					original_tag = KAR
+				}
+				traits = {
+					army_chief_maneuver_3
+				}
+				ai_will_do = {
+					factor = 1.000
+				}
+		}
+		portraits = {
+			civilian = {
+				large = "gfx/leaders/KAR/Tarfful.png"
+				small = "gfx/interface/ideas/KAR/Minister_Tarfful.png"
+			}
+		}
+	}
+	KAR_kerrithrarr = {
+		name = "Kerrithrarr"
+		country_leader = {
+			ideology = republican_subtype	
+			desc = "POLITICS_KERRITHRARR_DESC"
+			traits = { seasoned_senator }
+		}
+		advisor = {
+			slot = political_advisor
+			idea_token = KAR_kerrithrarr
+			ledger = civilian
+			cost = 150
+				allowed = {
+					original_tag = KAR
+				}
+				traits = {
+					noble_beurocrat
+				}
+				ai_will_do = {
+					factor = 1.000
+				}
+		}
+		portraits = {
+			civilian = {
+				large = "gfx/leaders/KAR/Kerrithrarr.png"
+				small = "gfx/interface/ideas/KAR/Minister_Kerrithrarr.png"
+			}
+		}
+	}
+	KAR_choyyssyk = {
+		name = "Choyyssyk"
+		corps_commander = {
+			traits = { land_clonewars_vet commando }
+			skill = 2
+			attack_skill = 3
+			defense_skill = 1
+			planning_skill = 1
+			logistics_skill = 1
+		}
+		advisor = {
+			slot = high_command
+			idea_token = KAR_choyyssyk
+			ledger = army
+			cost = 150
+				allowed = {
+					original_tag = KAR
+				}
+				traits = {
+					army_commando_1
+				}
+				ai_will_do = {
+					factor = 1.000
+				}
+		}
+		portraits = {
+			army = {
+				large = "gfx/leaders/KAR/Choyyssyk.png"
+				small = "gfx/interface/ideas/KAR/Minister_Choyyssyk.png"
+			}
+		}
+	}
+	KAR_gungi = {
+		name = "Gungi"
+		portraits = {
+			army = {
+				large = "gfx/leaders/KAR/gungi.png"
+				small = "gfx/interface/ideas/KAR/gungi_minister.psd"
+			}
+		}
+	}
+	KAR_krrsantan = {
+		name = "Krrsantan"
+		portraits = {
+			army = {
+				large = "gfx/leaders/KAR/krrsantan.png"
+				small = "gfx/interface/ideas/KAR/krrsantan_advisor.png"
+			}
+		}
+	}
+	KAR_snoova = {
+		name = "Snoova"
+		portraits = {
+			army = {
+				large = "gfx/leaders/KAR/snoova.png"
+				small = "gfx/interface/ideas/KAR/krrsantan_advisor.png"
+			}
+		}
+	}
+	KAR_salporin = {
+		name = "Salporin"
+		portraits = {
+			army = {
+				large = "gfx/leaders/KAR/wookiee_helmet.png"
+				small = "gfx/interface/ideas/KAR/krrsantan_advisor.png"
+			}
+		}
+	}
+}

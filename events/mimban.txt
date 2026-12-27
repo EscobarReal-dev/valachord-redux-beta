@@ -1,0 +1,53 @@
+add_namespace = mimban
+
+country_event = {
+	id = mimban.1
+	title = mimban.1.t
+	desc = mimban.1.d
+	picture = GFX_news_event_005
+	
+	is_triggered_only = yes
+	
+	option = {
+		name = mimban.1.a
+		
+		ORA = {
+			white_peace = MIM
+		}
+		if = {
+			limit = { EMP = { has_war_with = MIM } }
+			EMP = { white_peace = MIM }
+		}
+		MIM = {
+			transfer_state = 146
+			country_event = {
+				id = mimban.2
+			}
+			news_event = {
+				id = valachord.17
+			}
+		}
+		
+		ai_chance = {
+			factor = 1
+		}
+	}
+}
+
+country_event = {
+	id = mimban.2
+	title = mimban.2.t
+	desc = mimban.2.d
+	picture = GFX_news_event_005
+	
+	is_triggered_only = yes
+	
+	option = {
+		name = mimban.2.a
+		
+		ai_chance = {
+			factor = 1
+		}
+		
+	}
+}

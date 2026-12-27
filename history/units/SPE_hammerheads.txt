@@ -1,0 +1,14 @@
+﻿units = {
+	##### NAVAL UNITS #####
+	fleet = {
+		name = "Sanctioned Relief Force"			
+		naval_base = 6395 # Clydebank
+		task_force = {
+			name = "Senatorial Convoy One"
+			location = 1447 # Clydebank
+			ship = { name = "Lightmaker" definition = destroyer equipment = { ship_hull_light_2 = { amount = 1 owner = SPE version_name = "Hammerhead Corvette" } } }
+			ship = { name = "Amity's Arrow" definition = destroyer equipment = { ship_hull_light_2 = { amount = 1 owner = SPE version_name = "Hammerhead Corvette" } } }
+			ship = { name = "Duchess Senna" definition = destroyer equipment = { ship_hull_light_2 = { amount = 1 owner = SPE version_name = "Hammerhead Corvette" } } }
+		}
+	}
+}

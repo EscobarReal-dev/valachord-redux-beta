@@ -1,0 +1,39 @@
+characters = {	
+	MUN_hieronymus_scruff = {
+		name = "Hieronymus Scruff"
+		country_leader = {
+			desc = "POLITICS_SCRUFF_DESC"
+			ideology = imperial_subtype
+			traits = {  }
+		}
+		navy_leader = {
+			traits = { politically_connected tarkinist_officer emp_captain }
+			skill = 1
+			attack_skill = 1
+			defense_skill = 1
+			maneuvering_skill = 1
+			coordination_skill = 2
+		}
+		advisor = {
+			slot = navy_chief
+			idea_token = MUN_hieronymus_scruff_idea
+			ledger = navy
+			cost = 150
+				allowed = {
+					original_tag = MUN
+				}
+				traits = {
+					navy_chief_old_guard
+				}
+				ai_will_do = {
+					factor = 1.000
+				}
+		}
+		portraits = {
+			navy = {
+				large = "gfx/leaders/MUN/Hieronymus_Scruff.png"
+				small = "gfx/interface/ideas/MUN/Minister_Scruff.png"
+			}
+		}
+	}
+}

@@ -1,0 +1,119 @@
+KLV_LEGIT_power_balance = {
+	initial_value = -1
+	left_side = KLV_LEGIT_unlegitimized
+	right_side = KLV_LEGIT_legitimized
+	decision_category = kalevala_balance_of_power_cat
+	
+	### Neutral status
+	range = {
+		id = KLV_LEGIT_clan
+		min = -0.3
+		max = 0.3
+		modifier = {
+			political_power_factor = 0.1
+			stability_factor = 0.1
+		}
+		on_activate = {
+			set_country_flag = can_civil_war
+		}
+		on_deactivate = {
+		}
+	}
+	
+	side = {
+		id = KLV_LEGIT_unlegitimized
+		icon = GFX_bop_unrecognized
+		
+		range = {
+			id = KLV_LEGIT_unlegitimized_unrecognized
+			min = -1
+			max = -0.7
+			modifier = {
+				weekly_manpower = 100
+				political_power_factor = -0.2
+				stability_factor = -0.2
+				disabled_ideas = 1
+			}
+			on_activate = {
+				
+			}
+			on_deactivate = {
+				
+			}
+		}
+		range = {
+			id = KLV_LEGIT_unlegitimized_lesser_clan
+			min = -0.7
+			max = -0.3
+			modifier = {
+				weekly_manpower = 200
+				political_power_factor = -0.1
+				stability_factor = -0.1
+			}
+			on_activate = {
+				add_manpower = 10000
+			}
+			on_deactivate = {
+				
+			}
+		}
+	}
+	
+	side = {
+		id = KLV_LEGIT_legitimized
+		icon = GFX_bop_recognized
+		
+		range = {
+			id = KLV_LEGIT_legitimized_house
+			min = 0.3
+			max = 0.7
+			modifier = {
+				weekly_manpower = 250
+				political_power_factor = 0.15
+				stability_factor = 0.15
+			}
+			on_activate = {
+				country_event = MND_legit.1
+			}
+			on_deactivate = {
+				
+			}
+		}
+
+		range = {
+			id = KLV_LEGIT_legitimized_great_house
+			min = 0.7
+			max = 0.99
+			modifier = {
+				political_power_factor = 0.2
+				stability_factor = 0.2
+			}
+			on_activate = {
+				unlock_decision_tooltip = GRG_LEGIT_flout_darksaber
+				unlock_decision_tooltip = GRG_LEGIT_expand_powerbase
+				country_event = MND_legit.2
+				custom_effect_tooltip = MANDO_block_bop_decisions_tt
+			}
+			on_deactivate = {
+				
+			}
+		}
+
+		range = {
+			id = KLV_LEGIT_legitimized_mand_alor
+			min = 0.99
+			max = 1
+			modifier = {
+				political_power_factor = 0.2
+				stability_factor = 0.2
+			}
+			on_activate = {
+				unlock_decision_tooltip = KLV_LEGIT_reunite_mandalore
+			}
+			on_deactivate = {
+				
+			}
+		}
+
+	}
+}

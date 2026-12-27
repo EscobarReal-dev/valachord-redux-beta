@@ -1,0 +1,831 @@
+ideas = {
+
+	country = {
+	
+		kota_hates_cloning = {
+		
+			allowed = {
+				always = no
+			}
+			
+			allowed_civil_war = {
+				always = no
+			}
+			
+			removal_cost = -1
+			
+			picture = clone_animosity
+			
+			modifier = {
+				political_power_cost = 0.3
+				stability_factor = -0.2
+				war_support_factor = -0.2
+				army_advisor_cost_factor = 0.25
+				army_core_defence_factor = -0.25
+				army_core_attack_factor = -0.25
+				max_command_power = -25
+			}
+		}
+		
+		twilek_chafing = {
+		
+			allowed = {
+				always = no
+			}
+			
+			allowed_civil_war = {
+				always = no
+			}
+			
+			removal_cost = -1
+			
+			picture = fractured_clans
+			
+			modifier = {
+				recruitable_population_factor = -0.75
+				political_power_cost = 0.5
+				stability_factor = -0.3
+				army_core_defence_factor = -0.25
+				army_core_attack_factor = -0.25
+				max_command_power = -25
+			}
+		}
+	
+		kaminoan_simulators_idea = {
+		
+			allowed = {
+				always = no
+			}
+			
+			allowed_civil_war = {
+				always = no
+			}
+			
+			removal_cost = -1
+			
+			picture = kaminoan_simulators
+			
+			modifier = {
+				minimum_training_level = -0.1
+				max_training = 0.1
+				training_time_factor = -0.25
+				special_forces_training_time_factor = -0.15
+			}
+		}
+	
+		council_of_worlds1 = {
+			allowed = {
+				always = no
+			}
+			
+			allowed_civil_war = {
+				always = no
+			}
+			
+			removal_cost = -1
+			
+			picture = planetary_survey_division
+			
+			modifier = {
+				political_power_factor = 0.05
+				production_speed_buildings_factor = 0.05
+				autonomy_manpower_share = 0.05
+			}
+		}
+	
+		council_of_worlds2 = {
+			allowed = {
+				always = no
+			}
+			
+			allowed_civil_war = {
+				always = no
+			}
+			
+			removal_cost = -1
+			
+			picture = planetary_survey_division
+			
+			modifier = {
+				political_power_factor = 0.1
+				production_speed_buildings_factor = 0.1
+				autonomy_manpower_share = 0.1
+			}
+		}
+		
+		council_of_worlds3 = {
+			allowed = {
+				always = no
+			}
+			
+			allowed_civil_war = {
+				always = no
+			}
+			
+			removal_cost = -1
+			
+			picture = planetary_survey_division
+			
+			modifier = {
+				political_power_factor = 0.15
+				production_speed_buildings_factor = 0.15
+				autonomy_manpower_share = 0.15
+			}
+		}
+		
+		council_of_worlds4 = {
+			allowed = {
+				always = no
+			}
+			
+			allowed_civil_war = {
+				always = no
+			}
+			
+			removal_cost = -1
+			
+			picture = planetary_survey_division
+			
+			modifier = {
+				political_power_factor = 0.15
+				production_speed_buildings_factor = 0.15
+				autonomy_manpower_share = 0.15
+				army_core_attack_factor = 0.1
+				army_core_defence_factor = 0.1
+				global_building_slots = 1
+			}
+		}
+	
+		communications_blackout = {
+			allowed = {
+				always = no
+			}
+			
+			allowed_civil_war = {
+				always = no
+			}
+			
+			removal_cost = -1
+			
+			picture = generic_comlink_broken
+			
+			rule = {
+				can_join_factions = no
+			}
+			
+			modifier = {
+				join_faction_tension = 2
+				ai_get_ally_desire_factor = -1000
+				ai_join_ally_desire_factor = -1000
+				annex_cost_factor = -0.5
+			}
+		}
+		kota_idea_free_ryloth_trade = {
+			allowed = {
+				always = no
+			}
+			
+			allowed_civil_war = {
+				always = no
+			}
+			
+			removal_cost = -1
+			
+			picture = generic_air_manufacturer_3
+			
+			modifier = {
+				trade_opinion_factor = 0.15
+			}
+		}
+		vanguard_of_the_alliance = {
+			allowed = {
+				always = no
+			}
+			
+			allowed_civil_war = {
+				always = no
+			}
+			
+			removal_cost = -1
+			
+			picture = vanguard_of_the_alliance
+			
+			modifier = {
+				critical_receive_chance = -0.1
+				naval_coordination = 0.15
+				naval_critical_score_chance_factor = 0.1
+				naval_torpedo_hit_chance_factor = 0.1
+				army_attack_against_major_factor = 0.15
+				army_defence_against_major_factor = 0.15
+			}
+		}
+		fast_carriers = {
+			allowed = {
+				always = no
+			}
+			
+			allowed_civil_war = {
+				always = no
+			}
+			
+			removal_cost = -1
+			
+			picture = fast_carriers
+			
+			equipment_bonus = {
+				ship_hull_carrier_1 = {
+					maximum_speed = 0.10 instant = yes
+				}
+				ship_hull_carrier_2 = {
+					maximum_speed = 0.10 instant = yes
+				}
+				ship_hull_carrier_3 = {
+					maximum_speed = 0.10 instant = yes
+				}
+				ship_hull_carrier_conversion_bb = {
+					maximum_speed = 0.10 instant = yes
+				}
+				ship_hull_carrier_conversion_ca = {
+					maximum_speed = 0.10 instant = yes
+				}
+			}
+		}
+		
+		pantoran_civil_autonomy = {
+			allowed = {
+				always = no
+			}
+			
+			allowed_civil_war = {
+				always = no
+			}
+			
+			removal_cost = -1
+			
+			picture = pantoran_civil_autonomy
+			
+			modifier = {
+				war_support_factor = 0.05
+				stability_factor = 0.10
+				consumer_goods_factor = 0.05
+			}
+		}
+		
+		planetary_survey_division = {
+			allowed = {
+				always = no
+			}
+			
+			allowed_civil_war = {
+				always = no
+			}
+			
+			removal_cost = -1
+			
+			picture = planetary_survey_division
+			
+			modifier = {
+				non_core_manpower = 0.025
+				compliance_growth = 0.05
+				resistance_growth = -0.05
+			}
+		}
+		
+		underqualified_research_personnel = {
+			allowed = {
+				always = no
+			}
+			
+			allowed_civil_war = {
+				always = no
+			}
+			
+			removal_cost = -1
+			
+			picture = kota_research_debuff
+			
+			modifier = {
+				research_speed_factor = -0.35
+			}
+		}
+		
+		the_lone_jedi = {
+			allowed = {
+				always = no
+			}
+			
+			allowed_civil_war = {
+				always = no
+			}
+			
+			removal_cost = -1
+			
+			picture = the_lone_jedi
+			
+			modifier = {
+				political_power_factor = 0.15
+				
+			}
+		}
+		
+		last_bastion_of_republic = {
+			allowed = {
+				always = no
+			}
+			
+			allowed_civil_war = {
+				always = no
+			}
+			
+			removal_cost = -1
+			
+			picture = last_bastion_of_republic
+			
+			modifier = {
+				stability_factor = 0.25
+				army_core_defence_factor = 0.2
+				army_core_attack_factor = 0.2
+			}
+		}
+		
+		rein_in_local_cells_idea = {
+			allowed = {
+				always = no
+			}
+			
+			allowed_civil_war = {
+				always = no
+			}
+			
+			removal_cost = -1
+			
+			picture = last_bastion_of_republic
+			
+			modifier = {
+				republican_drift = 0.2
+				republican_acceptance = 85
+			}
+		}
+		
+		remnants_of_republic = {
+			allowed = {
+				always = no
+			}
+			
+			allowed_civil_war = {
+				always = no
+			}
+			
+			removal_cost = -1
+			
+			picture = remnants_of_republic
+			
+			modifier = {
+				stability_factor = 0.15
+				army_core_defence_factor = 0.1
+				army_core_attack_factor = 0.1
+			}
+		}
+
+		kota_endured_the_tyranny = {
+			allowed = {
+				always = no
+			}
+				
+			allowed_civil_war = {
+				always = no
+			}
+				
+			removal_cost = -1
+				
+			picture = kota_endured_the_tyranny
+				
+			modifier = {
+				
+				monthly_population = 1.5
+				non_core_manpower = 0.05
+				compliance_growth = 0.025
+				resistance_growth = -0.025
+					
+			}
+		}
+
+		army_training = {
+			allowed = {
+				always = no
+			}
+			
+			allowed_civil_war = {
+				always = no
+			}
+			
+			removal_cost = -1
+			
+			picture = rebel_officer_salute
+			
+			modifier = {
+				weekly_manpower = 1000
+				training_time_factor = -0.25
+			}
+			
+			equipment_bonus = {
+				infantry_equipment = {
+					build_cost_ic = -0.05 instant = yes
+				}
+				
+				support_equipment = {
+					build_cost_ic = -0.05 instant = yes
+				}
+			}
+		}
+		
+		fulcrum_intelligence = {
+			allowed = {
+				always = no
+			}
+			
+			allowed_civil_war = {
+				always = no
+			}
+			
+			removal_cost = -1
+			
+			picture = fulcrum_intelligence
+			
+			modifier = {
+				operative_slot = 1
+				intel_network_gain = 0.1
+				intel_network_gain_factor = 0.1
+			}
+		}
+		
+		fulcrum_intelligence_BASE_GAME = {
+			allowed = {
+				always = no
+			}
+			
+			allowed_civil_war = {
+				always = no
+			}
+			
+			removal_cost = -1
+			
+			picture = fulcrum_intelligence
+			
+			modifier = {
+				trade_opinion_factor = 0.1
+				recon_factor = 0.1
+				subversive_activites_upkeep = -0.05
+				foreign_subversive_activites = -0.05
+				resistance_damage_to_garrison_on_our_occupied_states = -0.05
+			}
+		}
+		
+		alderaanian_naval_engineers = {
+			allowed = {
+				always = no
+			}
+			
+			allowed_civil_war = {
+				always = no
+			}
+			
+			removal_cost = -1
+			
+			picture = alderaanian_naval_engineers
+			
+			modifier = {
+				production_speed_dockyard_factor = 0.15
+			}
+		}
+		
+		outer_rim_trade = {
+			allowed = {
+				always = no
+			}
+			
+			allowed_civil_war = {
+				always = no
+			}
+			
+			removal_cost = -1
+			
+			picture = outer_rim_trade
+			
+			modifier = {
+				trade_opinion_factor = 0.25
+			}
+		}
+		generals_army = {
+			allowed = {
+				always = no
+			}
+			
+			allowed_civil_war = {
+				always = no
+			}
+			
+			removal_cost = -1
+			
+			picture = generals_army
+			
+			modifier = {
+				army_attack_factor = 0.1
+				army_defence_factor = 0.1
+			}
+		}
+		bulwark_around_liberation = {
+			allowed = {
+				always = no
+			}
+			
+			allowed_civil_war = {
+				always = no
+			}
+			
+			removal_cost = -1
+			
+			picture = bulwark_liberation
+			
+			equipment_bonus = {
+				ship_hull_heavy_1 = {
+					armor_value = 0.2
+					reliability = 0.10
+				}
+			}
+		}
+		thorough_screening = {
+			allowed = {
+				always = no
+			}
+			
+			allowed_civil_war = {
+				always = no
+			}
+			
+			removal_cost = -1
+			
+			picture = thorough_screening
+			
+			modifier = {
+				screening_efficiency = 0.10
+			}
+		}
+		KOT_prepared_invasion = {
+			allowed = {
+				always = no
+			}
+			
+			allowed_civil_war = {
+				always = no
+			}
+
+			picture = planetary_invasion_planning
+			
+			removal_cost = -1
+			
+			modifier = {
+				custom_modifier_tooltip = KOT_prepared_invasion_tt
+			}
+		}
+		KOT_limited_cloning = {
+			allowed = {
+				always = no
+			}
+			
+			allowed_civil_war = {
+				always = no
+			}
+
+			picture = limited_cloning
+			
+			removal_cost = -1
+			
+			modifier = {
+				custom_modifier_tooltip = KOT_limited_cloning_tt
+			}
+		}
+	}
+	
+	aircraft_manufacturer = {
+		armco = {
+			allowed = {
+				original_TAG = KOT
+			}
+						
+			research_bonus = {
+				air_equipment = 0.15
+			}
+			
+			available = {
+				KOT = {
+					has_completed_focus = kot_seek_out_armco
+				}
+			}
+			
+			traits = { incom_aircraft }
+
+			ai_will_do = {
+				factor = 0
+			}
+		}
+	}
+
+	hidden_ideas = {
+		
+		
+		KAM_naval_invasion_planning = {
+			allowed = {
+				always = no
+			}
+			
+			allowed_civil_war = {
+				always = no
+			}
+			
+			removal_cost = -1
+			
+			modifier = {
+				naval_invasion_planning_bonus_speed = 0.25
+				naval_invasion_penalty = -0.05
+			}
+		}
+		KAM_ocean_combat_planning = {
+			allowed = {
+				always = no
+			}
+			
+			allowed_civil_war = {
+				always = no
+			}
+			
+			removal_cost = -1
+			
+			modifier = {
+				air_accidents_factor = -0.1
+				army_speed_factor = 0.05
+			}
+		}
+		KAM_urban_warfare_planning = {
+			allowed = {
+				always = no
+			}
+			
+			allowed_civil_war = {
+				always = no
+			}
+			
+			removal_cost = -1
+			
+			modifier = {
+				supply_consumption_factor = -0.05
+				no_supply_grace = 120
+			}
+		}
+		KAM_space_planning = {
+			allowed = {
+				always = no
+			}
+			
+			allowed_civil_war = {
+				always = no
+			}
+			
+			removal_cost = -1
+			
+			modifier = {
+				naval_coordination = 0.10
+				screening_efficiency = 0.1
+				naval_damage_factor = 0.05
+			}
+		}
+		KAM_space_spotting = {
+			allowed = {
+				always = no
+			}
+			
+			allowed_civil_war = {
+				always = no
+			}
+			
+			removal_cost = -1
+			
+			modifier = {
+				naval_detection = 0.1
+				spotting_chance = 0.1
+				naval_mines_effect_reduction = 0.12
+				naval_hit_chance = 0.05
+			}
+		}
+		KOT_limited_cloning_0 = {
+			name = KOT_limited_cloning
+			allowed = {
+				always = no
+			}
+			
+			allowed_civil_war = {
+				always = no
+			}
+			
+			removal_cost = -1
+			
+			modifier = {
+				civilian_factory_use = 5
+			}
+		}
+		KOT_limited_cloning_1 = {
+			name = KOT_limited_cloning
+			allowed = {
+				always = no
+			}
+			
+			allowed_civil_war = {
+				always = no
+			}
+			
+			removal_cost = -1
+			
+			modifier = {
+				civilian_factory_use = 10
+			}
+		}
+		KOT_limited_cloning_2 = {
+			name = KOT_limited_cloning
+			allowed = {
+				always = no
+			}
+			
+			allowed_civil_war = {
+				always = no
+			}
+			
+			removal_cost = -1
+			
+			modifier = {
+				civilian_factory_use = 15
+			}
+		}
+		KOT_limited_cloning_3 = {
+			name = KOT_limited_cloning
+			allowed = {
+				always = no
+			}
+			
+			allowed_civil_war = {
+				always = no
+			}
+			
+			removal_cost = -1
+			
+			modifier = {
+				civilian_factory_use = 20
+			}
+		}
+		KOT_limited_cloning_4 = {
+			name = KOT_limited_cloning
+			allowed = {
+				always = no
+			}
+			
+			allowed_civil_war = {
+				always = no
+			}
+			
+			#cancel = {
+			#	num_of_civilian_factories_available_for_projects > 0
+			#}
+			
+			removal_cost = -1
+			
+			modifier = {
+				civilian_factory_use = 25
+			}
+		}
+	}
+
+	industrial_concern = {
+		
+		understaffed_naval_production = {
+			allowed = {
+				always = no
+			}
+			
+			allowed_civil_war = {
+				always = no
+			}
+			
+			removal_cost = -1
+			
+			picture = understaffed_naval_production
+			
+			modifier = {
+				industrial_capacity_dockyard = -0.35
+				production_speed_buildings_factor = -0.15
+			}
+
+			allowed_to_remove = {
+				always = no
+			}
+		}
+	}
+}

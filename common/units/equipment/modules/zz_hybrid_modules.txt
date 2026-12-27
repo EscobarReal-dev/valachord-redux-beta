@@ -1,0 +1,20 @@
+# Hangar extra para naves capitais (hibridos battleship + carrier)
+equipment_modules = {
+	limit = { has_dlc = "Man the Guns" }
+
+	capital_ship_hangar = {
+		abbreviation = "sch"
+		category = ship_capital_hangar
+		gfx = ship_deck_space
+
+		add_stats = {
+			carrier_size = 10
+			build_cost_ic = 300
+		}
+		manpower = 250
+		multiply_stats = {
+			naval_speed = -0.03
+		}
+		dismantle_cost_ic = 100
+	}
+}

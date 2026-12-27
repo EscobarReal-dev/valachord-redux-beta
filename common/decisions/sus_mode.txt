@@ -1,0 +1,89 @@
+sus_mode = {
+	activate_sus_mode = {
+		fire_only_once = yes
+		
+		ai_will_do = {
+			factor = 0
+		}
+		
+		allowed = {
+			always = yes
+		}
+		
+		visible = {
+			date < 995.1.2
+			is_debug = yes
+		}
+		
+		complete_effect = {
+			ZZZ = {
+				set_variable = {
+					var = sus_mode
+					value = 1
+				}
+			}
+			hidden_effect = {
+				set_global_flag = sus_mode
+				MAS = {
+					add_naval_commander_role = {
+						character = MAS_danovan_lightspeed
+						skill = 5
+						attack_skill = 5
+						defense_skill = 5
+						planning_skill = 5
+						logistics_skill = 5
+					}
+					add_corps_commander_role = {
+						character = MAS_airpod_huddy
+						skill = 1
+						attack_skill = 9
+						defense_skill = 1
+						planning_skill = 1
+						logistics_skill = 9
+					}
+				}
+				HUT = {
+					add_corps_commander_role = {
+						character = HUT_ree_yees
+						traits = { jabbas_dog_walker }
+						skill = 1
+						attack_skill = 1
+						defense_skill = 1
+						planning_skill = 1
+						logistics_skill = 1
+					}
+				}
+				ORA = {
+					set_country_leader_portrait = {
+						portrait = GFX_portrait_sus_ram_fam
+					}
+				}
+				CSA = {
+					set_country_leader_portrait = {
+						portrait = GFX_portrait_sus_but_in_the_end
+					}
+					set_character_name = {
+						character = CSA_direx_board
+						name = "But In The End"
+					}
+					create_operative_leader = {
+						name = "It Doesn't Even Matter"
+						GFX = GFX_portrait_sus_it_doesnt_even_matter
+						traits = { operative_infiltrator }
+						bypass_recruitment = yes
+						nationalities = { CSA }
+					}
+				}
+				HUT = {
+					set_country_leader_portrait = {
+						portrait = GFX_portrait_sus_QUADANEETZA
+					}
+					set_character_name = {
+						character = HUT_hutt_council
+						name = "Ben Quadinaros"
+					}
+				}
+			}
+		}
+	}
+}

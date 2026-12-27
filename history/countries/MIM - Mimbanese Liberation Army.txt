@@ -1,0 +1,151 @@
+capital = 147
+
+oob = "Mimban"
+
+add_manpower = 70612
+
+set_politics = {
+	ruling_party = radical
+	elections_allowed = no
+}
+
+set_popularities = {
+	radical = 73
+	republican = 27
+}
+
+set_convoys = 9
+
+set_research_slots = 1
+
+set_stability = 0.53
+set_war_support = 0.42
+
+set_technology = {
+	infantry_weapons = 1
+	infantry_weapons1 = 1
+	tech_trucks = 1
+	gw_artillery = 1
+	interwar_antiair = 1
+	tech_recon = 1
+	tech_support = 1		
+	tech_engineers = 1
+	basic_train = 1
+}
+
+if = {
+	limit = {
+		has_dlc = "Man the Guns"
+	}
+	#set_naval_oob = 
+	set_technology = {
+		basic_naval_mines = 1
+		submarine_mine_laying = 1
+		early_ship_hull_light = 1
+		basic_ship_hull_light = 1
+		early_ship_hull_submarine = 1
+		basic_ship_hull_submarine = 1
+		early_ship_hull_cruiser = 1
+		basic_battery = 1
+		basic_dp_light_battery = 1
+		basic_cruiser_armor_scheme = 1
+		basic_torpedo = 1
+		basic_depth_charges = 1
+		coastal_defense_ships = 1
+		mtg_transport = 1
+	}
+	else = {
+		#set_naval_oob = 
+		set_technology = {
+			early_destroyer = 1
+			basic_destroyer = 1
+			early_light_cruiser = 1
+			early_submarine = 1
+			basic_submarine = 1
+			transport = 1
+		}
+	}
+}
+
+if = {
+	limit = { has_dlc = "By Blood Alone" }
+	#set_air_oob = 
+	set_technology = {
+		aa_lmg = 1
+		engines_1 = 1
+		
+		iw_small_airframe = 1
+		bba_early_transport_plane = 1
+	}
+	else = {
+		#set_air_oob = 
+		set_technology = {
+			early_fighter = 1
+			early_transport_plane = 1
+		}
+	}
+}
+
+if = {
+	limit = {
+		NOT = { has_dlc = "No Step Back" }
+	}
+	set_technology = {
+		gwtank = 1
+		basic_light_tank = 1
+	}
+}
+if = {
+	limit = {
+		has_dlc = "No Step Back"
+	}
+	set_technology = {
+		gwtank_chassis = 1
+		basic_light_tank_chassis = 1
+	}
+}
+
+
+add_ideas = {
+	service_by_requirement
+	war_economy
+	liberation_army
+	last_of_the_republic
+}
+
+#leaders
+recruit_character = MIM_iasento
+recruit_character = mim_bin_essada #- IMP
+
+#generals/admirals
+recruit_character = MIM_melirano
+
+#advisors
+
+#generics
+recruit_character = MIM_F3PO
+
+# avioes com designer
+if = {
+	limit = { has_dlc = "By Blood Alone" }
+	set_technology = {
+		aa_lmg = 1
+		engines_1 = 1
+		engines_2 = 1
+		iw_small_airframe = 1
+		basic_small_airframe = 1
+		survivability_studies = 1
+	}
+	create_equipment_variant = {
+		name = "A-wing"
+		type = small_plane_airframe_1
+		allow_without_tech = yes
+		modules = {
+			fixed_main_weapon_slot = light_mg_4x
+			engine_type_slot = engine_2_1x
+			special_type_slot_1 = armor_plate_small
+			special_type_slot_2 = self_sealing_fuel_tanks_small
+		}
+		icon = "GFX_jet_fighter_equipment_1_medium"
+	}
+}

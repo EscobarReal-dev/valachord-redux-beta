@@ -1,0 +1,5 @@
+sus_mode = {
+	priority = 0
+	icon = GFX_Decision_Category_Icon_People
+	picture = GFX_decision_category_sus_mode_picture
+}

@@ -1,0 +1,16 @@
+state={
+	id=18
+	name="STATE_18"
+	provinces={
+		87 298 487 713 889 973 1062 1634 
+	}
+	history = {
+		owner = EMP
+		buildings = {
+			infrastructure = 1
+		}
+	}
+	manpower=1264
+	state_category=rural
+	buildings_max_level_factor=1.000
+}

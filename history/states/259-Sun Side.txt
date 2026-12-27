@@ -1,0 +1,22 @@
+state = {
+	id = 259
+	name = "STATE_259"
+	provinces = {
+		13213 13214 13215 13210 13216 13211 13212
+	}
+	resources = {
+	}
+	history = {
+		owner = PAR
+		add_core_of = PAR
+		buildings = {
+
+
+
+		}
+
+	}
+	manpower = 214
+	state_category=rural
+	buildings_max_level_factor = 1.000
+}

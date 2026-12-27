@@ -1,0 +1,60 @@
+division_template = {
+	name = "Stormtrooper Brigade"
+
+	regiments = {
+		stormtrooper = { x = 0 y = 0 }
+		stormtrooper = { x = 0 y = 1 }
+		stormtrooper = { x = 0 y = 2 }
+		stormtrooper = { x = 1 y = 0 }
+		stormtrooper = { x = 1 y = 1 }
+	}
+	support = {
+		engineer = { x = 0 y = 0}
+	}
+	is_locked = yes
+}
+
+units = {
+	division= {
+		name = "252nd Stormtrooper Brigade"
+		location = 662
+		division_template = "Stormtrooper Brigade"
+		start_experience_factor = 0.6
+		start_equipment_factor = 1.0
+	}
+	division= {
+		name = "260th Stormtrooper Brigade"
+		location = 662
+		division_template = "Stormtrooper Brigade"
+		start_experience_factor = 0.6
+		start_equipment_factor = 1.0
+	}
+	division= {
+		name = "261st Stormtrooper Brigade"
+		location = 662
+		division_template = "Stormtrooper Brigade"
+		start_experience_factor = 0.6
+		start_equipment_factor = 1.0
+	}
+	division= {
+		name = "276th Stormtrooper Brigade"
+		location = 662
+		division_template = "Stormtrooper Brigade"
+		start_experience_factor = 0.6
+		start_equipment_factor = 1.0
+	}
+	division= {
+		name = "289th Stormtrooper Brigade"
+		location = 662
+		division_template = "Stormtrooper Brigade"
+		start_experience_factor = 0.6
+		start_equipment_factor = 1.0
+	}
+	division= {
+		name = "300th Stormtrooper Brigade"
+		location = 662
+		division_template = "Stormtrooper Brigade"
+		start_experience_factor = 0.6
+		start_equipment_factor = 1.0
+	}
+}

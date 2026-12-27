@@ -1,0 +1,330 @@
+spriteTypes = {
+	SpriteType = {
+		name = "GFX_idea_traits_strip"
+		texturefile = "gfx/interface/ideas/idea_traits_strip.dds"
+		noOfFrames = 25
+	}
+	SpriteType = {
+		name = "GFX_trait_tarkinist_officer"
+		texturefile = "gfx/interface/traits/trait_tarkinist.png"
+	}
+	SpriteType = {
+		name = "GFX_trait_sith"
+		texturefile = "gfx/interface/traits/trait_sith.png"
+	}
+	SpriteType = {
+		name = "GFX_trait_rebel_sympathizer"
+		texturefile = "gfx/interface/traits/trait_rebelsimp.png"
+	}
+	SpriteType = {
+		name = "GFX_trait_jedi_trait"
+		texturefile = "gfx/interface/traits/trait_jedi.png"
+	}
+	SpriteType = {
+		name = "GFX_trait_navy_clonewars_veteran"
+		texturefile = "gfx/interface/traits/trait_clonewarvet.png"
+	}
+	SpriteType = {
+		name = "GFX_trait_land_clonewars_veteran"
+		texturefile = "gfx/interface/traits/trait_clonewarvet1.png"
+	}
+	SpriteType = {
+		name = "GFX_trait_separatist_sympathizer"
+		texturefile = "gfx/interface/traits/trait_cis.png"
+	}
+	SpriteType = {
+		name = "GFX_trait_bounty_hunter"
+		texturefile = "gfx/interface/traits/trait_bountyhunter.png"
+	}
+	SpriteType = {
+		name = "GFX_trait_defender_of_the_core"
+		texturefile = "gfx/interface/traits/personal/trait_defender_of_the_core.dds"
+	}
+	SpriteType = {
+		name = "GFX_trait_prince_navy"
+		texturefile = "gfx/interface/traits/trait_prince.dds"
+	}
+	SpriteType = {
+		name = "GFX_trait_prince_land"
+		texturefile = "gfx/interface/traits/trait_prince.dds"
+	}
+	SpriteType = {
+		name = "GFX_trait_privateer"
+		texturefile = "gfx/interface/traits/trait_privateer.png"
+	}
+	SpriteType = {
+		name = "GFX_trait_blackthorn"
+		texturefile = "gfx/interface/traits/personal/trait_blackthorn.dds"
+	}
+	SpriteType = {
+		name = "GFX_trait_besbev"
+		texturefile = "gfx/interface/traits/personal/trait_besbev.dds"
+	}
+	SpriteType = {
+		name = "GFX_trait_algray_banneret"
+		texturefile = "gfx/interface/traits/personal/trait_algray_banneret.dds"
+	}
+	SpriteType = {
+		name = "GFX_trait_requud_banneret"
+		texturefile = "gfx/interface/traits/personal/trait_requud_banneret.dds"
+	}
+	SpriteType = {
+		name = "GFX_trait_galney_banneret"
+		texturefile = "gfx/interface/traits/personal/trait_galney_banneret.dds"
+	}
+	SpriteType = {
+		name = "GFX_trait_bastard"
+		texturefile = "gfx/interface/traits/personal/trait_bastard.dds"
+	}
+	SpriteType = {
+		name = "GFX_trait_tradelord"
+		texturefile = "gfx/interface/traits/personal/trait_tradelord.dds"
+	}
+	SpriteType = {
+		name = "GFX_trait_honorlord"
+		texturefile = "gfx/interface/traits/personal/trait_honorlord.dds"
+	}
+	SpriteType = {
+		name = "GFX_trait_navy_cocky"
+		texturefile = "gfx/interface/traits/personal/trait_cocky.dds"
+	}	
+	SpriteType = {
+		name = "GFX_trait_blue_lightsaber"
+		texturefile = "gfx/interface/traits/personal/trait_blue_lightsaber.dds"
+	}	
+	SpriteType = {
+		name = "GFX_trait_green_lightsaber"
+		texturefile = "gfx/interface/traits/personal/trait_green_lightsaber.dds"
+	}	
+	SpriteType = {
+		name = "GFX_trait_red_lightsaber"
+		texturefile = "gfx/interface/traits/personal/trait_red_lightsaber.dds"
+	}	
+	SpriteType = {
+		name = "GFX_trait_magenta_lightsaber"
+		texturefile = "gfx/interface/traits/personal/trait_magenta_lightsaber.dds"
+	}	
+	SpriteType = {
+		name = "GFX_trait_yellow_lightsaber"
+		texturefile = "gfx/interface/traits/personal/trait_yellow_lightsaber.dds"
+	}
+	SpriteType = {
+		name = "GFX_trait_darksaber"
+		texturefile = "gfx/interface/traits/personal/trait_darksaber.dds"
+	}
+	SpriteType = {
+		name = "GFX_trait_recent_feat"
+		texturefile = "gfx/interface/traits/personal/trait_recent_feat.dds"
+	}	
+	SpriteType = {
+		name = "GFX_trait_force_sensitive"
+		texturefile = "gfx/interface/traits/personal/trait_force_sensitive.dds"
+	}	
+	SpriteType = {
+		name = "GFX_trait_padawan"
+		texturefile = "gfx/interface/traits/personal/trait_padawan.dds"
+	}	
+	SpriteType = {
+		name = "GFX_trait_knight"
+		texturefile = "gfx/interface/traits/personal/trait_knight.dds"
+	}	
+	SpriteType = {
+		name = "GFX_trait_master"
+		texturefile = "gfx/interface/traits/personal/trait_master.dds"
+	}	
+	SpriteType = {
+		name = "GFX_trait_grand_master"
+		texturefile = "gfx/interface/traits/personal/trait_grand_master.dds"
+	}	
+	SpriteType = {
+		name = "GFX_trait_combat_droid"
+		texturefile = "gfx/interface/traits/personal/trait_combat_droid.dds"
+	}	
+	SpriteType = {
+		name = "GFX_trait_death_trooper"
+		texturefile = "gfx/interface/traits/personal/trait_death_trooper.dds"
+	}
+	SpriteType = {
+		name = "GFX_trait_exotic_hunter"
+		texturefile = "gfx/interface/traits/personal/trait_exotic_hunter.dds"
+	}
+	SpriteType = {
+		name = "GFX_trait_grappling_boa"
+		texturefile = "gfx/interface/traits/personal/trait_grappling_boa.dds"
+	}
+	SpriteType = {
+		name = "GFX_trait_incompetent"
+		texturefile = "gfx/interface/traits/personal/trait_incompetent.dds"
+	}
+	SpriteType = {
+		name = "GFX_trait_spice_addict"
+		texturefile = "gfx/interface/traits/personal/trait_spice_addict.dds"
+	}
+	SpriteType = {
+		name = "GFX_trait_spice_addict_navy"
+		texturefile = "gfx/interface/traits/personal/trait_spice_addict.dds"
+	}
+	SpriteType = {
+		name = "GFX_trait_supercommando"
+		texturefile = "gfx/interface/traits/personal/trait_supercommando.dds"
+	}
+	SpriteType = {
+		name = "GFX_trait_beskar_officer"
+		texturefile = "gfx/interface/traits/personal/trait_beskar_officer.dds"
+	}
+	SpriteType = {
+		name = "GFX_trait_bloodguard"
+		texturefile = "gfx/interface/traits/personal/trait_bloodguard.dds"
+	}
+	SpriteType = {
+		name = "GFX_trait_cuyvaldar_sergeant"
+		texturefile = "gfx/interface/traits/personal/trait_cuyvaldar_sergeant.dds"
+	}
+	SpriteType = {
+		name = "GFX_trait_duel_victor"
+		texturefile = "gfx/interface/traits/personal/trait_duel_victor.dds"
+	}
+	SpriteType = {
+		name = "GFX_trait_electrostaff_wielder"
+		texturefile = "gfx/interface/traits/personal/trait_electrostaff_wielder.dds"
+	}
+	SpriteType = {
+		name = "GFX_trait_handless"
+		texturefile = "gfx/interface/traits/personal/trait_handless.dds"
+	}
+	SpriteType = {
+		name = "GFX_trait_jetpack_specialist"
+		texturefile = "gfx/interface/traits/personal/trait_jetpack_specialist.dds"
+	}
+	SpriteType = {
+		name = "GFX_trait_mercenary"
+		texturefile = "gfx/interface/traits/personal/trait_mercenary.dds"
+	}
+	SpriteType = {
+		name = "GFX_trait_munitions_officer"
+		texturefile = "gfx/interface/traits/personal/trait_munitions_officer.dds"
+	}
+	SpriteType = {
+		name = "GFX_trait_nite_owl"
+		texturefile = "gfx/interface/traits/personal/trait_nite_owl.dds"
+	}
+	SpriteType = {
+		name = "GFX_trait_princes_sword"
+		texturefile = "gfx/interface/traits/personal/trait_princes_sword.dds"
+	}
+	SpriteType = {
+		name = "GFX_trait_stormtrooper_officer"
+		texturefile = "gfx/interface/traits/personal/trait_stormtrooper_officer.dds"
+	}
+	SpriteType = {
+		name = "GFX_trait_clone_officer"
+		texturefile = "gfx/interface/traits/personal/trait_clone_officer.dds"
+	}
+	SpriteType = {
+		name = "GFX_trait_scout_officer"
+		texturefile = "gfx/interface/traits/personal/trait_scout_officer.dds"
+	}
+	SpriteType = {
+		name = "GFX_trait_skull_leader"
+		texturefile = "gfx/interface/traits/personal/trait_skull_leader.dds"
+	}
+	SpriteType = {
+		name = "GFX_trait_trident_leader"
+		texturefile = "gfx/interface/traits/personal/trait_trident_leader.dds"
+	}
+	SpriteType = {
+		name = "GFX_trait_bariod"
+		texturefile = "gfx/interface/traits/personal/trait_bariod.dds"
+	}
+	SpriteType = {
+		name = "GFX_trait_cariod"
+		texturefile = "gfx/interface/traits/personal/trait_cariod.dds"
+	}
+	SpriteType = {
+		name = "GFX_trait_viscariod"
+		texturefile = "gfx/interface/traits/personal/trait_viscariod.dds"
+	}
+	SpriteType = {
+		name = "GFX_trait_mariod"
+		texturefile = "gfx/interface/traits/personal/trait_mariod.dds"
+	}
+	SpriteType = {
+		name = "GFX_trait_revolutionary_insanity"
+		texturefile = "gfx/interface/traits/personal/trait_revolutionary_insanity.dds"
+	}
+	SpriteType = {
+		name = "GFX_trait_two_tubes_army"
+		texturefile = "gfx/interface/traits/personal/trait_two_tubes.dds"
+	}
+	SpriteType = {
+		name = "GFX_trait_two_tubes_navy"
+		texturefile = "gfx/interface/traits/personal/trait_two_tubes.dds"
+	}
+	SpriteType = {
+		name = "GFX_trait_dreamer"
+		texturefile = "gfx/interface/traits/personal/trait_dreamer.dds"
+	}
+	SpriteType = {
+		name = "GFX_trait_cavern_angel"
+		texturefile = "gfx/interface/traits/personal/trait_cavern_angel.dds"
+	}
+	SpriteType = {
+		name = "GFX_trait_nebula"
+		texturefile = "gfx/interface/traits/personal/trait_nebula.dds"
+	}
+	SpriteType = {
+		name = "GFX_trait_frosthawk"
+		texturefile = "gfx/interface/traits/personal/trait_frosthawk.dds"
+	}
+	SpriteType = {
+		name = "GFX_trait_guardian_whills"
+		texturefile = "gfx/interface/traits/personal/trait_guardian_whills.dds"
+	}
+	SpriteType = {
+		name = "GFX_trait_staccato_lightning"
+		texturefile = "gfx/interface/traits/personal/trait_staccato_lightning.dds"
+	}
+	SpriteType = {
+		name = "GFX_trait_diatium_lightbow"
+		texturefile = "gfx/interface/traits/personal/trait_diatium_lightbow.dds"
+	}
+	SpriteType = {
+		name = "GFX_trait_militia_lieutenant"
+		texturefile = "gfx/interface/traits/personal/trait_militia_lieutenant.dds"
+	}
+	SpriteType = {
+		name = "GFX_trait_militia_general"
+		texturefile = "gfx/interface/traits/personal/trait_militia_general.dds"
+	}
+	
+
+	#Rank Traits
+	SpriteType = {
+		name = "GFX_trait_emp_commander"
+		texturefile = "gfx/interface/traits/trait_commander.png"
+	}
+	SpriteType = {
+		name = "GFX_trait_emp_commander_alt"
+		texturefile = "gfx/interface/traits/trait_commander.png"
+	}
+	SpriteType = {
+		name = "GFX_trait_emp_captain"
+		texturefile = "gfx/interface/traits/trait_captain.png"
+	}
+	SpriteType = {
+		name = "GFX_trait_emp_commodore"
+		texturefile = "gfx/interface/traits/trait_commodore.png"
+	}
+	SpriteType = {
+		name = "GFX_trait_emp_admiral"
+		texturefile = "gfx/interface/traits/trait_admiral.png"
+	}
+	SpriteType = {
+		name = "GFX_trait_emp_grand_admiral"
+		texturefile = "gfx/interface/traits/trait_grand_admiral.png"
+	}
+	SpriteType = {
+		name = "GFX_trait_emp_grand_a1dmiral"
+		texturefile = "gfx/interface/traits/trait_grand_admiral.png"
+	}
+}

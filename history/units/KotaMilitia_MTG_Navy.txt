@@ -1,0 +1,112 @@
+
+units = {
+	fleet = {
+		name = "Rishi Command"
+		naval_base = 1447
+		task_force = {
+			name = "First Task Force"
+			location = 1447
+			ship = {
+				name = "Liberation"
+				pride_of_the_fleet = yes
+				definition = battle_cruiser
+				equipment = {
+					ship_hull_heavy_1 = {
+						amount = 1
+						owner = KOT
+						version_name = "Liberation Class"
+					}
+				}
+			}
+			
+			ship = {
+				name = "Salvation"
+				definition = light_cruiser
+				equipment = {
+					ship_hull_cruiser_1 = {
+						amount = 1
+						owner = KOT
+						version_name = "Salvation Class"
+					}
+				}
+			}
+			
+			ship = {
+				name = "Intuition"
+				definition = destroyer
+				equipment = {
+					ship_hull_light_1 = {
+						amount = 1
+						owner = KOT
+						version_name = "Dornean Class"
+					}
+				}
+			}
+			
+			ship = {
+				name = "Remittance"
+				definition = destroyer
+				equipment = {
+					ship_hull_light_1 = {
+						amount = 1
+						owner = KOT
+						version_name = "Dornean Class"
+					}
+				}
+			}
+		}
+	}
+	fleet = {
+		name = "Outpost Fleet"
+		naval_base = 12607
+		task_force = {
+			name = "Second Task Force"
+			location = 12607			
+			ship = {
+				name = "Earnest"
+				definition = light_cruiser
+				equipment = {
+					ship_hull_cruiser_1 = {
+						amount = 1
+						owner = KOT
+						version_name = "Salvation Class"
+					}
+				}
+			}
+			ship = {
+				name = "Nightshift"
+				definition = destroyer
+				equipment = {
+					ship_hull_light_1 = {
+						amount = 1
+						owner = KOT
+						version_name = "Dornean Class"
+					}
+				}
+			}
+			
+			ship = {
+				name = "Retrograde"
+				definition = destroyer
+				equipment = {
+					ship_hull_light_1 = {
+						amount = 1
+						owner = KOT
+						version_name = "Dornean Class"
+					}
+				}
+			}
+			ship = {
+				name = "Alchemist"
+				definition = destroyer
+				equipment = {
+					ship_hull_light_1 = {
+						amount = 1
+						owner = KOT
+						version_name = "Dornean Class"
+					}
+				}
+			}
+		}
+	}
+}

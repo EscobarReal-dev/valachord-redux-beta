@@ -1,0 +1,136 @@
+characters = {
+	BSP_dominic_raynor = {
+		name = "Dominic Raynor"
+		portraits = {
+			#civilian = {
+			#	large = "gfx/leaders/BSP/Dominic_Raynor.png"
+			#}
+		}
+		country_leader = {
+			desc = ""
+			ideology = despotism
+			traits = {
+				hedonist
+			}	
+		}
+	}
+	BSP_lando_calrissian = {
+		name = "Lando Calrissian"
+		country_leader = {
+			desc = "POLITICS_LANDO_DESC"
+			ideology = trade_conglomerate
+		}
+		country_leader = {
+			desc = "POLITICS_LANDO_DESC"
+			ideology = republican_subtype
+		}
+		portraits = {
+			civilian = {
+				large = "gfx/leaders/BSP/Lando_Calrissian.png"
+			}
+		}
+	}
+	BSP_parliament_of_guilds = {
+		name = "Parliament of Guilds"
+		portraits = {
+			civilian = {
+				large = "gfx/leaders/ZZZ/Skeld.png"
+			}
+		}
+		country_leader = {
+			desc = ""
+			ideology = workers_guilds
+		}
+	}
+	BSP_exex = {
+		name = "Exex Administration"
+		portraits = {
+			civilian = {
+				large = "gfx/leaders/ZZZ/Skeld.png"
+			}
+		}
+		country_leader = {
+			desc = ""
+			ideology = corporatism
+		}
+	}
+	BSP_e3po = {
+		name = "E-3PO"
+		portraits = {
+			civilian = {
+				small = "gfx/interface/ideas/Minister_3PO-2.png"
+			}
+		}
+		advisor = {
+			slot = political_advisor
+			idea_token = BSP_e3po_advisor
+			ledger = civilian
+			cost = 150
+			allowed = {
+				original_tag = BSP
+			}
+			traits = {
+				droid_trait
+			}
+		}
+	}
+	#Counterfeit money machine ~ Thank you!
+	BSP_kydd_jersii = {
+		name = "Kydd Jersii"
+		advisor = {
+			slot = high_command
+			idea_token = BSP_kydd_jersii
+			ledger = army
+			cost = 150
+			allowed = {
+				original_tag = BSP
+			}
+			traits = {
+				army_infantry_2
+			}
+		}
+		portraits = {
+			army = {
+				small = GFX_idea_Generic_Bespin_Pilot_1
+			}
+		}
+	}
+	#Electric sports bra, sports bra, sports bra! ~ Sorry!
+	BSP_dikki_crickens = {
+		name = "Dikki Crickens"
+		advisor = {
+			slot = high_command
+			idea_token = BSP_dikki_crickens
+			ledger = army
+			cost = 150
+			allowed = {
+				original_tag = BSP
+			}
+			traits = {
+				army_regrouping_2
+			}
+		}
+		portraits = {
+			army = {
+				small = GFX_idea_Generic_Bespin_Pilot_1
+			}
+		}
+	}
+	BSP_lobot = {
+		corps_commander = {
+			traits = {  }
+			skill = 2
+			attack_skill = 1
+			defense_skill = 1
+			planning_skill = 4
+			logistics_skill = 3
+		}
+		name = "Lobot"
+		portraits = {
+			navy = {
+				large = "gfx/leaders/BSP/Lobert.png"
+				small = "gfx/interface/ideas/BSP/Minister_Lobot.png"
+			}
+		}
+	}
+}

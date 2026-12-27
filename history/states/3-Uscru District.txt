@@ -1,0 +1,25 @@
+state={
+	id=3
+	name="STATE_3"
+	provinces={
+		408 456 554 559 595 967 1276 1279 1289 1306 
+	}
+	state_category = megalopolis
+	history = {
+		owner = EMP
+		buildings = {
+			infrastructure = 3
+			industrial_complex = 1
+			arms_factory = 2
+			radar_station = 2
+			1289 = {
+				bunker = 3
+			}
+		}
+		add_dynamic_modifier = { modifier = bustling_ecumenopolis }
+		add_core_of = EMP
+		victory_points = { 1289 15 }
+	}
+	manpower=32735315
+	buildings_max_level_factor=1.000
+}

@@ -1,0 +1,22 @@
+state={
+	id=162
+	name="STATE_162"
+	provinces={
+		260 294 331 537 698 898 1046 1061 1193 1200 1204 1208 
+	}
+	history = {
+		owner = ORA
+		add_core_of = SAL
+		buildings = {
+			infrastructure = 2
+			898 = {
+				naval_base = 2
+				coastal_bunker = 1
+			}
+		}
+		victory_points = { 898 5 }
+	}
+	manpower=7598452
+	state_category=town
+	buildings_max_level_factor=1.000
+}

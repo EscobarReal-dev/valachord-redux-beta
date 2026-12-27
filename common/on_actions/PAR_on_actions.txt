@@ -1,0 +1,24 @@
+on_actions = {
+
+	on_monthly_PAR = {
+		effect = {
+			if = {
+				limit = {
+					has_completed_focus = PAR_the_spellhaus_raid
+					country_exists = PAR
+					NOT = {
+						has_country_flag = network_mission_active
+					}
+				}
+				random_list = {
+					40 = {
+						country_event = partisan_network.1
+					}
+					60 = {
+					}
+				}
+			}
+		}
+	}
+
+}

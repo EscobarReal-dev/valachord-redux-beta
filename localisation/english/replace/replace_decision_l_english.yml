@@ -1,0 +1,18 @@
+﻿l_english:
+ anti_communist_raids:0 "Anti-Radical Raids"
+ anti_communist_raids_desc:0 "We must crack down on radical elements in our worlds for the sake of long-term domestic stability. Their influence is too great, and may potentially become a problem to the government."
+ anti_fascist_raids:0 "Anti-Imperial Raids"
+ anti_fascist_raids_desc:0 "We must crack down on imperial elements in our worlds for the sake of long-term domestic stability. Their influence is too great, and may potentially become a problem to the state."
+ anti_republican_raids_desc:0 "We must crack down on republican elements in our worlds for the sake of long-term domestic stability. Their influence is too great, and may potentially become a problem to the state."
+ 
+ ban_fascist_party:0 "Ban Imperial Parties"
+ ban_fascist_party_desc:0 "In the current situation, allowing imperial sympathisers to continue to organize would undermine our ability to govern effectively. Drastic measures will need to be taken."
+ ban_republican_party:0 "Ban Republican Parties"
+ ban_republican_party_desc:0 "The parties keen on restoring the Galactic Republic have been a thorn in the side of our government for too long. Their insistence on the 'rights' of the individual undermines our efforts to create a better nation for the whole of our population."
+ ban_communist_party:0 "Ban Radical Parties"
+ ban_communist_party_desc:0 "The Radicals have been protesting against the government at every turn, sowing discontent and making it hard to govern. It is time to crack down on this."
+ 
+ institute_press_censorship_communist_state:0 "$institute_press_censorship_neutrality_state$"
+ institute_press_censorship_republican_state:0 "$institute_press_censorship_neutrality_state$"
+ institute_press_censorship_fascist_state:0 "$institute_press_censorship_neutrality_state$"
+ 

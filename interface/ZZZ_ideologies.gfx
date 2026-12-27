@@ -1,0 +1,16 @@
+spriteTypes = {
+	spriteType = {
+		name = "GFX_ideology_imperial_group"
+		texturefile = "gfx/interface/ideologies/imperial_group.png"
+	}
+
+	spriteType = {
+		name = "GFX_ideology_radical_group"
+		texturefile = "gfx/interface/ideologies/radical_group.png"
+	}
+
+	spriteType = {
+		name = "GFX_ideology_republican_group"
+		texturefile = "gfx/interface/ideologies/republican_group.png"
+	}
+}

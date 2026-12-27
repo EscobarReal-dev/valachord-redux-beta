@@ -1,0 +1,92 @@
+EMP_DD_HISTORICAL = {
+	name = "Imperial Corvettes"
+	
+	for_countries = { EMP SUL ORA KAE RYE LOT SCA KAM FED }
+	can_use = { always = yes }
+	type = ship
+	ship_types = { ship_hull_light destroyer }
+	
+	fallback_name = "IPV-%d"
+	
+	unique = {
+		"Acheron" "Agincourt" "Sovereign" "Tenacious" "Suppressor" "Ruiner" "Almirante"
+		"Centurion" "Dexterous" "Diomede" "Imperieuse" "Mercator" "Observateur" "Renown" "Scipion" "Scourge" "Spartiate"
+		"Caledonia" "Pius Dea" "Kestro" "Jinata" "Aleen" "Fandoris" "Harnaidan" "Mariunhus" "Vangelis" "SoruSuub" "Coronet"
+		"Rotorua" "Tyrena" "Phantom" "Kor Vella" "Stallion" "Fusilade" "Intruder" "Stinger" "Googar" "Phoenix"
+		"Assailer" "Corvus" "Impetuous" "Instigator" "King's Ransom" "Sargantuan" "Warhawk" "Blood Crow"
+		"Krayt's Honor" "Requiem" "Vector" "Auditor" "Bouncer" "Cutlass" "Daggerblade"
+		"Freejack" "Ranger" "Hammer"
+	}
+}
+
+EMP_C_HISTORICAL = {
+	name = "Imperial Frigates"
+	
+	for_countries = { EMP SUL ORA KAE RYE LOT SCA KAM FED }
+	can_use = { always = yes }
+	type = ship
+	ship_types = { ship_hull_cruiser light_cruiser heavy_cruiser }
+	
+	fallback_name = "IF-%d"
+	
+	unique = {
+		"Agility" "Aspirant" "Attentive" "Battler" "Encounter" "Executioner" "Fantome" "Formidable" "Impeccable" "Inveterate"
+		"Invincible" "Retribution" "Skirmisher" "Turmoil" "Vindictive" "Exemplar" "Aggressor" "Arrestor" "Defiant" "Vardos" 
+		"Mygeeto" "Jackal" "Muunilist" "Oracle" "Byss" "Sullust" "Naboo" "Corellia" "Malastare" "Ambition" "Blood Gutter"
+		"Counterpunch" "Dominant" "Hungry Ghost" "Integrity" "Jester" "Kingdom" "Lsumu" "Marduk" "Nexus" "Oculus" "Outpost"
+		"Perserverance" "Prism" "Nightcloak" "Sodrab" "Vigilant" "Xerxes" "Yaai" "Jumimi" "Pata"
+	}
+}
+
+EMP_BB_HISTORICAL = {
+	name = "Imperial Star Destroyers"
+	for_countries = { EMP SUL ORA KAE RYE LOT SCA KAM FED }
+	can_use = { always = yes }
+	type = ship
+	ship_types = { ship_hull_heavy ship_hull_dreadnought battle_cruiser battleship }
+	
+	fallback_name = "Star Destroyer %s"
+	
+	unique = {
+		"Dominator" "Sentinel" "Bombard" "Formidable" "Indomitable" "Implacable" "Illustrious" "Audacious" "Courageous" "Bulwark"
+		"Devastator" "Rapture" "Monarch" "Gauntlet" "Hunter" "Curruptor" "Crusader" "Gallant" "Harridan" "Warlord"
+		"Iron Fist" "Pestage" "Rampant" "Stalwart" "Strikefast" "Subjugator" "Tempest" "Wachtor" "Condemnation"
+		"Malicious" "Allecto" "Avenger" "Basilisk" "Chimaera" "Conquest" "Death's Head" "Judicator" "Mathayus" "Relentless"
+		"Stalker" "Thunderflare" "Tyrannic" "Tyrant" "Valorous" "Vehement" "Vengeance" "Visage" "Stormhawk" "Nemesis" "Bellicose"
+		"Adjudicator" "Brazen" "Herald" "Contemptor" "Interrogator" "Denunciator" "Eviscerator" "Tributum" "Retaliator" "Goliath"
+		"Imputator" "Unrepentant" "Ultimatum" "Indictor" "Recondite" "Mazzi"
+	}
+}
+
+EMP_CV_HISTORICAL = {
+	name = "Imperial Carriers"
+	
+	for_countries = { EMP SUL ORA KAE RYE LOT SCA KAM FED }
+	can_use = { always = yes }
+	type = ship
+	ship_types = { ship_hull_carrier carrier }
+	
+	fallback_name = "Carrier %s"
+	
+	unique = {
+		"Internuncio" "Emissary" "Glorious" "Abolisher" "Dallust" "Halberd" "Hininbirg" "Straasa" "Terrup" "Hyperion" 
+	}
+}
+
+EMP_SS_HISTORICAL = {
+	name = "Imperial Raiders"
+	
+	for_countries = { EMP SUL ORA KAE RYE LOT SCA KAM FED }
+	can_use = { always = yes }
+	type = ship
+	ship_types = { ship_hull_submarine submarine }
+	
+	fallback_name = "Freighter IM-%s"
+	
+	unique = {
+		"Aluma" "Antarra" "Armor" "Bezil" "Blackjack" "Bonderium" "Bredis" "Compassion" "Channel" "Deuterium"
+		"Doyle" "Electra" "Fairfax" "Fond Memory" "Foxcatch" "Furious" "Gladius" "Invictus" "Jade" "Kalree"
+		"Lacoda" "Lokvar" "Maria" "Mercurium" "Mercy" "Merte" "Myrenia" "Nazaar" "Nexus" "Nilos" "Omicron"
+		"Omlaut" "Orion" "Pamir" "Phantele" "Reef" "Rescue Riker" 
+	}
+}

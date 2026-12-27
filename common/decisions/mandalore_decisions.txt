@@ -1,0 +1,3694 @@
+mandalore_balance_of_power_cat = {
+	MND_LEGIT_reunite_mandalore = {
+	
+		icon = generic_mandalorian_helm
+		
+		cost = 300
+		
+		fire_only_once = yes
+		
+		available = {
+			MANDO_owns_all_mandalore = yes
+		}
+		
+		visible = {
+			is_power_balance_in_range = {
+				id = MND_LEGIT_power_balance
+				range > MND_LEGIT_legitimized_great_house
+			}
+		}
+		
+		complete_effect = {
+			remove_power_balance = {
+				id = MND_LEGIT_power_balance
+			}
+			MANDO_unite_mandalore_effect = yes
+		}
+	}
+	MND_LEGIT_flout_darksaber = {
+	
+		icon = generic_darksaber
+		
+		cost = 250
+		
+		fire_only_once = yes
+		days_remove = 90
+		
+		available = {
+			has_country_flag = darksaber_secured
+		}
+		
+		visible = {
+			is_power_balance_in_range = {
+				id = MND_LEGIT_power_balance
+				range > MND_LEGIT_legitimized_house
+			}
+		}
+		
+		remove_effect = {
+			add_power_balance_value = {
+				id = MND_LEGIT_power_balance
+				value = 0.3
+				tooltip_side = MND_LEGIT_legitimized
+			}
+		}
+	}
+	
+	MND_LEGIT_expand_powerbase = {
+	
+		icon = generic_people
+		
+		cost = 250
+		
+		fire_only_once = yes
+		days_remove = 180
+		
+		available = {
+			NOT = {
+				has_country_flag = darksaber_secured
+			}
+			num_of_controlled_states > 3
+		}
+		
+		visible = {
+			is_power_balance_in_range = {
+				id = MND_LEGIT_power_balance
+				range > MND_LEGIT_legitimized_house
+			}
+		}
+		
+		remove_effect = {
+			add_power_balance_value = {
+				id = MND_LEGIT_power_balance
+				value = 0.3
+				tooltip_side = MND_LEGIT_legitimized
+			}
+		}
+	}
+	
+	MND_LEGIT_dispatch_weapons = {
+	
+		icon = generic_prepare_civil_war
+		
+		days_re_enable = 60
+		
+		ai_will_do = {
+			base = -10
+			modifier = {
+				add = 50
+				has_idea = mandalore_civil_war_scars
+				has_equipment = { 
+					infantry_equipment > 1999
+				}
+			}
+			modifier = {
+				add = 50
+				has_idea = mandalorian_civil_war
+				has_equipment = { 
+					infantry_equipment > 3999
+				}
+			}
+		}
+		
+		visible = {
+			is_power_balance_in_range = {
+				id = MND_LEGIT_power_balance
+				range < MND_LEGIT_legitimized_great_house
+			}
+		}
+		
+		custom_cost_trigger = {
+			has_equipment = {
+				infantry_equipment > 749
+			}
+			has_political_power > 49.99
+		}
+		custom_cost_text = VALA_decision_cost_PP_50_INFANTRY_EQUIPMENT_750
+		
+		complete_effect = {
+			add_power_balance_value = {
+				id = MND_LEGIT_power_balance
+				value = 0.05
+				tooltip_side = MND_LEGIT_legitimized
+			}
+			hidden_effect = {
+				add_equipment_to_stockpile = {
+					type = infantry_equipment
+					amount = -750
+				}
+				add_political_power = -50
+			}
+		}
+	}
+	MND_LEGIT_warrior_prowess = {
+	
+		icon = generic_thermal_detonator
+		
+		days_re_enable = 120
+		
+		visible = {
+			is_power_balance_in_range = {
+				id = MND_LEGIT_power_balance
+				range < MND_LEGIT_legitimized_great_house
+			}
+		}
+		
+		custom_cost_trigger = {
+			has_army_experience > 24.99
+			has_political_power > 74.99
+		}
+		custom_cost_text = VALA_decision_cost_PP_75_ARMY_XP_25
+		
+		ai_will_do = {
+			base = 10
+		}
+		
+		complete_effect = {
+			add_power_balance_value = {
+				id = MND_LEGIT_power_balance
+				value = 0.1
+				tooltip_side = MND_LEGIT_legitimized
+			}
+			hidden_effect = {
+				army_experience = -25
+				add_political_power = -75
+			}
+		}
+	}
+	MND_LEGIT_pilot_prowess = {
+	
+		icon = mandalorian_fangs
+		
+		cost = 75
+		
+		days_re_enable = 120
+		
+		visible = {
+			is_power_balance_in_range = {
+				id = MND_LEGIT_power_balance
+				range < MND_LEGIT_legitimized_great_house
+			}
+		}
+		
+		custom_cost_trigger = {
+			has_air_experience > 24.99
+			has_political_power > 74.99
+		}
+		custom_cost_text = VALA_decision_cost_PP_75_AIR_XP_25
+		
+		ai_will_do = {
+			base = 10
+		}
+		
+		complete_effect = {
+			add_power_balance_value = {
+				id = MND_LEGIT_power_balance
+				value = 0.1
+				tooltip_side = MND_LEGIT_legitimized
+			}
+			hidden_effect = {
+				air_experience = -25
+				add_political_power = -75
+			}
+		}
+	}
+	MND_LEGIT_privateer_prowess = {
+		
+		icon = generic_naval
+	
+		cost = 75
+		
+		days_re_enable = 120
+		
+		visible = {
+			is_power_balance_in_range = {
+				id = MND_LEGIT_power_balance
+				range < MND_LEGIT_legitimized_great_house
+			}
+		}
+		
+		custom_cost_trigger = {
+			has_navy_experience > 24.99
+			has_political_power > 74.99
+		}
+		custom_cost_text = VALA_decision_cost_PP_75_NAVAL_XP_25
+		
+		ai_will_do = {
+			base = 10
+		}
+		
+		complete_effect = {
+			add_power_balance_value = {
+				id = MND_LEGIT_power_balance
+				value = 0.1
+				tooltip_side = MND_LEGIT_legitimized
+			}
+			hidden_effect = {
+				navy_experience = -25
+				add_political_power = -75
+			}
+		}
+	}
+	MND_LEGIT_strength_of_all = {
+		
+		days_re_enable = 365
+		
+		icon = generic_mandalorian_helm
+		
+		visible = {
+			is_power_balance_in_range = {
+				id = MND_LEGIT_power_balance
+				range < MND_LEGIT_legitimized_great_house
+			}
+		}
+		
+		custom_cost_trigger = {
+			has_army_experience > 24.99
+			has_air_experience > 24.99
+			has_navy_experience > 24.99
+			has_political_power > 149.99
+		}
+		custom_cost_text = VALA_decision_cost_PP_150_ARMY_XP_25_AIR_XP_25_NAVAL_XP_25
+		
+		ai_will_do = {
+			base = 10
+		}
+		
+		complete_effect = {
+			add_power_balance_value = {
+				id = MND_LEGIT_power_balance
+				value = 0.15
+				tooltip_side = MND_LEGIT_legitimized
+			}
+			hidden_effect = {
+				army_experience = -25
+				air_experience = -25
+				navy_experience = -25
+				add_political_power = -150
+			}
+		}
+	}
+	MND_LEGIT_debug = {
+		
+		cost = 1
+		
+		days_re_enable = 1
+		
+		available = {
+			is_debug = yes
+			is_ai = no
+		}
+		
+		visible = {
+			is_debug = yes
+		}
+		
+		ai_will_do = {
+			base = 10
+		}
+		
+		complete_effect = {
+			ROOT = {
+				add_power_balance_value = {
+					id = MND_LEGIT_power_balance
+					value = 0.3
+					tooltip_side = MND_LEGIT_legitimized
+				}
+			}
+		}
+	}
+}
+
+kalevala_balance_of_power_cat = {
+	KLV_LEGIT_reunite_mandalore = {
+	
+		icon = generic_mandalorian_helm
+		
+		cost = 300
+		
+		fire_only_once = yes
+		
+		available = {
+			MANDO_owns_all_mandalore = yes
+		}
+		
+		visible = {
+			is_power_balance_in_range = {
+				id = KLV_LEGIT_power_balance
+				range > KLV_LEGIT_legitimized_great_house
+			}
+		}
+		
+		complete_effect = {
+			remove_power_balance = {
+				id = KLV_LEGIT_power_balance
+			}
+			MANDO_unite_mandalore_effect = yes
+		}
+	}
+	
+	KLV_LEGIT_flout_darksaber = {
+	
+		icon = generic_darksaber
+		
+		cost = 250
+		
+		fire_only_once = yes
+		days_remove = 90
+		
+		available = {
+			has_country_flag = darksaber_secured
+		}
+		
+		visible = {
+			is_power_balance_in_range = {
+				id = KLV_LEGIT_power_balance
+				range > KLV_LEGIT_legitimized_house
+			}
+		}
+		
+		remove_effect = {
+			add_power_balance_value = {
+				id = KLV_LEGIT_power_balance
+				value = 0.3
+				tooltip_side = KLV_LEGIT_legitimized
+			}
+		}
+	}
+	
+	KLV_LEGIT_expand_powerbase = {
+	
+		icon = generic_people
+		
+		cost = 250
+		
+		fire_only_once = yes
+		days_remove = 180
+		
+		available = {
+			NOT = {
+				has_country_flag = darksaber_secured
+			}
+			num_of_controlled_states > 2
+		}
+		
+		visible = {
+			is_power_balance_in_range = {
+				id = KLV_LEGIT_power_balance
+				range > KLV_LEGIT_legitimized_house
+			}
+		}
+		
+		remove_effect = {
+			add_power_balance_value = {
+				id = KLV_LEGIT_power_balance
+				value = 0.3
+				tooltip_side = KLV_LEGIT_legitimized
+			}
+		}
+	}
+	
+	KLV_LEGIT_dispatch_weapons = {
+	
+		icon = generic_prepare_civil_war
+		
+		custom_cost_trigger = {
+			has_equipment = {
+				infantry_equipment > 749
+			}
+			has_political_power > 49.99
+		}
+		custom_cost_text = VALA_decision_cost_PP_50_INFANTRY_EQUIPMENT_750
+		
+		days_re_enable = 60
+		
+		ai_will_do = {
+			base = -10
+			modifier = {
+				add = 50
+				has_idea = mandalore_civil_war_scars
+				has_equipment = { 
+					infantry_equipment > 1999
+				}
+			}
+			modifier = {
+				add = 50
+				has_idea = mandalorian_civil_war
+				has_equipment = { 
+					infantry_equipment > 3999
+				}
+			}
+		}
+		
+		visible = {
+			is_power_balance_in_range = {
+				id = KLV_LEGIT_power_balance
+				range < KLV_LEGIT_legitimized_great_house
+			}
+		}
+		
+		complete_effect = {
+			add_power_balance_value = {
+				id = KLV_LEGIT_power_balance
+				value = 0.05
+				tooltip_side = MND_LEGIT_legitimized
+			}
+			hidden_effect = {
+				add_equipment_to_stockpile = {
+					type = infantry_equipment
+					amount = -750
+				}
+				add_political_power = -50
+			}
+		}
+	}
+	KLV_LEGIT_warrior_prowess = {
+		
+		icon = generic_thermal_detonator
+		
+		days_re_enable = 120
+		
+		visible = {
+			is_power_balance_in_range = {
+				id = KLV_LEGIT_power_balance
+				range < KLV_LEGIT_legitimized_great_house
+			}
+		}
+		custom_cost_trigger = {
+			has_army_experience > 24.99
+			has_political_power > 74.99
+		}
+		custom_cost_text = VALA_decision_cost_PP_75_ARMY_XP_25
+		
+		ai_will_do = {
+			base = 10
+		}
+		
+		complete_effect = {
+			add_power_balance_value = {
+				id = KLV_LEGIT_power_balance
+				value = 0.1
+				tooltip_side = KLV_LEGIT_legitimized
+			}
+			hidden_effect = {
+				army_experience = -25
+				add_political_power = -75
+			}
+		}
+	}
+	KLV_LEGIT_pilot_prowess = {
+		
+		icon = mandalorian_fangs
+		
+		days_re_enable = 120
+		
+		available = {
+			has_air_experience > 24.99
+		}
+		
+		visible = {
+			is_power_balance_in_range = {
+				id = KLV_LEGIT_power_balance
+				range < KLV_LEGIT_legitimized_great_house
+			}
+		}
+		
+		custom_cost_trigger = {
+			has_air_experience > 24.99
+			has_political_power > 74.99
+		}
+		custom_cost_text = VALA_decision_cost_PP_75_AIR_XP_25
+		
+		ai_will_do = {
+			base = 10
+		}
+		
+		complete_effect = {
+			add_power_balance_value = {
+				id = KLV_LEGIT_power_balance
+				value = 0.1
+				tooltip_side = KLV_LEGIT_legitimized
+			}
+			hidden_effect = {
+				air_experience = -25
+				add_political_power = -75
+			}
+		}
+	}
+	KLV_LEGIT_privateer_prowess = {
+		
+		icon = generic_naval
+		
+		days_re_enable = 120
+		
+		visible = {
+			is_power_balance_in_range = {
+				id = KLV_LEGIT_power_balance
+				range < KLV_LEGIT_legitimized_great_house
+			}
+		}
+		
+		custom_cost_trigger = {
+			has_navy_experience > 24.99
+			has_political_power > 74.99
+		}
+		custom_cost_text = VALA_decision_cost_PP_75_NAVAL_XP_25
+		
+		ai_will_do = {
+			base = 10
+		}
+		
+		complete_effect = {
+			add_power_balance_value = {
+				id = KLV_LEGIT_power_balance
+				value = 0.1
+				tooltip_side = KLV_LEGIT_legitimized
+			}
+			hidden_effect = {
+				navy_experience = -25
+				add_political_power = -75
+			}
+		}
+	}
+	KLV_LEGIT_strength_of_all = {
+		
+		icon = generic_mandalorian_helm
+		
+		days_re_enable = 365
+		
+		visible = {
+			is_power_balance_in_range = {
+				id = KLV_LEGIT_power_balance
+				range < KLV_LEGIT_legitimized_great_house
+			}
+		}
+		custom_cost_trigger = {
+			has_army_experience > 24.99
+			has_air_experience > 24.99
+			has_navy_experience > 24.99
+			has_political_power > 149.99
+		}
+		custom_cost_text = VALA_decision_cost_PP_150_ARMY_XP_25_AIR_XP_25_NAVAL_XP_25
+		
+		ai_will_do = {
+			base = 10
+		}
+		
+		complete_effect = {
+			add_power_balance_value = {
+				id = KLV_LEGIT_power_balance
+				value = 0.15
+				tooltip_side = KLV_LEGIT_legitimized
+			}
+			hidden_effect = {
+				army_experience = -25
+				air_experience = -25
+				navy_experience = -25
+				add_political_power = -150
+			}
+		}
+	}
+	KLV_LEGIT_debug = {
+		
+		cost = 1
+		
+		days_re_enable = 1
+		
+		available = {
+			is_debug = yes
+			is_ai = no
+		}
+		
+		visible = {
+			is_debug = yes
+		}
+		
+		ai_will_do = {
+			base = 10
+		}
+		
+		complete_effect = {
+			ROOT = {
+				add_power_balance_value = {
+					id = KLV_LEGIT_power_balance
+					value = 0.3
+					tooltip_side = KLV_LEGIT_legitimized
+				}
+			}
+		}
+	}
+}
+
+
+mandalore_darksaber_cat = {
+	MANDO_darksaber_mission_dathomir = {
+		fire_only_once = no
+		
+		icon = generic_darksaber
+		
+		cost = 200
+		
+		days_re_enable = 50
+		
+		allowed = {
+			OR = {
+				original_tag = MND
+				original_tag = CRD
+				original_tag = GRG
+				original_tag = KLV
+				original_tag = KWN
+			}
+		}
+		
+		visible = {
+			has_country_flag = darksaber_hunter
+			NOT = {
+				CRD = {
+					has_completed_focus = CRD_the_darker_lord
+				}
+			}
+		}
+		
+		
+		available = {
+			NOT = {
+				has_country_flag = darksaber_secured
+			}
+		}
+		highlight_states = {
+			highlight_state_targets = {
+				state = 123			
+			}
+		}
+		
+		complete_effect = {
+			custom_effect_tooltip = dathomir_mission_tt
+			hidden_effect = {
+				if = {
+					limit = {
+						has_idea = MND_fett_cuyval_dar_spirit
+					}
+					country_event = mnd_legit.3
+					else_if = {
+						limit = {
+							has_idea = KLV_darksaber_reclamation
+						}
+						random_list = {
+							1 = {
+								#Mission Failed
+								country_event = mnd_legit.4
+							}
+							2 = {
+								#Mission Succeed
+								country_event = mnd_legit.5
+							}
+						}
+					}
+					else = {
+						random_list = {
+							2 = {
+								#Mission Failed
+								country_event = mnd_legit.4
+							}
+							1 = {
+								#Mission Succeed
+								country_event = mnd_legit.5
+							}
+						}
+					}
+				}
+			}
+		}
+	}
+	#Concordia Mission
+	MANDO_darksaber_mission_concordia = {
+		fire_only_once = no
+		
+		icon = generic_darksaber
+		
+		cost = 200
+		
+		days_re_enable = 50
+		
+		allowed = {
+			OR = {
+				original_tag = MND
+				original_tag = GRG
+				original_tag = KLV
+				original_tag = KWN
+			}
+		}
+		
+		visible = {
+			has_country_flag = darksaber_hunter
+			CRD = {
+				has_country_flag = darksaber_secured
+			}
+		}
+		
+		available = {
+			NOT = {
+				has_country_flag = darksaber_secured
+			}
+		}
+		
+		highlight_states = {
+			highlight_state_targets = {
+				state = 250			
+			}
+		}
+		
+		complete_effect = {
+			custom_effect_tooltip = concordia_mission_tt
+			hidden_effect = {
+				if = {
+					limit = {
+						has_idea = MND_fett_cuyval_dar_spirit
+					}
+					country_event = mnd_legit.3
+					else_if = {
+						limit = {
+							has_idea = KLV_darksaber_reclamation
+						}
+						random_list = {
+							1 = {
+								#Mission Failed
+								country_event = mnd_legit.4
+							}
+							2 = {
+								#Mission Succeed
+								country_event = mnd_legit.5
+							}
+						}
+					}
+					else = {
+						random_list = {
+							2 = {
+								#Mission Failed
+								country_event = mnd_legit.4
+							}
+							1 = {
+								#Mission Succeed
+								country_event = mnd_legit.5
+							}
+						}
+					}
+				}
+			}
+		}
+	}
+}
+
+krownest_balance_of_power_cat = {
+	KWN_LEGIT_reunite_mandalore = {
+	
+		icon = generic_mandalorian_helm
+		
+		cost = 300
+		
+		fire_only_once = yes
+		
+		available = {
+			MANDO_owns_all_mandalore = yes
+		}
+		
+		visible = {
+			is_power_balance_in_range = {
+				id = KWN_LEGIT_power_balance
+				range > KWN_LEGIT_legitimized_great_house
+			}
+		}
+		
+		complete_effect = {
+			remove_power_balance = {
+				id = KWN_LEGIT_power_balance
+			}
+			MANDO_unite_mandalore_effect = yes
+		}
+	}
+	
+	KWN_LEGIT_flout_darksaber = {
+	
+		icon = generic_darksaber
+		
+		cost = 250
+		
+		fire_only_once = yes
+		days_remove = 90
+		
+		available = {
+			has_country_flag = darksaber_secured
+		}
+		
+		visible = {
+			is_power_balance_in_range = {
+				id = KWN_LEGIT_power_balance
+				range > KWN_LEGIT_legitimized_house
+			}
+		}
+		
+		remove_effect = {
+			add_power_balance_value = {
+				id = KWN_LEGIT_power_balance
+				value = 0.3
+				tooltip_side = KWN_LEGIT_legitimized
+			}
+		}
+	}
+	
+	KWN_LEGIT_expand_powerbase = {
+	
+		icon = generic_people
+		
+		cost = 250
+		
+		fire_only_once = yes
+		days_remove = 180
+		
+		available = {
+			NOT = {
+				has_country_flag = darksaber_secured
+			}
+			num_of_controlled_states > 2
+		}
+		
+		visible = {
+			is_power_balance_in_range = {
+				id = KWN_LEGIT_power_balance
+				range > KWN_LEGIT_legitimized_house
+			}
+		}
+		
+		remove_effect = {
+			add_power_balance_value = {
+				id = KWN_LEGIT_power_balance
+				value = 0.3
+				tooltip_side = KWN_LEGIT_legitimized
+			}
+		}
+	}
+	
+	KWN_LEGIT_dispatch_weapons = {
+		
+		icon = generic_prepare_civil_war
+		
+		custom_cost_trigger = {
+			has_equipment = {
+				infantry_equipment > 749
+			}
+			has_political_power > 49.99
+		}
+		custom_cost_text = VALA_decision_cost_PP_50_INFANTRY_EQUIPMENT_750
+		
+		days_re_enable = 60
+		
+		visible = {
+			is_power_balance_in_range = {
+				id = KWN_LEGIT_power_balance
+				range < KWN_LEGIT_legitimized_great_house
+			}
+		}
+		
+		ai_will_do = {
+			base = -10
+			modifier = {
+				add = 50
+				has_idea = mandalore_civil_war_scars
+				has_equipment = { 
+					infantry_equipment > 1999
+				}
+			}
+			modifier = {
+				add = 50
+				has_idea = mandalorian_civil_war
+				has_equipment = { 
+					infantry_equipment > 3999
+				}
+			}
+		}
+		
+		complete_effect = {
+			add_power_balance_value = {
+				id = KWN_LEGIT_power_balance
+				value = 0.05
+				tooltip_side = KWN_LEGIT_legitimized
+			}
+			hidden_effect = {
+				add_equipment_to_stockpile = {
+					type = infantry_equipment
+					amount = -750
+				}
+				add_political_power = -50
+			}
+		}
+	}
+	KWN_LEGIT_warrior_prowess = {
+		
+		icon = generic_thermal_detonator
+		
+		days_re_enable = 120
+		
+		visible = {
+			is_power_balance_in_range = {
+				id = KWN_LEGIT_power_balance
+				range < KWN_LEGIT_legitimized_great_house
+			}
+		}
+		
+		custom_cost_trigger = {
+			has_army_experience > 24.99
+			has_political_power > 74.99
+		}
+		custom_cost_text = VALA_decision_cost_PP_75_ARMY_XP_25
+		
+		ai_will_do = {
+			base = 10
+		}
+		
+		complete_effect = {
+			add_power_balance_value = {
+				id = KWN_LEGIT_power_balance
+				value = 0.1
+				tooltip_side = KWN_LEGIT_legitimized
+			}
+			hidden_effect = {
+				army_experience = -25
+				add_political_power = -75
+			}
+		}
+	}
+	KWN_LEGIT_pilot_prowess = {
+		
+		icon = mandalorian_fangs
+		
+		days_re_enable = 120
+		
+		visible = {
+			is_power_balance_in_range = {
+				id = KWN_LEGIT_power_balance
+				range < KWN_LEGIT_legitimized_great_house
+			}
+		}
+		custom_cost_trigger = {
+			has_air_experience > 24.99
+			has_political_power > 74.99
+		}
+		custom_cost_text = VALA_decision_cost_PP_75_AIR_XP_25
+		
+		ai_will_do = {
+			base = 10
+		}
+		
+		complete_effect = {
+			add_power_balance_value = {
+				id = KWN_LEGIT_power_balance
+				value = 0.1
+				tooltip_side = KWN_LEGIT_legitimized
+			}
+			hidden_effect = {
+				air_experience = -25
+				add_political_power = -75
+			}
+		}
+	}
+	KWN_LEGIT_privateer_prowess = {
+		
+		icon = generic_naval
+		
+		days_re_enable = 120
+		
+		visible = {
+			is_power_balance_in_range = {
+				id = KWN_LEGIT_power_balance
+				range < KWN_LEGIT_legitimized_great_house
+			}
+		}
+		
+		custom_cost_trigger = {
+			has_navy_experience > 24.99
+			has_political_power > 74.99
+		}
+		custom_cost_text = VALA_decision_cost_PP_75_NAVAL_XP_25
+		
+		ai_will_do = {
+			base = 10
+		}
+		
+		complete_effect = {
+			add_power_balance_value = {
+				id = KWN_LEGIT_power_balance
+				value = 0.1
+				tooltip_side = KWN_LEGIT_legitimized
+			}
+			hidden_effect = {
+				navy_experience = -25
+				add_political_power = -75
+			}
+		}
+	}
+	KWN_LEGIT_strength_of_all = {
+	
+		icon = generic_mandalorian_helm
+		
+		days_re_enable = 365
+		
+		visible = {
+			is_power_balance_in_range = {
+				id = KWN_LEGIT_power_balance
+				range < KWN_LEGIT_legitimized_great_house
+			}
+		}
+		
+		custom_cost_trigger = {
+			has_army_experience > 24.99
+			has_air_experience > 24.99
+			has_navy_experience > 24.99
+			has_political_power > 149.99
+		}
+		custom_cost_text = VALA_decision_cost_PP_150_ARMY_XP_25_AIR_XP_25_NAVAL_XP_25
+		
+		ai_will_do = {
+			base = 10
+		}
+		
+		complete_effect = {
+			add_power_balance_value = {
+				id = KWN_LEGIT_power_balance
+				value = 0.15
+				tooltip_side = KWN_LEGIT_legitimized
+			}
+			hidden_effect = {
+				army_experience = -25
+				air_experience = -25
+				navy_experience = -25
+				add_political_power = -150
+			}
+		}
+	}
+	KWN_LEGIT_debug = {
+		
+		cost = 1
+		
+		days_re_enable = 1
+		
+		available = {
+			is_debug = yes
+			is_ai = no
+		}
+		
+		visible = {
+			is_debug = yes
+		}
+		
+		ai_will_do = {
+			base = 10
+		}
+		
+		complete_effect = {
+			ROOT = {
+				add_power_balance_value = {
+					id = KWN_LEGIT_power_balance
+					value = 0.3
+					tooltip_side = KWN_LEGIT_legitimized
+				}
+			}
+		}
+	}
+}
+concordia_balance_of_power_cat = {
+	CRD_LEGIT_reunite_mandalore = {
+	
+		icon = generic_mandalorian_helm
+		
+		cost = 300
+		
+		fire_only_once = yes
+		
+		available = {
+			MANDO_owns_all_mandalore = yes
+		}
+		
+		visible = {
+			is_power_balance_in_range = {
+				id = CRD_LEGIT_power_balance
+				range > CRD_LEGIT_legitimized_great_house
+			}
+		}
+		
+		complete_effect = {
+			remove_power_balance = {
+				id = CRD_LEGIT_power_balance
+			}
+			MANDO_unite_mandalore_effect = yes
+		}
+	}
+	
+	CRD_LEGIT_flout_darksaber = {
+	
+		icon = generic_darksaber
+		
+		cost = 250
+		
+		fire_only_once = yes
+		days_remove = 90
+		
+		available = {
+			has_country_flag = darksaber_secured
+		}
+		
+		visible = {
+			is_power_balance_in_range = {
+				id = CRD_LEGIT_power_balance
+				range > CRD_LEGIT_legitimized_house
+			}
+		}
+		
+		remove_effect = {
+			add_power_balance_value = {
+				id = CRD_LEGIT_power_balance
+				value = 0.3
+				tooltip_side = CRD_LEGIT_legitimized
+			}
+		}
+	}
+	
+	CRD_LEGIT_expand_powerbase = {
+	
+		icon = generic_people
+		
+		cost = 250
+		
+		fire_only_once = yes
+		days_remove = 180
+		
+		available = {
+			NOT = {
+				has_country_flag = darksaber_secured
+			}
+			num_of_controlled_states > 2
+		}
+		
+		visible = {
+			is_power_balance_in_range = {
+				id = CRD_LEGIT_power_balance
+				range > CRD_LEGIT_legitimized_house
+			}
+		}
+		
+		remove_effect = {
+			add_power_balance_value = {
+				id = CRD_LEGIT_power_balance
+				value = 0.3
+				tooltip_side = CRD_LEGIT_legitimized
+			}
+		}
+	}
+	
+	CRD_LEGIT_dispatch_weapons = {
+	
+		icon = generic_prepare_civil_war
+		
+		custom_cost_trigger = {
+			has_equipment = {
+				infantry_equipment > 749
+			}
+			has_political_power > 49.99
+		}
+		custom_cost_text = VALA_decision_cost_PP_50_INFANTRY_EQUIPMENT_750
+		
+		days_re_enable = 60
+		
+		visible = {
+			is_power_balance_in_range = {
+				id = CRD_LEGIT_power_balance
+				range < CRD_LEGIT_legitimized_great_house
+			}
+		}
+		
+		ai_will_do = {
+			base = -10
+			modifier = {
+				add = 50
+				has_idea = mandalore_civil_war_scars
+				has_equipment = { 
+					infantry_equipment > 1999
+				}
+			}
+			modifier = {
+				add = 50
+				has_idea = mandalorian_civil_war
+				has_equipment = { 
+					infantry_equipment > 3999
+				}
+			}
+		}
+		
+		complete_effect = {
+			add_power_balance_value = {
+				id = CRD_LEGIT_power_balance
+				value = 0.05
+				tooltip_side = CRD_LEGIT_legitimized
+			}
+			hidden_effect = {
+				add_equipment_to_stockpile = {
+					type = infantry_equipment
+					amount = -750
+				}
+				add_political_power = -50
+			}
+		}
+	}
+	CRD_LEGIT_warrior_prowess = {
+		
+		icon = generic_thermal_detonator
+		
+		days_re_enable = 120
+		
+		visible = {
+			is_power_balance_in_range = {
+				id = CRD_LEGIT_power_balance
+				range < CRD_LEGIT_legitimized_great_house
+			}
+		}
+		custom_cost_trigger = {
+			has_army_experience > 24.99
+			has_political_power > 74.99
+		}
+		custom_cost_text = VALA_decision_cost_PP_75_ARMY_XP_25
+		
+		ai_will_do = {
+			base = 10
+		}
+		
+		complete_effect = {
+			add_power_balance_value = {
+				id = CRD_LEGIT_power_balance
+				value = 0.1
+				tooltip_side = CRD_LEGIT_legitimized
+			}
+			hidden_effect = {
+				army_experience = -25
+				add_political_power = -75
+			}
+		}
+	}
+	CRD_LEGIT_pilot_prowess = {
+		
+		icon = mandalorian_fangs
+		
+		days_re_enable = 120
+		
+		visible = {
+			is_power_balance_in_range = {
+				id = CRD_LEGIT_power_balance
+				range < CRD_LEGIT_legitimized_great_house
+			}
+		}
+		custom_cost_trigger = {
+			has_air_experience > 24.99
+			has_political_power > 74.99
+		}
+		custom_cost_text = VALA_decision_cost_PP_75_AIR_XP_25
+		
+		ai_will_do = {
+			base = 10
+		}
+		
+		complete_effect = {
+			add_power_balance_value = {
+				id = CRD_LEGIT_power_balance
+				value = 0.1
+				tooltip_side = CRD_LEGIT_legitimized
+			}
+			hidden_effect = {
+				air_experience = -25
+				add_political_power = -75
+			}
+		}
+	}
+	CRD_LEGIT_privateer_prowess = {
+		
+		icon = generic_naval
+		
+		days_re_enable = 120
+		
+		visible = {
+			is_power_balance_in_range = {
+				id = CRD_LEGIT_power_balance
+				range < CRD_LEGIT_legitimized_great_house
+			}
+		}
+		custom_cost_trigger = {
+			has_navy_experience > 24.99
+			has_political_power > 74.99
+		}
+		custom_cost_text = VALA_decision_cost_PP_75_NAVAL_XP_25
+		
+		ai_will_do = {
+			base = 10
+		}
+		
+		complete_effect = {
+			add_power_balance_value = {
+				id = CRD_LEGIT_power_balance
+				value = 0.1
+				tooltip_side = CRD_LEGIT_legitimized
+			}
+			hidden_effect = {
+				navy_experience = -25
+				add_political_power = -75
+			}
+		}
+	}
+	CRD_LEGIT_strength_of_all = {
+		
+		icon = generic_mandalorian_helm
+		
+		days_re_enable = 365
+		
+		visible = {
+			is_power_balance_in_range = {
+				id = CRD_LEGIT_power_balance
+				range < CRD_LEGIT_legitimized_great_house
+			}
+		}
+		custom_cost_trigger = {
+			has_army_experience > 24.99
+			has_air_experience > 24.99
+			has_navy_experience > 24.99
+			has_political_power > 149.99
+		}
+		custom_cost_text = VALA_decision_cost_PP_150_ARMY_XP_25_AIR_XP_25_NAVAL_XP_25
+		
+		ai_will_do = {
+			base = 10
+		}
+		
+		complete_effect = {
+			add_power_balance_value = {
+				id = CRD_LEGIT_power_balance
+				value = 0.15
+				tooltip_side = CRD_LEGIT_legitimized
+			}
+			hidden_effect = {
+				army_experience = -25
+				air_experience = -25
+				navy_experience = -25
+				add_political_power = -150
+			}
+		}
+	}
+	CRD_LEGIT_debug = {
+		
+		cost = 1
+		
+		days_re_enable = 1
+		
+		available = {
+			is_debug = yes
+			is_ai = no
+		}
+		
+		visible = {
+			is_debug = yes
+		}
+		
+		ai_will_do = {
+			base = 10
+		}
+		
+		complete_effect = {
+			ROOT = {
+				add_power_balance_value = {
+					id = CRD_LEGIT_power_balance
+					value = 0.3
+					tooltip_side = CRD_LEGIT_legitimized
+				}
+			}
+		}
+	}
+}
+gargon_balance_of_power_cat = {
+	GRG_LEGIT_reunite_mandalore = {
+	
+		icon = generic_mandalorian_helm
+		
+		cost = 300
+		
+		fire_only_once = yes
+		
+		available = {
+			MANDO_owns_all_mandalore = yes
+		}
+		
+		visible = {
+			is_power_balance_in_range = {
+				id = GRG_LEGIT_power_balance
+				range > GRG_LEGIT_legitimized_great_house
+			}
+		}
+		
+		complete_effect = {
+			remove_power_balance = {
+				id = GRG_LEGIT_power_balance
+			}
+			MANDO_unite_mandalore_effect = yes
+		}
+	}
+	
+	GRG_LEGIT_flout_darksaber = {
+	
+		icon = generic_darksaber
+		
+		cost = 250
+		
+		fire_only_once = yes
+		days_remove = 90
+		
+		available = {
+			has_country_flag = darksaber_secured
+		}
+		
+		visible = {
+			is_power_balance_in_range = {
+				id = GRG_LEGIT_power_balance
+				range > GRG_LEGIT_legitimized_house
+			}
+		}
+		
+		remove_effect = {
+			add_power_balance_value = {
+				id = GRG_LEGIT_power_balance
+				value = 0.3
+				tooltip_side = GRG_LEGIT_legitimized
+			}
+		}
+	}
+	
+	GRG_LEGIT_expand_powerbase = {
+	
+		icon = generic_people
+		
+		cost = 250
+		
+		fire_only_once = yes
+		days_remove = 180
+		
+		available = {
+			NOT = {
+				has_country_flag = darksaber_secured
+			}
+			num_of_controlled_states > 2
+		}
+		
+		visible = {
+			is_power_balance_in_range = {
+				id = GRG_LEGIT_power_balance
+				range > GRG_LEGIT_legitimized_house
+			}
+		}
+		
+		remove_effect = {
+			add_power_balance_value = {
+				id = GRG_LEGIT_power_balance
+				value = 0.3
+				tooltip_side = GRG_LEGIT_legitimized
+			}
+		}
+	}
+	
+	GRG_LEGIT_dispatch_weapons = {
+	
+		icon = generic_prepare_civil_war
+		
+		custom_cost_trigger = {
+			has_equipment = {
+				infantry_equipment > 749
+			}
+			has_political_power > 49.99
+		}
+		custom_cost_text = VALA_decision_cost_PP_50_INFANTRY_EQUIPMENT_750
+		
+		days_re_enable = 60
+		
+		visible = {
+			is_power_balance_in_range = {
+				id = GRG_LEGIT_power_balance
+				range < GRG_LEGIT_legitimized_great_house
+			}
+		}
+		
+		ai_will_do = {
+			base = -10
+			modifier = {
+				add = 50
+				has_idea = mandalore_civil_war_scars
+				has_equipment = { 
+					infantry_equipment > 1999
+				}
+			}
+			modifier = {
+				add = 50
+				has_idea = mandalorian_civil_war
+				has_equipment = { 
+					infantry_equipment > 3999
+				}
+			}
+		}
+		
+		complete_effect = {
+			add_power_balance_value = {
+				id = GRG_LEGIT_power_balance
+				value = 0.05
+				tooltip_side = GRG_LEGIT_legitimized
+			}
+			hidden_effect = {
+				add_equipment_to_stockpile = {
+					type = infantry_equipment
+					amount = -750
+				}
+				add_political_power = -50
+			}
+		}
+	}
+	GRG_LEGIT_warrior_prowess = {
+		
+		icon = generic_thermal_detonator
+		
+		days_re_enable = 120
+		
+		visible = {
+			is_power_balance_in_range = {
+				id = GRG_LEGIT_power_balance
+				range < GRG_LEGIT_legitimized_great_house
+			}
+		}
+		custom_cost_trigger = {
+			has_army_experience > 24.99
+			has_political_power > 74.99
+		}
+		custom_cost_text = VALA_decision_cost_PP_75_ARMY_XP_25
+		
+		ai_will_do = {
+			base = 10
+		}
+		
+		complete_effect = {
+			add_power_balance_value = {
+				id = GRG_LEGIT_power_balance
+				value = 0.1
+				tooltip_side = GRG_LEGIT_legitimized
+			}
+			hidden_effect = {
+				army_experience = -25
+				add_political_power = -75
+			}
+		}
+	}
+	GRG_LEGIT_pilot_prowess = {
+		
+		icon = mandalorian_fangs
+		
+		days_re_enable = 120
+		
+		visible = {
+			is_power_balance_in_range = {
+				id = GRG_LEGIT_power_balance
+				range < GRG_LEGIT_legitimized_great_house
+			}
+		}
+		custom_cost_trigger = {
+			has_air_experience > 24.99
+			has_political_power > 74.99
+		}
+		custom_cost_text = VALA_decision_cost_PP_75_AIR_XP_25
+		
+		ai_will_do = {
+			base = 10
+		}
+		
+		complete_effect = {
+			add_power_balance_value = {
+				id = GRG_LEGIT_power_balance
+				value = 0.1
+				tooltip_side = GRG_LEGIT_legitimized
+			}
+			hidden_effect = {
+				air_experience = -25
+				add_political_power = -75
+			}
+		}
+	}
+	GRG_LEGIT_privateer_prowess = {
+		
+		icon = generic_naval
+		
+		days_re_enable = 120
+		
+		visible = {
+			is_power_balance_in_range = {
+				id = GRG_LEGIT_power_balance
+				range < GRG_LEGIT_legitimized_great_house
+			}
+		}
+		custom_cost_trigger = {
+			has_navy_experience > 24.99
+			has_political_power > 74.99
+		}
+		custom_cost_text = VALA_decision_cost_PP_75_NAVAL_XP_25
+		
+		ai_will_do = {
+			base = 10
+		}
+		
+		complete_effect = {
+			add_power_balance_value = {
+				id = GRG_LEGIT_power_balance
+				value = 0.1
+				tooltip_side = GRG_LEGIT_legitimized
+			}
+			hidden_effect = {
+				navy_experience = -25
+				add_political_power = -75
+			}
+		}
+	}
+	GRG_LEGIT_strength_of_all = {
+		
+		icon = generic_mandalorian_helm
+		
+		days_re_enable = 365
+		
+		visible = {
+			is_power_balance_in_range = {
+				id = GRG_LEGIT_power_balance
+				range < GRG_LEGIT_legitimized_great_house
+			}
+		}
+		custom_cost_trigger = {
+			has_army_experience > 24.99
+			has_air_experience > 24.99
+			has_navy_experience > 24.99
+			has_political_power > 149.99
+		}
+		custom_cost_text = VALA_decision_cost_PP_150_ARMY_XP_25_AIR_XP_25_NAVAL_XP_25
+		
+		ai_will_do = {
+			base = 10
+		}
+		
+		complete_effect = {
+			add_power_balance_value = {
+				id = GRG_LEGIT_power_balance
+				value = 0.15
+				tooltip_side = GRG_LEGIT_legitimized
+			}
+			hidden_effect = {
+				army_experience = -25
+				air_experience = -25
+				navy_experience = -25
+				add_political_power = -150
+			}
+		}
+	}
+	GRG_LEGIT_debug = {
+		
+		cost = 1
+		
+		days_re_enable = 1
+		
+		available = {
+			is_debug = yes
+			is_ai = no
+		}
+		
+		visible = {
+			is_debug = yes
+		}
+		
+		ai_will_do = {
+			base = 10
+		}
+		
+		complete_effect = {
+			ROOT = {
+				add_power_balance_value = {
+					id = GRG_LEGIT_power_balance
+					value = 0.3
+					tooltip_side = GRG_LEGIT_legitimized
+				}
+			}
+		}
+	}
+}
+
+MND_prisoner_liberation = {
+	
+	MND_liberate_118_prisoner = {
+		
+		icon = generic_handcuffs
+	
+		allowed = {
+			original_tag = MND
+		}
+		
+		available = {
+			MDP = {
+				controls_state = 118
+			}
+		}
+		
+		highlight_states = {
+			highlight_state_targets = {
+				state = 118
+			}
+		}
+
+		custom_cost_trigger = {
+			command_power > 49.99
+			has_equipment = { support_equipment > 249 }
+		}
+		custom_cost_text = VALA_decision_cost_CP_50_SUPPORT_EQUIPMENT_250
+		days_remove = 30
+		fire_only_once = no
+
+		modifier = {
+		}
+
+		ai_will_do = {
+			factor = 20
+		}
+
+		complete_effect = {
+			hidden_effect = {
+				add_command_power = -50
+				add_equipment_to_stockpile = {
+					type = support_equipment
+					amount = -250
+				}
+			}
+		}
+
+		remove_effect = {
+			if = {
+				limit = {
+					check_variable = {
+						MND_captives_in_118_var > 1
+					}
+				}
+				custom_effect_tooltip = MND_release_prisoners_118_tt
+				set_temp_variable_to_random = {
+					var = MND_freed_captives_118_var
+					min = 1
+					max = MND_captives_in_118_var
+					integer = yes
+				}
+				add_manpower = MND_freed_captives_118_var
+				subtract_from_variable = { MND_captives_in_118_var = MND_freed_captives_118_var }
+			}
+			else = {
+				custom_effect_tooltip = MND_no_prisoners_in_state_rn_tt
+			}
+		}
+	}
+	
+	MND_liberate_120_prisoner = {
+		
+		icon = generic_handcuffs
+	
+		allowed = {
+			original_tag = MND
+		}
+		
+		available = {
+			MDP = {
+				controls_state = 120
+			}
+		}
+		
+		highlight_states = {
+			highlight_state_targets = {
+				state = 120
+			}
+		}
+
+		custom_cost_trigger = {
+			command_power > 49.99
+			has_equipment = { support_equipment > 199 }
+		}
+		custom_cost_text = VALA_decision_cost_CP_50_SUPPORT_EQUIPMENT_200
+		days_remove = 30
+		fire_only_once = no
+
+		modifier = {
+		}
+
+		ai_will_do = {
+			factor = 20
+		}
+
+		complete_effect = {
+			hidden_effect = {
+				add_command_power = -50
+				add_equipment_to_stockpile = {
+					type = support_equipment
+					amount = -200
+				}
+			}
+		}
+
+		remove_effect = {
+			if = {
+				limit = {
+					check_variable = {
+						MND_captives_in_120_var > 1
+					}
+				}
+				custom_effect_tooltip = MND_release_prisoners_120_tt
+				set_temp_variable_to_random = {
+					var = MND_freed_captives_120_var
+					min = 1
+					max = MND_captives_in_120_var
+					integer = yes
+				}
+				add_manpower = MND_freed_captives_120_var
+				subtract_from_variable = { MND_captives_in_120_var = MND_freed_captives_120_var }
+			}
+			else = {
+				custom_effect_tooltip = MND_no_prisoners_in_state_rn_tt
+			}
+		}
+	}
+	
+	MND_liberate_121_prisoner = {
+		
+		icon = generic_handcuffs
+	
+		allowed = {
+			original_tag = MND
+		}
+		
+		available = {
+			MDP = {
+				controls_state = 121
+			}
+		}
+		
+		highlight_states = {
+			highlight_state_targets = {
+				state = 121
+			}
+		}
+
+		custom_cost_trigger = {
+			command_power > 24.99
+			has_equipment = { support_equipment > 149 }
+		}
+		custom_cost_text = VALA_decision_cost_CP_25_SUPPORT_EQUIPMENT_150
+		days_remove = 30
+		fire_only_once = no
+
+		modifier = {
+		}
+
+		ai_will_do = {
+			factor = 20
+		}
+
+		complete_effect = {
+			hidden_effect = {
+				add_command_power = -25
+				add_equipment_to_stockpile = {
+					type = support_equipment
+					amount = -150
+				}
+			}
+		}
+
+		remove_effect = {
+			if = {
+				limit = {
+					check_variable = {
+						MND_captives_in_121_var > 1
+					}
+				}
+				custom_effect_tooltip = MND_release_prisoners_121_tt
+				set_temp_variable_to_random = {
+					var = MND_freed_captives_121_var
+					min = 1
+					max = MND_captives_in_121_var
+					integer = yes
+				}
+				add_manpower = MND_freed_captives_121_var
+				subtract_from_variable = { MND_captives_in_121_var = MND_freed_captives_121_var }
+			}
+			else = {
+				custom_effect_tooltip = MND_no_prisoners_in_state_rn_tt
+			}
+		}
+	}
+	
+	MND_liberate_119_prisoner = {
+		
+		icon = generic_handcuffs
+	
+		allowed = {
+			original_tag = MND
+		}
+		
+		available = {
+			MDP = {
+				controls_state = 119
+			}
+		}
+		
+		highlight_states = {
+			highlight_state_targets = {
+				state = 119
+			}
+		}
+
+		custom_cost_trigger = {
+			command_power > 24.99
+			has_equipment = { support_equipment > 149 }
+		}
+		custom_cost_text = VALA_decision_cost_CP_25_SUPPORT_EQUIPMENT_150
+		days_remove = 30
+		fire_only_once = no
+
+		modifier = {
+		}
+
+		ai_will_do = {
+			factor = 20
+		}
+
+		complete_effect = {
+			hidden_effect = {
+				add_command_power = -25
+				add_equipment_to_stockpile = {
+					type = support_equipment
+					amount = -150
+				}
+			}
+		}
+
+		remove_effect = {
+			if = {
+				limit = {
+					check_variable = {
+						MND_captives_in_119_var > 1
+					}
+				}
+				custom_effect_tooltip = MND_release_prisoners_119_tt
+				set_temp_variable_to_random = {
+					var = MND_freed_captives_119_var
+					min = 1
+					max = MND_captives_in_119_var
+					integer = yes
+				}
+				add_manpower = MND_freed_captives_119_var
+				subtract_from_variable = { MND_captives_in_119_var = MND_freed_captives_119_var }
+			}
+			else = {
+				custom_effect_tooltip = MND_no_prisoners_in_state_rn_tt
+			}
+		}
+	}
+	
+	MND_liberate_122_prisoner = {
+		
+		icon = generic_handcuffs
+	
+		allowed = {
+			original_tag = MND
+		}
+		
+		available = {
+			MDP = {
+				controls_state = 122
+			}
+		}
+		
+		highlight_states = {
+			highlight_state_targets = {
+				state = 122
+			}
+		}
+
+		custom_cost_trigger = {
+			command_power > 9.99
+			has_equipment = { support_equipment > 49 }
+		}
+		custom_cost_text = VALA_decision_cost_CP_10_SUPPORT_EQUIPMENT_50
+		days_remove = 30
+		fire_only_once = no
+
+		modifier = {
+		}
+
+		ai_will_do = {
+			factor = 20
+		}
+
+		complete_effect = {
+			hidden_effect = {
+				add_command_power = -10
+				add_equipment_to_stockpile = {
+					type = support_equipment
+					amount = -50
+				}
+			}
+		}
+
+		remove_effect = {
+			if = {
+				limit = {
+					check_variable = {
+						MND_captives_in_122_var > 1
+					}
+				}
+				custom_effect_tooltip = MND_release_prisoners_122_tt
+				set_temp_variable_to_random = {
+					var = MND_freed_captives_122_var
+					min = 1
+					max = MND_captives_in_122_var
+					integer = yes
+				}
+				add_manpower = MND_freed_captives_122_var
+				subtract_from_variable = { MND_captives_in_122_var = MND_freed_captives_122_var }
+			}
+			else = {
+				custom_effect_tooltip = MND_no_prisoners_in_state_rn_tt
+			}
+		}
+	}
+}
+mandalore_keldabe_cat = {
+	mandalore_restore_keldabe = {
+		
+		cost = 300
+			
+		allowed = {
+			OR = {
+				original_tag = MND
+				original_tag = CRD
+				original_tag = GRG
+				original_tag = KLV
+				original_tag = KWN
+			}
+		}
+		
+		visible = {
+			has_country_flag = keldabe_restorer
+			NOT = {
+				has_country_flag = keldabe_restored
+			}
+		}
+		
+		ai_will_do = {
+			base = -10
+			modifier = {
+				add = 200
+				num_of_naval_factories > 0
+			}
+		}
+		
+		complete_effect = {
+			ROOT = {
+				hidden_effect = {
+					create_equipment_variant = {
+						name = "Keldabe Class"
+						type = ship_hull_pre_dreadnought
+						name_group = KELDABE_BB_HISTORICAL
+						allow_without_tech = yes
+						parent_version = 0
+						modules = {
+							fixed_ship_battery_slot = ship_heavy_battery_1
+							fixed_ship_anti_air_slot = ship_anti_air_1 
+							fixed_ship_fire_control_system_slot = ship_fire_control_system_0
+							fixed_ship_radar_slot = empty
+							fixed_ship_engine_slot = heavy_ship_engine_1 
+							fixed_ship_secondaries_slot = ship_secondaries_1
+							fixed_ship_armor_slot = ship_armor_bb_1
+							front_1_custom_slot = ship_anti_air_1
+							mid_1_custom_slot = ship_secondaries_1 
+							rear_1_custom_slot = empty
+						} 
+					}	
+				}
+				add_equipment_production = {
+					equipment = {
+						type = ship_hull_pre_dreadnought
+						creator = "MND" 
+						version_name = "Keldabe Class"
+					}
+					name = "Mand'alor"
+					requested_factories = 1
+					progress = 0.8
+					amount = 1
+				}
+				set_country_flag = keldabe_restored
+			}
+		}
+	}
+}
+mandalore_ships_for_hire_cat = {
+	seek_privateers_decision = {
+		cost = 125
+		days_re_enable = 60
+		
+		icon = GFX_decision_generic_naval
+		allowed = {
+			OR = {
+				original_tag = MND
+				original_tag = CRD
+				original_tag = GRG
+				original_tag = KLV
+				original_tag = KWN
+				
+				original_tag = PAR
+			}
+		}
+		visible = {
+			has_country_flag = privateer_hirer
+			if = {
+				limit = {
+					OR = {
+						original_tag = MND
+						original_tag = CRD
+						original_tag = GRG
+						original_tag = KLV
+						original_tag = KWN
+					}
+				}
+				NOT = {
+					has_country_flag = mandalore_formed
+				}
+			}
+		}
+		
+		ai_will_do = {
+			base = -10
+			modifier = {
+				add = 15
+				has_idea = mandalore_civil_war_scars
+			}
+			modifier = {
+				add = 40
+				has_idea = mandalorian_civil_war
+			}
+			modifier = {
+				add = 200
+				has_navy_size = {
+					size < 5
+				}
+			}
+		}
+		
+		days_remove = 45
+		
+		remove_effect = {
+			custom_effect_tooltip = seek_privateers_decision_tt
+			hidden_effect = {
+				random_list = {
+					1 = {
+						create_ship = {
+							type = ship_hull_light_1
+							equipment_variant = "Crusader Class"
+							creator = HUT
+							name = "Slimy Bantha"
+						}
+						create_ship = {
+							type = ship_hull_light_1
+							equipment_variant = "Crusader Class"
+							creator = HUT
+							name = "Greasy Wookiee"
+						}
+					}
+					1 = {
+						create_ship = {
+							type = ship_hull_light_1
+							equipment_variant = "Crusader Class"
+							creator = HUT
+							name = "Bastard Hutt"
+						}
+						create_ship = {
+							type = ship_hull_light_1
+							equipment_variant = "Crusader Classs"
+							creator = HUT
+							name = "Kingkiller"
+						}
+						create_ship = {
+							type = ship_hull_cruiser_1
+							equipment_variant = "Ubrikkian Class"
+							creator = HUT
+							name = "Ubrikkian Sword"
+						}
+					}
+					1 = {
+						create_ship = {
+							type = ship_hull_cruiser_1
+							equipment_variant = "Ubrikkian Class"
+							creator = HUT
+							name = "Rim Marauder"
+						}
+						create_ship = {
+							type = ship_hull_cruiser_1
+							equipment_variant = "Ubrikkian Class"
+							creator = HUT
+							name = "Bloodletter"
+						}
+					}
+					1 = {
+						create_ship = {
+							type = ship_hull_submarine_1
+							equipment_variant = "YT-1300 Freighter"
+							creator = HUT
+							name = "Red Rancor"
+						}
+						create_ship = {
+							type = ship_hull_submarine_1
+							equipment_variant = "YT-1300 Freighter"
+							creator = HUT
+							name = "Blue Wampa"
+						}
+						create_ship = {
+							type = ship_hull_submarine_1
+							equipment_variant = "YT-1300 Freighter"
+							creator = HUT
+							name = "Green Lothcat"
+						}
+					}
+					1 = {
+						create_ship = {
+							type = ship_hull_submarine_1
+							equipment_variant = "YT-1300 Freighter"
+							creator = HUT
+							name = "Toydaria Hauler 0045"
+						}
+						create_ship = {
+							type = ship_hull_submarine_1
+							equipment_variant = "YT-1300 Freighter"
+							creator = HUT
+							name = "Toydaria Hauler 1225"
+						}
+						create_ship = {
+							type = ship_hull_submarine_1
+							equipment_variant = "YT-1300 Freighter"
+							creator = HUT
+							name = "Toydaria Hauler 0312"
+						}
+					}
+					1 = {
+						create_ship = {
+							type = ship_hull_heavy_2
+							equipment_variant = "Hapes Class"
+							creator = HAP
+							name = "Black Prince"
+						}
+						create_ship = {
+							type = ship_hull_light_1
+							equipment_variant = "Baidam Class"
+							creator = HAP
+							name = "Guard Royal"
+						}
+						create_ship = {
+							type = ship_hull_light_1
+							equipment_variant = "Baidam Class"
+							creator = HAP
+							name = "Fencer"
+						}
+					}
+					1 = {
+						create_ship = {
+							type = ship_hull_heavy_1
+							equipment_variant = "Pulsar Class"
+							creator = HAP
+							name = "Kneel Not"
+						}
+						create_ship = {
+							type = ship_hull_cruiser_2
+							equipment_variant = "Nova Class"
+							creator = HAP
+							name = "Supernova"
+						}
+					}
+					1 = {
+						create_ship = {
+							type = ship_hull_cruiser_2
+							equipment_variant = "Marsheem Class"
+							creator = TIB
+							name = "Mai's Marauder"
+						}
+						create_ship = {
+							type = ship_hull_light_1
+							equipment_variant = "Braha'tok Class"
+							creator = DOR
+							name = "Harbor Seal"
+						}
+						create_ship = {
+							type = ship_hull_light_1
+							equipment_variant = "Braha'tok Class"
+							creator = DOR
+							name = "Seal of Steal"
+						}
+					}
+					1 = {
+						create_ship = {
+							type = ship_hull_light_1
+							equipment_variant = "Braha'tok Class"
+							creator = DOR
+							name = "King's Pride"
+						}
+						create_ship = {
+							type = ship_hull_light_1
+							equipment_variant = "Braha'tok Class"
+							creator = DOR
+							name = "Whiskered Prince"
+						}
+						create_ship = {
+							type = ship_hull_light_1
+							equipment_variant = "Braha'tok Class"
+							creator = DOR
+							name = "Sealvester"
+						}
+					}
+					1 = {
+						create_ship = {
+							type = ship_hull_light_1
+							equipment_variant = "Braha'tok Class"
+							creator = DOR
+							name = "Dot"
+						}
+						create_ship = {
+							type = ship_hull_light_1
+							equipment_variant = "Braha'tok Class"
+							creator = DOR
+							name = "Klaatu"
+						}
+						create_ship = {
+							type = ship_hull_light_1
+							equipment_variant = "Braha'tok Class"
+							creator = DOR
+							name = "Zorrah"
+						}
+					}
+					1 = {
+						create_ship = {
+							type = ship_hull_light_1
+							equipment_variant = "Braha'tok Class"
+							creator = DOR
+							name = "Gruel"
+						}
+						create_ship = {
+							type = ship_hull_light_1
+							equipment_variant = "Braha'tok Class"
+							creator = DOR
+							name = "Hectorlion"
+						}
+						create_ship = {
+							type = ship_hull_light_1
+							equipment_variant = "Braha'tok Class"
+							creator = DOR
+							name = "Cavebear"
+						}
+						create_ship = {
+							type = ship_hull_light_1
+							equipment_variant = "Braha'tok Class"
+							creator = DOR
+							name = "Denise"
+						}
+					}
+					1 = {
+						create_ship = {
+							type = ship_hull_heavy_2
+							equipment_variant = "MC75 Star Cruiser"
+							creator = MNR
+							name = "Mon Mando'a"
+						}
+						create_ship = {
+							type = ship_hull_light_1
+							equipment_variant = "Braha'tok Class"
+							creator = DOR
+							name = "Snort"
+						}
+						create_ship = {
+							type = ship_hull_light_1
+							equipment_variant = "Braha'tok Class"
+							creator = DOR
+							name = "Honk"
+						}
+					}
+					1 = {
+						create_ship = {
+							type = ship_hull_cruiser_2
+							equipment_variant = "Dreadnought Class"
+							creator = ALD
+							name = "Dreadnought Four"
+						}
+						create_ship = {
+							type = ship_hull_cruiser_2
+							equipment_variant = "Dreadnought Class"
+							creator = ALD
+							name = "Dreadnought Nine"
+						}
+					}
+					1 = {
+						create_ship = {
+							type = ship_hull_cruiser_2
+							equipment_variant = "Dreadnought Class"
+							creator = ALD
+							name = "Besieger"
+						}
+						create_ship = {
+							type = ship_hull_cruiser_2
+							equipment_variant = "Dreadnought Class"
+							creator = ALD
+							name = "Valorum's Staff"
+						}
+					}
+					1 = {
+						create_ship = {
+							type = ship_hull_cruiser_2
+							equipment_variant = "Dreadnought Class"
+							creator = ALD
+							name = "Doombringer"
+						}
+						create_ship = {
+							type = ship_hull_cruiser_2
+							equipment_variant = "Dreadnought Class"
+							creator = ALD
+							name = "Old Resolute"
+						}
+					}
+				}
+			}
+		}
+	}
+}
+
+MANDO_buffer_for_mandalore = {
+	
+	MANDO_achieve_our_war_aims = {
+		
+		icon = generic_political_discourse
+	
+		allowed = {
+			MANDO_is_mandalorian_tag = yes
+		}
+		
+		available = {
+			has_war_with = EMP
+			controls_state = 109
+			controls_state = 110
+			controls_state = 116
+			controls_state = 124
+			controls_state = 125
+			controls_state = 134
+		}
+		
+		highlight_states = {
+			highlight_state_targets = {
+				state = 109
+				state = 110
+				state = 116
+				state = 124
+				state = 125
+				state = 134
+			}
+		}
+		
+		cost = 50
+		fire_only_once = yes
+
+		ai_will_do = {
+			factor = 20
+		}
+
+		complete_effect = {
+			white_peace = EMP
+			every_other_country = {
+				limit = {
+					is_ally_with = ROOT
+					has_war_with = EMP
+				}
+				white_peace = EMP
+			}
+			every_other_country = {
+				limit = {
+					is_ally_with = EMP
+					has_war_with = ROOT
+				}
+				white_peace = ROOT
+			}
+			every_state = {
+				limit = {
+					or = {
+						state = 109
+						state = 110
+						state = 116
+						state = 124
+						state = 125
+						state = 134
+					}
+				}
+				transfer_state_to = ROOT
+			}
+		}
+	}
+}
+
+MANDO_the_wayward_apprentice = {
+
+	MANDO_impending_doom = {
+
+		priority = 10
+
+		icon = generic_operation
+
+		available = {
+			custom_trigger_tooltip = {
+				tooltip = MANDO_impending_doom_tt
+				has_war_with = EMP
+			}
+		}
+		
+		allowed = {
+			original_tag = FRA
+		}
+		
+		activation = {
+			always = no
+		}
+
+		days_mission_timeout = 365
+		
+		fire_only_once = yes
+
+		is_good = no
+		
+		war_with_on_timeout = EMP
+		
+		timeout_effect = {
+			EMP = {
+				declare_war_on = {
+					target = ROOT
+					type = annex_everything
+				}
+			}
+		}
+
+		ai_will_do = {
+			factor = 0
+		}
+	}
+}
+
+GRG_mandalorian_services_cat = {
+	
+	GRG_etti_iv_job = {
+		icon = GFX_decision_tracking_fob_green
+		available = {
+			MANDO_job_requirements = yes
+			has_manpower > 19
+		}
+		days_remove = 50
+		fire_only_once = yes
+		highlight_states = {
+			highlight_state_targets = {
+				state = 217
+			}
+		}
+		complete_effect = {
+			set_country_flag = merc_job
+		}
+		remove_effect = {
+			reverse_add_opinion_modifier = {
+				target = CSA
+				modifier = GRG_job_completed
+			}
+			add_equipment_to_stockpile = {
+				type = infantry_equipment
+				amount = 3500
+				producer = CSA
+			}
+			GRG_minimal_danger_mission = yes
+			clr_country_flag = merc_job
+		}
+	}
+	
+	GRG_yinchorr_job = {
+		icon = GFX_decision_tracking_fob_green
+		available = {
+			MANDO_job_requirements = yes
+			has_manpower > 19
+		}
+		days_remove = 30
+		fire_only_once = yes
+		highlight_states = {
+			highlight_state_targets = {
+				state = 237
+			}
+		}
+		complete_effect = {
+			set_country_flag = merc_job
+		}
+		remove_effect = {
+			reverse_add_opinion_modifier = {
+				target = YIN
+				modifier = GRG_job_completed
+			}
+			add_political_power = 200
+			BUILD_FACTORIES_CIVILIAN_2_DECMOD = yes
+			GRG_minimal_danger_mission = yes
+			clr_country_flag = merc_job
+		}
+	}
+	
+	GRG_dornea_job = {
+		icon = GFX_decision_tracking_fob_green
+		available = {
+			MANDO_job_requirements = yes
+			has_manpower > 19
+		}
+		days_remove = 60
+		fire_only_once = yes
+		highlight_states = {
+			highlight_state_targets = {
+				state = 202
+			}
+		}
+		complete_effect = {
+			set_country_flag = merc_job
+		}
+		remove_effect = {
+			reverse_add_opinion_modifier = {
+				target = DOR
+				modifier = GRG_job_completed
+			}
+			create_ship = {
+				type = ship_hull_light_1
+				equipment_variant = "Braha'tok Class"
+				creator = DOR
+				name = "Seal of Approval"
+			}
+			create_ship = {
+				type = ship_hull_light_1
+				equipment_variant = "Braha'tok Class"
+				creator = DOR
+				name = "Royal Friend"
+			}
+			GRG_minimal_danger_mission = yes
+			clr_country_flag = merc_job
+		}
+	}
+	
+	GRG_tatooine_job = {
+		icon = GFX_decision_tracking_fob_orange
+		available = {
+			MANDO_job_requirements = yes
+			has_manpower > 99
+		}
+		days_remove = 60
+		fire_only_once = yes
+		highlight_states = {
+			highlight_state_targets = {
+				state = 45
+			}
+		}
+		complete_effect = {
+			set_country_flag = merc_job
+		}
+		remove_effect = {
+			reverse_add_opinion_modifier = {
+				target = DKJ
+				modifier = GRG_job_completed
+			}
+			add_equipment_to_stockpile = {
+				type = infantry_equipment
+				amount = 6000
+				producer = DKJ
+			}
+			add_equipment_to_stockpile = {
+				type = convoy
+				amount = 25
+				producer = DKJ
+			}
+			GRG_moderate_danger_mission = yes
+			clr_country_flag = merc_job
+		}
+	}
+	
+	GRG_ryloth_job = {
+		icon = GFX_decision_tracking_fob_orange
+		available = {
+			MANDO_job_requirements = yes
+			has_manpower > 99
+		}
+		days_remove = 60
+		fire_only_once = yes
+		highlight_states = {
+			highlight_state_targets = {
+				state = 245
+			}
+		}
+		complete_effect = {
+			set_country_flag = merc_job
+		}
+		remove_effect = {
+			add_equipment_to_stockpile = {
+				type = artillery_equipment
+				amount = 600
+				producer = RYL
+			}
+			every_army_leader = {
+				gain_xp = 300
+				add_max_trait = 1
+			}
+			BUILD_FACTORIES_MILITARY_2_DECMOD = yes
+			GRG_moderate_danger_mission = yes
+			clr_country_flag = merc_job
+		}
+	}
+	
+	GRG_wheel_job = {
+		icon = GFX_decision_tracking_fob_orange
+		available = {
+			MANDO_job_requirements = yes
+			has_manpower > 699
+		}
+		days_remove = 50
+		fire_only_once = yes
+		highlight_states = {
+			highlight_state_targets = {
+				state = 163
+			}
+		}
+		complete_effect = {
+			set_country_flag = merc_job
+		}
+		remove_effect = {
+			reverse_add_opinion_modifier = {
+				target = BLS
+				modifier = GRG_job_completed
+			}
+			random_core_state = {
+				prioritize = { 253 }
+				limit = {
+					is_controlled_by = ROOT
+				}
+				add_resource = {
+					type = oil
+					amount = 30
+				}
+			}
+			add_fuel = 20000
+			GRG_moderate_danger_mission = yes
+			clr_country_flag = merc_job
+		}
+	}
+
+	GRG_sullust_job = {
+		icon = GFX_decision_tracking_fob_orange
+		available = {
+			MANDO_job_requirements = yes
+			has_manpower > 699
+		}
+		days_remove = 75
+		fire_only_once = yes
+		highlight_states = {
+			highlight_state_targets = {
+				state = 25
+			}
+		}
+		complete_effect = {
+			set_country_flag = merc_job
+		}
+		remove_effect = {
+			reverse_add_opinion_modifier = {
+				target = ALD
+				modifier = GRG_job_completed
+			}
+			if = {
+				limit = { has_dlc = "By Blood Alone" }
+				add_equipment_to_stockpile = {
+					type = small_plane_airframe_2
+					variant_name = "PF-1 Fang"
+					amount = 100
+					producer = MND
+				}
+			}
+			else = {
+				add_equipment_to_stockpile = {
+					type = fighter_equipment_2
+					amount = 100
+					producer = MND
+				}
+			}
+			add_tech_bonus = {
+				bonus = 0.25
+				ahead_reduction = 2
+				uses = 2
+				category = light_fighter
+			}
+			GRG_moderate_danger_mission = yes
+			clr_country_flag = merc_job
+		}
+	}
+	
+	GRG_virgillia_job = {
+		icon = GFX_decision_tracking_fob_red
+		available = {
+			MANDO_job_requirements = yes
+			has_manpower > 699
+			has_equipment = {
+				infantry_equipment > 999
+			}
+		}
+		visible = {
+			hidden_trigger = {
+				country_exists = VIR
+				VIR = {
+					has_war_with = VIE
+				}
+			}
+		}
+		days_remove = 75
+		fire_only_once = yes
+		highlight_states = {
+			highlight_state_targets = {
+				state = 53
+			}
+		}
+		complete_effect = {
+			set_country_flag = merc_job
+			send_equipment = {
+				equipment = infantry_equipment
+				amount = 1000
+				target = VIR
+			}
+		}
+		remove_effect = {
+			reverse_add_opinion_modifier = {
+				target = VIR
+				modifier = GRG_job_completed
+			}
+			diplomatic_relation = {
+				country = VIR
+				relation = non_aggression_pact
+				active = yes
+			}
+			BUILD_FACTORIES_CIVILIAN_2_DECMOD = yes
+			BUILD_FACTORIES_MILITARY_1_DECMOD  = yes
+			GRG_high_danger_mission = yes
+			clr_country_flag = merc_job
+		}
+	}
+	
+	GRG_kashyyyk_job = {
+		icon = GFX_decision_tracking_fob_red
+		available = {
+			MANDO_job_requirements = yes
+			has_manpower > 699
+		}
+		days_remove = 70
+		fire_only_once = yes
+		highlight_states = {
+			highlight_state_targets = {
+				state = 145
+			}
+		}
+		complete_effect = {
+			set_country_flag = merc_job
+		}
+		remove_effect = {
+			reverse_add_opinion_modifier = {
+				target = KAE
+				modifier = GRG_job_completed
+			}
+			add_tech_bonus = {
+				bonus = 0.25
+				ahead_reduction = 2
+				uses = 2
+				category = motorized_equipment
+			}
+			random_unit_leader = {
+				limit = {
+					NOT = {
+						has_trait = ranger
+					}
+				}
+				add_unit_leader_trait = ranger
+			}
+			random_unit_leader = {
+				limit = {
+					NOT = {
+						has_trait = jungle_rat
+					}
+				}
+				add_unit_leader_trait = jungle_rat
+			}
+			add_unit_bonus = {
+				category_all_infantry = {
+					soft_attack = 0.05
+					maximum_speed = 0.05
+				}
+			}
+			army_experience = 50
+			GRG_high_danger_mission = yes
+			clr_country_flag = merc_job
+		}
+	}
+
+	GRG_kessel_job = {
+		icon = GFX_decision_tracking_fob_purple
+		available = {
+			MANDO_job_requirements = yes
+			has_manpower > 1499
+			has_equipment = {
+				transport_plane_equipment > 9
+			}
+		}
+		days_remove = 120
+		fire_only_once = yes
+		highlight_states = {
+			highlight_state_targets = {
+				state = 164
+			}
+		}
+		complete_effect = {
+			set_country_flag = merc_job
+		}
+		remove_effect = {
+			reverse_add_opinion_modifier = {
+				target = AKJ
+				modifier = GRG_job_completed
+			}
+			add_equipment_to_stockpile = {
+				type = infantry_equipment
+				amount = 10000
+				producer = PYK
+			}
+			add_equipment_to_stockpile = {
+				type = support_equipment
+				amount = 800
+				producer = PYK
+			}
+			BUILD_FACTORIES_SYNTH_2_DECMOD = yes
+			GRG_extreme_danger_mission = yes
+			clr_country_flag = merc_job
+		}
+	}
+	
+	GRG_orto_plutonia_job = {
+		icon = GFX_decision_tracking_fob_purple
+		available = {
+			MANDO_job_requirements = yes
+			has_manpower > 1499
+			has_equipment = {
+				motorized_equipment > 19
+			}
+			has_equipment = {
+				transport_plane_equipment > 9
+			}
+		}
+		days_remove = 150
+		fire_only_once = yes
+		highlight_states = {
+			highlight_state_targets = {
+				state = 184
+			}
+		}
+		complete_effect = {
+			set_country_flag = merc_job
+		}
+		remove_effect = {
+			reverse_add_opinion_modifier = {
+				target = PAN
+				modifier = GRG_job_completed
+			}
+			add_political_power = 400
+			add_stability = 0.1
+			add_research_slot = 1
+			random_unit_leader = {
+				limit = {
+					NOT = {
+						has_trait = winter_specialist
+						has_trait = winter_expert
+						is_country_leader = yes
+					}
+				}
+				add_unit_leader_trait = winter_specialist
+				add_unit_leader_trait = winter_expert
+			}
+			random_unit_leader = {
+				limit = {
+					NOT = {
+						has_trait = winter_specialist
+						is_country_leader = yes
+					}
+				}
+				add_unit_leader_trait = winter_specialist
+			}
+			hidden_effect = {
+				if = {
+					limit = {
+						not = {
+							has_country_flag = mandalore_formed
+						}
+					}
+					country_event = gargon_focus_events.3
+				}
+			}
+			GRG_extreme_danger_mission = yes
+			clr_country_flag = merc_job
+		}
+	}
+
+}
+MANDO_outlaw_pacification = {
+	
+	MANDO_pacify_outlaws_in_118 = {
+	
+		icon = generic_handcuffs
+		
+		available = {
+			controls_state = 118
+		}
+		
+		days_remove = 60
+		fire_only_once = yes
+		
+		highlight_states = {
+			highlight_state_targets = {
+				state = 118
+			}
+		}
+
+		custom_cost_text = VALA_decision_cost_PP_50_INFANTRY_EQUIPMENT_200_ARMY_XP_5
+
+		custom_cost_trigger = {
+			MANDO_outlaw_pacification_requirements = yes
+		}
+		
+		complete_effect = {
+			MANDO_outlaw_pacification_cost = yes
+		}
+		
+		remove_effect = {
+			every_state = {
+				limit = {
+					state = 118
+				}
+				remove_dynamic_modifier = {
+					modifier = MANDO_outlaw_control
+				}
+			}
+		}
+	}
+	
+	MANDO_pacify_outlaws_in_119 = {
+	
+		icon = generic_handcuffs
+		
+		available = {
+			controls_state = 119
+		}
+		
+		days_remove = 60
+		fire_only_once = yes
+		
+		highlight_states = {
+			highlight_state_targets = {
+				state = 119
+			}
+		}
+
+		custom_cost_text = VALA_decision_cost_PP_50_INFANTRY_EQUIPMENT_200_ARMY_XP_5
+
+		custom_cost_trigger = {
+			MANDO_outlaw_pacification_requirements = yes
+		}
+		
+		complete_effect = {
+			MANDO_outlaw_pacification_cost = yes
+		}
+		
+		remove_effect = {
+			every_state = {
+				limit = {
+					state = 119
+				}
+				remove_dynamic_modifier = {
+					modifier = MANDO_outlaw_control
+				}
+			}
+		}
+	}
+	
+	MANDO_pacify_outlaws_in_120 = {
+	
+		icon = generic_handcuffs
+		
+		available = {
+			controls_state = 120
+		}
+		
+		days_remove = 60
+		fire_only_once = yes
+		
+		highlight_states = {
+			highlight_state_targets = {
+				state = 120
+			}
+		}
+
+		custom_cost_text = VALA_decision_cost_PP_50_INFANTRY_EQUIPMENT_200_ARMY_XP_5
+
+		custom_cost_trigger = {
+			MANDO_outlaw_pacification_requirements = yes
+		}
+		
+		complete_effect = {
+			MANDO_outlaw_pacification_cost = yes
+		}
+		
+		remove_effect = {
+			every_state = {
+				limit = {
+					state = 120
+				}
+				remove_dynamic_modifier = {
+					modifier = MANDO_outlaw_control
+				}
+			}
+		}
+	}
+	
+	MANDO_pacify_outlaws_in_121 = {
+	
+		icon = generic_handcuffs
+		
+		available = {
+			controls_state = 121
+		}
+		
+		days_remove = 60
+		fire_only_once = yes
+		
+		highlight_states = {
+			highlight_state_targets = {
+				state = 121
+			}
+		}
+
+		custom_cost_text = VALA_decision_cost_PP_50_INFANTRY_EQUIPMENT_200_ARMY_XP_5
+
+		custom_cost_trigger = {
+			MANDO_outlaw_pacification_requirements = yes
+		}
+		
+		complete_effect = {
+			MANDO_outlaw_pacification_cost = yes
+		}
+		
+		remove_effect = {
+			every_state = {
+				limit = {
+					state = 121
+				}
+				remove_dynamic_modifier = {
+					modifier = MANDO_outlaw_control
+				}
+			}
+		}
+	}
+	
+	MANDO_pacify_outlaws_in_122 = {
+	
+		icon = generic_handcuffs
+		
+		available = {
+			controls_state = 122
+		}
+		
+		days_remove = 60
+		fire_only_once = yes
+		
+		highlight_states = {
+			highlight_state_targets = {
+				state = 122
+			}
+		}
+
+		custom_cost_text = VALA_decision_cost_PP_50_INFANTRY_EQUIPMENT_200_ARMY_XP_5
+
+		custom_cost_trigger = {
+			MANDO_outlaw_pacification_requirements = yes
+		}
+		
+		complete_effect = {
+			MANDO_outlaw_pacification_cost = yes
+		}
+		
+		remove_effect = {
+			every_state = {
+				limit = {
+					state = 122
+				}
+				remove_dynamic_modifier = {
+					modifier = MANDO_outlaw_control
+				}
+			}
+		}
+	}
+	
+	MANDO_pacify_outlaws_in_117 = {
+	
+		icon = generic_handcuffs
+		
+		available = {
+			controls_state = 117
+		}
+		
+		days_remove = 60
+		fire_only_once = yes
+		
+		highlight_states = {
+			highlight_state_targets = {
+				state = 117
+			}
+		}
+
+		custom_cost_text = VALA_decision_cost_PP_50_INFANTRY_EQUIPMENT_200_ARMY_XP_5
+
+		custom_cost_trigger = {
+			MANDO_outlaw_pacification_requirements = yes
+		}
+		
+		complete_effect = {
+			MANDO_outlaw_pacification_cost = yes
+		}
+		
+		remove_effect = {
+			every_state = {
+				limit = {
+					state = 117
+				}
+				remove_dynamic_modifier = {
+					modifier = MANDO_outlaw_control
+				}
+			}
+		}
+	}
+	
+	MANDO_pacify_outlaws_in_250 = {
+	
+		icon = generic_handcuffs
+		
+		available = {
+			controls_state = 250
+		}
+		
+		days_remove = 60
+		fire_only_once = yes
+		
+		highlight_states = {
+			highlight_state_targets = {
+				state = 250
+			}
+		}
+
+		custom_cost_text = VALA_decision_cost_PP_50_INFANTRY_EQUIPMENT_200_ARMY_XP_5
+
+		custom_cost_trigger = {
+			MANDO_outlaw_pacification_requirements = yes
+		}
+		
+		complete_effect = {
+			MANDO_outlaw_pacification_cost = yes
+		}
+		
+		remove_effect = {
+			every_state = {
+				limit = {
+					state = 250
+				}
+				remove_dynamic_modifier = {
+					modifier = MANDO_outlaw_control
+				}
+			}
+		}
+	}
+	
+	MANDO_pacify_outlaws_in_251 = {
+	
+		icon = generic_handcuffs
+		
+		available = {
+			controls_state = 251
+		}
+		
+		days_remove = 60
+		fire_only_once = yes
+		
+		highlight_states = {
+			highlight_state_targets = {
+				state = 251
+			}
+		}
+
+		custom_cost_text = VALA_decision_cost_PP_50_INFANTRY_EQUIPMENT_200_ARMY_XP_5
+
+		custom_cost_trigger = {
+			MANDO_outlaw_pacification_requirements = yes
+		}
+		
+		complete_effect = {
+			MANDO_outlaw_pacification_cost = yes
+		}
+		
+		remove_effect = {
+			every_state = {
+				limit = {
+					state = 251
+				}
+				remove_dynamic_modifier = {
+					modifier = MANDO_outlaw_control
+				}
+			}
+		}
+	}
+	
+	MANDO_pacify_outlaws_in_252 = {
+	
+		icon = generic_handcuffs
+		
+		available = {
+			controls_state = 252
+		}
+		
+		days_remove = 60
+		fire_only_once = yes
+		
+		highlight_states = {
+			highlight_state_targets = {
+				state = 252
+			}
+		}
+
+		custom_cost_text = VALA_decision_cost_PP_50_INFANTRY_EQUIPMENT_200_ARMY_XP_5
+
+		custom_cost_trigger = {
+			MANDO_outlaw_pacification_requirements = yes
+		}
+		
+		complete_effect = {
+			MANDO_outlaw_pacification_cost = yes
+		}
+		
+		remove_effect = {
+			every_state = {
+				limit = {
+					state = 252
+				}
+				remove_dynamic_modifier = {
+					modifier = MANDO_outlaw_control
+				}
+			}
+		}
+	}
+	
+	MANDO_pacify_outlaws_in_253 = {
+	
+		icon = generic_handcuffs
+		
+		available = {
+			controls_state = 253
+		}
+		
+		days_remove = 60
+		fire_only_once = yes
+		
+		highlight_states = {
+			highlight_state_targets = {
+				state = 253
+			}
+		}
+
+		custom_cost_text = VALA_decision_cost_PP_50_INFANTRY_EQUIPMENT_200_ARMY_XP_5
+
+		custom_cost_trigger = {
+			MANDO_outlaw_pacification_requirements = yes
+		}
+		
+		complete_effect = {
+			MANDO_outlaw_pacification_cost = yes
+		}
+		
+		remove_effect = {
+			every_state = {
+				limit = {
+					state = 253
+				}
+				remove_dynamic_modifier = {
+					modifier = MANDO_outlaw_control
+				}
+			}
+		}
+	}
+
+}
+
+mandalore_align_neutral_systems_cat = {
+
+	CNS_align_yinchorr = {
+		icon = generic_political_discourse
+		cost = 75
+		visible = {
+			YIN = {
+				is_ai = yes
+				exists = yes
+				is_in_faction = no
+			}
+			has_completed_focus = MANDO_destroy_crimson_dawn
+		}
+		available = {
+			123 = {
+				is_fully_controlled_by = ROOT
+			}
+		}
+		fire_only_once = yes
+		highlight_states = {
+			highlight_state_targets = {
+				state = 236
+				state = 237
+			}
+		}
+		complete_effect = {
+			reverse_add_opinion_modifier = {
+				target = YIN
+				modifier = VALA_friendship
+			}
+			add_to_faction = YIN
+		}
+	}
+	
+	CNS_align_serenno = {
+		icon = generic_political_discourse
+		cost = 75
+		visible = {
+			SER = {
+				is_ai = yes
+				exists = yes
+				is_in_faction = no
+			}
+			has_completed_focus = MANDO_destroy_crimson_dawn
+		}
+		available = {
+			123 = {
+				is_fully_controlled_by = ROOT
+			}
+		}
+		fire_only_once = yes
+		highlight_states = {
+			highlight_state_targets = {
+				state = 180
+			}
+		}
+		complete_effect = {
+			reverse_add_opinion_modifier = {
+				target = SER
+				modifier = VALA_friendship
+			}
+			add_to_faction = SER
+		}
+	}
+	
+	CNS_align_dornea = {
+		icon = generic_political_discourse
+		cost = 125
+		visible = {
+			DOR = {
+				is_ai = yes
+				exists = yes
+				is_in_faction = no
+			}
+			has_completed_focus = MANDO_black_sun_decapitation
+		}
+		available = {
+			163 = {
+				is_fully_controlled_by = ROOT
+			}
+		}
+		fire_only_once = yes
+		highlight_states = {
+			highlight_state_targets = {
+				state = 202
+			}
+		}
+		complete_effect = {
+			reverse_add_opinion_modifier = {
+				target = DOR
+				modifier = VALA_friendship
+			}
+			add_to_faction = DOR
+		}
+	}
+	
+	CNS_align_csa = {
+		icon = generic_political_discourse
+		cost = 125
+		visible = {
+			CSA = {
+				is_ai = yes
+				exists = yes
+				is_in_faction = no
+			}
+			has_completed_focus = MANDO_black_sun_decapitation
+		}
+		available = {
+			163 = {
+				is_fully_controlled_by = ROOT
+			}
+		}
+		fire_only_once = yes
+		highlight_states = {
+			highlight_state_targets = {
+				state = 219
+				state = 217
+				state = 218
+			}
+		}
+		complete_effect = {
+			reverse_add_opinion_modifier = {
+				target = CSA
+				modifier = VALA_friendship
+			}
+			add_to_faction = CSA
+		}
+	}
+	
+	CNS_align_umbara = {
+		icon = generic_political_discourse
+		cost = 150
+		visible = {
+			UMB = {
+				is_ai = yes
+				exists = yes
+				is_in_faction = no
+			}
+			has_completed_focus = MANDO_deploy_savareen_scouts
+		}
+		available = {
+			113 = {
+				is_fully_controlled_by = ROOT
+			}
+		}
+		fire_only_once = yes
+		highlight_states = {
+			highlight_state_targets = {
+				state = 192
+				state = 193
+				state = 194
+			}
+		}
+		complete_effect = {
+			reverse_add_opinion_modifier = {
+				target = UMB
+				modifier = VALA_friendship
+			}
+			add_to_faction = UMB
+		}
+	}
+	
+	CNS_align_naboo = {
+		icon = generic_political_discourse
+		cost = 150
+		visible = {
+			NAB = {
+				is_ai = yes
+				exists = yes
+				is_in_faction = no
+				NOT = {
+					has_government = imperial
+				}
+			}
+			has_completed_focus = MANDO_deploy_savareen_scouts
+		}
+		available = {
+			113 = {
+				is_fully_controlled_by = ROOT
+			}
+		}
+		fire_only_once = yes
+		highlight_states = {
+			highlight_state_targets = {
+				state = 37
+				state = 38
+				state = 39
+			}
+		}
+		complete_effect = {
+			reverse_add_opinion_modifier = {
+				target = NAB
+				modifier = VALA_friendship
+			}
+			add_to_faction = NAB
+		}
+	}
+	
+	CNS_align_tibrin = {
+		icon = generic_political_discourse
+		cost = 150
+		visible = {
+			TIB = {
+				is_ai = yes
+				exists = yes
+				is_in_faction = no
+			}
+			has_completed_focus = MANDO_deploy_savareen_scouts
+		}
+		available = {
+			113 = {
+				is_fully_controlled_by = ROOT
+			}
+		}
+		fire_only_once = yes
+		highlight_states = {
+			highlight_state_targets = {
+				state = 229
+				state = 254
+			}
+		}
+		complete_effect = {
+			reverse_add_opinion_modifier = {
+				target = TIB
+				modifier = VALA_friendship
+			}
+			add_to_faction = TIB
+		}
+	}
+	
+}

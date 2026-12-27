@@ -1,0 +1,40 @@
+state={
+	id=49
+	name="STATE_49"
+	provinces={
+		280 763 839 945 1619 13057 13061 
+	}
+	resources = {
+		steel = 20
+		aluminium = 3
+	}
+	history = {
+		owner = RYL
+		add_core_of = RYL
+		add_claim_by = RYE
+		buildings = {
+			infrastructure = 2
+			dockyard = 1
+			industrial_complex = 1
+			arms_factory = 1
+			air_base = 1
+			945 = {
+				naval_base = 3
+				coastal_bunker = 2
+				bunker = 2
+				supply_node = 1
+			}
+			1619 = {
+				bunker = 2
+			}
+			280 = {
+				bunker = 1
+			}
+		}
+		victory_points = { 945 15 }
+		victory_points = { 1619 5 }
+	}
+	manpower=3248742
+	state_category=large_city
+	buildings_max_level_factor=1.000
+}

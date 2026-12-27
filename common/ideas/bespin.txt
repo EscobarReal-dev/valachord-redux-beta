@@ -1,0 +1,22 @@
+ideas = {
+
+	country = {
+		BSP_tibanna_rich = {
+			allowed = {
+				always = no
+			}
+			
+			allowed_civil_war = {
+				always = no
+			}
+			
+			removal_cost = -1
+			
+			picture = Tibanna_Rich_World
+			
+			modifier = {
+				fuel_gain_factor = 0.20
+			}
+		}
+	}
+}

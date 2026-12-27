@@ -1,0 +1,521 @@
+category = 
+{
+ name = "Voices"
+ soundeffects = {
+	MND_infantry_idle
+	MND_infantry_move_out
+	MND_infantry_retreat
+	MND_infantry_neutral_combat
+	MND_infantry_positive_combat
+	CRD_infantry_idle
+	CRD_infantry_move_out
+	CRD_infantry_retreat
+	CRD_infantry_neutral_combat
+	CRD_infantry_positive_combat
+	GRG_infantry_idle
+	GRG_infantry_move_out
+	GRG_infantry_retreat
+	GRG_infantry_neutral_combat
+	GRG_infantry_positive_combat
+	KLV_infantry_idle
+	KLV_infantry_move_out
+	KLV_infantry_retreat
+	KLV_infantry_neutral_combat
+	KLV_infantry_positive_combat
+	KWN_infantry_idle
+	KWN_infantry_move_out
+	KWN_infantry_retreat
+	KWN_infantry_neutral_combat
+	KWN_infantry_positive_combat
+ }
+  compressor = 
+ {
+	enabled = yes
+	pregain = 0.0
+	postgain = 2.0
+	ratio = 10.0
+	threshold = -10.0
+	attacktime = 0.030
+	releasetime = 1.2
+ }
+}
+
+soundeffect = 
+{
+    name = "MND_infantry_idle"
+    sounds = {
+		sound = MND_Idle_001
+		sound = MND_Idle_002
+		sound = MND_Idle_003
+		sound = MND_Idle_004
+		sound = MND_Idle_005
+		sound = MND_Idle_006
+		sound = MND_Idle_007
+		sound = MND_Idle_008
+    }
+	max_audible = 1
+	max_audible_behaviour = fail
+	volume = 0.9
+	volume_random_offset = { 0.0 -0.15 }
+	playbackrate_random_offset = { 0.0 -0.15 }
+}
+
+soundeffect = 
+{
+    name = "MND_infantry_move_out"
+    sounds = {
+		sound = MND_infantry_move_out_001
+		sound = MND_infantry_move_out_002
+		sound = MND_infantry_move_out_003
+		sound = MND_infantry_move_out_004
+		sound = MND_infantry_move_out_005
+		sound = MND_infantry_move_out_006
+		sound = MND_infantry_move_out_007
+		sound = MND_infantry_move_out_008
+		sound = MND_infantry_move_out_009
+		sound = MND_infantry_move_out_010
+		sound = MND_infantry_move_out_011
+    }
+	max_audible = 1
+	max_audible_behaviour = fail
+	volume = 0.9
+	volume_random_offset = { 0.0 -0.15 }
+	playbackrate_random_offset = { 0.0 -0.15 }
+}
+
+soundeffect = 
+{
+    name = "MND_infantry_neutral_combat"
+    sounds = {
+		sound = MND_infantry_neutral_combat_001
+		sound = MND_infantry_neutral_combat_002
+		sound = MND_infantry_neutral_combat_003
+		sound = MND_infantry_neutral_combat_004
+		sound = MND_infantry_neutral_combat_005
+    }
+	max_audible = 1
+	max_audible_behaviour = fail
+	volume = 0.9
+	volume_random_offset = { 0.0 -0.15 }
+	playbackrate_random_offset = { 0.0 -0.15 }
+}
+
+soundeffect = 
+{
+    name = "MND_infantry_positive_combat"
+    sounds = {
+		sound = MND_infantry_positive_combat_001
+		sound = MND_infantry_positive_combat_002
+		sound = MND_infantry_positive_combat_003
+    }
+	max_audible = 1
+	max_audible_behaviour = fail
+	volume = 0.9
+	volume_random_offset = { 0.0 -0.15 }
+	playbackrate_random_offset = { 0.0 -0.15 }
+}
+
+soundeffect = 
+{
+    name = "MND_infantry_retreat"
+    sounds = {
+		sound = MND_infantry_retreat_001
+		sound = MND_infantry_retreat_002
+		sound = MND_infantry_retreat_003
+		sound = MND_infantry_retreat_004
+		sound = MND_infantry_retreat_005
+		sound = MND_infantry_retreat_006
+		sound = MND_infantry_retreat_007
+		sound = MND_infantry_retreat_008
+		sound = MND_infantry_retreat_009
+    }
+	max_audible = 1
+	max_audible_behaviour = fail
+	volume = 0.9
+	volume_random_offset = { 0.0 -0.15 }
+	playbackrate_random_offset = { 0.0 -0.15 }
+}
+
+soundeffect = 
+{
+    name = "GRG_infantry_idle"
+    sounds = {
+		sound = MND_Idle_001
+		sound = MND_Idle_002
+		sound = MND_Idle_003
+		sound = MND_Idle_004
+		sound = MND_Idle_005
+		sound = MND_Idle_006
+		sound = MND_Idle_007
+		sound = MND_Idle_008
+    }
+	max_audible = 1
+	max_audible_behaviour = fail
+	volume = 0.9
+	volume_random_offset = { 0.0 -0.15 }
+	playbackrate_random_offset = { 0.0 -0.15 }
+}
+
+soundeffect = 
+{
+    name = "GRG_infantry_move_out"
+    sounds = {
+		sound = MND_infantry_move_out_001
+		sound = MND_infantry_move_out_002
+		sound = MND_infantry_move_out_003
+		sound = MND_infantry_move_out_004
+		sound = MND_infantry_move_out_005
+		sound = MND_infantry_move_out_006
+		sound = MND_infantry_move_out_007
+		sound = MND_infantry_move_out_008
+		sound = MND_infantry_move_out_009
+		sound = MND_infantry_move_out_010
+		sound = MND_infantry_move_out_011
+    }
+	max_audible = 1
+	max_audible_behaviour = fail
+	volume = 0.9
+	volume_random_offset = { 0.0 -0.15 }
+	playbackrate_random_offset = { 0.0 -0.15 }
+}
+
+soundeffect = 
+{
+    name = "GRG_infantry_neutral_combat"
+    sounds = {
+		sound = MND_infantry_neutral_combat_001
+		sound = MND_infantry_neutral_combat_002
+		sound = MND_infantry_neutral_combat_003
+		sound = MND_infantry_neutral_combat_004
+		sound = MND_infantry_neutral_combat_005
+    }
+	max_audible = 1
+	max_audible_behaviour = fail
+	volume = 0.9
+	volume_random_offset = { 0.0 -0.15 }
+	playbackrate_random_offset = { 0.0 -0.15 }
+}
+
+soundeffect = 
+{
+    name = "GRG_infantry_positive_combat"
+    sounds = {
+		sound = MND_infantry_positive_combat_001
+		sound = MND_infantry_positive_combat_002
+		sound = MND_infantry_positive_combat_003
+    }
+	max_audible = 1
+	max_audible_behaviour = fail
+	volume = 0.9
+	volume_random_offset = { 0.0 -0.15 }
+	playbackrate_random_offset = { 0.0 -0.15 }
+}
+
+soundeffect = 
+{
+    name = "GRG_infantry_retreat"
+    sounds = {
+		sound = MND_infantry_retreat_001
+		sound = MND_infantry_retreat_002
+		sound = MND_infantry_retreat_003
+		sound = MND_infantry_retreat_004
+		sound = MND_infantry_retreat_005
+		sound = MND_infantry_retreat_006
+		sound = MND_infantry_retreat_007
+		sound = MND_infantry_retreat_008
+		sound = MND_infantry_retreat_009
+    }
+	max_audible = 1
+	max_audible_behaviour = fail
+	volume = 0.9
+	volume_random_offset = { 0.0 -0.15 }
+	playbackrate_random_offset = { 0.0 -0.15 }
+}
+
+soundeffect = 
+{
+    name = "KLV_infantry_idle"
+    sounds = {
+		sound = MND_Idle_001
+		sound = MND_Idle_002
+		sound = MND_Idle_003
+		sound = MND_Idle_004
+		sound = MND_Idle_005
+		sound = MND_Idle_006
+		sound = MND_Idle_007
+		sound = MND_Idle_008
+    }
+	max_audible = 1
+	max_audible_behaviour = fail
+	volume = 0.9
+	volume_random_offset = { 0.0 -0.15 }
+	playbackrate_random_offset = { 0.0 -0.15 }
+}
+
+soundeffect = 
+{
+    name = "KLV_infantry_move_out"
+    sounds = {
+		sound = MND_infantry_move_out_001
+		sound = MND_infantry_move_out_002
+		sound = MND_infantry_move_out_003
+		sound = MND_infantry_move_out_004
+		sound = MND_infantry_move_out_005
+		sound = MND_infantry_move_out_006
+		sound = MND_infantry_move_out_007
+		sound = MND_infantry_move_out_008
+		sound = MND_infantry_move_out_009
+		sound = MND_infantry_move_out_010
+		sound = MND_infantry_move_out_011
+    }
+	max_audible = 1
+	max_audible_behaviour = fail
+	volume = 0.9
+	volume_random_offset = { 0.0 -0.15 }
+	playbackrate_random_offset = { 0.0 -0.15 }
+}
+
+soundeffect = 
+{
+    name = "KLV_infantry_neutral_combat"
+    sounds = {
+		sound = MND_infantry_neutral_combat_001
+		sound = MND_infantry_neutral_combat_002
+		sound = MND_infantry_neutral_combat_003
+		sound = MND_infantry_neutral_combat_004
+		sound = MND_infantry_neutral_combat_005
+    }
+	max_audible = 1
+	max_audible_behaviour = fail
+	volume = 0.9
+	volume_random_offset = { 0.0 -0.15 }
+	playbackrate_random_offset = { 0.0 -0.15 }
+}
+
+soundeffect = 
+{
+    name = "KLV_infantry_positive_combat"
+    sounds = {
+		sound = MND_infantry_positive_combat_001
+		sound = MND_infantry_positive_combat_002
+		sound = MND_infantry_positive_combat_003
+    }
+	max_audible = 1
+	max_audible_behaviour = fail
+	volume = 0.9
+	volume_random_offset = { 0.0 -0.15 }
+	playbackrate_random_offset = { 0.0 -0.15 }
+}
+
+soundeffect = 
+{
+    name = "KLV_infantry_retreat"
+    sounds = {
+		sound = MND_infantry_retreat_001
+		sound = MND_infantry_retreat_002
+		sound = MND_infantry_retreat_003
+		sound = MND_infantry_retreat_004
+		sound = MND_infantry_retreat_005
+		sound = MND_infantry_retreat_006
+		sound = MND_infantry_retreat_007
+		sound = MND_infantry_retreat_008
+		sound = MND_infantry_retreat_009
+    }
+	max_audible = 1
+	max_audible_behaviour = fail
+	volume = 0.9
+	volume_random_offset = { 0.0 -0.15 }
+	playbackrate_random_offset = { 0.0 -0.15 }
+}
+
+soundeffect = 
+{
+    name = "KWN_infantry_idle"
+    sounds = {
+		sound = MND_Idle_001
+		sound = MND_Idle_002
+		sound = MND_Idle_003
+		sound = MND_Idle_004
+		sound = MND_Idle_005
+		sound = MND_Idle_006
+		sound = MND_Idle_007
+		sound = MND_Idle_008
+    }
+	max_audible = 1
+	max_audible_behaviour = fail
+	volume = 0.9
+	volume_random_offset = { 0.0 -0.15 }
+	playbackrate_random_offset = { 0.0 -0.15 }
+}
+
+soundeffect = 
+{
+    name = "KWN_infantry_move_out"
+    sounds = {
+		sound = MND_infantry_move_out_001
+		sound = MND_infantry_move_out_002
+		sound = MND_infantry_move_out_003
+		sound = MND_infantry_move_out_004
+		sound = MND_infantry_move_out_005
+		sound = MND_infantry_move_out_006
+		sound = MND_infantry_move_out_007
+		sound = MND_infantry_move_out_008
+		sound = MND_infantry_move_out_009
+		sound = MND_infantry_move_out_010
+		sound = MND_infantry_move_out_011
+    }
+	max_audible = 1
+	max_audible_behaviour = fail
+	volume = 0.9
+	volume_random_offset = { 0.0 -0.15 }
+	playbackrate_random_offset = { 0.0 -0.15 }
+}
+
+soundeffect = 
+{
+    name = "KWN_infantry_neutral_combat"
+    sounds = {
+		sound = MND_infantry_neutral_combat_001
+		sound = MND_infantry_neutral_combat_002
+		sound = MND_infantry_neutral_combat_003
+		sound = MND_infantry_neutral_combat_004
+		sound = MND_infantry_neutral_combat_005
+    }
+	max_audible = 1
+	max_audible_behaviour = fail
+	volume = 0.9
+	volume_random_offset = { 0.0 -0.15 }
+	playbackrate_random_offset = { 0.0 -0.15 }
+}
+
+soundeffect = 
+{
+    name = "KWN_infantry_positive_combat"
+    sounds = {
+		sound = MND_infantry_positive_combat_001
+		sound = MND_infantry_positive_combat_002
+		sound = MND_infantry_positive_combat_003
+    }
+	max_audible = 1
+	max_audible_behaviour = fail
+	volume = 0.9
+	volume_random_offset = { 0.0 -0.15 }
+	playbackrate_random_offset = { 0.0 -0.15 }
+}
+
+soundeffect = 
+{
+    name = "KWN_infantry_retreat"
+    sounds = {
+		sound = MND_infantry_retreat_001
+		sound = MND_infantry_retreat_002
+		sound = MND_infantry_retreat_003
+		sound = MND_infantry_retreat_004
+		sound = MND_infantry_retreat_005
+		sound = MND_infantry_retreat_006
+		sound = MND_infantry_retreat_007
+		sound = MND_infantry_retreat_008
+		sound = MND_infantry_retreat_009
+    }
+	max_audible = 1
+	max_audible_behaviour = fail
+	volume = 0.9
+	volume_random_offset = { 0.0 -0.15 }
+	playbackrate_random_offset = { 0.0 -0.15 }
+}
+
+soundeffect = 
+{
+    name = "CRD_infantry_idle"
+    sounds = {
+		sound = MND_Idle_001
+		sound = MND_Idle_002
+		sound = MND_Idle_003
+		sound = MND_Idle_004
+		sound = MND_Idle_005
+		sound = MND_Idle_006
+		sound = MND_Idle_007
+		sound = MND_Idle_008
+    }
+	max_audible = 1
+	max_audible_behaviour = fail
+	volume = 0.9
+	volume_random_offset = { 0.0 -0.15 }
+	playbackrate_random_offset = { 0.0 -0.15 }
+}
+
+soundeffect = 
+{
+    name = "CRD_infantry_move_out"
+    sounds = {
+		sound = MND_infantry_move_out_001
+		sound = MND_infantry_move_out_002
+		sound = MND_infantry_move_out_003
+		sound = MND_infantry_move_out_004
+		sound = MND_infantry_move_out_005
+		sound = MND_infantry_move_out_006
+		sound = MND_infantry_move_out_007
+		sound = MND_infantry_move_out_008
+		sound = MND_infantry_move_out_009
+		sound = MND_infantry_move_out_010
+		sound = MND_infantry_move_out_011
+    }
+	max_audible = 1
+	max_audible_behaviour = fail
+	volume = 0.9
+	volume_random_offset = { 0.0 -0.15 }
+	playbackrate_random_offset = { 0.0 -0.15 }
+}
+
+soundeffect = 
+{
+    name = "CRD_infantry_neutral_combat"
+    sounds = {
+		sound = MND_infantry_neutral_combat_001
+		sound = MND_infantry_neutral_combat_002
+		sound = MND_infantry_neutral_combat_003
+		sound = MND_infantry_neutral_combat_004
+		sound = MND_infantry_neutral_combat_005
+    }
+	max_audible = 1
+	max_audible_behaviour = fail
+	volume = 0.9
+	volume_random_offset = { 0.0 -0.15 }
+	playbackrate_random_offset = { 0.0 -0.15 }
+}
+
+soundeffect = 
+{
+    name = "CRD_infantry_positive_combat"
+    sounds = {
+		sound = MND_infantry_positive_combat_001
+		sound = MND_infantry_positive_combat_002
+		sound = MND_infantry_positive_combat_003
+    }
+	max_audible = 1
+	max_audible_behaviour = fail
+	volume = 0.9
+	volume_random_offset = { 0.0 -0.15 }
+	playbackrate_random_offset = { 0.0 -0.15 }
+}
+
+soundeffect = 
+{
+    name = "CRD_infantry_retreat"
+    sounds = {
+		sound = MND_infantry_retreat_001
+		sound = MND_infantry_retreat_002
+		sound = MND_infantry_retreat_003
+		sound = MND_infantry_retreat_004
+		sound = MND_infantry_retreat_005
+		sound = MND_infantry_retreat_006
+		sound = MND_infantry_retreat_007
+		sound = MND_infantry_retreat_008
+		sound = MND_infantry_retreat_009
+    }
+	max_audible = 1
+	max_audible_behaviour = fail
+	volume = 0.9
+	volume_random_offset = { 0.0 -0.15 }
+	playbackrate_random_offset = { 0.0 -0.15 }
+}

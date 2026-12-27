@@ -1,0 +1,549 @@
+capital = 5
+
+oob = "Empire"
+
+if = {
+	limit = {
+		has_dlc = "Man the Guns"
+	}
+	set_naval_oob = "Empire_MTG_Navy"
+	set_technology = {
+		basic_naval_mines = 1
+		submarine_mine_laying = 1
+		early_ship_hull_light = 1
+		basic_ship_hull_light = 1
+		early_ship_hull_submarine = 1
+		early_ship_hull_cruiser = 1
+		basic_ship_hull_cruiser = 1
+		early_ship_hull_heavy = 1
+		basic_ship_hull_heavy = 1
+		basic_battery = 1
+		basic_light_battery = 1
+		basic_medium_battery = 1
+		basic_heavy_battery = 1
+		basic_torpedo = 1
+		sonar = 1
+		smoke_generator = 1
+		basic_depth_charges = 1
+		basic_cruiser_armor_scheme = 1
+		basic_heavy_armor_scheme = 1
+		mtg_transport = 1
+		basic_fire_control_system = 1
+		basic_dp_light_battery = 1
+	}
+set_grand_doctrine = new_fleet_in_being
+	else = {
+		#set_naval_oob =
+		set_technology = {
+			early_destroyer = 1
+			basic_destroyer = 1
+			early_light_cruiser = 1
+			basic_light_cruiser = 1
+			early_heavy_cruiser = 1
+			basic_heavy_cruiser = 1
+			early_battleship = 1
+			basic_battleship = 1
+			early_battlecruiser = 1
+			early_submarine = 1
+			transport = 1
+		}
+	}
+}
+
+if = {
+	limit = { has_dlc = "By Blood Alone" }
+	set_air_oob = "Empire_Air_bba"
+}
+if = {
+	limit = { NOT = { has_dlc = "By Blood Alone" } }
+	set_air_oob = "Empire_Air"
+}
+set_technology = {
+}
+
+add_ace = {
+	name = "Jonus"
+	surname = "Elstree"
+	callsign = "Scimitar Two"
+	type = bomber_good
+}
+
+if = {
+	limit = {
+		NOT = { has_dlc = "No Step Back" }
+	}
+	set_technology = {
+		gwtank = 1
+		basic_light_tank = 1
+		basic_heavy_tank = 1
+	}
+}
+if = {
+	limit = {
+		has_dlc = "No Step Back"
+	}
+	set_technology = {
+		gwtank_chassis = 1
+		basic_light_tank_chassis = 1
+		basic_heavy_tank_chassis = 1
+		armor_tech_1 = 1
+		engine_tech_1 = 1
+	}
+}
+
+set_politics = {
+	ruling_party = imperial
+	last_election = "992.3.5"
+	election_frequency = 48
+	elections_allowed = no
+}
+
+set_popularities = {
+	imperial = 100
+}
+
+#leaders
+recruit_character = EMP_sheev_palpatine
+recruit_character = EMP_wilhuff_tarkin
+recruit_character = EMP_wullf_yularen
+recruit_character = EMP_director_krennic
+recruit_character = EMP_ysanne_isard
+recruit_character = EMP_thrawn
+recruit_character = EMP_darth_vader
+
+#admirals / generals
+recruit_character = EMP_cassio_tagge
+recruit_character = EMP_demetrius_zaarin
+recruit_character = EMP_kendal_ozzel
+recruit_character = EMP_nils_tenant
+recruit_character = EMP_firmus_piett
+recruit_character = EMP_conan_antonio_motti
+recruit_character = EMP_maximillian_veers
+recruit_character = EMP_moradmin_bast
+recruit_character = EMP_rae_sloane
+recruit_character = EMP_garrick_versio
+recruit_character = EMP_crix_madine
+recruit_character = EMP_trech_molock
+recruit_character = EMP_lorth_needa
+recruit_character = EMP_siward_cass
+recruit_character = EMP_rom_mohc
+recruit_character = EMP_pellaeon
+recruit_character = EMP_osvald_teshik
+recruit_character = EMP_rufaan_tigellinus
+recruit_character = EMP_jhared_montferrat
+recruit_character = EMP_brendol_hux
+recruit_character = EMP_kanchar
+recruit_character = EMP_pter_thanas
+recruit_character = EMP_grell_panib
+recruit_character = EMP_grand_inquisitor
+recruit_character = EMP_tessala_corvae
+recruit_character = EMP_blitzer_hassk
+recruit_character = EMP_treuten_teradoc
+recruit_character = EMP_octavian_grant
+recruit_character = EMP_Malcor_Brashin
+recruit_character = EMP_paltr_carvin
+recruit_character = EMP_evir_derricote
+recruit_character = EMP_titus_klev
+recruit_character = EMP_martio_batch
+recruit_character = EMP_dorja
+recruit_character = EMP_iden_versio
+recruit_character = EMP_freja_covell
+
+#advisors
+recruit_character = EMP_baron_of_empire
+recruit_character = EMP_armand_isard
+recruit_character = EMP_galen_erso
+recruit_character = EMP_tiaan_jerjerrod
+recruit_character = EMP_mas_amedda
+recruit_character = EMP_ars_dangor
+recruit_character = EMP_sate_pestage
+recruit_character = EMP_kren_blista
+recruit_character = EMP_sim_aloo
+recruit_character = EMP_janus_greejatus
+recruit_character = EMP_giddean_danu
+recruit_character = EMP_sly_moore
+recruit_character = EMP_R2Q5
+recruit_character = EMP_gonkatine
+recruit_character = EMP_bin_essada
+
+#generic_losers
+recruit_character = EMP_orron_typhe
+recruit_character = EMP_cerra_baize
+recruit_character = EMP_sion_haruss
+recruit_character = EMP_hugo_tane
+
+#recruit_character = 
+
+set_technology = {
+	infantry_weapons = 1
+	infantry_weapons1 = 1
+	tech_trucks = 1
+	tech_support = 1
+	tech_military_police = 1
+	tech_engineers = 1
+	tech_recon = 1
+	gw_artillery = 1
+	interwar_antiair = 1
+	bicycle_infantry = 1
+	
+	electronic_mechanical_engineering = 1
+	radio = 1
+	radio_detection = 1
+	basic_train = 1
+	stormtrooper_tech = 1
+}
+
+
+add_ideas = {
+	volunteer_only
+	limited_exports
+	overextended_administration
+	EMP_illusion_of_order
+	EMP_exploitation_outer_rim
+	large_alien_population
+	high_core_standards
+	underdeveloped_worlds_3
+	imperial_research_facilities
+	capital_ship_dedication
+}
+
+set_convoys = 500
+
+set_research_slots = 3
+
+if = {
+	limit = {
+		OR = {
+			has_dlc = "Together for Victory"
+			has_dlc = "Man the Guns"
+		}
+	}
+	set_autonomy = {
+		target = SUL
+		autonomous_state = autonomy_oversector
+	}
+	set_autonomy = {
+		target = FED
+		autonomous_state = autonomy_protectorate
+	}
+	set_autonomy = {
+		target = ORA
+		autonomous_state = autonomy_authority
+		freedom_level = 0.5
+	}
+	set_autonomy = {
+		target = WIL
+		autonomous_state = autonomy_authority
+		freedom_level = 0.5
+	}
+	set_autonomy = {
+		target = MDP
+		autonomous_state = autonomy_protectorate
+		freedom_level = 0.35
+	}
+	set_autonomy = {
+		target = RYE
+		autonomous_state = autonomy_protectorate
+		freedom_level = 0.5
+	}
+	set_autonomy = {
+		target = SCA
+		autonomous_state = autonomy_authority
+		freedom_level = 0.1
+	}
+	set_autonomy = {
+		target = UTA
+		autonomous_state = autonomy_senate_oversight
+		freedom_level = 0.1
+	}
+	set_autonomy = {
+		target = MUN
+		autonomous_state = autonomy_senate_oversight
+		freedom_level = 0.1
+	}
+	
+}
+
+if = {
+	limit = { has_dlc = "Together for Victory" }
+
+	add_to_tech_sharing_group = imperial_research
+}
+
+create_intelligence_agency = {
+	name = "I.S.B."
+	icon = GFX_intelligence_agency_logo_emp
+}
+
+###### State / Province Stuff ######
+
+9 = {
+	start_resistance = yes
+	set_compliance = 35
+	set_resistance = 5
+	set_garrison_strength = 1.0
+}
+
+11 = {
+	start_resistance = yes
+	set_compliance = 35
+	set_resistance = 5
+	set_garrison_strength = 1.0
+}
+
+10 = {
+	start_resistance = yes
+	set_compliance = 35
+	set_resistance = 5
+	set_garrison_strength = 1.0
+}
+
+7 = {
+	start_resistance = yes
+	set_compliance = 35
+	set_resistance = 5
+	set_garrison_strength = 1.0
+}
+
+8 = {
+	start_resistance = yes
+	set_compliance = 35
+	set_resistance = 5
+	set_garrison_strength = 1.0
+}
+
+
+####### Equipment Stockpile #######
+
+add_equipment_to_stockpile = {
+	type = infantry_equipment_1
+	amount = 2000
+}
+
+add_equipment_to_stockpile = {
+	type = support_equipment_1
+	amount = 500
+}
+
+add_equipment_to_stockpile = {
+	type = train_equipment_1
+	amount = 73
+}
+
+
+
+####### Faction Shit #######
+
+create_faction = Empire
+
+add_to_faction = EMP
+add_to_faction = KAM
+add_to_faction = KAE
+add_to_faction = RYE
+add_to_faction = MDP
+add_to_faction = LOT
+add_to_faction = ORA
+add_to_faction = SCA
+add_to_faction = SUL
+add_to_faction = JAB
+add_to_faction = UTA
+add_to_faction = MUN
+
+####### Fuckin' Uhhh Planes #######
+
+
+####### Ship Classes #######
+
+if = {
+	limit = { has_dlc = "Man the Guns" }
+	
+	create_equipment_variant = {
+		name = "Victory I Class"
+		type = ship_hull_heavy_1
+		name_group = EMP_BB_HISTORICAL
+		model = "EMP_battle_cruiser_entity"
+		parent_version = 0
+		modules = {
+			fixed_ship_battery_slot = ship_heavy_battery_2
+			fixed_ship_anti_air_slot = ship_anti_air_1
+			fixed_ship_fire_control_system_slot = ship_fire_control_system_1
+			fixed_ship_radar_slot = empty
+			fixed_ship_engine_slot = heavy_ship_engine_1
+			fixed_ship_secondaries_slot = ship_secondaries_1
+			fixed_ship_armor_slot = ship_armor_bc_1
+			front_1_custom_slot = ship_heavy_battery_2
+			mid_1_custom_slot = ship_airplane_launcher_1
+			mid_2_custom_slot = ship_secondaries_1
+			rear_1_custom_slot = ship_heavy_battery_2
+		}
+		obsolete = yes
+	}
+	
+	create_equipment_variant = {
+		name = "Imperial Class"
+		type = ship_hull_heavy_2
+		name_group = EMP_BB_HISTORICAL
+		model = "EMP_battleship_entity"
+		parent_version = 0
+		modules = {
+			fixed_ship_battery_slot = ship_heavy_battery_2
+			fixed_ship_anti_air_slot = ship_anti_air_1
+			fixed_ship_fire_control_system_slot = ship_fire_control_system_1
+			fixed_ship_radar_slot = empty
+			fixed_ship_engine_slot = heavy_ship_engine_1
+			fixed_ship_secondaries_slot = ship_secondaries_1
+			fixed_ship_armor_slot = ship_armor_bb_1
+			front_1_custom_slot = ship_heavy_battery_2
+			mid_1_custom_slot = ship_airplane_launcher_1
+			mid_2_custom_slot = ship_secondaries_1
+			rear_1_custom_slot = ship_heavy_battery_2
+		}
+	}
+	
+	create_equipment_variant = {
+		name = "Carrack-Class"
+		type = ship_hull_cruiser_1
+		name_group = EMP_C_HISTORICAL
+		parent_version = 0
+		modules = {
+			fixed_ship_battery_slot = ship_light_medium_battery_1
+			fixed_ship_anti_air_slot = empty
+			fixed_ship_fire_control_system_slot = ship_fire_control_system_0
+			fixed_ship_radar_slot = empty
+			fixed_ship_engine_slot = cruiser_ship_engine_1
+			fixed_ship_armor_slot = ship_armor_cruiser_1
+			mid_1_custom_slot = ship_torpedo_1
+			mid_2_custom_slot = empty
+			rear_1_custom_slot = empty
+		}
+		obsolete = yes
+	}
+	create_equipment_variant = {
+		name = "Arquitens Class"
+		type = ship_hull_cruiser_2
+		name_group = EMP_C_HISTORICAL
+		model="EMP_light_cruiser_1_entity"
+		modules = {
+			fixed_ship_battery_slot = ship_light_medium_battery_2
+			fixed_ship_anti_air_slot = ship_anti_air_1
+			fixed_ship_fire_control_system_slot = ship_fire_control_system_0
+			fixed_ship_radar_slot = empty
+			fixed_ship_engine_slot = cruiser_ship_engine_1
+			fixed_ship_armor_slot = ship_armor_cruiser_1
+			mid_1_custom_slot = ship_torpedo_1
+			mid_2_custom_slot = empty
+			rear_1_custom_slot = empty
+		}
+	}
+	
+	
+	create_equipment_variant = {
+		name = "Gozanti-Class"
+		type = ship_hull_submarine_1
+		name_group = EMP_SS_HISTORICAL
+		parent_version = 0
+		modules = {
+			fixed_ship_torpedo_slot = ship_torpedo_sub_1
+			fixed_ship_engine_slot = sub_ship_engine_1
+			rear_1_custom_slot = empty
+		}
+	}
+}
+if = {
+	limit = {
+		has_dlc = "La Resistance"
+	}
+	create_operative_leader = {
+		name = "Armand Isard"
+		GFX = "gfx/leaders/EMP/Armand_Isard_Operative.png"
+		traits = { operative_infiltrator }
+		bypass_recruitment = no
+		available_to_spy_master = yes
+		nationalities = { EMP }
+	}
+	create_operative_leader = {
+		name = "Ysanne Isard"
+		GFX = "gfx/leaders/EMP/Ysanne_Isard_Operative.png"
+		traits = { operative_infiltrator operative_commando }
+		bypass_recruitment = no
+		available_to_spy_master = yes
+		nationalities = { EMP }
+	}
+	create_operative_leader = {
+		name = "Rajah Ubooki"
+		GFX = "gfx/leaders/EMP/Rajah_Ubooki_operative.png"
+		traits = { }
+		bypass_recruitment = no
+		available_to_spy_master = yes
+		nationalities = { EMP }
+	}
+	create_operative_leader = {
+		name = "Garindan"
+		GFX = "gfx/leaders/EMP/EMP_Garindan.png"
+		traits = { operative_linguist operative_seducer }
+		bypass_recruitment = no
+		available_to_spy_master = yes
+		nationalities = { EMP }
+	}
+}
+
+# avioes com designer
+if = {
+	limit = { has_dlc = "By Blood Alone" }
+	set_technology = {
+		aa_lmg = 1
+		engines_1 = 1
+		iw_small_airframe = 1
+		basic_small_airframe = 1
+		engines_2 = 1
+		improved_small_airframe = 1
+		early_bombs = 1
+		air_torpedoe_1 = 1
+		iw_medium_airframe = 1
+		bba_early_transport_plane = 1
+	}
+	create_equipment_variant = {
+		name = "TIE Fighter"
+		type = small_plane_airframe_1
+		allow_without_tech = yes
+		modules = {
+			fixed_main_weapon_slot = light_mg_2x
+			engine_type_slot = engine_2_1x
+			special_type_slot_1 = empty
+		}
+		icon = "GFX_EMP_fighter_equipment_1_medium"
+	}
+	create_equipment_variant = {
+		name = "TIE/sk Striker"
+		type = small_plane_cas_airframe_1
+		allow_without_tech = yes
+		modules = {
+			fixed_main_weapon_slot = bomb_locks
+			engine_type_slot = engine_2_1x
+			special_type_slot_1 = empty
+		}
+		icon = "GFX_EMP_fighter_equipment_3_medium"
+	}
+	create_equipment_variant = {
+		name = "ARC-170 Starfighter"
+		type = small_plane_naval_bomber_airframe_1
+		allow_without_tech = yes
+		modules = {
+			fixed_main_weapon_slot = torpedo_mounting
+			engine_type_slot = engine_2_1x
+			special_type_slot_1 = empty
+		}
+	}
+}
+if = {
+	limit = { NOT = { has_dlc = "By Blood Alone" } }
+	set_technology = {
+		early_fighter = 1
+		fighter1 = 1
+		fighter2 = 1
+		CAS1 = 1
+		naval_bomber1 = 1
+		early_bomber = 1
+		early_transport_plane = 1
+	}
+}

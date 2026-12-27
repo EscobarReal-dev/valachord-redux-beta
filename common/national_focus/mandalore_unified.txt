@@ -1,0 +1,2778 @@
+focus_tree = {
+	id = united_mandalore
+	
+	country = {
+		factor = 0
+		#modifier = {
+		#	add = 5
+		#	tag = CRI
+		#}
+	}
+	continuous_focus_position = {
+		x = 80
+		y = 1350
+	}
+
+	############################
+    ###   INFANT REPUBLIC    ###
+	############################
+
+	focus = {
+		id = MANDO_infant_republic
+		icon = {
+			trigger = { original_tag = KLV }
+			value = GFX_goal_the_infant_republic_kryze
+		}
+		icon = {
+			trigger = { original_tag = KWN }
+			value = GFX_goal_the_infant_republic_wren
+		}
+		icon = {
+			trigger = { original_tag = GRG }
+			value = GFX_goal_the_infant_republic_vera
+		}
+		icon = {
+			trigger = { original_tag = MND }
+			value = GFX_goal_the_infant_republic_shysa
+		}
+		icon = {
+			value = GFX_goal_the_infant_republic
+		}
+		dynamic = yes
+		
+		x = 4
+		y = 0
+		cost = 8
+		search_filters = {  }
+
+		mutually_exclusive = { focus = MANDO_next_restoration focus = MANDO_crucible_ahead }
+
+		ai_will_do = {
+			factor = 1
+		}
+		
+		available = {
+			has_government = republican
+			or = {
+				has_country_leader = {
+					character = MND_fenn_shysa
+					ruling_only = yes
+				}
+				has_country_leader = {
+					character = KLV_bo_katan
+					ruling_only = yes
+				}
+				has_country_leader = {
+					character = KWN_ursa_wren
+					ruling_only = yes
+				}
+				has_country_leader = {
+					character = GRG_vera_beroya
+					ruling_only = yes
+				}
+			}
+		}
+		
+		completion_reward = {
+			add_political_power = 100
+		}
+	}
+
+	focus = {
+		id = MANDO_heroes_of_old
+		icon = {
+			trigger = { original_tag = KLV }
+			value = GFX_goal_bo_katan_bust
+		}
+		icon = {
+			trigger = { original_tag = KWN }
+			value = GFX_goal_ursa_wren_bust
+		}
+		icon = {
+			value = GFX_goal_heroes_of_old
+		}
+		dynamic = yes
+
+		x = -2
+		y = 1
+		cost = 1
+		search_filters = {  }
+		relative_position_id = MANDO_infant_republic
+
+        prerequisite = { focus = MANDO_infant_republic }
+
+		mutually_exclusive = { focus = MANDO_protector_of_honor focus = MANDO_young_warrior }
+
+		ai_will_do = {
+			factor = 1
+		}
+		
+		available = {
+			or = {
+				has_country_leader = {
+					character = KLV_bo_katan
+					ruling_only = yes
+				}
+				has_country_leader = {
+					character = KWN_ursa_wren
+					ruling_only = yes
+				}
+			}
+		}
+		
+		completion_reward = {
+			MANDO_remove_mando_cw = yes
+			add_country_leader_trait = MANDO_the_unifier
+		}
+	}
+
+	focus = {
+		id = MANDO_protector_of_honor
+		icon = GFX_goal_fenn_shysa_bust
+		x = 0
+		y = 1
+		cost = 1
+		search_filters = {  }
+		relative_position_id = MANDO_infant_republic
+
+        prerequisite = { focus = MANDO_infant_republic }
+
+		mutually_exclusive = { focus = MANDO_heroes_of_old focus = MANDO_young_warrior }
+
+		ai_will_do = {
+			factor = 1
+		}
+		
+		available = {
+			has_country_leader = {
+				character = MND_fenn_shysa
+				ruling_only = yes
+			}
+		}
+		
+		completion_reward = {
+			MANDO_remove_mando_cw = yes
+			add_country_leader_trait = MANDO_the_liberator
+
+		}
+	}
+
+	focus = {
+		id = MANDO_young_warrior
+		icon = GFX_goal_vera_beroya_bust
+		x = 2
+		y = 1
+		cost = 1
+		search_filters = {  }
+		relative_position_id = MANDO_infant_republic
+
+        prerequisite = { focus = MANDO_infant_republic }
+
+		mutually_exclusive = { focus = MANDO_heroes_of_old focus = MANDO_protector_of_honor }
+
+		ai_will_do = {
+			factor = 1
+		}
+		
+		available = {
+			has_country_leader = {
+				character = GRG_vera_beroya
+				ruling_only = yes
+			}
+		}
+		
+		completion_reward = {
+
+			MANDO_remove_mando_cw = yes
+			add_country_leader_trait = MANDO_the_brave
+		}
+	}
+
+	focus = {
+		id = MANDO_invoke_civil_liberties
+		icon = GFX_goal_handcuffs_yes
+		x = -1
+		y = 2
+		cost = 8
+		search_filters = {  }
+		relative_position_id = MANDO_infant_republic
+
+        prerequisite = { focus = MANDO_heroes_of_old focus = MANDO_protector_of_honor }
+
+		mutually_exclusive = { focus = MANDO_declare_martial_law }
+
+		ai_will_do = {
+			factor = 1
+		}
+		
+		available = {
+		}
+		
+		completion_reward = {
+			add_timed_idea = {
+				idea = MANDO_civil_liberties_invoked
+				years = 1
+			}
+		}
+	}
+
+	focus = {
+		id = MANDO_declare_martial_law
+		icon = GFX_goal_handcuffs_no
+		x = 1
+		y = 2
+		cost = 8
+		search_filters = {  }
+		relative_position_id = MANDO_infant_republic
+
+        prerequisite = { focus = MANDO_young_warrior focus = MANDO_protector_of_honor }
+
+		mutually_exclusive = { focus = MANDO_invoke_civil_liberties }
+
+		ai_will_do = {
+			factor = 1
+		}
+		
+		available = {
+		}
+		
+		completion_reward = {
+			add_timed_idea = {
+				idea = MANDO_martial_law
+				years = 1
+			}
+		}
+	}
+
+	focus = {
+		id = MANDO_empower_the_journeymen
+		icon = GFX_goal_mandalorian_journeymen
+		x = 0
+		y = 3
+		cost = 8
+		search_filters = {  }
+		relative_position_id = MANDO_infant_republic
+
+        prerequisite = { focus = MANDO_invoke_civil_liberties focus = MANDO_declare_martial_law }
+
+		ai_will_do = {
+			factor = 1
+		}
+		
+		available = {
+		}
+		
+		completion_reward = {
+			MANDO_unlock_outlaw_pacification = yes
+		}
+	}
+
+	focus = {
+		id = MANDO_galactic_approach
+		icon = GFX_goal_generic_datapad
+		x = -1
+		y = 4
+		cost = 8
+		search_filters = {  }
+		relative_position_id = MANDO_infant_republic
+
+        prerequisite = { focus = MANDO_empower_the_journeymen }
+
+		ai_will_do = {
+			factor = 1
+		}
+		
+		available = {
+		}
+		
+		completion_reward = {
+			add_ideas = MANDO_sundari_outreach
+		}
+	}
+
+	focus = {
+		id = MANDO_local_politicking
+		icon = GFX_goal_generic_joint_chiefs_table
+		x = 1
+		y = 4
+		cost = 8
+		search_filters = {  }
+		relative_position_id = MANDO_infant_republic
+
+        prerequisite = { focus = MANDO_empower_the_journeymen }
+
+		ai_will_do = {
+			factor = 1
+		}
+		
+		available = {
+		}
+		
+		completion_reward = {
+			MANDO_remove_treacherous_politics = yes
+		}
+	}
+
+	focus = {
+		id = MANDO_yinchorr_delegation
+		icon = GFX_goal_generic_senate_pod
+		x = -3
+		y = 5
+		cost = 8
+		search_filters = {  }
+		relative_position_id = MANDO_infant_republic
+
+        prerequisite = { focus = MANDO_galactic_approach }
+
+		ai_will_do = {
+			factor = 1
+		}
+		
+		available = {
+		}
+		
+		completion_reward = {
+			if = {
+				limit = {
+					YIN = { is_ai = yes }
+				}
+				puppet = YIN
+				else = {
+					YIN = {
+						reverse_add_opinion_modifier = {
+							target = ROOT
+							modifier = VALA_friendship
+						}
+						give_military_access = ROOT
+					}
+				}
+			}
+		}
+	}
+
+	focus = {
+		id = MANDO_allow_rebel_passage
+		icon = GFX_goal_alliance_support_council
+		x = -1
+		y = 5
+		cost = 8
+		search_filters = {  }
+		relative_position_id = MANDO_infant_republic
+
+        prerequisite = { focus = MANDO_galactic_approach }
+
+		ai_will_do = {
+			factor = 1
+		}
+		
+		available = {
+			country_exists = ALD
+			not = {
+				has_war_with = ALD
+			}
+		}
+		
+		bypass = {
+			or = {
+				has_war_with = ALD
+				not = {
+					country_exists = ALD
+				}
+			}
+		}
+		
+		completion_reward = {
+			diplomatic_relation = {
+				country = ALD
+				relation = docking_rights
+				active = yes
+			}
+			custom_effect_tooltip = MANDO_allow_rebel_passage_tt
+			hidden_effect = {
+				118 = {
+					add_building_construction = {
+						type = naval_base
+						level = 2
+						province = 1140
+						instant_build = yes
+					}
+				}
+				121 = {
+					add_building_construction = {
+						type = naval_base
+						level = 2
+						province = 1026
+						instant_build = yes
+					}
+				}
+				120 = {
+					add_building_construction = {
+						type = naval_base
+						level = 2
+						province = 675
+						instant_build = yes
+					}
+				}
+				117 = {
+					add_building_construction = {
+						type = naval_base
+						level = 2
+						province = 1205
+						instant_build = yes
+					}
+				}
+			}
+		}
+	}
+
+	focus = {
+		id = MANDO_mandalorian_senate
+		icon = GFX_goal_contacts_in_senate
+		x = 1
+		y = 5
+		cost = 8
+		search_filters = {  }
+		relative_position_id = MANDO_infant_republic
+
+        prerequisite = { focus = MANDO_local_politicking }
+
+		ai_will_do = {
+			factor = 1
+		}
+		
+		available = {
+		}
+		
+		completion_reward = {
+			add_ideas = MANDO_first_mandalorian_senate
+		}
+	}
+
+	focus = {
+		id = MANDO_warrior_amnesty
+		icon = GFX_goal_seek_warriors_death
+		x = 3
+		y = 5
+		cost = 8
+		search_filters = {  }
+		relative_position_id = MANDO_infant_republic
+
+        prerequisite = { focus = MANDO_local_politicking }
+
+		ai_will_do = {
+			factor = 1
+		}
+		
+		available = {
+		}
+		
+		completion_reward = {
+			if = {
+				limit = {
+					original_tag = MND
+				}
+				KWN = {
+					KWN_miari_ekiw = { set_nationality = ROOT }
+					KWN_rageon_vart = { set_nationality = ROOT }
+				}
+				KLV = {
+					KLV_koska_reeves = {set_nationality = ROOT }
+				}
+			}
+			if = {
+				limit = {
+					original_tag = KLV
+				}
+				KWN = {
+					KWN_miari_ekiw = { set_nationality = ROOT }
+					KWN_rageon_vart = { set_nationality = ROOT }
+				}
+				MND = {
+					MND_mij_gilamar = { set_nationality = ROOT }
+					MND_wade_tayhaai = { set_nationality = ROOT }
+					MND_venku_skirata = { set_nationality = ROOT }
+				}
+			}
+			if = {
+				limit = {
+					original_tag = KWN
+				}
+				KLV = {
+					KLV_koska_reeves = {set_nationality = ROOT }
+				}
+				MND = {
+					MND_mij_gilamar = { set_nationality = ROOT }
+					MND_wade_tayhaai = { set_nationality = ROOT }
+					MND_venku_skirata = { set_nationality = ROOT }
+				}
+			}
+			if = {
+				limit = {
+					original_tag = GRG
+				}
+				KLV = {
+					KLV_koska_reeves = {set_nationality = ROOT }
+				}
+				KWN = {
+					KWN_miari_ekiw = { set_nationality = ROOT }
+					KWN_rageon_vart = { set_nationality = ROOT }
+				}
+				MND = {
+					MND_mij_gilamar = { set_nationality = ROOT }
+					MND_wade_tayhaai = { set_nationality = ROOT }
+					MND_venku_skirata = { set_nationality = ROOT }
+				}
+			}
+			if = {
+				limit = {
+					original_tag = CRI
+				}
+				custom_effect_tooltip = "Darth Maul... I want you."
+			}
+		}
+	}
+
+	focus = {
+		id = MANDO_sever_the_hyperlanes
+		icon = GFX_goal_generic_sever_hyperlanes
+		x = -2
+		y = 6
+		cost = 8
+		search_filters = {  }
+		relative_position_id = MANDO_infant_republic
+
+        prerequisite = { focus = MANDO_yinchorr_delegation }
+
+		ai_will_do = {
+			factor = 1
+		}
+		
+		available = {
+		}
+		
+		completion_reward = {
+			add_timed_idea = {
+				idea = MANDO_hyperlane_offensive
+				years = 3
+			}
+
+		}
+	}
+
+	focus = {
+		id = MANDO_declare_for_the_alliance
+		icon = GFX_goal_seeds_of_rebellion
+		x = 0
+		y = 6
+		cost = 8
+		search_filters = {  }
+		relative_position_id = MANDO_infant_republic
+
+        prerequisite = { focus = MANDO_allow_rebel_passage }
+        prerequisite = { focus = MANDO_mandalorian_senate }
+
+		ai_will_do = {
+			factor = 1
+		}
+		
+		available = {
+		}
+		
+		will_lead_to_war_with = EMP
+
+		completion_reward = {
+			if = {
+				limit = {
+					country_exists = EMP
+				}
+				declare_war_on = {
+					target = EMP
+					type = annex_everything
+				}
+			}
+			add_to_tech_sharing_group = rebel_research
+			custom_effect_tooltip = MANDO_declare_for_the_alliance_tt
+			effect_tooltip = {
+				ALD = {
+					add_to_faction = ROOT
+				}				
+			}
+			hidden_effect = {
+				if = {
+					limit = {
+						ALD = {
+							is_faction_leader = yes
+						}
+					}
+					ALD = {
+						add_to_faction = ROOT
+						add_ai_strategy = {
+							type = alliance
+							id = ROOT
+							value = 200
+						}
+					}
+					add_ai_strategy = {
+						type = alliance
+						id = ALD
+						value = 200
+					}
+				}
+			}
+		}
+	}
+
+	focus = {
+		id = MANDO_empower_clan_leaders
+		icon = GFX_goal_mando_feudal_clans
+		x = 2
+		y = 6
+		cost = 8
+		search_filters = {  }
+		relative_position_id = MANDO_infant_republic
+
+        prerequisite = { focus = MANDO_warrior_amnesty }
+
+		ai_will_do = {
+			factor = 1
+		}
+		
+		available = {
+		}
+		
+		completion_reward = {
+			add_ideas = MANDO_clanship_empowered
+		}
+	}
+
+	focus = {
+		id = MANDO_mend_the_ancient_feud
+		icon = GFX_goal_mend_ancient_fued
+		x = -1
+		y = 7
+		cost = 8
+		search_filters = {  }
+		relative_position_id = MANDO_infant_republic
+
+        prerequisite = { focus = MANDO_sever_the_hyperlanes }
+
+		ai_will_do = {
+			factor = 1
+		}
+		
+		available = {
+		}
+		
+		completion_reward = {
+			add_ideas = MANDO_mandalorian_jedi
+		}
+	}
+
+	focus = {
+		id = MANDO_stronger_together
+		icon = GFX_goal_keldabe_kiss
+		x = 1
+		y = 7
+		cost = 8
+		search_filters = {  }
+		relative_position_id = MANDO_infant_republic
+
+        prerequisite = { focus = MANDO_empower_clan_leaders }
+
+		ai_will_do = {
+			factor = 1
+		}
+		
+		available = {
+		}
+		
+		completion_reward = {
+			custom_effect_tooltip = MND_heirs_to_the_duchess_reward_tt
+			hidden_effect = {
+				division_template = {
+					name = "Mandalorian Defenders"
+					division_names_group = MND_BSK_01
+
+					regiments = {
+						beskar_commando = { x = 0 y = 0 }
+						beskar_commando = { x = 0 y = 1 }
+						beskar_commando = { x = 0 y = 2 }
+						
+						beskar_commando = { x = 1 y = 0 }
+						beskar_commando = { x = 1 y = 1 }
+						beskar_commando = { x = 1 y = 2 }
+					}
+					support = {
+						recon = { x = 0 y = 0 }
+					}
+				}
+				capital_scope = {
+					create_unit = {
+						division = "division_template = \"Mandalorian Defenders\" start_experience_factor = 0.3 start_equipment_factor = 1"
+						owner = ROOT
+						#prioritize_location = province_id # optional
+						count = 3
+					}
+				}
+			}
+		}
+	}
+
+	focus = {
+		id = MANDO_confederation_of_mandalorians
+		icon = GFX_goal_confederation_of_mandalorians
+		x = 0
+		y = 8
+		cost = 8
+		search_filters = {  }
+		relative_position_id = MANDO_infant_republic
+
+        prerequisite = { focus = MANDO_mend_the_ancient_feud }
+        prerequisite = { focus = MANDO_declare_for_the_alliance }
+        prerequisite = { focus = MANDO_stronger_together }
+
+		ai_will_do = {
+			factor = 1
+		}
+		
+		available = {
+		}
+		
+		completion_reward = {
+			add_ideas = MANDO_confederated_mandalore
+			add_research_slot = 1
+			set_cosmetic_tag = MANDO_confederation
+		}
+	}
+
+	############################
+    ###   NEXT RESTORATION   ###
+	############################
+
+	focus = {
+		id = MANDO_next_restoration
+		icon = GFX_goal_generic_mythosaur
+		x = 14
+		y = 0
+		cost = 8
+		search_filters = {  }
+
+		mutually_exclusive = { focus = MANDO_infant_republic focus = MANDO_crucible_ahead }
+
+		ai_will_do = {
+			factor = 1
+		}
+		
+		available = {
+			has_government = neutrality
+			or = {
+				has_country_leader = {
+					character = MND_fenn_rau
+					ruling_only = yes
+				}
+				has_country_leader = {
+					character = KLV_bo_katan
+					ruling_only = yes
+				}
+				has_country_leader = {
+					character = KWN_ursa_wren
+					ruling_only = yes
+				}
+				has_country_leader = {
+					character = BHG_boba
+					ruling_only = yes
+				}
+				has_country_leader = {
+					character = GRG_nam_beroya
+					ruling_only = yes
+				}
+			}
+		}
+		
+		completion_reward = {
+			add_political_power = 100
+		}
+	}
+
+	############################
+    ###   LEGACY OF SATINE   ###
+	############################
+
+	focus = {
+		id = MANDO_legacy_of_satine
+		icon = GFX_goal_heirs_to_duchess_satine
+		x = -3
+		y = 1
+		cost = 1
+		search_filters = {  }
+		relative_position_id = MANDO_next_restoration
+
+        prerequisite = { focus = MANDO_next_restoration }
+
+		mutually_exclusive = { focus = MANDO_way_of_conquerors }
+
+		ai_will_do = {
+			factor = 1
+		}
+		
+		available = {
+			or = {
+				has_country_leader = {
+					character = MND_fenn_rau
+					ruling_only = yes
+				}
+				has_country_leader = {
+					character = KLV_bo_katan
+					ruling_only = yes
+				}
+				has_country_leader = {
+					character = KWN_ursa_wren
+					ruling_only = yes
+				}
+			}
+		}
+		
+		completion_reward = {
+			MANDO_remove_mando_cw = yes
+		}
+	}
+
+	focus = {
+		id = MANDO_an_open_court
+		icon = GFX_goal_generic_joint_chiefs_table
+		x = 0
+		y = 1
+		cost = 8
+		search_filters = {  }
+		relative_position_id = MANDO_legacy_of_satine
+
+        prerequisite = { focus = MANDO_legacy_of_satine }
+
+
+		ai_will_do = {
+			factor = 1
+		}
+		
+		available = {
+		}
+		
+		completion_reward = {
+			add_ideas = MANDO_open_court
+		}
+	}
+
+	focus = {
+		id = MANDO_reestablish_policing
+		icon = GFX_goal_mandalorian_police
+		x = -1
+		y = 2
+		cost = 8
+		search_filters = {  }
+		relative_position_id = MANDO_legacy_of_satine
+
+        prerequisite = { focus = MANDO_an_open_court }
+
+
+		ai_will_do = {
+			factor = 1
+		}
+		
+		available = {
+		}
+		
+		completion_reward = {
+			MANDO_unlock_outlaw_pacification = yes
+		}
+	}
+
+	focus = {
+		id = MANDO_imprison_political_rivals
+		icon = GFX_goal_imprision_mandalorians
+		x = 1
+		y = 2
+		cost = 8
+		search_filters = {  }
+		relative_position_id = MANDO_legacy_of_satine
+
+        prerequisite = { focus = MANDO_an_open_court }
+
+
+		ai_will_do = {
+			factor = 1
+		}
+		
+		available = {
+		}
+		
+		completion_reward = {
+			MANDO_remove_treacherous_politics = yes
+		}
+	}
+
+	focus = {
+		id = MANDO_council_of_neutral_systems
+		icon = GFX_goal_council_of_neutral_systems
+		x = 0
+		y = 3
+		cost = 8
+		search_filters = {  }
+		relative_position_id = MANDO_legacy_of_satine
+
+        prerequisite = { focus = MANDO_reestablish_policing }
+        prerequisite = { focus = MANDO_imprison_political_rivals }
+
+		ai_will_do = {
+			factor = 1
+		}
+		
+		available = {
+		}
+		
+		completion_reward = {
+			add_country_leader_trait = MANDO_the_conciliator
+			create_faction = "Council of Neutral Systems"
+			set_cosmetic_tag = MANDO_new_mandalore
+		}
+	}
+
+	focus = {
+		id = MANDO_destroy_crimson_dawn
+		icon = GFX_goal_destroy_crimson_dawn
+		x = -1
+		y = 4
+		cost = 8
+		search_filters = {  }
+		relative_position_id = MANDO_legacy_of_satine
+
+        prerequisite = { focus = MANDO_council_of_neutral_systems }
+
+
+		ai_will_do = {
+			factor = 1
+		}
+		
+		bypass = {
+			123 = {
+				owns_or_subject_of = yes
+			}
+		}
+		
+		available = {
+			123 = {
+				owns_or_subject_of = no
+			}
+		}
+		
+		completion_reward = {
+			create_wargoal = {
+				target = CRI
+				type = take_state_focus
+				generator = { 123 }
+			}
+		}
+	}
+
+	focus = {
+		id = MANDO_seize_forward_stations
+		icon = GFX_goal_mandalore_seize_unclaimed
+		x = 1
+		y = 4
+		cost = 8
+		search_filters = {  }
+		relative_position_id = MANDO_legacy_of_satine
+
+        prerequisite = { focus = MANDO_council_of_neutral_systems }
+
+		ai_will_do = {
+			factor = 1
+		}
+		
+		available = {
+		}
+		
+		completion_reward = {
+			transfer_state = 107
+			107 = {
+				add_core_of = ROOT
+				add_victory_points = {
+					province = 511
+					value = 5
+				}
+			}
+		}
+	}
+
+	focus = {
+		id = MANDO_intrigue_the_hapans
+		icon = GFX_goal_befriend_hapans
+		x = -2
+		y = 5
+		cost = 8
+		search_filters = {  }
+		relative_position_id = MANDO_legacy_of_satine
+
+        prerequisite = { focus = MANDO_destroy_crimson_dawn }
+
+		ai_will_do = {
+			factor = 1
+		}
+		
+		available = {
+		}
+		
+		completion_reward = {
+			if = {
+				limit = {
+					HAP = { is_ai = yes }
+				}
+				diplomatic_relation = {
+					country = HAP
+					relation = non_aggression_pact
+					active = yes
+				}
+				HAP = {
+					reverse_add_opinion_modifier = {
+						target = ROOT
+						modifier = VALA_friendship
+					}
+					give_military_access = ROOT
+				}
+				else = {
+					HAP = {
+						reverse_add_opinion_modifier = {
+							target = ROOT
+							modifier = VALA_friendship
+						}
+						give_military_access = ROOT
+					}
+				}
+			}
+		}
+	}
+
+	focus = {
+		id = MANDO_black_sun_decapitation
+		icon = GFX_goal_war_black_sun
+		x = 0
+		y = 5
+		cost = 8
+		search_filters = {  }
+		relative_position_id = MANDO_legacy_of_satine
+
+        prerequisite = { focus = MANDO_destroy_crimson_dawn }
+        prerequisite = { focus = MANDO_seize_forward_stations }
+
+		ai_will_do = {
+			factor = 1
+		}
+		
+		available = {
+		}
+		
+		completion_reward = {
+			create_wargoal = {
+				target = BLS
+				type = annex_everything
+				expire = 0
+			}
+		}
+	}
+
+	focus = {
+		id = MANDO_deploy_savareen_scouts
+		icon = GFX_goal_befriend_savareen
+		x = 2
+		y = 5
+		cost = 8
+		search_filters = {  }
+		relative_position_id = MANDO_legacy_of_satine
+
+        prerequisite = { focus = MANDO_seize_forward_stations }
+
+		ai_will_do = {
+			factor = 1
+		}
+		
+		available = {
+		}
+		
+		completion_reward = {
+			if = {
+				limit = {
+					CLR = { is_ai = yes }
+				}
+				add_to_faction = CLR
+				else = {
+					CLR = {
+						reverse_add_opinion_modifier = {
+							target = ROOT
+							modifier = VALA_friendship
+						}
+						give_military_access = ROOT
+					}
+				}
+			}
+			else_if = {
+				limit = {
+					NOT = {
+						country_exists = CLR
+					}
+				}
+				115 = {
+					add_claim_by = ROOT
+				}
+			}
+			create_wargoal = {
+				target = LOK
+				type = take_state_focus
+				generator = { 113 }
+			}
+		}
+	}
+
+	focus = {
+		id = MANDO_galactic_peace_summit
+		icon = GFX_goal_war_empire
+		x = -1
+		y = 6
+		cost = 8
+		search_filters = {  }
+		relative_position_id = MANDO_legacy_of_satine
+
+        prerequisite = { focus = MANDO_intrigue_the_hapans }
+        prerequisite = { focus = MANDO_black_sun_decapitation }
+
+		mutually_exclusive = { focus = MANDO_preemptive_intervention }
+
+		ai_will_do = {
+			factor = 1
+		}
+		
+		available = {
+			not = {
+				has_war_with = EMP
+				has_war_with = ALD
+			}
+		}
+		
+		will_lead_to_war_with = EMP
+		
+		completion_reward = {
+			create_wargoal = {
+				target = EMP
+				type = puppet_wargoal_focus
+			}
+		}
+	}
+
+	focus = {
+		id = MANDO_preemptive_intervention
+		icon = GFX_goal_war_empire_and_rebels
+		x = 1
+		y = 6
+		cost = 8
+		search_filters = {  }
+		relative_position_id = MANDO_legacy_of_satine
+
+        prerequisite = { focus = MANDO_deploy_savareen_scouts }
+        prerequisite = { focus = MANDO_black_sun_decapitation }
+
+		mutually_exclusive = { focus = MANDO_galactic_peace_summit }
+
+		ai_will_do = {
+			factor = 1
+		}
+		
+		available = {
+		}
+		
+		bypass = {
+			or = {
+				has_war_with = EMP
+				not = {
+					country_exists = EMP
+				}
+			}
+			or = {
+				has_war_with = ALD
+				not = {
+					country_exists = ALD
+				}
+			}
+		}
+
+		will_lead_to_war_with = EMP
+		will_lead_to_war_with = ALD
+		
+		completion_reward = {
+			create_wargoal = {
+				target = EMP
+				type = puppet_wargoal_focus
+			}
+			create_wargoal = {
+				target = ALD
+				type = puppet_wargoal_focus
+			}
+		}
+	}
+
+	focus = {
+		id = MANDO_mandalore_at_the_center
+		icon = GFX_goal_mandalore_alone
+		x = 0
+		y = 7
+		cost = 8
+		search_filters = {  }
+		relative_position_id = MANDO_legacy_of_satine
+
+        prerequisite = { focus = MANDO_preemptive_intervention focus = MANDO_galactic_peace_summit }
+
+		ai_will_do = {
+			factor = 1
+		}
+		
+		available = {
+		}
+		
+		completion_reward = {
+			add_ideas = MANDO_new_galactic_center
+			add_research_slot = 1
+		}
+	}
+
+	############################
+    ###   WAY OF CONQUERORS  ###
+	############################
+
+	focus = {
+		id = MANDO_way_of_conquerors
+		icon = GFX_goal_shadow_of_the_crusaders
+		x = 3
+		y = 1
+		cost = 1
+		search_filters = {  }
+		relative_position_id = MANDO_next_restoration
+
+        prerequisite = { focus = MANDO_next_restoration }
+
+		mutually_exclusive = { focus = MANDO_legacy_of_satine }
+
+		ai_will_do = {
+			factor = 1
+		}
+		
+		available = {
+			or = {
+				has_country_leader = {
+					character = BHG_boba
+					ruling_only = yes
+				}
+				has_country_leader = {
+					character = GRG_nam_beroya
+					ruling_only = yes
+				}
+			}
+		}
+		
+		completion_reward = {
+			MANDO_remove_mando_cw = yes
+		}
+	}
+
+	focus = {
+		id = MANDO_invoke_city_curfews
+		icon = GFX_goal_handcuffs_yes
+		x = -1
+		y = 1
+		cost = 8
+		search_filters = {  }
+		relative_position_id = MANDO_way_of_conquerors
+
+        prerequisite = { focus = MANDO_way_of_conquerors }
+
+		ai_will_do = {
+			factor = 1
+		}
+		
+		available = {
+		}
+		
+		completion_reward = {
+			add_timed_idea = {
+				idea = MANDO_city_curfews
+				years = 1
+			}
+		}
+	}
+
+	focus = {
+		id = MANDO_brief_military_rule
+		icon = GFX_goal_handcuffs_no
+		x = 1
+		y = 1
+		cost = 8
+		search_filters = {  }
+		relative_position_id = MANDO_way_of_conquerors
+
+        prerequisite = { focus = MANDO_way_of_conquerors }
+
+		ai_will_do = {
+			factor = 1
+		}
+		
+		available = {
+		}
+		
+		completion_reward = {
+			add_timed_idea = {
+				idea = MANDO_martial_law
+				years = 1
+			}
+		}
+	}
+
+	focus = {
+		id = MANDO_bounties_on_outlaws
+		icon = GFX_goal_generic_tracking_fob
+		x = -2
+		y = 2
+		cost = 8
+		search_filters = {  }
+		relative_position_id = MANDO_way_of_conquerors
+
+        prerequisite = { focus = MANDO_invoke_city_curfews }
+
+		ai_will_do = {
+			factor = 1
+		}
+		
+		available = {
+		}
+		
+		completion_reward = {
+			MANDO_unlock_outlaw_pacification = yes
+		}
+	}
+
+	focus = {
+		id = MANDO_challenge_dissenters
+		icon = GFX_goal_forging_hammers
+		x = 2
+		y = 2
+		cost = 8
+		search_filters = {  }
+		relative_position_id = MANDO_way_of_conquerors
+
+        prerequisite = { focus = MANDO_brief_military_rule }
+
+		ai_will_do = {
+			factor = 1
+		}
+		
+		available = {
+		}
+		
+		completion_reward = {
+			MANDO_remove_treacherous_politics = yes
+		}
+	}
+
+	focus = {
+		id = MANDO_disarm_former_opponents
+		icon = GFX_goal_disarm_former_opponents
+		x = -3
+		y = 3
+		cost = 8
+		search_filters = {  }
+		relative_position_id = MANDO_way_of_conquerors
+
+        prerequisite = { focus = MANDO_bounties_on_outlaws }
+
+		ai_will_do = {
+			factor = 1
+		}
+		
+		available = {
+		}
+		
+		completion_reward = {
+			add_equipment_to_stockpile = {
+				type = infantry_equipment
+				amount = 5000
+				producer = ROOT
+			}
+			add_equipment_to_stockpile = {
+				type = support_equipment
+				amount = 750
+				producer = ROOT
+			}
+			add_equipment_to_stockpile = {
+				type = artillery_equipment
+				amount = 500
+				producer = ROOT
+			}
+			BUILD_FACTORIES_MILITARY_2_DECMOD = yes
+		}
+	}
+
+	focus = {
+		id = MANDO_enlist_local_lawmen
+		icon = GFX_goal_mandalorian_lawmen_helm
+		x = -1
+		y = 3
+		cost = 8
+		search_filters = {  }
+		relative_position_id = MANDO_way_of_conquerors
+
+        prerequisite = { focus = MANDO_bounties_on_outlaws }
+
+		ai_will_do = {
+			factor = 1
+		}
+		
+		available = {
+		}
+		
+		completion_reward = {
+			custom_effect_tooltip = MANDO_enlist_local_lawmen_tt
+			hidden_effect = {
+				division_template = {
+					name = "Mandalorian Lawmen"
+				
+					division_names_group = MANDO_COPS_01
+
+					regiments = {
+						militia = { x = 0 y = 0 }
+						militia = { x = 0 y = 1 }
+						militia = { x = 0 y = 2 }
+						#
+						militia = { x = 1 y = 0 }
+						militia = { x = 1 y = 1 }
+						militia = { x = 1 y = 2 }
+						#
+						militia = { x = 2 y = 0 }
+						militia = { x = 2 y = 1 }
+						militia = { x = 2 y = 2 }
+					}
+					support = {
+						military_police = { x = 0 y = 0 }
+					}
+				}
+				capital_scope = {
+					create_unit = {
+						division = " division_template = \"Mandalorian Lawmen\" start_experience_factor = 0.3" 
+						owner = ROOT
+						count = 6
+						allow_spawning_on_enemy_provs = yes
+					}
+				}
+			}
+			
+			add_tech_bonus = {
+				bonus = 2
+				uses = 1
+				name = military_police_tech
+				category = military_police_tech
+			}
+		}
+	}
+
+	focus = {
+		id = MANDO_oaths_of_loyalty
+		icon = GFX_goal_generic_blood_oath
+		x = 1
+		y = 3
+		cost = 8
+		search_filters = {  }
+		relative_position_id = MANDO_way_of_conquerors
+
+        prerequisite = { focus = MANDO_challenge_dissenters }
+
+		ai_will_do = {
+			factor = 1
+		}
+		
+		available = {
+		}
+		
+		completion_reward = {
+			add_ideas = MANDO_oaths_sworn
+		}
+	}
+
+	focus = {
+		id = MANDO_pursue_fleeing_enemies
+		icon = GFX_goal_pursue_fleeing_enemies
+		x = 3
+		y = 3
+		cost = 8
+		search_filters = {  }
+		relative_position_id = MANDO_way_of_conquerors
+
+        prerequisite = { focus = MANDO_challenge_dissenters }
+
+		ai_will_do = {
+			factor = 1
+		}
+		
+		bypass = {
+			or = {
+				has_war_with = CRI
+				not = {
+					country_exists = CRI
+				}
+			}
+		}
+		
+		completion_reward = {
+			CRI = {
+				MANDO_add_crusade_victim = yes
+			}
+			declare_war_on = {
+				target = CRI
+				type = annex_everything
+			}
+		}
+	}
+
+	focus = {
+		id = MANDO_deploy_recruitment_teams
+		icon = GFX_goal_generic_mandalorians
+		x = -2
+		y = 4
+		cost = 8
+		search_filters = {  }
+		relative_position_id = MANDO_way_of_conquerors
+
+        prerequisite = { focus = MANDO_disarm_former_opponents }
+
+		ai_will_do = {
+			factor = 1
+		}
+		
+		available = {
+		}
+		
+		completion_reward = {
+			custom_effect_tooltip = MANDO_deploy_recruitment_teams_tt
+		}
+	}
+
+	focus = {
+		id = MANDO_next_crusade
+		icon = GFX_goal_next_crusade
+		x = 0
+		y = 4
+		cost = 8
+		search_filters = {  }
+		relative_position_id = MANDO_way_of_conquerors
+
+        prerequisite = { focus = MANDO_enlist_local_lawmen focus = MANDO_oaths_of_loyalty }
+
+		ai_will_do = {
+			factor = 1
+		}
+		
+		available = {
+		}
+		
+		completion_reward = {
+			add_ideas = MANDO_spirit_of_crusade
+			add_country_leader_trait = MANDO_the_crusader
+			set_cosmetic_tag = MANDO_crusaders
+		}
+	}
+
+	focus = {
+		id = MANDO_securing_the_frontier
+		icon = GFX_goal_fang_fighter
+		x = 2
+		y = 4
+		cost = 8
+		search_filters = {  }
+		relative_position_id = MANDO_way_of_conquerors
+
+        prerequisite = { focus = MANDO_pursue_fleeing_enemies }
+
+		ai_will_do = {
+			factor = 1
+		}
+		
+		available = {
+		}
+		
+		completion_reward = {
+			custom_effect_tooltip = MANDO_securing_the_frontier_tt
+		}
+	}
+
+	focus = {
+		id = MANDO_yinchorr_crusade
+		icon = GFX_goal_war_yinchorr
+		x = -1
+		y = 5
+		cost = 8
+		search_filters = {  }
+		relative_position_id = MANDO_way_of_conquerors
+
+        prerequisite = { focus = MANDO_next_crusade }
+
+		ai_will_do = {
+			factor = 1
+		}
+		
+		bypass = {
+			or = {
+				has_war_with = YIN
+				not = {
+					country_exists = YIN
+				}
+			}
+		}
+		
+		completion_reward = {
+			YIN = {
+				MANDO_add_crusade_victim = yes
+			}
+			declare_war_on = {
+				target = YIN
+				type = annex_everything
+            }
+		}
+	}
+
+	focus = {
+		id = MANDO_serenno_crusade
+		icon = GFX_goal_war_serenno
+		x = 1
+		y = 5
+		cost = 8
+		search_filters = {  }
+		relative_position_id = MANDO_way_of_conquerors
+
+        prerequisite = { focus = MANDO_next_crusade }
+
+		ai_will_do = {
+			factor = 1
+		}
+		
+		bypass = {
+			or = {
+				has_war_with = SER
+				not = {
+					country_exists = SER
+				}
+			}
+		}
+		
+		completion_reward = {
+			SER = {
+				MANDO_add_crusade_victim = yes
+			}
+			declare_war_on = {
+				target = SER
+				type = annex_everything
+            }
+		}
+	}
+
+	focus = {
+		id = MANDO_commonality_with_palpatine
+		icon = GFX_goal_mandalore_imperial
+		x = -2
+		y = 6
+		cost = 8
+		search_filters = {  }
+		relative_position_id = MANDO_way_of_conquerors
+
+        prerequisite = { focus = MANDO_yinchorr_crusade }
+
+		mutually_exclusive = { focus = MANDO_empathy_to_rebellions }
+        mutually_exclusive = { focus = MANDO_mandalore_stands_alone }
+
+		ai_will_do = {
+			factor = 1
+		}
+		
+		available = {
+			country_exists = EMP
+			country_exists = ALD
+		}
+
+		will_lead_to_war_with = ALD
+		
+		completion_reward = {
+			diplomatic_relation = {
+				country = EMP
+				relation = non_aggression_pact
+			}
+			diplomatic_relation = {
+				country = EMP
+				relation = military_access
+			}
+			declare_war_on = {
+				target = ALD
+				type = annex_everything
+			}
+		}
+	}
+
+	focus = {
+		id = MANDO_mandalore_stands_alone
+		icon = GFX_goal_mandalore_alone
+		x = 0
+		y = 6
+		cost = 8
+		search_filters = {  }
+		relative_position_id = MANDO_way_of_conquerors
+
+        prerequisite = { focus = MANDO_yinchorr_crusade focus = MANDO_serenno_crusade }
+
+		mutually_exclusive = { focus = MANDO_empathy_to_rebellions }
+        mutually_exclusive = { focus = MANDO_commonality_with_palpatine }
+
+		ai_will_do = {
+			factor = 1
+		}
+		
+		bypass = {
+			or = {
+				has_war_with = EMP
+				not = {
+					country_exists = EMP
+				}
+			}
+			or = {
+				has_war_with = ALD
+				not = {
+					country_exists = ALD
+				}
+			}
+		}
+		
+		will_lead_to_war_with = EMP
+		will_lead_to_war_with = ALD
+
+		completion_reward = {
+			declare_war_on = {
+				target = ALD
+				type = annex_everything
+			}
+			declare_war_on = {
+				target = EMP
+				type = annex_everything
+			}
+			custom_effect_tooltip = MANDO_mandalore_stands_alone_tt
+			hidden_effect = {
+				every_controlled_state = {
+					add_building_construction = {
+						type = bunker
+						level = 2
+						instant_build = yes
+						province = {
+							all_provinces = yes
+							limit_to_victory_point = yes
+						}
+					}
+					add_building_construction = {
+						type = coastal_bunker
+						level = 2
+						instant_build = yes
+						province = {
+							all_provinces = yes
+							limit_to_naval_base = yes
+						}
+					}
+				}
+			}
+		}
+	}
+
+	focus = {
+		id = MANDO_empathy_to_rebellions
+		icon = GFX_goal_mandalore_rebel
+		x = 2
+		y = 6
+		cost = 8
+		search_filters = {  }
+		relative_position_id = MANDO_way_of_conquerors
+
+        prerequisite = { focus = MANDO_serenno_crusade } 
+
+		mutually_exclusive = { focus = MANDO_commonality_with_palpatine }
+        mutually_exclusive = { focus = MANDO_mandalore_stands_alone }
+
+		ai_will_do = {
+			factor = 1
+		}
+		
+		available = {
+			country_exists = EMP
+			country_exists = ALD
+		}
+
+		will_lead_to_war_with = EMP
+		
+		completion_reward = {
+			diplomatic_relation = {
+				country = ALD
+				relation = non_aggression_pact
+			}
+			diplomatic_relation = {
+				country = ALD
+				relation = military_access
+			}
+			declare_war_on = {
+				target = EMP
+				type = annex_everything
+			}
+		}
+	}
+
+	focus = {
+		id = MANDO_eyeing_the_known_galaxy
+		icon = GFX_goal_eyeing_the_known_galaxy
+		x = 0
+		y = 7
+		cost = 8
+		search_filters = {  }
+		relative_position_id = MANDO_way_of_conquerors
+
+        prerequisite = { focus = MANDO_commonality_with_palpatine focus = MANDO_mandalore_stands_alone focus = MANDO_empathy_to_rebellions }
+
+		ai_will_do = {
+			factor = 1
+		}
+		
+		available = {
+		}
+		
+		completion_reward = {
+			add_ideas = MANDO_a_mandalorian_empire
+			add_research_slot = 1
+		}
+	}
+
+	############################
+    ###    CRUCIBLE AHEAD    ###
+	############################
+	
+	focus = {
+		id = MANDO_crucible_ahead
+		icon = GFX_goal_rise_of_the_mandalorians
+		x = 27
+		y = 0
+		cost = 8
+		search_filters = {  }
+
+		mutually_exclusive = { focus = MANDO_infant_republic focus = MANDO_next_restoration }
+
+		ai_will_do = {
+			factor = 1
+		}
+		
+		available = {
+			has_government = neutrality
+			or = {
+				has_country_leader = {
+					character = CRI_maul
+					ruling_only = yes
+				}
+				has_country_leader = {
+					character = CRD_rook_kast
+					ruling_only = yes
+				}
+				has_country_leader = {
+					character = GRG_chopaa_notimo
+					ruling_only = yes
+				}
+			}
+		}
+		
+		completion_reward = {
+			add_political_power = 100
+		}
+	}
+
+	############################
+    ###   UNDERWORLDS RISE   ###
+	############################
+
+	focus = {
+		id = MANDO_underworlds_rise
+		icon = GFX_goal_chopaa_bust
+		x = -3
+		y = 1
+		cost = 1
+		search_filters = {  }
+		relative_position_id = MANDO_crucible_ahead
+
+        prerequisite = { focus = MANDO_crucible_ahead }
+
+		mutually_exclusive = { focus = MANDO_watch_ascendant }
+
+		ai_will_do = {
+			factor = 1
+		}
+		
+		available = {
+			has_country_leader = {
+				character = GRG_chopaa_notimo
+				ruling_only = yes
+			}
+		}
+		
+		completion_reward = {
+			MANDO_remove_mando_cw = yes
+		}
+	}
+
+	focus = {
+		id = MANDO_sally_the_legion
+		icon = GFX_goal_generic_mandalorians
+		x = 0
+		y = 1
+		cost = 8
+		search_filters = {  }
+		relative_position_id = MANDO_underworlds_rise
+
+        prerequisite = { focus = MANDO_underworlds_rise }
+
+		ai_will_do = {
+			factor = 1
+		}
+		
+		available = {
+		}
+		
+		completion_reward = {
+			add_ideas = MANDO_galactic_legion
+		}
+	}
+
+	focus = {
+		id = MANDO_bounty_hunter_guildsmen
+		icon = GFX_goal_bounty_hunters
+		x = -1
+		y = 2
+		cost = 8
+		search_filters = {  }
+		relative_position_id = MANDO_underworlds_rise
+
+        prerequisite = { focus = MANDO_sally_the_legion }
+
+		ai_will_do = {
+			factor = 1
+		}
+		
+		available = {
+		}
+		
+		completion_reward = {
+			BHG = {
+				BHG_c21 = { set_nationality = ROOT }
+				BHG_embo = { set_nationality = ROOT }
+			}
+			every_army_leader = {
+				gain_xp = 350
+			}
+			random_army_leader = {
+				limit = {
+					NOT = { has_trait = bounty_hunter }
+				}
+				add_unit_leader_trait = bounty_hunter
+			}
+		}
+	}
+
+	focus = {
+		id = MANDO_crimson_dawn_integration
+		icon = GFX_goal_pursue_fleeing_enemies
+		x = 1
+		y = 2
+		cost = 8
+		search_filters = {  }
+		relative_position_id = MANDO_underworlds_rise
+
+        prerequisite = { focus = MANDO_sally_the_legion }
+
+		ai_will_do = {
+			factor = 1
+		}
+		bypass = {
+			123 = {
+				owns_or_subject_of = yes
+			}
+		}
+		
+		available = {
+			123 = {
+				owns_or_subject_of = no
+			}
+		}
+		
+		completion_reward = {
+			create_wargoal = {
+				target = CRI
+				type = take_state_focus
+				generator = { 123 }
+			}
+		}
+	}
+
+	focus = {
+		id = MANDO_execute_holdout_rivals
+		icon = GFX_goal_seek_warriors_death
+		x = -2
+		y = 3
+		cost = 8
+		search_filters = {  }
+		relative_position_id = MANDO_underworlds_rise
+
+        prerequisite = { focus = MANDO_bounty_hunter_guildsmen }
+
+		ai_will_do = {
+			factor = 1
+		}
+		
+		available = {
+		}
+		
+		completion_reward = {
+			MANDO_remove_treacherous_politics = yes
+		}
+	}
+
+	focus = {
+		id = MANDO_all_must_serve
+		icon = GFX_goal_all_must_serve
+		x = 0
+		y = 3
+		cost = 8
+		search_filters = {  }
+		relative_position_id = MANDO_underworlds_rise
+
+        prerequisite = { focus = MANDO_bounty_hunter_guildsmen }
+        prerequisite = { focus = MANDO_crimson_dawn_integration }
+
+		ai_will_do = {
+			factor = 1
+		}
+		
+		available = {
+		}
+		
+		completion_reward = {
+			add_country_leader_trait = MANDO_the_legionary
+			set_cosmetic_tag = MANDO_mandalorian_legion
+		}
+	}
+
+	focus = {
+		id = MANDO_our_own_bandits
+		icon = GFX_goal_our_own_bandits
+		x = 2
+		y = 3
+		cost = 8
+		search_filters = {  }
+		relative_position_id = MANDO_underworlds_rise
+
+        prerequisite = { focus = MANDO_crimson_dawn_integration }
+
+		ai_will_do = {
+			factor = 1
+		}
+		
+		available = {
+		}
+		
+		completion_reward = {
+			MANDO_unlock_outlaw_pacification = yes
+		}
+	}
+
+	focus = {
+		id = MANDO_the_political_colosseum
+		icon = GFX_goal_geonosis_colossuem
+		x = 0
+		y = 4
+		cost = 8
+		search_filters = {  }
+		relative_position_id = MANDO_underworlds_rise
+
+        prerequisite = { focus = MANDO_execute_holdout_rivals }
+        prerequisite = { focus = MANDO_all_must_serve }
+        prerequisite = { focus = MANDO_our_own_bandits }
+
+		ai_will_do = {
+			factor = 1
+		}
+		
+		available = {
+		}
+		
+		completion_reward = {
+			add_ideas = MANDO_politician_gladiators
+		}
+	}
+
+	focus = {
+		id = MANDO_guns_for_hire
+		icon = GFX_goal_guns_for_hire
+		x = -1
+		y = 5
+		cost = 8
+		search_filters = {  }
+		relative_position_id = MANDO_underworlds_rise
+
+        prerequisite = { focus = MANDO_the_political_colosseum }
+
+		ai_will_do = {
+			factor = 1
+		}
+		
+		available = {
+		}
+		
+		completion_reward = {
+			add_ideas = MANDO_guns_for_hire
+		}
+	}
+
+	focus = {
+		id = MANDO_privateer_payroll
+		icon = GFX_goal_privateers_of_the_watch
+		x = 1
+		y = 5
+		cost = 8
+		search_filters = {  }
+		relative_position_id = MANDO_underworlds_rise
+
+        prerequisite = { focus = MANDO_the_political_colosseum }
+
+		ai_will_do = {
+			factor = 1
+		}
+		
+		available = {
+		}
+		
+		completion_reward = {
+			add_ideas = MANDO_privateer_payroll
+		}
+	}
+
+	focus = {
+		id = MANDO_elite_mercenary_companies
+		icon = GFX_goal_mando_mercs
+		x = -2
+		y = 6
+		cost = 8
+		search_filters = {  }
+		relative_position_id = MANDO_underworlds_rise
+
+        prerequisite = { focus = MANDO_guns_for_hire }
+
+		ai_will_do = {
+			factor = 1
+		}
+		
+		available = {
+		}
+		
+		completion_reward = {
+			add_manpower = 25000
+			add_equipment_to_stockpile = {
+				type = infantry_equipment
+				amount = 5000
+				producer = ROOT
+			}
+			hidden_effect = {
+				division_template = {
+					name = "Notimo's Mercenaries"
+					
+					regiments = {
+						irregular_infantry = { x = 0 y = 0 }
+						irregular_infantry = { x = 0 y = 1 }
+						irregular_infantry = { x = 0 y = 2 }
+						
+						irregular_infantry = { x = 1 y = 0 }
+						irregular_infantry = { x = 1 y = 1 }
+					}
+				}
+				every_owned_state = {
+					create_unit = {
+						division = "division_template = \"Notimo's Mercenaries\" start_experience_factor = 0.6 start_equipment_factor = 1"
+						owner = ROOT
+						#prioritize_location = province_id # optional
+						count = 12
+					}
+				}
+			}
+		}
+	}
+	
+	focus = {
+		id = MANDO_stoke_civil_wars
+		icon = GFX_goal_mandalore_stoke_civil_wars
+		x = 0
+		y = 6
+		cost = 8
+		search_filters = {  }
+		relative_position_id = MANDO_underworlds_rise
+
+        prerequisite = { focus = MANDO_guns_for_hire }
+        prerequisite = { focus = MANDO_privateer_payroll }
+
+		ai_will_do = {
+			factor = 1
+		}
+		
+		available = {
+		}
+		
+		completion_reward = {
+			custom_effect_tooltip = MANDO_stoke_civil_wars_tt
+		}
+	}
+
+	focus = {
+		id = MANDO_establish_pirate_fleets
+		icon = GFX_goal_generic_nebulon_b
+		x = 2
+		y = 6
+		cost = 8
+		search_filters = {  }
+		relative_position_id = MANDO_underworlds_rise
+
+        prerequisite = { focus = MANDO_privateer_payroll }
+
+		ai_will_do = {
+			factor = 1
+		}
+		
+		available = {
+		}
+		
+		completion_reward = {
+			create_ship = {
+				type = ship_hull_cruiser_2
+				equipment_variant = "Dreadnought Class"
+				creator = ALD
+				name = "Master of Space"
+			}
+			create_ship = {
+				type = ship_hull_light_1
+				equipment_variant = "Crusader Class"
+				creator = HUT
+				name = "Ootini"
+			}
+			create_ship = {
+				type = ship_hull_light_1
+				equipment_variant = "Crusader Classs"
+				creator = HUT
+				name = "Friends of Notimo"
+			}
+			create_ship = {
+				type = ship_hull_cruiser_1
+				equipment_variant = "Ubrikkian Class"
+				creator = HUT
+				name = "Bullcruiser"
+			}
+			create_ship = {
+				type = ship_hull_cruiser_1
+				equipment_variant = "Ubrikkian Class"
+				creator = HUT
+				name = "Middling Paycheck"
+			}
+			create_ship = {
+				type = ship_hull_cruiser_1
+				equipment_variant = "Ubrikkian Class"
+				creator = HUT
+				name = "No Republic"
+			}
+		}
+	}
+
+	focus = {
+		id = MANDO_march_the_legions_onwards
+		icon = GFX_goal_march_legions_onwards
+		x = 0
+		y = 7
+		cost = 8
+		search_filters = {  }
+		relative_position_id = MANDO_underworlds_rise
+
+        prerequisite = { focus = MANDO_elite_mercenary_companies }
+        prerequisite = { focus = MANDO_stoke_civil_wars }
+        prerequisite = { focus = MANDO_establish_pirate_fleets }
+
+		ai_will_do = {
+			factor = 1
+		}
+		
+		available = {
+		}
+		
+		completion_reward = {
+			add_ideas = MANDO_unrelenting_legion
+			add_research_slot = 1
+		}
+	}
+
+	############################
+    ###   WATCH ASCENDANT    ###
+	############################
+
+	focus = {
+		id = MANDO_watch_ascendant
+		icon = GFX_goal_death_watch_symbol
+		x = 3
+		y = 1
+		cost = 1
+		search_filters = {  }
+		relative_position_id = MANDO_crucible_ahead
+
+        prerequisite = { focus = MANDO_crucible_ahead }
+
+		mutually_exclusive = { focus = MANDO_underworlds_rise }
+
+		ai_will_do = {
+			factor = 1
+		}
+		
+		available = {
+			or = {
+				has_country_leader = {
+					character = CRI_maul
+					ruling_only = yes
+				}
+				has_country_leader = {
+					character = CRD_rook_kast
+					ruling_only = yes
+				}
+			}
+		}
+		
+		completion_reward = {
+			MANDO_remove_mando_cw = yes
+		}
+	}
+
+	focus = {
+		id = MANDO_dawns_fold
+		icon = GFX_goal_dawns_fold
+		x = -2
+		y = 1
+		cost = 8
+		search_filters = {  }
+		relative_position_id = MANDO_watch_ascendant
+
+        prerequisite = { focus = MANDO_watch_ascendant }
+
+		ai_will_do = {
+			factor = 1
+		}
+		
+		available = {
+			has_country_flag = MANDO_CRD_maul_path
+			controls_state = 123
+		}
+		
+		completion_reward = {
+			add_state_core = 123
+		}
+	}
+
+	focus = {
+		id = MANDO_a_thone_long_desired
+		icon = GFX_goal_mandalorian_throne
+		x = 0
+		y = 1
+		cost = 8
+		search_filters = {  }
+		relative_position_id = MANDO_watch_ascendant
+
+        prerequisite = { focus = MANDO_watch_ascendant }
+
+		ai_will_do = {
+			factor = 1
+		}
+		
+		available = {
+		}
+		
+		completion_reward = {
+			add_ideas = MANDO_sitting_the_throne
+		}
+	}
+	
+	focus = {
+		id = MANDO_seize_dathomir
+		icon = GFX_goal_seize_dathomir
+		x = 2
+		y = 1
+		cost = 8
+		search_filters = {  }
+		relative_position_id = MANDO_watch_ascendant
+
+        prerequisite = { focus = MANDO_watch_ascendant }
+
+		ai_will_do = {
+			factor = 1
+		}
+		
+		available = {
+			has_country_flag = MANDO_CRD_rook_path
+		}
+		
+		completion_reward = {
+			add_state_core = 123
+			create_wargoal = {
+				target = CRI
+				type = annex_everything
+				expire = 0
+			}
+			every_country = {
+				limit = {
+					or = {
+						has_character = CRI_qira
+					}
+				}
+				every_army_leader = {
+					limit = {
+						or = {
+							is_character = CRI_qira
+						}
+					}
+					set_nationality = ROOT
+				}
+			}
+		}
+	}
+
+	focus = {
+		id = MANDO_new_sith_empire
+		icon = GFX_goal_new_sith_empire
+		x = -1
+		y = 2
+		cost = 8
+		search_filters = {  }
+		relative_position_id = MANDO_watch_ascendant
+
+        prerequisite = { focus = MANDO_a_thone_long_desired }
+
+		mutually_exclusive = { focus = MANDO_honor_and_death }
+
+		ai_will_do = {
+			factor = 1
+		}
+		
+		available = {
+			has_country_flag = MANDO_CRD_maul_path
+		}
+		
+		completion_reward = {
+			set_cosmetic_tag = MANDO_sith
+			custom_effect_tooltip = generic_skip_one_line_tt
+			EMP = {
+				country_event = { id = crd_focus_tree_events.7 hours = 12 }
+			}
+			activate_mission = MANDO_impending_doom
+			custom_effect_tooltip = MANDO_new_sith_empire_tt
+		}
+	}
+
+	focus = {
+		id = MANDO_honor_and_death
+		icon = GFX_goal_honor_and_death
+		x = 1
+		y = 2
+		cost = 8
+		search_filters = {  }
+		relative_position_id = MANDO_watch_ascendant
+
+        prerequisite = { focus = MANDO_a_thone_long_desired }
+
+		mutually_exclusive = { focus = MANDO_new_sith_empire }
+
+		ai_will_do = {
+			factor = 1
+		}
+		
+		available = {
+			has_country_flag = MANDO_CRD_rook_path
+		}
+		
+		completion_reward = {
+			add_country_leader_trait = MANDO_the_unyielding
+			set_cosmetic_tag = MANDO_watch
+		}
+	}
+
+	focus = {
+		id = MANDO_terrorize_the_commoners
+		icon = GFX_goal_generic_refugees
+		x = 0
+		y = 3
+		cost = 8
+		search_filters = {  }
+		relative_position_id = MANDO_watch_ascendant
+
+        prerequisite = { focus = MANDO_new_sith_empire focus = MANDO_honor_and_death }
+
+		ai_will_do = {
+			factor = 1
+		}
+		
+		available = {
+		}
+		
+		completion_reward = {
+			MANDO_unlock_outlaw_pacification = yes
+		}
+	}
+
+	focus = {
+		id = MANDO_order_clan_submission
+		icon = GFX_goal_mando_feudal_clans
+		x = 0
+		y = 4
+		cost = 8
+		search_filters = {  }
+		relative_position_id = MANDO_watch_ascendant
+
+        prerequisite = { focus = MANDO_terrorize_the_commoners }
+
+		ai_will_do = {
+			factor = 1
+		}
+		
+		available = {
+		}
+		
+		completion_reward = {
+			MANDO_remove_treacherous_politics = yes
+		}
+	}
+
+	focus = {
+		id = MANDO_usurping_the_sith
+		icon = GFX_goal_war_empire
+		x = -1
+		y = 5
+		cost = 8
+		search_filters = {  }
+		relative_position_id = MANDO_watch_ascendant
+
+        prerequisite = { focus = MANDO_order_clan_submission }
+
+		mutually_exclusive = { focus = MANDO_buffer_for_mandalore }
+
+		ai_will_do = {
+			factor = 1
+		}
+		
+		available = {
+			has_country_flag = MANDO_CRD_maul_path
+		}
+		
+		completion_reward = {
+			custom_effect_tooltip = MANDO_usurping_the_sith_tt
+			hidden_effect = {
+				every_state = {
+					limit = {
+						or = {
+							state = 2
+							state = 3
+							state = 4
+							state = 5
+							state = 6
+						}
+					}
+					add_core_of = ROOT
+				}
+			}
+			add_state_core = 68
+			add_state_core = 80
+			if = {
+				limit = {
+					country_exists = EMP
+				}
+				custom_effect_tooltip = MANDO_usurping_the_sith_2_tt
+				effect_tooltip = {
+					create_wargoal = {
+						target = EMP
+						type = annex_everything
+						expire = 0
+					}
+				}
+				hidden_effect = {
+					if = {
+						limit = {
+							not = {
+								has_war_with = EMP
+							}
+						}
+						create_wargoal = {
+							target = EMP
+							type = annex_everything
+							expire = 0
+						}
+					}
+				}
+			}
+		}
+	}
+
+	focus = {
+		id = MANDO_buffer_for_mandalore
+		icon = GFX_goal_war_empire
+		x = 1
+		y = 5
+		cost = 8
+		search_filters = {  }
+		relative_position_id = MANDO_watch_ascendant
+
+        prerequisite = { focus = MANDO_order_clan_submission }
+
+		mutually_exclusive = { focus = MANDO_usurping_the_sith }
+
+		ai_will_do = {
+			factor = 1
+		}
+		
+		available = {
+			has_country_flag = MANDO_CRD_rook_path
+		}
+		
+		completion_reward = {
+			every_state = {
+				limit = {
+					or = {
+						state = 109
+						state = 110
+						state = 116
+						state = 124
+						state = 125
+						state = 134
+					}
+				}
+				add_core_of = ROOT
+			}
+			create_wargoal = {
+				target = EMP
+				type = take_core_state
+				expire = 0
+				generator = {
+					109
+					110
+					116
+					124
+					125
+					134
+				}
+			}
+			custom_effect_tooltip = generic_skip_one_line_tt
+			unlock_decision_tooltip = MANDO_achieve_our_war_aims
+			custom_effect_tooltip = MANDO_buffer_for_mandalore_tt
+		}
+	}
+
+	focus = {
+		id = MANDO_order_of_sith
+		icon = GFX_goal_order_of_sith
+		x = -2
+		y = 6
+		cost = 8
+		search_filters = {  }
+		relative_position_id = MANDO_watch_ascendant
+
+        prerequisite = { focus = MANDO_usurping_the_sith }
+
+		ai_will_do = {
+			factor = 1
+		}
+		
+		available = {
+		}
+		
+		completion_reward = {
+			add_ideas = MANDO_dark_side_aura
+			set_rule = {
+				can_use_kamikaze_pilots = yes
+			}
+		}
+	}
+
+	focus = {
+		id = MANDO_the_shadow_collective
+		icon = GFX_goal_shadow_collective
+		x = 0
+		y = 6
+		cost = 8
+		search_filters = {  }
+		relative_position_id = MANDO_watch_ascendant
+
+        prerequisite = { focus = MANDO_usurping_the_sith focus = MANDO_buffer_for_mandalore }
+
+		ai_will_do = {
+			factor = 1
+		}
+		
+		available = {
+		}
+		
+		completion_reward = {
+			create_faction = "Shadow Collective"
+		}
+	}
+
+	focus = {
+		id = MANDO_system_boundaries
+		icon = GFX_goal_tarre_viszla_statue
+		x = 2
+		y = 6
+		cost = 8
+		search_filters = {  }
+		relative_position_id = MANDO_watch_ascendant
+
+        prerequisite = { focus = MANDO_buffer_for_mandalore }
+
+		ai_will_do = {
+			factor = 1
+		}
+		
+		available = {
+		}
+		
+		completion_reward = {
+			add_ideas = MANDO_mandalorian_frontier
+		}
+	}
+
+	focus = {
+		id = MANDO_spirit_of_the_watch
+		icon = GFX_goal_spirit_of_watch
+		x = 0
+		y = 7
+		cost = 8
+		search_filters = {  }
+		relative_position_id = MANDO_watch_ascendant
+
+        prerequisite = { focus = MANDO_the_shadow_collective }
+        prerequisite = { focus = MANDO_order_of_sith focus = MANDO_system_boundaries }
+
+		ai_will_do = {
+			factor = 1
+		}
+		
+		available = {
+		}
+		
+		completion_reward = {
+			add_ideas = MANDO_spirit_of_the_watch
+			add_research_slot = 1
+		}
+	}
+}

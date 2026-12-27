@@ -1,0 +1,40 @@
+state={
+	id=250
+	name="STATE_250"
+
+	state_category = town
+
+	resources = {
+		steel = 36
+		tungsten = 12
+		rubber = 19
+	}
+
+	history={
+		owner = CRD
+		add_core_of = CRD
+		add_claim_by = MDP
+		buildings = {
+			infrastructure = 2
+			industrial_complex = 1
+			arms_factory = 2
+			air_base = 1
+
+			10930 = { naval_base = 2 }
+
+		}
+
+		victory_points = { 4058 10 }
+
+		victory_points = { 10930 2 }
+
+		victory_points = { 11038 2 }
+
+	}
+	provinces={
+		4058 5888 9636 10583 10930 10999 11038 11071 13101 13102 
+	}
+	manpower=431094
+	buildings_max_level_factor=1.000
+	local_supplies=0.000
+}

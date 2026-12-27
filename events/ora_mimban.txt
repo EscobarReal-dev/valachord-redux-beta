@@ -1,0 +1,99 @@
+add_namespace = ora_mimban
+
+# Victory in Mimban
+country_event = {
+	id = ora_mimban.1
+	title = ora_mimban.1.t
+	desc = ora_mimban.1.d
+	picture = GFX_report_event_generic_two_imperials
+
+	is_triggered_only = yes
+	fire_only_once = yes
+	trigger = {
+		NOT = { has_country_flag = ORA_mimban_resolved }
+	}
+
+	immediate = {
+		hidden_effect = {
+			set_country_flag = ORA_mimban_resolved
+			set_country_flag = ORA_mimban_victory
+			if = {
+				limit = { country_exists = MIM }
+				annex_country = {
+					target = MIM
+					transfer_troops = no
+				}
+			}
+		}
+	}
+
+	option = {
+		name = ora_mimban.1.a
+		custom_effect_tooltip = ORA_mimban_victory_tt
+		ai_chance = {
+			factor = 1
+		}
+	}
+}
+
+# Disaster at Mimban
+country_event = {
+	id = ora_mimban.2
+	title = ora_mimban.2.t
+	desc = ora_mimban.2.d
+	picture = GFX_report_event_generic_planet_mimban
+
+	is_triggered_only = yes
+	fire_only_once = yes
+	trigger = {
+		NOT = { has_country_flag = ORA_mimban_resolved }
+	}
+
+	immediate = {
+		hidden_effect = {
+			set_country_flag = ORA_mimban_resolved
+			set_country_flag = ORA_mimban_disaster
+			if = {
+				limit = { country_exists = MIM }
+				if = {
+					limit = { has_war_with = MIM }
+					white_peace = MIM
+				}
+				every_country = {
+					limit = {
+						has_war_with = MIM
+						OR = {
+							tag = EMP
+							is_in_faction_with = EMP
+						}
+					}
+					white_peace = MIM
+				}
+				MIM = {
+					transfer_state = 146
+					transfer_state = 147
+					country_event = { id = mimban.2 }
+					news_event = { id = valachord.16 }
+				}
+			}
+			add_country_leader_role = {
+				character = ORA_zsinj
+				promote_leader = yes
+				country_leader = {
+					desc = POLITICS_ZSINJ_DESC
+					ideology = stratocracy
+					expire = "3000.01.01.01"
+					traits = { autocratic_imperialist }
+				}
+			}
+		}
+	}
+
+	option = {
+		name = ora_mimban.2.a
+		custom_effect_tooltip = ORA_mimban_disaster_tt
+		ai_chance = {
+			factor = 1
+		}
+	}
+}

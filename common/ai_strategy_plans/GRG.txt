@@ -1,0 +1,70 @@
+GRG_historical_strategy_plan = {
+	name = "Gargon Notimo Path"
+	desc = "Incentivizes the AI to go down Chop'aa Notimo's leadership path"
+	
+	allowed = {
+		original_tag = GRG
+	}
+	
+	enable = {
+		OR = {
+			is_historical_focus_on = yes
+			has_game_rule = {
+				rule = GRG_ai_behavior
+				option = DEFAULT
+			}
+		}
+	}
+	abort = {
+	}
+	
+	ai_national_focuses = {
+		GRG_one_eyed_kingpin
+		GRG_haven_for_vagabonds
+		GRG_establish_merc_network
+		GRG_send_forth_the_legions
+	}
+	
+	weight = {
+		factor = 1.0
+		modifier = {
+			factor = 1.0
+		}
+	}
+}
+
+GRG_alternate_strategy_plan = {
+	name = "Gargon Beroya Path"
+	desc = "Incentivizes the AI to go down the Nam Beroya Leadership path"
+	
+	allowed = {
+		original_tag = GRG
+	}
+	
+	enable = {
+		OR = {
+			is_historical_focus_on = no
+			has_game_rule = {
+				rule = GRG_ai_behavior
+				option = NEUTRAL_BEROYA
+			}
+		}
+	}
+	abort = {
+	}
+	
+	ai_national_focuses = {
+		GRG_mandalorians_of_old
+		GRG_memories_of_unifer
+		GRG_end_gargon_serfdom
+		GRG_warriors_for_hire
+		GRG_call_for_beroya_banners
+	}
+	
+	weight = {
+		factor = 1.0
+		modifier = {
+			factor = 1.0
+		}
+	}
+}

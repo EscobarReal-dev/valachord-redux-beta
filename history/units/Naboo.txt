@@ -1,0 +1,89 @@
+division_template = {
+	name = "Royal Naboo Security"
+	#division_names_group = NAB_INF_01
+
+	regiments = {
+		infantry = { x = 0 y = 0 }
+		infantry = { x = 0 y = 1 }
+		infantry = { x = 0 y = 2 }
+		infantry = { x = 1 y = 0 }
+		infantry = { x = 1 y = 1 }
+	}
+	support = {
+       	engineer = { x = 0 y = 0 }
+	}
+}
+division_template = {
+	name = "Kaadu Kavalry"
+	#division_names_group = NAB_CAV_01
+
+	regiments = {
+		cavalry = { x = 0 y = 0 }
+		cavalry = { x = 0 y = 1 }
+		cavalry = { x = 0 y = 2 }
+		cavalry = { x = 1 y = 0 }
+	}
+	support = {
+		
+	}
+}
+
+units = {
+	division= {	# "1era División del Ejaculate"
+		name = "Queen's Guard"
+		location = 400 # Theed
+		division_template = "Royal Naboo Security"
+		start_experience_factor = 0.2
+		start_equipment_factor = 1.0
+	}
+	division= {	# "1era División del Ejaculate"
+		name = "Palace Guard"
+		location = 400 # Theed
+		division_template = "Royal Naboo Security"
+		start_experience_factor = 0.2
+		start_equipment_factor = 1.0
+	}
+	division= {	# "1era División del Ejaculate"
+		name = "Red Group"
+		location = 367 # Theed
+		division_template = "Royal Naboo Security"
+		start_experience_factor = 0.1
+		start_equipment_factor = 1.0
+	}
+	division= {	# "1era División del Ejaculate"
+		name = "Blue Group"
+		location = 1020 # Theed
+		division_template = "Royal Naboo Security"
+		start_experience_factor = 0.1
+		start_equipment_factor = 1.0
+	}
+	division= {	# "1era División del Ejaculate"
+		name = "Kaadu Kavalry"
+		location = 1001 # Theed
+		division_template = "Kaadu Kavalry"
+		start_experience_factor = 0.1
+		start_equipment_factor = 1.0
+	}
+}
+
+instant_effect = {
+
+	add_equipment_production = {
+		equipment = {
+			type = infantry_equipment_1
+			creator = "NAB"
+		}
+		requested_factories = 2
+		progress = 0.1
+		efficiency = 50
+	}
+	add_equipment_production = {
+		equipment = {
+			type = support_equipment_1
+			creator = "NAB"
+		}
+		requested_factories = 2
+		progress = 0.1
+		efficiency = 50
+	}
+}

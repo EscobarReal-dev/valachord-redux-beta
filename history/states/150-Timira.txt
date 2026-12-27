@@ -1,0 +1,60 @@
+
+state={
+	id=150
+	name="STATE_150"
+
+	history={
+		owner = KAM
+		add_core_of = KAM
+		buildings = {
+			infrastructure = 2
+			arms_factory = 1
+			industrial_complex = 1
+			11348 = {
+				naval_base = 3
+				coastal_bunker = 2
+
+			}
+
+			12264 = {
+				naval_base = 3
+				coastal_bunker = 2
+
+			}
+
+			874 = {
+				supply_node = 1
+			}
+
+		}
+
+		victory_points = {
+			874 20
+		}
+
+		victory_points = {
+			523 10
+		}
+
+		victory_points = {
+			911 10
+		}
+
+		victory_points = {
+			12264 5
+		}
+
+		victory_points = {
+			11348 5 
+		}
+
+	}
+
+	provinces={
+		9937 11348 11361 5862 11339 215 523 874 911 1009 1467 3092 10647 12177 12266 12327 12264
+	}
+	manpower=56132
+	buildings_max_level_factor=1.000
+	state_category=metropolis
+	local_supplies=0.000
+}

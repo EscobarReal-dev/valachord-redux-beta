@@ -1,0 +1,160 @@
+characters={
+	HAP_taa_chume={
+		name="Ta'a Chume"
+		gender = female
+		portraits = {
+			civilian = {
+				large = "gfx/leaders/HAP/Taa_Chume.png"
+			}
+		}
+		country_leader = {
+			desc = "POLITICS_TAA_DESC"
+			ideology = monarchy
+			traits = { queen_mother }
+		}
+	}
+	HAP_astarta = {
+		name = "Ellia Astarta"
+		gender = female
+		navy_leader = {
+			traits = { privateer superior_tactician politically_connected ironside emp_captain }
+			skill = 4
+			attack_skill = 4
+			defense_skill = 3
+			maneuvering_skill = 2
+			coordination_skill = 3
+		}
+		portraits = {
+			navy = {
+				large = "gfx/leaders/HAP/Astarta.png"
+				small = "gfx/interface/ideas/HAP/Minister_Astarta.png"
+			}
+		}
+	}
+	HAP_yliri_requud = {
+		name = "Yliri Requud"
+		gender = female
+		corps_commander = {
+			traits = { requud_banneret desert_fox panzer_leader combined_arms_expert }
+			skill = 3
+			attack_skill = 4
+			defense_skill = 2
+			planning_skill = 3
+			logistics_skill = 3
+		}
+		portraits = {
+			army = {
+				large = "gfx/leaders/HAP/yliri_requud.png"
+				small = "gfx/interface/ideas/HAP/Minister_Astarta.png"
+			}
+		}
+	}
+	HAP_sidonia_lovett = {
+		name = "Sidonia Lovett"
+		gender = female
+		navy_leader = {
+			traits = { requud_banneret naval_lineage bold aviation_enthusiast fleet_protector }
+			skill = 3
+			attack_skill = 3
+			defense_skill = 2
+			maneuvering_skill = 2
+			coordination_skill = 2 
+		}
+		portraits = {
+			navy = {
+				large = "gfx/leaders/HAP/Sidonia_Lovett.png"
+				small = "gfx/interface/ideas/HAP/Minister_Sabrina.png"
+			}
+		}
+	}
+	HAP_mirana_galney = {
+		name = "Mirana Galney"
+		gender = female
+		navy_leader = {
+			traits = { galney_banneret fly_swatter naval_lineage emp_commodore }
+			skill = 3
+			attack_skill = 2
+			defense_skill = 3
+			maneuvering_skill = 3
+			coordination_skill = 3
+		}
+		portraits = {
+			navy = {
+				large = "gfx/leaders/HAP/Mirana_Galney.png"
+				small = "gfx/interface/ideas/HAP/Minister_Mirana.png"
+			}
+		}
+	}
+	HAP_aliscient_algray = {
+		name = "Aleson Algray"
+		gender = female
+		navy_leader = {
+			traits = { algray_banneret naval_lineage emp_captain }
+			skill = 2
+			attack_skill = 1
+			defense_skill = 2
+			maneuvering_skill = 2
+			coordination_skill = 2
+		}
+		portraits = {
+			navy = {
+				large = "gfx/leaders/HAP/aliscient_algray.png"
+				small = "gfx/interface/ideas/HAP/Minister_Algray.png"
+			}
+		}
+	}
+	HAP_isolder = {
+		name = "Isolder Chume'djo"
+		navy_leader = {
+			traits = { prince_navy }
+			skill = 3
+			attack_skill = 2
+			defense_skill = 3
+			maneuvering_skill = 2
+			coordination_skill = 3
+		}
+		portraits = {
+			navy = {
+				large = "gfx/leaders/HAP/isolder.png"
+				small = "gfx/interface/ideas/HAP/Minister_Isolder.png"
+			}
+		}
+	}
+	HAP_kalen = {
+		corps_commander = {
+			traits = { prince_land }
+			skill = 2
+			attack_skill = 2
+			defense_skill = 2
+			planning_skill = 1
+			logistics_skill = 1
+		}
+		name = "Kalen Chume'da"
+		portraits = {
+			army = {
+				large = "gfx/leaders/HAP/kalen.png"
+				small = "gfx/interface/ideas/HAP/Minister_Kalen.png"
+			}
+		}
+	}
+	HAP_V3PO = {
+		name = "V-3PO"
+		advisor = {
+			slot = political_advisor
+			idea_token = HAP_V3P0_advisor
+			ledger = civilian
+			cost = 150
+			allowed = {
+				original_tag = HAP
+			}
+			traits = {
+				droid_trait
+			}
+		}
+		portraits = {
+			civilian = {
+				small = "gfx/interface/ideas/Minister_3PO-3.png"
+			}
+		}
+	}
+}

@@ -1,0 +1,117 @@
+EMP_locate_missing_pilot = { 
+	name = EMP_locate_missing_pilot_name
+	desc = EMP_locate_missing_pilot_desc
+	outcome = workers_militia_outcome
+	picture = "GFX_phase_lar_communist_uprising_train_workers_militia"
+	icon = "GFX_phase_lar_communist_uprising_train_workers_militia_small"
+	
+	equipment = {
+		
+	}
+}
+EMP_interrogate_pilot = { 
+	name = EMP_interrogate_pilot_name
+	desc = EMP_interrogate_pilot_desc
+	outcome = workers_militia_outcome
+	picture = "GFX_phase_lar_communist_uprising_train_workers_militia"
+	icon = "GFX_phase_lar_communist_uprising_train_workers_militia_small"
+	
+	equipment = {
+		
+	}
+}
+EMP_stage_accident = { 
+	name = EMP_stage_accident_name
+	desc = EMP_stage_accident_desc
+	outcome = workers_militia_outcome
+	picture = "GFX_phase_lar_communist_uprising_train_workers_militia"
+	icon = "GFX_phase_lar_communist_uprising_train_workers_militia_small"
+	
+	equipment = {
+		
+	}
+}
+
+EMP_feign_interest = {
+	name = EMP_feign_interest_name
+	desc = EMP_feign_interest_desc
+	outcome = workers_militia_outcome
+	picture = "GFX_phase_lar_communist_uprising_train_workers_militia"
+	icon = "GFX_phase_lar_communist_uprising_train_workers_militia_small"
+	
+	equipment = {
+		
+	}
+}
+
+EMP_inform_spellhaus = {
+	name = EMP_inform_spellhaus_name
+	desc = EMP_inform_spellhaus_desc
+	outcome = workers_militia_outcome
+	picture = "GFX_phase_lar_communist_uprising_train_workers_militia"
+	icon = "GFX_phase_lar_communist_uprising_train_workers_militia_small"
+	
+	equipment = {
+		
+	}
+}
+
+EMP_acquire_equipment = {
+	name = EMP_acquire_equipment_name
+	desc = EMP_acquire_equipment_desc
+	outcome = workers_militia_outcome
+	picture = "GFX_phase_lar_communist_uprising_train_workers_militia"
+	icon = "GFX_phase_lar_communist_uprising_train_workers_militia_small"
+	
+	equipment = {
+		
+	}
+}
+
+EMP_plan_a_trap = {
+	name = EMP_plan_a_trap_name
+	desc = EMP_plan_a_trap_desc
+	outcome = workers_militia_outcome
+	picture = "GFX_phase_lar_communist_uprising_train_workers_militia"
+	icon = "GFX_phase_lar_communist_uprising_train_workers_militia_small"
+	
+	equipment = {
+		
+	}
+}
+
+EMP_wait_for_kreegyr = {
+	name = EMP_wait_for_kreegyr_name
+	desc = EMP_wait_for_kreegyr_desc
+	outcome = workers_militia_outcome
+	picture = "GFX_phase_lar_communist_uprising_train_workers_militia"
+	icon = "GFX_phase_lar_communist_uprising_train_workers_militia_small"
+	
+	equipment = {
+		
+	}
+}
+
+EMP_set_the_trap = {
+	name = EMP_set_the_trap_name
+	desc = EMP_set_the_trap_desc
+	outcome = workers_militia_outcome
+	picture = "GFX_phase_lar_communist_uprising_train_workers_militia"
+	icon = "GFX_phase_lar_communist_uprising_train_workers_militia_small"
+	
+	equipment = {
+		
+	}
+}
+
+EMP_rescue_missing_pilot = {
+	name = EMP_rescue_missing_pilots_name
+	desc = EMP_rescue_missing_pilots_desc
+	outcome = workers_militia_outcome
+	picture = "GFX_phase_lar_communist_uprising_train_workers_militia"
+	icon = "GFX_phase_lar_communist_uprising_train_workers_militia_small"
+	
+	equipment = {
+		
+	}
+}

@@ -1,0 +1,128 @@
+TIB_INF_01 = {
+	name = "Tibrini Army"
+	
+	for_countries = { TIB }
+	can_use = { always = yes }
+	
+	division_types = { "infantry" }
+	fallback_name = "%d. Tibrini Brigade"
+	
+	ordered = {
+		1 = { "Kalikeedan's Guard Brigade" }
+		2 = { "Tu Brigade" }
+		3 = { "Interior Brigade" }
+		4 = { "%d. Tibrini Brigade" }
+		5 = { "Ocean Brigade" }
+		6 = { "Firecoal Academy Student Volunteers" }
+		7 = { "%d. Tibrini Brigade" }
+		8 = { "%d. Tibrini Brigade" }
+		9 = { "Phosphore AFB Guard Brigade" }
+		10 = { "Phosphore City Brigade" }
+		11 = { "Suribrana Exiles Brigade" }
+		12 = { "%d. Tibrini Brigade" }
+		13 = { "Great Forest Brigade" }
+		14 = { "%d. Tibrini Brigade" }
+		15 = { "%d. Tibrini Brigade" }
+		16 = { "Station Guard Brigade" }
+		17 = { "%d. Tibrini Brigade" }
+		18 = { "%d. Tibrini Brigade" }
+		19 = { "%d. Tibrini Brigade" }
+		20 = { "%d. Tibrini Brigade" }
+		21 = { "%d. Tibrini Brigade" }
+		22 = { "%d. Tibrini Brigade" }
+		23 = { "%d. Tibrini Brigade" }
+		24 = { "%d. Tibrini Brigade" }
+		25 = { "%d. Tibrini Brigade" }
+		26 = { "%d. Tibrini Brigade" }
+		27 = { "%d. Tibrini Brigade" }
+		28 = { "%d. Tibrini Brigade" }
+		29 = { "%d. Tibrini Brigade" }
+		30 = { "%d. Tibrini Brigade" }
+	}
+}
+
+TIB_MIL_01 = {
+	name = "Mariod Armies"
+	
+	for_countries = { TIB }
+	can_use = { always = yes }
+	
+	division_types = { "militia" }
+	fallback_name = "%d. Mariods Brigade"
+	
+	ordered = {
+		1 = { "Mariod Nim Brigade" }
+		2 = { "Mariod Matlul Brigade" }
+		3 = { "Mariod Vol Brigade" }
+		4 = { "Mariod Vietz Brigade" }
+		5 = { "Mariod Taw Brigade" }
+		6 = { "Mariod Nim Brigade" }
+		7 = { "Mariod Matlul Brigade" }
+		8 = { "Mariod Vol Brigade" }
+		9 = { "Mariod Vietz Brigade" }
+		10 = { "Mariod Taw Brigade" }
+		11 = { "Mariod Nim Brigade" }
+		12 = { "Mariod Matlul Brigade" }
+		13 = { "Mariod Vol Brigade" }
+		14 = { "Mariod Vietz Brigade" }
+		15 = { "Mariod Taw Brigade" }
+		16 = { "Mariod Nim Brigade" }
+		17 = { "Mariod Matlul Brigade" }
+		18 = { "Mariod Vol Brigade" }
+		19 = { "Mariod Vietz Brigade" }
+		20 = { "Mariod Taw Brigade" }
+		21 = { "Mariod Nim Brigade" }
+		22 = { "Mariod Matlul Brigade" }
+		23 = { "Mariod Vol Brigade" }
+		24 = { "Mariod Vietz Brigade" }
+		25 = { "Mariod Taw Brigade" }
+		26 = { "Mariod Nim Brigade" }
+		27 = { "Mariod Matlul Brigade" }
+		28 = { "Mariod Vol Brigade" }
+		29 = { "Mariod Vietz Brigade" }
+		30 = { "Mariod Taw Brigade" }
+	}
+}
+
+TIB_MAR_01 = {
+	name = "Rocket Brigades"
+	
+	for_countries = { TIB }
+	can_use = { always = yes }
+	
+	division_types = { "marine" }
+	fallback_name = "%d. Rocket Brigade"
+	
+	ordered = {
+		1 = { "'Fearless' Rocket Brigade" }
+		2 = { "'Warrior' Rocket Brigade" }
+		3 = { "%d. Rocket Brigade" }
+		4 = { "'Brave' Rocket Brigade" }
+		5 = { "'Patriot' Rocket Brigade" }
+		6 = { "%d. Rocket Brigade" }
+		7 = { "%d. Rocket Brigade" }
+		8 = { "'Heroic' Rocket Brigade" }
+		9 = { "%d. Rocket Brigade" }
+		10 = { "'Heroic' Rocket Brigade" }
+		11 = { "'Vanguard' Rocket Brigade" }
+		12 = { "'Conqueror' Rocket Brigade" }
+		13 = { "'Audacious' Rocket Brigade" }
+		14 = { "%d. Rocket Brigade" }
+		15 = { "%d. Rocket Brigade" }
+		16 = { "'Spite' Rocket Brigade" }
+		17 = { "'Valiant' Rocket Brigade" }
+		18 = { "%d. Rocket Brigade" }
+		19 = { "'Revenge' Rocket Brigade" }
+		20 = { "'Resistance' Rocket Brigade" }
+		21 = { "%d. Rocket Brigade" }
+		22 = { "%d. Rocket Brigade" }
+		23 = { "'Invincible' Rocket Brigade" }
+		24 = { "'Courageous' Rocket Brigade" }
+		25 = { "'Furious' Rocket Brigade" }
+		26 = { "'Victorious' Rocket Brigade" }
+		27 = { "'Venerable' Rocket Brigade" }
+		28 = { "'Vengeance' Rocket Brigade" }
+		29 = { "'Leviathan' Rocket Brigade" }
+		30 = { "'Powerful' Rocket Brigade" }
+	}
+}

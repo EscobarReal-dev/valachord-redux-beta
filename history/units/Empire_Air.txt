@@ -1,0 +1,76 @@
+air_wings = {
+	5 = {
+		fighter_equipment_1 = {
+			owner = "EMP" 
+			amount = 100
+		}
+		name = "Epsilon Squadron"
+		fighter_equipment_0 = {
+			owner = "EMP" 
+			amount = 100
+		}
+		name = "Gamma Squadron"
+		air_support_equipment_1 = {
+			owner = "EMP" 
+			amount = 36
+		}
+		name = "Fear Squadron"
+	}
+	"Humility" = {
+		fighter_equipment_0 = { owner = "EMP" amount = 10 }
+		air_support_equipment_1 = { owner = "EMP" amount = 6 }
+		nav_bomber_equipment_1 = { owner = "EMP" amount = 2 }
+	}
+	"Ocelot" = {
+		fighter_equipment_0 = { owner = "EMP" amount = 10 }
+		air_support_equipment_1 = { owner = "EMP" amount = 6 }
+		nav_bomber_equipment_1 = { owner = "EMP" amount = 2 }
+	}
+	"Requiem" = {
+		fighter_equipment_0 = { owner = "EMP" amount = 10 }
+		air_support_equipment_1 = { owner = "EMP" amount = 6 }
+		nav_bomber_equipment_1 = { owner = "EMP" amount = 2 }
+	}
+	"Subsistence" = {
+		fighter_equipment_0 = { owner = "EMP" amount = 10 }
+		air_support_equipment_1 = { owner = "EMP" amount = 6 }
+		nav_bomber_equipment_1 = { owner = "EMP" amount = 2 }
+	}
+	"Advocator" = {
+		fighter_equipment_0 = { owner = "EMP" amount = 10 }
+		air_support_equipment_1 = { owner = "EMP" amount = 6 }
+		nav_bomber_equipment_1 = { owner = "EMP" amount = 2 }
+	}
+	"Resolute" = {
+		fighter_equipment_0 = { owner = "EMP" amount = 10 }
+		air_support_equipment_1 = { owner = "EMP" amount = 6 }
+		nav_bomber_equipment_1 = { owner = "EMP" amount = 2 }
+	}
+}
+
+	#########################
+	## STARTING PRODUCTION ##
+	#########################
+instant_effect = {
+
+	add_equipment_production = {
+		equipment = {
+			type = fighter_equipment_0
+			creator = "EMP" 
+		}
+		requested_factories = 1
+		progress = 0.15
+		efficiency = 50
+	}
+
+	add_equipment_production = {
+		equipment = {
+			type = air_support_equipment_1
+			creator = "EMP" 
+		}
+		requested_factories = 1
+		progress = 0.1
+		efficiency = 50
+	}
+}
+	#####################

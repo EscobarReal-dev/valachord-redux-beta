@@ -1,0 +1,48 @@
+tibrin_balance_of_power_cat = {
+	icon = GFX_Decision_Category_Icon_Senate
+	picture = GFX_decision_category_dsw
+	allowed = {
+		original_tag = TIB
+	}
+	priority = 10
+	visible = {
+		
+	}
+}
+
+tibrin_summon_tibs_cat = {
+	icon = GFX_Decision_Category_Icon_Blaster
+	picture =  GFX_decision_category_senate_pod
+	allowed = {
+		original_tag = TIB
+	}
+	priority = 10
+	visible = {
+		has_completed_focus = TIB_keep_beating_drum
+	}
+}
+tibrin_establish_mariodemes_cat = {
+	icon = GFX_Decision_Category_Icon_Senate
+	picture =  GFX_decision_category_turbolaser_tower
+	allowed = {
+		original_tag = TIB
+	}
+	priority = 10
+	visible = {
+		has_completed_focus = TIB_liberation_of_suribrana
+		254 = {
+			is_controlled_by = TIB
+		}
+	}
+}
+TIB_kalikeeda_station_cat = {
+	icon = GFX_Decision_Category_Icon_Marsheem
+	picture = GFX_decision_category_marsheem_class
+	allowed = {
+		original_tag = TIB
+	}
+	priority = 199
+	visible = {
+		#barkhi put ur requirements here
+	}
+}

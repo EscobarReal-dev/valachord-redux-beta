@@ -1,0 +1,12 @@
+﻿l_english:
+ EMP_death_star:0 "The Death Star"
+ EMP_death_star_desc:0 "At last, the work of Galen Erso has been completed. The Death Star...The most powerful weapon that the Galaxy has ever seen, and likely will ever see. Such weaponry poises us to be an unstoppable and feared force, which will surely bring sense to those foolish rebels. Even if the sight of the station is not enough, then a...demonstration can certainly be arranged. Though, such a demonstration would not be easy to cover up, especially with planets that are more prevalent or have higher population. It can certainly be done, but at a very high cost politically..."
+ EMP_use_on_coruscant:0 "Blow up Coruscant"
+ EMP_use_on_coruscant_desc:0 "Utilize the Death Star to blow up Coruscant. Such a move would likely result in the destruction of the Empire, due to the importance of Coruscant. As a result, this should only be considered in the most dire of circumstances..."
+ EMP_death_star_coruscant:0 "Blow up Coruscant"
+ EMP_use_on_anaxes:0 "Blow up Anaxes"
+ EMP_use_on_vardos:0 "Blow up Vardos"
+ EMP_use_on_ord_mantell:0 "Blow up Ord Mantell"
+ EMP_use_on_bilbringi:0 "Blow up Bilbringi"
+ EMP_use_on_mon_cala:0 "Blow up Mon Cala"
+ EMP_use_on_chandrila:0 "Blow up Chandrila"

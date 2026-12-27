@@ -1,0 +1,5 @@
+opinion_modifiers = {
+	MNR_rebel_contacts = {
+		value = 50
+	}
+}

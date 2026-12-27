@@ -1,0 +1,27 @@
+state={
+	id=115
+	name="STATE_115"
+	provinces={
+		35 66 76 150 185 216 397 433 441 611 706 719 949 1045 1047 1470 1483 1486 1487 1488 1493 1498 1500  
+	}
+	resources = {
+		steel=4
+	}
+	history = {
+		owner = ORA
+		add_core_of = ORA
+		buildings = {
+			infrastructure = 2
+			dockyard = 3
+			719 = {
+				naval_base = 3
+			}
+		}
+		victory_points = { 719 5 }
+		victory_points = { 1488 1 }
+	}
+
+	manpower=475942
+	state_category = large_town
+	buildings_max_level_factor=1.000
+}

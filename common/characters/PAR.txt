@@ -1,0 +1,933 @@
+characters = {	
+	PAR_saw_gerrera = {
+		name = "Saw Gerrera"
+		country_leader = {
+			ideology = liberation_movement
+			traits = { extremist }		
+			desc = POLITICS_GERRERA_DESC
+		}
+		field_marshal = {
+			traits = { harsh_leader trickster guerilla_fighter land_clonewars_veteran trait_reckless revolutionary_insanity }
+			skill = 3
+			attack_skill = 3
+			defense_skill = 2
+			planning_skill = 3
+			logistics_skill = 4 
+		}
+		advisor = {
+			slot = army_chief
+			idea_token = PAR_saw_gerrera_idea
+			ledger = army
+			cost = 200
+				allowed = {
+					original_tag = PAR
+				}
+				traits = {
+					experienced_insurgent
+				}
+				ai_will_do = {
+					factor = 1.000
+				}
+		}
+		portraits = {
+			civilian = {
+				large = "gfx/leaders/PAR/Saw_Gerrara.png"
+				small = "gfx/interface/ideas/PAR/Minister_Saw_Gerrara.png"
+			}
+		}
+	}
+	PAR_leaderless = {
+		name = "Leaderless Fighters"
+		portraits = {
+			civilian = {
+				large = "gfx/leaders/PAR/Partisans_Without_Leader.png"
+			}
+		}
+	}
+	PAR_staven = {
+		name = "Staven"
+		corps_commander = {
+			traits = { dreamer harsh_leader commando camouflage_expert hill_fighter }
+			skill = 3
+			attack_skill = 2
+			defense_skill = 1
+			planning_skill = 3
+			logistics_skill = 1
+		}
+		advisor = {
+			slot = army_chief
+			idea_token = PAR_staven_idea
+			ledger = army
+			cost = 100
+				allowed = {
+					OR = {
+						original_tag = PAR
+					}
+				}
+				traits = {
+					army_chief_planning_2
+				}
+				ai_will_do = {
+					factor = 1.000
+				}
+		}		
+		portraits = {
+			civilian = {
+				large = "gfx/leaders/PAR/Staven.png"
+				small = "gfx/interface/ideas/PAR/Minister_Staven.png"
+			}
+		}
+	}
+	PAR_weeteef_cyubee = {
+		name = "Weeteef Cyu-Bee"
+		corps_commander = {
+			traits = { trait_cautious nebula urban_assault_specialist trait_engineer fortress_buster }
+			skill = 3
+			attack_skill = 1
+			defense_skill = 1
+			planning_skill = 1
+			logistics_skill = 1
+		}
+		advisor = {
+			slot = high_command
+			idea_token = PAR_weeteef_cyubee_idea
+			ledger = army
+			cost = 200
+				allowed = {
+					OR = {
+						original_tag = PAR
+					}
+				}
+				traits = {
+					army_artillery_3
+				}
+				ai_will_do = {
+					factor = 1.000
+				}
+		}	
+		portraits = {
+			civilian = {
+				large = "gfx/leaders/PAR/Weeteef_CyuBee.png"
+				small = "gfx/interface/ideas/PAR/Minister_Weeteef.png"
+			}
+		}	
+	}
+	PAR_cycyed_ock = {
+		name = "Cycyed Ock"
+		advisor = {
+			slot = political_advisor
+			idea_token = PAR_cycyed_ock_idea
+			ledger = civilian
+			cost = 150
+				allowed = {
+					OR = {
+						original_tag = PAR
+					}
+				}
+				traits = {
+					gullet_gang_don
+				}
+				ai_will_do = {
+					factor = 3.000
+				}
+		}	
+		portraits = {
+			civilian = {
+				large = "gfx/leaders/PAR/Cycyed_Ock.png"
+				small = "gfx/interface/ideas/PAR/Minister_Cycyed.png"
+			}
+		}	
+	}
+	PAR_benthic = {
+		name = "Benthic"
+		navy_leader = {
+			traits = { cavern_angel two_tubes_navy air_controller flight_deck_manager }
+			skill = 3
+			attack_skill = 1
+			defense_skill = 1
+			maneuvering_skill = 1
+			coordination_skill = 1
+		}
+		advisor = {
+			slot = navy_chief
+			idea_token = PAR_benthic_idea
+			ledger = air
+			cost = 50
+				allowed = {
+					OR = {
+						original_tag = PAR
+					}
+				}
+				traits = {
+					navy_chief_commerce_raiding_1
+				}
+				ai_will_do = {
+					factor = 4.000
+				}
+		}	
+		portraits = {
+			civilian = {
+				large = "gfx/leaders/PAR/Benthic.png"
+				small = "gfx/interface/ideas/PAR/Minister_Benthic.png"
+			}
+		}
+	}
+	PAR_edrio = {
+		name = "Edrio"
+		corps_commander = {
+			traits = { cavern_angel two_tubes_army commando paratrooper }
+			skill = 3
+			attack_skill = 1
+			defense_skill = 1
+			planning_skill = 1
+			logistics_skill = 1
+		}
+		advisor = {
+			slot = air_chief
+			idea_token = PAR_edrio_idea
+			ledger = air
+			cost = 50
+				allowed = {
+					OR = {
+						original_tag = PAR
+					}
+				}
+				traits = {
+					air_chief_ground_support_1
+				}
+				ai_will_do = {
+					factor = 1.000
+				}
+		}	
+		portraits = {
+			civilian = {
+				large = "gfx/leaders/PAR/Two_Tubes.png"
+				small = "gfx/interface/ideas/PAR/Minister_Tuber.png"
+			}
+		}
+	}
+	PAR_kullbee_sperado = {
+		name = "Kullbee Sperado"
+		navy_leader = {
+			traits = { frosthawk caustic_personality blockade_runner }
+			skill = 2
+			attack_skill = 1
+			defense_skill = 1
+			maneuvering_skill = 1
+			coordination_skill = 1
+		}
+		advisor = {
+			slot = high_command
+			idea_token = PAR_kullbee_sperado_idea
+			ledger = air
+			cost = 50
+				allowed = {
+					OR = {
+						original_tag = PAR
+					}
+				}
+				traits = {
+					air_close_air_support_1
+				}
+				ai_will_do = {
+					factor = 3.000
+				}
+		}	
+		portraits = {
+			civilian = {
+				large = "gfx/leaders/PAR/Kullbee_Sperado.png"
+				small = "gfx/interface/ideas/PAR/Minister_Kullbee.png"
+			}
+		}
+	}
+	PAR_Moroff = {
+		name = "Moroff"
+		corps_commander = {
+			traits = { infantry_officer infantry_leader munitions_officer }
+			skill = 3
+			attack_skill = 1
+			defense_skill = 1
+			planning_skill = 1
+			logistics_skill = 1
+		}
+		advisor = {
+			slot = high_command
+			idea_token = PAR_Moroff_advisor
+			ledger = army
+			cost = 100
+				allowed = {
+					original_tag = PAR
+				}
+				traits = {
+					army_entrenchment_2
+				}
+				ai_will_do = {
+					factor = 1
+				}
+		}
+		portraits = {
+			army = {
+				large = "gfx/leaders/PAR/Moroff.png"
+				small = "gfx/interface/ideas/PAR/Minister_Moroff.png"
+			}
+		}
+	}
+
+	### RECRUITABLES ###
+
+	PAR_dahna = {
+		name = "Dahna"
+		gender = female
+		corps_commander = {
+			traits = { dreamer commando trickster hill_fighter }
+			skill = 2
+			attack_skill = 3
+			defense_skill = 2
+			planning_skill = 1
+			logistics_skill = 1
+			visible = {
+				has_country_flag = PAR_ryloth_conspiracy_dahna_flag
+			}
+		}
+		advisor = {
+			slot = high_command
+			idea_token = PAR_dahna_idea
+			ledger = army
+			cost = 50
+			available = {
+				has_country_flag = PAR_ryloth_conspiracy_dahna_flag
+			}
+			traits = {
+				army_commando_1
+			}
+			ai_will_do = {
+				factor = 1.000
+			}
+		}	
+		portraits = {
+			civilian = {
+				large = "gfx/leaders/PAR/Dahna.png"
+				small = "gfx/interface/ideas/PAR/Minister_Dahna.png"
+			}
+		}	
+	}
+	PAR_beezer_fortuna = {
+		name = "Beezer Fortuna"
+		corps_commander = {
+			traits = { nebula organizer }
+			skill = 2
+			attack_skill = 1
+			defense_skill = 2
+			planning_skill = 3
+			logistics_skill = 2
+			visible = {
+				has_country_flag = PAR_ryloth_conspiracy_dahna_flag
+			}
+		}
+		advisor = {
+			slot = political_advisor
+			idea_token = PAR_beezer_fortuna_idea
+			ledger = civilian
+			cost = 150
+				available = {
+					has_country_flag = PAR_ryloth_conspiracy_dahna_flag
+				}
+				traits = {
+					adept_insurrectionist
+				}
+				ai_will_do = {
+					factor = 4.000
+				}
+		}		
+		portraits = {
+			civilian = {
+				large = "gfx/leaders/PAR/Beezer_Fortuna.png"
+				small = "gfx/interface/ideas/PAR/Minister_Beezer.png"
+			}
+		}
+	}	
+	PAR_leevan_tenza = {
+		name = "Leevan Tenza"
+		corps_commander = {
+			traits = { nebula trait_reckless jetpack_specialist infantry_leader }
+			skill = 2
+			attack_skill = 1
+			defense_skill = 1
+			planning_skill = 1
+			logistics_skill = 1
+			visible = {
+				has_completed_focus = PAR_alliance_defectors
+			}
+		}
+		advisor = {
+			slot = high_command
+			idea_token = PAR_leevan_tenza_idea
+			ledger = army
+			cost = 50
+				allowed = {
+					OR = {
+						original_tag = PAR
+					}
+				}
+				available = {
+					has_completed_focus = PAR_alliance_defectors
+				}
+				traits = {
+					army_concealment_1
+				}
+				ai_will_do = {
+					factor = 1.000
+				}
+		}	
+		portraits = {
+			civilian = {
+				large = "gfx/leaders/PAR/Leevan_Tenza.png"
+				small = "gfx/interface/ideas/PAR/Minister_Tenza.png"
+			}
+		}	
+	}
+	PAR_magva_yarro = {
+		name = "Magva Yarro"
+		gender = female
+		corps_commander = {
+			traits = { frosthawk commando urban_assault_specialist }
+			skill = 1
+			attack_skill = 2
+			defense_skill = 1
+			planning_skill = 1
+			logistics_skill = 1
+		}
+		advisor = {
+			slot = high_command
+			idea_token = PAR_magva_yarro_idea
+			ledger = army
+			cost = 100
+				allowed = {
+					OR = {
+						original_tag = PAR
+					}
+				}
+				traits = {
+					army_regrouping_2
+				}
+				ai_will_do = {
+					factor = 1.000
+				}
+		}	
+		portraits = {
+			civilian = {
+				large = "gfx/leaders/PAR/Magva_Yarro.png"
+				small = "gfx/interface/ideas/PAR/Minister_Magva.png"
+			}
+		}	
+	}
+	PAR_woan_barso = {
+		name = "Woan Barso"
+		navy_leader = {
+			traits = { privateer blockade_runner }
+			skill = 2
+			attack_skill = 1
+			defense_skill = 1
+			maneuvering_skill = 3
+			coordination_skill = 2
+			visible = {
+				has_country_flag = PAR_vanguard_smugglers_woan_flag
+			}
+		}
+		advisor = {
+			slot = high_command
+			idea_token = PAR_woan_barso_idea
+			ledger = air
+			cost = 100
+			available = {
+				has_country_flag = PAR_vanguard_smugglers_woan_flag
+			}
+			traits = {
+				smuggler_advisor
+			}
+			ai_will_do = {
+				factor = 1.000
+			}
+		}	
+		portraits = {
+			civilian = {
+				large = "gfx/leaders/PAR/Woan_Barso.png"
+				small = "gfx/interface/ideas/PAR/Minister_Woan.png"
+			}
+		}
+	}
+	PAR_chirrut_imwe = {
+		name = "Chirrut Îmwe"
+		corps_commander = {
+			traits = { guardian_whills diatium_lightbow trickster desert_fox }
+			skill = 3
+			attack_skill = 2
+			defense_skill = 3
+			planning_skill = 5
+			logistics_skill = 2
+			visible = {
+				has_country_flag = has_guardians_of_the_whills
+			}
+		}
+		advisor = {
+			slot = high_command
+			idea_token = PAR_chirrut_imwe_idea
+			ledger = army
+			cost = 50
+			available = {
+				has_country_flag = has_guardians_of_the_whills
+			}
+			traits = {
+				army_commando_1
+			}
+			ai_will_do = {
+				factor = 1.000
+			}
+		}	
+		portraits = {
+			civilian = {
+				large = "gfx/leaders/PAR/Chirrut_Imwe.png"
+				small = "gfx/interface/ideas/PAR/Minister_Chirrut.png"
+			}
+		}	
+	}
+	PAR_baze_malbus = {
+		name = "Baze Malbus"
+		corps_commander = {
+			traits = { guardian_whills staccato_lightning munitions_officer infantry_leader urban_assault_specialist }
+			skill = 3
+			attack_skill = 4
+			defense_skill = 3
+			planning_skill = 2
+			logistics_skill = 2
+			visible = {
+				has_country_flag = has_guardians_of_the_whills
+			}
+		}
+		advisor = {
+			slot = high_command
+			idea_token = PAR_baze_malbus_idea
+			ledger = army
+			cost = 50
+			available = {
+				has_country_flag = has_guardians_of_the_whills
+			}
+			traits = {
+				army_commando_1
+			}
+			ai_will_do = {
+				factor = 1.000
+			}
+		}	
+		portraits = {
+			civilian = {
+				large = "gfx/leaders/PAR/Baze_Malbus.png"
+				small = "gfx/interface/ideas/PAR/Minister_Baze.png"
+			}
+		}	
+	}		
+	PAR_seyn_marana = {
+		name = "Seyn Marana"
+		gender = female
+		corps_commander = {
+			traits = { ranger commando trickster charismatic }
+			skill = 3
+			attack_skill = 5
+			defense_skill = 3
+			planning_skill = 1
+			logistics_skill = 3
+			visible = {
+				has_country_flag = has_seyn_marana
+			}
+		}
+		advisor = {
+			slot = high_command
+			idea_token = PAR_seyn_marana_idea
+			ledger = army
+			cost = 200
+			available = {
+				has_country_flag = has_seyn_marana
+			}
+			traits = {
+				army_commando_3
+			}
+			ai_will_do = {
+				factor = 8.000
+			}
+		}	
+		portraits = {
+			civilian = {
+				large = "gfx/leaders/PAR/Seyn_Marana.png"
+				small = "gfx/interface/ideas/PAR/Minister_Seyn.png"
+			}
+		}	
+	}		
+	PAR_piikow = {
+		name = "Piikow"
+		corps_commander = {
+			traits = { trait_engineer dreamer fortress_buster }
+			skill = 1
+			attack_skill = 1
+			defense_skill = 1
+			planning_skill = 2
+			logistics_skill = 2
+			visible = {
+				has_country_leader = {
+					character = PAR_staven
+				}
+			}
+		}
+		advisor = {
+			slot = political_advisor
+			idea_token = PAR_piikow_idea
+			ledger = civilian
+			cost = 150
+				available = {
+					has_country_leader = {
+						character = PAR_staven
+					}
+				}
+				traits = {
+					fortress_architecht
+				}
+				ai_will_do = {
+					factor = 5.000
+				}
+		}	
+		portraits = {
+			civilian = {
+				large = "gfx/leaders/PAR/Piikow.png"
+				small = "gfx/interface/ideas/PAR/Minister_Piikow.png"
+			}
+		}	
+	}	
+
+	### ADVISORS ###
+
+	PAR_luthen_rael = {
+		name = "Luthen Rael"
+		advisor = {
+			slot = political_advisor
+			idea_token = PAR_luthen_rael_advisor
+			ledger = civilian
+			cost = 150
+				traits = {
+					luthen_enforcer
+				}
+				ai_will_do = {
+					factor = 7.000
+				}
+		}		
+		portraits = {
+			army = {
+				small = "gfx/interface/ideas/ALD/Minister_Luthen.png"
+			}
+		}
+	}
+	PAR_lux_bonteri = {
+		name = "Lux Bonteri"
+		advisor = {
+			slot = political_advisor
+			idea_token = PAR_lux_bonteri_idea
+			ledger = civilian
+			cost = 150
+				traits = {
+					democratic_firebrand
+				}
+				ai_will_do = {
+					factor = 1.000
+				}
+		}		
+		portraits = {
+			civilian = {
+				large = "gfx/leaders/PAR/Lux_Bontari.png"
+				small = "gfx/interface/ideas/PAR/Minister_Lux.png"
+			}
+		}
+	}
+	PAR_bor_gullet = {
+		name = "Bor Gullet"
+		advisor = {
+			slot = political_advisor
+			idea_token = PAR_bor_gullet_advisor
+			ledger = civilian
+			cost = 150
+				traits = {
+					gullet_mairan_interrogator
+				}
+				ai_will_do = {
+					factor = 7.000
+				}
+		}		
+		portraits = {
+			army = {
+				small = "gfx/interface/ideas/PAR/Minister_Bor_Gullet.png"
+			}
+		}
+	}
+	PAR_azudo_chanch = {
+		name = "Azudo Chanch"
+		advisor = {
+			slot = air_chief
+			idea_token = PAR_azudo_chanch_advisor
+			ledger = air
+			cost = 50
+				traits = {
+					air_chief_night_operations_1
+				}
+				#available = {
+				#	has_completed_focus = PAR_support_the_angels
+				#}
+				ai_will_do = {
+					factor = 3.000
+				}
+		}		
+		portraits = {
+			army = {
+				small = "gfx/interface/ideas/PAR/Minister_Azudo.png"
+			}
+		}
+	}
+	PAR_k0hn = {
+		name = "K-0HN"
+		advisor = {
+			slot = political_advisor
+			idea_token = PAR_k0hn_advisor
+			ledger = civilian
+			cost = 150
+				available = {
+					has_completed_focus = PAR_a_struggle_unrelenting
+				}
+				traits = {
+					droid_trait
+				}
+				ai_will_do = {
+					factor = 3.000
+				}
+		}		
+		portraits = {
+			army = {
+				small = "gfx/interface/ideas/PAR/Minister_K0HN.png"
+			}
+		}
+	}
+	PAR_g21b7 = {
+		name = "G2-1B7"
+		advisor = {
+			slot = high_command
+			idea_token = PAR_g21b7_advisor
+			ledger = army
+			cost = 100
+				allowed = {
+					OR = {
+						original_tag = PAR
+					}
+				}
+				traits = {
+					medical_droid_trait
+				}
+				ai_will_do = {
+					factor = 3.000
+				}
+		}		
+		portraits = {
+			army = {
+				small = "gfx/interface/ideas/PAR/Minister_G2187.png"
+			}
+		}
+	}
+	PAR_garva_ubrento = {
+		name = "Garva Ubrento"
+		gender = female
+		advisor = {
+			slot = air_chief
+			idea_token = PAR_garva_ubrento_advisor
+			ledger = air
+			cost = 50
+				available = {
+					has_completed_focus = PAR_a_struggle_unrelenting
+				}
+				traits = {
+					air_chief_safety_1
+				}
+				ai_will_do = {
+					factor = 3.000
+				}
+		}		
+		portraits = {
+			army = {
+				small = "gfx/interface/ideas/PAR/Minister_Gavra.png"
+			}
+		}
+	}
+	PAR_tivik = {
+		name = "Tivik"
+		advisor = {
+			slot = political_advisor
+			idea_token = PAR_tivik_advisor
+			ledger = civilian
+			cost = 150
+				allowed = {
+					OR = {
+						original_tag = PAR
+					}
+				}
+				traits = {
+					expert_code_cracker
+				}
+				ai_will_do = {
+					factor = 3.000
+				}
+		}		
+		portraits = {
+			army = {
+				small = "gfx/interface/ideas/PAR/Minister_Tivik.png"
+			}
+		}
+	}
+	PAR_angber_trel = {
+		name = "Angber Trel"
+		advisor = {
+			slot = political_advisor
+			idea_token = PAR_angber_trel_advisor
+			ledger = civilian
+			cost = 150
+				available = {
+					has_completed_focus = PAR_rallying_the_guardians
+				}
+				traits = {
+					disciple_of_the_whills
+				}
+				ai_will_do = {
+					factor = 3.000
+				}
+		}		
+		portraits = {
+			army = {
+				small = "gfx/interface/ideas/PAR/Minister_Angber.png"
+			}
+		}
+	}
+	PAR_killi_gimm = {
+		name = "Killi Gimm"
+		gender = female
+		advisor = {
+			slot = political_advisor
+			idea_token = PAR_killi_gimm_advisor
+			ledger = civilian
+			cost = 150
+				available = {
+					has_completed_focus = PAR_rallying_the_guardians
+				}
+				traits = {
+					elder_disciple
+				}
+				ai_will_do = {
+					factor = 3.000
+				}
+		}		
+		portraits = {
+			army = {
+				small = "gfx/interface/ideas/PAR/Minister_Gimm.png"
+			}
+		}
+	}
+	PAR_silvanie_phest = {
+		name = "Silvanie Phest"
+		gender = female
+		advisor = {
+			slot = political_advisor
+			idea_token = PAR_silvanie_phest_advisor
+			ledger = civilian
+			cost = 150
+				available = {
+					has_completed_focus = PAR_rallying_the_guardians
+				}
+				traits = {
+					silent_disciple
+				}
+				ai_will_do = {
+					factor = 3.000
+				}
+		}		
+		portraits = {
+			army = {
+				small = "gfx/interface/ideas/PAR/Minister_Phest.png"
+			}
+		}
+	}
+
+	### THEORISTS ###
+
+	PAR_porro_janren = {
+		name = "Porro Janren"
+		advisor = {
+			slot = theorist
+			idea_token = PAR_porro_janren_advisor
+			ledger = air
+			cost = 100
+				allowed = {
+					original_tag = PAR
+				}
+				traits = {
+					air_warfare_theorist
+				}
+				ai_will_do = {
+					factor = 1.000
+				}
+		}
+		portraits = {
+			army = {
+				small = "gfx/interface/ideas/Minister_Rebel Generic2.png"
+			}
+		}
+	}
+
+	PAR_gruto = {
+		name = "Gruto"
+		advisor = {
+			slot = theorist
+			idea_token = PAR_gruto_advisor
+			ledger = army
+			cost = 100
+				allowed = {
+					original_tag = PAR
+				}
+				traits = {
+					military_theorist
+				}
+				ai_will_do = {
+					factor = 1.000
+				}
+		}
+		portraits = {
+			army = {
+				small="gfx/interface/ideas/Minister_Generic_Therm.png"
+			}
+		}
+	}
+
+	PAR_vossarn = {
+		name = "Vossarn"
+		advisor = {
+			slot = theorist
+			idea_token = PAR_vossarn_advisor
+			ledger = navy
+			cost = 100
+				allowed = {
+					original_tag = PAR
+				}
+				traits = {
+					naval_theorist
+				}
+				ai_will_do = {
+					factor = 1.000
+				}
+		}
+		portraits = {
+			army = {
+				small = "gfx/interface/ideas/Minister_Generic_Slug.png"
+			}
+		}
+	}
+}

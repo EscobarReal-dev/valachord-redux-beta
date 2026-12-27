@@ -1,0 +1,460 @@
+characters = {	
+	LOT_arihnda_pryce = {
+		name = "Arihnda Pryce"
+		gender = female
+		country_leader = {
+			ideology = imperial_subtype
+			traits = { }		
+			desc = POLITICS_ARIHNDA_DESC
+		}
+		field_marshal = {
+			traits = { harsh_leader politically_connected tarkinist_officer }
+			skill = 2
+			attack_skill = 1
+			defense_skill = 2
+			planning_skill = 1
+			logistics_skill = 2 
+		}
+		advisor = {
+			slot = army_chief
+			idea_token = LOT_arihnda_pryce_advisor
+			ledger = army
+			cost = 150
+				allowed = {
+
+				}
+				traits = {
+					army_chief_defensive_2
+				}
+				ai_will_do = {
+					factor = 50.000
+				}
+		}
+		portraits = {
+			civilian = {
+				large = "gfx/leaders/LOT/Arihnda_Pryce.png"
+				small = "gfx/interface/ideas/LOT/Minister_Pryce.png"
+			}
+		}
+	}
+	LOT_alexsandr_kallus = {
+		name = "Alexsandr Kallus"
+		corps_commander = {
+			traits = { inflexible_strategist commando rebel_sympathizer }
+			skill = 2
+			attack_skill = 2
+			defense_skill = 1
+			planning_skill = 2
+			logistics_skill = 2
+		}
+		advisor = {
+			slot = high_command
+			idea_token = LLOT_alexsandr_kallus_advisor
+			ledger = army
+			cost = 150
+				traits = {
+					army_commando_3
+				}
+				ai_will_do = {
+					factor = 5.000
+				}
+		}
+		portraits = {
+			civilian = {
+				large = "gfx/leaders/LOT/Aleksandr_Kallus_empire.png"
+				small = "gfx/interface/ideas/LOT/Minister_Kallus.png"
+			}
+		}
+	}
+	LOT_vult_skerris = {
+		name = "Vult Skerris"
+		navy_leader = {
+			traits = { emp_captain aviation_enthusiast air_controller tarkinist_officer }
+			skill = 3
+			attack_skill = 3
+			defense_skill = 2
+			maneuvering_skill = 4
+			coordination_skill = 3
+		}
+		advisor = {
+			slot = air_chief
+			idea_token = LOT_vult_skerris_advisor
+			ledger = air
+			cost = 150
+				traits = {
+					air_chief_old_guard
+				}
+				ai_will_do = {
+					factor = 25.000
+				}
+		}
+		portraits = {
+			navy = {
+				large = "gfx/leaders/LOT/Vult_Skerris.png"
+				small = "gfx/interface/ideas/LOT/Minister_Skerris.png"
+			}
+		}
+	}
+	LOT_piers_roddance = {
+		name = "Piers Roddance"
+		corps_commander = {
+			traits = { reckless tarkinist_officer cavalry_officer }
+			skill = 1
+			attack_skill = 2
+			defense_skill = 1
+			planning_skill = 1
+			logistics_skill = 2
+		}
+		advisor = {
+			slot = high_command
+			idea_token = LOT_piers_roddance_advisor
+			ledger = army
+			cost = 150
+				allowed = {
+					original_tag = LOT
+				}
+				traits = {
+					army_cavalry_1
+				}
+				ai_will_do = {
+					factor = 3.000
+				}
+		}
+		portraits = {
+			army = {
+				large = "gfx/leaders/EMP/Generic_Imperial_4.png"
+				small = "gfx/interface/ideas/Minister_Generic_Imp_4.png"
+			}
+		}
+	}
+	LOT_rhen_chiron = {
+		name = "Chiron"
+		advisor = {
+			slot = high_command
+			idea_token = LOT_rhen_chiron_advisor
+			ledger = army
+			cost = 150
+				allowed = {
+					original_tag = LOT
+				}
+				traits = {
+					army_entrenchment_1
+				}
+				ai_will_do = {
+					factor = 3.000
+				}
+		}
+		portraits = {
+			army = {
+				large = "gfx/leaders/LOT/Rhen_Chiron.png"
+				small = "gfx/interface/ideas/LOT/Minister_Chiron.png"
+			}
+		}
+	}
+	LOT_kassius_konstantine = {
+		name = "Kassius Konstantine"
+		navy_leader = {
+			traits = { spotter tarkinist_officer emp_admiral }
+			skill = 1
+			attack_skill = 1
+			defense_skill = 1
+			maneuvering_skill = 2
+			coordination_skill = 1
+		}
+		advisor = {
+			slot = navy_chief
+			idea_token = LOT_kassius_konstantine_advisor
+			ledger = navy
+			cost = 150
+				traits = {
+					navy_chief_decisive_battle_1
+				}
+				ai_will_do = {
+					factor = 5.000
+				}
+		}
+		portraits = {
+			navy = {
+				large = "gfx/leaders/LOT/Kassius_Konstantine.png"
+				small = "gfx/interface/ideas/LOT/Minister_Konstantine.png"
+			}
+		}
+	}
+	LOT_brom_titus = {
+		name = "Brom Titus"
+		navy_leader = {
+			traits = { career_officer emp_captain }
+			skill = 1
+			attack_skill = 1
+			defense_skill = 1
+			maneuvering_skill = 1
+			coordination_skill = 1
+		}
+		advisor = {
+			slot = high_command
+			idea_token = LOT_brom_titus_advisor
+			ledger = navy
+			cost = 150
+				traits = {
+					navy_anti_submarine_1
+				}
+				ai_will_do = {
+					factor = 2.000
+				}
+		}
+		portraits = {
+			navy = {
+				large = "gfx/leaders/LOT/Brom_Titus.png"
+				small = "gfx/interface/ideas/LOT/Minister_Titus.png"
+			}
+		}
+	}
+
+	### ADVISORS ###
+
+	LOT_veris_hydan = {
+		name = "Veris Hydan"
+		advisor = {
+			slot = political_advisor
+			idea_token = LOT_veris_hydan_advisor
+			ledger = civilian
+			cost = 150
+				allowed = {
+					original_tag = LOT
+				}
+				traits = {
+					mystical_exarch
+				}
+				ai_will_do = {
+					factor = 8.000
+				}
+		}
+		portraits = {
+			navy = {
+				small = "gfx/interface/ideas/Minister_VerisHydan.png"
+			}
+		}
+	}
+
+	### GENERICS ###
+
+	LOT_Y3PO = {
+		name = "Y-3PO"
+		advisor = {
+			slot = political_advisor
+			idea_token = LOT_Y3P0_advisor
+			ledger = civilian
+			cost = 150
+			allowed = {
+				original_tag = LOT
+			}
+			traits = {
+				droid_trait
+			}
+				ai_will_do = {
+					factor = 3.000
+				}
+		}
+		portraits = {
+			civilian = {
+				small = "gfx/interface/ideas/Minister_3PO-8.png"
+			}
+		}
+	}
+	LOT_soont_hamne = {
+		name = "Soont Hamne"
+		advisor = {
+			slot = political_advisor
+			idea_token = LOT_soont_hamne_advisor
+			ledger = army
+			cost = 150
+				allowed = {
+					original_tag = LOT
+				}
+				traits = {
+					head_of_intelligence
+				}
+				ai_will_do = {
+					factor = 1.000
+				}
+		}
+		portraits = {
+			army = {
+				small = "gfx/interface/ideas/Minister_ISBOfficer5.png"
+			}
+		}
+	}
+	LOT_vidarr_tane = {
+		name = "Vidarr Tane"
+		advisor = {
+			slot = theorist
+			idea_token = LOT_vidarr_tane_advisor
+			ledger = navy
+			cost = 150
+				allowed = {
+					original_tag = LOT
+				}
+				traits = {
+					naval_theorist
+				}
+				ai_will_do = {
+					factor = 1.000
+				}
+		}
+		portraits = {
+			army = {
+				small="gfx/interface/ideas/Minister_Generic_Imp_8.png"
+			}
+		}
+	}
+	LOT_lera_javal = {
+		name = "Lera Javal"
+		gender = female
+		advisor = {
+			slot = theorist
+			idea_token = LOT_lera_javal_advisor
+			ledger = army
+			cost = 150
+				allowed = {
+					original_tag = LOT
+				}
+				traits = {
+					military_theorist
+				}
+				ai_will_do = {
+					factor = 1.000
+				}
+		}
+		portraits = {
+			army = {
+				small ="gfx/interface/ideas/Minister_Generic_Imp_Fem_1.png"
+			}
+		}
+	}
+	LOT_gar_done = {
+		name = "Gar Done"
+		advisor = {
+			slot = theorist
+			idea_token = LOT_gar_done_advisor
+			ledger = air
+			cost = 150
+				allowed = {
+					original_tag = LOT
+				}
+				traits = {
+					air_warfare_theorist
+				}
+				ai_will_do = {
+					factor = 1.000
+				}
+		}
+		portraits = {
+			army = {
+				small="gfx/interface/ideas/Minister_Generic_Imp_2.png"
+			}
+		}
+	}
+	LOT_rix_felian = {
+		name = "Rix Felian"
+		advisor = {
+			slot = army_chief
+			idea_token = LOT_rix_felian_advisor
+			ledger = army
+			cost = 150
+				allowed = {
+					original_tag = LOT
+				}
+				traits = {
+					army_chief_drill_1
+				}
+				ai_will_do = {
+					factor = 1.000
+				}
+		}
+		portraits = {
+			army = {
+				small = "gfx/interface/ideas/Minister_Generic_Stormtrooper_1.png"
+			}
+		}
+	}
+	LOT_vinor_tarkar = {
+		name = "Vinor Tarkar"
+		advisor = {
+			slot = political_advisor
+			idea_token = LOT_vinor_tarkar_advisor
+			ledger = civilian
+			cost = 150
+			allowed = {
+				original_tag = LOT
+			}
+			traits = {
+				armaments_organizer
+			}
+		}
+		portraits = {
+			civilian = {
+				small = "gfx/interface/ideas/Minister_Generic1.png"
+			}
+		}
+	}
+	LOT_aital_rendin = {
+		name = "Aital Rendin"
+		advisor = {
+			slot = political_advisor
+			idea_token = LOT_aital_rendin_advisor
+			ledger = civilian
+			cost = 150
+			allowed = {
+				original_tag = LOT
+			}
+			traits = {
+				kuat_representative
+			}
+		}
+		portraits = {
+			civilian = {
+				small = "gfx/interface/ideas/Minister_Generic5.png"
+			}
+		}
+	}
+	LOT_centon_taraay = {
+		name = "Centon Taraay"
+		advisor = {
+			slot = political_advisor
+			idea_token = LOT_centon_taraay_advisor
+			ledger = civilian
+			cost = 150
+			allowed = {
+				original_tag = LOT
+			}
+			traits = {
+				vapsid_economist
+			}
+		}
+		portraits = {
+			civilian = {
+				small = "gfx/interface/ideas/Minister_ISBOfficer3.png"
+			}
+		}
+	}
+	LOT_gido_harcourt = {
+		name = "Gido Harcourt"
+		advisor = {
+			slot = political_advisor
+			idea_token = LOT_gido_harcourt_advisor
+			ledger = civilian
+			cost = 150
+			allowed = {
+				original_tag = LOT
+			}
+			traits = {
+				captain_of_industry
+			}
+		}
+		portraits = {
+			civilian = {
+				small = "gfx/interface/ideas/Minister_ISBOfficer3.png"
+			}
+		}
+	}
+}

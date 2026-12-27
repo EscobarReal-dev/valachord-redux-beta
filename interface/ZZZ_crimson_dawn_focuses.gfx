@@ -1,0 +1,21 @@
+spriteTypes = {
+
+	### spirits ###
+
+	spriteType = {
+		name = "GFX_idea_syndicate_recruits"
+		texturefile = "gfx/interface/ideas/CRI/syndicate_recruits.png"
+	}
+	spriteType = {
+		name = "GFX_idea_mist_shrouded_witches"
+		texturefile = "gfx/interface/ideas/CRI/mist_shrouded_witches.png"
+	}
+	spriteType = {
+		name = "GFX_idea_crimson_dawn_symbol"
+		texturefile = "gfx/interface/ideas/CRI/Crimson_Dawn_Symbol.png"
+	}
+
+	### BOP ###
+
+
+}

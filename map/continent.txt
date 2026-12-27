@@ -1,0 +1,9 @@
+continents = {
+	deep_core
+	galactic_core
+	colonies
+	inner_rim
+	expansion_region
+	mid_rim
+	outer_rim
+}

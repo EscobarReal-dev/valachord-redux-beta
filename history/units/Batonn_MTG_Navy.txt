@@ -1,0 +1,101 @@
+units = {
+	fleet = {
+		name = "Batonn Resistance Navy"
+		naval_base = 12498
+		task_force = {
+			name = "Batonn Defense Fleet"
+			location = 12498
+			
+			ship = {
+				name = "Shield of Batonn"
+				definition = heavy_cruiser
+				equipment = {
+					ship_hull_cruiser_2 = {
+						amount = 1
+						owner = BAT
+						version_name = "Scrap Dreadnought Class"
+					}
+				}
+			}
+			ship = {
+				name = "Sword of Batonn"
+				definition = heavy_cruiser
+				equipment = {
+					ship_hull_cruiser_2 = {
+						amount = 1
+						owner = BAT
+						version_name = "Scrap Dreadnought Class"
+					}
+				}
+			}
+			ship = {
+				name = "Revolter"
+				definition = destroyer
+				equipment = {
+					ship_hull_light_1 = {
+						amount = 1
+						owner = BAT
+						version_name = "GR-75 Destroyer Mod"
+					}
+				}
+			}
+			ship = {
+				name = "Wings of Liberty"
+				definition = destroyer
+				equipment = {
+					ship_hull_light_1 = {
+						amount = 1
+						owner = BAT
+						version_name = "GR-75 Destroyer Mod"
+					}
+				}
+			}
+			ship = {
+				name = "Resistance Freighter I"
+				definition = submarine
+				equipment = {
+					ship_hull_submarine_1 = {
+						amount = 1
+						owner = BAT
+						version_name = "Modified Civilian Freighter"
+					}
+				}
+			}
+			ship = {
+				name = "Resistance Freighter II"
+				definition = submarine
+				equipment = {
+					ship_hull_submarine_1 = {
+						amount = 1
+						owner = BAT
+						version_name = "Modified Civilian Freighter"
+					}
+				}
+			}
+			ship = {
+				name = "Resistance Freighter III"
+				definition = submarine
+				equipment = {
+					ship_hull_submarine_1 = {
+						amount = 1
+						owner = BAT
+						version_name = "Modified Civilian Freighter"
+					}
+				}
+			}
+			ship = {
+				name = "Resistance Freighter VI"
+				definition = submarine
+				equipment = {
+					ship_hull_submarine_1 = {
+						amount = 1
+						owner = BAT
+						version_name = "Modified Civilian Freighter"
+					}
+				}
+			}
+		}
+	}
+	
+	
+}

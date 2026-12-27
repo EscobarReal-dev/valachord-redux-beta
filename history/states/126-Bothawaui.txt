@@ -1,0 +1,34 @@
+state={
+	id=126
+	name="STATE_126"
+	provinces={
+		381 569 652 762 939 970 1063 1370 1383 1387 1391 
+	}
+	resources = {
+		steel = 7
+		aluminium = 9
+		chromium = 1
+	}
+	history = {
+		owner = ALD
+		add_core_of = BOT
+		buildings = {
+			infrastructure = 2
+			1370 = {
+				naval_base = 3
+				coastal_bunker = 2
+			}
+			1391 = {
+				naval_base = 3
+				coastal_bunker = 2
+			}
+			air_base = 2
+		}
+		victory_points = { 1370 15 }
+		victory_points = { 569 10 }
+		victory_points = { 1391 5 }
+	}
+	manpower=14568473
+	state_category=large_city
+	buildings_max_level_factor=1.000
+}

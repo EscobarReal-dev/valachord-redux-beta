@@ -1,0 +1,21 @@
+state={
+	id=166
+	name="STATE_166"
+	provinces={
+		80 197 352 609 624 1043 1362 1371 1379 1381 1388 
+	}
+	history = {
+		owner = ORA
+		buildings = {
+			infrastructure = 1
+			1371 = {
+				naval_base = 2
+				coastal_bunker = 2
+			}
+		}
+		victory_points = { 1371 5 }
+	}
+	manpower=484125
+	state_category=rural
+	buildings_max_level_factor=1.000
+}

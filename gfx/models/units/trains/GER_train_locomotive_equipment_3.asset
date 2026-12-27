@@ -1,0 +1,10 @@
+animation = {
+	name = "train_locomotive_1_idle"
+	file = "train_locomotive_1_idle.anim"
+}
+
+animation = {
+	name = "train_locomotive_1_moving"
+	file = "train_locomotive_1_moving.anim"
+}
+

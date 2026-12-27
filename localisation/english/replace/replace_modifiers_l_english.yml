@@ -1,0 +1,7 @@
+﻿l_english:
+ MODIFIER_FEMALE_ADMIRAL_CHANCE:0 "Added Female Fleet Hero Chance: $VALUE$"
+ MODIFIER_ARMY_LEADER_MAX_ARMY_SIZE:1 "General Max Army Size"
+ MODIFIER_ARMY_GROUP_LEADER_MAX_ARMY_SIZE:0 "Major Hero Max Army Size"
+ MODIFIER_ARMY_LEADER_MAX_ARMY_GROUP_SIZE:0 "Ground Hero Max Army Group Size"
+ MODIFIER_ARMY_GROUP_LEADER_MAX_ARMY_GROUP_SIZE:0 "Major Hero Max Army Group Size"
+ 

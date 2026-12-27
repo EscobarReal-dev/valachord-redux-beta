@@ -1,0 +1,35 @@
+units = {
+	fleet = {
+		name = "Gargon Spice Flotilla"
+		naval_base = 13126 # Bilbousa
+		task_force = {
+			name = "Dustrunner Group"
+			location = 13126
+			
+			ship = {
+				name = "Hell's Anvil"
+				definition = submarine
+				equipment = {
+					ship_hull_submarine_2 = {
+						amount = 1
+						owner = GRG
+						version_name = "KR-TB Freighter"
+					}
+				}
+			}
+			
+			ship = {
+				name = "Tuggs' Grub"
+				definition = submarine
+				equipment = {
+					ship_hull_submarine_1 = {
+						amount = 1
+						owner = GRG
+						version_name = "YT-1300 Freighter"
+					}
+				}
+			}
+		}
+			
+	}	
+}

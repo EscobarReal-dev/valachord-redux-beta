@@ -1,0 +1,29 @@
+state={
+	id=38
+	name="STATE_38"
+	provinces={
+		367 368 400 576 588 985 1573 
+	}
+	history = {
+		owner = NAB
+		add_core_of = EMP
+		add_core_of = NAB
+		buildings = {
+			infrastructure = 2
+			industrial_complex = 3
+			arms_factory = 2
+			air_base = 2
+			400 = {
+				naval_base = 3
+				coastal_bunker = 2
+			}
+		}
+		victory_points = { 400 15 }
+	}
+	resources = {
+		steel = 4
+	}
+	manpower=24126784
+	state_category=metropolis
+	buildings_max_level_factor=1.000
+}

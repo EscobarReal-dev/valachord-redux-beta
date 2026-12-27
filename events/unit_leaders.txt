@@ -1,0 +1,118 @@
+add_namespace = lightsaber_pilgrimage
+add_namespace = jedi_feat
+add_namespace = tibrin_ennobling
+
+#Lightsaber Pilgrimage Returns
+country_event = {
+	id = lightsaber_pilgrimage.1
+	title = lightsaber_pilgrimage.1.t
+	desc = lightsaber_pilgrimage.1.d
+	picture = GFX_report_event_generic_planet_ilum
+	
+	is_triggered_only = yes
+	
+	option = {
+		name = lightsaber_pilgrimage.1.a
+	}
+}
+
+#Jedi Performs Feat
+unit_leader_event = {
+	id = jedi_feat.1
+	title = jedi_feat.1.t
+	desc = jedi_feat.1.d
+	picture = GFX_report_event_generic_lightsaber_crate
+	
+	is_triggered_only = yes
+	
+	option = {
+		name = jedi_feat.1.a
+		effect_tooltip = {
+			FROM = {
+				add_timed_unit_leader_trait = {
+					trait = recent_feat
+					days = 90
+				}
+			}
+		}
+	}
+}
+
+#TIB Ennobled Bariod
+unit_leader_event = {
+	id = tibrin_ennobling.1
+	title = tibrin_ennobling.1.t
+	desc = tibrin_ennobling.1.d
+	picture = GFX_report_event_generic_lightsaber_crate
+	
+	is_triggered_only = yes
+	
+	option = {
+		name = tibrin_ennobling.1.a
+		effect_tooltip = {
+			FROM = {
+				add_unit_leader_trait = bariod
+			}
+		}
+	}
+}
+
+#TIB Ennobled Cariod
+unit_leader_event = {
+	id = tibrin_ennobling.2
+	title = tibrin_ennobling.1.t
+	desc = tibrin_ennobling.1.d
+	picture = GFX_report_event_generic_lightsaber_crate
+	
+	is_triggered_only = yes
+	
+	option = {
+		name = tibrin_ennobling.1.a
+		effect_tooltip = {
+			FROM = {
+				add_unit_leader_trait = cariod
+				remove_unit_leader_trait = bariod
+			}
+		}
+	}
+}
+
+#TIB Ennobled Viscariod
+unit_leader_event = {
+	id = tibrin_ennobling.3
+	title = tibrin_ennobling.1.t
+	desc = tibrin_ennobling.1.d
+	picture = GFX_report_event_generic_lightsaber_crate
+	
+	is_triggered_only = yes
+	
+	option = {
+		name = tibrin_ennobling.1.a
+		effect_tooltip = {
+			FROM = {
+				add_unit_leader_trait = viscariod
+				remove_unit_leader_trait = cariod
+			}
+		}
+	}
+}
+
+#TIB Ennobled Mariod
+unit_leader_event = {
+	id = tibrin_ennobling.4
+	title = tibrin_ennobling.1.t
+	desc = tibrin_ennobling.1.d
+	picture = GFX_report_event_generic_lightsaber_crate
+	
+	is_triggered_only = yes
+	
+	option = {
+		name = tibrin_ennobling.1.a
+		effect_tooltip = {
+			FROM = {
+				add_unit_leader_trait = mariod
+				remove_unit_leader_trait = viscariod
+			}
+		}
+	}
+}

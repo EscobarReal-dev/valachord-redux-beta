@@ -1,0 +1,2055 @@
+default = {
+	ship_hull_heavy = {
+		pool = {
+			weight = 0.9
+			icons = { 
+				
+			}
+			models= {
+				battle_cruiser_entity
+			}
+		}
+	}
+}
+ZZZ = {
+	#imp eqipment
+	ship_hull_cruiser = {
+		pool = {
+			weight = 0.9
+			icons = { 
+				
+			}
+			models= {
+				EMP_light_cruiser_3_entity
+				EMP_light_cruiser_2_entity
+				EMP_light_cruiser_1_entity
+				EMP_light_cruiser_entity
+			}
+		}
+	}
+	ship_hull_heavy = {
+		pool = {
+			weight = 0.9
+			icons = {
+				
+			}
+			models= {
+				EMP_battleship_0_entity
+				EMP_battle_cruiser_entity
+				EMP_battleship_entity
+			}
+		}
+	}
+	ship_hull_carrier = {
+		pool = {
+			weight = 0.9
+			icons = { 
+				
+			}
+			models= {
+				EMP_carrier_0_entity
+				EMP_carrier_entity
+			}
+		}
+	}
+	ship_hull_submarine = {
+		pool = {
+			weight = 0.9
+			icons = { 
+				
+			}
+			models= {
+				EMP_submarine_3_entity
+				EMP_submarine_entity
+			}
+		}
+	}
+	
+	#rebel equipment
+	ship_hull_light = {
+		pool = {
+			weight = 0.9
+			icons = { 
+				
+			}
+			models= {
+				REB_destroyer_0_entity
+				REB_destroyer_entity
+			}
+		}
+	}
+	ship_hull_cruiser = {
+		pool = {
+			weight = 0.9
+			icons = { 
+				
+			}
+			models= {
+				REB_light_cruiser_0_entity
+				REB_light_cruiser_entity
+			}
+		}
+	}
+	ship_hull_heavy = {
+		pool = {
+			weight = 0.9
+			icons = { 
+				
+			}
+			models= {
+				REB_battleship_1_entity
+				REB_battleship_entity
+			}
+		}
+	}
+	ship_hull_carrier = {
+		pool = {
+			weight = 0.9
+			icons = { 
+				
+			}
+			models= {
+				REB_carrier_1_entity
+				REB_carrier_entity
+			}
+		}
+	}
+	ship_hull_submarine = {
+		pool = {
+			weight = 0.9
+			icons = { 
+				
+			}
+			models= {
+				REB_submarine_2_entity
+				REB_submarine_entity
+			}
+		}
+	}
+}
+
+##############
+### EMPIRE ###
+##############
+EMP = {
+	ship_hull_cruiser = {
+		pool = {
+			weight = 0.9
+			icons = { 
+				
+			}
+			models= {
+				EMP_light_cruiser_3_entity
+				EMP_light_cruiser_2_entity
+				EMP_light_cruiser_1_entity
+				EMP_light_cruiser_entity
+			}
+		}
+	}
+	ship_hull_heavy = {
+		pool = {
+			weight = 0.9
+			icons = { 
+				
+			}
+			models= {
+				EMP_battleship_0_entity
+				EMP_battle_cruiser_entity
+				EMP_battleship_entity
+			}
+		}
+	}
+	ship_hull_super_heavy_1 = {
+		pool = {
+			weight = 0.9
+			models= {
+				EMP_super_heavy_battleship_entity
+			}
+		}
+	}
+	ship_hull_carrier = {
+		pool = {
+			weight = 0.9
+			icons = { 
+				
+			}
+			models= {
+				EMP_carrier_0_entity
+				EMP_carrier_entity
+			}
+		}
+	}
+	ship_hull_carrier_conversion_bb = {
+		pool = {
+			weight = 0.9
+			icons = { 
+				GFX_imperial_2d_ship_hull_carrier_conversion_bb_medium
+			}
+			models= {
+				EMP_battleship_entity
+			}
+		}
+	}
+	ship_hull_submarine = {
+		pool = {
+			weight = 0.9
+			icons = { 
+				
+			}
+			models= {
+				EMP_submarine_3_entity
+				EMP_submarine_entity
+			}
+		}
+	}
+}
+SUL = {
+	ship_hull_cruiser = {
+		pool = {
+			weight = 0.9
+			icons = { 
+				
+			}
+			models= {
+				EMP_light_cruiser_3_entity
+				EMP_light_cruiser_2_entity
+				EMP_light_cruiser_1_entity
+				EMP_light_cruiser_entity
+			}
+		}
+	}
+	ship_hull_heavy = {
+		pool = {
+			weight = 0.9
+			icons = { 
+				
+			}
+			models= {
+				EMP_battleship_0_entity
+				EMP_battle_cruiser_entity
+				EMP_battleship_entity
+			}
+		}
+	}
+	ship_hull_carrier = {
+		pool = {
+			weight = 0.9
+			icons = { 
+				
+			}
+			models= {
+				EMP_carrier_0_entity
+				EMP_carrier_entity
+			}
+		}
+	}
+	ship_hull_submarine = {
+		pool = {
+			weight = 0.9
+			icons = { 
+				
+			}
+			models= {
+				EMP_submarine_3_entity
+				EMP_submarine_entity
+			}
+		}
+	}
+}
+ORA = {
+	ship_hull_cruiser = {
+		pool = {
+			weight = 0.9
+			icons = { 
+				
+			}
+			models= {
+				EMP_light_cruiser_3_entity
+				EMP_light_cruiser_2_entity
+				EMP_light_cruiser_1_entity
+				EMP_light_cruiser_entity
+			}
+		}
+	}
+	ship_hull_heavy = {
+		pool = {
+			weight = 0.9
+			icons = { 
+				
+			}
+			models= {
+				EMP_battleship_0_entity
+				EMP_battle_cruiser_entity
+				EMP_battleship_entity
+			}
+		}
+	}
+	ship_hull_carrier = {
+		pool = {
+			weight = 0.9
+			icons = { 
+				
+			}
+			models= {
+				EMP_carrier_0_entity
+				EMP_carrier_entity
+			}
+		}
+	}
+	ship_hull_submarine = {
+		pool = {
+			weight = 0.9
+			icons = { 
+				
+			}
+			models= {
+				EMP_submarine_3_entity
+				EMP_submarine_entity
+			}
+		}
+	}
+}
+LOT = {
+	ship_hull_cruiser = {
+		pool = {
+			weight = 0.9
+			icons = { 
+				
+			}
+			models= {
+				EMP_light_cruiser_3_entity
+				EMP_light_cruiser_2_entity
+				EMP_light_cruiser_1_entity
+				EMP_light_cruiser_entity
+			}
+		}
+	}
+	ship_hull_heavy = {
+		pool = {
+			weight = 0.9
+			icons = { 
+				
+			}
+			models= {
+				EMP_battleship_0_entity
+				EMP_battle_cruiser_entity
+				EMP_battleship_entity
+			}
+		}
+	}
+	ship_hull_carrier = {
+		pool = {
+			weight = 0.9
+			icons = { 
+				
+			}
+			models= {
+				EMP_carrier_0_entity
+				EMP_carrier_entity
+			}
+		}
+	}
+	ship_hull_submarine = {
+		pool = {
+			weight = 0.9
+			icons = { 
+				
+			}
+			models= {
+				EMP_submarine_3_entity
+				EMP_submarine_entity
+			}
+		}
+	}
+}
+MDP = {
+	ship_hull_cruiser = {
+		pool = {
+			weight = 0.9
+			icons = { 
+				
+			}
+			models= {
+				EMP_light_cruiser_3_entity
+				EMP_light_cruiser_2_entity
+				EMP_light_cruiser_1_entity
+				EMP_light_cruiser_entity
+			}
+		}
+	}
+	ship_hull_heavy = {
+		pool = {
+			weight = 0.9
+			icons = { 
+				
+			}
+			models= {
+				EMP_battleship_0_entity
+				EMP_battle_cruiser_entity
+				EMP_battleship_entity
+			}
+		}
+	}
+	ship_hull_carrier = {
+		pool = {
+			weight = 0.9
+			icons = { 
+				
+			}
+			models= {
+				EMP_carrier_0_entity
+				EMP_carrier_entity
+			}
+		}
+	}
+	ship_hull_submarine = {
+		pool = {
+			weight = 0.9
+			icons = { 
+				
+			}
+			models= {
+				EMP_submarine_3_entity
+				EMP_submarine_entity
+			}
+		}
+	}
+}
+KAE = {
+	ship_hull_cruiser = {
+		pool = {
+			weight = 0.9
+			icons = { 
+				
+			}
+			models= {
+				EMP_light_cruiser_3_entity
+				EMP_light_cruiser_2_entity
+				EMP_light_cruiser_1_entity
+				EMP_light_cruiser_entity
+			}
+		}
+	}
+	ship_hull_heavy = {
+		pool = {
+			weight = 0.9
+			icons = { 
+				
+			}
+			models= {
+				EMP_battleship_0_entity
+				EMP_battle_cruiser_entity
+				EMP_battleship_entity
+			}
+		}
+	}
+	ship_hull_carrier = {
+		pool = {
+			weight = 0.9
+			icons = { 
+				
+			}
+			models= {
+				EMP_carrier_0_entity
+				EMP_carrier_entity
+			}
+		}
+	}
+	ship_hull_submarine = {
+		pool = {
+			weight = 0.9
+			icons = { 
+				
+			}
+			models= {
+				EMP_submarine_3_entity
+				EMP_submarine_entity
+			}
+		}
+	}
+}
+RYE = {
+	ship_hull_cruiser = {
+		pool = {
+			weight = 0.9
+			icons = { 
+				
+			}
+			models= {
+				EMP_light_cruiser_3_entity
+				EMP_light_cruiser_2_entity
+				EMP_light_cruiser_1_entity
+				EMP_light_cruiser_entity
+			}
+		}
+	}
+	ship_hull_heavy = {
+		pool = {
+			weight = 0.9
+			icons = { 
+				
+			}
+			models= {
+				EMP_battleship_0_entity
+				EMP_battle_cruiser_entity
+				EMP_battleship_entity
+			}
+		}
+	}
+	ship_hull_carrier = {
+		pool = {
+			weight = 0.9
+			icons = { 
+				
+			}
+			models= {
+				EMP_carrier_0_entity
+				EMP_carrier_entity
+			}
+		}
+	}
+	ship_hull_submarine = {
+		pool = {
+			weight = 0.9
+			icons = { 
+				
+			}
+			models= {
+				EMP_submarine_3_entity
+				EMP_submarine_entity
+			}
+		}
+	}
+}
+SCA = {
+	ship_hull_cruiser = {
+		pool = {
+			weight = 0.9
+			icons = { 
+				
+			}
+			models= {
+				EMP_light_cruiser_3_entity
+				EMP_light_cruiser_2_entity
+				EMP_light_cruiser_1_entity
+				EMP_light_cruiser_entity
+			}
+		}
+	}
+	ship_hull_heavy = {
+		pool = {
+			weight = 0.9
+			icons = { 
+				
+			}
+			models= {
+				EMP_battleship_0_entity
+				EMP_battle_cruiser_entity
+				EMP_battleship_entity
+			}
+		}
+	}
+	ship_hull_carrier = {
+		pool = {
+			weight = 0.9
+			icons = { 
+				
+			}
+			models= {
+				EMP_carrier_0_entity
+				EMP_carrier_entity
+			}
+		}
+	}
+	ship_hull_submarine = {
+		pool = {
+			weight = 0.9
+			icons = { 
+				
+			}
+			models= {
+				EMP_submarine_3_entity
+				EMP_submarine_entity
+			}
+		}
+	}
+}
+KAM = {
+	ship_hull_cruiser = {
+		pool = {
+			weight = 0.9
+			icons = { 
+				
+			}
+			models= {
+				EMP_light_cruiser_3_entity
+				EMP_light_cruiser_2_entity
+				EMP_light_cruiser_1_entity
+				EMP_light_cruiser_entity
+			}
+		}
+	}
+	ship_hull_heavy = {
+		pool = {
+			weight = 0.9
+			icons = { 
+				
+			}
+			models= {
+				EMP_battleship_0_entity
+				EMP_battle_cruiser_entity
+				EMP_battleship_entity
+			}
+		}
+	}
+	ship_hull_carrier = {
+		pool = {
+			weight = 0.9
+			icons = { 
+				
+			}
+			models= {
+				EMP_carrier_0_entity
+				EMP_carrier_entity
+			}
+		}
+	}
+	ship_hull_submarine = {
+		pool = {
+			weight = 0.9
+			icons = { 
+				
+			}
+			models= {
+				EMP_submarine_3_entity
+				EMP_submarine_entity
+			}
+		}
+	}
+}
+FED = {
+	ship_hull_cruiser = {
+		pool = {
+			weight = 0.9
+			icons = { 
+				
+			}
+			models= {
+				EMP_light_cruiser_3_entity
+				EMP_light_cruiser_2_entity
+				EMP_light_cruiser_1_entity
+				EMP_light_cruiser_entity
+			}
+		}
+	}
+	ship_hull_heavy = {
+		pool = {
+			weight = 0.9
+			icons = { 
+				
+			}
+			models= {
+				EMP_battleship_0_entity
+				EMP_battle_cruiser_entity
+				EMP_battleship_entity
+			}
+		}
+	}
+	ship_hull_carrier = {
+		pool = {
+			weight = 0.9
+			icons = { 
+				
+			}
+			models= {
+				EMP_carrier_0_entity
+				EMP_carrier_entity
+			}
+		}
+	}
+	ship_hull_submarine = {
+		pool = {
+			weight = 0.9
+			icons = { 
+				
+			}
+			models= {
+				EMP_submarine_3_entity
+				EMP_submarine_entity
+			}
+		}
+	}
+}
+MUN = {
+	ship_hull_cruiser = {
+		pool = {
+			weight = 0.9
+			icons = { 
+				
+			}
+			models= {
+				EMP_light_cruiser_3_entity
+				EMP_light_cruiser_2_entity
+				EMP_light_cruiser_1_entity
+				EMP_light_cruiser_entity
+			}
+		}
+	}
+	ship_hull_heavy = {
+		pool = {
+			weight = 0.9
+			icons = { 
+				
+			}
+			models= {
+				EMP_battleship_0_entity
+				EMP_battle_cruiser_entity
+				EMP_battleship_entity
+			}
+		}
+	}
+	ship_hull_carrier = {
+		pool = {
+			weight = 0.9
+			icons = { 
+				
+			}
+			models= {
+				EMP_carrier_0_entity
+				EMP_carrier_entity
+			}
+		}
+	}
+	ship_hull_submarine = {
+		pool = {
+			weight = 0.9
+			icons = { 
+				
+			}
+			models= {
+				EMP_submarine_3_entity
+				EMP_submarine_entity
+			}
+		}
+	}
+}
+MON = {
+	ship_hull_cruiser = {
+		pool = {
+			weight = 0.9
+			icons = { 
+				
+			}
+			models= {
+				EMP_light_cruiser_3_entity
+				EMP_light_cruiser_2_entity
+				EMP_light_cruiser_1_entity
+				EMP_light_cruiser_entity
+			}
+		}
+	}
+	ship_hull_heavy = {
+		pool = {
+			weight = 0.9
+			icons = { 
+				
+			}
+			models= {
+				EMP_battleship_0_entity
+				EMP_battle_cruiser_entity
+				EMP_battleship_entity
+			}
+		}
+	}
+	ship_hull_carrier = {
+		pool = {
+			weight = 0.9
+			icons = { 
+				
+			}
+			models= {
+				EMP_carrier_0_entity
+				EMP_carrier_entity
+			}
+		}
+	}
+	ship_hull_submarine = {
+		pool = {
+			weight = 0.9
+			icons = { 
+				
+			}
+			models= {
+				EMP_submarine_3_entity
+				EMP_submarine_entity
+			}
+		}
+	}
+}
+
+##############
+### REBELS ###
+##############
+ALD = {
+	ship_hull_light = {
+		pool = {
+			weight = 0.9
+			icons = { 
+				
+			}
+			models= {
+				REB_destroyer_0_entity
+				REB_destroyer_entity
+			}
+		}
+	}
+	ship_hull_cruiser = {
+		pool = {
+			weight = 0.9
+			icons = { 
+				
+			}
+			models= {
+				REB_light_cruiser_0_entity
+				REB_light_cruiser_entity
+			}
+		}
+	}
+	ship_hull_heavy = {
+		pool = {
+			weight = 0.9
+			icons = { 
+				
+			}
+			models= {
+				#REB_battleship_1_entity
+				#REB_battleship_entity
+			}
+		}
+	}
+	ship_hull_heavy_2 = {
+		pool = {
+			weight = 0.9
+			models= {
+				REB_battleship_1_entity #mc75
+			}
+		}
+	}
+	ship_hull_heavy_3 = {
+		pool = {
+			weight = 0.9
+			icons = {
+				GFX_ALD_improved_ship_hull_heavy_medium #MC80
+			}
+			models= {
+				REB_battleship_entity
+			}
+		}
+	}
+	ship_hull_heavy_3_2 = {
+		pool = {
+			weight = 0.9
+			icons = {
+				GFX_ALD_improved_ship_hull_heavy_medium2 #Dauntless
+			}
+			models= {
+				#need dauntless model
+				REB_battleship_entity
+			}
+		}
+	}
+	ship_hull_heavy_4 = {
+		pool = {
+			weight = 0.9
+			models= {
+				REB_battleship_entity
+			}
+		}
+	}
+	ship_hull_super_heavy_1_2 = {
+		pool = {
+			weight = 0.9
+			icons = {
+				GFX_starhawk_icon
+			}
+			models= {
+				#need starhawk model
+				REB_battleship_entity
+			}
+		}
+	}
+	ship_hull_carrier = {
+		pool = {
+			weight = 0.9
+			icons = { 
+				
+			}
+			models= {
+				REB_carrier_1_entity
+				REB_carrier_entity
+			}
+		}
+	}
+	ship_hull_submarine = {
+		pool = {
+			weight = 0.9
+			icons = { 
+				
+			}
+			models= {
+				REB_submarine_2_entity
+				REB_submarine_entity
+			}
+		}
+	}
+}
+KOT = {
+	ship_hull_light = {
+		pool = {
+			weight = 0.9
+			icons = { 
+				
+			}
+			models= {
+				REB_destroyer_0_entity
+				REB_destroyer_entity
+			}
+		}
+	}
+	ship_hull_cruiser = {
+		pool = {
+			weight = 0.9
+			icons = { 
+				
+			}
+			models= {
+				REB_light_cruiser_0_entity
+				REB_light_cruiser_entity
+			}
+		}
+	}
+	ship_hull_heavy = {
+		pool = {
+			weight = 0.9
+			icons = { 
+				
+			}
+			models= {
+				REB_battleship_1_entity
+				REB_battleship_entity
+			}
+		}
+	}
+	ship_hull_carrier = {
+		pool = {
+			weight = 0.9
+			icons = { 
+				
+			}
+			models= {
+				REB_carrier_1_entity
+				REB_carrier_entity
+			}
+		}
+	}
+	ship_hull_submarine = {
+		pool = {
+			weight = 0.9
+			icons = { 
+				
+			}
+			models= {
+				REB_submarine_2_entity
+				REB_submarine_entity
+			}
+		}
+	}
+}
+SPE = {
+	ship_hull_light = {
+		pool = {
+			weight = 0.9
+			icons = { 
+				
+			}
+			models= {
+				REB_destroyer_0_entity
+				REB_destroyer_entity
+			}
+		}
+	}
+	ship_hull_cruiser = {
+		pool = {
+			weight = 0.9
+			icons = {
+			}
+			models= {
+				REB_light_cruiser_0_entity
+				REB_light_cruiser_entity
+			}
+		}
+	}
+	ship_hull_cruiser_1 = {
+		pool = {
+			weight = 0.9
+			icons = { 
+				GFX_rebel_2d_early_ship_hull_cruiser_medium
+			}
+			models= {
+				
+			}
+		}
+	}
+	ship_hull_cruiser_2 = {
+		pool = {
+			weight = 0.9
+			icons = { 
+				GFX_rebel_2d_basic_ship_hull_cruiser_medium
+			}
+			models= {
+				
+			}
+		}
+	}
+	ship_hull_cruiser_3 = {
+		pool = {
+			weight = 0.9
+			icons = { 
+				GFX_rebel_2d_improved_ship_hull_cruiser_medium
+			}
+			models= {
+				
+			}
+		}
+	}
+	ship_hull_cruiser_4 = {
+		pool = {
+			weight = 0.9
+			icons = { 
+				GFX_rebel_2d_advanced_ship_hull_cruiser_medium
+			}
+			models= {
+				
+			}
+		}
+	}
+	ship_hull_heavy = {
+		pool = {
+			weight = 0.9
+			icons = { 
+				
+			}
+			models= {
+				REB_battleship_1_entity
+				REB_battleship_entity
+			}
+		}
+	}
+	ship_hull_carrier = {
+		pool = {
+			weight = 0.9
+			icons = { 
+				
+			}
+			models= {
+				REB_carrier_1_entity
+				REB_carrier_entity
+			}
+		}
+	}
+	ship_hull_submarine = {
+		pool = {
+			weight = 0.9
+			icons = { 
+				
+			}
+			models= {
+				REB_submarine_2_entity
+				REB_submarine_entity
+			}
+		}
+	}
+}
+MND = {
+	ship_hull_light = {
+		pool = {
+			weight = 0.9
+			icons = { 
+				
+			}
+			models= {
+				REB_destroyer_0_entity
+				REB_destroyer_entity
+			}
+		}
+	}
+	ship_hull_cruiser = {
+		pool = {
+			weight = 0.9
+			icons = { 
+				
+			}
+			models= {
+				REB_light_cruiser_0_entity
+				REB_light_cruiser_entity
+			}
+		}
+	}
+	ship_hull_heavy = {
+		pool = {
+			weight = 0.9
+			icons = { 
+				
+			}
+			models= {
+				REB_battleship_1_entity
+				REB_battleship_entity
+			}
+		}
+	}
+	ship_hull_carrier = {
+		pool = {
+			weight = 0.9
+			icons = { 
+				
+			}
+			models= {
+				REB_carrier_1_entity
+				REB_carrier_entity
+			}
+		}
+	}
+	ship_hull_submarine = {
+		pool = {
+			weight = 0.9
+			icons = { 
+				
+			}
+			models= {
+				REB_submarine_2_entity
+				REB_submarine_entity
+			}
+		}
+	}
+}
+MAS = {
+	ship_hull_light = {
+		pool = {
+			weight = 0.9
+			icons = { 
+				
+			}
+			models= {
+				REB_destroyer_0_entity
+				REB_destroyer_entity
+			}
+		}
+	}
+	ship_hull_cruiser = {
+		pool = {
+			weight = 0.9
+			icons = {
+			}
+			models= {
+				REB_light_cruiser_0_entity
+				REB_light_cruiser_entity
+			}
+		}
+	}
+	ship_hull_cruiser_1 = {
+		pool = {
+			weight = 0.9
+			icons = { 
+				GFX_rebel_2d_early_ship_hull_cruiser_medium
+			}
+			models= {
+				
+			}
+		}
+	}
+	ship_hull_cruiser_2 = {
+		pool = {
+			weight = 0.9
+			icons = { 
+				GFX_rebel_2d_basic_ship_hull_cruiser_medium
+			}
+			models= {
+				
+			}
+		}
+	}
+	ship_hull_cruiser_3 = {
+		pool = {
+			weight = 0.9
+			icons = { 
+				GFX_rebel_2d_improved_ship_hull_cruiser_medium
+			}
+			models= {
+				
+			}
+		}
+	}
+	ship_hull_cruiser_4 = {
+		pool = {
+			weight = 0.9
+			icons = { 
+				GFX_rebel_2d_advanced_ship_hull_cruiser_medium
+			}
+			models= {
+				
+			}
+		}
+	}
+	ship_hull_heavy = {
+		pool = {
+			weight = 0.9
+			icons = { 
+				
+			}
+			models= {
+				REB_battleship_1_entity
+				REB_battleship_entity
+			}
+		}
+	}
+	ship_hull_carrier = {
+		pool = {
+			weight = 0.9
+			icons = { 
+				
+			}
+			models= {
+				REB_carrier_1_entity
+				REB_carrier_entity
+			}
+		}
+	}
+	ship_hull_submarine = {
+		pool = {
+			weight = 0.9
+			icons = { 
+				
+			}
+			models= {
+				REB_submarine_2_entity
+				REB_submarine_entity
+			}
+		}
+	}
+}
+PAR = {
+	ship_hull_light = {
+		pool = {
+			weight = 0.9
+			icons = { 
+				
+			}
+			models= {
+				REB_destroyer_0_entity
+				REB_destroyer_entity
+			}
+		}
+	}
+	ship_hull_cruiser = {
+		pool = {
+			weight = 0.9
+			icons = { 
+				
+			}
+			models= {
+				REB_light_cruiser_0_entity
+				REB_light_cruiser_entity
+			}
+		}
+	}
+	ship_hull_heavy = {
+		pool = {
+			weight = 0.9
+			icons = { 
+				
+			}
+			models= {
+				REB_battleship_1_entity
+				REB_battleship_entity
+			}
+		}
+	}
+	ship_hull_carrier = {
+		pool = {
+			weight = 0.9
+			icons = { 
+				
+			}
+			models= {
+				REB_carrier_1_entity
+				REB_carrier_entity
+			}
+		}
+	}
+	ship_hull_submarine = {
+		pool = {
+			weight = 0.9
+			icons = { 
+				
+			}
+			models= {
+				REB_submarine_2_entity
+				REB_submarine_entity
+			}
+		}
+	}
+}
+CHA = {
+	ship_hull_light = {
+		pool = {
+			weight = 0.9
+			icons = { 
+				
+			}
+			models= {
+				REB_destroyer_0_entity
+				REB_destroyer_entity
+			}
+		}
+	}
+	ship_hull_cruiser = {
+		pool = {
+			weight = 0.9
+			icons = {
+			}
+			models= {
+				REB_light_cruiser_0_entity
+				REB_light_cruiser_entity
+			}
+		}
+	}
+	ship_hull_cruiser_1 = {
+		pool = {
+			weight = 0.9
+			icons = { 
+				GFX_rebel_2d_early_ship_hull_cruiser_medium
+			}
+			models= {
+				
+			}
+		}
+	}
+	ship_hull_cruiser_2 = {
+		pool = {
+			weight = 0.9
+			icons = { 
+				GFX_rebel_2d_basic_ship_hull_cruiser_medium
+			}
+			models= {
+				
+			}
+		}
+	}
+	ship_hull_cruiser_3 = {
+		pool = {
+			weight = 0.9
+			icons = { 
+				GFX_rebel_2d_improved_ship_hull_cruiser_medium
+			}
+			models= {
+				
+			}
+		}
+	}
+	ship_hull_cruiser_4 = {
+		pool = {
+			weight = 0.9
+			icons = { 
+				GFX_rebel_2d_advanced_ship_hull_cruiser_medium
+			}
+			models= {
+				
+			}
+		}
+	}
+	ship_hull_heavy = {
+		pool = {
+			weight = 0.9
+			icons = { 
+				
+			}
+			models= {
+				REB_battleship_1_entity
+				REB_battleship_entity
+			}
+		}
+	}
+	ship_hull_carrier = {
+		pool = {
+			weight = 0.9
+			icons = { 
+				
+			}
+			models= {
+				REB_carrier_1_entity
+				REB_carrier_entity
+			}
+		}
+	}
+	ship_hull_submarine = {
+		pool = {
+			weight = 0.9
+			icons = { 
+				
+			}
+			models= {
+				REB_submarine_2_entity
+				REB_submarine_entity
+			}
+		}
+	}
+}
+LOK = {
+	ship_hull_light = {
+		pool = {
+			weight = 0.9
+			icons = { 
+				
+			}
+			models= {
+				REB_destroyer_0_entity
+				REB_destroyer_entity
+			}
+		}
+	}
+	ship_hull_cruiser = {
+		pool = {
+			weight = 0.9
+			icons = {
+			}
+			models= {
+				REB_light_cruiser_0_entity
+				REB_light_cruiser_entity
+			}
+		}
+	}
+	ship_hull_cruiser_1 = {
+		pool = {
+			weight = 0.9
+			icons = { 
+				GFX_rebel_2d_early_ship_hull_cruiser_medium
+			}
+			models= {
+				
+			}
+		}
+	}
+	ship_hull_cruiser_2 = {
+		pool = {
+			weight = 0.9
+			icons = { 
+				GFX_rebel_2d_basic_ship_hull_cruiser_medium
+			}
+			models= {
+				
+			}
+		}
+	}
+	ship_hull_cruiser_3 = {
+		pool = {
+			weight = 0.9
+			icons = { 
+				GFX_rebel_2d_improved_ship_hull_cruiser_medium
+			}
+			models= {
+				
+			}
+		}
+	}
+	ship_hull_cruiser_4 = {
+		pool = {
+			weight = 0.9
+			icons = { 
+				GFX_rebel_2d_advanced_ship_hull_cruiser_medium
+			}
+			models= {
+				
+			}
+		}
+	}
+	ship_hull_heavy = {
+		pool = {
+			weight = 0.9
+			icons = { 
+				
+			}
+			models= {
+				REB_battleship_1_entity
+				REB_battleship_entity
+			}
+		}
+	}
+	ship_hull_carrier = {
+		pool = {
+			weight = 0.9
+			icons = { 
+				
+			}
+			models= {
+				REB_carrier_1_entity
+				REB_carrier_entity
+			}
+		}
+	}
+	ship_hull_submarine = {
+		pool = {
+			weight = 0.9
+			icons = { 
+				
+			}
+			models= {
+				REB_submarine_2_entity
+				REB_submarine_entity
+			}
+		}
+	}
+}
+RYL = {
+	ship_hull_light = {
+		pool = {
+			weight = 0.9
+			icons = { 
+				
+			}
+			models= {
+				REB_destroyer_0_entity
+				REB_destroyer_entity
+			}
+		}
+	}
+	ship_hull_cruiser = {
+		pool = {
+			weight = 0.9
+			icons = {
+			}
+			models= {
+				REB_light_cruiser_0_entity
+				REB_light_cruiser_entity
+			}
+		}
+	}
+	ship_hull_cruiser_1 = {
+		pool = {
+			weight = 0.9
+			icons = { 
+				GFX_rebel_2d_early_ship_hull_cruiser_medium
+			}
+			models= {
+				
+			}
+		}
+	}
+	ship_hull_cruiser_2 = {
+		pool = {
+			weight = 0.9
+			icons = { 
+				GFX_rebel_2d_basic_ship_hull_cruiser_medium
+			}
+			models= {
+				
+			}
+		}
+	}
+	ship_hull_cruiser_3 = {
+		pool = {
+			weight = 0.9
+			icons = { 
+				GFX_rebel_2d_improved_ship_hull_cruiser_medium
+			}
+			models= {
+				
+			}
+		}
+	}
+	ship_hull_cruiser_4 = {
+		pool = {
+			weight = 0.9
+			icons = { 
+				GFX_rebel_2d_advanced_ship_hull_cruiser_medium
+			}
+			models= {
+				
+			}
+		}
+	}
+	ship_hull_heavy = {
+		pool = {
+			weight = 0.9
+			icons = { 
+				
+			}
+			models= {
+				REB_battleship_1_entity
+				REB_battleship_entity
+			}
+		}
+	}
+	ship_hull_carrier = {
+		pool = {
+			weight = 0.9
+			icons = { 
+				
+			}
+			models= {
+				REB_carrier_1_entity
+				REB_carrier_entity
+			}
+		}
+	}
+	ship_hull_submarine = {
+		pool = {
+			weight = 0.9
+			icons = { 
+				
+			}
+			models= {
+				REB_submarine_2_entity
+				REB_submarine_entity
+			}
+		}
+	}
+}
+KAR = {
+	ship_hull_light = {
+		pool = {
+			weight = 0.9
+			icons = { 
+				
+			}
+			models= {
+				REB_destroyer_0_entity
+				REB_destroyer_entity
+			}
+		}
+	}
+	ship_hull_cruiser = {
+		pool = {
+			weight = 0.9
+			icons = { 
+				
+			}
+			models= {
+				REB_light_cruiser_0_entity
+				REB_light_cruiser_entity
+			}
+		}
+	}
+	ship_hull_heavy = {
+		pool = {
+			weight = 0.9
+			icons = { 
+				
+			}
+			models= {
+				REB_battleship_1_entity
+				REB_battleship_entity
+			}
+		}
+	}
+	ship_hull_carrier = {
+		pool = {
+			weight = 0.9
+			icons = { 
+				
+			}
+			models= {
+				REB_carrier_1_entity
+				REB_carrier_entity
+			}
+		}
+	}
+	ship_hull_submarine = {
+		pool = {
+			weight = 0.9
+			icons = { 
+				
+			}
+			models= {
+				REB_submarine_2_entity
+				REB_submarine_entity
+			}
+		}
+	}
+}
+CLR = {
+	ship_hull_light = {
+		pool = {
+			weight = 0.9
+			icons = { 
+				
+			}
+			models= {
+				REB_destroyer_0_entity
+				REB_destroyer_entity
+			}
+		}
+	}
+	ship_hull_cruiser = {
+		pool = {
+			weight = 0.9
+			icons = { 
+				
+			}
+			models= {
+				REB_light_cruiser_0_entity
+				REB_light_cruiser_entity
+			}
+		}
+	}
+	ship_hull_heavy = {
+		pool = {
+			weight = 0.9
+			icons = { 
+				
+			}
+			models= {
+				REB_battleship_1_entity
+				REB_battleship_entity
+			}
+		}
+	}
+	ship_hull_carrier = {
+		pool = {
+			weight = 0.9
+			icons = { 
+				
+			}
+			models= {
+				REB_carrier_1_entity
+				REB_carrier_entity
+			}
+		}
+	}
+	ship_hull_submarine = {
+		pool = {
+			weight = 0.9
+			icons = { 
+				
+			}
+			models= {
+				REB_submarine_2_entity
+				REB_submarine_entity
+			}
+		}
+	}
+}
+NAB = {
+	ship_hull_light = {
+		pool = {
+			weight = 0.9
+			icons = { 
+				
+			}
+			models= {
+				REB_destroyer_0_entity
+				REB_destroyer_entity
+			}
+		}
+	}
+	ship_hull_cruiser = {
+		pool = {
+			weight = 0.9
+			icons = {
+			}
+			models= {
+				REB_light_cruiser_0_entity
+				REB_light_cruiser_entity
+			}
+		}
+	}
+	ship_hull_cruiser_1 = {
+		pool = {
+			weight = 0.9
+			icons = { 
+				GFX_rebel_2d_early_ship_hull_cruiser_medium
+			}
+			models= {
+				
+			}
+		}
+	}
+	ship_hull_cruiser_2 = {
+		pool = {
+			weight = 0.9
+			icons = { 
+				GFX_rebel_2d_basic_ship_hull_cruiser_medium
+			}
+			models= {
+				
+			}
+		}
+	}
+	ship_hull_cruiser_3 = {
+		pool = {
+			weight = 0.9
+			icons = { 
+				GFX_rebel_2d_improved_ship_hull_cruiser_medium
+			}
+			models= {
+				
+			}
+		}
+	}
+	ship_hull_cruiser_4 = {
+		pool = {
+			weight = 0.9
+			icons = { 
+				GFX_rebel_2d_advanced_ship_hull_cruiser_medium
+			}
+			models= {
+				
+			}
+		}
+	}
+	ship_hull_heavy = {
+		pool = {
+			weight = 0.9
+			icons = { 
+				
+			}
+			models= {
+				REB_battleship_1_entity
+				REB_battleship_entity
+			}
+		}
+	}
+	ship_hull_carrier = {
+		pool = {
+			weight = 0.9
+			icons = { 
+				
+			}
+			models= {
+				REB_carrier_1_entity
+				REB_carrier_entity
+			}
+		}
+	}
+	ship_hull_submarine = {
+		pool = {
+			weight = 0.9
+			icons = { 
+				
+			}
+			models= {
+				REB_submarine_2_entity
+				REB_submarine_entity
+			}
+		}
+	}
+}
+SLR = {
+	ship_hull_light = {
+		pool = {
+			weight = 0.9
+			icons = { 
+				
+			}
+			models= {
+				REB_destroyer_0_entity
+				REB_destroyer_entity
+			}
+		}
+	}
+	ship_hull_cruiser = {
+		pool = {
+			weight = 0.9
+			icons = {
+			}
+			models= {
+				REB_light_cruiser_0_entity
+				REB_light_cruiser_entity
+			}
+		}
+	}
+	ship_hull_cruiser_1 = {
+		pool = {
+			weight = 0.9
+			icons = { 
+				GFX_rebel_2d_early_ship_hull_cruiser_medium
+			}
+			models= {
+				
+			}
+		}
+	}
+	ship_hull_cruiser_2 = {
+		pool = {
+			weight = 0.9
+			icons = { 
+				GFX_rebel_2d_basic_ship_hull_cruiser_medium
+			}
+			models= {
+				
+			}
+		}
+	}
+	ship_hull_cruiser_3 = {
+		pool = {
+			weight = 0.9
+			icons = { 
+				GFX_rebel_2d_improved_ship_hull_cruiser_medium
+			}
+			models= {
+				
+			}
+		}
+	}
+	ship_hull_cruiser_4 = {
+		pool = {
+			weight = 0.9
+			icons = { 
+				GFX_rebel_2d_advanced_ship_hull_cruiser_medium
+			}
+			models= {
+				
+			}
+		}
+	}
+	ship_hull_heavy = {
+		pool = {
+			weight = 0.9
+			icons = { 
+				
+			}
+			models= {
+				REB_battleship_1_entity
+				REB_battleship_entity
+			}
+		}
+	}
+	ship_hull_carrier = {
+		pool = {
+			weight = 0.9
+			icons = { 
+				
+			}
+			models= {
+				REB_carrier_1_entity
+				REB_carrier_entity
+			}
+		}
+	}
+	ship_hull_submarine = {
+		pool = {
+			weight = 0.9
+			icons = { 
+				
+			}
+			models= {
+				REB_submarine_2_entity
+				REB_submarine_entity
+			}
+		}
+	}
+}
+MNR = {
+	ship_hull_light = {
+		pool = {
+			weight = 0.9
+			icons = { 
+				
+			}
+			models= {
+				REB_destroyer_0_entity
+				REB_destroyer_entity
+			}
+		}
+	}
+	ship_hull_cruiser = {
+		pool = {
+			weight = 0.9
+			icons = {
+			}
+			models= {
+				REB_light_cruiser_0_entity
+				REB_light_cruiser_entity
+			}
+		}
+	}
+	ship_hull_cruiser_1 = {
+		pool = {
+			weight = 0.9
+			icons = { 
+				GFX_rebel_2d_early_ship_hull_cruiser_medium
+			}
+			models= {
+				
+			}
+		}
+	}
+	ship_hull_cruiser_2 = {
+		pool = {
+			weight = 0.9
+			icons = { 
+				GFX_rebel_2d_basic_ship_hull_cruiser_medium
+			}
+			models= {
+				
+			}
+		}
+	}
+	ship_hull_cruiser_3 = {
+		pool = {
+			weight = 0.9
+			icons = { 
+				GFX_rebel_2d_improved_ship_hull_cruiser_medium
+			}
+			models= {
+				
+			}
+		}
+	}
+	ship_hull_cruiser_4 = {
+		pool = {
+			weight = 0.9
+			icons = { 
+				GFX_rebel_2d_advanced_ship_hull_cruiser_medium
+			}
+			models= {
+				
+			}
+		}
+	}
+	ship_hull_heavy = {
+		pool = {
+			weight = 0.9
+			icons = { 
+				
+			}
+			models= {
+				REB_battleship_1_entity
+				REB_battleship_entity
+			}
+		}
+	}
+	ship_hull_carrier = {
+		pool = {
+			weight = 0.9
+			icons = { 
+				
+			}
+			models= {
+				REB_carrier_1_entity
+				REB_carrier_entity
+			}
+		}
+	}
+	ship_hull_submarine = {
+		pool = {
+			weight = 0.9
+			icons = { 
+				
+			}
+			models= {
+				REB_submarine_2_entity
+				REB_submarine_entity
+			}
+		}
+	}
+}

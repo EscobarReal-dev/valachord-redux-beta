@@ -1,0 +1,39 @@
+state={
+	id=229
+	name="STATE_229"
+
+	state_category = city
+
+	resources = {
+		steel = 8
+		rubber = 12
+	}
+
+	history={
+		owner = TIB
+		add_core_of = TIB
+		buildings = {
+			infrastructure = 2
+			industrial_complex = 2
+			arms_factory = 1
+			dockyard = 2
+			synthetic_refinery = 1
+			air_base = 1
+			13169 = {
+				naval_base = 1
+			}
+
+		}
+		victory_points = { 12950 15 }
+		victory_points = { 13166 10 }
+		victory_points = { 12952 3 }
+		victory_points = { 12947 1 }
+
+	}
+	provinces={
+		12945 12948 12946 12947 3567 12952 12953 12950 11837 12949 13160 13161 13162 13163 13164 13165 13166 13167 13168 13169 13170 13171 13172 13173 5310 13175
+	}
+	manpower=2375396
+	buildings_max_level_factor=2.000
+	local_supplies=0.000
+}

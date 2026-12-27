@@ -1,0 +1,25 @@
+state={
+	id=99
+	name="STATE_99"
+	provinces={
+		207 251 587 1010 1085 1091 
+	}
+	history = {
+		owner = EMP
+		buildings = {
+			infrastructure = 3
+			industrial_complex = 2
+			587 = {
+				naval_base = 3
+				coastal_bunker = 2
+			}
+		}
+		victory_points = { 587 10 }
+	}
+	resources = {
+		aluminium = 35
+	}
+	manpower=8413687
+	state_category=large_city
+	buildings_max_level_factor=1.000
+}

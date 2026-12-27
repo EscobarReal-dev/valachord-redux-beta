@@ -1,0 +1,202 @@
+EMP_city_in_darkness = {
+	enable = { always = yes }
+
+	icon = GFX_EMP_city_in_darkness
+	
+	state_resources_factor = -0.25
+	state_production_speed_buildings_factor = -0.40
+	army_speed_factor_for_controller = -0.25
+	attrition_for_controller = 0.15
+	local_org_regain = -0.75
+	disable_strategic_redeployment = 1
+	recruitable_population_factor = -0.9
+	air_accidents = 0.2
+	air_mission_efficiency = -0.5
+	air_detection = -0.5
+	local_building_slots_factor = -0.5
+	local_manpower = -0.5
+	mobilization_speed = -0.5
+	resistance_growth = 0.3
+}
+
+subterranean_cities = {
+	enable = { always = yes }
+
+	icon = GFX_indigenous_resistance
+	
+	army_speed_factor_for_controller = -0.25
+	air_accidents = 0.5
+	air_mission_efficiency = -0.5
+	air_detection = 0.3
+}
+
+prison_world = {
+	enable = { always = yes }
+	
+	icon = GFX_EMP_city_in_darkness
+	
+	resistance_growth = 0.1
+	resistance_decay = 0.1
+	resistance_damage_to_garrison = 0.1
+	compliance_gain = -0.01
+	state_resources_factor = 0.2
+}
+
+industrial_sector = {
+	enable = { always = yes }
+
+	icon = GFX_industrial_sector
+	
+	state_resources_factor = 0.15
+	local_building_slots_factor = 0.3
+	state_production_speed_buildings_factor = -0.40
+}
+
+citizen_unrest = {
+	enable = { always = yes }
+
+	icon = GFX_industrial_sector
+	
+	resistance_growth = 0.1
+	local_factory_sabotage = 0.15
+	resistance_damage_to_garrison = 0.1
+}
+
+mining_planet = {
+	enable = { always = yes }
+	
+	icon = GFX_industrial_sector
+	
+	state_resources_factor = 0.3
+}
+
+bustling_ecumenopolis = {
+	enable = { always = yes }
+
+	icon = GFX_bustling_ecumenopolis
+	
+	disable_strategic_redeployment = 1
+	army_speed_factor = -0.1
+	army_core_defence_factor = 0.2
+	dig_in_speed = -1
+	out_of_supply_factor = -0.1
+}
+
+indigenous_resistance = {
+	enable = { always = yes }
+
+	icon = GFX_indigenous_resistance
+	
+	resistance_growth = 0.1
+	resistance_decay = 0.1
+	resistance_damage_to_garrison = 0.1
+	compliance_gain = -0.01
+}
+
+gas_giant = {
+	enable = { always = yes }
+
+	icon = GFX_industrial_sector
+	
+	recruitable_population_factor = 0.0
+}
+
+kuat_drive_yards = {
+	enable = { always = yes }
+
+	icon = GFX_industrial_sector
+	
+	local_building_slots_factor = 0.5
+	recruitable_population_factor = -1
+}
+
+dockyard_planet = {
+	enable = { always = yes }
+
+	icon = GFX_dockyard_planet
+	
+	local_building_slots = 2
+}
+
+designated_dockyard_kuat = {
+	enable = { always = yes }
+
+	icon = GFX_dockyard_planet
+	
+	local_building_slots = 2
+	state_production_speed_dockyard_factor = 0.1
+	state_repair_speed_dockyard_factor = 0.05
+}
+designated_dockyard_corellia = {
+	enable = { always = yes }
+
+	icon = GFX_dockyard_planet
+	
+	local_building_slots = 4
+	state_production_speed_dockyard_factor = 0.2
+	state_repair_speed_dockyard_factor = 0.05
+}
+designated_dockyard_rothana = {
+	enable = { always = yes }
+
+	icon = GFX_dockyard_planet
+	
+	local_building_slots = 12
+	state_production_speed_dockyard_factor = 0.3
+	state_repair_speed_dockyard_factor = 0.1
+}
+
+rebel_haven = {
+	enable = {
+		OR = {
+			owner = { 
+				original_tag = EMP
+			}
+			AND = {
+				owner = { 
+					original_tag = MON
+				}
+				MON = {
+					has_government = imperial
+				}
+			}
+		}
+	}
+	remove_trigger = {
+		OR = {
+			EMP = {
+				has_war_with = MNR
+			}
+			MON = {
+				has_war_with = MNR
+			}
+		}
+	}
+	icon = GFX_rebel_haven
+	
+	resistance_growth = 0.15
+	resistance_decay = -0.1
+	resistance_damage_to_garrison = 0.1
+	recruitable_population_factor = -0.5
+	compliance_growth = -0.1
+	local_building_slots_factor = -0.5
+}
+
+HUT_criminal_underworld = {
+	enable = { always = yes }
+	
+	icon = GFX_HUT_criminal_underworld
+	
+	recruitable_population_factor = -0.50
+	mobilization_speed = -0.25
+}
+
+EMP_destroyed_planet = {
+	enable = { always = yes }
+	
+	icon = GFX_EMP_city_in_darkness
+	
+	recruitable_population_factor = 0.0
+	state_resources_factor = 0.0
+	#impassable = yes
+}

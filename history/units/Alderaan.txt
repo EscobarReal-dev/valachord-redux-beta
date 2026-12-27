@@ -1,0 +1,141 @@
+division_template = {
+	name = "Royal House Guard"
+	division_names_group = ALD_ROY_01
+
+	regiments = {
+		infantry = { x = 0 y = 0 }
+		infantry = { x = 0 y = 1 }
+		infantry = { x = 0 y = 2 }
+		infantry = { x = 1 y = 0 }
+		infantry = { x = 1 y = 1 }
+	}
+}
+
+division_template = {
+	name = "Royal Brigade"
+	division_names_group = ALD_INF_01
+
+	regiments = {
+		infantry = { x = 0 y = 0 }
+		infantry = { x = 0 y = 1 }
+		infantry = { x = 0 y = 2 }
+		infantry = { x = 1 y = 0 }
+		infantry = { x = 1 y = 1 }
+		infantry = { x = 1 y = 2 }
+		
+	}
+	support = {
+       	engineer = { x = 0 y = 0 }
+       	recon = { x = 0 y = 1 }
+       	artillery = { x = 0 y = 2 }
+	}
+}
+
+division_template = {
+	name = "Mission Brigade"
+	division_names_group = ALD_INF_01
+
+	regiments = {
+		infantry = { x = 0 y = 0 }
+		infantry = { x = 0 y = 1 }
+		infantry = { x = 0 y = 2 }
+	}
+}
+
+units = {
+
+	division= {
+		name = "Organa Palace Guard"
+		location = 726 # Aldera
+		division_template = "Royal House Guard"
+		start_experience_factor = 0.6
+		start_equipment_factor = 1.0
+	}
+
+	division= {
+		name = "Aldera Civil Brigade"
+		location = 726 # Aldera
+		division_template = "Royal Brigade"
+		start_experience_factor = 0.3
+		start_equipment_factor = 1.0
+	}
+
+	division= {
+		name = "Juranno Civil Brigade"
+		location = 882 # Juranno
+		division_template = "Royal Brigade"
+		start_experience_factor = 0.3
+		start_equipment_factor = 1.0
+	}
+
+	division= {
+		name = "Chianar Civil Brigade"
+		location = 926 # Chianar
+		division_template = "Royal Brigade"
+		start_experience_factor = 0.3
+		start_equipment_factor = 1.0
+	}
+
+	division= {
+		name = "Crevasse Civil Brigade"
+		location = 141 # Crevasse
+		division_template = "Royal Brigade"
+		start_experience_factor = 0.3
+		start_equipment_factor = 1.0
+	}
+
+	division= {
+		name = "Rapid Response Brigade"
+		location = 277 # Aldera Airport
+		division_template = "Royal Brigade"
+		start_experience_factor = 0.3
+		start_equipment_factor = 1.0
+	}
+	
+	division= {
+		name = "Crait Command Group"
+		location = 754 # Crait Outpost
+		division_template = "Mission Brigade"
+		start_experience_factor = 0.2
+		start_equipment_factor = 1.0
+	}
+	
+	division= {
+		name = "Bothan Command Group"
+		location = 1391 # Odve'starn
+		division_template = "Mission Brigade"
+		start_experience_factor = 0.2
+		start_equipment_factor = 1.0
+	}
+
+	division= {
+		name = "Intelligence Security Group"
+		location = 271 # Dreel'starn
+		division_template = "Mission Brigade"
+		start_experience_factor = 0.1
+		start_equipment_factor = 1.0
+	}
+
+	division= {
+		name = "Heavy Recquisitions Group"
+		location = 569 # Sal Vhe'starn
+		division_template = "Mission Brigade"
+		start_experience_factor = 0.1
+		start_equipment_factor = 1.0
+	}
+
+
+}
+
+instant_effect = {
+
+	add_equipment_production = {
+		equipment = {
+			type = infantry_equipment_1
+			creator = "ALD"
+		}
+		requested_factories = 1
+		progress = 0.1
+		efficiency = 50
+	}
+}

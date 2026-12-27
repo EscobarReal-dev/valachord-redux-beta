@@ -1,0 +1,174 @@
+develop_minor_worlds = {
+	
+	icon = GFX_Decision_Category_Icon_Credits
+	picture = GFX_decision_cat_picture_government_in_exile
+	allowed = {
+		tag = EMP
+	}
+	visible = {
+		has_completed_focus = EMP_develop_worlds
+	}
+}
+
+imperial_security_thangy = {
+	icon = GFX_Decision_Category_Icon_ISD
+	picture = GFX_decision_category_imperial_ferrix_picture
+	priority = 10
+	allowed = {
+		tag = EMP
+	}
+	visible = {
+		has_completed_focus = EMP_imperial_emergency_act
+	}
+}
+
+develop_outer_rim = {
+	
+	icon = GFX_Decision_Category_Icon_Hammers
+	picture = GFX_decision_cat_picture_government_in_exile
+	allowed = {
+		tag = EMP
+	}
+	visible = {
+		has_completed_focus = EMP_develop_ora
+	}
+}
+
+reclaim_lost_subject = {
+	icon = GFX_Decision_Category_Icon_Blaster
+	picture = GFX_decision_cat_picture_government_in_exile
+	allowed = {
+		tag = EMP
+	}
+	visible = {
+		any_country = {
+			has_completed_focus = isolation_from_empire
+		}
+	}
+}
+
+###################
+#Imperial Projects#
+###################
+
+project_blackhole = {
+	icon = GFX_Decision_Category_Icon_Stormtrooper
+	picture = GFX_decision_category_shadow_trooper_picture
+	allowed = {
+		tag = EMP
+	}
+	visible = {
+		has_completed_focus = EMP_project_starscream
+	}
+}
+project_umbra_legion = {
+	icon = GFX_Decision_Category_Icon_Stormtrooper
+	picture = GFX_decision_category_dark_trooper_picture
+	allowed = {
+		tag = EMP
+	}
+	visible = {
+		has_completed_focus = EMP_project_umbra_legion
+	}
+}
+project_mass_shadow = {
+	icon = GFX_Decision_Category_Icon_ISD
+	picture = GFX_decision_category_interdictor_program_picture
+	allowed = {
+		tag = EMP
+	}
+	visible = {
+		has_completed_focus = EMP_project_mass_shadow
+	}
+}
+project_siege_breaker = {
+	icon = GFX_Decision_Category_Icon_ISD
+	picture = GFX_decision_category_onager_program_picture
+	allowed = {
+		tag = EMP
+	}
+	visible = {
+		has_completed_focus = EMP_project_siege_breaker
+	}
+}
+new_clone_army = {
+	icon = GFX_Decision_Category_Icon_Empire
+	picture = GFX_decision_cat_picture_government_in_exile
+	allowed = {
+		tag = EMP
+	}
+	priority = 5
+	visible = {
+		NOT = {
+			has_completed_focus = EMP_administer_kamino
+		}
+		has_completed_focus = EMP_reinstate_clones
+	}
+}
+operation_swarm = {
+	icon = GFX_Decision_Category_Icon_Rebel
+	picture = GFX_decision_cat_picture_government_in_exile
+	allowed = {
+		tag = EMP
+	}
+	visible = {
+		has_completed_focus = EMP_authorize_operation_swarm
+	}
+}
+clean_the_galaxy = {
+	icon = GFX_Decision_Category_Icon_Handcuffs
+	picture = GFX_decision_cat_picture_government_in_exile
+	allowed = {
+		tag = EMP
+	}
+	visible = {
+		has_completed_focus = EMP_clean_the_galaxy
+	}
+}
+brewing_officer_revolt = {
+	icon = GFX_Decision_Category_Icon_People
+	picture = GFX_decision_cat_picture_government_in_exile
+	priority = 8
+	allowed = {
+		tag = EMP
+	}
+	visible = {
+		OR = {
+			has_country_flag = tarkin_arrested
+			has_country_flag = tarkin_allegiance
+		}
+	}
+}
+impending_officer_rebellion = {
+	icon = GFX_Decision_Category_Icon_People
+	picture = GFX_decision_cat_picture_government_in_exile
+	priority = 8
+	allowed = {
+		tag = EMP
+	}
+	visible = {
+		has_country_flag = imperial_civil_war_trigger
+	}
+}
+project_stardust = {
+	icon = GFX_Decision_Category_Icon_Kyber
+	picture = GFX_decision_category_deathstar_picture
+	priority = 1000
+	allowed = {
+		tag = EMP
+	}
+	visible = {
+		has_completed_focus = EMP_project_stardust
+	}
+}
+empire_balance_of_power_cat = {
+	icon = GFX_Decision_Category_Icon_Empire
+	allowed = {
+		tag = EMP
+	}
+	visible = {
+		has_power_balance = {
+			id = EMP_power_balance
+		}
+	}
+}

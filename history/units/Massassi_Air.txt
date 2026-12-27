@@ -1,0 +1,14 @@
+air_wings = {
+	135 = {
+		fighter_equipment_1 =  {
+			owner = "MAS" 
+			amount = 100
+		}
+		name = "Red Squadron"
+		tac_bomber_equipment_0 =  {
+			owner = "MAS" 
+			amount = 100
+		}
+		name = "Gold Squadron"
+	}
+}

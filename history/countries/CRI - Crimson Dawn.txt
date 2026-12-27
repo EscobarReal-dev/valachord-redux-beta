@@ -1,0 +1,78 @@
+﻿capital = 123
+
+oob = "Crimson Dawn"
+
+set_politics = {
+	ruling_party = neutrality
+	elections_allowed = no
+}
+
+set_popularities = {
+	neutrality = 100
+}
+
+set_convoys = 4
+
+set_research_slots = 1
+
+set_stability = 0.34
+set_war_support = 0.46
+
+set_technology = {
+	infantry_weapons = 1
+	infantry_weapons1 = 1
+	gw_artillery = 1
+	interwar_antiair = 1
+	tech_recon = 1
+	tech_support = 1		
+	tech_engineers = 1
+	basic_naval_mines = 1
+	submarine_mine_laying = 1
+	early_ship_hull_light = 1
+	basic_ship_hull_light = 1
+	early_ship_hull_submarine = 1
+	basic_ship_hull_submarine = 1
+	early_ship_hull_cruiser = 1
+	basic_battery = 1
+	basic_dp_light_battery = 1
+	basic_cruiser_armor_scheme = 1
+	basic_torpedo = 1
+	basic_depth_charges = 1
+	coastal_defense_ships = 1
+	mtg_transport = 1
+	basic_train = 1
+}
+
+
+add_ideas = {
+	disarmed_nation
+	CRI_syndicate_recruits
+	CRI_mist_shrouded_witches
+}
+
+add_manpower = 10000
+
+diplomatic_relation = {
+	country = BLS
+	relation = military_access
+}
+
+diplomatic_relation = {
+	country = PYK
+	relation = military_access
+}
+
+#leaders
+recruit_character = CRI_maul
+recruit_character = CRI_qira
+
+#genrals//admirals
+recruit_character = CRI_franto_colon
+recruit_character = CRI_gallin_crae
+recruit_character = CRI_jarm_brock
+recruit_character = CRI_cygnus_anton
+
+#advisors
+
+#generics
+recruit_character = CRI_M3PO

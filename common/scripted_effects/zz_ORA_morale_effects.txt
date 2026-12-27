@@ -1,0 +1,165 @@
+# escopo: estado. So conta como perdido o planeta que ja esteve nas nossas maos
+ORA_check_morale_planet = {
+	if = {
+		limit = { ORA_morale_planet_is_safe = yes }
+		if = {
+			limit = { NOT = { has_state_flag = ORA_morale_planet_held } }
+			set_state_flag = ORA_morale_planet_held
+		}
+	}
+	else_if = {
+		limit = { has_state_flag = ORA_morale_planet_held }
+		add_to_temp_variable = { ORA_lost_planets = 1 }
+	}
+}
+
+# escopo: ORA. Cada planeta perdido desce um nivel; reconquistar sobe de volta
+ORA_update_imperial_morale = {
+	ORA_count_lost_planets = yes
+
+	if = {
+		limit = {
+			check_variable = { ORA_lost_planets < 1 }
+			NOT = { has_idea = ORA_imperial_morale_high }
+		}
+		ORA_clear_imperial_morale = yes
+		add_ideas = ORA_imperial_morale_high
+	}
+	if = {
+		limit = {
+			check_variable = { ORA_lost_planets > 0 }
+			check_variable = { ORA_lost_planets < 2 }
+			NOT = { has_idea = ORA_imperial_morale_medium }
+		}
+		ORA_clear_imperial_morale = yes
+		add_ideas = ORA_imperial_morale_medium
+	}
+	if = {
+		limit = {
+			check_variable = { ORA_lost_planets > 1 }
+			check_variable = { ORA_lost_planets < 3 }
+			NOT = { has_idea = ORA_imperial_morale_low }
+		}
+		ORA_clear_imperial_morale = yes
+		add_ideas = ORA_imperial_morale_low
+	}
+	if = {
+		limit = {
+			check_variable = { ORA_lost_planets > 2 }
+			NOT = { has_idea = ORA_imperial_morale_crumbling }
+		}
+		ORA_clear_imperial_morale = yes
+		add_ideas = ORA_imperial_morale_crumbling
+	}
+}
+
+ORA_clear_imperial_morale = {
+	if = {
+		limit = { has_idea = ORA_imperial_morale_high }
+		remove_ideas = ORA_imperial_morale_high
+	}
+	if = {
+		limit = { has_idea = ORA_imperial_morale_medium }
+		remove_ideas = ORA_imperial_morale_medium
+	}
+	if = {
+		limit = { has_idea = ORA_imperial_morale_low }
+		remove_ideas = ORA_imperial_morale_low
+	}
+	if = {
+		limit = { has_idea = ORA_imperial_morale_crumbling }
+		remove_ideas = ORA_imperial_morale_crumbling
+	}
+}
+
+# usado pela moral da ORA e pela exploracao do Imperio
+ORA_count_lost_planets = {
+	set_temp_variable = { ORA_lost_planets = 0 }
+	# planetas que contam (para adicionar outro, basta mais uma linha)
+	9 = { ORA_check_morale_planet = yes } # Mon Calamari
+	141 = { ORA_check_morale_planet = yes } # Kashyyyk (Kachirho)
+	118 = { ORA_check_morale_planet = yes } # Mandalore (Sundari)
+	149 = { ORA_check_morale_planet = yes } # Kamino (Tipoca)
+}
+
+# escopo: EMP. Cada planeta perdido piora o consumer goods em 10%
+EMP_update_exploitation = {
+	ORA_count_lost_planets = yes
+	if = {
+		limit = {
+			OR = {
+				has_idea = EMP_exploitation_outer_rim
+				has_idea = EMP_exploitation_outer_rim_1
+				has_idea = EMP_exploitation_outer_rim_2
+				has_idea = EMP_exploitation_outer_rim_3
+				has_idea = EMP_exploitation_outer_rim_4
+			}
+		}
+		if = {
+			limit = {
+				check_variable = { ORA_lost_planets < 1 }
+				NOT = { has_idea = EMP_exploitation_outer_rim }
+			}
+			EMP_clear_exploitation = yes
+			add_ideas = EMP_exploitation_outer_rim
+		}
+		if = {
+			limit = {
+				check_variable = { ORA_lost_planets > 0 }
+				check_variable = { ORA_lost_planets < 2 }
+				NOT = { has_idea = EMP_exploitation_outer_rim_1 }
+			}
+			EMP_clear_exploitation = yes
+			add_ideas = EMP_exploitation_outer_rim_1
+		}
+		if = {
+			limit = {
+				check_variable = { ORA_lost_planets > 1 }
+				check_variable = { ORA_lost_planets < 3 }
+				NOT = { has_idea = EMP_exploitation_outer_rim_2 }
+			}
+			EMP_clear_exploitation = yes
+			add_ideas = EMP_exploitation_outer_rim_2
+		}
+		if = {
+			limit = {
+				check_variable = { ORA_lost_planets > 2 }
+				check_variable = { ORA_lost_planets < 4 }
+				NOT = { has_idea = EMP_exploitation_outer_rim_3 }
+			}
+			EMP_clear_exploitation = yes
+			add_ideas = EMP_exploitation_outer_rim_3
+		}
+		if = {
+			limit = {
+				check_variable = { ORA_lost_planets > 3 }
+				NOT = { has_idea = EMP_exploitation_outer_rim_4 }
+			}
+			EMP_clear_exploitation = yes
+			add_ideas = EMP_exploitation_outer_rim_4
+		}
+	}
+}
+
+EMP_clear_exploitation = {
+	if = {
+		limit = { has_idea = EMP_exploitation_outer_rim }
+		remove_ideas = EMP_exploitation_outer_rim
+	}
+	if = {
+		limit = { has_idea = EMP_exploitation_outer_rim_1 }
+		remove_ideas = EMP_exploitation_outer_rim_1
+	}
+	if = {
+		limit = { has_idea = EMP_exploitation_outer_rim_2 }
+		remove_ideas = EMP_exploitation_outer_rim_2
+	}
+	if = {
+		limit = { has_idea = EMP_exploitation_outer_rim_3 }
+		remove_ideas = EMP_exploitation_outer_rim_3
+	}
+	if = {
+		limit = { has_idea = EMP_exploitation_outer_rim_4 }
+		remove_ideas = EMP_exploitation_outer_rim_4
+	}
+}

@@ -1,0 +1,321 @@
+# KAE (contra os Wookiees) e MON (contra a revolta) lutam sozinhos: saem da faccao
+# e deixam de ser puppet enquanto a guerra durar, e voltam depois.
+
+# escopo: o puppet
+puppet_war_leave = {
+	set_country_flag = puppet_war_active
+	set_variable = { puppet_war_rebel_days = 0 }
+	if = {
+		limit = { has_autonomy_state = autonomy_oversector }
+		set_country_flag = puppet_war_was_oversector
+	}
+	else_if = {
+		limit = { has_autonomy_state = autonomy_authority }
+		set_country_flag = puppet_war_was_authority
+	}
+	if = {
+		limit = { is_in_faction = yes }
+		set_country_flag = puppet_war_was_in_faction
+	}
+	if = {
+		limit = { is_subject_of = ORA }
+		set_country_flag = puppet_war_overlord_ORA
+		ORA = {
+			set_autonomy = {
+				target = PREV
+				autonomy_state = autonomy_free
+				end_wars = no
+				end_civil_wars = no
+			}
+		}
+	}
+	else_if = {
+		limit = { is_subject_of = EMP }
+		set_country_flag = puppet_war_overlord_EMP
+		EMP = {
+			set_autonomy = {
+				target = PREV
+				autonomy_state = autonomy_free
+				end_wars = no
+				end_civil_wars = no
+			}
+		}
+	}
+	if = {
+		limit = { is_in_faction = yes }
+		leave_faction = yes
+	}
+	puppet_war_clear_subject_ideas = yes
+	set_rule = { can_join_factions = no }
+	add_ideas = puppet_war_resolve
+}
+
+puppet_war_clear_subject_ideas = {
+	if = {
+		limit = { has_idea = imperial_subject_1 }
+		remove_ideas = imperial_subject_1
+	}
+	if = {
+		limit = { has_idea = imperial_subject_2 }
+		remove_ideas = imperial_subject_2
+	}
+	if = {
+		limit = { has_idea = imperial_subject_3 }
+		remove_ideas = imperial_subject_3
+	}
+}
+
+# tira o Imperio e aliados da guerra contra os Wookiees, se nao estavam nela antes
+puppet_war_empire_peace_KAR = {
+	if = {
+		limit = {
+			country_exists = KAR
+			KAE = { NOT = { has_country_flag = puppet_war_prior_war } }
+		}
+		every_country = {
+			limit = {
+				has_war_with = KAR
+				NOT = { tag = KAE }
+				OR = {
+					tag = EMP
+					tag = ORA
+					is_subject_of = EMP
+					is_subject_of = ORA
+					is_in_faction_with = EMP
+				}
+			}
+			white_peace = KAR
+		}
+	}
+}
+puppet_war_empire_peace_MNR = {
+	if = {
+		limit = { country_exists = MNR }
+		every_country = {
+			limit = {
+				has_war_with = MNR
+				NOT = { tag = MON }
+				OR = {
+					tag = EMP
+					tag = ORA
+					is_subject_of = EMP
+					is_subject_of = ORA
+					is_in_faction_with = EMP
+				}
+			}
+			white_peace = MNR
+		}
+	}
+}
+
+# escopo: o puppet. Volta para o antigo dono e para a faccao
+puppet_war_return = {
+	clear_rule = { can_join_factions = no }
+	if = {
+		limit = { has_idea = puppet_war_resolve }
+		remove_ideas = puppet_war_resolve
+	}
+	if = {
+		limit = {
+			has_country_flag = puppet_war_overlord_ORA
+			country_exists = ORA
+			NOT = { has_war_with = ORA }
+		}
+		ORA = { puppet_war_take_back = yes }
+	}
+	else_if = {
+		limit = {
+			OR = {
+				has_country_flag = puppet_war_overlord_ORA
+				has_country_flag = puppet_war_overlord_EMP
+			}
+			country_exists = EMP
+			NOT = { has_war_with = EMP }
+		}
+		EMP = { puppet_war_take_back = yes }
+	}
+	clr_country_flag = puppet_war_active
+	clr_country_flag = puppet_war_prior_war
+	clr_country_flag = puppet_war_was_oversector
+	clr_country_flag = puppet_war_was_authority
+	clr_country_flag = puppet_war_was_in_faction
+	clr_country_flag = puppet_war_overlord_ORA
+	clr_country_flag = puppet_war_overlord_EMP
+	clear_variable = puppet_war_rebel_days
+}
+
+# escopo: o antigo dono, chamado de dentro do puppet (PREV = puppet)
+puppet_war_take_back = {
+	if = {
+		limit = { PREV = { has_country_flag = puppet_war_was_oversector } }
+		set_autonomy = {
+			target = PREV
+			autonomy_state = autonomy_oversector
+			freedom_level = 0.4
+		}
+	}
+	else_if = {
+		limit = { PREV = { has_country_flag = puppet_war_was_authority } }
+		set_autonomy = {
+			target = PREV
+			autonomy_state = autonomy_authority
+			freedom_level = 0.4
+		}
+	}
+	else = {
+		set_autonomy = {
+			target = PREV
+			autonomy_state = autonomy_protectorate
+			freedom_level = 0.4
+		}
+	}
+	if = {
+		limit = {
+			is_in_faction = yes
+			PREV = {
+				has_country_flag = puppet_war_was_in_faction
+				is_in_faction = no
+			}
+		}
+		add_to_faction = PREV
+	}
+	PREV = {
+		puppet_war_clear_subject_ideas = yes
+		if = {
+			limit = { has_country_flag = puppet_war_was_oversector }
+			add_ideas = imperial_subject_3
+		}
+		else_if = {
+			limit = { has_country_flag = puppet_war_was_authority }
+			add_ideas = imperial_subject_2
+		}
+		else = {
+			add_ideas = imperial_subject_1
+		}
+		country_event = { id = puppet_war.4 }
+	}
+	country_event = { id = puppet_war.4 }
+}
+
+# tratado: os Wookiees ficam com Kashyyyk, a KAE fica so com Trandosha
+puppet_war_treaty_kashyyyk = {
+	every_country = {
+		limit = { has_war_with = KAE }
+		white_peace = KAE
+	}
+	KAR = {
+		if = {
+			limit = { NOT = { owns_state = 141 } }
+			transfer_state = 141
+		}
+		if = {
+			limit = { NOT = { owns_state = 142 } }
+			transfer_state = 142
+		}
+		if = {
+			limit = { NOT = { owns_state = 143 } }
+			transfer_state = 143
+		}
+		if = {
+			limit = { NOT = { owns_state = 144 } }
+			transfer_state = 144
+		}
+		if = {
+			limit = { NOT = { owns_state = 145 } }
+			transfer_state = 145
+		}
+	}
+	141 = {
+		if = {
+			limit = { is_core_of = KAE }
+			remove_core_of = KAE
+		}
+	}
+	142 = {
+		if = {
+			limit = { is_core_of = KAE }
+			remove_core_of = KAE
+		}
+	}
+	143 = {
+		if = {
+			limit = { is_core_of = KAE }
+			remove_core_of = KAE
+		}
+	}
+	144 = {
+		if = {
+			limit = { is_core_of = KAE }
+			remove_core_of = KAE
+		}
+	}
+	145 = {
+		if = {
+			limit = { is_core_of = KAE }
+			remove_core_of = KAE
+		}
+	}
+	KAE = {
+		if = {
+			limit = { owns_state = 153 }
+			set_capital = { state = 153 }
+		}
+		country_event = { id = puppet_war.2 }
+	}
+	KAR = { country_event = { id = puppet_war.2 } }
+	if = {
+		limit = { country_exists = ORA }
+		ORA = { country_event = { id = puppet_war.2 } }
+	}
+	if = {
+		limit = { country_exists = EMP }
+		EMP = { country_event = { id = puppet_war.2 } }
+	}
+}
+
+# tratado: a revolta fica com Mon Calamari inteira e a MON imperial deixa de existir
+puppet_war_treaty_mon_cala = {
+	MNR = {
+		annex_country = {
+			target = MON
+			transfer_troops = no
+		}
+		if = {
+			limit = { NOT = { owns_state = 7 } }
+			transfer_state = 7
+		}
+		if = {
+			limit = { NOT = { owns_state = 8 } }
+			transfer_state = 8
+		}
+		if = {
+			limit = { NOT = { owns_state = 9 } }
+			transfer_state = 9
+		}
+		if = {
+			limit = { NOT = { owns_state = 10 } }
+			transfer_state = 10
+		}
+		if = {
+			limit = { NOT = { owns_state = 11 } }
+			transfer_state = 11
+		}
+		if = {
+			limit = { NOT = { owns_state = 238 } }
+			transfer_state = 238
+		}
+		if = {
+			limit = { NOT = { owns_state = 239 } }
+			transfer_state = 239
+		}
+		country_event = { id = puppet_war.3 }
+	}
+	if = {
+		limit = { country_exists = ORA }
+		ORA = { country_event = { id = puppet_war.3 } }
+	}
+	if = {
+		limit = { country_exists = EMP }
+		EMP = { country_event = { id = puppet_war.3 } }
+	}
+}

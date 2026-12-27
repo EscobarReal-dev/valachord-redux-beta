@@ -1,0 +1,24 @@
+state={
+	id=138
+	name="STATE_138"
+	provinces={
+		526 531 695 760 817 853 1038 1077 1078 1079 1080 1088 13176 13189 13184 13188
+	}
+	resources = {
+		steel = 7
+		aluminium = 9
+		chromium = 1
+	}
+	history = {
+		owner = BLS
+		add_core_of = BLS
+		buildings = {
+			infrastructure = 1
+			industrial_complex = 1
+		}
+		victory_points = { 760 1 }
+	}
+	manpower=439822
+	state_category=rural
+	buildings_max_level_factor=1.000
+}

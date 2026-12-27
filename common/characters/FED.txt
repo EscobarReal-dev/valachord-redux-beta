@@ -1,0 +1,191 @@
+characters = {
+	FED_otto_andii = {
+		name = "Otto Andii"
+		portraits = {
+			civilian = {
+				large = "gfx/leaders/FED/Otto_Andii.png"
+				small = "gfx/interface/ideas/FED/Minister_Jerma.png"
+			}
+		}
+		country_leader = {
+			desc = "POLITICS_ANDII_DESC"
+			traits = { incompetent_leader short }
+			ideology = corporatism
+		}
+	}
+	FED_sentepeth_findos = {
+		name = "Sentepeth Findos"
+		advisor = {
+			slot = political_advisor
+			idea_token = FED_sentepeth_findos_advisor
+			ledger = civilian
+			cost = 150
+			allowed = {
+				original_tag = FED
+			}
+			traits = {
+				lieutenant_of_industry
+			}
+		}
+		portraits = {
+			civilian = {
+				large = "gfx/leaders/FED/Sentepeth_Findos.png"
+				small = "gfx/interface/ideas/FED/Minister_Findos.png"
+			}
+		}
+	}
+	FED_trade_federation_skill_council = {
+		name = "Trade Federation Skill Council"
+		portraits = {
+			civilian= { 
+				large = "GFX_SKILL_ISSUE"
+			}
+		}
+		country_leader = {
+			desc = "POLITICS_DOOKIE_DESC"
+			ideology = centrism
+			traits = { skill_issue }
+		}
+	}
+	FED_mar_tuuk = {
+		name = "Mar Tuuk"
+		portraits = {
+			navy = {
+				small = "gfx/interface/ideas/FED/Minister_Mar_Tuuk.png"
+				large = "gfx/leaders/FED/Mar_Tuuk.png"
+			}
+		}
+	}
+	FED_the_bronze_jade = {
+		name = "Bronn Baschet"
+		corps_commander = {
+			traits = { career_officer }
+			skill = 1
+			attack_skill = 1
+			defense_skill = 1
+			planning_skill = 1
+			logistics_skill = 1
+		}
+		advisor = {
+			slot = army_chief
+			idea_token = FED_the_bronze_jade_advisor
+			ledger = army
+			cost = 150
+				allowed = {
+					original_tag = FED
+				}
+				traits = {
+					army_chief_maneuver_1
+				}
+				ai_will_do = {
+					factor = 1.000
+				}
+		}
+		portraits = {
+			army = {
+				large = "gfx/leaders/FED/captain_of_sentepeth_findos_guard_his_holiness_captain_laybore_janos.png" 
+				small = "gfx/interface/ideas/FED/Minister_LeBron.png"
+			}
+		}
+	}
+	FED_greeni = {
+		name = "Greeni"
+		navy_leader = {
+			traits = { politically_connected emp_commodore }
+			skill = 1
+			attack_skill = 1
+			defense_skill = 1
+			maneuvering_skill = 1
+			coordination_skill = 1
+		}
+		advisor = {
+			slot = political_advisor
+			idea_token = FED_greeni_advisor
+			ledger = civilian
+			cost = 150
+				available = {
+					NOT = {
+						has_country_leader = {
+							character = FED_greeni
+						}
+					}
+				}
+				visible = {
+					NOT = {
+						has_country_leader = {
+							character = FED_greeni
+						}
+					}
+				}
+				traits = {
+					face_licker
+				}
+				ai_will_do = {
+					factor = 1.000
+				}
+		}
+		country_leader = {
+			desc = "POLITICS_GREENI_DESC"
+			traits = { face_licker }
+			ideology = tarkin_doctrine
+		}
+		portraits = {
+			army = {
+				large = "gfx/leaders/FED/Greeni.png" 
+				small = "gfx/interface/ideas/FED/Minister_Grenni.png"
+			}
+		}
+	}
+	FED_feechla_manna = {
+		name = "Feechla Manna"
+		navy_leader = {
+			traits = { navy_clonewars_veteran tarkinist_officer emp_admiral }
+			skill = 3
+			attack_skill = 2
+			defense_skill = 1
+			maneuvering_skill = 2
+			coordination_skill = 3
+		}
+		advisor = {
+			slot = high_command
+			idea_token = FED_feechla_manna_advisor
+			ledger = navy
+			cost = 150
+				allowed = {
+					original_tag = FED
+				}
+				traits = {
+					navy_chief_old_guard
+				}
+				ai_will_do = {
+					factor = 1.000
+				}
+		}
+		portraits = {
+			army = {
+				large = "gfx/leaders/FED/Feechla_Manna.png" 
+				small = "gfx/interface/ideas/FED/Minister_Feech.png"
+			}
+		}
+	}
+	FED_K3PO = {
+		name = "K-3PO"
+		advisor = {
+			slot = political_advisor
+			idea_token = FED_K3P0_advisor
+			ledger = civilian
+			cost = 150
+			allowed = {
+				original_tag = FED
+			}
+			traits = {
+				droid_trait
+			}
+		}
+		portraits = {
+			civilian = {
+				small = "gfx/interface/ideas/Minister_3PO-2.png"
+			}
+		}
+	}
+}

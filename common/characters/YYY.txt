@@ -1,0 +1,14 @@
+characters={
+	ZZZ_pile_of_rocks={
+		name=" "
+		portraits={
+			civilian={
+				large="gfx/leaders/YYY/Destroyed_Planets.png"
+			}
+		}
+		country_leader={
+			desc="POLITICS_UNCLAIMED_DESC"
+			ideology=uninhabited
+		}
+	}
+}

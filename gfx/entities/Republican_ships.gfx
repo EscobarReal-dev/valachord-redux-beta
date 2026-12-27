@@ -1,0 +1,64 @@
+objectTypes = {
+	pdxmesh = {
+		name = "RepublicanStarDestroyer_mesh"
+		file = "gfx/models/units/Newships/RepublicanStarDestroyer.mesh"
+		
+		animation = { id = "idle"			type = "generic_heavy_cruiser_idle_animation" }
+		animation = { id = "attack"			type = "generic_heavy_cruiser_attack_animation" }
+		animation = { id = "defend"			type = "generic_heavy_cruiser_defend_animation" }
+		animation = { id = "damaged_attack"	type = "generic_heavy_cruiser_attack_animation" }
+		animation = { id = "damaged_defend"	type = "generic_heavy_cruiser_defend_animation" }
+		animation = { id = "death"			type = "generic_heavy_cruiser_death_animation" }
+		
+	}
+	pdxmesh = {
+		name = "RepublicanStarDefender_mesh"
+		file = "gfx/models/units/Newships/RepublicanInditement.mesh"
+		
+		animation = { id = "idle"			type = "generic_super_heavy_battleship_idle_animation" }
+		animation = { id = "attack"			type = "generic_super_heavy_battleship_attack_animation" }
+		animation = { id = "defend"			type = "generic_super_heavy_battleship_defend_animation" }
+		animation = { id = "damaged_attack"	type = "generic_super_heavy_battleship_attack_animation" }
+		animation = { id = "damaged_defend"	type = "generic_super_heavy_battleship_defend_animation" }
+		animation = { id = "death"			type = "generic_super_heavy_battleship_death_animation" }
+		
+	}
+	pdxmesh = {
+		name = "Republican_victory_mesh"
+		file = "gfx/models/units/Newships/RepublicanVictory.mesh"
+		
+		animation = { id = "idle"			type = "generic_battleship_idle_animation" }
+		animation = { id = "attack"			type = "generic_battleship_attack_animation" }
+		animation = { id = "defend"			type = "generic_battleship_defend_animation" }
+		animation = { id = "damaged_attack"	type = "generic_battleship_attack_animation" }
+		animation = { id = "damaged_defend"	type = "generic_battleship_defend_animation" }
+		animation = { id = "death"			type = "generic_battleship_death_animation" }
+		
+	}
+	pdxmesh = {
+		name = "Republican_light_cruiser_mesh"
+		file = "gfx/models/units/Newships/RepublicanAssaultShip.mesh"
+		
+		animation = { id = "idle"			type = "generic_light_cruiser_idle_animation" }
+		animation = { id = "attack"			type = "generic_light_cruiser_attack_animation" }
+		animation = { id = "defend"			type = "generic_light_cruiser_defend_animation" }
+		animation = { id = "damaged_attack"	type = "generic_light_cruiser_attack_animation" }
+		animation = { id = "damaged_defend"	type = "generic_light_cruiser_defend_animation" }
+		animation = { id = "death"			type = "generic_light_cruiser_death_animation" }
+	}
+	pdxmesh = {
+		name = "Republican_arquitens_mesh"
+		file = "gfx/models/units/Newships/RepublicanArquitens.mesh"
+		
+		animation = { id = "idle"			type = "generic_submarine_idle_animation" }
+		animation = { id = "attack"			type = "generic_submarine_attack_animation" }
+		animation = { id = "defend"			type = "generic_submarine_defend_animation" }
+		animation = { id = "damaged_attack"	type = "generic_submarine_attack_animation" }
+		animation = { id = "damaged_defend"	type = "generic_submarine_defend_animation" }
+		animation = { id = "death"			type = "generic_submarine_death_animation" }
+		
+		#animation = { id = "idle"			type = "generic_carrier_idle_animation" }
+		#animation = { id = "death"			type = "generic_carrier_death_animation" }
+		#animation = { id = "death2"			type = "generic_carrier_death2_animation" }
+	}	
+}

@@ -1,0 +1,9 @@
+air_wings = {
+	1 = {
+		small_plane_airframe_1 = {
+			owner = "LOT" version_name = "TIE Fighter" 
+			amount = 75
+		}
+		name = "Baron Squadron"
+	}
+}

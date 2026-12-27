@@ -1,0 +1,41 @@
+state={
+	id=254
+	name="STATE_254"
+
+	state_category = city
+
+	resources = {
+		steel = 29
+		rubber = 2
+	}
+
+	history={
+		owner = EMP
+		add_core_of = TIB
+		buildings = {
+			infrastructure = 1
+			dockyard = 2
+			industrial_complex = 1
+			12951 = {
+				naval_base = 3
+				coastal_bunker = 2
+			}
+			air_base = 3
+		}
+
+		victory_points = {
+			12951 10
+		}
+		
+		add_dynamic_modifier = {
+			modifier = imperial_mandate
+		}
+
+	}
+	provinces={
+		12951
+	}
+	manpower=243585
+	buildings_max_level_factor=1.000
+	local_supplies=0.000
+}

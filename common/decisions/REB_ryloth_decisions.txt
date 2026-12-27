@@ -1,0 +1,270 @@
+gobi_smuggling_dec_cat = {
+	RYL_smuggle_weapons = {
+		
+		custom_cost_trigger = {
+			has_army_experience > 20
+		}
+		
+		custom_cost_text = RYL_smuggling_dec_cost
+		
+		days_remove = 14
+		
+		days_re_enable = 7
+		
+		allowed = {
+		
+		}
+		
+		visible = {
+		}
+		
+		available = { 
+			NOT = { has_country_flag = RYL_smuggling }
+			RYE = { NOT = { has_completed_focus = RYE_smuggler_crackdown } }
+		}
+		
+		complete_effect = {
+			set_country_flag = RYL_smuggling
+			army_experience = -20
+		}
+		
+		remove_effect = {
+			add_equipment_to_stockpile = {
+				type = infantry_equipment
+				amount = 250
+				producer = RYL
+			}
+			clr_country_flag = RYL_smuggling
+		}
+	}
+	RYL_smuggle_support_equipment = {
+		
+		custom_cost_trigger = {
+			has_army_experience > 20
+		}
+		
+		custom_cost_text = RYL_smuggling_dec_cost
+		
+		days_remove = 14
+		
+		days_re_enable = 7
+		
+		allowed = {
+			
+		}
+		
+		visible = {
+		}
+		
+		available = { 
+			NOT = { has_country_flag = RYL_smuggling }
+			RYE = { NOT = { has_completed_focus = RYE_smuggler_crackdown } }
+		}
+		
+		complete_effect = {
+			set_country_flag = RYL_smuggling
+			army_experience = -20
+		}
+		
+		remove_effect = {
+			add_equipment_to_stockpile = {
+				type = support_equipment
+				amount = 150
+				producer = RYL
+			}
+			clr_country_flag = RYL_smuggling
+		}
+	}
+}
+
+imperial_withdrawal = {
+
+	RYL_emp_withdraw = {
+		fire_only_once = yes
+		priority = 10
+
+		icon = GFX_decision_thermal_det
+
+		available = {
+			hidden_trigger = { always = no }
+		}
+
+		days_mission_timeout = 60
+
+		activation = {
+			RYL = {
+				has_country_flag = countdown_began
+			}
+		}
+
+		visible = {
+			OR = {
+				tag = RYL
+				tag = EMP
+			}
+			NOT = { has_global_flag = ryl_peace_out }
+			RYL = {
+				OR = {
+					has_war_with = EMP
+				}
+			}
+		}
+
+		is_good = yes
+
+		timeout_effect = {
+			#custom_effect_tooltip = mon_cala_uprising_start
+			#hidden_effect = {
+				EMP = {
+					country_event = ryloth.14
+				}
+				set_global_flag = ryl_peace_out
+			#}
+		}
+	}
+}
+
+ryloth_balance_of_power_cat = {
+	RYL_hold_speech = {
+		
+		cost = 25
+		
+		days_re_enable = 7
+		
+		allowed = {
+			
+		}
+		
+		visible = {
+		}
+		
+		complete_effect = {
+			add_power_balance_value = {
+				id = RYL_power_balance
+				value = 0.05
+				tooltip_side = RYL_cham_side
+			}
+		}
+	}
+	RYL_distribute_propaganda = {
+		
+		cost = 35
+		
+		days_re_enable = 14
+		
+		allowed = {
+			
+		}
+		
+		visible = {
+		}
+		
+		complete_effect = {
+			add_power_balance_value = {
+				id = RYL_power_balance
+				value = 0.075
+				tooltip_side = RYL_cham_side
+			}
+		}
+	}
+	RYL_distribute_supplies = {
+		
+		cost = 50
+		
+		days_re_enable = 30
+		days_remove = 7
+		
+		allowed = {
+			
+		}
+		
+		visible = {
+		}
+		
+		available = {
+			NOT = { has_country_flag = RYL_boping }
+		}
+		
+		complete_effect = {
+			set_country_flag = RYL_boping
+		}
+		
+		complete_effect = {
+			add_manpower = 100
+			add_power_balance_value = {
+				id = RYL_power_balance
+				value = 0.10
+				tooltip_side = RYL_cham_side
+			}
+			clr_country_flag = RYL_boping
+		}
+	}
+	RYL_liberate_mine_workers = {
+		
+		cost = 75
+		
+		days_re_enable = 90
+		days_remove = 20
+		
+		allowed = {
+			
+		}
+		
+		visible = {
+		}
+		
+		available = {
+			NOT = { has_country_flag = RYL_boping }
+		}
+		
+		complete_effect = {
+			set_country_flag = RYL_boping
+		}
+		remove_effect = {
+			add_manpower = 1000
+			add_power_balance_value = {
+				id = RYL_power_balance
+				value = 0.15
+				tooltip_side = RYL_cham_side
+			}
+			clr_country_flag = RYL_boping
+		}
+	}
+	RYL_speak_out_against_empire = {
+		
+		cost = 75
+		
+		days_re_enable = 90
+		days_remove = 20
+		
+		allowed = {
+			original_tag = RYL
+		}
+		
+		visible = {
+		}
+		
+		available = {
+			NOT = { has_country_flag = RYL_boping }
+			has_army_experience > 5
+			has_navy_experience > 5
+			has_air_experience > 5
+		}
+		
+		complete_effect = {
+			set_country_flag = RYL_boping
+			army_experience = -5
+			navy_experience = -5
+			air_experience = -5
+		}
+		remove_effect = {
+			add_stability = 0.10
+			add_power_balance_value = {
+				id = RYL_power_balance
+				value = 0.1
+				tooltip_side = RYL_cham_side
+			}
+			clr_country_flag = RYL_boping
+		}
+	}
+}

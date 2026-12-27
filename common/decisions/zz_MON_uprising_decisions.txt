@@ -1,0 +1,250 @@
+# decisoes de Mon Cala sobre a contagem da guerra civil (uma de cada vez, cada uma so uma vez)
+inevitable_uprising = {
+	MON_patrol_the_depths = {
+		icon = generic_arrest
+		allowed = { tag = MON }
+		available = {
+			NOT = { has_country_flag = MON_uprising_decision_flag }
+		}
+		visible = {
+			NOT = { has_global_flag = mon_cala_uprising }
+		}
+		cost = 40
+		fire_only_once = yes
+		days_remove = 30
+		ai_will_do = { base = 50 }
+		complete_effect = {
+			hidden_effect = { set_country_flag = MON_uprising_decision_flag }
+		}
+		remove_effect = {
+			navy_experience = 15
+			add_days_mission_timeout = {
+				mission = MON_uprising
+				days = 20
+			}
+			hidden_effect = {
+				EMP = {
+					add_days_mission_timeout = {
+						mission = MON_uprising
+						days = 20
+					}
+				}
+				ALD = {
+					add_days_mission_timeout = {
+						mission = MON_uprising
+						days = 20
+					}
+				}
+				clr_country_flag = MON_uprising_decision_flag
+			}
+		}
+	}
+	MON_talk_with_the_quarren = {
+		icon = generic_speech
+		allowed = { tag = MON }
+		available = {
+			NOT = { has_country_flag = MON_uprising_decision_flag }
+		}
+		visible = {
+			NOT = { has_global_flag = mon_cala_uprising }
+		}
+		cost = 60
+		fire_only_once = yes
+		days_remove = 30
+		ai_will_do = { base = 50 }
+		complete_effect = {
+			hidden_effect = { set_country_flag = MON_uprising_decision_flag }
+		}
+		remove_effect = {
+			add_stability = 0.05
+			add_days_mission_timeout = {
+				mission = MON_uprising
+				days = 30
+			}
+			hidden_effect = {
+				EMP = {
+					add_days_mission_timeout = {
+						mission = MON_uprising
+						days = 30
+					}
+				}
+				ALD = {
+					add_days_mission_timeout = {
+						mission = MON_uprising
+						days = 30
+					}
+				}
+				clr_country_flag = MON_uprising_decision_flag
+			}
+		}
+	}
+	MON_disarm_the_militias = {
+		icon = generic_arrest
+		allowed = { tag = MON }
+		available = {
+			NOT = { has_country_flag = MON_uprising_decision_flag }
+		}
+		visible = {
+			NOT = { has_global_flag = mon_cala_uprising }
+		}
+		cost = 90
+		fire_only_once = yes
+		days_remove = 30
+		ai_will_do = { base = 50 }
+		complete_effect = {
+			hidden_effect = { set_country_flag = MON_uprising_decision_flag }
+		}
+		remove_effect = {
+			add_equipment_to_stockpile = {
+				type = infantry_equipment
+				amount = 1000
+			}
+			add_stability = -0.05
+			add_days_mission_timeout = {
+				mission = MON_uprising
+				days = 45
+			}
+			hidden_effect = {
+				EMP = {
+					add_days_mission_timeout = {
+						mission = MON_uprising
+						days = 45
+					}
+				}
+				ALD = {
+					add_days_mission_timeout = {
+						mission = MON_uprising
+						days = 45
+					}
+				}
+				clr_country_flag = MON_uprising_decision_flag
+			}
+		}
+	}
+	MON_ignore_the_smugglers = {
+		icon = generic_credits
+		allowed = { tag = MON }
+		available = {
+			NOT = { has_country_flag = MON_uprising_decision_flag }
+		}
+		visible = {
+			NOT = { has_global_flag = mon_cala_uprising }
+		}
+		cost = 30
+		fire_only_once = yes
+		days_remove = 30
+		ai_will_do = { base = 0 }
+		complete_effect = {
+			hidden_effect = { set_country_flag = MON_uprising_decision_flag }
+		}
+		remove_effect = {
+			add_political_power = 25
+			set_global_flag = MON_smugglers_ignored
+			custom_effect_tooltip = MON_smugglers_ignored_tt
+			add_days_mission_timeout = {
+				mission = MON_uprising
+				days = -20
+			}
+			hidden_effect = {
+				EMP = {
+					add_days_mission_timeout = {
+						mission = MON_uprising
+						days = -20
+					}
+				}
+				ALD = {
+					add_days_mission_timeout = {
+						mission = MON_uprising
+						days = -20
+					}
+				}
+				clr_country_flag = MON_uprising_decision_flag
+			}
+		}
+	}
+	MON_raise_shipyard_quotas = {
+		icon = generic_rebel_helm
+		allowed = { tag = MON }
+		available = {
+			NOT = { has_country_flag = MON_uprising_decision_flag }
+		}
+		visible = {
+			NOT = { has_global_flag = mon_cala_uprising }
+		}
+		cost = 50
+		fire_only_once = yes
+		days_remove = 30
+		ai_will_do = { base = 0 }
+		complete_effect = {
+			hidden_effect = { set_country_flag = MON_uprising_decision_flag }
+		}
+		remove_effect = {
+			add_offsite_building = {
+				type = dockyard
+				level = 2
+			}
+			add_stability = -0.05
+			add_days_mission_timeout = {
+				mission = MON_uprising
+				days = -30
+			}
+			hidden_effect = {
+				EMP = {
+					add_days_mission_timeout = {
+						mission = MON_uprising
+						days = -30
+					}
+				}
+				ALD = {
+					add_days_mission_timeout = {
+						mission = MON_uprising
+						days = -30
+					}
+				}
+				clr_country_flag = MON_uprising_decision_flag
+			}
+		}
+	}
+	MON_ban_the_royal_symbols = {
+		icon = generic_rebel
+		allowed = { tag = MON }
+		available = {
+			NOT = { has_country_flag = MON_uprising_decision_flag }
+		}
+		visible = {
+			NOT = { has_global_flag = mon_cala_uprising }
+		}
+		cost = 75
+		fire_only_once = yes
+		days_remove = 30
+		ai_will_do = { base = 0 }
+		complete_effect = {
+			hidden_effect = { set_country_flag = MON_uprising_decision_flag }
+		}
+		remove_effect = {
+			army_experience = 15
+			add_stability = -0.05
+			set_global_flag = MON_symbols_banned
+			custom_effect_tooltip = MON_symbols_banned_tt
+			add_days_mission_timeout = {
+				mission = MON_uprising
+				days = -45
+			}
+			hidden_effect = {
+				EMP = {
+					add_days_mission_timeout = {
+						mission = MON_uprising
+						days = -45
+					}
+				}
+				ALD = {
+					add_days_mission_timeout = {
+						mission = MON_uprising
+						days = -45
+					}
+				}
+				clr_country_flag = MON_uprising_decision_flag
+			}
+		}
+	}
+}

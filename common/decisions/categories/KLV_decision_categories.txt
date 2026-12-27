@@ -1,0 +1,10 @@
+KLV_lightning_raids = {
+	icon = GFX_Decision_Category_Icon_MandolorianHelm
+	picture = GFX_decision_category_dsw
+	allowed = {
+		original_tag = KLV
+	}
+	visible = {
+		has_completed_focus = KLV_jetpack_lightning_raid
+	}
+}

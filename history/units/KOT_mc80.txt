@@ -1,0 +1,12 @@
+﻿units = {
+	##### NAVAL UNITS #####
+	fleet = {
+		name = "Mon Cala Support Fleet"			
+		naval_base = 1447 # Clydebank
+		task_force = {
+			name = "Mon Cala Support Ships"
+			location = 1447 # Clydebank
+			ship = { name = "MC80b" definition = battle_cruiser equipment = { ship_hull_heavy_3 = { amount = 1 owner = KOT version_name = "MC80b Star Cruiser" } } }
+		}
+	}
+}

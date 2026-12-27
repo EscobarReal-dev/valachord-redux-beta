@@ -1,0 +1,1289 @@
+focus_tree = {
+	id = ryloth_freedom_fighters 
+	
+	country = {
+		factor = 0
+		
+		modifier = {
+			add = 20
+			tag = RYL
+		}
+	}
+
+	continuous_focus_position = { x = 50 y = 2000 }
+
+    focus = {
+		id = ryl_the_hammer
+		icon = GFX_goal_free_ryloth_symbol
+		x = 4
+		y = 0
+		cost = 4
+		search_filters = { FOCUS_FILTER_POLITICAL }
+
+		completion_reward = {
+			#add_country_leader_trait = the_emperor
+			#remove_country_leader_trait = 
+			country_event = {
+				id = ryloth.1
+				days = 3
+			}
+			RYL_cham_syndulla = {
+				add_country_leader_trait = the_hammer_ryloth
+			}
+		}
+	}
+
+    focus = {
+		id = ryl_request_more_autonomy
+		icon = GFX_goal_request_more_autonomy
+        prerequisite = { focus = ryl_the_hammer }
+		x = 3
+		y = 1
+		cost = 4
+		search_filters = { FOCUS_FILTER_POLITICAL }
+
+		completion_reward = {
+			add_political_power = 50
+			RYE = {
+				country_event = {
+					id = ryloth.7
+				}
+			}
+		}
+	}
+
+    focus = {
+		id = ryl_develop_doonium_mines
+		icon = GFX_goal_generic_factory3
+        prerequisite = { focus = ryl_the_hammer }
+		x = 5
+		y = 1
+		cost = 7
+		search_filters = { FOCUS_FILTER_INDUSTRY }
+
+		completion_reward = {
+			add_tech_bonus = {
+				bonus = 1.5
+				uses = 1
+				category = industry
+			}
+			add_resource = {
+				type = steel
+				amount = 6
+				state = 49
+			}
+			unlock_decision_category_tooltip = prospect_for_resources
+		}
+	}
+
+    focus = {
+		id = ryl_dangerous_gambit
+		icon = GFX_goal_dangerous_gambit
+        prerequisite = { focus = ryl_request_more_autonomy }
+        prerequisite = { focus = ryl_develop_doonium_mines }
+		x = 4
+		y = 2
+		cost = 10
+		ai_will_do = { factor = 4 }
+		search_filters = { FOCUS_FILTER_POLITICAL FOCUS_FILTER_ARMY_XP FOCUS_FILTER_NAVY_XP FOCUS_FILTER_AIR_XP }
+
+		completion_reward = {
+			country_event = {
+				id = ryloth.3
+				days = 3
+			}
+			army_experience = 35
+			navy_experience = 10
+			air_experience = 10
+			
+			add_ai_strategy = {
+				type = prepare_for_war
+				id = RYE
+				value = 100
+			}
+			
+			RYE = {
+			
+				add_ai_strategy = {
+					type = prepare_for_war
+					id = RYL
+					value = 100
+				}
+			
+			}
+			
+			effect_tooltip = {
+				set_power_balance = {
+					id = RYL_power_balance
+					left_side = RYL_taa_side # will keep the last set side if not specified
+					right_side = RYL_cham_side # will keep the last set side if not specified
+					set_default = yes # whether or not to reset the power balance to the initial value, default = no
+				}
+			}
+		}
+	}
+
+    focus = {
+		id = ryl_bail_organas_support
+		icon = GFX_goal_generic_imperial_crates
+        prerequisite = { focus = ryl_dangerous_gambit }
+		x = 3
+		y = 3
+		cost = 8
+		search_filters = { FOCUS_FILTER_ARMY_XP }
+
+		completion_reward = {
+			army_experience = 15
+			RYL = {
+				add_equipment_to_stockpile = {
+					type = infantry_equipment
+					amount = 3250
+					producer = EMP
+				}
+			}
+			add_power_balance_value = {
+				id = RYL_power_balance
+				value = 0.05
+				tooltip_side = RYL_cham_side
+			}
+		}
+	}
+
+    focus = {
+		id = ryl_gobis_smuggling_operations
+		icon = GFX_goal_gobi_smuggling
+        prerequisite = { focus = ryl_dangerous_gambit }
+		x = 5
+		y = 3
+		cost = 7
+		search_filters = {  }
+
+		completion_reward = {
+			unlock_decision_category_tooltip = gobi_smuggling_dec_cat
+		}
+	}
+
+    focus = {
+		id = ryl_bail_follow_up_focus
+		icon = GFX_goal_generic_investments
+        prerequisite = { focus = ryl_bail_organas_support }
+		x = 2
+		y = 4
+		cost = 7
+		search_filters = { FOCUS_FILTER_INDUSTRY }
+
+		completion_reward = {
+			ALD = {
+				country_event = {
+					id = ryloth.10
+					days = 3
+				}
+			}
+			CRL = {
+				country_event = {
+					id = ryloth.10
+					days = 3
+				}
+			}
+			CHA = {
+				country_event = {
+					id = ryloth.10
+					days = 3
+				}
+			}
+		}
+	}
+
+    focus = {
+		id = ryl_gobi_follow_up_focus
+		icon = GFX_goal_generic_bunker_giant_ass_gun
+        prerequisite = { focus = ryl_gobis_smuggling_operations }
+		x = 6
+		y = 4
+		cost = 8
+		search_filters = { FOCUS_FILTER_INDUSTRY }
+
+		completion_reward = {
+			49 = {
+				add_building_construction = {
+					type = anti_air_building
+					level = 3
+					instant_build = yes
+				}
+			}
+			RYL = {
+				add_equipment_to_stockpile = {
+					type = anti_air_equipment
+					amount = 75
+					producer = RYE
+				}
+			}
+				
+			if = {
+				limit = {
+					has_dlc = "By Blood Alone"
+				}
+				RYL = {
+					hidden_effect = {
+						create_equipment_variant = {
+							name = "Scurrg H-6"
+							type = small_plane_airframe_2
+							allow_without_tech = yes
+							obsolete = no
+							modules = {
+								fixed_main_weapon_slot = light_mg_4x
+								fixed_auxiliary_weapon_slot_1 = bomb_locks
+								engine_type_slot = engine_2_1x
+								special_type_slot_1 = empty
+							}
+						}
+					}
+					add_equipment_to_stockpile = {
+						variant_name = "Scurrg H-6"
+						type = small_plane_airframe_2
+						amount = 25
+					}
+				}
+			}
+			else = {
+				add_equipment_to_stockpile = {
+				type = fighter_equipment_2
+				amount = 25
+				}
+			}
+			add_power_balance_value = {
+				id = RYL_power_balance
+				value = 0.05
+				tooltip_side = RYL_cham_side
+			}
+		}
+	}
+
+    focus = {
+		id = ryl_denounce_senator_taa
+		icon = GFX_goal_denounce_senator_taa
+        prerequisite = { focus = ryl_dangerous_gambit }
+		x = 4
+		y = 4
+		cost = 9
+		ai_will_do = { factor = 4 }
+		search_filters = { FOCUS_FILTER_POLITICAL }
+
+		completion_reward = {
+			news_event = {
+				id = valachord.26
+			}
+			add_ideas = { resistance_cell }
+			add_power_balance_value = {
+				id = RYL_power_balance
+				value = 0.2
+				tooltip_side = RYL_cham_side
+			}
+		}
+	}
+
+    focus = {
+		id = ryl_embrace_the_radicals
+		icon = GFX_goal_embrace_the_radicals_ryloth
+        prerequisite = { focus = ryl_denounce_senator_taa }
+        mutually_exclusive = { focus = ryl_stay_true }
+		x = 3
+		y = 5
+		cost = 4
+		search_filters = { FOCUS_FILTER_POLITICAL }
+
+		completion_reward = {
+			set_rule = {
+				desc = RYL_kamikaze
+				can_use_kamikaze_pilots = yes
+			}
+			hidden_effect = {
+				add_ideas = {
+					extremist_tactics
+				}
+				PAR = {
+					set_nationality = {
+						target_country = RYL
+						character = PAR_beezer_fortuna
+					}
+				}
+			}
+			add_ideas = { radicalist_cause }
+			custom_effect_tooltip = beezer_fortuna_switch
+			add_power_balance_value = {
+				id = RYL_power_balance
+				value = 0.2
+				tooltip_side = RYL_taa_side
+			}
+		}
+	}
+
+    focus = {
+		id = ryl_stay_true
+		icon = GFX_goal_stay_true_to_ryloth
+        prerequisite = { focus = ryl_denounce_senator_taa }
+        mutually_exclusive = { focus = ryl_embrace_the_radicals }
+		x = 5
+		y = 5
+		cost = 4
+		search_filters = { FOCUS_FILTER_POLITICAL FOCUS_FILTER_STABILITY }
+
+		completion_reward = {
+			add_ideas = { true_to_ryloth }
+			
+			set_politics = {
+				ruling_party = republican
+				election_frequency = 48
+				elections_allowed = yes
+			}
+			hidden_effect = {
+				add_country_leader_role = {
+					character = RYL_cham_syndulla
+					promote_leader = yes
+					country_leader = {
+						desc = "POLITICS_CHAM_DESC"
+						ideology = republican_subtype
+						expire = "3000.01.01.01"
+						traits = {
+							clone_war_hero
+							the_hammer_ryloth
+						}
+					}
+				}
+			}
+			
+			add_stability = 0.2
+			
+			add_power_balance_value = {
+				id = RYL_power_balance
+				value = 0.05
+				tooltip_side = RYL_cham_side
+			}
+		}
+	}
+
+    focus = {
+		id = ryl_border_conflicts
+		icon = GFX_goal_press_the_imperial_garrison
+        prerequisite = { focus = ryl_embrace_the_radicals focus = ryl_stay_true }
+		x = 4
+		y = 6
+		cost = 10
+		ai_will_do = { factor = 2 }
+		search_filters = { FOCUS_FILTER_ANNEXATION }
+
+		completion_reward = {
+		
+			add_timed_idea = {
+				idea = homeworld_defenders
+				days = 65
+			}
+			
+			start_border_war = {
+				change_state_after_war = yes
+				attacker = {
+					state = 48
+					num_provinces = 2
+					on_win = ryloth.4
+					on_lose = ryloth.5
+					on_cancel = ryloth.6
+					modifier = 0.33
+					dig_in_factor = 1
+					terrain_factor = 1.25
+				}
+				defender = {
+					state = 244
+					num_provinces = 1
+					terrain_factor = 0.5
+					on_win = ryloth.5
+					on_lose = ryloth.4
+					on_cancel = ryloth.6
+				}
+			}
+		}
+	}
+
+    focus = {
+		id = ryl_hijack_supply_shipments
+		icon = GFX_goal_generic_crate_blaster
+        prerequisite = { focus = ryl_bail_follow_up_focus }
+		x = 2
+		y = 6
+		cost = 9
+		search_filters = {  }
+
+		completion_reward = {
+			add_power_balance_value = {
+				id = RYL_power_balance
+				value = 0.05
+				tooltip_side = RYL_cham_side
+			}
+			add_equipment_to_stockpile = {
+				type = infantry_equipment
+				amount = 7500
+				producer = EMP
+			}
+			add_equipment_to_stockpile = {
+				type = support_equipment
+				amount = 3000
+				producer = EMP
+			}
+			add_equipment_to_stockpile = {
+				type = motorized_equipment
+				amount = 2500
+				producer = EMP
+			}
+		}
+	}
+
+    focus = {
+		id = ryl_plunder_the_battlefields
+		icon = GFX_goal_plunder_the_battlefields
+        prerequisite = { focus = ryl_gobi_follow_up_focus }
+		x = 6
+		y = 6
+		cost = 5
+		search_filters = { FOCUS_FILTER_RESEARCH }
+
+		completion_reward = {
+			add_equipment_to_stockpile = {
+				type = support_equipment
+				amount = 100
+				producer = EMP
+			}
+			add_equipment_to_stockpile = {
+				type = infantry_equipment
+				amount = 250
+				producer = EMP
+			}
+			add_equipment_to_stockpile = {
+				type = artillery_equipment
+				amount = 75
+				producer = EMP
+			}
+			add_tech_bonus = {
+				name = motorized_bonus
+				bonus = 0.2
+				uses = 1
+				technology = motorised_infantry
+			}
+			add_tech_bonus = {
+				name = armor_bonus
+				bonus = 0.5
+				uses = 1
+				category = armor
+			}
+			add_tech_bonus = {
+				name = fighter_bonus
+				bonus = 0.2
+				uses = 2
+				category = light_air
+			}
+		}
+	}
+
+    focus = {
+		id = ryl_imperial_armory_raids
+		icon = GFX_goal_generic_e11_crate
+        prerequisite = { focus = ryl_hijack_supply_shipments }
+		x = 1
+		y = 7
+		cost = 5
+		search_filters = { FOCUS_FILTER_RESEARCH }
+
+		completion_reward = {
+			add_tech_bonus = {
+				name = infantry_artillery_bonus
+				ahead_reduction = 0.5
+				uses = 1
+				category = infantry_weapons
+			}
+			add_tech_bonus = {
+				name = infantry_artillery_bonus
+				ahead_reduction = 0.2
+				uses = 1
+				category = infantry_weapons
+				category = artillery
+			}
+			add_tech_bonus = {
+				name = armor_bonus
+				bonus = 0.2
+				uses = 1
+				category = armor
+			}
+		}
+	}
+
+    focus = {
+		id = ryl_mass_recruitment_drive
+		icon = GFX_goal_mass_recruitment_drive
+        prerequisite = { focus = ryl_hijack_supply_shipments }
+        prerequisite = { focus = ryl_border_conflicts }
+		x = 3
+		y = 7
+		cost = 8
+		search_filters = { FOCUS_FILTER_INDUSTRY }
+
+		completion_reward = {
+			swap_ideas = {
+				remove_idea = RYL_dormant_industry
+				add_idea = RYL_dormant_industry_ii
+			}
+			add_manpower = 15000
+		}
+	}
+
+    focus = {
+		id = ryl_restore_order_clans
+		icon = GFX_goal_generic_hands_together
+        prerequisite = { focus = ryl_plunder_the_battlefields }
+        prerequisite = { focus = ryl_border_conflicts }
+		x = 5
+		y = 7
+		cost = 8
+		search_filters = { FOCUS_FILTER_POLITICAL }
+
+		completion_reward = {
+			add_power_balance_value = {
+				id = RYL_power_balance
+				value = 0.05
+				tooltip_side = RYL_cham_side
+			}
+			swap_ideas = {
+				remove_idea = RYL_fractured_clans
+				add_idea = RYL_fractured_clans_ii
+			}
+			add_stability = 0.1
+			add_political_power = 100
+		}
+	}
+
+    focus = {
+		id = ryl_sabotage_tie_platforms
+		icon = GFX_goal_generic_tie_defence_platform
+        prerequisite = { focus = ryl_plunder_the_battlefields }
+		x = 7
+		y = 7
+		cost = 6
+		search_filters = { FOCUS_FILTER_RESEARCH }
+
+		completion_reward = {
+			add_power_balance_value = {
+				id = RYL_power_balance
+				value = 0.05
+				tooltip_side = RYL_cham_side
+			}
+			add_tech_bonus = {
+				bonus = 1
+				uses = 1
+				category = cat_anti_air
+			}
+			add_tech_bonus = {
+				bonus = 0.2
+				uses = 1
+				category = light_air
+			}
+			47 = {
+				damage_building = {
+					type = air_base
+					damage = 5
+				}
+			}
+		}
+	}
+
+    focus = {
+		id = ryl_reignite_twiilek_industry
+		icon = GFX_goal_valachord_generic_production
+        prerequisite = { focus = ryl_imperial_armory_raids }
+        prerequisite = { focus = ryl_mass_recruitment_drive }
+		x = 2
+		y = 8
+		cost = 10
+		search_filters = { FOCUS_FILTER_INDUSTRY }
+
+		completion_reward = {
+		
+			add_research_slot = 1
+			remove_ideas = {
+				RYL_dormant_industry_ii
+			}
+			add_power_balance_value = {
+				id = RYL_power_balance
+				value = 0.1
+				tooltip_side = RYL_cham_side
+			}
+			
+		}
+	}
+
+    focus = {
+		id = ryl_press_the_imperial_garrison
+		icon = GFX_goal_flag_burning_empire
+        prerequisite = { focus = ryl_border_conflicts }
+		x = 4
+		y = 8
+		cost = 10
+		ai_will_do = { factor = 4 }
+		search_filters = { FOCUS_FILTER_ANNEXATION }
+		
+		available = {
+			OR = {
+				has_war_with = RYE
+				power_balance_value = {
+					id = RYL_power_balance
+					value > 0.75
+				}
+			}
+		}
+
+		completion_reward = {
+			
+			add_timed_idea = {
+				idea = homeworld_defenders
+				days = 180
+			}
+			if = {
+				limit = {
+					NOT = { has_war_with = RYE }
+				}
+				
+				declare_war_on = {
+					target = RYE
+					type = take_core_state
+				}
+			}
+		}
+	}
+
+    focus = {
+		id = ryl_under_one_banner
+		icon = GFX_goal_under_one_cause
+        prerequisite = { focus = ryl_restore_order_clans }
+        prerequisite = { focus = ryl_sabotage_tie_platforms }
+		x = 6
+		y = 8
+		cost = 10
+		search_filters = { FOCUS_FILTER_POLITICAL }
+
+		completion_reward = {
+			remove_ideas = {
+				RYL_fractured_clans_ii
+			}
+			add_power_balance_value = {
+				id = RYL_power_balance
+				value = 0.25
+				tooltip_side = RYL_cham_side
+			}
+		}
+	}
+
+    focus = {
+		id = ryl_rally_the_clans
+		icon = GFX_goal_rally_the_clans_of_kalauun
+        prerequisite = { focus = ryl_press_the_imperial_garrison }
+		x = 3
+		y = 9
+		cost = 7
+		search_filters = { FOCUS_FILTER_MANPOWER }
+		
+		available = {
+			controls_state = 48
+		}
+
+		completion_reward = {
+			add_manpower = 10000
+		}
+	}
+
+    focus = {
+		id = ryl_nabat_freedom_fighters
+		icon = GFX_goal_nabat_freedom_fighters
+        prerequisite = { focus = ryl_press_the_imperial_garrison }
+		x = 5
+		y = 9
+		cost = 7
+		search_filters = { FOCUS_FILTER_MANPOWER }
+		
+		available = {
+			controls_state = 47
+		}
+
+		completion_reward = {
+			add_manpower = 10000
+		}
+	}
+	
+	focus = {
+		id = ryl_fate_of_ryloth
+		icon = GFX_goal_befriend_ryloth
+        prerequisite = { focus = ryl_nabat_freedom_fighters }
+		prerequisite = { focus = ryl_rally_the_clans }
+		x = 4
+		y = 10
+		cost = 10
+		search_filters = { FOCUS_FILTER_POLITICAL FOCUS_FILTER_RESEARCH }
+
+		completion_reward = {
+			add_research_slot = 1
+			add_stability = 0.15
+			add_war_support = -0.25
+			set_major = yes
+			remove_power_balance = {
+				id = RYL_power_balance
+			}
+			country_event = {
+				id = ryloth.13
+			}
+			set_cosmetic_tag = RYL_ryloth
+		}
+	}
+
+    #### ARMY TREE ####
+
+    focus = {
+		id = ryl_legacy_freedom_fighters
+		icon = GFX_goal_legacy_of_freedom_fighters
+		x = 11
+		y = 0
+		cost = 5
+		search_filters = { FOCUS_FILTER_AIR_XP FOCUS_FILTER_ARMY_XP FOCUS_FILTER_NAVY_XP }
+
+		completion_reward = {
+			army_experience = 25
+			navy_experience = 25
+			air_experience = 25
+			add_doctrine_cost_reduction = {
+				cost_reduction = 0.5
+				uses = 1
+				category = land_doctrine
+			}
+		}
+	}
+
+    focus = {
+		id = ryl_blurrg_focused_divisions
+		icon = GFX_goal_big_dawg
+        prerequisite = { focus = ryl_legacy_freedom_fighters }
+		x = 9
+		y = 1
+		cost = 8
+		search_filters = { FOCUS_FILTER_MANPOWER }
+
+		completion_reward = {
+			49 = {
+				create_unit = { division = "name = \"Blurrglry\" division_template = \"Blurrg Lance\" start_experience_factor = 0.5" owner = RYL }
+				create_unit = { division = "name = \"Blurrglry\" division_template = \"Blurrg Lance\" start_experience_factor = 0.5" owner = RYL }
+			}
+		}
+	}
+
+    focus = {
+		id = ryl_tales_of_the_jedi
+		icon = GFX_goal_tales_of_the_jedi
+        prerequisite = { focus = ryl_legacy_freedom_fighters }
+		x = 11
+		y = 1
+		cost = 8
+		search_filters = {  }
+
+		completion_reward = {
+			country_event = {
+				id = ryloth.15
+			}
+			add_ideas = {
+				tales_of_the_jedi
+			}
+		}
+	}
+
+    focus = {
+		id = ryl_scraps_clone_wars
+		icon = GFX_goal_tacticool_droid
+        prerequisite = { focus = ryl_legacy_freedom_fighters }
+		x = 13
+		y = 1
+		cost = 8
+		search_filters = { FOCUS_FILTER_INDUSTRY }
+
+		completion_reward = {
+			random_owned_controlled_state = {
+				limit = {
+					free_building_slots = {
+						building = arms_factory
+						size > 0
+						include_locked = yes
+					}
+				}
+				add_extra_state_shared_building_slots = 2
+				add_building_construction = {
+					type = arms_factory
+					level = 1
+					instant_build = yes
+				}			
+			}
+			add_tech_bonus = {
+				name = armor_bonus
+				bonus = 0.35
+				uses = 2
+				category = armor
+			}
+			add_tech_bonus = {
+				name = fighter_bonus
+				bonus = 0.35
+				uses = 1
+				category = light_air
+			}
+		}
+	}
+	
+	focus = {
+		id = ryl_organized_military
+		icon = GFX_goal_alderaan_infantry_guy
+        prerequisite = { focus = ryl_blurrg_focused_divisions }
+		mutually_exclusive = { focus = ryl_militia }
+		x = 8
+		y = 2
+		cost = 5
+		search_filters = { }
+
+		completion_reward = {
+			add_doctrine_cost_reduction = {
+				cost_reduction = 0.5
+				uses = 3
+				category = cat_mobile_warfare
+			}
+		}
+	}
+	focus = {
+		id = ryl_militia
+		icon = GFX_goal_generic_rebel_infantry
+        prerequisite = { focus = ryl_blurrg_focused_divisions }
+		mutually_exclusive = { focus = ryl_organized_military }
+		x = 10
+		y = 2
+		cost = 5
+		search_filters = { }
+
+		completion_reward = {
+			add_doctrine_cost_reduction = {
+				cost_reduction = 0.5
+				uses = 3
+				category = cat_superior_firepower
+			}
+		}
+	}
+
+    focus = {
+		id = ryl_chams_pecker
+		icon = GFX_goal_generic_cis_artillery
+        prerequisite = { focus = ryl_scraps_clone_wars }
+		x = 13
+		y = 2
+		cost = 10
+		search_filters = {  }
+
+		completion_reward = {
+			if = {
+				limit = {
+					has_dlc = "No Step Back"
+				}
+				set_technology = {
+					railway_gun = 1
+				}
+				if = {
+					limit = {
+						has_global_flag = sus_mode
+					}
+					add_equipment_to_stockpile = {
+						type = railway_gun_equipment_1
+						amount = 1
+					}
+					create_railway_gun = {
+						equipment = railway_gun_equipment_1
+						name = "Cham's Pecker"
+						location = 297
+					}
+				}
+				if = {
+					limit = {
+						NOT = { has_global_flag = sus_mode }
+					}
+					add_equipment_to_stockpile = {
+						type = railway_gun_equipment_1
+						amount = 1
+					}
+					create_railway_gun = {
+						equipment = railway_gun_equipment_1
+						name = "Ma-allesh"
+						location = 297
+					}
+				}
+			}
+			
+			if = {
+				limit = {
+					NOT = { has_dlc = "No Step Back" }
+				}
+				
+				add_equipment_to_stockpile = {
+					type = artillery_equipment
+					amount = 200
+					producer = RYL
+				}
+				
+			}
+			
+		}
+	}
+	
+	focus = {
+		id = ryl_fortification_of_ryloth
+		icon = GFX_goal_fortify_ryloth
+        prerequisite = { focus = ryl_organized_military focus = ryl_militia }
+		x = 9
+		y = 3
+		cost = 8
+		search_filters = {  }
+
+		completion_reward = {
+			49 = {
+				add_building_construction = {
+					type = bunker
+					level = 3
+					instant_build = yes
+					province = 945
+				}
+				add_building_construction = {
+					type = coastal_bunker
+					level = 3
+					instant_build = yes
+					province = 945
+				}
+			}
+		}
+	}
+	
+	focus = {
+		id = ryl_retrofitted_guns
+		icon = GFX_goal_jawa_gun
+        prerequisite = { focus = ryl_chams_pecker }
+		prerequisite = { focus = ryl_tales_of_the_jedi }
+		x = 12
+		y = 3
+		cost = 4
+		search_filters = { FOCUS_FILTER_RESEARCH }
+
+		completion_reward = {
+			add_equipment_to_stockpile = {
+				type = infantry_equipment
+				amount = 1500
+				producer = RYL
+			}
+			add_tech_bonus = {
+				bonus = 0.3
+				uses = 2
+				category = infantry_tech
+			}
+		}
+	}
+	
+	### NAVY TREE ###
+	
+	focus = {
+		id = ryl_appeal_alderaanian_naval_aid
+		icon = GFX_goal_generic_destroyer_2
+		x = 16
+		y = 0
+		cost = 7
+		search_filters = { }
+
+		completion_reward = {
+			if = {
+				limit = { has_dlc = "Man the Guns" }
+				hidden_effect = {
+					create_ship = {
+						type = ship_hull_light_2
+						equipment_variant = "Hammerhead Class"
+						creator = ALD
+					}
+					create_ship = {
+						type = ship_hull_light_2
+						equipment_variant = "Hammerhead Class"
+						creator = ALD
+					}
+					create_ship = {
+						type = ship_hull_light_2
+						equipment_variant = "Hammerhead Class"
+						creator = ALD
+					}
+					create_ship = {
+						type = ship_hull_light_2
+						equipment_variant = "Hammerhead Class"
+						creator = ALD
+					}
+				}
+				custom_effect_tooltip = spawn_alderaan_ships
+			}
+		}
+	}
+	
+	focus = {
+		id = ryl_purchase_old_ships
+		icon = GFX_goal_generic_vcx_100
+		x = 15
+		y = 1
+		cost = 5
+		prerequisite = { focus = ryl_appeal_alderaanian_naval_aid }
+		search_filters = { }
+
+		available = { has_political_power > 49 }
+
+		completion_reward = {
+			hidden_effect = {
+				create_equipment_variant = {
+					name = "YT-1300"
+					type = ship_hull_submarine_1
+					obsolete = yes
+					modules = {
+						fixed_ship_torpedo_slot = ship_torpedo_sub_1
+						fixed_ship_engine_slot = sub_ship_engine_1
+					}
+				}
+			}
+			add_political_power = -50
+			create_ship = {
+				type = ship_hull_submarine_1
+				equipment_variant = "YT-1300"
+				creator = RYL
+			}
+			create_ship = {
+				type = ship_hull_submarine_1
+				equipment_variant = "YT-1300"
+				creator = RYL
+			}
+		}
+	}
+	
+	focus = {
+		id = ryl_rag_tag_freighters
+		icon = GFX_goal_generic_yt-1300
+		x = 17
+		y = 1
+		cost = 5
+		prerequisite = { focus = ryl_appeal_alderaanian_naval_aid }
+		search_filters = { FOCUS_FILTER_RESEARCH FOCUS_FILTER_NAVY_XP }
+
+		completion_reward = {
+			add_tech_bonus = {
+				bonus = 0.5
+				uses = 1
+				category = ss_tech
+			}
+			navy_experience = 10
+		}
+	}
+	
+	focus = {
+		id = ryl_imperial_flight_schools
+		icon = GFX_goal_generic_base2
+		x = 19
+		y = 1
+		cost = 7
+		prerequisite = { focus = ryl_appeal_alderaanian_naval_aid }
+		search_filters = { FOCUS_FILTER_RESEARCH FOCUS_FILTER_AIR_XP }
+
+		completion_reward = {
+			add_tech_bonus = {
+				bonus = 0.2
+				uses = 3
+				category = light_air
+				category = medium_air
+				category = heavy_air
+			}
+			air_experience = 10
+		}
+	}
+	
+	focus = {
+		id = ryl_lessons_in_supply_raiding
+		icon = GFX_goal_generic_gonk
+		x = 16
+		y = 2
+		cost = 7
+		prerequisite = { focus = ryl_purchase_old_ships }
+		prerequisite = { focus = ryl_rag_tag_freighters }
+		search_filters = {  }
+
+		completion_reward = {
+			add_ideas = {
+				convoy_raiding
+			}
+		}
+	}
+	
+	focus = {
+		id = ryl_begin_local_ship_production
+		icon = GFX_goal_generic_mining_space_station
+		x = 18
+		y = 3
+		cost = 10
+		prerequisite = { focus = ryl_lessons_in_supply_raiding }
+		prerequisite = { focus = ryl_imperial_flight_schools }
+		search_filters = {  }
+
+		completion_reward = {
+			remove_ideas = {
+				nonexistent_ship_production
+			}
+			add_timed_idea = {
+				idea = kickstart_ship_production
+				days = 120
+			}
+			random_owned_controlled_state = {
+				limit = {
+					is_coastal = yes
+					free_building_slots = {
+						building = dockyard
+						size > 1
+						include_locked = yes
+					}
+				}
+				add_extra_state_shared_building_slots = 1
+				add_building_construction = {
+					type = dockyard
+					level = 1
+					instant_build = yes
+				}
+			}
+		}
+	}
+
+	############
+	# RIM TREE #
+	############
+	
+	#focus = {
+	#	id = ryl_regained_independence
+	#	icon = GFX_goal_ryloth_regained_independence
+	#	x = 25
+	#	y = 0
+	#	cost = 2
+	#	search_filters = { FOCUS_FILTER_STABILITY }
+	#
+	#	completion_reward = {
+	#		custom_effect_tooltip = ryl_regained_independence_tt
+	#		add_political_power = 25
+	#		stability_factor = 0.05
+	#	}
+	#}
+	
+	#focus = {
+	#	id = ryl_seizing_imperial_factories
+	#	icon = GFX_goal_unknown
+	#	x = -3
+	#	y = 1
+	#	cost = 8
+	#	search_filters = { FOCUS_FILTER_INDUSTRY }
+	#	
+	#	available = {
+	#		47 = {
+	#			is_owned_and_controlled_by = RYL
+	#		}
+	#	}
+	#	
+	#	prerequisite = { focus = ryl_regained_independence }
+	#	relative_position_id = ryl_regained_independence
+	#	
+	#	completion_reward = {
+	#		47 = {
+	#			add_extra_state_shared_building_slots = 2
+	#			add_building_construction = {
+	#				type = arms_factory
+	#				level = 1
+	#				instant_build = yes
+	#			}
+	#			add_building_construction = {
+	#				type = arms_factory
+	#				level = 1
+	#				instant_build = yes
+	#			}
+	#		}
+	#	}
+	#}
+
+	#focus = {
+	#	id = ryl_fate_of_taa
+	#	icon = GFX_goal_denounce_senator_taa
+	#	x = 0
+	#	y = 1
+	#	cost = 2
+	#	search_filters = { FOCUS_FILTER_POLITICAL }
+	#
+	#	prerequisite = { focus = ryl_regained_independence }
+	#	relative_position_id = ryl_regained_independence
+	#
+	#	completion_reward = {
+	#
+	#	}
+	#}
+
+	#focus = {
+	#	id = ryl_senator_yendor
+	#	icon = GFX_goal_rothana_shipyards
+	#	x = -1
+	#	y = 2
+	#	cost = 8
+	#	search_filters = { FOCUS_FILTER_POLITICAL }
+	#	
+	#	available = {
+	#
+	#	}
+	#	
+	#	prerequisite = { focus = ryl_fate_of_taa }
+	#	mutually_exclusive = { focus = ryl_senator_syndulla }
+	#	relative_position_id = ryl_regained_independence
+	#
+	#	completion_reward = {
+	#
+	#	}
+	#}
+	
+	#focus = {
+	#	id = ryl_senator_syndulla
+	#	icon = GFX_goal_rothana_factories
+	#	x = 1
+	#	y = 2
+	#	cost = 8
+	#	search_filters = { FOCUS_FILTER_INDUSTRY }
+	#	
+	#	available = {
+	#	
+	#	}
+	#	
+	#	prerequisite = { focus = ryl_fate_of_taa }
+	#	mutually_exclusive = { focus = ryl_senator_yendor }
+	#	relative_position_id = ryl_regained_independence
+	#
+	#	completion_reward = {
+	#		52 = {
+	#			add_extra_state_shared_building_slots = 3
+	#			add_building_construction = {
+	#				type = industrial_complex
+	#				level = 1
+	#				instant_build = yes
+	#			}
+	#			add_building_construction = {
+	#				type = arms_factory
+	#				level = 1
+	#				instant_build = yes
+	#			}
+	#			add_building_construction = {
+	#				type = arms_factory
+	#				level = 1
+	#				instant_build = yes
+	#			}
+	#		}
+	#	}
+	#}
+}

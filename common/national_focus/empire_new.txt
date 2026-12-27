@@ -1,0 +1,3120 @@
+focus_tree = {
+	id = empire_tree_new
+	
+	country = {
+		factor = 0
+		
+		modifier = {
+			add = 15
+			tag = EMP
+		}
+	}
+	
+	continuous_focus_position = { x = 50 y = 2400 }
+	
+	################################
+	#EMPIRE POLITICAL TREE - TARKIN#
+	################################
+	
+	focus = {
+		id = EMP_rule_by_fear
+		icon = GFX_goal_rule_by_fear
+		x = 7
+		y = 1
+		cost = 5
+		
+		search_filters = { FOCUS_FILTER_POLITICAL }
+		
+		ai_will_do = {
+			factor = 10
+		}
+		
+		available = {
+			OR = {
+				MIM = { OR = { is_subject_of = EMP is_subject_of = ORA } }
+				AND = {
+					OR = { owns_state = 146 ORA = { owns_state = 146 is_subject_of = EMP } }
+					OR = { owns_state = 147 ORA = { owns_state = 147 is_subject_of = EMP } }
+					NOT = {
+						country_exists = MIM
+					}
+				}
+				
+			}
+			has_country_flag = empire_disband_senate
+			
+		}
+		
+		completion_reward = {
+			add_political_power = 100
+			add_ideas = {
+				EMP_emperor_palpatine
+			}
+			# a Outer Rim decide se entrega o Tarkin (events\ora_tarkin.txt)
+			if = {
+				limit = { country_exists = ORA }
+				custom_effect_tooltip = EMP_ask_for_tarkin_tt
+				hidden_effect = {
+					ORA = { country_event = { id = ora_tarkin.1 } }
+				}
+			}
+			else = {
+				promote_character = EMP_wilhuff_tarkin
+			}
+		}
+	}
+	
+	focus = {
+		id = EMP_expand_tarkin_doct
+		icon = GFX_goal_expand_tarkin_doctrine
+		x = 7
+		y = 2
+		cost = 5
+		prerequisite = { focus = EMP_rule_by_fear }
+		
+		search_filters = { FOCUS_FILTER_POLITICAL }
+		
+		completion_reward = {
+			swap_ideas = {
+				remove_idea = capital_ship_dedication
+				add_idea = tarkin_doctrine_ii
+			}
+			add_research_slot = 1
+		}
+	}
+	focus = {
+		id = EMP_develop_worlds
+		icon = GFX_goal_develop_worlds
+		x = 9
+		y = 2
+		cost = 5
+		prerequisite = { focus = EMP_rule_by_fear }
+		
+		search_filters = { FOCUS_FILTER_INDUSTRY FOCUS_FILTER_POLITICAL }
+		
+		completion_reward = {
+			custom_effect_tooltip = develop_worlds
+			EMP = {
+				set_variable = {
+					var = EMP_worlds_developed
+					value = 0
+				}
+			}
+		}
+	}
+	focus = {
+		id = EMP_deal_with_the_hutts
+		icon = GFX_goal_toast
+		x = -2
+		y = 1
+		cost = 5
+		prerequisite = { focus = EMP_rule_by_fear }
+		relative_position_id = EMP_rule_by_fear
+		
+		search_filters = { FOCUS_FILTER_POLITICAL }
+		
+		ai_will_do = {
+			factor = 1
+		}
+
+		completion_reward = {
+			custom_effect_tooltip = empire_hutt_deal
+			hidden_effect = {
+				HUT = {
+					country_event = {
+						id = empire.1
+					}
+				}
+			}
+		}
+	}
+	focus = {
+		id = EMP_improve_bureaucracy
+		icon = GFX_goal_empire_senate_scale
+		x = -1
+		y = 2
+		cost = 5
+		prerequisite = { focus = EMP_expand_tarkin_doct }
+		prerequisite = { focus = EMP_develop_worlds }
+		relative_position_id = EMP_rule_by_fear
+		
+		search_filters = { FOCUS_FILTER_POLITICAL }
+		
+		completion_reward = {
+			swap_ideas = {
+				remove_idea = overextended_administration
+				add_idea = EMP_burdened_bureaucracy
+			}
+		}
+	}
+	
+	focus = {
+		id = EMP_unity_under_one_emperor
+		icon = GFX_goal_imperial_tie_pilot
+		x = 1
+		y = 2
+		cost = 5
+		prerequisite = { focus = EMP_expand_tarkin_doct }
+		prerequisite = { focus = EMP_develop_worlds }
+		relative_position_id = EMP_rule_by_fear
+		
+		search_filters = { FOCUS_FILTER_POLITICAL }
+		
+		completion_reward = {
+			add_power_balance_value = {
+				id = EMP_power_balance
+				value = 0.1
+				tooltip_side = EMP_emperor_side
+			}
+		}
+	}
+	focus = {
+		id = EMP_reinforce_kashyyyk
+		icon = GFX_goal_kashyyyk_midnight_raids
+		x = 10
+		y = 3
+		cost = 5
+		prerequisite = { focus = EMP_expand_tarkin_doct }
+		prerequisite = { focus = EMP_develop_worlds }
+		
+		search_filters = { FOCUS_FILTER_MANPOWER FOCUS_FILTER_POLITICAL }
+		
+		completion_reward = {
+			KAE = {
+				add_equipment_to_stockpile = {
+					type = infantry_equipment
+					amount = 2500
+					producer = EMP
+				}
+				add_equipment_to_stockpile = {
+					type = support_equipment
+					amount = 1000
+					producer = EMP
+				}
+				143 = {
+					create_unit = { division = "name = \"313th Stormtrooper Legion\" division_template = \"Stormtrooper Legion\" start_experience_factor = 0.2"  owner = EMP }
+				}
+				141 = {
+					create_unit = { division = "name = \"842nd Infantry Division\" division_template = \"Imperial Regular\" start_experience_factor = 0.2"  owner = EMP }
+				}
+				144 = {
+					create_unit = { division = "name = \"683rd Infantry Division\" division_template = \"Imperial Regular\" start_experience_factor = 0.2"  owner = EMP }
+				}
+			}
+		}
+	}
+	focus = {
+		id = EMP_ryloth_terror_campaign
+		icon = GFX_goal_ryloth_terror_campaign
+		x = -3
+		y = 2
+		cost = 5
+		prerequisite = { focus = EMP_deal_with_the_hutts }
+		prerequisite = { focus = EMP_expand_tarkin_doct }
+		relative_position_id = EMP_rule_by_fear
+		
+		search_filters = { FOCUS_FILTER_POLITICAL FOCUS_FILTER_MANPOWER }
+		
+		completion_reward = {
+			RYE = {
+				add_political_power = 150
+			}
+		}
+	}
+	focus = {
+		id = EMP_conscript_imperial_convicts
+		icon = GFX_goal_slave_labor
+		x = 2
+		y = 3
+		cost = 5
+		prerequisite = { focus = EMP_reinforce_kashyyyk }
+		prerequisite = { focus = EMP_unity_under_one_emperor }
+		relative_position_id = EMP_rule_by_fear
+		
+		search_filters = { FOCUS_FILTER_INDUSTRY }
+		
+		completion_reward = {
+			add_ideas = {
+				EMP_penal_labor
+			}
+			add_resource = {
+				type = tungsten
+				amount = 8
+				state = 141
+			}
+			add_resource = {
+				type = chromium
+				amount = 8
+				state = 144
+			}
+		}
+	}
+	focus = {
+		id = EMP_exploit_the_doonium_mines
+		icon = GFX_goal_valachord_generic_production
+		x = -2
+		y = 3
+		cost = 5
+		prerequisite = { focus = EMP_ryloth_terror_campaign }
+		prerequisite = { focus = EMP_improve_bureaucracy }
+		relative_position_id = EMP_rule_by_fear
+		
+		search_filters = { FOCUS_FILTER_INDUSTRY }
+		
+		completion_reward = {
+			add_resource = {
+				type = steel
+				amount = 23
+				state = 48
+			}
+			add_resource = {
+				type = steel
+				amount = 18
+				state = 47
+			}
+		}
+	}
+	focus = {
+		id = EMP_galactic_wide_domination
+		icon = GFX_goal_supply_empire
+		x = 0
+		y = 3
+		cost = 5
+		prerequisite = { focus = EMP_improve_bureaucracy }
+		prerequisite = { focus = EMP_unity_under_one_emperor }
+		relative_position_id = EMP_rule_by_fear
+		
+		search_filters = { FOCUS_FILTER_POLITICAL }
+		
+		completion_reward = {
+			add_power_balance_value = {
+				id = EMP_power_balance
+				value = 0.10
+				tooltip_side = EMP_emperor_side
+			}
+			if = {
+				limit = {
+					or = {
+						has_idea = extensive_conscription					
+						has_idea = service_by_requirement
+						has_idea = all_adults_serve
+						has_idea = scraping_the_barrel						
+					}
+				}
+				add_political_power = 150
+			}
+			else = {
+				add_ideas = extensive_conscription
+			}
+			if = {
+				limit = {
+					has_war_support < 0.25
+				}
+				add_war_support = 0.1
+			}			
+		}
+	}
+	focus = {
+		id = EMP_results_of_project_harvester
+		icon = GFX_goal_results_of_project_harvester
+		x = 0
+		y = 4
+		cost = 5
+		prerequisite = { focus = EMP_galactic_wide_domination }
+		relative_position_id = EMP_rule_by_fear
+		
+		search_filters = { FOCUS_FILTER_EMP_SPECIALPROJ }
+		
+		completion_reward = {
+			show_unit_leaders_tooltip = EMP_grand_inquisitor
+		}
+	}
+	focus = {
+		id = EMP_investigate_organas
+		icon = GFX_goal_investigate_the_organas
+		x = -2
+		y = 5
+		cost = 5
+		prerequisite = { focus = EMP_results_of_project_harvester }
+		relative_position_id = EMP_rule_by_fear
+		
+		search_filters = { FOCUS_FILTER_EMP_SENATE }
+		
+		ai_will_do = {
+			factor = 1
+		}
+
+		completion_reward = {
+			add_power_balance_value = {
+				id = EMP_power_balance
+				value = 0.05
+				tooltip_side = EMP_emperor_side
+			}
+			ALD = {
+				add_timed_idea = {
+					idea = isb_survelliance
+					days = 90
+				}
+			}
+		}
+	}
+	focus = {
+		id = EMP_shadow_mothma
+		icon = GFX_goal_shadow_mothma_movements
+		x = 0
+		y = 5
+		cost = 5
+		prerequisite = { focus = EMP_results_of_project_harvester }
+		relative_position_id = EMP_rule_by_fear
+		
+		search_filters = { FOCUS_FILTER_EMP_SENATE }
+		
+		ai_will_do = {
+			factor = 1
+		}
+
+		completion_reward = {
+			add_power_balance_value = {
+				id = EMP_power_balance
+				value = 0.05
+				tooltip_side = EMP_emperor_side
+			}
+			CHA = {
+				add_timed_idea = {
+					idea = isb_survelliance
+					days = 90
+				}
+			}
+		}
+	}
+	focus = {
+		id = EMP_stalk_the_maverick
+		icon = GFX_goal_stalk_the_maverick
+		x = 2
+		y = 5
+		cost = 5
+		prerequisite = { focus = EMP_results_of_project_harvester }
+		relative_position_id = EMP_rule_by_fear
+		
+		search_filters = { FOCUS_FILTER_EMP_SENATE }
+		
+		ai_will_do = {
+			factor = 1
+		}
+
+		completion_reward = {
+			add_power_balance_value = {
+				id = EMP_power_balance
+				value = 0.05
+				tooltip_side = EMP_emperor_side
+			}
+			CRL = {
+				add_timed_idea = {
+					idea = isb_survelliance
+					days = 90
+				}
+			}
+		}
+	}
+
+	focus = {
+		id = EMP_martial_law_on_jedha
+		icon = GFX_goal_martial_law_jedha
+		x = -1
+		y = 7
+		cost = 5
+		prerequisite = { focus = EMP_crystal_caves_of_jedha }
+		mutually_exclusive = { focus = EMP_incursion_for_gerrera }
+		relative_position_id = EMP_rule_by_fear
+		
+		search_filters = { FOCUS_FILTER_POLITICAL }
+		
+		ai_will_do = {
+			factor = 5
+		}
+
+		completion_reward = {
+			country_event = {
+				id = empire.9
+			}
+		}
+	}
+	focus = {
+		id = EMP_incursion_for_gerrera
+		icon = GFX_goal_incursion_for_gerrera
+		x = 1
+		y = 7
+		cost = 5
+		prerequisite = { focus = EMP_crystal_caves_of_jedha }
+		mutually_exclusive = { focus = EMP_martial_law_on_jedha }
+		relative_position_id = EMP_rule_by_fear
+		
+		search_filters = { FOCUS_FILTER_POLITICAL FOCUS_FILTER_ANNEXATION }
+		
+		ai_will_do = {
+			factor = 2
+		}
+
+		completion_reward = {
+			country_event = {
+				id = empire.5
+			}
+		}
+	}
+	focus = {
+		id = EMP_a_day_long_remembered
+		icon = GFX_goal_long_remembered
+		x = 0
+		y = 8
+		cost = 5
+		prerequisite = { focus = EMP_martial_law_on_jedha focus = EMP_incursion_for_gerrera }
+		relative_position_id = EMP_rule_by_fear
+		
+		search_filters = { FOCUS_FILTER_EMP_DEATHSTAR }
+		
+		ai_will_do = { factor = 1000 }
+		
+		bypass = { ALD = { has_completed_focus = REB_yavin_gambit } }
+		
+		available = {
+			
+			has_idea = EMP_has_death_star
+			date > 999.01.01
+			custom_trigger_tooltip = {
+				tooltip = day_long_remembered_tt
+				check_variable = {
+					var = emp_stardust_completion
+					value = 100
+					compare = greater_than_or_equals
+				}
+			}
+			
+		}
+		
+		completion_reward = {
+			custom_effect_tooltip = destroy_jedha
+			hidden_effect = {
+				news_event = {
+					id = valachord.2
+				}
+				goto_state = 69
+				YYY = {
+					transfer_state = 69
+				}
+				if = {
+					limit = {
+						has_idea = urban_terrorists
+					}
+					remove_ideas = { urban_terrorists }
+				}
+				PAR = {
+					country_event = {
+					id = saws_partisans.22
+					}
+				}
+				launch_nuke = {
+					province = 667
+				}
+				69 = {
+					remove_claim_by = PAR
+					teleport_armies = {
+						limit = { always = yes }
+						to_state = 70
+					}
+				}
+			}
+		}
+	}
+	focus = {
+		id = EMP_seize_estates
+		icon = GFX_goal_generic_datapad
+		x = -2
+		y = 9
+		cost = 5
+		prerequisite = { focus = EMP_a_day_long_remembered }
+		relative_position_id = EMP_rule_by_fear
+		
+		search_filters = { FOCUS_FILTER_INDUSTRY }
+		
+		completion_reward = {
+			add_offsite_building = {
+				type = arms_factory
+				level = 1
+			}
+			add_offsite_building = {
+				type = industrial_complex
+				level = 1
+			}
+		}
+	}
+	focus = {
+		id = EMP_outer_rim_refineries
+		icon = GFX_goal_imperial_refinery
+		x = -3
+		y = 10
+		cost = 5
+		prerequisite = { focus = EMP_seize_estates }
+		relative_position_id = EMP_rule_by_fear
+		
+		search_filters = { FOCUS_FILTER_INDUSTRY }
+		
+		completion_reward = {
+			159 = {
+				add_extra_state_shared_building_slots = 2
+				add_building_construction = {
+					type = industrial_complex
+					level = 1
+					instant_build = yes
+				}
+			}
+			add_resource = {
+				type = steel
+				amount = 5
+				state = 159
+			}
+			add_resource = {
+				type = steel
+				amount = 9
+				state = 203
+			}
+			add_resource = {
+				type = steel
+				amount = 11
+				state = 124
+			}
+		}
+	}
+	focus = {
+		id = EMP_you_may_fire_when_ready
+		icon = GFX_goal_fire_when_ready
+		x = 0
+		y = 9
+		cost = 10
+		prerequisite = { focus = EMP_a_day_long_remembered }
+		relative_position_id = EMP_rule_by_fear
+		
+		ai_will_do = { factor = 10 }
+		
+		search_filters = { FOCUS_FILTER_EMP_DEATHSTAR }
+		
+		bypass = { ALD = { has_completed_focus = REB_yavin_gambit } }
+		
+		available = {
+			has_completed_focus = EMP_dissolve_senate
+			date > 1000.01.01
+			has_idea = EMP_has_death_star
+			#has_country_flag = EMP_leia_captured #Perhaps another way to stall the Empire player? Could potentially be a pain in the ass though..
+		}
+		
+		completion_reward = {
+			custom_effect_tooltip = destroy_alderaan
+			hidden_effect = {
+				add_named_threat = {
+					threat = 50
+					name = destruction_of_alderaan
+				}
+				news_event = {
+					id = valachord.1
+				}
+				ALD = {
+					country_event = {
+						id = alderaan.21
+					}
+				}
+				#if = {
+					#limit = {
+					#	ALD = {
+					#		has_country_leader = ALD_bail_organa
+					#	}
+					#}
+					ALD = {
+						kill_country_leader = yes
+					}
+				#}
+				goto_state = 91
+				YYY = {
+					transfer_state = 90
+					transfer_state = 91
+					transfer_state = 92
+				}
+				90 = {
+					remove_core_of = ALD
+					teleport_armies = {
+						limit = { always = yes }
+						to_state = 104
+					}
+				}
+				91 = {
+					remove_core_of = ALD
+					teleport_armies = {
+						limit = { always = yes }
+						to_state = 104
+					}
+				}
+				92 = {
+					remove_core_of = ALD
+					teleport_armies = {
+						limit = { always = yes }
+						to_state = 104
+					}
+				}
+				launch_nuke = {
+					province = 726
+				}
+				launch_nuke = {
+					province = 882
+				}
+				launch_nuke = {
+					province = 926
+				}
+				launch_nuke = {
+					province = 775
+				}
+			}
+		}
+	}
+	focus = {
+		id = EMP_kuat_licencing_agreement
+		icon = GFX_goal_kuat_deal
+		x = 2
+		y = 9
+		cost = 5
+		prerequisite = { focus = EMP_a_day_long_remembered }
+		relative_position_id = EMP_rule_by_fear
+		
+		search_filters = { FOCUS_FILTER_INDUSTRY }
+		
+		completion_reward = {
+			navy_experience = 25
+			add_timed_idea = {
+				days = 90
+				idea = kuat_licence
+			}
+		}
+	}
+	focus = {
+		id = EMP_authorize_operation_swarm
+		icon = GFX_goal_probin
+		x = 0
+		y = 10
+		cost = 5
+		prerequisite = { focus = EMP_you_may_fire_when_ready }
+		relative_position_id = EMP_rule_by_fear
+		
+		search_filters = { FOCUS_FILTER_EMP_SPECIALPROJ }
+		
+		completion_reward = {
+			custom_effect_tooltip = authorize_project_swarm_tt
+		}
+	}
+	focus = {
+		id = EMP_nationalize_deponn_shipyards
+		icon = GFX_goal_generic_dockyard
+		x = 3
+		y = 10
+		cost = 5
+		prerequisite = { focus = EMP_kuat_licencing_agreement }
+		relative_position_id = EMP_rule_by_fear
+		
+		search_filters = { FOCUS_FILTER_INDUSTRY }
+		
+		completion_reward = {
+			241 = {
+				add_building_construction = {
+					type = dockyard
+					level = 1
+					instant_build = yes
+				}
+				add_extra_state_shared_building_slots = 1
+			}
+			241 = {
+				add_building_construction = {
+					type = dockyard
+					level = 2
+					instant_build = yes
+				}
+				add_extra_state_shared_building_slots = 1
+			}
+		}
+	}
+	focus = {
+		id = EMP_revive_project_stardust
+		icon = GFX_goal_revive_stardust
+		x = 0
+		y = 11
+		cost = 5
+		prerequisite = { focus = EMP_authorize_operation_swarm }
+		relative_position_id = EMP_rule_by_fear
+		
+		search_filters = { FOCUS_FILTER_EMP_DEATHSTAR }
+		
+		completion_reward = {
+			transfer_state = 55
+			transfer_state = 56
+			custom_effect_tooltip = tiaan_jerjerrod_support			
+		}
+	}
+	focus = {
+		id = EMP_shield_generator_protection
+		icon = GFX_goal_build_shield_gen
+		x = -1
+		y = 12
+		cost = 5
+		prerequisite = { focus = EMP_revive_project_stardust }
+		relative_position_id = EMP_rule_by_fear
+		
+		search_filters = { FOCUS_FILTER_EMP_DEATHSTAR }
+		
+		completion_reward = {
+			55 = {
+				add_building_construction = {
+					type = radar_station
+					level = 2
+					instant_build = yes
+				}
+				add_building_construction = {
+					type = air_base
+					level = 2
+					instant_build = yes
+				}
+				add_building_construction = {
+					type = coastal_bunker
+					level = 1
+					instant_build = yes
+					province = 302
+				}
+			}
+		}
+	}
+	focus = {
+		id = EMP_install_the_superlaser_ii
+		icon = GFX_goal_install_the_superlaser
+		x = 1
+		y = 12
+		cost = 5
+		prerequisite = { focus = EMP_revive_project_stardust }
+		relative_position_id = EMP_rule_by_fear
+		
+		search_filters = { FOCUS_FILTER_EMP_DEATHSTAR }
+		
+		completion_reward = {
+			custom_effect_tooltip = install_superlaser_ii_tt
+			hidden_effect = {
+				
+			}
+		}
+	}
+	focus = {
+		id = EMP_project_second_sun
+		icon = GFX_goal_complete_death_star
+		x = 0
+		y = 13
+		cost = 20
+		prerequisite = { focus = EMP_shield_generator_protection }
+		prerequisite = { focus = EMP_install_the_superlaser_ii }
+		
+		ai_will_do = { factor = 10 }
+		
+		relative_position_id = EMP_rule_by_fear
+		
+		available = {
+		
+			date > 1004.01.01
+			controls_state = 55
+			controls_state = 56
+
+		}
+		
+		search_filters = { FOCUS_FILTER_EMP_DEATHSTAR }
+		
+		completion_reward = {
+			add_ideas = EMP_has_death_star
+			custom_effect_tooltip = second_sun_tt
+		}
+	}
+	
+
+	#################
+	#DEATH STAR TREE#
+	#################
+	
+	focus = {
+		id = EMP_project_stardust
+		icon = GFX_goal_revive_stardust
+		x = 15
+		y = 2
+		cost = 2
+		#relative_position_id = station_keeping
+		prerequisite = { focus = EMP_state_of_imp_senate }
+		
+		search_filters = { FOCUS_FILTER_EMP_DEATHSTAR }
+		
+		allow_branch = { NOT = { has_country_flag = thrawn_enabled } }
+		
+		ai_will_do = {
+			factor = 4
+		}
+
+		completion_reward = {
+			custom_effect_tooltip = death_star_five_percent_tt
+			add_to_variable = {
+				var = emp_stardust_completion
+				value = 5
+			}
+			
+		}
+	}
+	focus = {
+		id = EMP_directors_command
+		icon = GFX_goal_directors_command
+		relative_position_id = EMP_project_stardust
+		prerequisite = { focus = EMP_project_stardust }
+		x = 0
+		y = 1
+		cost = 4
+		
+		search_filters = { FOCUS_FILTER_EMP_DEATHSTAR }
+		
+		completion_reward = {
+			custom_effect_tooltip = death_star_five_percent_tt
+			add_to_variable = {
+				var = emp_stardust_completion
+				value = 5
+			}
+
+			custom_effect_tooltip = directors_research_support
+		}
+	}
+	focus = {
+		id = EMP_appropriating_legacy_worlds
+		icon = GFX_goal_appropriating_legacy_worlds
+		relative_position_id = EMP_project_stardust
+		prerequisite = { focus = EMP_directors_command }
+		x = -2
+		y = 2
+		cost = 2
+		
+		search_filters = { FOCUS_FILTER_EMP_DEATHSTAR }
+		
+		ai_will_do = {
+			factor = 1
+		}
+
+		completion_reward = {
+			custom_effect_tooltip = death_star_three_percent_tt
+			add_to_variable = {
+				var = emp_stardust_completion
+				value = 3
+			}
+		}
+	}
+	focus = {
+		id = EMP_project_celestial_power
+		icon = GFX_goal_kyber_crystal_research
+		relative_position_id = EMP_project_stardust
+		prerequisite = { focus = EMP_directors_command }
+		x = 0
+		y = 2
+		cost = 3
+		
+		search_filters = { FOCUS_FILTER_EMP_DEATHSTAR }
+		
+		ai_will_do = {
+			factor = 1
+		}
+
+		completion_reward = {
+			add_to_variable = {
+				var = emp_stardust_completion
+				value = 5
+			}
+
+			custom_effect_tooltip = death_star_five_percent_tt
+			custom_effect_tooltip = galen_erso_support
+		}
+	}
+	focus = {
+		id = EMP_seven_tributary_lasers
+		icon = GFX_goal_long_remembered
+		relative_position_id = EMP_project_stardust
+		prerequisite = { focus = EMP_directors_command }
+		x = 2
+		y = 2
+		cost = 2
+		
+		search_filters = { FOCUS_FILTER_EMP_DEATHSTAR }
+		
+		ai_will_do = {
+			factor = 1
+		}
+
+		completion_reward = {
+			add_to_variable = {
+				var = emp_stardust_completion
+				value = 3
+			}
+			custom_effect_tooltip = death_star_three_percent_tt
+		}
+	}
+	focus = {
+		id = EMP_dolovite_doonium
+		icon = GFX_goal_imperial_refinery
+		relative_position_id = EMP_project_stardust
+		prerequisite = { focus = EMP_appropriating_legacy_worlds }
+		x = -2
+		y = 3
+		cost = 2
+		
+		search_filters = { FOCUS_FILTER_EMP_DEATHSTAR }
+		
+		ai_will_do = {
+			factor = 1
+		}
+
+		completion_reward = {
+			add_to_variable = {
+				var = emp_stardust_completion
+				value = 3
+			}
+			add_resource = {
+				type = steel
+				amount = 8
+				state = 47
+			}
+			add_resource = {
+				type = steel
+				amount = 5
+				state = 48
+			}
+			custom_effect_tooltip = death_star_three_percent_tt
+		}
+	}
+	focus = {
+		id = EMP_crystal_mining_worlds
+		icon = GFX_goal_crystal_mining_worlds
+		relative_position_id = EMP_project_stardust
+		prerequisite = { focus = EMP_project_celestial_power }
+		x = 0
+		y = 3
+		cost = 4
+		
+		search_filters = { FOCUS_FILTER_EMP_DEATHSTAR }
+		
+		ai_will_do = {
+			factor = 1
+		}
+
+		completion_reward = {
+			add_to_variable = {
+				var = emp_stardust_completion
+				value = 7
+			}
+			add_resource = {
+				type = chromium
+				amount = 3
+				state = 69
+			}
+			custom_effect_tooltip = death_star_seven_percent_tt
+		}
+	}
+	focus = {
+		id = EMP_subsystem_theory
+		icon = GFX_goal_develop_listening_posts
+		relative_position_id = EMP_project_stardust
+		prerequisite = { focus = EMP_seven_tributary_lasers }
+		x = 2
+		y = 3
+		cost = 2
+		
+		search_filters = { FOCUS_FILTER_EMP_DEATHSTAR }
+		
+		ai_will_do = {
+			factor = 1
+		}
+
+		completion_reward = {
+			add_to_variable = {
+				var = emp_stardust_completion
+				value = 5
+			}
+			custom_effect_tooltip = death_star_five_percent_tt
+		}
+	}
+	focus = {
+		id = EMP_construction_modules
+		icon = GFX_goal_scrap_old_equipment
+		relative_position_id = EMP_project_stardust
+		prerequisite = { focus = EMP_dolovite_doonium }
+		x = -3
+		y = 4
+		cost = 2
+		
+		search_filters = { FOCUS_FILTER_EMP_DEATHSTAR }
+		
+		ai_will_do = {
+			factor = 1
+		}
+
+		completion_reward = {
+			add_to_variable = {
+				var = emp_stardust_completion
+				value = 5
+			}
+			custom_effect_tooltip = death_star_five_percent_tt
+		}
+	}
+	focus = {
+		id = EMP_undignified_labour
+		icon = GFX_goal_slave_labor
+		relative_position_id = EMP_project_stardust
+		prerequisite = { focus = EMP_dolovite_doonium }
+		x = -1
+		y = 4
+		cost = 3
+		
+		search_filters = { FOCUS_FILTER_EMP_DEATHSTAR }
+		
+		ai_will_do = {
+			factor = 1
+		}
+
+		available = {
+			has_completed_focus = EMP_imperial_holding_scheme
+		}
+
+		completion_reward = {
+			add_to_variable = {
+				var = emp_stardust_completion
+				value = 7
+			}
+			custom_effect_tooltip = death_star_seven_percent_tt
+		}
+	}
+	focus = {
+		id = EMP_mass_turbolaser_installation
+		icon = GFX_goal_mass_turbolaser_installation
+		relative_position_id = EMP_project_stardust
+		prerequisite = { focus = EMP_subsystem_theory }
+		x = 1
+		y = 4
+		cost = 3
+		
+		search_filters = { FOCUS_FILTER_EMP_DEATHSTAR }
+		
+		ai_will_do = {
+			factor = 1
+		}
+
+		completion_reward = {
+			add_to_variable = {
+				var = emp_stardust_completion
+				value = 7
+			}
+			custom_effect_tooltip = death_star_seven_percent_tt
+		}
+	}
+	focus = {
+		id = EMP_reinforce_sensitive_sectors
+		icon = GFX_goal_reinforce_sensitive_sectors
+		relative_position_id = EMP_project_stardust
+		prerequisite = { focus = EMP_subsystem_theory }
+		x = 3
+		y = 4
+		cost = 2
+		
+		search_filters = { FOCUS_FILTER_EMP_DEATHSTAR }
+		
+		ai_will_do = {
+			factor = 1
+		}
+
+		completion_reward = {
+			add_to_variable = {
+				var = emp_stardust_completion
+				value = 5
+			}
+			custom_effect_tooltip = death_star_five_percent_tt
+		}
+	}
+	focus = {
+		id = EMP_finalize_superstructure
+		icon = GFX_goal_finalize_superstructure
+		relative_position_id = EMP_project_stardust
+		prerequisite = { focus = EMP_construction_modules }
+		prerequisite = { focus = EMP_undignified_labour }
+		x = -2
+		y = 5
+		cost = 4
+		
+		search_filters = { FOCUS_FILTER_EMP_DEATHSTAR }
+		
+		ai_will_do = {
+			factor = 1
+		}
+
+		completion_reward = {
+			add_to_variable = {
+				var = emp_stardust_completion
+				value = 10
+			}
+			custom_effect_tooltip = death_star_ten_percent_tt
+		}
+	}
+	focus = {
+		id = EMP_a_statement
+		icon = GFX_goal_a_statement
+		relative_position_id = EMP_project_stardust
+		prerequisite = { focus = EMP_crystal_mining_worlds }
+		x = 0
+		y = 5
+		cost = 4
+		
+		search_filters = { FOCUS_FILTER_EMP_DEATHSTAR }
+		
+		ai_will_do = {
+			factor = 1
+		}
+
+		completion_reward = {
+			add_to_variable = {
+				var = emp_stardust_completion
+				value = 10
+			}
+			custom_effect_tooltip = death_star_ten_percent_tt
+		}
+	}
+	focus = {
+		id = EMP_install_the_superlaser
+		icon = GFX_goal_install_the_superlaser
+		relative_position_id = EMP_project_stardust
+		prerequisite = { focus = EMP_mass_turbolaser_installation }
+		prerequisite = { focus = EMP_reinforce_sensitive_sectors }
+		x = 2
+		y = 5
+		cost = 5
+		
+		search_filters = { FOCUS_FILTER_EMP_DEATHSTAR }
+		
+		ai_will_do = {
+			factor = 1
+		}
+
+		completion_reward = {
+			add_to_variable = {
+				var = emp_stardust_completion
+				value = 20
+			}
+			custom_effect_tooltip = death_star_twenty_percent_tt
+		}
+	}
+	focus = {
+		id = EMP_not_a_manifesto
+		icon = GFX_goal_death_star
+		relative_position_id = EMP_project_stardust
+		prerequisite = { focus = EMP_a_statement }
+		prerequisite = { focus = EMP_finalize_superstructure }
+		prerequisite = { focus = EMP_install_the_superlaser }
+		x = 0
+		y = 6
+		cost = 10
+		
+		available = {
+			#has_manpower > 200000
+			OR = { #if ai dont check for manpower
+				is_ai = yes			
+				AND = {
+					has_manpower > 200000
+					is_ai = no
+				}
+			}
+		}
+		
+		ai_will_do = { factor = 1000 }
+		
+		search_filters = { FOCUS_FILTER_EMP_DEATHSTAR }
+		
+		completion_reward = {
+		
+		add_ideas = EMP_has_death_star
+		add_manpower = -200000
+		
+		}
+	}
+	
+	#################
+	#NEW SENATE TREE#
+	#################
+	
+	focus = {
+		id = EMP_state_of_imp_senate
+		icon = GFX_goal_senate_circle_thangy
+		#x = 55
+		#x = 35
+		x = 22
+		y = 1
+		cost = 1
+		
+		search_filters = { FOCUS_FILTER_EMP_SENATE }
+		
+		ai_will_do = {
+			factor = 3
+		}
+		
+		completion_reward = {
+			set_power_balance = {
+				id = EMP_power_balance
+				left_side = EMP_imperial_senate_side # will keep the last set side if not specified
+				right_side = EMP_emperor_side # will keep the last set side if not specified
+				set_default = yes # whether or not to reset the power balance to the initial value, default = no
+			}
+			country_event = empire.17
+		}
+	}
+	
+	focus = {
+		id = EMP_encourage_oversector_elites
+		icon = GFX_goal_encourage_oversector_elites
+		x = -5
+		y = 1
+		cost = 4
+		relative_position_id = EMP_state_of_imp_senate
+		prerequisite = { focus = EMP_state_of_imp_senate }
+		
+		search_filters = { FOCUS_FILTER_EMP_SENATE }
+		
+		completion_reward = {
+			add_political_power = 100
+			swap_ideas = {
+				remove_idea = high_core_standards
+				add_idea = oversector_elites
+			}
+		}
+	}
+	focus = {
+		id = EMP_diplomats_to_dac
+		icon = GFX_goal_stirring_in_the_senate
+		x = -3
+		y = 1
+		cost = 5
+		relative_position_id = EMP_state_of_imp_senate
+		prerequisite = { focus = EMP_state_of_imp_senate }
+		
+		search_filters = { FOCUS_FILTER_EMP_SENATE }
+		
+		ai_will_do = {
+			factor = 2
+		}
+
+		completion_reward = {
+			custom_effect_tooltip = delay_mon_cala_uprising
+		}
+	}
+	focus = {
+		id = EMP_ghorman_shipping_lanes
+		icon = GFX_goal_reorganize_navy
+		x = 0
+		y = 1
+		cost = 1
+		relative_position_id = EMP_state_of_imp_senate
+		prerequisite = { focus = EMP_state_of_imp_senate }
+		
+		search_filters = { FOCUS_FILTER_EMP_SENATE }
+		
+		ai_will_do = {
+			factor = 1
+		}
+
+		completion_reward = {
+			news_event = {
+				id = valachord.15
+			}
+		}
+	}
+	focus = {
+		id = EMP_galactic_intervention_delegation
+		icon = GFX_goal_contacts_in_senate
+		x = 2
+		y = 1
+		cost = 5
+		relative_position_id = EMP_state_of_imp_senate
+		prerequisite = { focus = EMP_state_of_imp_senate }
+		
+		search_filters = { FOCUS_FILTER_EMP_SENATE FOCUS_FILTER_POLITICAL }
+		
+		completion_reward = {
+			add_named_threat = {
+				threat = -5
+				name = EMP_galactic_intervention_delegation
+			}
+			add_stability = 0.05
+			add_political_power = 50
+		}
+	}
+	focus = {
+		id = EMP_imperialization_doctrine
+		icon = GFX_goal_imperialization_doctrine
+		x = 4
+		y = 1
+		cost = 3
+		relative_position_id = EMP_state_of_imp_senate
+		prerequisite = { focus = EMP_state_of_imp_senate }
+		
+		search_filters = { FOCUS_FILTER_EMP_SENATE }
+		
+		completion_reward = {
+			add_timed_idea = {
+				idea = imperialization_doctrine
+				days = 90
+			}
+		}
+	}
+	focus = {
+		id = EMP_secure_rhydonium_deposits
+		icon = GFX_goal_secure_rhydonium
+		x = 7
+		y = 1
+		cost = 5
+		relative_position_id = EMP_state_of_imp_senate
+		prerequisite = { focus = EMP_state_of_imp_senate }
+		
+		search_filters = { FOCUS_FILTER_EMP_SENATE }
+		
+		ai_will_do = {
+			factor = 1
+		}
+
+		completion_reward = {
+			add_resource = {
+				type = oil
+				amount = 11
+				state = 143
+			}
+			add_resource = {
+				type = oil
+				amount = 5
+				state = 124
+			}
+		}
+	}
+	focus = {
+		id = EMP_establish_muunilist_sector
+		icon = GFX_goal_establish_muunilist
+		x = -4
+		y = 2
+		cost = 7
+		relative_position_id = EMP_state_of_imp_senate
+		prerequisite = { focus = EMP_encourage_oversector_elites }
+		prerequisite = { focus = EMP_diplomats_to_dac }
+		
+		search_filters = { FOCUS_FILTER_EMP_SENATE }
+		
+		ai_will_do = {
+			factor = 3
+		}
+
+		completion_reward = {
+			if = {
+				limit = {
+					has_dlc = "Together for Victory"
+				}
+				set_autonomy = {
+					target = MUN
+					autonomy_state = autonomy_oversector
+				}
+			}
+			MUN = {
+				transfer_state = 103
+			}
+			MUN = {
+				add_naval_commander_role = {
+					character = MUN_hieronymus_scruff
+					skill=2
+					attack_skill=2
+					defense_skill=2
+					maneuvering_skill=1
+					coordination_skill=2
+				}
+				set_cosmetic_tag = MUN_EMP
+				hidden_effect = {
+					load_focus_tree = new_imperial_generic
+				}
+			}
+			
+		}
+	}
+	focus = {
+		id = EMP_sly_moore_focus
+		icon = GFX_goal_ghorman_shipping_lanes_debate_sly_moore
+		x = -2
+		y = 2
+		cost = 1
+		relative_position_id = EMP_state_of_imp_senate
+		prerequisite = { focus = EMP_ghorman_shipping_lanes }
+		mutually_exclusive = { focus = EMP_ars_dangor }
+		
+		available = {
+			has_country_flag = empire_disband_senate
+		}
+		
+		ai_will_do = {
+			factor = 1
+		}
+
+		search_filters = { FOCUS_FILTER_EMP_SENATE }
+		
+		completion_reward = {
+			custom_effect_tooltip = sly_moore_unlock_tt
+		}
+	}
+	focus = {
+		id = EMP_ars_dangor
+		icon = GFX_goal_abolish_imperial_senate
+		x = 0
+		y = 2
+		cost = 1
+		relative_position_id = EMP_state_of_imp_senate
+		prerequisite = { focus = EMP_ghorman_shipping_lanes }
+		mutually_exclusive = { focus = EMP_sly_moore_focus }
+		
+		search_filters = { FOCUS_FILTER_EMP_SENATE }
+		
+		ai_will_do = {
+			factor = 1
+		}
+
+		available = {
+			has_country_flag = empire_disband_senate
+		}
+		
+		completion_reward = {
+			custom_effect_tooltip = ars_dangor_unlock_tt
+		}
+	}
+	focus = {
+		id = EMP_reshape_culture
+		icon = GFX_goal_reshape_planetary_culture
+		x = 2
+		y = 2
+		cost = 5
+		relative_position_id = EMP_state_of_imp_senate
+		prerequisite = { focus = EMP_imperialization_doctrine }
+		
+		search_filters = { FOCUS_FILTER_EMP_SENATE }
+		
+		completion_reward = {
+			every_country = {
+				limit = { is_subject_of = EMP }
+				add_autonomy_score = {
+					value = -250
+					localization = EXAMPLE
+				}
+				add_ideas = reshape_planetary_culture
+			}
+			
+		}
+	}
+	focus = {
+		id = EMP_imperial_holding_scheme
+		icon = GFX_goal_imperial_holding_scheme
+		x = 4
+		y = 2
+		cost = 6
+		relative_position_id = EMP_state_of_imp_senate
+		prerequisite = { focus = EMP_imperialization_doctrine }
+		
+		search_filters = { FOCUS_FILTER_EMP_SENATE }
+		
+		completion_reward = {
+			add_ideas = prisoner_holding_scheme
+		}
+	}
+	focus = {
+		id = EMP_coerce_malastare
+		icon = GFX_goal_befriend_malastare
+		x = 6
+		y = 2
+		cost = 4
+		relative_position_id = EMP_state_of_imp_senate
+		prerequisite = { focus = EMP_secure_rhydonium_deposits }
+		
+		search_filters = { FOCUS_FILTER_EMP_SENATE FOCUS_FILTER_ANNEXATION }
+		
+		ai_will_do = {
+			factor = 4
+		}
+
+		completion_reward = {
+			clear_variable = imp_occupy_uta
+			set_variable = {
+				var = imp_occupy_uta
+				value = MAL
+			}
+			MAL = {
+				country_event = {
+					id = empire.19
+					days = 3
+				}
+			}
+		}
+	}
+	focus = {
+		id = EMP_coerce_jabiim
+		icon = GFX_goal_befriend_jabiim
+		x = 8
+		y = 2
+		cost = 7
+		relative_position_id = EMP_state_of_imp_senate
+		prerequisite = { focus = EMP_secure_rhydonium_deposits }
+		
+		search_filters = { FOCUS_FILTER_EMP_SENATE FOCUS_FILTER_ANNEXATION }
+		
+		ai_will_do = {
+			factor = 4
+		}
+
+		completion_reward = {
+			clear_variable = imp_occupy_uta
+			set_variable = {
+				var = imp_occupy_uta
+				value = JAB
+			}
+			JAB = {
+				country_event = {
+					id = empire.19
+					days = 3
+				}
+			}
+		}
+	}
+	focus = {
+		id = EMP_bakuran_annexation
+		icon = GFX_goal_befriend_bakura
+		x = 1
+		y = 1
+		cost = 7
+		relative_position_id = EMP_coerce_jabiim
+		prerequisite = { focus = EMP_coerce_jabiim }
+		
+		search_filters = { FOCUS_FILTER_EMP_SENATE FOCUS_FILTER_ANNEXATION }
+		
+		ai_will_do = {
+			factor = 6
+		}
+
+		completion_reward = {
+			clear_variable = imp_occupy_uta
+			set_variable = {
+				var = imp_occupy_uta
+				value = BKR
+			}
+			BKR = {
+				country_event = {
+					id = empire.19
+					days = 3
+				}
+			}
+		}
+	}
+	focus = {
+		id = EMP_imperial_joint_chiefs
+		icon = GFX_goal_pursue_joint_chiefs
+		x = -3
+		y = 3
+		cost = 5
+		relative_position_id = EMP_state_of_imp_senate
+		prerequisite = { focus = EMP_diplomats_to_dac }
+		
+		search_filters = { FOCUS_FILTER_EMP_SENATE }
+		
+		completion_reward = {
+			add_ideas = joint_staffs_committee
+		}
+	}
+	focus = {
+		id = EMP_track_transfer_of_funds
+		icon = GFX_goal_generic_camtono
+		x = -1
+		y = 3
+		cost = 3
+		relative_position_id = EMP_state_of_imp_senate
+		prerequisite = { focus = EMP_sly_moore_focus focus = EMP_ars_dangor }
+		
+		search_filters = { FOCUS_FILTER_EMP_SENATE }
+		
+		completion_reward = {
+			add_political_power = 50
+			CHA = {
+				add_timed_idea = {
+					idea = imperial_audits
+					days = 180
+				}
+			}
+		}
+	}
+	focus = {
+		id = EMP_empower_ship_bureau
+		icon = GFX_goal_empower_bureau_of_ships
+		x = 1
+		y = 3
+		cost = 5
+		relative_position_id = EMP_state_of_imp_senate
+		prerequisite = { focus = EMP_sly_moore_focus focus = EMP_ars_dangor }
+		
+		search_filters = { FOCUS_FILTER_EMP_SENATE }
+		
+		completion_reward = {
+			custom_effect_tooltip = boss_focus_tt
+			hidden_effect = {
+				94 = {
+					add_building_construction = {
+						type = radar_station
+						level = 2
+						instant_build = yes
+					}
+				}
+				35 = {
+					add_building_construction = {
+						type = radar_station
+						level = 2
+						instant_build = yes
+					}
+				}
+				78 = {
+					add_building_construction = {
+						type = radar_station
+						level = 2
+						instant_build = yes
+					}
+				}
+				114 = {
+					add_building_construction = {
+						type = radar_station
+						level = 1
+						instant_build = yes
+					}
+				}
+			}
+			add_tech_bonus = {
+				bonus = 1
+				uses = 1
+				category = radar_tech
+			}
+		}
+	}
+	focus = {
+		id = EMP_response_to_rebellion
+		icon = GFX_goal_impromptu_intel_agency
+		x = 3
+		y = 3
+		cost = 3
+		relative_position_id = EMP_state_of_imp_senate
+		prerequisite = { focus = EMP_reshape_culture }
+		prerequisite = { focus = EMP_imperial_holding_scheme }
+		
+		search_filters = { FOCUS_FILTER_EMP_SENATE }
+		
+		completion_reward = {
+			country_event = {
+				id = empire.25
+				days = 5
+			}
+		}
+	}
+	focus = {
+		id = EMP_occupation_of_utapau
+		icon = GFX_goal_occupation_of_utapau
+		x = 5
+		y = 3
+		cost = 4
+		relative_position_id = EMP_state_of_imp_senate
+		prerequisite = { focus = EMP_coerce_malastare }
+		prerequisite = { focus = EMP_imperial_holding_scheme }
+		
+		search_filters = { FOCUS_FILTER_EMP_SENATE FOCUS_FILTER_ANNEXATION }
+		
+		completion_reward = {
+			clear_variable = imp_occupy_uta
+			set_variable = {
+				var = imp_occupy_uta
+				value = UTA
+			}
+			UTA = {
+				country_event = {
+					id = empire.19
+					days = 3
+				}
+			}
+		}
+	}
+	focus = {
+		id = EMP_umbaran_intervention
+		icon = GFX_goal_befriend_umbara
+		x = -2
+		y = 4
+		cost = 5
+		relative_position_id = EMP_state_of_imp_senate
+		prerequisite = { focus = EMP_imperial_joint_chiefs focus = EMP_track_transfer_of_funds }
+		
+		search_filters = { FOCUS_FILTER_EMP_SENATE }
+		
+		ai_will_do = {
+			factor = 1
+		}
+
+		completion_reward = {
+			set_variable = {
+				var = imp_occupy_uta
+				value = UMB
+			}
+			UMB = {
+				country_event = {
+					id = empire.19
+					days = 3
+				}
+			}
+		}
+	}
+	focus = {
+		id = EMP_ending_theeds_defiance
+		icon = GFX_goal_war_naboo
+		x = 0
+		y = 4
+		cost = 5
+		relative_position_id = EMP_state_of_imp_senate
+		prerequisite = { focus = EMP_track_transfer_of_funds }
+		prerequisite = { focus = EMP_empower_ship_bureau }
+		
+		search_filters = { FOCUS_FILTER_EMP_SENATE FOCUS_FILTER_ANNEXATION }
+		
+		bypass = {
+			PAR = {
+				has_completed_focus = PAR_A_message_from_below
+			}
+		}
+		
+		completion_reward = {
+			NAB = {
+				country_event = {
+					id = empire.22
+					days = 3
+				}
+			}
+		}
+	}
+	
+	focus = {
+		id = EMP_task_isb
+		icon = GFX_goal_isb_symbol
+		x = 3
+		y = 4
+		cost = 1
+		relative_position_id = EMP_state_of_imp_senate
+		prerequisite = { focus = EMP_response_to_rebellion }
+		
+		available = {
+			has_country_flag = empire_disband_senate
+		}
+		
+		search_filters = { FOCUS_FILTER_EMP_SENATE }
+		
+		ai_will_do = {
+			factor = 1
+		}
+
+		completion_reward = {
+			if = {
+				limit = {
+					has_dlc = "La Resistance"
+				}
+				create_operative_leader = {
+					name = "Dedra Meero"
+					GFX = "gfx/leaders/EMP/Dedra_Meero_Operative.png"
+					traits = { operative_seducer }
+					bypass_recruitment = yes
+					nationalities = { EMP }
+				}
+				create_operative_leader = {
+					name = "Blevin"
+					GFX = "gfx/leaders/EMP/Blevin_Operative.png"
+					traits = { operative_well_groomed }
+					bypass_recruitment = yes
+					nationalities = { EMP }
+				}
+			}
+			if = {
+				limit = { NOT = { has_dlc = "La Resistance" } }
+				
+				add_political_power = 20
+			}
+		}
+	}
+	focus = {
+		id = EMP_nightswan_conspiracy
+		icon = GFX_goal_imperial_tie_pilot
+		x = -2
+		y = 5
+		cost = 1
+		relative_position_id = EMP_state_of_imp_senate
+		prerequisite = { focus = EMP_umbaran_intervention }
+		
+		search_filters = { FOCUS_FILTER_EMP_SENATE }
+		
+		available = {
+			
+		}
+		
+		completion_reward = {
+			country_event = {
+				id = empire.30
+			}
+		}
+	}
+	focus = {
+		id = EMP_showdown_on_batonn
+		icon = GFX_goal_war_batonn
+		x = -2
+		y = 6
+		cost = 5
+		relative_position_id = EMP_state_of_imp_senate
+		prerequisite = { focus = EMP_nightswan_conspiracy }
+		
+		search_filters = { FOCUS_FILTER_EMP_SENATE FOCUS_FILTER_ANNEXATION }
+		
+		completion_reward = {
+			declare_war_on = {
+				target = BAT
+				type = annex_everything
+			}
+			hidden_effect = {
+				add_threat = -10
+			}
+		}
+	}
+	focus = {
+		id = EMP_reoccupy_lola_sayu
+		icon = GFX_goal_reoccupy_lola_sayu
+		x = 0
+		y = 4
+		cost = 5
+		relative_position_id = EMP_state_of_imp_senate
+		prerequisite = { focus = EMP_track_transfer_of_funds }
+		prerequisite = { focus = EMP_empower_ship_bureau }
+		
+		search_filters = { FOCUS_FILTER_EMP_SENATE }
+		
+		ai_will_do = {
+			factor = 1
+		}
+
+		completion_reward = {
+			203 = {
+				add_dynamic_modifier = {
+					modifier = prison_world
+					scope = EMP
+				}
+			}
+		}
+	}
+
+	focus = {
+		id = EMP_suspend_contemplanys_hermi
+		icon = GFX_goal_suspend_contemplanys_hermi
+		x = -3
+		y = 7
+		cost = 10
+		relative_position_id = EMP_state_of_imp_senate
+		prerequisite = { focus = EMP_showdown_on_batonn }
+		
+		search_filters = { FOCUS_FILTER_EMP_SENATE }
+		
+		completion_reward = {
+			add_power_balance_value = {
+				id = EMP_power_balance
+				value = 0.1
+				tooltip_side = EMP_emperor_side
+			}
+			hidden_effect = {
+				
+				EMP = {
+					remove_state_core = 34
+					remove_state_core = 35
+					remove_state_core = 36
+				}
+				34 = {
+					add_dynamic_modifier = {
+						modifier = citizen_unrest
+						scope = EMP
+					}
+				}
+				35 = {
+					add_dynamic_modifier = {
+						modifier = citizen_unrest
+						scope = EMP
+					}
+				}
+				36 = {
+					add_dynamic_modifier = {
+						modifier = citizen_unrest
+						scope = EMP
+					}
+				}
+				CRL = {
+					country_event = {
+						id = empire.24
+						days = 3
+					}
+				}
+			}
+			custom_effect_tooltip = suspend_contemplanys_hermi_tt
+		}
+	}
+	focus = {
+		id = EMP_selective_martial_law
+		icon = GFX_goal_selective_martial_law
+		x = -1
+		y = 7
+		cost = 10
+		relative_position_id = EMP_state_of_imp_senate
+		prerequisite = { focus = EMP_showdown_on_batonn }
+		
+		search_filters = { FOCUS_FILTER_EMP_SENATE }
+		
+		completion_reward = {
+			EMP = {
+				EMP = {
+					set_occupation_law_where_available = military_governor_occupation
+				}
+			}
+			set_country_flag = selective_martial_law
+			
+			custom_effect_tooltip = selective_martial_law_tt
+		}
+	}
+
+	
+	focus = {
+		id = EMP_dissolve_senate
+		icon = GFX_goal_disband_the_senate
+		x = -4
+		y = 8
+		cost = 10
+		relative_position_id = EMP_state_of_imp_senate
+		prerequisite = { focus = EMP_not_a_manifesto }
+		prerequisite = { focus = EMP_suspend_contemplanys_hermi }
+		prerequisite = { focus = EMP_selective_martial_law }
+		
+		search_filters = { FOCUS_FILTER_EMP_SENATE }
+		
+		ai_will_do = {
+			factor = 10
+		}
+
+		available = {
+			has_completed_focus = EMP_a_day_long_remembered
+		}
+		
+		completion_reward = {
+			remove_power_balance = { id = EMP_power_balance }
+			
+			hidden_effect = {
+				news_event = valachord.3
+			}
+		}
+	}
+
+	#########################
+	# EMPIRE AIR//NAVY TREE #
+	#########################
+
+	focus = {
+		id = EMP_naval_focus
+		icon = GFX_goal_reorganize_navy
+		x = 39
+		y = 1
+		cost = 5
+		
+		search_filters = { FOCUS_FILTER_NAVY_XP }
+		
+		available = {
+			
+		}
+		
+		ai_will_do = {
+			factor = 1
+		}
+
+		completion_reward = {
+			navy_experience = 25
+		}
+	}
+
+	focus = {
+		id = EMP_production_deal_with_sienar
+		icon = GFX_goal_sienar_deal
+		x = -4
+		y = 1
+		cost = 5
+		prerequisite = { focus = EMP_naval_focus }
+		relative_position_id = EMP_naval_focus
+		
+		search_filters = { FOCUS_FILTER_INDUSTRY }
+		
+		completion_reward = {
+			add_timed_idea = {
+				days = 90
+				idea = sienar_deal
+			}
+		}
+	}
+
+	focus = {
+		id = EMP_discontinue_nimbus_class
+		icon = GFX_goal_discontinue_nimbus_class
+		x = -3
+		y = 2
+		cost = 6
+		relative_position_id = EMP_naval_focus
+		prerequisite = { focus = EMP_production_deal_with_sienar }
+		search_filters = { FOCUS_FILTER_AIR_XP }
+		
+		available = {
+			
+		}
+		
+		completion_reward = {
+			air_experience = 10
+			add_tech_bonus = {
+				bonus = 0.50
+				uses = 1
+				category = light_fighter
+			}
+		}
+	}
+
+	focus = {
+		id = EMP_small_landing_platforms
+		icon = GFX_goal_generic_tie_defence_platform
+		x = -5
+		y = 2
+		cost = 6
+		relative_position_id = EMP_naval_focus
+		prerequisite = { focus = EMP_production_deal_with_sienar }
+		search_filters = {  }
+		
+		available = {
+			
+		}
+		
+		completion_reward = {
+			52 = {
+				add_building_construction = {
+					type = air_base
+					level = 1
+					instant_build = yes
+				}
+			}
+			165 = {
+				add_building_construction = {
+					type = air_base
+					level = 1
+					instant_build = yes
+				}
+			}
+			166 = {
+				add_building_construction = {
+					type = air_base
+					level = 2
+					instant_build = yes
+				}
+			}
+			159 = {
+				add_building_construction = {
+					type = air_base
+					level = 1
+					instant_build = yes
+				}
+			}
+			124 = {
+				add_building_construction = {
+					type = air_base
+					level = 2
+					instant_build = yes
+				}
+			}
+		}
+	}
+
+	focus = {
+		id = EMP_sienar_advanced_research
+		icon = GFX_goal_sienar_advanced_research_division
+		x = -4
+		y = 3
+		cost = 5
+		prerequisite = { focus = EMP_production_deal_with_sienar }
+		prerequisite = { focus = EMP_small_landing_platforms }
+		prerequisite = { focus = EMP_discontinue_nimbus_class }
+		relative_position_id = EMP_naval_focus
+		
+		search_filters = { FOCUS_FILTER_RESEARCH }
+		
+		completion_reward = {
+			add_ace = {
+				name = "Arliz"
+				surname = "Hadrassian"
+				callsign = "Spicerunner"
+				type = fighter_good
+			}
+			add_research_slot = 1
+		}
+	}
+
+	focus = {
+		id = EMP_begin_defender_program
+		icon = GFX_goal_begin_defender_program
+		x = -5
+		y = 4
+		cost = 5
+		prerequisite = { focus = EMP_sienar_advanced_research }
+		mutually_exclusive = { focus = EMP_project_stygium }
+		relative_position_id = EMP_naval_focus
+		
+		search_filters = { FOCUS_FILTER_RESEARCH FOCUS_FILTER_AIR_XP }
+		
+		ai_will_do = {
+			factor = 2
+		}
+
+		completion_reward = {
+			air_experience = 35
+			add_tech_bonus = {
+				name = defender_bonus
+				bonus = 0.5
+				ahead_reduction = 2.5
+				uses = 1
+				technology = fighter2
+				technology = fighter3
+			}
+		}
+
+	}
+
+	focus = {
+		id = EMP_secret_defender_factories
+		icon = GFX_goal_scrap_old_equipment
+		x = -6
+		y = 5
+		cost = 8
+		prerequisite = { focus = EMP_begin_defender_program }
+		relative_position_id = EMP_naval_focus
+		
+		search_filters = { FOCUS_FILTER_INDUSTRY }
+		
+		completion_reward = {
+			add_offsite_building = {
+				type = arms_factory
+				level = 4
+			}
+		}
+	}
+
+	focus = {
+		id = EMP_project_stygium
+		icon = GFX_goal_project_stygium
+		x = -3
+		y = 4
+		cost = 5
+		prerequisite = { focus = EMP_sienar_advanced_research }
+		mutually_exclusive = { focus = EMP_begin_defender_program }
+		relative_position_id = EMP_naval_focus
+		
+		search_filters = { FOCUS_FILTER_RESEARCH FOCUS_FILTER_AIR_XP }
+		
+		ai_will_do = {
+			factor = 3
+		}
+
+		completion_reward = {
+			show_unit_leaders_tooltip = EMP_martio_batch
+			custom_effect_tooltip = martio_batch_unlock_tt
+			air_experience = 25
+			add_tech_bonus = {
+				name = phantom_bonus
+				bonus = 0.35
+				ahead_reduction = 1.5
+				uses = 2
+				technology = fighter2
+				technology = fighter3
+			}
+		}
+	}
+	focus = {
+		id = EMP_maw_production_facilities
+		icon = GFX_goal_scrap_old_equipment
+		x = -2
+		y = 5
+		cost = 8
+		prerequisite = { focus = EMP_project_stygium }
+		relative_position_id = EMP_naval_focus
+		
+		search_filters = { FOCUS_FILTER_INDUSTRY }
+		
+		completion_reward = {
+			12 = {
+				add_extra_state_shared_building_slots = 2
+				add_building_construction = {
+					type = arms_factory
+					level = 3
+					instant_build = yes
+				}
+			}
+		}
+	}
+
+	focus = { 
+		id = EMP_nationalize_major_shipyards
+		icon = GFX_goal_industry_empire_logo
+		x = 0
+		y = 1
+		cost = 7
+		relative_position_id = EMP_naval_focus
+		prerequisite = { focus = EMP_naval_focus }
+		
+		search_filters = { FOCUS_FILTER_INDUSTRY }
+		
+		ai_will_do = {
+			factor = 1
+		}
+
+		completion_reward = {
+			country_event = empire.18
+		}
+	}
+    focus = {
+		id = EMP_deal_with_rothana
+		icon = GFX_goal_shipyard_rothana
+		x = -1
+		y = 2
+		cost = 10
+		relative_position_id = EMP_naval_focus
+		prerequisite = { focus = EMP_nationalize_major_shipyards }
+		mutually_exclusive = { focus = EMP_deal_with_sorosuub }
+		
+		search_filters = { FOCUS_FILTER_INDUSTRY }
+		
+		available = {
+			hidden_trigger = {
+				always = no
+			}
+		}
+		
+		completion_reward = {
+			52 = {
+				add_extra_state_shared_building_slots = 5
+				add_building_construction = {
+					type = dockyard
+					level = 3
+					instant_build = yes
+				}
+			}
+		}
+	}
+	focus = {
+		id = EMP_deal_with_sorosuub
+		icon = GFX_goal_shipyard_sorosuub
+		x = 1
+		y = 2
+		cost = 10
+		relative_position_id = EMP_naval_focus
+		prerequisite = { focus = EMP_nationalize_major_shipyards }
+		mutually_exclusive = { focus = EMP_deal_with_rothana }
+		
+		search_filters = { FOCUS_FILTER_INDUSTRY }
+		
+		available = {
+			hidden_trigger = {
+				always = no
+			}
+		}
+		
+		completion_reward = {
+			SUL = {
+				add_autonomy_score = {
+					value = -100
+					localization = EXAMPLE
+				}
+			}
+			22 = {
+				add_extra_state_shared_building_slots = 3
+				add_building_construction = {
+					type = dockyard
+					level = 2
+					instant_build = yes
+				}
+			}
+		}
+	}
+
+	focus = {
+		id = EMP_phase_out_the_venator_class
+		icon = GFX_goal_phase_out_venators
+		x = 5
+		y = 1
+		cost = 4
+		relative_position_id = EMP_naval_focus
+		prerequisite = { focus = EMP_naval_focus }
+		
+		search_filters = { FOCUS_FILTER_RESEARCH }
+		
+		completion_reward = {
+		
+			add_tech_bonus = {
+				bonus = 1
+				uses = 1
+				category = bb_tech
+			}
+
+		}
+	}
+
+	focus = { 
+		id = EMP_fire_class_strategies
+		icon = GFX_goal_mobile_hangers
+		x = 3
+		y = 2
+		cost = 4
+		relative_position_id = EMP_naval_focus
+		prerequisite = { focus = EMP_phase_out_the_venator_class }
+		
+		search_filters = {  }
+		
+		completion_reward = {
+		
+			add_doctrine_cost_reduction = {
+				name = EMP_fire_class_tactics
+				cost_reduction = 0.5
+				uses = 2
+				category = cat_base_strike
+			}
+			
+			add_tech_bonus = {
+				bonus = 1
+				uses = 1
+				category = bb_tech
+			}
+
+		}
+	}
+
+	focus = { 
+		id = EMP_generic_fleet_stuff
+		icon = GFX_goal_generic_galdiator
+		x = 7
+		y = 2
+		cost = 4
+		relative_position_id = EMP_naval_focus
+		prerequisite = { focus = EMP_phase_out_the_venator_class }
+		
+		search_filters = { FOCUS_FILTER_NAVY_XP }
+		
+		completion_reward = {
+		
+			navy_experience = 15
+			if = {
+				limit = {
+					has_dlc = "Man the Guns"
+				}
+				add_tech_bonus = {
+					bonus = 0.15
+					uses = 2
+					category = cl_tech
+				}
+			}
+		}
+	}
+
+	focus = { 
+		id = EMP_permit_naval_projects
+		icon = GFX_goal_generic_project
+		x = 3
+		y = 3
+		cost = 4
+		relative_position_id = EMP_naval_focus
+		prerequisite = { focus = EMP_fire_class_strategies }
+
+		search_filters = { FOCUS_FILTER_NAVY_XP }
+
+		completion_reward = {
+			add_political_power = 50
+			navy_experience = 10
+		}
+	}
+	focus = {
+		id = EMP_vaders_star_dreadnoughts
+		icon = GFX_goal_vaders_star_dreadnoughts
+		x = 6
+		y = 4
+		cost = 15
+		prerequisite = { focus = EMP_permit_naval_projects }
+		prerequisite = { focus = EMP_generic_fleet_stuff }
+		relative_position_id = EMP_naval_focus
+		
+		search_filters = { FOCUS_FILTER_EMP_SPECIALPROJ }
+		
+		ai_will_do = {
+			factor = 4
+		}
+
+		completion_reward = {
+			set_technology = {
+				early_ship_hull_dreadnought = 1
+			}
+			create_equipment_variant = {
+				name = "Executor Class"
+				type = ship_hull_dreadnought_1
+				allow_without_tech = yes #improves tooltip
+				modules = {
+					fixed_ship_engine_slot = heavy_ship_engine_4
+					fixed_ship_battery_slot = ship_super_heavy_battery_1
+					fixed_ship_anti_air_slot = ship_anti_air_1
+					fixed_ship_radar_slot = empty
+					fixed_ship_fire_control_system_slot = ship_fire_control_system_2
+					front_1_custom_slot = ship_super_heavy_battery_1
+					front_2_custom_slot = ship_super_heavy_battery_1
+					rear_1_custom_slot = ship_super_heavy_battery_1
+					rear_2_custom_slot = ship_super_heavy_battery_1
+				}
+			}
+			add_equipment_production = {
+				equipment = {
+					type = ship_hull_dreadnought_1
+					creator = "EMP"
+					version_name = "Executor Class"
+				}
+				name = "Executor"
+				requested_factories = 2
+				progress = 0.75
+				amount = 3
+			}
+		}
+	}
+	focus = {
+		id = EMP_project_siege_breaker
+		icon = GFX_goal_project_siege_breaker
+		x = 2
+		y = 4
+		cost = 10
+		prerequisite = { focus = EMP_permit_naval_projects }
+		mutually_exclusive = { focus = EMP_project_mass_shadow }
+		relative_position_id = EMP_naval_focus
+		
+		search_filters = { FOCUS_FILTER_EMP_SPECIALPROJ }
+		
+		ai_will_do = {
+			factor = 1
+		}
+
+		completion_reward = {
+			custom_effect_tooltip = project_siege_breaker_tt
+		}
+	}
+	focus = {
+		id = EMP_maw_firing_range
+		icon = GFX_goal_maw_firing_range
+		x = 1
+		y = 5
+		cost = 5
+		prerequisite = { focus = EMP_project_siege_breaker }
+		relative_position_id = EMP_naval_focus
+		
+		search_filters = { FOCUS_FILTER_EMP_SPECIALPROJ }
+		
+		available = {
+			has_country_flag = EMP_utilize_kyber_crystals_completed
+			has_country_flag = EMP_build_prototype_turbolaser_completed
+			has_country_flag = EMP_design_new_power_system_completed
+		}
+		
+		completion_reward = {
+			custom_effect_tooltip = maw_firing_range_tt
+		}
+	}
+	focus = {
+		id = EMP_orbital_artillery
+		icon = GFX_goal_orbital_artillery
+		x = 2
+		y = 6
+		cost = 5
+		prerequisite = { focus = EMP_maw_firing_range }
+		prerequisite = { focus = EMP_designate_production_yard }
+		relative_position_id = EMP_naval_focus
+		
+		search_filters = { FOCUS_FILTER_EMP_SPECIALPROJ FOCUS_FILTER_NAVY_XP }
+		
+		available = {
+			has_country_flag = EMP_develop_aim_assist_completed
+			has_country_flag = EMP_excavate_kyber_crystals_completed
+			has_country_flag = EMP_crew_training_completed
+		}
+		
+		completion_reward = {
+			navy_experience = 15
+			
+			custom_effect_tooltip = orbital_artillery_tt			
+			
+			hidden_effect = {
+				set_technology = {
+					onager_battery = 1
+				}
+				create_equipment_variant = {
+					name = "Onager Class"
+					type = ship_hull_heavy_3
+					name_group = EMP_BB_HISTORICAL
+					icon = GFX_onager
+					parent_version = 0
+					modules = {
+						fixed_ship_battery_slot = superheavy_composite_turbolaser
+						fixed_ship_fire_control_system_slot = ship_fire_control_system_2
+						fixed_ship_radar_slot = empty
+						fixed_ship_engine_slot = heavy_ship_engine_2
+						fixed_ship_armor_slot = ship_armor_bb_2
+						fixed_ship_secondaries_slot = ship_secondaries_2
+						mid_1_custom_slot = ship_secondaries_2
+						mid_2_custom_slot = empty
+						rear_1_custom_slot = empty
+					}
+					model = EMP_battleship_0_entity
+				}
+			}
+		}
+	}
+	focus = {
+		id = EMP_project_mass_shadow
+		icon = GFX_goal_project_mass_shadow
+		x = 4
+		y = 4
+		cost = 10
+		prerequisite = { focus = EMP_permit_naval_projects }
+		mutually_exclusive = { focus = EMP_project_siege_breaker }
+		relative_position_id = EMP_naval_focus
+		
+		search_filters = { FOCUS_FILTER_EMP_SPECIALPROJ }
+		
+		ai_will_do = {
+			factor = 1
+		}
+
+		completion_reward = {
+			custom_effect_tooltip = project_mass_shadow_tt
+		}
+	}
+	focus = {
+		id = EMP_limited_interdiction_patrols
+		icon = GFX_goal_limited_interdiction_patrols
+		x = 5
+		y = 5
+		cost = 5
+		prerequisite = { focus = EMP_project_mass_shadow }
+		relative_position_id = EMP_naval_focus
+		
+		search_filters = { FOCUS_FILTER_EMP_SPECIALPROJ }
+		
+		available = {
+			has_country_flag = EMP_prototype_gravity_wells_completed
+			has_country_flag = EMP_design_hull_completed
+		}
+		
+		completion_reward = {
+			custom_effect_tooltip = limited_patrols_tt
+		}
+	}
+	focus = {
+		id = EMP_predictive_navigation_algorithm
+		icon = GFX_goal_predictive_navigation_algorithm_1
+		x = 5
+		y = 6
+		cost = 5
+		prerequisite = { focus = EMP_limited_interdiction_patrols }
+		relative_position_id = EMP_naval_focus
+		
+		search_filters = {  FOCUS_FILTER_EMP_SPECIALPROJ }
+		
+		available = {
+			has_country_flag = EMP_larger_central_computer_completed
+			has_country_flag = EMP_develop_predictive_algorithm_completed
+			has_country_flag = EMP_test_predictive_algorithm_completed
+		}
+		
+		completion_reward = {
+			custom_effect_tooltip = predictive_algorithm_tt
+		}
+	}
+	focus = {
+		id = EMP_the_interdiction_fleet
+		icon = GFX_goal_predictive_navigation_algorithm
+		x = 5
+		y = 7
+		cost = 5
+		prerequisite = { focus = EMP_predictive_navigation_algorithm }
+		relative_position_id = EMP_naval_focus
+		
+		search_filters = { FOCUS_FILTER_EMP_SPECIALPROJ FOCUS_FILTER_NAVY_XP }
+		
+		available = {
+			has_country_flag = EMP_redesign_reactor_completed
+			has_country_flag = EMP_cut_down_on_costs_completed
+			has_country_flag = EMP_interdiction_officer_training_completed
+		}
+		
+		completion_reward = {
+			navy_experience = 15
+			custom_effect_tooltip = interdiction_fleet_tt
+			hidden_effect = {
+				set_technology = { 
+					interdiction = 1
+				}
+				create_equipment_variant = {
+					name = "Interdictor Class"
+					type = ship_hull_cruiser_3
+					name_group = EMP_C_HISTORICAL
+					icon = GFX_interdictor
+					model = EMP_light_cruiser_0_entity
+					parent_version = 0
+					modules = {
+						fixed_ship_battery_slot = ship_light_medium_battery_2
+						fixed_ship_fire_control_system_slot = ship_fire_control_system_2
+						fixed_ship_radar_slot = interdiction_capability
+						fixed_ship_engine_slot = cruiser_ship_engine_2
+						fixed_ship_armor_slot = ship_armor_cruiser_2
+						fixed_ship_secondaries_slot = dp_ship_secondaries_1
+						mid_1_custom_slot = empty
+						mid_2_custom_slot = empty
+						rear_1_custom_slot = empty
+					}
+				}
+			}
+		}
+	}
+	focus = {
+		id = EMP_designate_production_yard
+		icon = GFX_goal_generic_crane_icon
+		x = 3
+		y = 5
+		cost = 5
+		prerequisite = { focus = EMP_project_mass_shadow focus = EMP_project_siege_breaker }
+		relative_position_id = EMP_naval_focus
+		
+		search_filters = { FOCUS_FILTER_INDUSTRY }
+		
+		completion_reward = {
+			country_event = {
+				id = empire.6
+			}
+		}
+	}
+
+	#########################
+	# EMPIRE   ARMY    TREE #
+	#########################
+
+	focus = {
+		id = EMP_combat_analysis_division
+		icon = GFX_goal_combat_analysis_division
+		x = 45
+		y = 0
+		cost = 5
+		relative_position_id = EMP_rule_by_fear
+		
+		search_filters = { FOCUS_FILTER_ARMY_XP }
+		
+		ai_will_do = {
+			factor = 1
+		}
+
+		completion_reward = {
+			army_experience = 15
+			add_timed_idea = {
+				days = 90
+				idea = combat_analysis_division
+			}
+		}
+	}
+	focus = {
+		id = EMP_crystal_caves_of_jedha
+		icon = GFX_goal_crystal_mining_worlds
+		x = 0
+		y = 6
+		cost = 5
+		prerequisite = { focus = EMP_investigate_organas }
+		prerequisite = { focus = EMP_shadow_mothma }
+		prerequisite = { focus = EMP_stalk_the_maverick }
+
+		relative_position_id = EMP_rule_by_fear
+		
+		search_filters = { FOCUS_FILTER_INDUSTRY }
+		
+		completion_reward = {
+			add_resource = {
+				type = steel
+				amount = 23
+				state = 69
+			}
+			add_resource = {
+				type = chromium
+				amount = 7
+				state = 69
+			}
+			add_resource = {
+				type = tungsten
+				amount = 4
+				state = 69
+			}
+		}
+	}
+	focus = {
+		id = EMP_stormtrooper_training_programs
+		icon = GFX_goal_stormtrooper_training_programs
+		x = -2
+		y = 1
+		cost = 5
+
+		relative_position_id = EMP_combat_analysis_division
+		prerequisite = { focus = EMP_combat_analysis_division }
+		search_filters = { FOCUS_FILTER_MANPOWER }
+		
+		completion_reward = {
+			add_ideas = stormtroopers
+			110 = {
+				create_unit = { division = "name = \"482nd Stormtrooper Legion\" division_template = \"Stormtrooper Legion\" start_experience_factor = 0.5"  owner = EMP }
+				create_unit = { division = "name = \"517th Stormtrooper Legion\" division_template = \"Stormtrooper Legion\" start_experience_factor = 0.5"  owner = EMP }
+			}
+		}
+	}
+	focus = {
+		id = EMP_artillery_sieges
+		icon = GFX_goal_generic_artillery_at_dt
+		relative_position_id = EMP_combat_analysis_division
+		x = -3
+		y = 2
+		cost = 8
+
+		prerequisite = { focus = EMP_stormtrooper_training_programs }
+
+
+		search_filters = { FOCUS_FILTER_RESEARCH }
+
+		ai_will_do = {
+			factor = 1
+		}
+		
+		available = {
+
+		}
+
+		search_filters = {  }
+
+		completion_reward = {
+			add_tech_bonus = {
+				name = EMP_artillery_focused_support
+				bonus = 1.0
+				uses = 1
+				category = artillery
+			}
+		}
+	}	
+	focus = {
+		id = EMP_all_terrain_armormed_transports
+		icon = GFX_goal_empire_dispatch_armor
+		relative_position_id = EMP_combat_analysis_division
+		x = -1
+		y = 2
+		cost = 8
+
+		prerequisite = { focus = EMP_stormtrooper_training_programs }
+
+		search_filters = {  }
+
+		ai_will_do = {
+			factor = 1
+		}
+		
+		available = {	
+
+		}
+		
+		completion_reward = {
+		
+			add_tech_bonus = {
+				name = RYE_all_terrain_walker_focused_support
+				bonus = 1.0
+				uses = 1
+				category = cat_heavy_armor
+			}
+		
+		}
+	}
+	focus = {
+		id = EMP_project_umbra_legion
+		icon = GFX_goal_project_umbra_legion
+		x = 2
+		y = 1
+		cost = 10
+		prerequisite = { focus = EMP_combat_analysis_division }
+		mutually_exclusive = { focus = EMP_project_starscream }
+		relative_position_id = EMP_combat_analysis_division
+		
+		search_filters = { FOCUS_FILTER_EMP_SPECIALPROJ }
+		
+		ai_will_do = {
+			factor = 1
+		}
+
+		completion_reward = {
+			custom_effect_tooltip = project_umbra_legion_tt
+		}
+
+
+	}
+	focus = {
+		id = EMP_project_starscream
+		icon = GFX_goal_project_blackhole
+		x = 4
+		y = 1
+		cost = 10
+		prerequisite = { focus = EMP_combat_analysis_division }
+		mutually_exclusive = { focus = EMP_project_umbra_legion }
+		relative_position_id = EMP_combat_analysis_division
+		
+		search_filters = { FOCUS_FILTER_EMP_SPECIALPROJ }
+		
+		ai_will_do = {
+			factor = 1
+		}
+
+		completion_reward = {
+			custom_effect_tooltip = project_blackhole_tt
+		}
+	}
+	focus = {
+		id = EMP_good_soldiers_follow_orders
+		icon = GFX_goal_generic_factory
+		x = 3
+		y = 2
+		cost = 5
+		prerequisite = { focus = EMP_project_umbra_legion focus = EMP_project_starscream }
+		relative_position_id = EMP_combat_analysis_division
+		
+		search_filters = { FOCUS_FILTER_INDUSTRY }
+		
+		completion_reward = {
+			186 = {
+				add_building_construction = {
+					type = arms_factory
+					level = 1
+					instant_build = yes
+				}
+				add_extra_state_shared_building_slots = 1
+			}
+			76 = {
+				add_building_construction = {
+					type = arms_factory
+					level = 1
+					instant_build = yes
+				}
+				add_extra_state_shared_building_slots = 1
+			}
+			110 = {
+				add_building_construction = {
+					type = arms_factory
+					level = 2
+					instant_build = yes
+				}
+				add_extra_state_shared_building_slots = 2
+			}
+		}
+	}
+	focus = {
+		id = EMP_first_generation_troopers
+		icon = GFX_goal_first_gen_troopers
+		x = 1
+		y = 3
+		cost = 5
+		prerequisite = { focus = EMP_project_umbra_legion }
+		prerequisite = { focus = EMP_good_soldiers_follow_orders }
+		relative_position_id = EMP_combat_analysis_division
+		
+		search_filters = { FOCUS_FILTER_EMP_SPECIALPROJ }
+		
+		available = {
+			has_country_flag = EMP_prototype_power_armour_completed
+			has_country_flag = EMP_pilot_training_programs_completed
+		}
+		
+		completion_reward = {
+			custom_effect_tooltip = first_generation_troopers_tt
+		}
+	}
+	focus = {
+		id = EMP_army_of_shadows
+		icon = GFX_goal_army_of_shadows
+		x = 5
+		y = 3
+		cost = 5
+		prerequisite = { focus = EMP_project_starscream }
+		prerequisite = { focus = EMP_good_soldiers_follow_orders }
+		relative_position_id = EMP_combat_analysis_division
+		
+		search_filters = { FOCUS_FILTER_EMP_SPECIALPROJ }
+		
+		available = {
+			has_country_flag = EMP_design_armour_completed
+			has_country_flag = EMP_develop_armour_polymer_completed
+			has_country_flag = EMP_develop_stealth_tech_completed
+		}
+		
+		completion_reward = {
+			custom_effect_tooltip = army_of_shadows_tt
+			
+			hidden_effect = {
+				division_template = {
+					name = "Shadowtrooper Squadron"
+					is_locked = yes
+					division_names_group = EMP_CTL_01
+					priority = 1
+					template_counter = 1
+					regiments = {
+						shadowtrooper = { x = 0 y = 0 }
+						shadowtrooper = { x = 0 y = 1 }
+						shadowtrooper = { x = 0 y = 2 }
+						shadowtrooper = { x = 1 y = 0 }
+						shadowtrooper = { x = 1 y = 1 }
+					}
+				}
+			}
+		}
+	}
+	focus = {
+		id = EMP_introduce_droid_soldiers
+		icon = GFX_goal_generic_mouse_droid
+		x = 2
+		y = 4
+		cost = 5
+		prerequisite = { focus = EMP_first_generation_troopers }
+		relative_position_id = EMP_combat_analysis_division
+		
+		search_filters = { FOCUS_FILTER_EMP_SPECIALPROJ }
+		
+		available = {
+			has_country_flag = EMP_design_chassis_completed
+			has_country_flag = EMP_switch_to_robots_completed
+			has_country_flag = EMP_design_power_source_completed
+		}
+		
+		completion_reward = {
+			custom_effect_tooltip = introduce_droid_soldiers_tt
+		}
+	}
+	focus = {
+		id = EMP_perfect_soldiers
+		icon = GFX_goal_project_perfect_soldiers
+		x = 2
+		y = 5
+		cost = 5
+		prerequisite = { focus = EMP_introduce_droid_soldiers }
+		relative_position_id = EMP_combat_analysis_division
+		
+		search_filters = { FOCUS_FILTER_EMP_SPECIALPROJ FOCUS_FILTER_ARMY_XP }
+		
+		available = {
+			has_country_flag = EMP_improve_ai_completed
+			has_country_flag = EMP_prepare_for_mass_production_completed
+			has_country_flag = EMP_develop_rocket_boosters_completed
+		}
+		
+		completion_reward = {
+			army_experience = 50
+			custom_effect_tooltip = perfect_soldiers_tt
+			hidden_effect = {
+				set_technology = {
+					darktrooper_tech = 1
+				}
+			}
+		}
+	}
+	focus = {
+		id = EMP_essence_stealer
+		icon = GFX_goal_emperors_elite
+		x = 4
+		y = 4
+		cost = 5
+		prerequisite = { focus = EMP_army_of_shadows }
+		relative_position_id = EMP_combat_analysis_division
+		
+		search_filters = { FOCUS_FILTER_EMP_SPECIALPROJ FOCUS_FILTER_ARMY_XP }
+		
+		available = {
+			has_country_flag = EMP_shadowtrooper_doctrine_completed
+			has_country_flag = EMP_develop_training_program_completed
+			has_country_flag = EMP_candidate_scouting_completed
+		}
+		
+		completion_reward = {
+			army_experience = 50
+			custom_effect_tooltip = emperors_elite_tt
+			hidden_effect = {
+				set_technology = {
+					shadowtrooper_tech = 1
+				}
+				set_division_template_lock = {
+					division_template = "Shadowtrooper Squadron"
+					is_locked = no
+				}
+			}
+		}
+	}
+	focus = {
+		id = EMP_inferno_squad
+		icon = GFX_goal_establish_inferno_squad
+		x = 3
+		y = 6
+		cost = 8
+		prerequisite = { focus = EMP_perfect_soldiers focus = EMP_essence_stealer }
+		relative_position_id = EMP_combat_analysis_division
+		
+		search_filters = { FOCUS_FILTER_MANPOWER FOCUS_FILTER_EMP_SPECIALPROJ }
+		
+		completion_reward = {
+			show_unit_leaders_tooltip = EMP_garrick_versio
+
+			add_corps_commander_role = {
+				character = EMP_iden_versio
+				skill = 2
+				attack_skill = 4
+				defense_skill = 2
+				planning_skill = 3
+				logistics_skill = 4
+				traits = { commando trickster charismatic rebel_sympathizer }
+			}
+			add_advisor_role = {
+				character = EMP_iden_versio
+				advisor = {
+					slot = high_command
+					cost = 150
+					idea_token = EMP_iden_versio_advisor
+					traits = {
+						army_commando_3
+					}
+				}
+			}
+			74 = {
+				create_unit = { division = "name = \"Inferno Squad\" division_template = \"Stormtrooper Legion\" start_experience_factor = 1.0"  owner = EMP }
+			}
+		}
+
+		available = {
+			date > 1000.01.01
+			controls_state = 73
+			controls_state = 74
+			controls_state = 75
+		}
+	}
+}

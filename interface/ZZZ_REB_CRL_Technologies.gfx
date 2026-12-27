@@ -1,0 +1,142 @@
+spriteTypes = {
+	
+# # # # # # # # # # # # # # # # # # # # # # # # #
+#                                               #
+#        # # #  # # #  # # #  # # #  #          #
+#        #   #  #      #   #  #      #          #
+#        # # #  # #    # #    # #    #          #
+#        # #    #      #   #  #      #          #
+#        #   #  # # #  # # #  # # #  # # #      #
+#                                               #
+# # # # # # # # # # # # # # # # # # # # # # # #	#
+	
+	# SpriteType = {	
+		# name = "GFX_CRL_early_ship_hull_light_medium"
+		# texturefile = "gfx/interface/technologies/Dornean_Gunship.png"
+	# }
+	SpriteType = {
+		name = "GFX_CRL_basic_ship_hull_light_medium"
+		texturefile = "gfx/interface/technologies/DP20_Corellian_Gunship.png"
+	}
+	# SpriteType = {
+		# name = "GFX_CRL_improved_ship_hull_light_medium"
+		# texturefile = "gfx/interface/technologies/CR90.png"
+	# }
+	SpriteType = {
+		name = "GFX_CRL_advanced_ship_hull_light_medium"
+		texturefile = "gfx/interface/technologies/Corona_Class.png"
+	}
+
+
+# ### REBEL CRUISERS ###
+	
+	# SpriteType = {
+		# name = "GFX_CRL_early_ship_hull_cruiser_medium"
+		# texturefile = "gfx/interface/technologies/Pelta_Frigate.png"
+	# }
+	# SpriteType = {
+		# name = "GFX_CRL_basic_ship_hull_cruiser_medium"
+		# texturefile = "gfx/interface/technologies/Dreadnought_Cruiser.png"
+	# }
+	# SpriteType = {
+		# name = "GFX_CRL_ship_hull_cruiser_2_medium"
+		# texturefile = "gfx/interface/technologies/Dreadnought_Cruiser.png"
+	# }
+	# SpriteType = {
+		# name = "GFX_CRL_improved_ship_hull_cruiser_medium"
+		# texturefile = "gfx/interface/technologies/Nebulon_B.png"
+	# }
+	SpriteType = {
+		name = "GFX_CRL_advanced_ship_hull_cruiser_medium"
+		texturefile = "gfx/interface/technologies/Proficient_Class.png"
+	}
+	
+
+# ### REBEL BATTLESHIPS ###
+
+	# SpriteType = {	
+		# name = "GFX_CRL_early_ship_hull_heavy_medium"
+		# texturefile = "gfx/interface/technologies/Venator_Cruiser.png"
+	# }
+	# SpriteType = {	
+		# name = "GFX_CRL_basic_ship_hull_heavy_medium"
+		# texturefile = "gfx/interface/technologies/Star_Cruiser.png"
+	# }
+	# SpriteType = {	
+		# name = "GFX_CRL_improved_ship_hull_heavy_medium"
+		# texturefile = "gfx/interface/technologies/MC80B.png"
+	# }
+	# SpriteType = {	
+		# name = "GFX_CRL_advanced_ship_hull_heavy_medium"
+		# texturefile = "gfx/interface/technologies/Home_One.png"
+	# }
+	# SpriteType = {
+		# name = "GFX_CRL_ship_hull_super_heavy_medium"
+		# texturefile = "gfx/interface/technologies/Mediator_Battlecruiser.png"
+	# }
+
+# ### REBEL CARRIERS ###
+	
+	# SpriteType = {	
+		# name = "GFX_CRL_early_ship_hull_carrier_medium"
+		# texturefile = "gfx/interface/technologies/GR75.png"
+	# }
+	# SpriteType = {	
+		# name = "GFX_CRL_basic_ship_hull_carrier_medium"
+		# texturefile = "gfx/interface/technologies/Neutron_Star_Carrier.png"
+	# }
+	# SpriteType = {	
+		# name = "GFX_CRL_improved_ship_hull_carrier_medium"
+		# texturefile = "gfx/interface/technologies/Quasar.png"
+	# }
+	# SpriteType = {	
+		# name = "GFX_CRL_advanced_ship_hull_carrier_medium"
+		# texturefile = "gfx/interface/technologies/Liberator.png"
+	# }
+	
+# ### REBEL SUBMARINES ###
+
+	# SpriteType = {	
+		# name = "GFX_CRL_early_ship_hull_submarine_medium"
+		# texturefile = "gfx/interface/technologies/YT1300.png"
+	# }
+	# SpriteType = {	
+		# name = "GFX_CRL_basic_ship_hull_submarine_medium"
+		# texturefile = "gfx/interface/technologies/YT2400.png"
+	# }
+	# SpriteType = {	
+		# name = "GFX_CRL_improved_ship_hull_submarine_medium"
+		# texturefile = "gfx/interface/technologies/YKL-37R_Nova_Courier.png"
+	# }
+	# SpriteType = {	
+		# name = "GFX_CRL_advanced_ship_hull_submarine_medium"
+		# texturefile = "gfx/interface/technologies/Rogue_Shadow.png"
+	# }
+	
+	
+	# SpriteType = {
+		# name = "GFX_CRL_amphibious_mechanized_infantry_2_medium"
+		# texturefile = "gfx/interface/technologies/maat.png"
+	# }
+
+# ### IMPERIAL INFANTRY EQUIPMENT ###
+	
+	 SpriteType = {
+		name = "GFX_CRL_infantry_weapons1_medium"
+		texturefile = "gfx/interface/technologies/crl_infantry_weapons1.png"
+	 }
+	 
+	SpriteType = {	
+		name = "GFX_CRL_infantry_weapons_medium"
+		texturefile = "gfx/interface/technologies/crl_basic_equipment.png"
+	}
+	# SpriteType = {	
+		# name = "GFX_ALD_improved_infantry_weapons_medium"
+		# texturefile = "gfx/interface/technologies/Rebels/reb_improved_infantry_weapons.png"
+	# }
+	# SpriteType = {	
+		# name = "GFX_ALD_advanced_infantry_weapons_medium"
+		# texturefile = "gfx/interface/technologies/Rebels/reb_advanced_infantry_weapons.png"
+	# }
+
+}

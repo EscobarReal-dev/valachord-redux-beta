@@ -1,0 +1,31 @@
+
+state={
+	id=130
+	name="STATE_130"
+	provinces={
+		15 248 544 641 837 885 924 1223 
+	}
+	resources = {
+		steel = 17
+		aluminium = 8
+	}
+	history = {
+		owner = HAP
+		add_core_of = HAP
+		buildings = {
+			infrastructure = 3
+			air_base = 2
+			641 = {
+				naval_base = 3
+				coastal_bunker = 2
+			}
+			dockyard = 2
+			industrial_complex = 2
+			arms_factory = 1
+		}
+		victory_points = { 641 15 }
+	}
+	manpower=24875314
+	state_category=metropolis
+	buildings_max_level_factor=1.000
+}

@@ -1,0 +1,16 @@
+####Base Animations####
+
+animation = {
+	name = "launcher_idle_anim"
+	file = "launcher_idle.anim"
+}
+
+animation = {
+	name = "launcher_move_anim"
+	file = "launcher_move.anim"
+}
+
+animation = {
+	name = "launcher_attack_anim"
+	file = "launcher_attack.anim"
+}

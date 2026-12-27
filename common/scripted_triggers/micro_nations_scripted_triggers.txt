@@ -1,0 +1,23 @@
+
+DRO_exist_as_micro_nation = {
+	state = 181
+	181 = {
+		or = {
+			is_controlled_by = EMP
+			controller = {
+				is_subject_of = EMP
+			}
+		}
+	}
+}
+ROD_exist_as_micro_nation = {
+	state = 41
+	41 = {
+		or = {
+			is_controlled_by = EMP
+			controller = {
+				is_subject_of = EMP
+			}
+		}
+	}
+}

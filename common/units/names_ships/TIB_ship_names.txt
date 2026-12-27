@@ -1,0 +1,99 @@
+TIB_DD_HISTORICAL = {
+	name = "Ishi Tib Corvettes"
+	
+	for_countries = { TIB }
+	
+	type = ship
+	ship_types = { ship_hull_light destroyer }
+	
+	fallback_name = "Corvette %s"
+	can_use = { always = yes }
+	unique = {
+		"Ilhuica Atl" "Hueyatl" "Macomana" "Centlani" "Aitic" "Macoquetza" "Atl" "Huei Apan" "Metztlapohualli" "Aciquiuh" "Yaotlapia" "Chantre" "Huei" "Capa" "Hereje" "Pipixcan" "Palio" "Agustino" "Tenitztli" "Chapopotli" "Arzobispo" "Cualtin" "Tlateo Chihualatl" "Yectic" "Teotlana" "Hualli" "Espiritu" "Animasmeh" "Yectlapiquia" "Yecnemilice" "Teoyotica" "Santo" "Yecnequi" "Cualnemilice" "Comulgar" "Cualli Iyollo" "Custodia" "Comunion" "Hisopo" "Teomiqui" "Teopixcayotl" "Tlatiochihualatl" "Chocohuayan" "Yohuayan" "Cettitica" "Coyonqui" "Teochihualli" "Tlayohuayan" "Teihualiztli" "Xocpilli" "Calmecac" "Mapilli" "Misa" "Zohua" "Tohtoyahua" "Maquixtia" "Ololoa" "Durante" "Tlaneuhtia" "Concilio" "Ihiyohuia" "Tenahuatilli" "Teologia" "Ixehua" "Cuchillo" "Servicio" "Matzayani" "Nezahualiztli"
+	}
+}
+TIB_C_HISTORICAL = {
+	name = "Ishi Tib Frigates"
+	
+	for_countries = { TIB }
+	
+	type = ship
+	ship_types = { ship_hull_cruiser light_cruiser heavy_cruiser }
+	can_use = { always = yes }
+	fallback_name = "Frigate %s"
+	
+	unique = {
+		"Acaltema" "Acalhuia" "Acalcuexcochtli" "Toxahua" "Acalli" "Navio" "Atlan Tepehua" "Acalhuelteca" "Atlan Tlaza" "Bergantin" "Acalco" "Acalmiatl" "Acalli" "Hereje" "Aciquiuh" "Yaotlapia" "Embajador" "Piya" "Japon" "Ompantli" "Epantli" "Yepantli" "Nappantli" "Chicuace" "Metepamitl" "Tlanelhuia" "Surco" "Cempantli" "Apamitl" "Tecpanilia" "Pamitl" "Tepantli" "Xoxotl" "Xocotl"
+	}
+}
+
+TIB_C_MARSHEEM = {
+	name = "Ishi Tib Marsheem Cruisers"
+	
+	for_countries = { TIB }
+	
+	type = ship
+	ship_types = { ship_hull_cruiser heavy_cruiser }
+	can_use = { always = yes }
+	fallback_name = "Marsheem %s"
+	
+	unique = {
+		"Tepo Eztli" "Ixachipul Tlapatla" "Huitolli" "Polvo Teeltzacu" "Tlatlantli" "Huitzauhqui Ololli" "Temachtia" "Armado Yohualla" "Acueyotl Moztlati" "Caxpechtli Ami" "Chimalli Cielo" "Cacahuatl" "Tlayo Tlilhuahuana" "Itzquia"
+	}
+}
+
+TIB_BB_HISTORICAL = {
+	name = "Ishi Tib Battleships"
+	
+	for_countries = { TIB }
+	can_use = { always = yes }
+	type = ship
+	ship_types = { ship_hull_heavy battleship battle_cruiser }
+	
+	fallback_name = "Battle Dragon %s"
+	
+	unique = {
+		"Maccuauhuitl" "Tetepoz" "Teputzia" "Almohada" "Tezontli" "Alfanje" "Yei" "Mulata" "Clerigo" "Nahui"
+	}
+}
+
+TIB_CV_HISTORICAL = {
+	name = "Ishi Tib Carriers"
+	
+	for_countries = { TIB }
+	can_use = { always = yes }
+	type = ship
+	ship_types = { ship_hull_carrier carrier }
+	
+	fallback_name = "Carrier %s"
+	
+	unique = {
+		"Yectic Tibrin" "Ishi Tlaca" "Yolloxoxo Tib"
+	}
+}
+
+TIB_SS_HISTORICAL = {
+	name = "Ishi Tib Privateers"
+	
+	for_countries = { TIB }
+	can_use = { always = yes }
+	type = ship
+	ship_types = { ship_hull_submarine submarine }
+	
+	fallback_name = "Freighter %s"
+	
+	unique = {
+		"Archai" "Blackjack" "Chalcedony" "Century Hawk" "Chaser" "Choora" "Clean Sweep" "Corellia Star"
+		"Coronet Rapier" "Courageous" "Crystal Runner" "Dessin's Dagger" "Eclipse Rider" "Fariso"
+		"Firebrand" "Flying Fish" "Frontier Hawk" "Geddawai" "Glorious Spectrum" "Glory" "Goldhawk"
+		"Hatch" "Helping Hand" "Heroc's Slayer" "Hopskip" "Hornclaw" "Hut" "Inacc's Crate" "Kaar"
+		"Kierra" "Kimogila's Claw" "Knight Errant" "Krayt Fang" "Lanigiro" "Lazy Katarn" "Lucky Day"
+		"Madersim" "Majestic Gundark" "The Maker" "Makhlouf" "Martinette" "Meandering Star" "Metron Burner"
+		"Millennium Falsehood" "Millennium Fist" "Miss Chance" "Moondrake" "Muvon II" "Nahosos" "Neenoc"
+		"Nerf's Pride" "Night Havok" "Nomannic" "Olendahu" "Onderon Sky" "One Liner" "Opos" "Outlaw"
+		"Personal Profit" "Reddit's Karma" "Personal Profit" "Prodigal" "Prowling Wolf" "Ranger"
+		"Reckoning" "Sabra" "Second Breath" "Seeker" "Seldom Different" "Selu" "Solar Flare" "Squit"
+		"Star of the Tion" "Starlight Red" "Steel Fist" "Storm Killer" "Sureshot" "Timber" "Tower"
+		"Twi'lek Dancer" "Whirling Stars"
+	}
+}

@@ -1,0 +1,74 @@
+characters = {	
+	AZA_tomaas_azzameen = {
+		name = "Tomaas Azzameen"
+		country_leader = {
+			ideology = monarchy
+			traits = { financial_expert }
+			
+			desc = POLITICS_TOMAAS_DESC
+		}
+		navy_leader = {
+			traits = {  }
+			skill = 1
+			attack_skill = 1
+			defense_skill = 1
+			maneuvering_skill = 2
+			coordination_skill = 1
+		}
+		advisor = {
+			slot = navy_chief
+			idea_token = AZA_tomaas_azzameen_advisor
+			ledger = navy
+			cost = 150
+				allowed = {
+					tag = AZA
+				}
+				traits = {
+					navy_chief_maneuver_1
+				}
+				ai_will_do = {
+					factor = 1.000
+				}
+		}
+		portraits = {
+			navy = {
+				small = "gfx/interface/ideas/AZA/Minister_Tomaas.png"
+			}
+			civilian = {
+				large = "gfx/leaders/AZA/Tomaas_Azzameen.png"
+			}
+		}
+	}
+	AZA_antan_azzameen = {
+		name = "Antan Azzameen"
+		corps_commander = {
+			traits = { trait_cautious }
+			skill = 1
+			attack_skill = 1
+			defense_skill = 1
+			planning_skill = 1
+			logistics_skill = 1
+		}
+		advisor = {
+			slot = political_advisor
+			idea_token = AZA_antan_azzameen_advisor
+			ledger = civilian
+			cost = 150
+				allowed = {
+					original_tag = AZA
+				}
+				traits = {
+					imperial_paramilitarist
+				}
+				ai_will_do = {
+					factor = 1.000
+				}
+		}
+		portraits = {
+			army = {
+				large = "gfx/leaders/AZA/Antan_Azzameen.png"
+				small = "gfx/interface/ideas/AZA/Minister_Antan.png"
+			}
+		}
+	}
+}

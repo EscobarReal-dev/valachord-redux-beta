@@ -1,0 +1,1639 @@
+add_namespace = empire
+
+country_event = {
+	id = empire.1
+	title = empire.1.t
+	desc = empire.1.d
+	picture = GFX_report_event_hutt
+	
+	fire_only_once = yes
+	is_triggered_only = yes
+	
+	option = {
+		name = empire.1.a
+		
+		EMP = {
+			diplomatic_relation = {
+				country = HUT
+				relation = military_access
+			}
+			add_opinion_modifier = {
+				target = HUT
+				modifier = medium_increase
+			}
+			transfer_state = 42
+			add_political_power = -100
+		}
+		HUT = {
+			add_political_power = 100
+			add_ideas = {
+				HUT_cooperation_with_empire
+			}
+		}
+		custom_effect_tooltip = EMP_buy_bounty_hunters
+		ai_chance = {
+			factor = 10
+		}
+	}
+	option = {
+		name = empire.1.b
+		
+		EMP = {
+			add_opinion_modifier = {
+				target = HUT
+				modifier = medium_decrease
+			}
+		}
+		
+		ai_chance = {
+			factor = 0
+		}
+	}
+}
+
+country_event = {
+	id = empire.2
+	title = empire.2.t
+	desc = empire.2.d
+	picture = GFX_report_event_annexation_of_kamino
+	
+	fire_only_once = yes
+	is_triggered_only = yes
+	
+	option = {
+		name = empire.2.a
+		
+		EMP = {
+			annex_country = {
+				target = KAM
+				transfer_troops = yes
+			}
+			division_template = {
+				name = "Clonetrooper Legion"
+				is_locked = no
+				division_names_group = EMP_CTL_01
+				priority = 1
+				template_counter = 1
+				regiments = {
+					clonetrooper = { x = 0 y = 0 }
+					clonetrooper = { x = 0 y = 1 }
+					clonetrooper = { x = 0 y = 2 }
+					clonetrooper = { x = 1 y = 0 }
+					clonetrooper = { x = 1 y = 1 }
+					clonetrooper = { x = 1 y = 2 }
+					clonetrooper = { x = 1 y = 3 }
+					clonetrooper = { x = 2 y = 0 }
+					clonetrooper = { x = 2 y = 1 }
+					clonetrooper = { x = 2 y = 2 }
+				}
+				support = {
+					engineer = { x = 0 y = 0 }
+				}
+			}
+		}
+		
+		ai_chance = {
+			factor = 1000
+		}
+	}
+	option = {
+		name = empire.2.b
+		
+		EMP = {
+			division_template = {
+				name = "Clonetrooper Legion"
+				is_locked = no
+				division_names_group = EMP_CTL_01
+				priority = 1
+				template_counter = 1
+				regiments = {
+					clonetrooper = { x = 0 y = 0 }
+					clonetrooper = { x = 0 y = 1 }
+					clonetrooper = { x = 0 y = 2 }
+					clonetrooper = { x = 1 y = 0 }
+					clonetrooper = { x = 1 y = 1 }
+					clonetrooper = { x = 1 y = 2 }
+					clonetrooper = { x = 1 y = 3 }
+					clonetrooper = { x = 2 y = 0 }
+					clonetrooper = { x = 2 y = 1 }
+					clonetrooper = { x = 2 y = 2 }
+				}
+				support = {
+					engineer = { x = 0 y = 0 }
+				}
+			}
+		}
+		ai_chance = {
+			factor = 0
+		}
+	}
+}
+
+country_event = {
+	id = empire.3
+	title = empire.3.t
+	desc = empire.3.d
+	picture = GFX_news_event_005
+	
+	fire_only_once = yes
+	is_triggered_only = yes
+	
+	option = {
+		name = empire.3.a
+		
+		#Demote him to Moff of ORA -- Wait until NSB
+		
+		ai_chance = {
+			factor = 1
+		}
+	}
+	option = {
+		name = empire.3.b
+		
+		#Strip of rank -- Wait until NSB
+		
+		ai_chance = {
+			factor = 1
+		}
+	}
+	option = {
+		name = empire.3.c
+		
+		#Execute him -- Wait until NSB
+		
+		ai_chance = {
+			factor = 1
+		}
+	}
+}
+
+#Thrawn takes control
+country_event = {
+	id = empire.4
+	title = empire.4.t
+	desc = empire.4.d
+	picture = GFX_news_event_005
+	
+	fire_only_once = yes
+	is_triggered_only = yes
+	
+	immediate = {
+		
+	}
+	
+	option = {
+		name = empire.4.a
+		
+		ai_chance = {
+			factor = 1
+		}
+	}
+}
+
+#Incursion for Gerrera
+country_event = {
+	id = empire.5
+	title = empire.5.t
+	desc = empire.5.d
+	picture = GFX_report_event_incursion_for_gerrera
+	
+	fire_only_once = yes
+	is_triggered_only = yes
+	
+	immediate = {
+		hidden_effect = {
+			EMP = {
+				declare_war_on = {
+					target = PAR
+					type = annex_everything
+				}
+			}
+		}
+	}
+	
+	option = {
+		name = empire.5.a
+		
+		ai_chance = {
+			factor = 1
+		}
+	}
+}
+
+country_event = {
+	id = empire.6
+	title = empire.6.t
+	desc = empire.6.d
+	picture = GFX_report_event_shipyard
+	
+	fire_only_once = yes
+	is_triggered_only = yes
+	
+	option = {
+		name = empire.6.a
+		
+		hidden_effect = {
+			82 = {
+				add_dynamic_modifier = { modifier = designated_dockyard_kuat }
+			}
+			83 = {
+				add_dynamic_modifier = { modifier = designated_dockyard_kuat }
+			}
+			84 = {
+				add_dynamic_modifier = { modifier = designated_dockyard_kuat }
+			}
+			85 = {
+				add_dynamic_modifier = { modifier = designated_dockyard_kuat }
+			}
+			86 = {
+				add_dynamic_modifier = { modifier = designated_dockyard_kuat }
+			}
+			87 = {
+				add_dynamic_modifier = { modifier = designated_dockyard_kuat }
+			}
+		}
+		
+		custom_effect_tooltip = designated_kuat_tt
+		
+		ai_chance = {
+			factor = 5
+		}
+	}
+	option = {
+		name = empire.6.b
+		
+		hidden_effect = {
+			34 = {
+				add_dynamic_modifier = { modifier = designated_dockyard_corellia }
+			}
+			35 = {
+				add_dynamic_modifier = { modifier = designated_dockyard_corellia }
+			}
+			36 = {
+				add_dynamic_modifier = { modifier = designated_dockyard_corellia }
+			}
+		}
+		
+		custom_effect_tooltip = designated_corellia_tt
+		
+		ai_chance = {
+			factor = 3
+		}
+	}
+	option = {
+		name = empire.6.c
+		
+		hidden_effect = {
+			52 = {
+				add_dynamic_modifier = { modifier = designated_dockyard_rothana }
+			}
+		}
+		
+		custom_effect_tooltip = designated_rothana_tt
+		
+		ai_chance = {
+			factor = 3
+		}
+	}
+}
+
+#Thrawn's victory on Batonn
+country_event = {
+	id = empire.7
+	title = empire.7.t
+	desc = empire.7.d
+	picture = GFX_event_valachord_event_17
+	
+	fire_only_once = yes
+	is_triggered_only = yes
+	
+	option = {
+		name = empire.7.a
+		
+		hidden_effect = {
+			
+		}
+		
+		if = {
+			limit = {
+				EMP = {
+					EMP_thrawn = {
+						NOT = {
+							has_trait = emp_grand_admiral
+						}
+					}
+				}
+			}
+			
+		}
+		
+		ai_chance = {
+			factor = 1
+		}
+	}
+	
+}
+country_event = {
+	id = empire.8
+	title = empire.8.t
+	desc = empire.8.d
+	picture = GFX_report_event_isard
+	
+	fire_only_once = yes
+	is_triggered_only = yes
+	
+	option = {
+		name = empire.8.a
+		
+		hidden_effect = {
+			retire_character = EMP_armand_isard
+		}
+		
+		set_country_flag = isard_patricide
+		
+		ai_chance = {
+			factor = 1
+		}
+	}
+	
+}
+
+country_event = {
+	id = empire.9
+	title = empire.9.t
+	desc = empire.9.d
+	picture = GFX_report_event_martial_law_jedha
+	
+	fire_only_once = yes
+	is_triggered_only = yes
+	
+	immediate = {
+		
+	}
+	
+	option = {
+		name = empire.9.a
+		
+		ai_chance = {
+			factor = 1
+		}
+	}
+}
+
+country_event = {
+	id = empire.10
+	title = empire.10.t
+	desc = empire.10.d
+	picture = GFX_report_event_martial_law_jedha
+	
+	fire_only_once = yes
+	is_triggered_only = yes
+	
+	immediate = {
+		hidden_effect = {
+			KAM = {
+				KAM_cody = {
+					set_nationality = EMP
+				}
+			}
+		}
+	}
+	
+	option = {
+		name = empire.10.a
+		
+		ai_chance = {
+			factor = 1
+		}
+	}
+}
+
+country_event = {
+	id = empire.11
+	title = empire.11.t
+	desc = empire.11.d
+	picture = GFX_report_event_martial_law_jedha
+	
+	fire_only_once = yes
+	is_triggered_only = yes
+	
+	immediate = {
+
+	}
+	
+	option = {
+		name = empire.11.a
+		
+		ai_chance = {
+			factor = 1
+		}
+	}
+}
+
+country_event = {
+	id = empire.12
+	title = empire.12.t
+	desc = empire.12.d
+	picture = GFX_report_event_martial_law_jedha
+	
+	fire_only_once = yes
+	is_triggered_only = yes
+	
+	immediate = {
+
+	}
+	
+	option = {
+		name = empire.12.a
+		
+		country_event = {
+			id = empire.13
+			days = 5
+		}
+		
+		ai_chance = {
+			factor = 1
+		}
+	}
+}
+
+country_event = {
+	id = empire.13
+	title = empire.13.t
+	desc = empire.13.d
+	picture = GFX_report_event_martial_law_jedha
+	
+	fire_only_once = yes
+	is_triggered_only = yes
+	
+	immediate = {
+
+	}
+	
+	option = {
+		name = empire.13.a
+		
+		ai_chance = {
+			factor = 1
+		}
+	}
+}
+
+country_event = {
+	id = empire.14
+	title = empire.14.t
+	desc = empire.14.d
+	picture = GFX_report_event_martial_law_jedha
+	
+	fire_only_once = yes
+	is_triggered_only = yes
+	
+	immediate = {
+
+	}
+	
+	option = {
+		name = empire.14.a
+		
+		add_ideas = officer_corps_infighting
+		ORA = {
+			ORA_wilhuff_tarkin = {
+				retire = yes
+			}
+		}
+		hidden_effect = {
+			country_event = {
+				id = empire.500
+				days = 16
+				random_days = 20
+			}
+			news_event = {
+				id = valachord.10
+			}
+			set_country_flag = tarkin_arrested
+			
+			set_power_balance = {
+				id = EMP_power_balance
+				left_side = EMP_tarkin_side # will keep the last set side if not specified
+				right_side = EMP_yularen_side # will keep the last set side if not specified
+				#set_default = yes # whether or not to reset the power balance to the initial value, default = no
+				set_value = -0.2
+			}
+		}
+		
+		
+		ai_chance = {
+			factor = 1
+		}
+	}
+	option = {
+		name = empire.14.b
+		
+		remove_ideas = EMP_split_officer_corps
+		
+		hidden_effect = {
+			news_event = {
+				id = valachord.11
+			}
+			set_country_flag = tarkin_allegiance
+			
+			set_power_balance = {
+				id = EMP_power_balance
+				left_side = EMP_tarkin_side # will keep the last set side if not specified
+				right_side = EMP_yularen_side # will keep the last set side if not specified
+				#set_default = yes # whether or not to reset the power balance to the initial value, default = no
+				set_value = 0
+			}
+		}
+		
+		ai_chance = {
+			factor = 3
+		}
+	}
+}
+
+country_event = {
+	id = empire.15
+	title = empire.15.t
+	desc = empire.15.d
+	picture = GFX_report_event_martial_law_jedha
+	
+	fire_only_once = yes
+	is_triggered_only = yes
+	
+	immediate = {
+		
+	}
+	
+	option = {
+		name = empire.15.a
+		
+		ai_chance = {
+			factor = 1
+		}
+	}
+}
+country_event = {
+	id = empire.16
+	title = empire.16.t
+	desc = empire.16.d
+	picture = GFX_report_event_martial_law_jedha
+	
+	fire_only_once = yes
+	is_triggered_only = yes
+	
+	immediate = {
+		
+	}
+	
+	option = {
+		name = empire.16.a
+		
+		ai_chance = {
+			factor = 1
+		}
+	}
+}
+country_event = {
+	id = empire.17
+	title = empire.17.t
+	desc = empire.17.d
+	picture = GFX_report_event_generic_vader_rebels_fight 
+	
+	fire_only_once = yes
+	is_triggered_only = yes
+	
+	immediate = {
+		
+	}
+	
+	#Keep Senate
+	#option = {
+	#	name = empire.17.a
+	#	
+	#	set_country_flag = empire_keep_senate
+	#	
+	#	ai_chance = {
+	#		factor = 5
+	#	}
+	#}
+	
+	#Disband Senate
+	option = {
+		name = empire.17.b
+		
+		set_country_flag = empire_disband_senate
+		
+		ai_chance = {
+			factor = 95
+		}
+	}
+}
+
+#Nationalize Shipyards
+country_event = {
+	id = empire.18
+	title = empire.18.t
+	desc = empire.18.d
+	picture = GFX_report_event_shipyard
+	
+	fire_only_once = yes
+	is_triggered_only = yes
+	
+	immediate = {
+		
+	}
+	
+	#Rothana
+	option = {
+		name = empire.18.a
+		
+		complete_national_focus = EMP_deal_with_rothana
+		
+		ai_chance = {
+			factor = 5
+		}
+	}
+	
+	#Sorosuub
+	option = {
+		name = empire.18.b
+		
+		complete_national_focus = EMP_deal_with_sorosuub
+		
+		ai_chance = {
+			factor = 95
+		}
+	}
+}
+
+#Eated Utapau
+country_event = {
+	id = empire.19
+	title = empire.19.t
+	desc = empire.19.d
+	picture = GFX_report_event_martial_law_jedha
+	
+	is_triggered_only = yes
+	
+	immediate = {
+		
+	}
+	
+	#Roll over
+	option = {
+		name = empire.19.a
+		
+		if = {
+			limit = {
+				EMP = {
+					check_variable = {
+						var = imp_occupy_uta
+						value = JAB
+					}
+				}
+			}
+			EMP = {
+				annex_country = {
+					target = JAB
+					transfer_troops = yes
+				}
+			}
+		}
+		if = {
+			limit = {
+				EMP = {
+					check_variable = {
+						var = imp_occupy_uta
+						value = MAL
+					}
+				}
+			}
+			EMP = {
+				annex_country = {
+					target = MAL
+					transfer_troops = yes
+				}
+			}
+		}
+		if = {
+			limit = {
+				EMP = {
+					check_variable = {
+						var = imp_occupy_uta
+						value = UTA
+					}
+				}
+			}
+			EMP = {
+				annex_country = {
+					target = UTA
+					transfer_troops = yes
+				}
+			}
+		}
+		if = {
+			limit = {
+				EMP = {
+					check_variable = {
+						var = imp_occupy_uta
+						value = UMB
+					}
+				}
+			}
+			EMP = {
+				annex_country = {
+					target = UMB
+					transfer_troops = yes
+				}
+			}
+		}
+		if = {
+			limit = {
+				EMP = {
+					check_variable = {
+						var = imp_occupy_uta
+						value = BKR
+					}
+				}
+			}
+			EMP = {
+				set_autonomy = {
+					target = BKR
+					autonomous_state = autonomy_senate_oversight
+					end_wars = yes
+				}
+				EMP_pter_thanas = {
+					set_nationality = BKR
+				}
+				EMP_grell_panib = {
+					add_corps_commander_role = {
+						traits = { rebel_sympathizer }
+						skill = 2
+						attack_skill = 3
+						defense_skill = 2
+						planning_skill = 1
+						logistics_skill = 1
+					}
+					set_nationality = BKR
+				}
+				hidden_effect = {
+					create_ship = {
+						type = ship_hull_cruiser_1
+						equipment_variant = "Carrack-Class"
+						creator = EMP
+						name = "Dominant"
+					}
+					transfer_ship = {
+						prefer_name = "Dominant"
+						type = light_cruiser
+						target = BKR
+						exclude_refitting = no
+					}
+				}
+			}
+		}
+		
+		
+		ai_chance = {
+			base = 3
+			modifier = {
+				factor = 0
+				tag = UMB
+			}
+		}
+	}
+	
+	#We fight!
+	option = {
+		name = empire.19.b
+		
+		if = {
+			limit = {
+				var:imp_occupy_uta = { is_puppet_of = EMP }
+			}
+			EMP = {
+				end_puppet = var:imp_occupy_uta
+			}
+			var:imp_occupy_uta = {
+				set_politics = {
+					ruling_party = republican
+					elections_allowed = no
+				}
+			}
+		}
+		
+		
+		EMP = {
+			declare_war_on = {
+				target = var:imp_occupy_uta
+				type = annex_everything
+			}
+		}
+		
+		ai_chance = {
+			base = 1
+			modifier = {
+				factor = 0
+				tag = MAL
+			}
+			modifier = {
+				factor = 0
+				tag = BKR
+			}
+		}
+	}
+}
+
+#Ethics Committee
+country_event = {
+	id = empire.20
+	title = empire.20.t
+	desc = empire.20.d
+	picture = GFX_report_event_martial_law_jedha
+	
+	fire_only_once = yes
+	is_triggered_only = yes
+	
+	immediate = {
+		
+	}
+	
+	#Boowomp
+	option = {
+		name = empire.20.a
+		
+		add_power_balance_value = {
+			id = EMP_power_balance
+			value = -0.05
+			tooltip_side = EMP_imperial_senate_side
+		}
+		
+		ai_chance = {
+			factor = 1
+		}
+	}
+}
+
+#Fine Senate Absentees
+country_event = {
+	id = empire.21
+	title = empire.21.t
+	desc = empire.21.d
+	picture = GFX_report_event_martial_law_jedha
+	
+	fire_only_once = yes
+	is_triggered_only = yes
+	
+	immediate = {
+		
+	}
+	
+	#Boowomp
+	option = {
+		name = empire.21.a
+		
+		add_power_balance_value = {
+			id = EMP_power_balance
+			value = -0.05
+			tooltip_side = EMP_imperial_senate_side
+		}
+		
+		ai_chance = {
+			factor = 1
+		}
+	}
+}
+
+###################
+#NABOO EVENT CHAIN#
+###################
+
+#End Theed Defiance
+country_event = {
+	id = empire.22
+	title = empire.22.t
+	desc = empire.22.d
+	picture = GFX_event_valachord_event_19
+	
+	fire_only_once = yes
+	is_triggered_only = yes
+	
+	immediate = {
+		
+	}
+	
+	#Boowomp
+	option = {
+		name = empire.22.a
+		
+		hidden_effect = {
+			EMP = {
+				country_event = {
+					id = empire.23
+					days = 7
+				}
+			}
+		}
+		
+		ai_chance = {
+			factor = 1
+		}
+	}
+}
+
+#Panaka is dieded
+country_event = {
+	id = empire.23
+	title = empire.23.t
+	desc = empire.23.d
+	picture = GFX_event_valachord_event_15
+	
+	fire_only_once = yes
+	is_triggered_only = yes
+	
+	immediate = {
+		hidden_effect = {
+			NAB = {
+				set_politics = {
+					ruling_party = neutrality
+					elections_allowed = no
+				}
+				set_autonomy = {
+					target = NAB
+					autonomy_state = autonomy_free
+				}
+				remove_ideas = {
+					imperial_dependency
+				}
+				add_popularity = {
+					ideology = republican
+					popularity = 0.15
+				}
+			}
+			EMP = {
+				remove_from_faction = NAB
+			}
+		}
+	}
+	
+	#Declare war!
+	option = {
+		name = empire.23.a
+		
+		declare_war_on = {
+			target = NAB
+			type = annex_everything
+		}
+		
+		ai_chance = {
+			factor = 1
+		}
+	}
+}
+
+#Suspend feliz cumpleaños or whatever
+country_event = {
+	id = empire.24
+	title = empire.24.t
+	desc = empire.24.d
+	picture = GFX_report_event_generic_imperial_senate
+	
+	fire_only_once = yes
+	is_triggered_only = yes
+	
+	immediate = {
+		hidden_effect = {
+			CRL = {
+				add_timed_idea = {
+					idea = homeworld_unrest
+					days = 365
+				}
+			}
+		}
+	}
+	
+	#ok
+	option = {
+		name = empire.24.a
+		
+		show_ideas_tooltip = homeworld_unrest
+		
+		ai_chance = {
+			factor = 1
+		}
+	}
+}
+
+#Eated got damn uhhhh ferrix
+country_event = {
+	id = empire.25
+	title = empire.25.t
+	desc = empire.25.d
+	picture = GFX_report_event_ferrix_incident
+	
+	fire_only_once = yes
+	is_triggered_only = yes
+	
+	immediate = {
+		
+	}
+	
+	#eated them
+	option = {
+		name = empire.25.a
+		
+		if = {
+			limit = { has_dlc = "Together for Victory" }
+			set_autonomy = {
+				target = PRE
+				autonomy_state = autonomy_oversector
+			}
+			PRE = {
+				set_politics = {
+					ruling_party = imperial
+					elections_allowed = no
+				}
+				swap_ideas = {
+					remove_idea = preox_security_forces
+					add_idea = preox_puppet_idea
+				}
+			}
+		}
+		
+		ai_chance = {
+			factor = 1
+		}
+	}
+	
+	#nah they're good
+	option = {
+		name = empire.25.b
+		
+		ai_chance = {
+			factor = 0
+		}
+	}
+}
+
+#Partachungus promotes meero
+country_event = {
+	id = empire.26
+	title = empire.26.t
+	desc = empire.26.d
+	picture = GFX_event_valachord_event_17
+	
+	fire_only_once = yes
+	is_triggered_only = yes
+	
+	immediate = {
+		
+	}
+	
+	#ok good for her ig
+	option = {
+		name = empire.26.a
+
+		
+		ai_chance = {
+			factor = 1
+		}
+	}
+}
+
+#kreegyr pilot trap
+country_event = {
+	id = empire.27
+	title = empire.27.t
+	desc = empire.27.d
+	picture = GFX_report_event_hologram
+	
+	fire_only_once = yes
+	is_triggered_only = yes
+	
+	immediate = {
+		
+	}
+	
+	
+	option = {
+		name = empire.27.a
+		
+		set_country_flag = kreegyr_intel_gathered
+		
+		ai_chance = {
+			factor = 1
+		}
+	}
+}
+
+#kreegyr dead
+country_event = {
+	id = empire.28
+	title = empire.28.t
+	desc = empire.28.d
+	picture = GFX_report_event_generic_two_imperials
+	
+	fire_only_once = yes
+	is_triggered_only = yes
+	
+	immediate = {
+		
+	}
+	
+	#ok good for her ig
+	option = {
+		name = empire.28.a
+
+		add_political_power = 50
+		army_experience = 25
+		add_stability = 0.05
+		
+		ai_chance = {
+			factor = 1
+		}
+	}
+}
+
+#Generic Peace out event
+country_event = {
+	id = empire.29
+	title = empire.29.t
+	desc = empire.29.d
+	picture = GFX_report_event_martial_law_jedha
+	
+	fire_only_once = yes
+	is_triggered_only = yes
+	
+	immediate = {
+		
+	}
+	
+	
+	option = {
+		name = empire.29.a
+		
+		ai_chance = {
+			factor = 1
+		}
+	}
+}
+
+#############################
+#NIGHTSWAN CONSPIRACY EVENTS#
+#############################
+
+country_event = {
+	id = empire.30
+	title = empire.30.t
+	desc = empire.30.d
+	picture = GFX_event_valachord_event_17
+	
+	fire_only_once = yes
+	is_triggered_only = yes
+	
+	immediate = {
+		
+	}
+	
+	option = {
+		name = empire.30.a
+		
+		send_embargo = BAT
+		BAT = {
+			add_stability = -0.15
+			add_war_support = 0.3
+		}
+		
+		ai_chance = {
+			factor = 1
+		}
+	}
+}
+country_event = {
+	id = empire.31
+	title = empire.31.t
+	desc = empire.31.d
+	picture = GFX_report_event_battle_of_batonn
+	
+	fire_only_once = yes
+	is_triggered_only = yes
+	
+	immediate = {
+		
+	}
+	
+	option = {
+		name = empire.31.a
+		
+		hidden_effect = {
+			add_trait = {
+				character = EMP_thrawn
+				trait = emp_grand_admiral
+			}
+			if = {
+				limit = {
+					EMP_Thrawn = {
+						has_trait = emp_admiral
+					}
+				}
+				remove_trait = {
+					character = EMP_thrawn
+					trait = emp_admiral
+				}
+			}
+			if = {
+				limit = {
+					EMP_Thrawn = {
+						has_trait = emp_commodore
+					}
+				}
+				remove_trait = {
+					character = EMP_thrawn
+					trait = emp_commodore
+				}
+			}
+			if = {
+				limit = {
+					EMP_Thrawn = {
+						has_trait = emp_captain
+					}
+				}
+				remove_trait = {
+					character = EMP_thrawn
+					trait = emp_captain
+				}
+			}
+			if = {
+				limit = {
+					EMP_Thrawn = {
+						has_trait = emp_commander
+					}
+				}
+				remove_trait = {
+					character = EMP_thrawn
+					trait = emp_commander
+				}
+			}
+		}
+		custom_effect_tooltip = thrawn_grand_admiral_tt
+		
+		ai_chance = {
+			factor = 1
+		}
+	}
+}
+country_event = {
+	id = empire.32
+	title = empire.32.t
+	desc = empire.32.d
+	picture = GFX_report_event_hangout_with_palpy
+	
+	fire_only_once = yes
+	is_triggered_only = yes
+	
+	option = {
+		name = empire.32.a
+		
+		ai_chance = {
+			factor = 1
+		}
+	}
+}
+#Death of Tomen Kay
+country_event = {
+	id = empire.33
+	title = empire.33.t
+	desc = empire.33.d
+	picture = GFX_report_event_death_of_tomen
+	
+	fire_only_once = yes
+	is_triggered_only = yes
+	
+	trigger = {
+		
+	}
+	
+	option = {
+		name = empire.33.a
+		
+		trigger = {
+			tag = ORA
+		}
+		
+		ORA = {
+			retire_character = MAA_tomen_kay
+		}
+		
+		ai_chance = {
+			factor = 1
+		}
+	}
+	
+	option = {
+		name = empire.33.b
+		
+		trigger = {
+			tag = KOT
+		}
+		
+		effect_tooltip = {
+			ORA = {
+				retire_character = MAA_tomen_kay
+			}
+		}
+		
+		ai_chance = {
+			factor = 1
+		}
+	}
+}
+##########################################
+#Tarkin Arrested/Officer Rebellion Events#
+##########################################
+
+#Motti leaves
+country_event = {
+	id = empire.500
+	title = empire.500.t
+	desc = empire.500.d
+	picture = GFX_report_event_martial_law_jedha
+	
+	fire_only_once = yes
+	is_triggered_only = yes
+	
+	immediate = {
+		EMP = {
+			EMP_conan_antonio_motti = {
+				set_nationality = ORA
+			}
+			country_event = {
+				id = empire.501
+				days = 16
+				random_days = 20
+			}
+			add_power_balance_value = {
+				id = EMP_power_balance
+				value = 0.15
+				tooltip_side = EMP_tarkin_side
+			}
+		}
+		
+	}
+	
+	option = {
+		name = empire.500.a
+		
+		ai_chance = {
+			factor = 1
+		}
+	}
+}
+country_event = {
+	id = empire.501
+	title = empire.501.t
+	desc = empire.501.d
+	picture = GFX_report_event_martial_law_jedha
+	
+	fire_only_once = yes
+	is_triggered_only = yes
+	
+	immediate = {
+		EMP = {
+			EMP_moradmin_bast = {
+				set_nationality = ORA
+			}
+			country_event = {
+				id = empire.503
+				days = 16
+				random_days = 20
+			}
+			add_power_balance_value = {
+				id = EMP_power_balance
+				value = 0.15
+				tooltip_side = EMP_tarkin_side
+			}
+		}
+	}
+	
+	option = {
+		name = empire.501.a
+		
+		ai_chance = {
+			factor = 1
+		}
+	}
+}
+country_event = {
+	id = empire.503
+	title = empire.503.t
+	desc = empire.503.d
+	picture = GFX_report_event_martial_law_jedha
+	
+	fire_only_once = yes
+	is_triggered_only = yes
+	
+	immediate = {
+		EMP = {
+			EMP_trech_molock = {
+				set_nationality = ORA
+			}
+			country_event = {
+				id = empire.504
+				days = 16
+				random_days = 20
+			}
+			add_power_balance_value = {
+				id = EMP_power_balance
+				value = 0.15
+				tooltip_side = EMP_tarkin_side
+			}
+		}
+	}
+	
+	option = {
+		name = empire.503.a
+		
+		ai_chance = {
+			factor = 1
+		}
+	}
+}
+country_event = {
+	id = empire.504
+	title = empire.504.t
+	desc = empire.504.d
+	picture = GFX_report_event_martial_law_jedha
+	
+	fire_only_once = yes
+	is_triggered_only = yes
+	
+	immediate = {
+		EMP = {
+			EMP_siward_cass = {
+				set_nationality = ORA
+			}
+			country_event = {
+				id = empire.505
+				days = 16
+				random_days = 20
+			}
+			add_power_balance_value = {
+				id = EMP_power_balance
+				value = 0.15
+				tooltip_side = EMP_tarkin_side
+			}
+		}
+	}
+	
+	option = {
+		name = empire.504.a
+		
+		ai_chance = {
+			factor = 1
+		}
+	}
+}
+country_event = {
+	id = empire.505
+	title = empire.505.t
+	desc = empire.505.d
+	picture = GFX_report_event_martial_law_jedha
+	
+	fire_only_once = yes
+	is_triggered_only = yes
+	
+	immediate = {
+		EMP = {
+			country_event = {
+				id = empire.506
+				days = 16
+				random_days = 20
+			}
+			add_power_balance_value = {
+				id = EMP_power_balance
+				value = 0.15
+				tooltip_side = EMP_tarkin_side
+			}
+		}
+	}
+	
+	option = {
+		name = empire.505.a
+		
+		ai_chance = {
+			factor = 1
+		}
+	}
+}
+country_event = {
+	id = empire.506
+	title = empire.506.t
+	desc = empire.506.d
+	picture = GFX_report_event_martial_law_jedha
+	
+	fire_only_once = yes
+	is_triggered_only = yes
+	
+	immediate = {
+		EMP = {
+			EMP_nils_tenant = {
+				set_nationality = ORA
+			}
+			
+			add_power_balance_value = {
+				id = EMP_power_balance
+				value = 0.15
+				tooltip_side = EMP_tarkin_side
+			}
+		}
+	}
+	
+	option = {
+		name = empire.506.a
+		
+		ai_chance = {
+			factor = 1
+		}
+	}
+}
+
+#Hidden events to trigger other events
+country_event = {
+	id = empire.800
+
+	hidden = yes
+	
+	fire_only_once = yes
+	
+	trigger = {
+		NOT = { EMP = { has_country_flag = isard_patricide } }
+		date > 999.1.1
+		date < 1000.1.1
+	}
+	
+	mean_time_to_happen = {
+		days = 180
+	}
+	
+	immediate = {
+		EMP = {
+			country_event = empire.8
+		}
+	}
+}
+
+country_event = {
+	id = empire.801
+
+	hidden = yes
+	
+	fire_only_once = yes
+	
+	trigger = {
+		EMP = {
+			has_full_control_of_state = 182
+		}
+		BAT = {
+			OR = {
+				exists = no
+				is_subject_of = EMP
+			}
+			
+		}
+	}
+	
+	mean_time_to_happen = {
+		days = 7
+	}
+	
+	immediate = {
+		EMP = {
+			country_event = empire.31
+		}
+	}
+}
+
+#Death of Tomen Kay
+country_event = {
+	id = empire.802
+
+	hidden = yes
+	
+	fire_only_once = yes
+	
+	trigger = {
+		KOT = {
+			controls_state = 223
+		}
+	}
+	
+	immediate = {
+		ORA = {
+			country_event = empire.33
+		}
+		KOT = {
+			country_event = empire.33
+		}
+	}
+}

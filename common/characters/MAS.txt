@@ -1,0 +1,531 @@
+characters = {
+	MAS_jan_dodonna = {
+		name = "Jan Dodonna"
+		country_leader = {
+			desc = "POLITICS_DODONNA_DESC"
+			ideology = republican_subtype
+			traits = { clone_war_hero }
+		}
+		navy_leader = {
+			traits = { superior_tactician navy_career_officer gunnery_expert navy_clonewars_veteran }
+			skill = 3
+			attack_skill = 2
+			defense_skill = 3
+			maneuvering_skill = 2
+			coordination_skill = 4
+		}
+		advisor = {
+			slot = navy_chief
+			idea_token = MAS_jan_dodonna_advisor
+			ledger = navy
+			cost = 250
+				allowed = {
+					OR = {
+						tag = MAS
+						AND = {
+							tag = ALD
+							NOT = { has_country_flag = dodanna_supreme_advisor_flag }
+						}
+					}
+				}
+				traits = {
+					the_scalpel
+				}
+				ai_will_do = {
+					factor = 3.000
+				}
+		}
+		portraits = {
+			civilian = {
+				large = "gfx/leaders/MAS/Jan_Dodonna.png"
+				small = "gfx/interface/ideas/MAS/Minister_Dodonna.png"
+			}
+		}
+	}
+	MAS_bob_hudsol = {
+		name = "Bob Hudsol"
+		corps_commander = {
+			traits = { trait_cautious old_guard war_hero }
+			skill = 2
+			attack_skill = 1
+			defense_skill = 2
+			planning_skill = 3
+			logistics_skill = 2
+		}
+		advisor = {
+			slot = army_chief
+			idea_token = REB_bob_hudsol_advisor
+			ledger = army
+			cost = 150
+				traits = {
+					army_chief_planning_2
+				}
+				ai_will_do = {
+					factor = 8.000
+				}
+		}
+		portraits = {
+			army = {
+				large = "gfx/leaders/MAS/Bob_the_Hud.png"
+				small = "gfx/interface/ideas/MAS/Minister_Hudsol.png"
+			}
+		}
+	}
+	MAS_davits_draven = {
+		name = "Davits Draven"
+		corps_commander = {
+			traits = { old_guard land_clonewars_vet }
+			skill = 2
+			attack_skill = 2
+			defense_skill = 1
+			planning_skill = 3
+			logistics_skill = 2
+		}
+		advisor={
+			slot = political_advisor
+			idea_token = MAS_davits_draven_advisor
+			ledger = civilian
+			cost = 150
+				traits = {
+					interim_spy_chief
+				}
+				ai_will_do = {
+					factor = 6.000
+				}
+		}
+		portraits = {
+			army = {
+				large = "gfx/leaders/MAS/Davits_Draven.png"
+				small = "gfx/interface/ideas/MAS/Minister_Davits.png"
+			}
+		}
+	}
+	MAS_arhul_narra = {
+		name = "Arhul Narra"
+		navy_leader = {
+			traits = { aviation_enthusiast air_controller emp_commander }
+			skill = 3
+			attack_skill = 2
+			defense_skill = 2
+			maneuvering_skill = 3
+			coordination_skill = 3
+		}
+		advisor = {
+			slot = air_chief
+			idea_token = MAS_arhul_narra_idea
+			ledger = air
+			cost = 150
+				traits = {
+					air_chief_ground_support_2
+				}
+				ai_will_do = {
+					factor = 9.000
+				}
+		}		
+		portraits = {
+			army = {
+				large = "gfx/leaders/MAS/Arhul_Narra.png"
+				small = "gfx/interface/ideas/MAS/Minister_Narra.png"
+
+			}
+		}
+	}
+	MAS_pitt_onoran = {
+		name = "Pitt Onoran"
+		corps_commander = {
+			traits = { old_guard commando organizer }
+			skill = 2
+			attack_skill = 2
+			defense_skill = 1
+			planning_skill = 2
+			logistics_skill = 1
+		}
+		advisor={
+			slot = high_command
+			idea_token = MAS_pitt_onoran_advisor
+			ledger = army
+			cost = 150
+				traits = {
+					army_commando_2
+				}
+				ai_will_do = {
+					factor = 2.000
+				}
+		}
+		portraits = {
+			army = {
+				large = "gfx/leaders/MAS/Pitt_Onoran.png"
+				small = "gfx/interface/ideas/MAS/Minister_Pitt.png"
+			}
+		}
+	}
+	MAS_baccam_grafis = {
+		name = "Baccam Grafis"
+		corps_commander = {
+			traits = { old_guard logistics_wizard }
+			skill = 1
+			attack_skill = 1
+			defense_skill = 1
+			planning_skill = 1
+			logistics_skill = 2
+		}
+		advisor={
+			slot = high_command
+			idea_token = MAS_baccam_grafis_advisor
+			ledger = army
+			cost = 150
+				traits = {
+					army_logistics_3
+				}
+				ai_will_do = {
+					factor = 3.000
+				}
+		}
+		portraits = {
+			army = {
+				large = "gfx/leaders/MAS/Baccam_Grafis.png"
+				small = "gfx/interface/ideas/MAS/Minister_Baccam.png"
+			}
+		}
+	}
+	MAS_capin_harinar = {
+		name = "Capin Harinar"
+		corps_commander = {
+			traits = { old_guard organizer cavalry_officer }
+			skill = 1
+			attack_skill = 2
+			defense_skill = 1
+			planning_skill = 2
+			logistics_skill = 1
+		}
+		advisor = {
+			slot = political_advisor
+			idea_token = MAS_capin_harinar_advisor
+			ledger = army
+			cost = 150
+				traits = {
+					armaments_organizer
+				}
+				ai_will_do = {
+					factor = 4.000
+				}
+		}
+		portraits = {
+			army = {
+				large = "gfx/leaders/MAS/Capin_Harinar.png"
+				small = "gfx/interface/ideas/MAS/Minister_Capin.png"
+			}
+		}
+	}
+	MAS_anj_zavor = {
+		name = "Anj Zavor"
+		navy_leader = {
+			traits = { navy_career_officer emp_commander navy_clonewars_veteran }
+			skill = 2
+			attack_skill = 1
+			defense_skill = 3
+			maneuvering_skill = 2
+			coordination_skill = 2
+		}
+		advisor = {
+			slot = navy_chief
+			idea_token = MAS_anj_zavor_advisor
+			ledger = navy
+			cost = 150
+				traits = {
+					navy_chief_maneuver_2
+				}
+				ai_will_do = {
+					factor = 1.000
+				}
+		}
+		portraits = {
+			civilian = {
+				large = "gfx/leaders/MAS/Anj_Zavor.png"
+				small = "gfx/interface/ideas/MAS/Minister_Zavor.png"
+			}
+		}
+	}
+	MAS_pashna_starkiller = {
+		name = "Pashna Starkiller"
+		#field_marshal = {
+		#	traits = { career_officer old_guard inflexible_strategist skilled_staffer }
+		#	skill = 3
+		#	attack_skill = 3
+		#	defense_skill = 2
+		#	planning_skill = 3
+		#	logistics_skill = 2
+		#}
+		advisor = {
+			slot = army_chief
+			idea_token = MAS_pashna_starkiller_advisor
+			ledger = army
+			cost = 150
+				allowed = {
+					original_tag = MAS
+				}
+				traits = {
+					army_chief_offensive_3
+				}
+				ai_will_do = {
+					factor = 1.000
+				}
+		}
+		portraits = {
+			army = {
+				large = "gfx/leaders/MAS/Pashna_Starkiller.png"
+				small = "gfx/interface/ideas/MAS/Minister_Pashna.png"
+			}
+		}
+	}
+	MAS_dustil_forell = {
+		name = "Dustil Forell"
+		#corps_commander = {
+		#	traits = { trait_cautious old_guard infantry_officer }
+		#	skill = 2
+		#	attack_skill = 2
+		#	defense_skill = 2
+		#	planning_skill = 2
+		#	logistics_skill = 1
+		#}
+		advisor = {
+			slot = high_command
+			idea_token = MAS_dustil_forell_advisor
+			ledger = army
+			cost = 150
+				allowed = {
+					original_tag = MAS
+				}
+				traits = {
+					army_infantry_1
+				}
+				ai_will_do = {
+					factor = 1.000
+				}
+		}
+		portraits = {
+			army = {
+				large = "gfx/leaders/MAS/Dustil_Forell.png"
+				small = "gfx/interface/ideas/MAS/Minister_Dustil.png"
+			}
+		}
+	}
+	MAS_massassi_council = {
+		name = "Massassi Council"
+		portraits = {
+			civilian = {
+				large = "gfx/leaders/MAS/Massassi_Council.png"
+			}
+		}
+	}
+	MAS_nower_jebel = {
+		name = "Nower Jebel"
+		advisor = {
+			slot = political_advisor
+			idea_token = MAS_nower_jebel_advisor
+			ledger = civilian
+			cost = 150
+				allowed = {
+					OR = {
+						original_tag = MAS
+						has_cosmetic_tag = REB_alliance
+					}
+				}
+				traits = {
+					pacifist_economist
+				}
+				ai_will_do = {
+					factor = 10.000
+				}
+		}
+		portraits = {
+			civilian = {
+				small = "gfx/interface/ideas/MAS/Minister_Jebel.png"
+				large = "gfx/leaders/MAS/Senator_Nower_Jebel.png"
+			}
+		}
+	}
+	MAS_bistan = {
+		name = "Bistan"
+		advisor = {
+			slot = army_chief
+			idea_token = MAS_bistan_advisor
+			ledger = army
+			cost = 150
+				allowed = {
+					original_tag = MAS
+				}
+				traits = {
+					army_chief_entrenchment_1
+				}
+				ai_will_do = {
+					factor = 1.000
+				}
+		}
+		portraits = {
+			civilian = {
+				small = "gfx/interface/ideas/MAS/Minister_Bistan.png"
+			}
+		}
+	}
+	MAS_pao = {
+		name = "Paodok'Draba'Takat Sap'De'Rekti Nik'Linke'Ti' Ki'Vef'Nik'NeSevef'Li'Kek"
+		advisor = {
+			slot = high_command
+			idea_token = MAS_pao_advisor
+			ledger = army
+			cost = 150
+				allowed = {
+					original_tag = MAS
+				}
+				traits = {
+					army_CombinedArms_1
+				}
+				ai_will_do = {
+					factor = 3.000
+				}
+		}
+		portraits = {
+			civilian = {
+				small = "gfx/interface/ideas/MAS/Minister_Pao.png"
+			}
+		}
+	}
+	### GENERIC ADVISORS ###
+	MAS_Z3PO = {
+		name = "Z-3PO"
+		advisor = {
+			slot = political_advisor
+			idea_token = MAS_Z3P0_advisor
+			ledger = civilian
+			cost = 150
+				allowed = {
+					OR = {
+						original_tag = MAS
+						has_cosmetic_tag = REB_alliance
+					}
+				}
+				traits = {
+					droid_trait
+				}
+				ai_will_do = {
+					factor = 1.000
+				}
+		}
+		portraits = {
+			civilian = {
+				small = "gfx/interface/ideas/Minister_3PO-5.png"
+			}
+		}
+	}
+	MAS_lentra = {
+		name = "Lentra"
+		advisor = {
+			slot = political_advisor
+			idea_token = MAS_lentra_advisor
+			ledger = civilian
+			cost = 150
+				allowed = {
+					original_tag = MAS
+				}
+				traits = {
+					compassionate_gentleman
+				}
+				ai_will_do = {
+					factor = 1.000
+				}
+		}
+		portraits = {
+			civilian = {
+				small = "gfx/interface/ideas/Minister_Generic13.png"
+			}
+		}
+	}
+	MAS_kelemah = {
+		name = "Kelemah"
+		advisor = {
+			slot = air_chief
+			idea_token = MAS_kelemah_advisor
+			ledger = air
+			cost = 150
+				allowed = {
+					original_tag = MAS
+				}
+				traits = {
+					air_chief_safety_1
+				}
+				ai_will_do = {
+					factor = 1.000
+				}
+		}
+		portraits = {
+			civilian = {
+				small = "gfx/interface/ideas/Minister_Generic_Calamari_4.png"
+			}
+		}
+	}
+	MAS_bren_quersey = {
+		name = "Bren Quersey"
+		advisor = {
+			slot = air_chief
+			idea_token = MAS_bren_quersey_advisor
+			ledger = air
+			cost = 150
+				allowed = {
+					original_tag = MAS
+				}
+				traits = {
+					air_chief_night_operations_1
+				}
+				ai_will_do = {
+					factor = 1.000
+				}
+		}
+		portraits = {
+			civilian = {
+				small = "gfx/interface/ideas/Minister_Generic_Rebel_Pilot_4.png"
+			}
+		}
+	}
+	MAS_talwer = {
+		name = "Talwer"
+		advisor = {
+			slot = high_command
+			idea_token = MAS_talwer_advisor
+			ledger = army
+			cost = 150
+				allowed = {
+					original_tag = MAS
+				}
+				traits = {
+					army_concealment_1
+				}
+				ai_will_do = {
+					factor = 1.000
+				}
+		}
+		portraits = {
+			civilian = {
+				small = "gfx/interface/ideas/Minister_Generic_Rebel_1.png"
+			}
+		}
+	}
+	MAS_airpod_huddy = {
+		name = "Airpod Huddy"
+		portraits = {
+			army = {
+				large = "gfx/leaders/Sus Mode/airpod_huddy.png"
+				small = "gfx/interface/ideas/MAS/Minister_Airpod_Huddy.png"
+			}
+		}
+	}
+	MAS_danovan_lightspeed = {
+		name = "Danovan Lightspeed"
+		portraits = {
+			army = {
+				small = "gfx/interface/ideas/MAS/Minister_Danovan_Lightspeed.png"
+				large = "gfx/leaders/MAS/Danovan_Lightspeed.png"
+			}
+		}
+	}	
+}

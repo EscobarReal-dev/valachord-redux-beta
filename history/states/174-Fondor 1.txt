@@ -1,0 +1,24 @@
+state={
+	id=174
+	name="STATE_174"
+	provinces={
+		12556 12557 12559 12560 12564 12565 12567 12573 12574 12575 12577 12578 12583 
+	}
+	resources = {
+		steel = 4
+	}
+	history = {
+		owner = EMP
+		add_core_of = EMP
+		buildings = {
+			infrastructure = 2
+			industrial_complex = 3
+			arms_factory = 1
+			air_base = 1
+		}
+		victory_points = { 12567 10 }
+	}
+	manpower=590456
+	state_category = large_city
+	buildings_max_level_factor=1.000
+}

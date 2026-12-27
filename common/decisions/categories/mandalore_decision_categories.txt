@@ -1,0 +1,207 @@
+mandalore_balance_of_power_cat = {
+	icon = GFX_Decision_Category_Icon_Senate
+	picture = GFX_decision_category_dsw
+	allowed = {
+		original_tag = MND
+	}
+	priority = 10
+	visible = {
+		
+	}
+}
+kalevala_balance_of_power_cat = {
+	icon = GFX_Decision_Category_Icon_Senate
+	picture = GFX_decision_category_dsw
+	allowed = {
+		original_tag = KLV
+	}
+	priority = 10
+	visible = {
+		
+	}
+}
+krownest_balance_of_power_cat = {
+	icon = GFX_Decision_Category_Icon_Senate
+	picture = GFX_decision_category_dsw
+	allowed = {
+		original_tag = KWN
+	}
+	priority = 10
+	visible = {
+		
+	}
+}
+concordia_balance_of_power_cat = {
+	icon = GFX_Decision_Category_Icon_Senate
+	picture = GFX_decision_category_dsw
+	allowed = {
+		original_tag = CRD
+	}
+	priority = 10
+	visible = {
+		
+	}
+}
+gargon_balance_of_power_cat = {
+	icon = GFX_Decision_Category_Icon_Senate
+	picture = GFX_decision_category_dsw
+	allowed = {
+		original_tag = GRG
+	}
+	priority = 10
+	visible = {
+		
+	}
+}
+mandalore_darksaber_cat = {
+	icon = GFX_Decision_Category_Icon_Darksaber
+	picture = GFX_decision_category_mythosaur
+	allowed = {
+		MANDO_is_mandalorian_splinter_tag = yes
+	}
+	priority = 198
+	visible = {
+		has_country_flag = darksaber_hunter
+		NOT = {
+			has_country_flag = darksaber_secured
+		}
+	}
+	visible_when_empty = yes
+}
+MND_prisoner_liberation = {
+	icon = GFX_Decision_Category_Icon_People
+	allowed = {
+		original_tag = MND
+	}
+	priority = 199
+	visible = {
+		has_completed_focus = MND_labor_camp_liberation
+		country_exists = MDP
+	}
+}
+MND_cubikahd_strategy_cat = {
+	icon = GFX_Decision_Category_Icon_MandolorianHelm
+
+	scripted_gui = MND_cubikahd_strategy_scripted_decision_ui
+	allowed = {
+		original_tag = MND
+	}
+	priority = 200
+	visible = {
+		has_completed_focus = MND_cubikahd_strategy
+		or = {
+			country_exists = MDP
+			country_exists = KWN
+			country_exists = KLV
+			country_exists = CRD
+			country_exists = GRG
+		}
+	}
+	visible_when_empty = yes
+}
+mandalore_keldabe_cat = {
+	icon = GFX_Decision_Category_Icon_Dockyard
+	picture = GFX_decision_category_ship_salvage_picture
+	allowed = {
+		MANDO_is_mandalorian_splinter_tag = yes
+	}
+	priority = 199
+	visible = {
+		has_country_flag = keldabe_restorer
+	}
+}
+MANDO_buffer_for_mandalore = {
+	icon = GFX_Decision_Category_Icon_ISD
+	allowed = {
+		MANDO_is_mandalorian_tag = yes
+	}
+	priority = 201
+	visible = {
+		has_completed_focus = MANDO_buffer_for_mandalore
+	}
+}
+MANDO_the_wayward_apprentice = {
+	icon = GFX_Decision_Category_Icon_ISD
+	allowed = {
+		MANDO_is_mandalorian_tag = yes
+	}
+	priority = 201
+	visible = {
+		has_completed_focus = MANDO_usurping_the_sith
+	}
+}
+MANDO_outlaw_pacification = {
+	icon = GFX_Decision_Category_Icon_Handcuffs
+	allowed = {
+		MANDO_is_mandalorian_tag = yes
+	}
+	priority = 200
+	visible = {
+		has_country_flag = MANDO_unlocked_outlaw_pacification
+	}
+}
+KWN_sabines_monster = {
+	icon = GFX_Decision_Category_Icon_MandolorianHelm
+	picture = GFX_decision_category_duchess_walker
+	allowed = {
+		original_tag = KWN
+	}
+	priority = 202
+}
+
+mandalore_ships_for_hire_cat = {
+	icon = GFX_Decision_Category_Icon_Credits
+	allowed = {
+		OR = {
+			MANDO_is_mandalorian_tag = yes
+			original_tag = PAR
+		}
+	}
+	priority = 201
+	visible = {
+		has_country_flag = privateer_hirer
+		if = {
+			limit = {
+				OR = {
+					original_tag = MDP
+					original_tag = MND
+					original_tag = CRD
+					original_tag = KWN
+					original_tag = KLV
+					original_tag = GRG
+					original_tag = REV
+				}
+			}
+			NOT = {
+				has_country_flag = mandalore_formed
+			}
+		}
+	}
+	visible_when_empty = yes
+}
+
+GRG_mandalorian_services_cat = {
+	icon = GFX_Decision_Category_Icon_Credits
+	picture = GFX_decision_category_mythosaur
+	allowed = {
+		original_tag = GRG
+	}
+	priority = 202
+	visible = {
+		has_country_flag = GRG_unlocked_mandalorian_services_cat
+	}
+	visible_when_empty = yes
+}
+
+mandalore_align_neutral_systems_cat = {
+	icon = GFX_Decision_Category_Icon_Hammers
+	picture = GFX_decision_category_senate_pod
+	allowed = {
+		MANDO_is_mandalorian_tag = yes
+	}
+	priority = 200
+	visible = {
+		has_completed_focus = MANDO_council_of_neutral_systems
+	}
+	visible_when_empty = yes
+}

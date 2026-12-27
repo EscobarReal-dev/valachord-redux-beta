@@ -1,0 +1,19 @@
+objectTypes = {
+	pdxmesh = {
+		name = "t3b_mesh"
+		file = "gfx/models/units/tanks/t3b.mesh"
+		
+		animation = { id = "idle"			type = "t3b_idle_animation" }
+		animation = { id = "move"			type = "t3b_moving_animation" }
+		animation = { id = "attack"			type = "t3b_attack_animation" }
+	}
+	
+	pdxmesh = {
+		name = "t4b_mesh"
+		file = "gfx/models/units/tanks/t4b.mesh"
+		
+		animation = { id = "idle"			type = "t4b_idle_animation" }
+		animation = { id = "move"			type = "t4b_moving_animation" }
+		animation = { id = "attack"			type = "t4b_attack_animation" }
+	}
+}

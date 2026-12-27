@@ -1,0 +1,169 @@
+﻿
+KLV_MIL_01 = {
+	name = "Fief Brigades"
+
+	for_countries = { KLV }
+
+	can_use = { always = yes }
+
+	division_types = { "militia" }
+
+	fallback_name = "%d. Fief Levy Brigade"
+	
+	ordered = {
+		1 = { "Werlaara Militia" }
+		2 = { "Yard Watch Militia" }
+		3 = { "'Proud' Fief Levy Brigade" }
+		4 = { "%d. Fief Levy Brigade" }
+		5 = { "%d. Fief Levy Brigade" }
+		6 = { "%d. Fief Levy Brigade" }
+		7 = { "%d. Fief Levy Brigade" }
+		8 = { "%d. Fief Levy Brigade" }
+		9 = { "%d. Fief Levy Brigade" }
+		10 = { "%d. Fief Levy Brigade" }
+	}
+}
+KLV_INF_01 = {
+	name = "Battlement Regiment"
+	
+	for_countries = { KLV }
+	can_use = { always = yes }
+	
+	division_types = { "infantry" }
+	fallback_name = "%d. Battlement Regiment"
+	
+	ordered = {
+		1 = { "Kryze Castle Garrison" }
+		2 = { "Kalevala Reserve Battlement Regiment" }
+		3 = { "Plains Patrol House Battlement" }
+		4 = { "'Wilderness' Battlement Regiment" }
+		5 = { "'Hunters' Battlement Regiment" }
+		6 = { "'Apprentice' Battlement Regiment" }
+		7 = { "'Learned' Battlement Regiment" }
+		8 = { "'Initiate' Battlement Regiment" }
+		9 = { "'Squire' Battlement Regiment" }
+		10 = { "'Journeymen' Battlement Regiment" }
+		11 = { "'Watchers' Battlement Regiment" }
+		12 = { "'Hopeful' Battlement Regiment" }
+		13 = { "'Prospects' Battlement Regiment" }
+		14 = { "'Assasins' Battlement Regiment" }
+		15 = { "'Loyalists' Battlement Regiment" }
+		16 = { "'Velocious' Battlement Regiment" }
+		17 = { "'Disfigured' Battlement Regiment" }
+		18 = { "'Frustrated' Battlement Regiment" }
+		19 = { "'Obstructing' Battlement Regiment" }
+		20 = { "'Striking' Battlement Regiment" }
+	}
+}
+KLV_PAR_01 = {
+	name = "Jetpack Assault Brigades"
+	
+	for_countries = { KLV }
+	can_use = { always = yes }
+	
+	division_types = { "paratrooper" }
+	fallback_name = "%d. Jetpack Assault Brigade"
+	
+	link_numbering_with = { KLV_MOBILE_01 }
+	
+	ordered = {
+		1 = { "%d. Jetpack Assault Brigade" }
+		2 = { "%d. Jetpack Assault Brigade" }
+		3 = { "%d. Jetpack Assault Brigade" }
+		4 = { "%d. Jetpack Assault Brigade" }
+		5 = { "%d. Jetpack Assault Brigade" }
+		6 = { "%d. Jetpack Assault Brigade" }
+		7 = { "%d. Jetpack Assault Brigade" }
+		8 = { "%d. Jetpack Assault Brigade" }
+		9 = { "%d. Jetpack Assault Brigade" }
+		10 = { "%d. Jetpack Assault Brigade" }
+	}
+}
+KLV_SPEC_01 = {
+	name = "Princessly Guard Company"
+	
+	for_countries = { KLV }
+	can_use = { always = yes }
+	
+	division_types = { "beskar_commando" "marine" "mountaineers" }
+	fallback_name = "%d. Princessly Guard Company"
+	
+	link_numbering_with = { KLV_MOBILE_01 }
+	
+	ordered = {
+		1 = { "Princess' Own Guard Company 'Mandalore the Great'" }
+		2 = { "'Defiant' Princessly Guard Company" }
+		3 = { "'Unyielding' Princessly Guard Company" }
+		4 = { "'Enigma' Princessly Guard Company" }
+		5 = { "'Magnate' Princessly Guard Company" }
+		6 = { "'Nailbiter' Princessly Guard Company" }
+		7 = { "'Nomad' Princessly Guard Company" }
+		8 = { "'Stellar' Princessly Guard Company" }
+		9 = { "'Aeon' Princessly Guard Company" }
+		10 = { "'Omega' Princessly Guard Company" }
+		11 = { "'Shadow' Princessly Guard Company" }
+		12 = { "'Spectral' Princessly Guard Company" }
+		13 = { "'Entropy' Princessly Guard Company" }
+		14 = { "'Voyager' Princessly Guard Company" }
+		15 = { "'Explorer' Princessly Guard Company" }
+		16 = { "'Emissary' Princessly Guard Company" }
+		17 = { "'Wandering' Princessly Guard Company" }
+		18 = { "'Determined' Princessly Guard Company" }
+		19 = { "'Stainless' Princessly Guard Company" }
+		20 = { "'Retaliator' Princessly Guard Company" }
+		21 = { "'Custodian' Princessly Guard Company" }
+		22 = { "'Decimator' Princessly Guard Company" }
+		23 = { "'Vigilant' Princessly Guard Company" }
+		24 = { "'Devastator' Princessly Guard Company" }
+		25 = { "'Predator' Princessly Guard Company" }
+		26 = { "'Ambusher' Princessly Guard Company" }
+		27 = { "'Dominator' Princessly Guard Company" }
+		28 = { "'Suppressor' Princessly Guard Company" }
+		29 = { "'Preserver' Princessly Guard Company" }
+		30 = { "'Shepard' Princessly Guard Company" }
+	}
+}
+KLV_MOBILE_01 = {
+	name = "Mobile Princessly Guard Company"
+	
+	for_countries = { KLV }
+	can_use = { always = yes }
+	
+	division_types = { "motorized" "bicycle_battalion" "mechanized" "light_armor" "medium_armor" "heavy_armor" "modern_armor" }
+	fallback_name = "%d. Mobile Princessly Guard Company"
+	
+	link_numbering_with = { KLV_SPEC_01 }
+	
+	ordered = {
+		1 = { "Princess' Own Mobile Guard Company 'Mandalore the Great'" }
+		2 = { "'Defiant' Mobile Princessly Guard Company" }
+		3 = { "'Unyielding' Mobile Princessly Guard Company" }
+		4 = { "'Enigma' Mobile Princessly Guard Company" }
+		5 = { "'Magnate' Mobile Princessly Guard Company" }
+		6 = { "'Nailbiter' Mobile Princessly Guard Company" }
+		7 = { "'Nomad' Mobile Princessly Guard Company" }
+		8 = { "'Stellar' Mobile Princessly Guard Company" }
+		9 = { "'Aeon' Mobile Princessly Guard Company" }
+		10 = { "'Omega' Mobile Princessly Guard Company" }
+		11 = { "'Shadow' Mobile Princessly Guard Company" }
+		12 = { "'Spectral' Mobile Princessly Guard Company" }
+		13 = { "'Entropy' Mobile Princessly Guard Company" }
+		14 = { "'Voyager' Mobile Princessly Guard Company" }
+		15 = { "'Explorer' Mobile Princessly Guard Company" }
+		16 = { "'Emissary' Mobile Princessly Guard Company" }
+		17 = { "'Wandering' Mobile Princessly Guard Company" }
+		18 = { "'Determined' Mobile Princessly Guard Company" }
+		19 = { "'Stainless' Mobile Princessly Guard Company" }
+		20 = { "'Retaliator' Mobile Princessly Guard Company" }
+		21 = { "'Custodian' Mobile Princessly Guard Company" }
+		22 = { "'Decimator' Mobile Princessly Guard Company" }
+		23 = { "'Vigilant' Mobile Princessly Guard Company" }
+		24 = { "'Devastator' Mobile Princessly Guard Company" }
+		25 = { "'Predator' Mobile Princessly Guard Company" }
+		26 = { "'Ambusher' Mobile Princessly Guard Company" }
+		27 = { "'Dominator' Mobile Princessly Guard Company" }
+		28 = { "'Suppressor' Mobile Princessly Guard Company" }
+		29 = { "'Preserver' Mobile Princessly Guard Company" }
+		30 = { "'Shepard' Mobile Princessly Guard Company" }
+	}
+}

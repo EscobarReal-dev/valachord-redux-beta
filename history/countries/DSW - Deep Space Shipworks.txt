@@ -1,0 +1,25 @@
+capital = 1
+
+set_politics = {
+	ruling_party = neutrality
+	elections_allowed = no
+}
+
+set_technology = {
+	advanced_ship_hull_cruiser = 1
+}
+
+set_popularities = {
+	neutrality = 100
+}
+
+recruit_character = DSW_boose_luck
+recruit_character = DSW_kaiya_adrimentrum
+recruit_character = DSW_roget_jiriss
+recruit_character = DSW_Sarin_Vergilio
+#recruit_character = DSW_kado_oquone
+recruit_character = DSW_ferens_avatsara
+recruit_character = DSW_uwlla_iillor
+recruit_character = DSW_deena_shan
+
+

@@ -1,0 +1,58 @@
+units = {
+	division= {
+		name = "Old Supercommando Brigade"
+		location = 662
+		division_template = "Stormtrooper Legion"
+		start_experience_factor = 0.6
+		start_equipment_factor = 1.0
+	}
+	division= {
+		name = "Young Supercommando Brigade"
+		location = 662
+		division_template = "Stormtrooper Legion"
+		start_experience_factor = 0.6
+		start_equipment_factor = 1.0
+	}
+	division= {
+		name = "Kotak's Militia Group"
+		location = 662
+		division_template = "Police Group"
+		start_experience_factor = 0.1
+		start_equipment_factor = 1.0
+	}
+	division= {
+		name = "Cabur's Militia Group"
+		location = 662
+		division_template = "Police Group"
+		start_experience_factor = 0.1
+		start_equipment_factor = 1.0
+	}
+	division= {
+		name = "Narser's Militia Group"
+		location = 444
+		division_template = "Police Group"
+		start_experience_factor = 0.1
+		start_equipment_factor = 1.0
+	}
+	division= {
+		name = "Teuro's Militia Group"
+		location = 444
+		division_template = "Police Group"
+		start_experience_factor = 0.1
+		start_equipment_factor = 1.0
+	}
+	division= {
+		name = "Vikar's Militia Group"
+		location = 444
+		division_template = "Police Group"
+		start_experience_factor = 0.1
+		start_equipment_factor = 1.0
+	}
+	division= {
+		name = "Drace's Militia Group"
+		location = 444
+		division_template = "Police Group"
+		start_experience_factor = 0.1
+		start_equipment_factor = 1.0
+	}
+}

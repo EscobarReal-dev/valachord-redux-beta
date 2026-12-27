@@ -1,0 +1,2210 @@
+spriteTypes = {
+
+	spriteType = {
+		name = "GFX_dedra_meero_operative"
+		texturefile = "gfx/leaders/EMP/dedra_meero_operative.png"
+	}
+	spriteType = {
+		name = "GFX_blevin_operative"
+		texturefile = "gfx/leaders/EMP/Blevin_Operative.png"
+	}
+	spriteType = {
+		name = "GFX_dazhda_operative"
+		texturefile = "gfx/leaders/REB/Dazhda.png"
+	}
+	spriteType = {
+		name = "GFX_Orrimaarko_operative"
+		texturefile = "gfx/leaders/REB/Orimaarko1.png"
+	}
+	
+	## IMPERIAL CULTURE ##
+
+	spriteType = {
+		name = "GFX_idea_generic_communist_revolutionary_imperial_2d"
+		texturefile = "gfx/interface/ideas/Minister_Generic_Human_Scum_1.png"
+	}
+	spriteType = {
+		name = "GFX_idea_generic_democratic_reformer_imperial_2d"
+		texturefile = "gfx/interface/ideas/Minister_Generic_Rebel_1.png"
+	}
+	spriteType = {
+		name = "GFX_idea_generic_fascist_demagogue_imperial_2d"
+		texturefile = "gfx/interface/ideas/Minister_Generic_Imp_1.png"
+	}
+	spriteType = {
+		name = "GFX_idea_generic_head_of_intelligence_imperial_2d"
+		texturefile = "gfx/interface/ideas/Minister_Generic_Imp_2.png"
+	}
+	spriteType = {
+		name = "GFX_idea_generic_captain_of_industry_imperial_2d"
+		texturefile = "gfx/interface/ideas/Minister_Generic_Imp_3.png"
+	}
+	spriteType = {
+		name = "GFX_idea_generic_fortification_engineer_imperial_2d"
+		texturefile = "gfx/interface/ideas/Minister_Generic_Imp_4.png"
+	}
+	spriteType = {
+		name = "GFX_idea_generic_war_industrialist_imperial_2d"
+		texturefile = "gfx/interface/ideas/Minister_Generic_Imp_2.png"
+	}
+	spriteType = {
+		name = "GFX_idea_generic_army_chief_off_imperial_2d"
+		texturefile = "gfx/interface/ideas/Minister_Generic_Imp_3.png"
+	}
+	spriteType = {
+		name = "GFX_idea_generic_army_chief_def_imperial_2d"
+		texturefile = "gfx/interface/ideas/Minister_Generic_Imp_1.png"
+	}
+	spriteType = {
+		name = "GFX_idea_generic_navy_chief_decisive_bat_imperial_2d"
+		texturefile = "gfx/interface/ideas/Minister_Generic_Imp_1.png"
+	}
+	spriteType = {
+		name = "GFX_idea_generic_navy_anti_submarine_imperial_2d"
+		texturefile = "gfx/interface/ideas/Minister_Generic_Imp_4.png"
+	}
+	spriteType = {
+		name = "GFX_idea_generic_air_close_air_sup_imperial_2d"
+		texturefile = "gfx/interface/ideas/Minister_Generic_Imp_2.png"
+	}
+	spriteType = {
+		name = "GFX_idea_generic_air_chief_all_weather_imperial_2d"
+		texturefile = "gfx/interface/ideas/Minister_Generic_Imp_3.png"
+	}
+	spriteType = {
+		name = "GFX_idea_generic_army_art_imperial_2d"
+		texturefile = "gfx/interface/ideas/Minister_Generic_Stormtrooper_2.png"
+	}
+	spriteType = {
+		name = "GFX_idea_generic_army_log_imperial_2d"
+		texturefile = "gfx/interface/ideas/Minister_Generic_Stormtrooper_3.png"
+	}
+	spriteType = {
+		name = "GFX_idea_generic_navy_fleet_log_imperial_2d"
+		texturefile = "gfx/interface/ideas/Minister_Generic_Imp_1.png"
+	}
+	spriteType = {
+		name = "GFX_idea_generic_air_air_combat_trainer_imperial_2d"
+		texturefile = "gfx/interface/ideas/Minister_Generic_Tie_Pilot.png"
+	}
+	spriteType = {
+		name = "GFX_idea_generic_military_theorist_imperial_2d"
+		texturefile = "gfx/interface/ideas/Minister_Generic_Stormtrooper_4.png"
+	}
+	spriteType = {
+		name = "GFX_idea_generic_naval_theorist_imperial_2d"
+		texturefile = "gfx/interface/ideas/Minister_Generic_Imp_1.png"
+	}
+	spriteType = {
+		name = "GFX_idea_generic_air_warfare_theorist_imperial_2d"
+		texturefile = "gfx/interface/ideas/Minister_Generic_Imp_2.png"
+	}
+	
+	## REBEL CULTURE ##
+
+	spriteType = {
+		name = "GFX_idea_generic_communist_revolutionary_rebel_2d"
+		texturefile = "gfx/interface/ideas/Minister_Generic_Human_Scum_1.png"
+	}
+	spriteType = {
+		name = "GFX_idea_generic_fascist_demagogue_rebel_2d"
+		texturefile = "gfx/interface/ideas/Minister_Generic_Imp_1.png"
+	}
+	spriteType = {
+		name = "GFX_idea_generic_head_of_intelligence_rebel_2d"
+		texturefile = "gfx/interface/ideas/Minister_Generic_Calamari_2.png"
+	}
+	spriteType = {
+		name = "GFX_idea_generic_captain_of_industry_rebel_2d"
+		texturefile = "gfx/interface/ideas/Minister_Generic_Rebel_2_Urban.png"
+	}
+	spriteType = {
+		name = "GFX_idea_generic_fortification_engineer_rebel_2d"
+		texturefile = "gfx/interface/ideas/Minister_Generic_Rebel_3_Urban.png"
+	}
+	spriteType = {
+		name = "GFX_idea_generic_war_industrialist_rebel_2d"
+		texturefile = "gfx/interface/ideas/Minister_Generic_Rebel_1.png"
+	}
+	spriteType = {
+		name = "GFX_idea_generic_army_chief_off_rebel_2d"
+		texturefile = "gfx/interface/ideas/Minister_Generic_Rebel_1.png"
+	}
+	spriteType = {
+		name = "GFX_idea_generic_army_chief_def_rebel_2d"
+		texturefile = "gfx/interface/ideas/Minister_Generic_Rebel_2_Urban.png"
+	}
+	spriteType = {
+		name = "GFX_idea_generic_navy_chief_decisive_bat_rebel_2d"
+		texturefile = "gfx/interface/ideas/Minister_Generic_Rebel_3_Urban.png"
+	}
+	spriteType = {
+		name = "GFX_idea_generic_navy_anti_submarine_rebel_2d"
+		texturefile = "gfx/interface/ideas/Minister_Generic_Rebel_1.png"
+	}
+	spriteType = {
+		name = "GFX_idea_generic_air_close_air_sup_rebel_2d"
+		texturefile = "gfx/interface/ideas/Minister_Generic_Rebel_Pilot_1.png"
+	}
+	spriteType = {
+		name = "GFX_idea_generic_air_chief_all_weather_rebel_2d"
+		texturefile = "gfx/interface/ideas/Minister_Generic_Rebel_Pilot_4.png"
+	}
+	spriteType = {
+		name = "GFX_idea_generic_army_art_rebel_2d"
+		texturefile = "gfx/interface/ideas/Minister_Generic_Rebel_1.png"
+	}
+	spriteType = {
+		name = "GFX_idea_generic_army_log_rebel_2d"
+		texturefile = "gfx/interface/ideas/Minister_Generic_Rebel_2_Urban.png"
+	}
+	spriteType = {
+		name = "GFX_idea_generic_navy_fleet_log_rebel_2d"
+		texturefile = "gfx/interface/ideas/Minister_Generic_Calamari_4.png"
+	}
+	spriteType = {
+		name = "GFX_idea_generic_air_air_combat_trainer_rebel_2d"
+		texturefile = "gfx/interface/ideas/Minister_Generic_Rebel_Pilot_2.png"
+	}
+	spriteType = {
+		name = "GFX_idea_generic_military_theorist_rebel_2d"
+		texturefile = "gfx/interface/ideas/Minister_Generic_Rebel_3_Urban.png"
+	}
+	spriteType = {
+		name = "GFX_idea_generic_naval_theorist_rebel_2d"
+		texturefile = "gfx/interface/ideas/Minister_Generic_Calamari_1.png"
+	}
+	spriteType = {
+		name = "GFX_idea_generic_air_warfare_theorist_rebel_2d"
+		texturefile = "gfx/interface/ideas/Minister_Generic_Rebel_Pilot_3.png"
+	}
+
+	spriteType = {
+		name = "GFX_portrait_Generic_LuthenClone1_Operative"
+		texturefile = "gfx/leaders/Generics/Rebel_Generic_2.1.png"
+	}
+	spriteType = {
+		name = "GFX_portrait_Generic_LuthenClone2_Operative"
+		texturefile = "gfx/leaders/Generics/Rebel_Generic_3.1.png"
+	}
+	spriteType = {
+		name = "GFX_portrait_Generic_LuthenClone3_Operative"
+		texturefile = "gfx/leaders/Generics/Rebel_Generic_4.1.png"
+	}
+	
+	## GALACTIC CULTURE ##
+
+	spriteType = {
+		name = "GFX_idea_generic_communist_revolutionary_galactic_2d"
+		texturefile = "gfx/interface/ideas/PAR_idea_mazzer.png"
+	}
+	spriteType = {
+		name = "GFX_idea_generic_democratic_reformer_galactic_2d"
+		texturefile = "gfx/interface/ideas/Minister_Generic_Rebel_1.png"
+	}
+	spriteType = {
+		name = "GFX_idea_generic_fascist_demagogue_galactic_2d"
+		texturefile = "gfx/interface/ideas/Minister_Generic_Imp_1.png"
+	}
+	spriteType = {
+		name = "GFX_idea_generic_head_of_intelligence_galactic_2d"
+		texturefile = "gfx/interface/ideas/Minister_Generi_Tethi_1.png"
+	}
+	spriteType = {
+		name = "GFX_idea_generic_captain_of_industry_galactic_2d"
+		texturefile = "gfx/interface/ideas/Minister_Generic_Glup_Shitto_2.png"
+	}
+	spriteType = {
+		name = "GFX_idea_generic_fortification_engineer_galactic_2d"
+		texturefile = "gfx/interface/ideas/Minister_Generic_Quarren_1.png"
+	}
+	spriteType = {
+		name = "GFX_idea_generic_army_chief_def_galactic_2d"
+		texturefile = "gfx/interface/ideas/Minister_Generic_Quarren_2.png"
+	}
+	spriteType = {
+		name = "GFX_idea_generic_navy_chief_decisive_bat_galactic_2d"
+		texturefile = "gfx/interface/ideas/Minister_Generic_Quarren_1.png"
+	}
+	spriteType = {
+		name = "GFX_idea_generic_navy_anti_submarine_galactic_2d"
+		texturefile = "gfx/interface/ideas/Minister_Generic_Therm.png"
+	}
+	spriteType = {
+		name = "GFX_idea_generic_army_art_galactic_2d"
+		texturefile = "gfx/interface/ideas/Minister_Generic_Quarren_2.png"
+	}
+	spriteType = {
+		name = "GFX_idea_generic_air_air_combat_trainer_galactic_2d"
+		texturefile = "gfx/interface/ideas/Minister_Generic_Slug.png"
+	}
+	spriteType = {
+		name = "GFX_idea_generic_military_theorist_galactic_2d"
+		texturefile = "gfx/interface/ideas/Minister_Generic_Quarren_2.png"
+	}
+	spriteType = {
+		name = "GFX_idea_generic_naval_theorist_galactic_2d"
+		texturefile = "gfx/interface/ideas/Minister_Generic_Therm.png"
+	}
+	spriteType = {
+		name = "GFX_idea_generic_air_warfare_theorist_galactic_2d"
+		texturefile = "gfx/interface/ideas/Minister_Generic_Human_Scum_1.png"
+	}
+	spriteType = {
+		name = "GFX_idea_generic_air_chief_all_weather_galactic_2d"
+		texturefile = "gfx/interface/ideas/Minister_Generic_Slug.png"
+	}
+	
+	## HUMAN CULTURE ##
+
+	spriteType = {
+		name = "GFX_idea_generic_communist_revolutionary_human_2d"
+		texturefile = "gfx/interface/ideas/Minister_Generic4.png"
+	}
+	spriteType = {
+		name = "GFX_idea_generic_democratic_reformer_human_2d"
+		texturefile = "gfx/interface/ideas/Minister_Generic1.png"
+	}
+	spriteType = {
+		name = "GFX_idea_generic_fascist_demagogue_human_2d"
+		texturefile = "gfx/interface/ideas/Minister_Generic_Imp_1.png"
+	}
+	spriteType = {
+		name = "GFX_idea_generic_head_of_intelligence_human_2d"
+		texturefile = "gfx/interface/ideas/Minister_Generic16.png"
+	}
+	spriteType = {
+		name = "GFX_idea_generic_captain_of_industry_human_2d"
+		texturefile = "gfx/interface/ideas/Minister_Generic_Glup_Shitto_1.png"
+	}
+	spriteType = {
+		name = "GFX_idea_generic_war_industrialist_human_2d"
+		texturefile = "gfx/interface/ideas/Minister_Generic_Imp_2.png"
+	}
+	spriteType = {
+		name = "GFX_idea_generic_fortification_engineer_human_2d"
+		texturefile = "gfx/interface/ideas/Minister_Generic7.png"
+	}
+	spriteType = {
+		name = "GFX_idea_generic_army_chief_off_human_2d"
+		texturefile = "gfx/interface/ideas/Minister_Generic_Human_Scum_1.png"
+	}
+	spriteType = {
+		name = "GFX_idea_generic_army_chief_def_human_2d"
+		texturefile = "gfx/interface/ideas/Minister_Generic_Rebel_Officer2.png"
+	}
+	spriteType = {
+		name = "GFX_idea_generic_navy_chief_decisive_bat_human_2d"
+		texturefile = "gfx/interface/ideas/Minister_Generic_Imp_8.png"
+	}
+	spriteType = {
+		name = "GFX_idea_generic_navy_anti_submarine_human_2d"
+		texturefile = "gfx/interface/ideas/Minister_Generic_Rebel_Officer1.png"
+	}
+	spriteType = {
+		name = "GFX_idea_generic_air_close_air_sup_human_2d"
+		texturefile = "gfx/interface/ideas/Minister_Generic_Rebel_Pilot_2.png"
+	}
+	spriteType = {
+		name = "GFX_idea_generic_air_chief_all_weather_human_2d"
+		texturefile = "gfx/interface/ideas/Minister_Generic3.png"
+	}
+	spriteType = {
+		name = "GFX_idea_generic_army_art_human_2d"
+		texturefile = "gfx/interface/ideas/Minister_Generic_Rebel_4.png"
+	}
+	spriteType = {
+		name = "GFX_idea_generic_army_log_human_2d"
+		texturefile = "gfx/interface/ideas/Minister_Generic_Imp_Kashyyyk_1.png"
+	}
+	spriteType = {
+		name = "GFX_idea_generic_navy_fleet_log_human_2d"
+		texturefile = "gfx/interface/ideas/Minister_Generic_Imp_3.png"
+	}
+	spriteType = {
+		name = "GFX_idea_generic_air_air_combat_trainer_human_2d"
+		texturefile = "gfx/interface/ideas/Minister_Generic_Rebel_Pilot_1.png"
+	}
+	spriteType = {
+		name = "GFX_idea_generic_military_theorist_human_2d"
+		texturefile = "gfx/interface/ideas/Minister_Generic_BespinP_1.png"
+	}
+	spriteType = {
+		name = "GFX_idea_generic_naval_theorist_human_2d"
+		texturefile = "gfx/interface/ideas/Minister_Generic13.png"
+	}
+	spriteType = {
+		name = "GFX_idea_generic_air_warfare_theorist_human_2d"
+		texturefile = "gfx/interface/ideas/Minister_Generic_Rebel_Pilot_4.png"
+	}
+	
+	## TIBRIN ##
+
+	spriteType = {
+		name = "GFX_portrait_Generic_Ishi_1"
+		texturefile = "gfx/leaders/TIB/TIB_IshTibSenator1.png"
+	}	
+	spriteType = {
+		name = "GFX_portrait_Generic_Generic_Ishi_1_small"
+		texturefile = "gfx/interface/ideas/Minister_Generic_Ishi_1.png"
+	}
+	spriteType = {
+		name = "GFX_portrait_Generic_Ishi_2"
+		texturefile = "gfx/leaders/TIB/TIB_IshTibSenator2.png"
+	}	
+	spriteType = {
+		name = "GFX_portrait_Generic_Generic_Ishi_2_small"
+		texturefile = "gfx/interface/ideas/Minister_Generic_Ishi_2.png"
+	}
+	spriteType = {
+		name = "GFX_portrait_Generic_Ishi_3"
+		texturefile = "gfx/leaders/TIB/Minister_Generic_Ishi_5.png"
+	}	
+	spriteType = {
+		name = "GFX_portrait_Generic_Generic_Ishi_3_small"
+		texturefile = "gfx/interface/ideas/Minister_Generic_Ishi_1.png"
+	}
+	spriteType = {
+		name = "GFX_portrait_Generic_Ishi_4"
+		texturefile = "gfx/leaders/TIB/TIB_IshTibSenator5.png"
+	}	
+	spriteType = {
+		name = "GFX_portrait_Generic_Generic_Ishi_4_small"
+		texturefile = "gfx/interface/ideas/Minister_Generic_Ishi_3.png"
+	}
+	spriteType = {
+		name = "GFX_portrait_Generic_Ishi_1_small"
+		texturefile = "gfx/interface/ideas/Minister_Generic_Ishi_1.png"
+	}
+	spriteType = {
+		name = "GFX_portrait_Generic_Ishi_2_small"
+		texturefile = "gfx/interface/ideas/Minister_Generic_Ishi_2.png"
+	}
+	spriteType = {
+		name = "GFX_portrait_Generic_Ishi_3_small"
+		texturefile = "gfx/interface/ideas/Minister_Generic_Ishi_4.png"
+	}
+	spriteType = {
+		name = "GFX_portrait_Generic_Ishi_4_small"
+		texturefile = "gfx/interface/ideas/Minister_Generic_Ishi_5.png"
+	}
+
+
+	spriteType = {
+		name = "GFX_idea_generic_communist_revolutionary_tibrin_2d"
+		texturefile = "gfx/interface/ideas/Minister_Generic_Ishi_1.png"
+	}
+	spriteType = {
+		name = "GFX_idea_generic_democratic_reformer_tibrin_2d"
+		texturefile = "gfx/interface/ideas/Minister_Generic_Ishi_2.png"
+	}
+	spriteType = {
+		name = "GFX_idea_generic_fascist_demagogue_tibrin_2d"
+		texturefile = "gfx/interface/ideas/Minister_Generic_Imp_8.png"
+	}
+	spriteType = {
+		name = "GFX_idea_generic_head_of_intelligence_tibrin_2d"
+		texturefile = "gfx/interface/ideas/Minister_Generic_Ishi_3.png"
+	}
+	spriteType = {
+		name = "GFX_idea_generic_captain_of_industry_tibrin_2d"
+		texturefile = "gfx/interface/ideas/Minister_Generic_Ishi_4.png"
+	}
+	spriteType = {
+		name = "GFX_idea_generic_fortification_engineer_tibrin_2d"
+		texturefile = "gfx/interface/ideas/Minister_Generic_Ishi_5.png"
+	}
+	spriteType = {
+		name = "GFX_idea_generic_war_industrialist_tibrin_2d"
+		texturefile = "gfx/interface/ideas/Minister_Generic_Ishi_1.png"
+	}
+	spriteType = {
+		name = "GFX_idea_generic_army_chief_off_tibrin_2d"
+		texturefile = "gfx/interface/ideas/Minister_Generic_Ishi_2.png"
+	}
+	spriteType = {
+		name = "GFX_idea_generic_army_chief_def_tibrin_2d"
+		texturefile = "gfx/interface/ideas/Minister_Generic_Ishi_3.png"
+	}
+	spriteType = {
+		name = "GFX_idea_generic_navy_chief_decisive_bat_tibrin_2d"
+		texturefile = "gfx/interface/ideas/Minister_Generic_Ishi_4.png"
+	}
+	spriteType = {
+		name = "GFX_idea_generic_navy_anti_submarine_tibrin_2d"
+		texturefile = "gfx/interface/ideas/Minister_Generic_Ishi_5.png"
+	}
+	spriteType = {
+		name = "GFX_idea_generic_air_close_air_sup_tibrin_2d"
+		texturefile = "gfx/interface/ideas/Minister_Generic_Ishi_1.png"
+	}
+	spriteType = {
+		name = "GFX_idea_generic_air_chief_all_weather_tibrin_2d"
+		texturefile = "gfx/interface/ideas/Minister_Generic_Ishi_2.png"
+	}
+	spriteType = {
+		name = "GFX_idea_generic_army_art_tibrin_2d"
+		texturefile = "gfx/interface/ideas/Minister_Generic_Ishi_3.png"
+	}
+	spriteType = {
+		name = "GFX_idea_generic_army_log_tibrin_2d"
+		texturefile = "gfx/interface/ideas/Minister_Generic_Ishi_4.png"
+	}
+	spriteType = {
+		name = "GFX_idea_generic_navy_fleet_log_tibrin_2d"
+		texturefile = "gfx/interface/ideas/Minister_Generic_Ishi_5.png"
+	}
+	spriteType = {
+		name = "GFX_idea_generic_air_air_combat_trainer_tibrin_2d"
+		texturefile = "gfx/interface/ideas/Minister_Generic_Ishi_1.png"
+	}
+	spriteType = {
+		name = "GFX_idea_generic_military_theorist_tibrin_2d"
+		texturefile = "gfx/interface/ideas/Minister_Generic_Ishi_2.png"
+	}
+	spriteType = {
+		name = "GFX_idea_generic_naval_theorist_tibrin_2d"
+		texturefile = "gfx/interface/ideas/Minister_Generic_Ishi_5.png"
+	}
+	spriteType = {
+		name = "GFX_idea_generic_air_warfare_theorist_tibrin_2d"
+		texturefile = "gfx/interface/ideas/Minister_Generic_Ishi_3.png"
+	}
+
+	spriteType = {
+		name = "GFX_portrait_Generic_IshTib_Scum1_Operative"
+		texturefile = "gfx/leaders/Generics/Generic_IshTib_Scum1.png"
+	}
+	spriteType = {
+		name = "GFX_portrait_Generic_IshTib_Scum2_Operative"
+		texturefile = "gfx/leaders/Generics/Generic_IshTib_Scum2.png"
+	}
+
+	## RYLOTH ##
+
+	spriteType = {
+		name = "GFX_portrait_Generic_Twilek_1"
+		texturefile = "gfx/leaders/RYL/Generic_Twilek1.png"
+	}	
+	spriteType = {
+		name = "GFX_portrait_Generic_Twilek_1_small"
+		texturefile = "gfx/interface/ideas/Minister_Generic_Twilek_1.png"
+	}
+	spriteType = {
+		name = "GFX_portrait_Generic_Twilek_2"
+		texturefile = "gfx/leaders/RYL/Generic_Twilek2.png"
+	}	
+	spriteType = {
+		name = "GFX_portrait_Generic_Twilek_2_small"
+		texturefile = "gfx/interface/ideas/Minister_Generic_Twilek_2.png"
+	}
+	spriteType = {
+		name = "GFX_portrait_Generic_Twilek_3"
+		texturefile = "gfx/leaders/RYL/Generic_Twilek3.png"
+	}	
+	spriteType = {
+		name = "GFX_portrait_Generic_Twilek_3_small"
+		texturefile = "gfx/interface/ideas/Minister_Generic_Twilek_3.png"
+	}
+	spriteType = {
+		name = "GFX_portrait_Generic_Twilek_4"
+		texturefile = "gfx/leaders/RYL/Generic_Twilek4.png"
+	}	
+	spriteType = {
+		name = "GFX_portrait_Generic_Twilek_4_small"
+		texturefile = "gfx/interface/ideas/Minister_Generic_Twilek_4.png"
+	}
+	spriteType = {
+		name = "GFX_portrait_Generic_Twilek_5"
+		texturefile = "gfx/leaders/RYL/Generic_Twilek5.png"
+	}	
+	spriteType = {
+		name = "GFX_portrait_Generic_Twilek_5_small"
+		texturefile = "gfx/interface/ideas/Minister_Generic_Twilek_5.png"
+	}
+
+	spriteType = {
+		name = "GFX_portrait_Generic_Twilek_1_Operative"
+		texturefile = "gfx/leaders/RYL/Generic_Twilek_Operative1.png"
+	}	
+	spriteType = {
+		name = "GFX_portrait_Generic_Twilek_2_Operative"
+		texturefile = "gfx/leaders/RYL/Generic_Twilek_Operative2.png"
+	}	
+	spriteType = {
+		name = "GFX_portrait_Generic_Twilek_3_Operative"
+		texturefile = "gfx/leaders/RYL/Generic_Twilek_Operative3.png"
+	}	
+
+	## PYKE CULTURE ##
+
+	spriteType = {
+		name = "GFX_idea_generic_communist_revolutionary_pyke_2d"
+		texturefile = "gfx/interface/ideas/Minister_Generic_Pyke_1.png"
+	}
+	spriteType = {
+		name = "GFX_idea_generic_democratic_reformer_pyke_2d"
+		texturefile = "gfx/interface/ideas/Minister_Generic_Pyke_2.png"
+	}
+	spriteType = {
+		name = "GFX_idea_generic_fascist_demagogue_pyke_2d"
+		texturefile = "gfx/interface/ideas/Minister_Generic_Pyke_Helm.png"
+	}
+	spriteType = {
+		name = "GFX_idea_generic_head_of_intelligence_pyke_2d"
+		texturefile = "gfx/interface/ideas/Minister_Generic_Pyke_3.png"
+	}
+	spriteType = {
+		name = "GFX_idea_generic_captain_of_industry_pyke_2d"
+		texturefile = "gfx/interface/ideas/Minister_Generic_Pyke_2.png"
+	}
+	spriteType = {
+		name = "GFX_idea_generic_fortification_engineer_pyke_2d"
+		texturefile = "gfx/interface/ideas/Minister_Generic_Pyke_Helm.png"
+	}
+	spriteType = {
+		name = "GFX_idea_generic_war_industrialist_pyke_2d"
+		texturefile = "gfx/interface/ideas/Minister_Generic_Pyke_1.png"
+	}
+	spriteType = {
+		name = "GFX_idea_generic_army_chief_off_pyke_2d"
+		texturefile = "gfx/interface/ideas/Minister_Generic_Pyke_1.png"
+	}
+	spriteType = {
+		name = "GFX_idea_generic_army_chief_def_pyke_2d"
+		texturefile = "gfx/interface/ideas/Minister_Generic_Pyke_2.png"
+	}
+	spriteType = {
+		name = "GFX_idea_generic_navy_chief_decisive_bat_pyke_2d"
+		texturefile = "gfx/interface/ideas/Minister_Generic_Pyke_Helm.png"
+	}
+	spriteType = {
+		name = "GFX_idea_generic_navy_anti_submarine_pyke_2d"
+		texturefile = "gfx/interface/ideas/Minister_Generic_Pyke_3.png"
+	}
+	spriteType = {
+		name = "GFX_idea_generic_air_close_air_sup_pyke_2d"
+		texturefile = "gfx/interface/ideas/Minister_Generic_Pyke_2.png"
+	}
+	spriteType = {
+		name = "GFX_idea_generic_air_chief_all_weather_pyke_2d"
+		texturefile = "gfx/interface/ideas/Minister_Generic_Pyke_Helm.png"
+	}
+	spriteType = {
+		name = "GFX_idea_generic_army_art_pyke_2d"
+		texturefile = "gfx/interface/ideas/Minister_Generic_Pyke_1.png"
+	}
+	spriteType = {
+		name = "GFX_idea_generic_army_log_pyke_2d"
+		texturefile = "gfx/interface/ideas/Minister_Generic_Pyke_2.png"
+	}
+	spriteType = {
+		name = "GFX_idea_generic_navy_fleet_log_pyke_2d"
+		texturefile = "gfx/interface/ideas/Minister_Generic_Pyke_Helm.png"
+	}
+	spriteType = {
+		name = "GFX_idea_generic_air_air_combat_trainer_pyke_2d"
+		texturefile = "gfx/interface/ideas/Minister_Generic_Pyke_3.png"
+	}
+	spriteType = {
+		name = "GFX_idea_generic_military_theorist_pyke_2d"
+		texturefile = "gfx/interface/ideas/Minister_Generic_Pyke_1.png"
+	}
+	spriteType = {
+		name = "GFX_idea_generic_naval_theorist_pyke_2d"
+		texturefile = "gfx/interface/ideas/Minister_Generic_Pyke_2.png"
+	}
+	spriteType = {
+		name = "GFX_idea_generic_air_warfare_theorist_pyke_2d"
+		texturefile = "gfx/interface/ideas/Minister_Generic_Pyke_Helm.png"
+	}
+	
+	## MON CALAMARI CULTURE ##
+
+	spriteType = {
+		name = "GFX_idea_generic_communist_revolutionary_mon_calamari_2d"
+		texturefile = "gfx/interface/ideas/Minister_Generic_Calamari_3.png"
+	}
+	spriteType = {
+		name = "GFX_idea_generic_democratic_reformer_mon_calamari_2d"
+		texturefile = "gfx/interface/ideas/Minister_Generic_Calamari_2.png"
+	}
+	spriteType = {
+		name = "GFX_idea_generic_fascist_demagogue_mon_calamari_2d"
+		texturefile = "gfx/interface/ideas/Minister_Generic_Quarren_Scum_2.png"
+	}
+	spriteType = {
+		name = "GFX_idea_generic_head_of_intelligence_mon_calamari_2d"
+		texturefile = "gfx/interface/ideas/Minister_Generic_Calamari_1.png"
+	}
+	spriteType = {
+		name = "GFX_idea_generic_captain_of_industry_mon_calamari_2d"
+		texturefile = "gfx/interface/ideas/Minister_Generic_Quarren_2.png"
+	}
+	spriteType = {
+		name = "GFX_idea_generic_fortification_engineer_mon_calamari_2d"
+		texturefile = "gfx/interface/ideas/Minister_Generic_Calamari_4.png"
+	}
+	spriteType = {
+		name = "GFX_idea_generic_war_industrialist_mon_calamari_2d"
+		texturefile = "gfx/interface/ideas/Minister_Generic_Calamari_2.png"
+	}
+	spriteType = {
+		name = "GFX_idea_generic_army_chief_off_mon_calamari_2d"
+		texturefile = "gfx/interface/ideas/Minister_Generic_Calamari_2.png"
+	}
+	spriteType = {
+		name = "GFX_idea_generic_army_chief_def_mon_calamari_2d"
+		texturefile = "gfx/interface/ideas/Minister_Generic_Calamari_4.png"
+	}
+	spriteType = {
+		name = "GFX_idea_generic_navy_chief_decisive_bat_mon_calamari_2d"
+		texturefile = "gfx/interface/ideas/Minister_Generic_Calamari_1.png"
+	}
+	spriteType = {
+		name = "GFX_idea_generic_navy_anti_submarine_mon_calamari_2d"
+		texturefile = "gfx/interface/ideas/Minister_Generic_Calamari_3.png"
+	}
+	spriteType = {
+		name = "GFX_idea_generic_air_close_air_sup_mon_calamari_2d"
+		texturefile = "gfx/interface/ideas/Minister_Generic_Calamari_2.png"
+	}
+	spriteType = {
+		name = "GFX_idea_generic_air_chief_all_weather_mon_calamari_2d"
+		texturefile = "gfx/interface/ideas/Minister_Generic_Quarren_1.png"
+	}
+	spriteType = {
+		name = "GFX_idea_generic_army_art_mon_calamari_2d"
+		texturefile = "gfx/interface/ideas/Minister_Generic_Calamari_4.png"
+	}
+	spriteType = {
+		name = "GFX_idea_generic_army_log_mon_calamari_2d"
+		texturefile = "gfx/interface/ideas/Minister_Generic_Calamari_3.png"
+	}
+	spriteType = {
+		name = "GFX_idea_generic_navy_fleet_log_mon_calamari_2d"
+		texturefile = "gfx/interface/ideas/Minister_Generic_Calamari_2.png"
+	}
+	spriteType = {
+		name = "GFX_idea_generic_air_air_combat_trainer_mon_calamari_2d"
+		texturefile = "gfx/interface/ideas/Minister_Generic_Calamari_1.png"
+	}
+	spriteType = {
+		name = "GFX_idea_generic_military_theorist_mon_calamari_2d"
+		texturefile = "gfx/interface/ideas/Minister_Generic_Calamari_1.png"
+	}
+	spriteType = {
+		name = "GFX_idea_generic_naval_theorist_mon_calamari_2d"
+		texturefile = "gfx/interface/ideas/Minister_Generic_Calamari_4.png"
+	}
+	spriteType = {
+		name = "GFX_idea_generic_air_warfare_theorist_mon_calamari_2d"
+		texturefile = "gfx/interface/ideas/Minister_Generic_Calamari_2.png"
+	}
+	
+	## WOOKIEEE CULTURE ##
+
+	spriteType = {
+		name = "GFX_idea_generic_communist_revolutionary_wookiee_2d"
+		texturefile = "gfx/interface/ideas/Minister_Generic_Wookie_1.png"
+	}
+	spriteType = {
+		name = "GFX_idea_generic_democratic_reformer_wookiee_2d"
+		texturefile = "gfx/interface/ideas/Minister_Generic_Wookie_1.png"
+	}
+	spriteType = {
+		name = "GFX_idea_generic_fascist_demagogue_wookiee_2d"
+		texturefile = "gfx/interface/ideas/Minister_Generic_Wookie_1.png"
+	}
+	spriteType = {
+		name = "GFX_idea_generic_head_of_intelligence_wookiee_2d"
+		texturefile = "gfx/interface/ideas/Minister_Generic_Wookie_1.png"
+	}
+	spriteType = {
+		name = "GFX_idea_generic_captain_of_industry_wookiee_2d"
+		texturefile = "gfx/interface/ideas/Minister_Generic_Wookie_1.png"
+	}
+	spriteType = {
+		name = "GFX_idea_generic_fortification_engineer_wookiee_2d"
+		texturefile = "gfx/interface/ideas/Minister_Generic_Wookie_1.png"
+	}
+	spriteType = {
+		name = "GFX_idea_generic_war_industrialist_wookiee_2d"
+		texturefile = "gfx/interface/ideas/Minister_Generic_Wookie_1.png"
+	}
+	spriteType = {
+		name = "GFX_idea_generic_army_chief_off_wookiee_2d"
+		texturefile = "gfx/interface/ideas/Minister_Generic_Wookie_1.png"
+	}
+	spriteType = {
+		name = "GFX_idea_generic_army_chief_def_wookiee_2d"
+		texturefile = "gfx/interface/ideas/Minister_Generic_Wookie_1.png"
+	}
+	spriteType = {
+		name = "GFX_idea_generic_navy_chief_decisive_bat_wookiee_2d"
+		texturefile = "gfx/interface/ideas/Minister_Generic_Wookie_1.png"
+	}
+	spriteType = {
+		name = "GFX_idea_generic_navy_anti_submarine_wookiee_2d"
+		texturefile = "gfx/interface/ideas/Minister_Generic_Wookie_1.png"
+	}
+	spriteType = {
+		name = "GFX_idea_generic_air_close_air_sup_wookiee_2d"
+		texturefile = "gfx/interface/ideas/Minister_Generic_Wookie_1.png"
+	}
+	spriteType = {
+		name = "GFX_idea_generic_air_chief_all_weather_wookiee_2d"
+		texturefile = "gfx/interface/ideas/Minister_Generic_Wookie_1.png"
+	}
+	spriteType = {
+		name = "GFX_idea_generic_army_art_wookiee_2d"
+		texturefile = "gfx/interface/ideas/Minister_Generic_Wookie_1.png"
+	}
+	spriteType = {
+		name = "GFX_idea_generic_army_log_wookiee_2d"
+		texturefile = "gfx/interface/ideas/Minister_Generic_Wookie_1.png"
+	}
+	spriteType = {
+		name = "GFX_idea_generic_navy_fleet_log_wookiee_2d"
+		texturefile = "gfx/interface/ideas/Minister_Generic_Wookie_1.png"
+	}
+	spriteType = {
+		name = "GFX_idea_generic_air_air_combat_trainer_wookiee_2d"
+		texturefile = "gfx/interface/ideas/Minister_Generic_Wookie_1.png"
+	}
+	spriteType = {
+		name = "GFX_idea_generic_military_theorist_wookiee_2d"
+		texturefile = "gfx/interface/ideas/Minister_Generic_Wookie_1.png"
+	}
+	spriteType = {
+		name = "GFX_idea_generic_naval_theorist_wookiee_2d"
+		texturefile = "gfx/interface/ideas/Minister_Generic_Wookie_1.png"
+	}
+	spriteType = {
+		name = "GFX_idea_generic_air_warfare_theorist_wookiee_2d"
+		texturefile = "gfx/interface/ideas/Minister_Generic_Wookie_1.png"
+	}
+	
+	## GRAN CULTURE ##
+
+	spriteType = {
+		name = "GFX_idea_generic_communist_revolutionary_gran_2d"
+		texturefile = "gfx/interface/ideas/Minister_Generic_Gran_Scum_1.png"
+	}
+	spriteType = {
+		name = "GFX_idea_generic_democratic_reformer_gran_2d"
+		texturefile = "gfx/interface/ideas/Minister_Generic_Gran_1.png"
+	}
+	spriteType = {
+		name = "GFX_idea_generic_fascist_demagogue_gran_2d"
+		texturefile = "gfx/interface/ideas/Minister_Generic_Gran_2.png"
+	}
+	spriteType = {
+		name = "GFX_idea_generic_head_of_intelligence_gran_2d"
+		texturefile = "gfx/interface/ideas/Minister_Generic_Gran_1.png"
+	}
+	spriteType = {
+		name = "GFX_idea_generic_captain_of_industry_gran_2d"
+		texturefile = "gfx/interface/ideas/Minister_Generic_Gran_Scum_2.png"
+	}
+	spriteType = {
+		name = "GFX_idea_generic_fortification_engineer_gran_2d"
+		texturefile = "gfx/interface/ideas/Minister_Generic_Gran_3.png"
+	}
+	spriteType = {
+		name = "GFX_idea_generic_war_industrialist_gran_2d"
+		texturefile = "gfx/interface/ideas/Minister_Generic_Gran_1.png"
+	}
+	spriteType = {
+		name = "GFX_idea_generic_army_chief_off_gran_2d"
+		texturefile = "gfx/interface/ideas/Minister_Generic_Gran_Scum_1.png"
+	}
+	spriteType = {
+		name = "GFX_idea_generic_army_chief_def_gran_2d"
+		texturefile = "gfx/interface/ideas/Minister_Generic_Gran_Scum_2.png"
+	}
+	spriteType = {
+		name = "GFX_idea_generic_navy_chief_decisive_bat_gran_2d"
+		texturefile = "gfx/interface/ideas/Minister_Generic_Gran_Scum_2.png"
+	}
+	spriteType = {
+		name = "GFX_idea_generic_navy_anti_submarine_gran_2d"
+		texturefile = "gfx/interface/ideas/Minister_Generic_Gran_Scum_1.png"
+	}
+	spriteType = {
+		name = "GFX_idea_generic_air_close_air_sup_gran_2d"
+		texturefile = "gfx/interface/ideas/Minister_Generic_Gran_Scum_1.png"
+	}
+	spriteType = {
+		name = "GFX_idea_generic_air_chief_all_weather_gran_2d"
+		texturefile = "gfx/interface/ideas/Minister_Generic_Gran_Scum_2.png"
+	}
+	spriteType = {
+		name = "GFX_idea_generic_army_art_gran_2d"
+		texturefile = "gfx/interface/ideas/Minister_Generic_Gran_Scum_1.png"
+	}
+	spriteType = {
+		name = "GFX_idea_generic_army_log_gran_2d"
+		texturefile = "gfx/interface/ideas/Minister_Generic_Gran_Scum_2.png"
+	}
+	spriteType = {
+		name = "GFX_idea_generic_navy_fleet_log_gran_2d"
+		texturefile = "gfx/interface/ideas/Minister_Generic_Gran_3.png"
+	}
+	spriteType = {
+		name = "GFX_idea_generic_air_air_combat_trainer_gran_2d"
+		texturefile = "gfx/interface/ideas/Minister_Generic_Gran_1.png"
+	}
+	spriteType = {
+		name = "GFX_idea_generic_military_theorist_gran_2d"
+		texturefile = "gfx/interface/ideas/Minister_Generic_Gran_Scum_1.png"
+	}
+	spriteType = {
+		name = "GFX_idea_generic_naval_theorist_gran_2d"
+		texturefile = "gfx/interface/ideas/Minister_Generic_Gran_Scum_2.png"
+	}
+	spriteType = {
+		name = "GFX_idea_generic_air_warfare_theorist_gran_2d"
+		texturefile = "gfx/interface/ideas/Minister_Generic_Gran_3.png"
+	}
+	
+	## MANDOLORIAN CULTURE ##
+
+	spriteType = {
+		name = "GFX_idea_generic_communist_revolutionary_mandalorian_2d"
+		texturefile = "gfx/interface/ideas/Minister_Generic_Mando_Fem_1.png"
+	}
+	spriteType = {
+		name = "GFX_idea_generic_democratic_reformer_mandalorian_2d"
+		texturefile = "gfx/interface/ideas/Minister_Generic_Mando_2.png"
+	}
+	spriteType = {
+		name = "GFX_idea_generic_fascist_demagogue_mandalorian_2d"
+		texturefile = "gfx/interface/ideas/Minister_Generic_Imp_Mando_1.png"
+	}
+	spriteType = {
+		name = "GFX_idea_generic_head_of_intelligence_mandalorian_2d"
+		texturefile = "gfx/interface/ideas/Minister_Generic_Mando_Fem_2.png"
+	}
+	spriteType = {
+		name = "GFX_idea_generic_captain_of_industry_mandalorian_2d"
+		texturefile = "gfx/interface/ideas/Minister_Generic_Mando_1.png"
+	}
+	spriteType = {
+		name = "GFX_idea_generic_fortification_engineer_mandalorian_2d"
+		texturefile = "gfx/interface/ideas/Minister_Generic_Mando_2.png"
+	}
+	spriteType = {
+		name = "GFX_idea_generic_war_industrialist_mandalorian_2d"
+		texturefile = "gfx/interface/ideas/Minister_Generic_Mando_Fem_1.png"
+	}
+	spriteType = {
+		name = "GFX_idea_generic_army_chief_off_mandalorian_2d"
+		texturefile = "gfx/interface/ideas/Minister_Generic_Mando_1.png"
+	}
+	spriteType = {
+		name = "GFX_idea_generic_army_chief_def_mandalorian_2d"
+		texturefile = "gfx/interface/ideas/Minister_Generic_Mando_2.png"
+	}
+	spriteType = {
+		name = "GFX_idea_generic_navy_chief_decisive_bat_mandalorian_2d"
+		texturefile = "gfx/interface/ideas/Minister_Generic_Mando_2.png"
+	}
+	spriteType = {
+		name = "GFX_idea_generic_navy_anti_submarine_mandalorian_2d"
+		texturefile = "gfx/interface/ideas/Minister_Generic_Mando_1.png"
+	}
+	spriteType = {
+		name = "GFX_idea_generic_air_close_air_sup_mandalorian_2d"
+		texturefile = "gfx/interface/ideas/Minister_Generic_Mando_1.png"
+	}
+	spriteType = {
+		name = "GFX_idea_generic_air_chief_all_weather_mandalorian_2d"
+		texturefile = "gfx/interface/ideas/Minister_Generic_Mando_2.png"
+	}
+	spriteType = {
+		name = "GFX_idea_generic_army_art_mandalorian_2d"
+		texturefile = "gfx/interface/ideas/Minister_Generic_Mando_1.png"
+	}
+	spriteType = {
+		name = "GFX_idea_generic_army_log_mandalorian_2d"
+		texturefile = "gfx/interface/ideas/Minister_Generic_Mando_Fem_1.png"
+	}
+	spriteType = {
+		name = "GFX_idea_generic_navy_fleet_log_mandalorian_2d"
+		texturefile = "gfx/interface/ideas/Minister_Generic_Mando_2.png"
+	}
+	spriteType = {
+		name = "GFX_idea_generic_air_air_combat_trainer_mandalorian_2d"
+		texturefile = "gfx/interface/ideas/Minister_Generic_Mando_Fem_2.png"
+	}
+	spriteType = {
+		name = "GFX_idea_generic_military_theorist_mandalorian_2d"
+		texturefile = "gfx/interface/ideas/Minister_Generic_Mando_1.png"
+	}
+	spriteType = {
+		name = "GFX_idea_generic_naval_theorist_mandalorian_2d"
+		texturefile = "gfx/interface/ideas/Minister_Generic_Mando_2.png"
+	}
+	spriteType = {
+		name = "GFX_idea_generic_air_warfare_theorist_mandalorian_2d"
+		texturefile = "gfx/interface/ideas/Minister_Generic_Mando_Fem_1.png"
+	}
+	
+	## MIMBANESE CULTURE ##
+
+	spriteType = {
+		name = "GFX_idea_generic_communist_revolutionary_mimbanese_2d"
+		texturefile = "gfx/interface/ideas/Minister_Generic_Mimiban_1.png"
+	}
+	spriteType = {
+		name = "GFX_idea_generic_democratic_reformer_mimbanese_2d"
+		texturefile = "gfx/interface/ideas/Minister_Generic_Mimiban_2.png"
+	}
+	spriteType = {
+		name = "GFX_idea_generic_fascist_demagogue_mimbanese_2d"
+		texturefile = "gfx/interface/ideas/Minister_Generic_Imp_8.png"
+	}
+	spriteType = {
+		name = "GFX_idea_generic_head_of_intelligence_mimbanese_2d"
+		texturefile = "gfx/interface/ideas/Minister_Generic_Mimiban_1.png"
+	}
+	spriteType = {
+		name = "GFX_idea_generic_captain_of_industry_mimbanese_2d"
+		texturefile = "gfx/interface/ideas/Minister_Generic_Mimiban_2.png"
+	}
+	spriteType = {
+		name = "GFX_idea_generic_fortification_engineer_mimbanese_2d"
+		texturefile = "gfx/interface/ideas/Minister_Generic_Mimiban_2.png"
+	}
+	spriteType = {
+		name = "GFX_idea_generic_war_industrialist_mimbanese_2d"
+		texturefile = "gfx/interface/ideas/Minister_Generic_Mimiban_1.png"
+	}
+	spriteType = {
+		name = "GFX_idea_generic_army_chief_off_mimbanese_2d"
+		texturefile = "gfx/interface/ideas/Minister_Generic_Mimiban_1.png"
+	}
+	spriteType = {
+		name = "GFX_idea_generic_army_chief_def_mimbanese_2d"
+		texturefile = "gfx/interface/ideas/Minister_Generic_Mimiban_2.png"
+	}
+	spriteType = {
+		name = "GFX_idea_generic_navy_chief_decisive_bat_mimbanese_2d"
+		texturefile = "gfx/interface/ideas/Minister_Generic_Mimiban_2.png"
+	}
+	spriteType = {
+		name = "GFX_idea_generic_navy_anti_submarine_mimbanese_2d"
+		texturefile = "gfx/interface/ideas/Minister_Generic_Mimiban_1.png"
+	}
+	spriteType = {
+		name = "GFX_idea_generic_air_close_air_sup_mimbanese_2d"
+		texturefile = "gfx/interface/ideas/Minister_Generic_Mimiban_1.png"
+	}
+	spriteType = {
+		name = "GFX_idea_generic_air_chief_all_weather_mimbanese_2d"
+		texturefile = "gfx/interface/ideas/Minister_Generic_Mimiban_2.png"
+	}
+	spriteType = {
+		name = "GFX_idea_generic_army_art_mimbanese_2d"
+		texturefile = "gfx/interface/ideas/Minister_Generic_Mimiban_1.png"
+	}
+	spriteType = {
+		name = "GFX_idea_generic_army_log_mimbanese_2d"
+		texturefile = "gfx/interface/ideas/Minister_Generic_Mimiban_2.png"
+	}
+	spriteType = {
+		name = "GFX_idea_generic_navy_fleet_log_mimbanese_2d"
+		texturefile = "gfx/interface/ideas/Minister_Generic_Mimiban_2.png"
+	}
+	spriteType = {
+		name = "GFX_idea_generic_air_air_combat_trainer_mimbanese_2d"
+		texturefile = "gfx/interface/ideas/Minister_Generic_Mimiban_1.png"
+	}
+	spriteType = {
+		name = "GFX_idea_generic_military_theorist_mimbanese_2d"
+		texturefile = "gfx/interface/ideas/Minister_Generic_Mimiban_1.png"
+	}
+	spriteType = {
+		name = "GFX_idea_generic_naval_theorist_mimbanese_2d"
+		texturefile = "gfx/interface/ideas/Minister_Generic_Mimiban_2.png"
+	}
+	spriteType = {
+		name = "GFX_idea_generic_air_warfare_theorist_mimbanese_2d"
+		texturefile = "gfx/interface/ideas/Minister_Generic_Mimiban_1.png"
+	}
+	
+	## IMPERIAL GENERICS ##
+	
+	spriteType = {
+		name = "GFX_portrait_Generic_Imperial_1"
+		texturefile = "gfx/leaders/EMP/Generic_Imperial_1.png"
+	}
+	spriteType = {
+		name = "GFX_portrait_Generic_Imperial_1_small"
+		texturefile = "gfx/interface/ideas/Minister_Generic_Imp_1.png"
+	}
+	spriteType = {
+		name = "GFX_portrait_Generic_Imperial_2"
+		texturefile = "gfx/leaders/EMP/Generic_Imperial_2.png"
+	}
+	spriteType = {
+		name = "GFX_portrait_Generic_Imperial_2_small"
+		texturefile = "gfx/interface/ideas/Minister_Generic_Imp_2.png"
+	}
+	spriteType = {
+		name = "GFX_portrait_Generic_Imperial_3"
+		texturefile = "gfx/leaders/EMP/Generic_Imperial_3.png"
+	}
+	spriteType = {
+		name = "GFX_portrait_Generic_Imperial_3_small"
+		texturefile = "gfx/interface/ideas/Minister_Generic_Imp_3.png"
+	}
+	spriteType = {
+		name = "GFX_portrait_Generic_Imperial_4"
+		texturefile = "gfx/leaders/EMP/Generic_Imperial_4.png"
+	}
+	spriteType = {
+		name = "GFX_portrait_Generic_Imperial_4_small"
+		texturefile = "gfx/interface/ideas/Minister_Generic_Imp_4.png"
+	}
+	spriteType = {
+		name = "GFX_portrait_Generic_Imperial_5"
+		texturefile = "gfx/leaders/EMP/Generic_Imperial_5.png"
+	}
+	spriteType = {
+		name = "GFX_portrait_Generic_Imperial_5_small"
+		texturefile = "gfx/interface/ideas/Minister_Generic_Imp_6.png"
+	}
+	spriteType = {
+		name = "GFX_portrait_Generic_Imperial_6"
+		texturefile = "gfx/leaders/EMP/Generic_Imperial_6.png"
+	}
+	spriteType = {
+		name = "GFX_portrait_Generic_Imperial_6_small"
+		texturefile = "gfx/interface/ideas/Minister_Generic_Imp_6.png"
+	}
+	spriteType = {
+		name = "GFX_portrait_Generic_Imperial_7"
+		texturefile = "gfx/leaders/EMP/Generic_Imperial_7.png"
+	}
+	spriteType = {
+		name = "GFX_portrait_Generic_Imperial_7_small"
+		texturefile = "gfx/interface/ideas/Minister_Generic_Imp_7.png"
+	}
+	spriteType = {
+		name = "GFX_portrait_Generic_Imperial_8"
+		texturefile = "gfx/leaders/EMP/Generic_Imperial_8.png"
+	}
+	spriteType = {
+		name = "GFX_portrait_Generic_Imperial_8_small"
+		texturefile = "gfx/interface/ideas/Minister_Generic_Imp_8.png"
+	}
+	spriteType = {
+		name = "GFX_portrait_Generic_Imperial_Female_1"
+		texturefile = "gfx/leaders/EMP/Generic_Imperial_Female_1.png"
+	}
+	spriteType = {
+		name = "GFX_portrait_Generic_Imperial_Female_1_small"
+		texturefile = "gfx/interface/ideas/Minister_Generic_Imp_Fem_1.png"
+	}
+
+	spriteType = {
+		name = "GFX_portrait_Generic_Stormtrooper_1"
+		texturefile = "gfx/leaders/EMP/Generic_Stormtrooper_1.png" 
+	}
+	spriteType = {
+		name = "GFX_portrait_Generic_Stormtrooper_1_small"
+		texturefile = "gfx/interface/ideas/Minister_Generic_Stormtrooper_1.png"
+	}
+	spriteType = {
+		name = "GFX_portrait_Generic_Stormtrooper_2"
+		texturefile = "gfx/leaders/EMP/Generic_Stormtrooper_2.png" 
+	}
+	spriteType = {
+		name = "GFX_portrait_Generic_Stormtrooper_2_small"
+		texturefile = "gfx/interface/ideas/Minister_Generic_Stormtrooper_2.png"
+	}
+	spriteType = {
+		name = "GFX_portrait_Generic_Stormtrooper_3"
+		texturefile = "gfx/leaders/EMP/Generic_Stormtrooper_3.png" 
+	}
+	spriteType = {
+		name = "GFX_portrait_Generic_Stormtrooper_3_small"
+		texturefile = "gfx/interface/ideas/Minister_Generic_Stormtrooper_3.png"
+	}
+	spriteType = {
+		name = "GFX_portrait_Generic_Stormtrooper_4"
+		texturefile = "gfx/leaders/EMP/Generic_Stormtrooper_4.png" 
+	}
+	spriteType = {
+		name = "GFX_portrait_Generic_Stormtrooper_4_small"
+		texturefile = "gfx/interface/ideas/Minister_Generic_Stormtrooper_4.png"
+	}
+	spriteType = {
+		name = "GFX_portrait_Generic_Stormtrooper_5"
+		texturefile = "gfx/leaders/EMP/Generic_Stormtrooper_5.png" 
+	}
+	spriteType = {
+		name = "GFX_portrait_Generic_Stormtrooper_5_small"
+		texturefile = "gfx/interface/ideas/Minister_Generic_Stormtrooper_5.png"
+	}
+	spriteType = {
+		name = "GFX_portrait_Generic_Stormtrooper_6"
+		texturefile = "gfx/leaders/EMP/Generic_Stormtrooper_6.png" 
+	}
+	spriteType = {
+		name = "GFX_portrait_Generic_Stormtrooper_6_small"
+		texturefile = "gfx/interface/ideas/Minister_Generic_Stormtrooper_6.png"
+	}
+	
+	spriteType = {
+		name = "GFX_portrait_Generic_Tie_Pilot"
+		texturefile = "gfx/leaders/EMP/Generic_Tie_Pilot.png" 
+	}
+	spriteType = {
+		name = "GFX_portrait_Generic_Tie_Pilot_small"
+		texturefile = "gfx/interface/ideas/Minister_Generic_Tie_Pilot.png"
+	}
+	
+	spriteType = {
+		name = "GFX_portrait_Generic_Magmatrooper"
+		texturefile = "gfx/leaders/EMP/Generic_Magmatrooper.png" 
+	}
+	spriteType = {
+		name = "GFX_portrait_Generic_Magmatrooper_small"
+		texturefile = "gfx/interface/ideas/Minister_Generic_Magmatrooper.png"
+	}
+	
+	spriteType = {
+		name = "GFX_portrait_Generic_PatrolTrooper"
+		texturefile = "gfx/leaders/EMP/Generic_PatrolTrooper.png" 
+	}
+	spriteType = {
+		name = "GFX_portrait_Generic_PatrolTrooper_small"
+		texturefile = "gfx/interface/ideas/Minister_Generic_PatrolTrooper.png"
+	}
+	
+	spriteType = {
+		name = "GFX_portrait_Generic_Snowtrooper"
+		texturefile = "gfx/leaders/EMP/Generic_Snowtrooper.png" 
+	}
+	spriteType = {
+		name = "GFX_portrait_Generic_Snowtrooper_small"
+		texturefile = "gfx/interface/ideas/Minister_Generic_Snowtrooper.png"
+	}
+	
+	spriteType = {
+		name = "GFX_portrait_Generic_Shoretrooper_1"
+		texturefile = "gfx/leaders/SCA/Generic_Shoretrooper_1.png" 
+	}
+	spriteType = {
+		name = "GFX_portrait_Generic_Shoretrooper_1_small"
+		texturefile = "gfx/interface/ideas/Minister_Generic_Shoretrooper_1.png"
+	}
+	spriteType = {
+		name = "GFX_portrait_Generic_Shoretrooper_2"
+		texturefile = "gfx/leaders/SCA/Generic_Shoretrooper_2.png" 
+	}
+	spriteType = {
+		name = "GFX_portrait_Generic_Shoretrooper_2_small"
+		texturefile = "gfx/interface/ideas/Minister_Generic_Shoretrooper_2.png"
+	}
+	
+	####################
+	## REBEL GENERICS ##
+	####################
+	
+	# GENERICS #
+
+	spriteType = {
+		name = "GFX_portrait_Generic_Rebel_1"
+		texturefile = "gfx/leaders/REB/Generic_Rebel_1.png"
+	}
+	spriteType = {
+		name = "GFX_portrait_Generic_Rebel_1_small"
+		texturefile = "gfx/interface/ideas/Minister_Generic_Rebel_1.png"
+	}	
+	spriteType = {
+		name = "GFX_portrait_Generic_Rebel_2"
+		texturefile = "gfx/leaders/REB/Generic_Rebel_2.png"
+	}
+	spriteType = {
+		name = "GFX_portrait_Generic_Rebel_2_small"
+		texturefile = "gfx/interface/ideas/Minister_Generic_Rebel_2.png"
+	}	
+	spriteType = {
+		name = "GFX_portrait_Generic_Rebel_3"
+		texturefile = "gfx/leaders/REB/Generic_Rebel_3.png"
+	}
+	spriteType = {
+		name = "GFX_portrait_Generic_Rebel_3_small"
+		texturefile = "gfx/interface/ideas/Minister_Generic_Rebel_3.png"
+	}	
+	spriteType = {
+		name = "GFX_portrait_Generic_Rebel_4"
+		texturefile = "gfx/leaders/REB/Generic_Rebel_4.png"
+	}
+	spriteType = {
+		name = "GFX_portrait_Generic_Rebel_4_small"
+		texturefile = "gfx/interface/ideas/Minister_Generic_Rebel_4.png"
+	}	
+
+	# REBEL OFFICER GENERICS #
+
+	spriteType = {
+		name = "GFX_portrait_Generic_Rebel_Officer1"
+		texturefile = "gfx/leaders/REB/Rebel_Generic_Officer1.png"
+	}	
+	spriteType = {
+		name = "GFX_portrait_Generic_Rebel_Officer1_small"
+		texturefile = "gfx/interface/ideas/Minister_Generic_Rebel_Officer1.png"
+	}
+	spriteType = {
+		name = "GFX_portrait_Generic_Rebel_Officer2"
+		texturefile = "gfx/leaders/REB/Rebel_Generic_3.png"
+	}	
+	spriteType = {
+		name = "GFX_portrait_Generic_Rebel_Officer2_small"
+		texturefile = "gfx/interface/ideas/Minister_Generic_Rebel_Officer2.png"
+	}
+	spriteType = {
+		name = "GFX_portrait_Generic_Rebel_Officer3"
+		texturefile = "gfx/leaders/REB/Rebel_Generic_4.png"
+	}	
+	spriteType = {
+		name = "GFX_portrait_Generic_Rebel_Officer3_small"
+		texturefile = "gfx/interface/ideas/Minister_Generic_Rebel_Officer3.png"
+	}
+
+	# LUTHEN CLONES #
+
+	spriteType = {
+		name = "GFX_portrait_Generic_Rebel_4"
+		texturefile = "gfx/leaders/REB/Rebel_Generic_2.png"
+	}	
+	spriteType = {
+		name = "GFX_portrait_Generic_Rebel_4_small"
+		texturefile = "gfx/interface/ideas/Minister_Rebel Generic1.png"
+	}
+	spriteType = {
+		name = "GFX_portrait_Generic_Rebel_5"
+		texturefile = "gfx/leaders/REB/Rebel_Generic_3.png"
+	}	
+	spriteType = {
+		name = "GFX_portrait_Generic_Rebel_5_small"
+		texturefile = "gfx/interface/ideas/Minister_Rebel Generic2.png"
+	}
+	spriteType = {
+		name = "GFX_portrait_Generic_Rebel_6"
+		texturefile = "gfx/leaders/REB/Rebel_Generic_4.png"
+	}	
+	spriteType = {
+		name = "GFX_portrait_Generic_Rebel_6_small"
+		texturefile = "gfx/interface/ideas/Minister_Rebel Generic2.png"
+	}
+	
+	# REBEL PILOTS #
+
+	spriteType = {
+		name = "GFX_portrait_Generic_Rebel_Pilot_1"
+		texturefile = "gfx/leaders/REB/Generic_Rebel_Pilot_1.png"
+	}	
+	spriteType = {
+		name = "GFX_portrait_Generic_Rebel_Pilot_1_small"
+		texturefile = "gfx/interface/ideas/Minister_Generic_Rebel_Pilot_1.png"
+	}
+	spriteType = {
+		name = "GFX_portrait_Generic_Rebel_Pilot_2"
+		texturefile = "gfx/leaders/REB/Generic_Rebel_Pilot_2.png"
+	}	
+	spriteType = {
+		name = "GFX_portrait_Generic_Rebel_Pilot_2_small"
+		texturefile = "gfx/interface/ideas/Minister_Generic_Rebel_Pilot_2.png"
+	}
+	spriteType = {
+		name = "GFX_portrait_Generic_Rebel_Pilot_3"
+		texturefile = "gfx/leaders/REB/Generic_Rebel_Pilot_3.png"
+	}	
+	spriteType = {
+		name = "GFX_portrait_Generic_Rebel_Pilot_3_small"
+		texturefile = "gfx/interface/ideas/Minister_Generic_Rebel_Pilot_3.png"
+	}
+	spriteType = {
+		name = "GFX_portrait_Generic_Rebel_Pilot_4"
+		texturefile = "gfx/leaders/REB/Generic_Rebel_Pilot_4.png"
+	}	
+	spriteType = {
+		name = "GFX_portrait_Generic_Rebel_Pilot_4_small"
+		texturefile = "gfx/interface/ideas/Minister_Generic_Rebel_Pilot_4.png"
+	}
+	
+	# CELL SPECIFIC
+
+	spriteType = {
+		name = "GFX_portrait_Generic_Spectre_Cell_1"
+		texturefile = "gfx/leaders/SPE/Generic_Spectre_Cell_1.png"
+	}	
+	spriteType = {
+		name = "GFX_portrait_Generic_Spectre_Cell_1_small"
+		texturefile = "gfx/interface/ideas/Minister_Generic_Spectre_1.png"
+	}
+	spriteType = {
+		name = "GFX_portrait_Generic_Kota_Milita_1"
+		texturefile = "gfx/leaders/KOT/Generic_Kota_Milita_1.png"
+	}	
+	spriteType = {
+		name = "GFX_portrait_Generic_Kota_Milita_1_small"
+		texturefile = "gfx/interface/ideas/Minister_Generic_KotaM_1.png"
+	}
+	
+	# XCOM GENERICS #
+
+	spriteType = {
+		name = "GFX_portrait_Generic_Rebel_2_Urban"
+		texturefile = "gfx/leaders/REB/Generic_Rebel_2_Urban.png"
+	}	
+	spriteType = {
+		name = "GFX_portrait_Generic_Rebel_2_Urban_Operative"
+		texturefile = "gfx/leaders/REB/Generic_Rebel_2_Urban_Operative.png"
+	}	
+	spriteType = {
+		name = "GFX_portrait_Generic_Rebel_2_Urban_small"
+		texturefile = "gfx/interface/ideas/Minister_Generic_Rebel_2_Urban.png"
+	}
+	spriteType = {
+		name = "GFX_portrait_Generic_Rebel_2_Desert"
+		texturefile = "gfx/leaders/REB/Generic_Rebel_2_Desert.png"
+	}	
+	spriteType = {
+		name = "GFX_portrait_Generic_Rebel_2_Desert_Operative"
+		texturefile = "gfx/leaders/REB/Generic_Rebel_2_Desert_Operative.png"
+	}
+	spriteType = {
+		name = "GFX_portrait_Generic_Rebel_2_Desert_small"
+		texturefile = "gfx/interface/ideas/Minister_Generic_Rebel_2_Desert.png"
+	}
+	spriteType = {
+		name = "GFX_portrait_Generic_Rebel_2_Forest"
+		texturefile = "gfx/leaders/REB/Generic_Rebel_2_Desert.png"
+	}
+	spriteType = {
+		name = "GFX_portrait_Generic_Rebel_2_Fores_Operativet"
+		texturefile = "gfx/leaders/REB/Generic_Rebel_2_Desert_Operative.png"
+	}
+	spriteType = {
+		name = "GFX_portrait_Generic_Rebel_2_Forest_small"
+		texturefile = "gfx/interface/ideas/Minister_Generic_Rebel_2_Forest.png"
+	}
+	spriteType = {
+		name = "GFX_portrait_Generic_Rebel_3_Urban"
+		texturefile = "gfx/leaders/REB/Generic_Rebel_3_Urban.png"
+	}	
+	spriteType = {
+		name = "GFX_portrait_Generic_Rebel_3_Urban_small"
+		texturefile = "gfx/interface/ideas/Minister_Generic_Rebel_3_Urban.png"
+	}
+	spriteType = {
+		name = "GFX_portrait_Generic_Rebel_3_Desert"
+		texturefile = "gfx/leaders/REB/Generic_Rebel_3_Desert.png"
+	}	
+	spriteType = {
+		name = "GFX_portrait_Generic_Rebel_3_Desert_small"
+		texturefile = "gfx/interface/ideas/Minister_Generic_Rebel_3_Desert.png"
+	}
+	spriteType = {
+		name = "GFX_portrait_Generic_Rebel_3_Forest"
+		texturefile = "gfx/leaders/REB/Generic_Rebel_3_Desert.png"
+	}	
+	spriteType = {
+		name = "GFX_portrait_Generic_Rebel_3_Forest_small"
+		texturefile = "gfx/interface/ideas/Minister_Generic_Rebel_3_Forest.png"
+	}
+	spriteType = {
+		name = "GFX_portrait_Generic_Rebel_4"
+		texturefile = "gfx/leaders/REB/Rebel_Generic_2.png"
+	}	
+	spriteType = {
+		name = "GFX_portrait_Generic_Rebel_4_small"
+		texturefile = "gfx/interface/ideas/Minister_Rebel Generic1.png"
+	}
+	spriteType = {
+		name = "GFX_portrait_Generic_Rebel_5"
+		texturefile = "gfx/leaders/REB/Rebel_Generic_3.png"
+	}	
+	spriteType = {
+		name = "GFX_portrait_Generic_Rebel_5_small"
+		texturefile = "gfx/interface/ideas/Minister_Rebel Generic2.png"
+	}
+	spriteType = {
+		name = "GFX_portrait_Generic_Rebel_6"
+		texturefile = "gfx/leaders/REB/Rebel_Generic_4.png"
+	}	
+	spriteType = {
+		name = "GFX_portrait_Generic_Rebel_6_small"
+		texturefile = "gfx/interface/ideas/Minister_Rebel Generic2.png"
+	}
+	
+	spriteType = {
+		name = "GFX_portrait_Generic_Rebel_Pilot_1"
+		texturefile = "gfx/leaders/REB/Generic_Rebel_Pilot_1.png"
+	}	
+	spriteType = {
+		name = "GFX_portrait_Generic_Rebel_Pilot_1_small"
+		texturefile = "gfx/interface/ideas/Minister_Generic_Rebel_Pilot_1.png"
+	}
+	spriteType = {
+		name = "GFX_portrait_Generic_Rebel_Pilot_2"
+		texturefile = "gfx/leaders/REB/Generic_Rebel_Pilot_2.png"
+	}	
+	spriteType = {
+		name = "GFX_portrait_Generic_Rebel_Pilot_2_small"
+		texturefile = "gfx/interface/ideas/Minister_Generic_Rebel_Pilot_2.png"
+	}
+	spriteType = {
+		name = "GFX_portrait_Generic_Rebel_Pilot_3"
+		texturefile = "gfx/leaders/REB/Generic_Rebel_Pilot_3.png"
+	}	
+	spriteType = {
+		name = "GFX_portrait_Generic_Rebel_Pilot_3_small"
+		texturefile = "gfx/interface/ideas/Minister_Generic_Rebel_Pilot_3.png"
+	}
+	spriteType = {
+		name = "GFX_portrait_Generic_Rebel_Pilot_4"
+		texturefile = "gfx/leaders/REB/Generic_Rebel_Pilot_4.png"
+	}	
+	spriteType = {
+		name = "GFX_portrait_Generic_Rebel_Pilot_4_small"
+		texturefile = "gfx/interface/ideas/Minister_Generic_Rebel_Pilot_4.png"
+	}
+	
+	
+	spriteType = {
+		name = "GFX_portrait_Generic_Spectre_Cell_1"
+		texturefile = "gfx/leaders/SPE/Generic_Spectre_Cell_1.png"
+	}	
+	spriteType = {
+		name = "GFX_portrait_Generic_Spectre_Cell_1_small"
+		texturefile = "gfx/interface/ideas/Minister_Generic_Spectre_1.png"
+	}
+	spriteType = {
+		name = "GFX_portrait_Generic_Kota_Milita_1"
+		texturefile = "gfx/leaders/KOT/Generic_Kota_Milita_1.png"
+	}	
+	spriteType = {
+		name = "GFX_portrait_Generic_Kota_Milita_1_small"
+		texturefile = "gfx/interface/ideas/Minister_Generic_KotaM_1.png"
+	}
+	
+	spriteType = {
+		name = "GFX_portrait_Generic_Rebel_Officer_1"
+		texturefile = "gfx/leaders/REB/Rebel_Officer_Generic_1.png"
+	}	
+	spriteType = {
+		name = "GFX_portrait_Generic_Rebel_Officer_1_small"
+		texturefile = "gfx/interface/ideas/Minister_Avin.png"
+	}
+	
+	# END OF REBEL GENERICS #
+
+	#######################
+	## GALACTIC GENERICS ##
+	#######################
+	
+	#Mazzer
+	spriteType = {
+		name = "GFX_portrait_Mazzer_portrait"
+		texturefile = "gfx/leaders/PAR/Mazzer_portrait.png"
+	}	
+	spriteType = {
+		name = "GFX_idea_Mazzer_portrait"
+		texturefile = "gfx/interface/ideas/PAR_idea_mazzer.png"
+	}
+	
+	#Pykes
+	spriteType = {
+		name = "GFX_portrait_Generic_Pyke_1"
+		texturefile = "gfx/leaders/PYK/Generic_Pyke_1.png"
+	}	
+	spriteType = {
+		name = "GFX_portrait_Generic_Pyke_1_small"
+		texturefile = "gfx/interface/ideas/Minister_Generic_Pyke_1.png"
+	}
+	spriteType = {
+		name = "GFX_portrait_Generic_Pyke_2"
+		texturefile = "gfx/leaders/PYK/Generic_Pyke_2.png"
+	}	
+	spriteType = {
+		name = "GFX_portrait_Generic_Pyke_2_small"
+		texturefile = "gfx/interface/ideas/Minister_Generic_Pyke_2.png"
+	}
+	spriteType = {
+		name = "GFX_portrait_Generic_Pyke_3"
+		texturefile = "gfx/leaders/PYK/Generic_Pyke_3.png"
+	}	
+	spriteType = {
+		name = "GFX_portrait_Generic_Pyke_3_small"
+		texturefile = "gfx/interface/ideas/Minister_Generic_Pyke_3.png"
+	}
+	spriteType = {
+		name = "GFX_portrait_Generic_Pyke_4"
+		texturefile = "gfx/leaders/PYK/Generic_Pyke_4.png"
+	}	
+	spriteType = {
+		name = "GFX_portrait_Generic_Pyke_4_small"
+		texturefile = "gfx/interface/ideas/Minister_Generic_Pyke_3.png"
+	}
+	
+	spriteType = {
+		name = "GFX_portrait_Generic_Pyke_Helmet_1"
+		texturefile = "gfx/leaders/PYK/Generic_Pyke_Helmet_1.png"
+	}
+	spriteType = {
+		name = "GFX_portrait_Generic_Pyke_Helmet_1_Operative"
+		texturefile = "gfx/leaders/PYK/Generic_Pyke_Helmet_1_Operative.png"
+	}
+	spriteType = {
+		name = "GFX_portrait_Generic_Pyke_Helmet_1_small"
+		texturefile = "gfx/interface/ideas/Minister_Generic_Pyke_Helm.png"
+	}
+	spriteType = {
+		name = "GFX_portrait_Generic_Pyke_Helmet_2"
+		texturefile = "gfx/leaders/PYK/Generic_Pyke_Helmet_2.png"
+	}
+	spriteType = {
+		name = "GFX_portrait_Generic_Pyke_Helmet_2_Operative"
+		texturefile = "gfx/leaders/PYK/Generic_Pyke_Helmet_2_Operative.png"
+	}
+	spriteType = {
+		name = "GFX_portrait_Generic_Pyke_Helmet_2_small"
+		texturefile = "gfx/interface/ideas/Minister_Generic_Pyke_Helm.png"
+	}
+	
+	spriteType = {
+		name = "GFX_portrait_Generic_Pyke_Kessel_Guard_1"
+		texturefile = "gfx/leaders/PYK/Generic_Pyke_Kessel_Guard_1.png"
+	}	
+	spriteType = {
+		name = "GFX_portrait_Generic_Pyke_Kessel_Guard_1_small"
+		texturefile = "gfx/interface/ideas/Minister_Generic_Pyke_KesselG_1.png"
+	}
+	
+	#Therm Scissorpunch
+	spriteType = {
+		name = "GFX_portrait_Generic_Therm_Scissorpunch"
+		texturefile = "gfx/leaders/Generics/Generic_Therm_Scissorpunch.png"
+	}	
+	spriteType = {
+		name = "GFX_portrait_Generic_Therm_Scissorpunch_small"
+		texturefile = "gfx/interface/ideas/Minister_Generic_Therm.png"
+	}
+	
+	#Quarren
+	spriteType = {
+		name = "GFX_portrait_Generic_Quarren_Gray"
+		texturefile = "gfx/leaders/Generics/Generic_Quarren_Gray.png" 
+	}
+	spriteType = {
+		name = "GFX_portrait_Generic_Quarren_Gray_small"
+		texturefile = "gfx/interface/ideas/Minister_Generic_Quarren_1.png"
+	}
+	spriteType = {
+		name = "GFX_portrait_Generic_Quarren_Blue"
+		texturefile = "gfx/leaders/Generics/Generic_Quarren_Blue.png" 
+	}
+	spriteType = {
+		name = "GFX_portrait_Generic_Quarren_Blue_small"
+		texturefile = "gfx/interface/ideas/Minister_Generic_Quarren_1.png"
+	}
+	spriteType = {
+		name = "GFX_portrait_Generic_Quarren_Red"
+		texturefile = "gfx/leaders/Generics/Generic_Quarren_Red.png" 
+	}
+	spriteType = {
+		name = "GFX_portrait_Generic_Quarren_Red_small"
+		texturefile = "gfx/interface/ideas/Minister_Generic_Quarren_2.png"
+	}
+	
+	spriteType = {
+		name = "GFX_portrait_Generic_Quarren_Scum_1"
+		texturefile = "gfx/leaders/Generics/Generic_Quarren_Scum_1.png" 
+	}
+	spriteType = {
+		name = "GFX_portrait_Generic_Quarren_Scum_1_Operative"
+		texturefile = "gfx/leaders/Generics/Generic_Quarren_Scum_1_Operative.png" 
+	}
+	spriteType = {
+		name = "GFX_portrait_Generic_Quarren_Scum_1_small"
+		texturefile = "gfx/interface/ideas/Minister_Generic_Quarren_Scum_1.png"
+	}
+	spriteType = {
+		name = "GFX_portrait_Generic_Quarren_Scum_2"
+		texturefile = "gfx/leaders/Generics/Generic_Quarren_Scum_2.png" 
+	}
+	spriteType = {
+		name = "GFX_portrait_Generic_Quarren_Scum_2_Operative"
+		texturefile = "gfx/leaders/Generics/Generic_Quarren_Scum_2_Operative.png" 
+	}
+	spriteType = {
+		name = "GFX_portrait_Generic_Quarren_Scum_2_small"
+		texturefile = "gfx/interface/ideas/Minister_Generic_Quarren_Scum_2.png"
+	}
+	
+	#Mon Calamari
+	spriteType = {
+		name = "GFX_portrait_Generic_Mon_Calamari_1"
+		texturefile = "gfx/leaders/MON/Generic_Mon_Calamari_1.png" 
+	}
+	spriteType = {
+		name = "GFX_portrait_Generic_Mon_Calamari_1_small"
+		texturefile = "gfx/interface/ideas/Minister_Generic_Calamari_1.png"
+	}
+	spriteType = {
+		name = "GFX_portrait_Generic_Mon_Calamari_2"
+		texturefile = "gfx/leaders/MON/Generic_Mon_Calamari_2.png" 
+	}
+	spriteType = {
+		name = "GFX_portrait_Generic_Mon_Calamari_2_small"
+		texturefile = "gfx/interface/ideas/Minister_Generic_Calamari_2.png"
+	}
+	spriteType = {
+		name = "GFX_portrait_Generic_Mon_Calamari_3"
+		texturefile = "gfx/leaders/MON/Generic_Mon_Calamari_3.png" 
+	}
+	spriteType = {
+		name = "GFX_portrait_Generic_Mon_Calamari_3_small"
+		texturefile = "gfx/interface/ideas/Minister_Generic_Calamari_3.png"
+	}
+	spriteType = {
+		name = "GFX_portrait_Generic_Mon_Calamari_4"
+		texturefile = "gfx/leaders/MON/Generic_Mon_Calamari_4.png" 
+	}
+	spriteType = {
+		name = "GFX_portrait_Generic_Mon_Calamari_4_small"
+		texturefile = "gfx/interface/ideas/Minister_Generic_Calamari_4.png"
+	}
+	
+	#Droid Lady
+	spriteType = {
+		name = "GFX_portrait_Generic_Droid_Lady"
+		texturefile = "gfx/leaders/Generics/Generic_Droid_Lady.png"
+	}	
+	spriteType = {
+		name = "GFX_portrait_Generic_Droid_Lady_Operative"
+		texturefile = "gfx/leaders/Generics/Generic_Droid_Lady_Operative.png"
+	}
+	spriteType = {
+		name = "GFX_portrait_Generic_Droid_Lady_small"
+		texturefile = "gfx/interface/ideas/Minister_Generic_Droidy.png"
+	}
+	
+	#Bespin
+	spriteType = {
+		name = "GFX_portrait_Generic_Bespin_Pilot_1"
+		texturefile = "gfx/leaders/BSP/Generic_Bespin_Pilot_1.png"
+	}	
+	spriteType = {
+		name = "GFX_portrait_Generic_Bespin_Pilot_1_small"
+		texturefile = "gfx/interface/ideas/Minister_Generic_BespinP_1.png"
+	}
+	
+	#Rodian
+	spriteType = {
+		name = "GFX_portrait_Generic_Rodian_1"
+		texturefile = "gfx/leaders/ROD/GenericRodian.png"
+	}
+	spriteType = {
+		name = "GFX_portrait_Generic_Rodian_1_Operative"
+		texturefile = "gfx/leaders/ROD/Generic_Rodian_Operative.png"
+	}	
+	spriteType = {
+		name = "GFX_portrait_Generic_Rodian_1_small"
+		texturefile = "gfx/interface/ideas/Minister_GenericRodian1.png"
+	}
+	
+	#Wookiee
+	spriteType = {
+		name = "GFX_portrait_Generic_Wookiee_1"
+		texturefile = "gfx/leaders/KAR/Generic_Wookiee_1.png"
+	}
+	spriteType = {
+		name = "GFX_portrait_Generic_Wookiee_1_Operative"
+		texturefile = "gfx/leaders/KAR/Generic_Wookiee_1_Operative.png"
+	}	
+	spriteType = {
+		name = "GFX_portrait_Generic_Wookiee_1_small"
+		texturefile = "gfx/interface/ideas/Minister_Generic_Wookie_1.png"
+	}
+
+	spriteType = {
+		name = "GFX_portrait_Generic_Wookiee_2"
+		texturefile = "gfx/leaders/KAR/Generic_Wookiee_2.png"
+	}
+	spriteType = {
+		name = "GFX_portrait_Generic_Wookiee_2_Operative"
+		texturefile = "gfx/leaders/KAR/Generic_Wookiee_2_Operative.png"
+	}	
+	spriteType = {
+		name = "GFX_portrait_Generic_Wookiee_2_small"
+		texturefile = "gfx/interface/ideas/Minister_Generic_Wookie_2.png"
+	}
+	
+	#Gran
+	spriteType = {
+		name = "GFX_portrait_Generic_Gran_Scum_1"
+		texturefile = "gfx/leaders/Generics/Generic_Gran_Scum_1.png"
+	}
+	spriteType = {
+		name = "GFX_portrait_Generic_Gran_Scum_1_Operative"
+		texturefile = "gfx/leaders/Generics/Generic_Gran_Scum_1_Operative.png"
+	}	
+	spriteType = {
+		name = "GFX_portrait_Generic_Gran_Scum_1_small"
+		texturefile = "gfx/interface/ideas/Minister_Generic_Gran_Scum_1.png"
+	}
+	spriteType = {
+		name = "GFX_portrait_Generic_Gran_Scum_2"
+		texturefile = "gfx/leaders/Generics/Generic_Gran_Scum_2.png"
+	}
+	spriteType = {
+		name = "GFX_portrait_Generic_Gran_Scum_2_Operative"
+		texturefile = "gfx/leaders/Generics/Generic_Gran_Scum_2_Operative.png"
+	}	
+	spriteType = {
+		name = "GFX_portrait_Generic_Gran_Scum_2_small"
+		texturefile = "gfx/interface/ideas/Minister_Generic_Gran_Scum_1.png"
+	}
+	spriteType = {
+		name = "GFX_portrait_Generic_Gran_Scum_3"
+		texturefile = "gfx/leaders/Generics/Generic_Gran_Scum_3.png"
+	}
+	spriteType = {
+		name = "GFX_portrait_Generic_Gran_Scum_3_Operative"
+		texturefile = "gfx/leaders/Generics/Generic_Gran_Scum_3_Operative.png"
+	}	
+	spriteType = {
+		name = "GFX_portrait_Generic_Gran_Scum_3_small"
+		texturefile = "gfx/interface/ideas/Minister_Generic_Gran_Scum_2.png"
+	}
+	
+	###################
+	### MANDALORIAN ###
+	###################
+
+	### OPERATIVES ###
+
+	spriteType = {
+		name = "GFX_portrait_Generic_Mandalorian_1_Operative"
+		texturefile = "gfx/leaders/Generics/Generic_Mandalorian_1_Operative.png"
+	}	
+	spriteType = {
+		name = "GFX_portrait_Generic_Mandalorian_2_Operative"
+		texturefile = "gfx/leaders/Generics/Generic_Mandalorian_2_Operative.png"
+	}	
+	spriteType = {
+		name = "GFX_portrait_Generic_Mandalorian_3_Operative"
+		texturefile = "gfx/leaders/Generics/Generic_Mandalorian_3_Operative.png"
+	}	
+	spriteType = {
+		name = "GFX_portrait_Generic_Mandalorian_4_Operative"
+		texturefile = "gfx/leaders/Generics/Generic_Mandalorian_4_Operative.png"
+	}	
+	spriteType = {
+		name = "GFX_portrait_Generic_Mandalorian_5_Operative"
+		texturefile = "gfx/leaders/Generics/Generic_Mandalorian_5_Operative.png"
+	}	
+	spriteType = {
+		name = "GFX_portrait_Generic_Mandalorian_6_Operative"
+		texturefile = "gfx/leaders/Generics/Generic_Mandalorian_6_Operative.png"
+	}	
+
+	### PROTECTORS ###
+
+	spriteType = {
+		name = "GFX_portrait_Generic_MandalorianMND1"
+		texturefile = "gfx/leaders/Generics/Generic_MandalorianMND1.png"
+	}
+	spriteType = {
+		name = "GFX_portrait_Generic_MandalorianMND1_small"
+		texturefile = "gfx/interface/ideas/GENERICS/Minister_MandalorianMND1.png"
+	}
+	spriteType = {
+		name = "GFX_portrait_Generic_MandalorianMND2"
+		texturefile = "gfx/leaders/Generics/Generic_MandalorianMND2.png"
+	}
+	spriteType = {
+		name = "GFX_portrait_Generic_MandalorianMND2_small"
+		texturefile = "gfx/interface/ideas/GENERICS/Minister_MandalorianMND2.png"
+	}
+
+	### CRD ###
+
+	spriteType = {
+		name = "GFX_portrait_Generic_MandalorianCRD1"
+		texturefile = "gfx/leaders/Generics/Generic_MandalorianCRD1.png"
+	}
+	spriteType = {
+		name = "GFX_portrait_Generic_MandalorianCRD1_small"
+		texturefile = "gfx/interface/ideas/GENERICS/Minister_MandalorianCRD1.png"
+	}
+	spriteType = {
+		name = "GFX_portrait_Generic_MandalorianCRD2"
+		texturefile = "gfx/leaders/Generics/Generic_MandalorianCRD2.png"
+	}
+	spriteType = {
+		name = "GFX_portrait_Generic_MandalorianCRD2_small"
+		texturefile = "gfx/interface/ideas/GENERICS/Minister_MandalorianCRD2.png"
+	}
+	spriteType = {
+		name = "GFX_portrait_Generic_MandalorianCRD3"
+		texturefile = "gfx/leaders/Generics/Generic_MandalorianHorned1.png"
+	}
+	spriteType = {
+		name = "GFX_portrait_Generic_MandalorianCRD3_small"
+		texturefile = "gfx/interface/ideas/GENERICS/Minister_MandalorianCRD3.png"
+	}
+	spriteType = {
+		name = "GFX_portrait_Generic_MandalorianCRD4"
+		texturefile = "gfx/leaders/Generics/Generic_MandalorianHorned2.png"
+	}
+	spriteType = {
+		name = "GFX_portrait_Generic_MandalorianCRD4_small"
+		texturefile = "gfx/interface/ideas/GENERICS/Minister_MandalorianCRD4.png"
+	}
+
+	### KLV ###
+
+	spriteType = {
+		name = "GFX_portrait_Generic_MandalorianKLV1"
+		texturefile = "gfx/leaders/Generics/Generic_MandalorianKLV1.png"
+	}
+	spriteType = {
+		name = "GFX_portrait_Generic_MandalorianKLV1_small"
+		texturefile = "gfx/interface/ideas/GENERICS/Minister_MandalorianKLV1.png"
+	}
+	spriteType = {
+		name = "GFX_portrait_Generic_MandalorianKLV2"
+		texturefile = "gfx/leaders/Generics/Generic_MandalorianKLV2.png"
+	}
+	spriteType = {
+		name = "GFX_portrait_Generic_MandalorianKLV2_small"
+		texturefile = "gfx/interface/ideas/GENERICS/Minister_MandalorianKLV2.png"
+	}
+
+	### GRG ###
+
+	spriteType = {
+		name = "GFX_portrait_Generic_MandalorianGRG1"
+		texturefile = "gfx/leaders/Generics/Generic_MandalorianGRG1.png"
+	}
+	spriteType = {
+		name = "GFX_portrait_Generic_MandalorianGRG1_small"
+		texturefile = "gfx/interface/ideas/GENERICS/Minister_MandalorianGRG1.png"
+	}
+	spriteType = {
+		name = "GFX_portrait_Generic_MandalorianGRG2"
+		texturefile = "gfx/leaders/Generics/Generic_MandalorianGRG2.png"
+	}
+	spriteType = {
+		name = "GFX_portrait_Generic_MandalorianGRG2_small"
+		texturefile = "gfx/interface/ideas/GENERICS/Minister_MandalorianGRG2.png"
+	}
+
+	### KWN ###
+
+	spriteType = {
+		name = "GFX_portrait_Generic_MandalorianKWN1"
+		texturefile = "gfx/leaders/Generics/Generic_MandalorianKWN1.png"
+	}
+	spriteType = {
+		name = "GFX_portrait_Generic_MandalorianKWN1_small"
+		texturefile = "gfx/interface/ideas/GENERICS/Minister_MandalorianKWN1.png"
+	}
+	spriteType = {
+		name = "GFX_portrait_Generic_MandalorianKWN2"
+		texturefile = "gfx/leaders/Generics/Generic_MandalorianKWN2.png"
+	}
+	spriteType = {
+		name = "GFX_portrait_Generic_MandalorianKWN2_small"
+		texturefile = "gfx/interface/ideas/GENERICS/Minister_MandalorianKWN2.png"
+	}
+
+	spriteType = {
+		name = "GFX_portrait_Generic_Mandalorian_1"
+		texturefile = "gfx/leaders/MDP/Generic_Mandalorian_1.png"
+	}
+	spriteType = {
+		name = "GFX_portrait_Generic_Mandalorian_1_small"
+		texturefile = "gfx/interface/ideas/Minister_Generic_Mando_1.png"
+	}
+	spriteType = {
+		name = "GFX_portrait_Generic_Mandalorian_2"
+		texturefile = "gfx/leaders/MDP/Generic_Mandalorian_2.png"
+	}
+	spriteType = {
+		name = "GFX_portrait_Generic_Mandalorian_2_small"
+		texturefile = "gfx/interface/ideas/Minister_Generic_Mando_2.png"
+	}
+	
+	spriteType = {
+		name = "GFX_portrait_Generic_Mandalorian_Fem_1"
+		texturefile = "gfx/leaders/MDP/Generic_Mandalorian_Fem_1.png"
+	}
+	spriteType = {
+		name = "GFX_portrait_Generic_Mandalorian_Fem_1_small"
+		texturefile = "gfx/interface/ideas/Minister_Generic_Mando_Fem_1.png"
+	}
+	spriteType = {
+		name = "GFX_portrait_Generic_Mandalorian_Fem_2"
+		texturefile = "gfx/leaders/MDP/Generic_Mandalorian_Fem_2.png"
+	}
+	spriteType = {
+		name = "GFX_portrait_Generic_Mandalorian_Fem_2_small"
+		texturefile = "gfx/interface/ideas/Minister_Generic_Mando_Fem_2.png"
+	}
+	
+	spriteType = {
+		name = "GFX_portrait_Generic_Imperial_Mandalorian_1"
+		texturefile = "gfx/leaders/MDP/Generic_Imperial_Mandalorian_1.png" 
+	}
+	spriteType = {
+		name = "GFX_portrait_Generic_Imperial_Mandalorian_1_small"
+		texturefile = "gfx/interface/ideas/Minister_Generic_Imp_Mando_1.png"
+	}
+	
+	#Mimban
+	spriteType = {
+		name = "GFX_portrait_Generic_Mimban_1"
+		texturefile = "gfx/leaders/MIM/Generic_Mimban_1.png"
+	}
+	spriteType = {
+		name = "GFX_portrait_Generic_Mimban_1_Operative"
+		texturefile = "gfx/leaders/MIM/Generic_Mimban_1_Operative.png"
+	}	
+	spriteType = {
+		name = "GFX_portrait_Generic_Mimban_1_small"
+		texturefile = "gfx/interface/ideas/Minister_Generic_Mimiban_1.png"
+	}
+
+	spriteType = {
+		name = "GFX_portrait_Generic_Mimban_2"
+		texturefile = "gfx/leaders/MIM/Generic_Mimban_2.png"
+	}
+	spriteType = {
+		name = "GFX_portrait_Generic_Mimban_2_Operative"
+		texturefile = "gfx/leaders/MIM/Generic_Mimban_2_Operative.png"
+	}	
+	spriteType = {
+		name = "GFX_portrait_Generic_Mimban_2_small"
+		texturefile = "gfx/interface/ideas/Minister_Generic_Mimiban_2.png"
+	}
+
+	spriteType = {
+		name = "GFX_portrait_Generic_Mimban_3"
+		texturefile = "gfx/leaders/MIM/Generic_Mimban_3.png"
+	}
+	spriteType = {
+		name = "GFX_portrait_Generic_Mimban_3_Operative"
+		texturefile = "gfx/leaders/MIM/Generic_Mimban_3_Operative.png"
+	}	
+	spriteType = {
+		name = "GFX_portrait_Generic_Mimban_3_small"
+		texturefile = "gfx/interface/ideas/Minister_Generic_Mimiban_3.png"
+	}
+
+	### Human ###
+	
+	#Glup Shitt (Lyman)
+	spriteType = {
+		name = "GFX_portrait_Generic_Glup_Shitto_1"
+		texturefile = "gfx/leaders/Generics/Generic_Glup_Shitto_1.png"
+	}	
+	spriteType = {
+		name = "GFX_portrait_Generic_Glup_Shitto_1_small"
+		texturefile = "gfx/interface/ideas/Minister_Generic_Glup_Shitto_1.png"
+	}
+	spriteType = {
+		name = "GFX_portrait_Generic_Glup_Shitto_2"
+		texturefile = "gfx/leaders/Generics/Generic_Glup_Shitto_2.png"
+	}	
+	spriteType = {
+		name = "GFX_portrait_Generic_Glup_Shitto_2_small"
+		texturefile = "gfx/interface/ideas/Minister_Generic_Glup_Shitto_2.png"
+	}
+	spriteType = {
+		name = "GFX_portrait_Generic_Glup_Shitto_3"
+		texturefile = "gfx/leaders/Generics/Generic_Glup_Shitto_3.png"
+	}	
+	spriteType = {
+		name = "GFX_portrait_Generic_Glup_Shitto_3_small"
+		texturefile = "gfx/interface/ideas/Minister_Generic_Glup_Shitto_3.png"
+	}
+	
+	#Lorde
+	spriteType = {
+		name = "GFX_portrait_Generic_Lorde"
+		texturefile = "gfx/leaders/Generics/Generic_Ella_Marija_Lani_Yelich_OConnor.png"
+	}	
+	spriteType = {
+		name = "GFX_portrait_Generic_Lorde_small"
+		texturefile = "gfx/interface/ideas/Minister_Generic_Lorde.png"
+	}
+	
+	#Human Scum
+	spriteType = {
+		name = "GFX_portrait_Generic_Human_Scum_1"
+		texturefile = "gfx/leaders/Generics/Generic_Human_Scum_1.png"
+	}
+	spriteType = {
+		name = "GFX_portrait_Generic_Human_Scum_1_Operative"
+		texturefile = "gfx/leaders/Generics/Generic_Human_Scum_1_Operative.png"
+	}
+	spriteType = {
+		name = "GFX_portrait_Generic_Human_Scum_1_small"
+		texturefile = "gfx/interface/ideas/Minister_Generic_Human_Scum_1.png"
+	}
+	
+	spriteType = {
+		name = "GFX_portrait_Generic_Human_Scum_4"
+		texturefile = "gfx/leaders/Generics/HumanScum4.png"
+	}
+	spriteType = {
+		name = "GFX_portrait_Generic_Human_Scum_4_Operative"
+		texturefile = "gfx/leaders/Generics/HumanScum4_Operative.png"
+	}
+	spriteType = {
+		name = "GFX_portrait_Generic_Human_Scum_4_small"
+		texturefile = "gfx/interface/ideas/Minister_Generic13.png"
+	}
+	
+	
+	
+	spriteType = {
+		name = "GFX_portrait_Generic_Human_Scum_5"
+		texturefile = "gfx/leaders/Generics/HumanScum6.png"
+	}
+	spriteType = {
+		name = "GFX_portrait_Generic_Human_Scum_5_Operative"
+		texturefile = "gfx/leaders/Generics/HumanScum6_Operative.png"
+	}
+	spriteType = {
+		name = "GFX_portrait_Generic_Human_Scum_5_small"
+		texturefile = "gfx/interface/ideas/Minister_Generic15.png"
+	}
+	
+	spriteType = {
+		name = "GFX_portrait_Generic_Human_Scum_6"
+		texturefile = "gfx/leaders/Generics/HumanScum7.png"
+	}
+	spriteType = {
+		name = "GFX_portrait_Generic_Human_Scum_6_Operative"
+		texturefile = "gfx/leaders/Generics/HumanScum7_Operative.png"
+	}
+	spriteType = {
+		name = "GFX_portrait_Generic_Human_Scum_6_small"
+		texturefile = "gfx/interface/ideas/Minister_Generic20.png"
+	}
+	
+	spriteType = {
+		name = "GFX_portrait_Generic_Human_Scumette"
+		texturefile = "gfx/leaders/Generics/human_scumette.png"
+	}
+	spriteType = {
+		name = "GFX_portrait_Generic_Human_Scumette_Operative"
+		texturefile = "gfx/leaders/Generics/human_scumette_operative.png"
+	}
+	spriteType = {
+		name = "GFX_portrait_Generic_Human_Scumette_small"
+		texturefile = "gfx/interface/ideas/Minister_Generic18.png"
+	}
+	
+	spriteType = {
+		name = "GFX_portrait_Generic_Human_Scumette_2"
+		texturefile = "gfx/leaders/Generics/human_scumette_2.png"
+	}
+	spriteType = {
+		name = "GFX_portrait_Generic_Human_Scumette_2_Operative"
+		texturefile = "gfx/leaders/Generics/human_scumette_2_operative.png"
+	}
+	spriteType = {
+		name = "GFX_portrait_Generic_Human_Scumette_2_small"
+		texturefile = "gfx/interface/ideas/Minister_Generic19.png"
+	}
+	
+	#Human Senators
+	spriteType = {
+		name = "GFX_portrait_Generic_Human_Senator_1"
+		texturefile = "gfx/leaders/Generics/HumanSenator1.png"
+	}
+	spriteType = {
+		name = "GFX_portrait_Generic_Human_Senator_1_small"
+		texturefile = "gfx/interface/ideas/Minister_Generic7.png"
+	}
+	spriteType = {
+		name = "GFX_portrait_Generic_Human_Senator2"
+		texturefile = "gfx/leaders/Generics/HumanSenator2.png"
+	}
+	spriteType = {
+		name = "GFX_portrait_Generic_Human_Senator2_small"
+		texturefile = "gfx/interface/ideas/Minister_Generic16.png"
+	}
+	spriteType = {
+		name = "GFX_portrait_Generic_Human_Senator3"
+		texturefile = "gfx/leaders/EMP/HumanSenator3.png"
+	}
+	spriteType = {
+		name = "GFX_portrait_Generic_Human_Senator3_small"
+		texturefile = "gfx/interface/ideas/Minister_Generic7.png"
+	}
+	spriteType = {
+		name = "GFX_portrait_Generic_Human_Senator4"
+		texturefile = "gfx/leaders/EMP/HumanSenator4.png"
+	}
+	spriteType = {
+		name = "GFX_portrait_Generic_Human_Senator4_small"
+		texturefile = "gfx/interface/ideas/Minister_Generic13.png"
+	}
+	spriteType = {
+		name = "GFX_portrait_Generic_Human_Senator5"
+		texturefile = "gfx/leaders/EMP/HumanSenator5.png"
+	}
+	spriteType = {
+		name = "GFX_portrait_Generic_Human_Senator5_small"
+		texturefile = "gfx/interface/ideas/Minister_Generic6.png"
+	}
+	spriteType = {
+		name = "GFX_portrait_Generic_Human_Senator6"
+		texturefile = "gfx/leaders/EMP/HumanSenator6.png"
+	}
+	spriteType = {
+		name = "GFX_portrait_Generic_Human_Senator6_small"
+		texturefile = "gfx/interface/ideas/Minister_Generic5.png"
+	}
+	spriteType = {
+		name = "GFX_portrait_Generic_Human_Senator_8"
+		texturefile = "gfx/leaders/Generics/HumanSenator8.png"
+	}
+	spriteType = {
+		name = "GFX_portrait_Generic_Human_Senator_8_small"
+		texturefile = "gfx/interface/ideas/Minister_Generic17.png"
+	}
+	
+	spriteType = {
+		name = "GFX_portrait_Generic_Human_Senator_9"
+		texturefile = "gfx/leaders/Generics/HumanSenator9.png"
+	}
+	spriteType = {
+		name = "GFX_portrait_Generic_Human_Senator_9_small"
+		texturefile = "gfx/interface/ideas/Minister_Generic3.png"
+	}
+	
+	#Trade Federation Lads
+	spriteType = {
+		name = "GFX_portrait_Generic_Nemoidian_1"
+		texturefile = "gfx/leaders/FED/Nemoidian_Generic.png"
+	}
+	spriteType = {
+		name = "GFX_portrait_Generic_Nemoidian_1_small"
+		texturefile = "gfx/interface/ideas/Minister_Generic_Human_Scum_1.png"
+	}
+}

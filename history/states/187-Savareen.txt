@@ -1,0 +1,30 @@
+state={
+	id=187
+	name="STATE_187"
+	provinces={
+		12591 12592 12600 12601 12602 12606  
+	}
+	resources = {
+		steel = 6
+		aluminium = 8
+		oil = 118
+	}
+	history = {
+		owner = CLR
+		add_core_of = CLR
+		buildings = {
+			infrastructure = 2
+			air_base = 1
+			industrial_complex = 2
+			arms_factory = 2
+			12600 = {
+				naval_base = 1
+			}
+		}
+		victory_points = { 12606 5 }
+		victory_points = { 12601 1 }
+	}
+	manpower=236175
+	state_category = pastoral
+	buildings_max_level_factor=1.000
+}

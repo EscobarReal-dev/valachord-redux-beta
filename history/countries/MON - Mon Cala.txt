@@ -1,0 +1,281 @@
+capital = 9
+
+oob = "MON"
+
+#set_politics = {
+#	ruling_party = neutrality
+#	last_election = "992.3.5"
+#	election_frequency = 48
+#	elections_allowed = yes
+#}
+set_politics = {
+	ruling_party = imperial
+	elections_allowed = no
+}
+
+#set_popularities = {
+#	neutrality = 100
+#}
+set_popularities = {
+	republican = 0
+	neutrality = 7
+	imperial = 93
+	radical = 0
+}
+
+if = {
+	limit = {
+		has_dlc = "Together for Victory"
+	}
+	add_ideas = {
+		imperial_subject_3
+	}
+}
+add_ideas = {
+	alien_population
+	MON_mon_calamari_shipbuilding
+}
+
+set_convoys = 38
+
+set_research_slots = 3
+
+set_stability = 0.83
+set_war_support = 0.17
+
+set_technology = {
+	infantry_weapons = 1
+	gw_artillery = 1
+	interwar_antiair = 1
+	tech_recon = 1
+	tech_support = 1		
+	tech_engineers = 1
+	basic_train = 1
+}
+if = {
+	limit = {
+		has_dlc = "Man the Guns"
+	}
+	set_naval_oob = "MON_MTG_Navy"
+	set_technology = {
+		basic_naval_mines = 1
+		submarine_mine_laying = 1
+		early_ship_hull_light = 1
+		basic_ship_hull_light = 1
+		early_ship_hull_submarine = 1
+		early_ship_hull_cruiser = 1
+		basic_ship_hull_cruiser = 1
+		early_ship_hull_heavy = 1
+		basic_ship_hull_heavy = 1
+		coastal_defense_ships = 1
+		basic_battery = 1
+		basic_light_battery = 1
+		basic_medium_battery = 1
+		basic_heavy_battery = 1
+		basic_torpedo = 1
+		sonar = 1
+		smoke_generator = 1
+		basic_depth_charges = 1
+		basic_cruiser_armor_scheme = 1
+		basic_heavy_armor_scheme = 1
+		mtg_transport = 1
+		basic_fire_control_system = 1
+		basic_dp_light_battery = 1
+	}
+}
+
+add_ideas = {
+	disarmed_nation
+	MON_mon_calamari_shipbuilding
+}
+
+#leaders
+#recruit_character = MON_mon_cala_moff_1 #dies at uprising
+recruit_character = MON_dors_urtya
+recruit_character = MON_tan_hubi
+recruit_character = MON_regency_council
+recruit_character = MON_tyrus_meori
+
+#generals/admirals
+recruit_character = MON_igosta_coates
+recruit_character = MON_tipai
+recruit_character = MON_kleklack
+#advisors
+recruit_character = MON_suleiman_bilby
+recruit_character = MON_crunch_bar
+recruit_character = MON_Q3PO
+
+if = {
+	limit = {
+		has_dlc = "By Blood Alone"
+	}
+	create_equipment_variant = {
+		name = "V-Wing" #also covers Gloster Gauntlet, Hawker Demon
+		type = small_plane_airframe_0
+		modules = {
+			fixed_main_weapon_slot = light_mg_2x
+			engine_type_slot = engine_1_1x
+			special_type_slot_1 = empty
+		}
+	}
+
+	create_equipment_variant = {
+		name = "TIE/sk Striker" 
+		type = small_plane_cas_airframe_0
+		modules = {
+			fixed_main_weapon_slot = bomb_locks
+			engine_type_slot = engine_1_1x
+			special_type_slot_1 = empty
+		}
+		obsolete = yes
+	}
+	create_equipment_variant = {
+		name = "ARC-170 Starfighter" 
+		type = small_plane_naval_bomber_airframe_0
+		modules = {
+			fixed_main_weapon_slot = torpedo_mounting
+			engine_type_slot = engine_1_1x
+			special_type_slot_1 = empty
+		}
+	}
+	create_equipment_variant = {
+		name = "ARC-170 Starfighter" 
+		type = medium_plane_airframe_0
+		modules = {
+			fixed_main_weapon_slot = medium_bomb_bay
+			engine_type_slot = engine_1_2x
+			special_type_slot_1 = empty
+		}
+	}
+	create_equipment_variant = {
+		name = "TIE/gt Light Bomber" 
+		type = medium_plane_airframe_1
+		modules = {
+			fixed_main_weapon_slot = medium_bomb_bay
+			engine_type_slot = engine_2_2x
+			special_type_slot_1 = lmg_defense_turret
+		}
+	}
+}
+
+if = {
+	limit = { has_dlc = "Man the Guns" }
+	
+	create_equipment_variant = {
+		name = "Victory I Class"
+		type = ship_hull_heavy_1
+		name_group = EMP_BB_HISTORICAL
+		model = "EMP_battle_cruiser_entity"
+		parent_version = 0
+		modules = {
+			fixed_ship_battery_slot = ship_heavy_battery_2
+			fixed_ship_anti_air_slot = ship_anti_air_1
+			fixed_ship_fire_control_system_slot = ship_fire_control_system_1
+			fixed_ship_radar_slot = empty
+			fixed_ship_engine_slot = heavy_ship_engine_1
+			fixed_ship_secondaries_slot = ship_secondaries_1
+			fixed_ship_armor_slot = ship_armor_bc_1
+			front_1_custom_slot = ship_heavy_battery_2
+			mid_1_custom_slot = ship_airplane_launcher_1
+			mid_2_custom_slot = ship_secondaries_1
+			rear_1_custom_slot = ship_heavy_battery_2
+		}
+		obsolete = yes
+	}
+	create_equipment_variant = {
+		name = "Imperial Class"
+		type = ship_hull_heavy_2
+		name_group = EMP_BB_HISTORICAL
+		model = "EMP_battleship_entity"
+		parent_version = 0
+		modules = {
+			fixed_ship_battery_slot = ship_heavy_battery_2
+			fixed_ship_anti_air_slot = ship_anti_air_1
+			fixed_ship_fire_control_system_slot = ship_fire_control_system_1
+			fixed_ship_radar_slot = empty
+			fixed_ship_engine_slot = heavy_ship_engine_1
+			fixed_ship_secondaries_slot = ship_secondaries_1
+			fixed_ship_armor_slot = ship_armor_bb_1
+			front_1_custom_slot = ship_heavy_battery_2
+			mid_1_custom_slot = ship_airplane_launcher_1
+			mid_2_custom_slot = ship_secondaries_1
+			rear_1_custom_slot = ship_heavy_battery_2
+		}
+	}
+	create_equipment_variant = {
+		name = "Arquitens Class"
+		type = ship_hull_cruiser_2
+		name_group = EMP_C_HISTORICAL
+		model="EMP_light_cruiser_1_entity"
+		modules = {
+			fixed_ship_battery_slot = ship_light_medium_battery_1
+			fixed_ship_anti_air_slot = ship_anti_air_1
+			fixed_ship_fire_control_system_slot = ship_fire_control_system_0
+			fixed_ship_radar_slot = empty
+			fixed_ship_engine_slot = cruiser_ship_engine_1
+			fixed_ship_armor_slot = ship_armor_cruiser_1
+			mid_1_custom_slot = ship_torpedo_1
+			mid_2_custom_slot = empty
+			rear_1_custom_slot = empty
+		}
+	}
+	create_equipment_variant = {
+		name = "Carrack-Class"
+		type = ship_hull_cruiser_1
+		name_group = EMP_C_HISTORICAL
+		parent_version = 0
+		modules = {
+			fixed_ship_battery_slot = ship_light_medium_battery_1
+			fixed_ship_anti_air_slot = empty
+			fixed_ship_fire_control_system_slot = ship_fire_control_system_0
+			fixed_ship_radar_slot = empty
+			fixed_ship_engine_slot = cruiser_ship_engine_1
+			fixed_ship_armor_slot = ship_armor_cruiser_1
+			mid_1_custom_slot = ship_torpedo_1
+			mid_2_custom_slot = empty
+			rear_1_custom_slot = empty
+		}
+	}
+	create_equipment_variant = {
+		name = "PDF Dreadnought-Class Cruiser"
+		type = ship_hull_cruiser_coastal_defense_ship
+		name_group = EMP_DD_HISTORICAL
+		parent_version = 0
+		modules = {
+			fixed_ship_battery_slot = ship_medium_battery_1
+			fixed_ship_fire_control_system_slot = ship_fire_control_system_0
+			fixed_ship_radar_slot = empty
+			fixed_ship_engine_slot = cruiser_ship_engine_1
+			fixed_ship_armor_slot = ship_armor_cruiser_1
+			fixed_ship_secondaries_slot = dp_ship_secondaries_1
+			front_1_custom_slot = ship_anti_air_1
+			mid_1_custom_slot = empty
+			mid_2_custom_slot = empty
+			rear_1_custom_slot = ship_medium_battery_1
+		}
+	}
+}
+
+# avioes com designer
+if = {
+	limit = { has_dlc = "By Blood Alone" }
+	set_air_oob = "MON_Air_bba"
+	set_technology = {
+		aa_lmg = 1
+		engines_1 = 1
+		engines_2 = 1
+		iw_small_airframe = 1
+		basic_small_airframe = 1
+	}
+	create_equipment_variant = {
+		name = "TIE Fighter"
+		type = small_plane_airframe_1
+		allow_without_tech = yes
+		modules = {
+			fixed_main_weapon_slot = light_mg_2x
+			engine_type_slot = engine_2_1x
+			special_type_slot_1 = empty
+		}
+		icon = "GFX_EMP_fighter_equipment_1_medium"
+	}
+}

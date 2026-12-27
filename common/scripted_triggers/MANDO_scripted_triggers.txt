@@ -1,0 +1,70 @@
+
+MANDO_is_mandalorian_tag = {
+	or = {
+		original_tag = MDP
+		original_tag = MND
+		original_tag = CRD
+		original_tag = KWN
+		original_tag = KLV
+		original_tag = GRG
+		original_tag = REV
+	}
+}
+MANDO_is_mandalorian_splinter_tag = {
+	or = {
+		original_tag = MND
+		original_tag = CRD
+		original_tag = KWN
+		original_tag = KLV
+		original_tag = GRG
+		original_tag = REV
+	}
+}
+
+MANDO_owns_all_mandalore = {
+	has_full_control_of_state = 118
+	has_full_control_of_state = 119
+	has_full_control_of_state = 120
+	has_full_control_of_state = 121
+	has_full_control_of_state = 122
+	has_full_control_of_state = 117
+	has_full_control_of_state = 250
+	has_full_control_of_state = 251
+	has_full_control_of_state = 252
+	has_full_control_of_state = 253
+	has_full_control_of_state = 255
+}
+
+MANDO_can_take_cubikahd_strategy = {
+	has_political_power > 24.99
+	command_power > 24.99
+	MANDO_currently_active_cubikahd_strategy = yes
+}
+
+MANDO_currently_active_cubikahd_strategy = {
+	not = {
+		has_idea = MND_offensive_against_MDP
+		has_idea = MND_offensive_against_KWN
+		has_idea = MND_offensive_against_KLV
+		has_idea = MND_offensive_against_CRD
+		has_idea = MND_offensive_against_GRG
+		has_idea = MND_recovering_from_recent_offensive
+	}
+}
+
+MANDO_job_requirements = {
+	NOT = {
+		has_country_flag = merc_job
+	}
+	has_army_manpower = {
+		size > 5000
+	}
+}
+
+MANDO_outlaw_pacification_requirements = {
+	has_equipment = {
+		infantry_equipment > 199
+	}
+	has_political_power > 49.99
+	has_army_experience > 4.99
+}

@@ -1,0 +1,149 @@
+political_actions = {
+	amogus = {
+		fire_only_once = yes
+		
+		allowed = {
+			tag = ZZZ
+		}
+		
+		complete_effect = {
+			clr_country_flag = unclaimed_territories
+			declare_war_on = {
+				target = KOT
+				type = annex_everything
+			}
+		}
+	}
+}
+propaganda_efforts = {
+	sussy = {
+		fire_only_once = yes
+		
+		allowed = {
+			tag = ZZZ
+		}
+		
+		complete_effect = {
+			create_ship = { type = ship_hull_heavy_1 equipment_variant = "Liberation Class" creator = KOT }
+		}
+	}
+}
+operations = {
+	one = {
+		fire_only_once = yes
+		
+		ai_will_do = {
+			factor = 2
+		}
+		
+		allowed = {
+			tag = ZZZ
+		}
+		
+		complete_effect = {
+			
+		}
+	}
+}
+prestigious_projects = {
+	build_the_airship = {
+		fire_only_once = yes
+		
+		ai_will_do = {
+			factor = 2
+		}
+		
+		allowed = {
+			tag = ZZZ
+		}
+		
+		complete_effect = {
+			
+		}
+	}
+}
+fascism_on_the_rise = {
+	sussy_fascists = {
+		fire_only_once = yes
+		
+		ai_will_do = {
+			factor = 2
+		}
+		
+		allowed = {
+			tag = ZZZ
+		}
+		
+		complete_effect = {
+			
+		}
+	}
+}
+democratic_on_the_rise = {
+	sussy_democracy = {
+		fire_only_once = yes
+		
+		ai_will_do = {
+			factor = 2
+		}
+		
+		allowed = {
+			tag = ZZZ
+		}
+		
+		complete_effect = {
+			
+		}
+	}
+}
+communism_on_the_rise = {
+	sussy_impostors = {
+		fire_only_once = yes
+		
+		ai_will_do = {
+			factor = 2
+		}
+		
+		allowed = {
+			tag = ZZZ
+		}
+		
+		complete_effect = {
+			
+		}
+	}
+}
+crisis = {
+	there_is_an_impostor_among_us = {
+		fire_only_once = yes
+		
+		ai_will_do = {
+			factor = 2
+		}
+		
+		allowed = {
+			tag = ZZZ
+		}
+		
+		complete_effect = {
+			
+		}
+	}
+}
+economy_decisions = {
+	develop_among_us = {
+		fire_only_once = yes
+		
+		ai_will_do = {
+			factor = 2
+		}
+		
+		allowed = {
+			tag = ZZZ
+		}
+		
+		complete_effect = {
+			
+		}
+	}
+}

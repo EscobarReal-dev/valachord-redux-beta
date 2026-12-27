@@ -1,0 +1,29 @@
+
+state={
+	id=243
+	name="STATE_243"
+	provinces={
+		13036 13037 13038 13039 13040 13041 13042 13043 13044 13045 13046 13047
+	}
+	history = {
+		owner = BKJ
+		buildings = {
+			infrastructure = 2
+			13044 = {
+				naval_base = 1
+			}
+		}
+		victory_points = {
+			13044 1
+		}
+		victory_points = {
+			13047 1
+		}
+		victory_points = {
+			13046 1
+		}
+	}
+	manpower=900145
+	state_category=rural
+	buildings_max_level_factor=1.000
+}

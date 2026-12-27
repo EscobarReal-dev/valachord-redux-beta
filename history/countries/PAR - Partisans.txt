@@ -1,0 +1,260 @@
+capital = 61
+
+oob = "Partisans"
+if = {
+	limit = { has_dlc = "By Blood Alone" }
+	set_air_oob = "Partisans Air_bba"
+}
+if = {
+	limit = { NOT = { has_dlc = "By Blood Alone" } }
+	set_air_oob = "Partisans Air"
+}
+
+add_manpower = 3000
+
+set_politics = {
+	ruling_party = radical
+	elections_allowed = no
+}
+
+set_popularities = {
+	republican = 11
+	radical = 89
+}
+
+set_rule = {
+	can_use_kamikaze_pilots = yes
+}
+
+set_convoys = 22
+
+set_research_slots = 2
+
+set_stability = 0.38
+set_war_support = 0.74
+
+if = {
+	limit = {
+		has_dlc = "Man the Guns"
+	}
+	#set_naval_oob =
+	set_technology = {
+		basic_naval_mines = 1
+		submarine_mine_laying = 1
+		early_ship_hull_light = 1
+		basic_ship_hull_light = 1
+		early_ship_hull_submarine = 1
+		basic_ship_hull_submarine = 1
+		early_ship_hull_cruiser = 1
+		basic_battery = 1
+		basic_dp_light_battery = 1
+		basic_cruiser_armor_scheme = 1
+		basic_torpedo = 1
+		basic_depth_charges = 1
+		coastal_defense_ships = 1
+		mtg_transport = 1
+		basic_train = 1
+	}
+	else = {
+		#set_naval_oob =
+		set_technology = {
+			early_destroyer = 1
+			basic_destroyer = 1
+			early_light_cruiser = 1
+			early_submarine = 1
+			basic_submarine = 1
+			transport = 1
+		}
+	}
+}
+
+
+set_technology = {
+	infantry_weapons = 1
+	infantry_weapons1 = 1
+	blaster_cannons = 1
+	vanguard_infantry_tech = 1
+	gw_artillery = 1
+	interwar_antiair = 1
+	tech_trucks = 1
+	tech_recon = 1
+	tech_support = 1		
+	tech_engineers = 1
+}
+
+set_technology = {
+}
+
+add_ideas = {
+	extensive_conscription
+	closed_economy
+	war_economy
+
+	PAR_first_guerillas
+	PAR_gerreras_vendetta
+	PAR_cavern_angels
+	PAR_onderonian_roots
+}
+
+set_country_flag = saw_alive
+
+#leaders
+recruit_character = PAR_saw_gerrera
+#recruit_character = PAR_partisans_without_leader
+
+#generals
+recruit_character = PAR_lysander_barks
+recruit_character = PAR_staven
+recruit_character = PAR_leevan_tenza
+recruit_character = PAR_weeteef_cyubee
+recruit_character = PAR_Moroff
+recruit_character = PAR_cycyed_ock
+
+#admirals
+recruit_character = PAR_benthic
+recruit_character = PAR_edrio
+recruit_character = PAR_kullbee_sperado
+
+#recruitables
+recruit_character = PAR_dahna
+recruit_character = PAR_beezer_fortuna
+recruit_character = PAR_woan_barso
+recruit_character = PAR_magva_yarro
+recruit_character = PAR_k0hn
+recruit_character = PAR_garva_ubrento
+recruit_character = PAR_Jalice_Andit
+recruit_character = PAR_baze_malbus
+recruit_character = PAR_chirrut_imwe
+recruit_character = PAR_seyn_marana
+recruit_character = PAR_piikow
+
+#advisors
+recruit_character = PAR_luthen_rael
+recruit_character = PAR_tivik
+recruit_character = PAR_g21b7
+recruit_character = PAR_bor_gullet
+recruit_character = PAR_killi_gimm
+recruit_character = PAR_silvanie_phest
+recruit_character = PAR_angber_trel
+recruit_character = PAR_lux_bonteri
+recruit_character = PAR_azudo_chanch
+
+#generics
+recruit_character = PAR_porro_janren
+recruit_character = PAR_gruto 
+recruit_character = PAR_vossarn
+recruit_character = PAR_leaderless
+
+#bounty_hunters
+recruit_character = BHG_nik_hepho
+recruit_character = BHG_tam_posla
+
+if = {
+	limit = { NOT = { has_dlc = "By Blood Alone" } }
+	add_equipment_to_stockpile = {
+		type = fighter_equipment_0
+		amount = 100
+	}
+}
+
+add_equipment_to_stockpile = {
+	type = infantry_equipment_1
+	amount = 4700
+}
+
+add_equipment_to_stockpile = {
+	type = rotary_blaster_cannon
+	amount = 600
+}
+
+add_equipment_to_stockpile = {
+	type = support_equipment_1
+	amount = 50
+}
+
+create_ship = {
+	type = ship_hull_submarine_1
+	equipment_variant = "YT-1300 Freighter"
+	creator = HUT
+	name = "Onderon Racer"
+}
+create_ship = {
+	type = ship_hull_submarine_1
+	equipment_variant = "YT-1300 Freighter"
+	creator = HUT
+	name = "Scrapper's Joy"
+}
+create_ship = {
+	type = ship_hull_submarine_1
+	equipment_variant = "YT-1300 Freighter"
+	creator = HUT
+	name = "Alimony"
+}
+
+
+if = {
+	limit = {
+		has_dlc = "La Resistance"
+	}
+	create_operative_leader = {
+		name = "Tivik"
+		GFX = "gfx/leaders/PAR/Tivik.png"
+		traits = { operative_infiltrator }
+		bypass_recruitment = no
+		available_to_spy_master = no
+		nationalities = { EMP }
+	}
+	create_operative_leader = {
+		name = "Casitine Loscar"
+		GFX = "gfx/leaders/PAR/Casitine_Loscar.png"
+		traits = { operative_escape_artist }
+		bypass_recruitment = no
+		available_to_spy_master = yes
+		nationalities = { JED }
+	}
+}
+
+# avioes com designer
+if = {
+	limit = { has_dlc = "By Blood Alone" }
+	set_technology = {
+		aa_lmg = 1
+		engines_1 = 1
+		iw_small_airframe = 1
+		basic_small_airframe = 1
+		early_bombs = 1
+		air_torpedoe_1 = 1
+		iw_medium_airframe = 1
+		bba_early_transport_plane = 1
+		engines_2 = 1
+		survivability_studies = 1
+	}
+	create_equipment_variant = {
+		name = "A-wing"
+		type = small_plane_airframe_1
+		allow_without_tech = yes
+		modules = {
+			fixed_main_weapon_slot = light_mg_4x
+			engine_type_slot = engine_2_1x
+			special_type_slot_1 = armor_plate_small
+			special_type_slot_2 = self_sealing_fuel_tanks_small
+		}
+		icon = "GFX_jet_fighter_equipment_1_medium"
+	}
+	add_equipment_to_stockpile = {
+		type = small_plane_airframe_1
+		variant_name = "A-wing"
+		amount = 100
+	}
+}
+if = {
+	limit = { NOT = { has_dlc = "By Blood Alone" } }
+	set_technology = {
+		early_fighter = 1
+		fighter1 = 1
+		CAS1 = 1
+		naval_bomber1 = 1
+		early_bomber = 1
+		early_transport_plane = 1
+	}
+}

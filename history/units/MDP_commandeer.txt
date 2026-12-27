@@ -1,0 +1,59 @@
+units = {
+	fleet = {
+		name = "Payrolled Freighter Group"
+		naval_base = 675
+		task_force = {
+			name = "Mandalore Space Smugglers"
+			location = 675
+			
+			ship = {
+				name = "Fanned Rawl"
+				definition = submarine
+				equipment = {
+					ship_hull_submarine_1 = {
+						amount = 1
+						owner = HUT
+						version_name = "YT-1300 Freighter"
+					}
+				}
+			}
+			
+			ship = {
+				name = "Galaar"
+				definition = submarine
+				equipment = {
+					ship_hull_submarine_1 = {
+						amount = 1
+						owner = HUT
+						version_name = "YT-1300 Freighter"
+					}
+				}
+			}
+
+			ship = {
+				name = "Golden Pterosaur"
+				definition = submarine
+				equipment = {
+					ship_hull_submarine_1 = {
+						amount = 1
+						owner = HUT
+						version_name = "YT-1300 Freighter"
+					}
+				}
+			}
+
+			ship = {
+				name = "Gargon Shriek-Hawk"
+				definition = submarine
+				equipment = {
+					ship_hull_submarine_1 = {
+						amount = 1
+						owner = HUT
+						version_name = "YT-1300 Freighter"
+					}
+				}
+			}			
+		}
+			
+	}	
+}

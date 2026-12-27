@@ -1,0 +1,74 @@
+characters = {	
+	SHA_barkhi = {
+		name = "Bar'khi"
+		country_leader = {
+			ideology = monarchy
+			traits = { merchant_prince_admiral groundskeeper }
+			
+			desc = POLITICS_BARKHI_DESC
+		}
+		navy_leader = {
+			traits = { old_guard gentlemanly sea_wolf }
+			skill = 3
+			attack_skill = 2
+			defense_skill = 2
+			maneuvering_skill = 3
+			coordination_skill = 4
+		}
+		advisor = {
+			slot = navy_chief
+			idea_token = SHA_ball_advisor
+			ledger = army
+			cost = 150
+				allowed = {
+					original_tag = SHA
+				}
+				traits = {
+					navy_chief_commerce_raiding_3
+				}
+				ai_will_do = {
+					factor = 25.000
+				}
+		}
+		portraits = {
+			navy = {
+				small = "gfx/interface/ideas/SHA/Minister_Barkhi.png"
+			}
+			civilian = {
+				large = "gfx/leaders/SHA/barkhi.png"
+			}
+		}
+	}
+	SHA_ball = {
+		name = "BA11"
+		corps_commander = {
+			traits = { trait_cautious infantry_officer combat_droid }
+			skill = 2
+			attack_skill = 2
+			defense_skill = 1
+			planning_skill = 2
+			logistics_skill = 1
+		}
+		advisor = {
+			slot = high_command
+			idea_token = SHA_ball_advisor
+			ledger = army
+			cost = 150
+				allowed = {
+					original_tag = SHA
+				}
+				traits = {
+					army_infantry_1
+				}
+				ai_will_do = {
+					factor = 5.000
+				}
+		}
+		portraits = {
+			army = {
+				large = "gfx/leaders/SHA/Ba-11.png"
+				small = "gfx/interface/ideas/SHA/Minister_Ba11.png"
+			}
+		}
+	}
+}

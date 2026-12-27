@@ -1,0 +1,30 @@
+﻿l_english:
+ ### Career Profile ###
+ VALACHORD_CAREER_PROFILE: "Project Valachord"
+ 
+ achievements_valachord: "Achievements"
+
+#Achievement Flags
+ KOT_kota_kills_vader: "§YDarth Vader§! was killed by General §YRahm Kota§!."
+
+#Achievements
+ there_will_be_coffee_NAME: "§YThere Will Be Coffee§!"
+ there_will_be_coffee_DESC: "As §gKota's Militia§!, form the Outer Rim Commonwealth with §gShack§! as leader and capture §gSaleucami§!."
+ a_new_hope_NAME: "§YA New Hope§!"
+ a_new_hope_DESC: "As the §gRebel Alliance§!, destroy the §gDeath Star§! during the Battle of Yavin."
+ phantom_menace_NAME: "§YThe Phantom Menace§!"
+ phantom_menace_DESC: "As §gClan Rook§!, return §gDarth Maul§! to power and unify all of §gMandalore§!."
+ no_disintegrations_NAME: "§YNo Disintegrations§!"
+ no_disintegrations_DESC: "As the §gProtectors of Concord Dawn§!, empower §gBoba Fett§! and unify all of §gMandalore§!."
+ only_the_strongest_NAME: "§YOnly the Strongest§!"
+ only_the_strongest_DESC: "As any Mandalorian claimant, unify all of §gMandalore§! under your flag."
+ valachordin_NAME: "§YPlayin' That Valachord§!"
+ valachordin_DESC: "As §gSaw's Partisans§!, puppet §gGlee Anselm§! and finally learn how to play that §CValachord§!."
+ pressing_the_attack_NAME: "§YKeep Pressing the Attack§!"
+ pressing_the_attack_DESC: "As §gKota's Militia§!, succeed in the assault on §gKamino§! and seize the planet."
+ the_force_unleashed_NAME: "§YThe Force Unleashed§!"
+ the_force_unleashed_DESC: "As §gKota's Militia§!, raid §gMustafar§! and kill §RDarth Vader§!."
+ trouble_on_tibrin_NAME: "§YTrouble on Tibrin§!"
+ trouble_on_tibrin_DESC: "As §gTibrin§!, liberate §gSuribrana§! from the Empire's occupation."
+ honey_sweet_fleet_NAME: "§YHoney Sweet Fleet§!"
+ honey_sweet_fleet_DESC: "As §gTibrin§!, realize §gKaril Ego§!'s dream and construct fifteen §gMarsheem Cruisers§!."

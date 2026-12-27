@@ -1,0 +1,34 @@
+spriteTypes = {
+
+
+             spriteType = {
+		name = "GFX_EMI_armor_plate_small"
+		textureFile = "gfx/interface/equipmentdesigner/planes/Astromech.dds"
+		legacy_lazy_load = no
+	}
+
+             spriteType = {
+		name = "GFX_EMI_Medium_deflector_shields"
+		textureFile = "gfx/interface/equipmentdesigner/planes/Shields.dds"
+		legacy_lazy_load = no
+	}
+
+
+         spriteType = {
+		name = "GFX_EMI_self_sealing_fuel_tanks_small"
+		textureFile = "gfx/interface/equipmentdesigner/planes/Shields.dds"
+		legacy_lazy_load = no
+	}
+
+        spriteType = {
+		name = "GFX_EMI_self_sealing_fuel_tanks_medium"
+		textureFile = "gfx/interface/equipmentdesigner/planes/Shields.dds"
+		legacy_lazy_load = no
+	}
+
+        spriteType = {
+		name = "GFX_EMI_self_sealing_fuel_tanks_large"
+		textureFile = "gfx/interface/equipmentdesigner/planes/Shields.dds"
+		legacy_lazy_load = no
+	}
+}

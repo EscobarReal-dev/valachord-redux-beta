@@ -1,0 +1,23 @@
+state={
+	id=57
+	name="STATE_57"
+	provinces={
+		240 274 384 387 697 951 1395 1400 1406 1407 1411 1412 1414 
+	}
+	history = {
+		owner = WIL
+		add_core_of = WIL
+		victory_points = { 1412 5 }
+		victory_points = { 951 1 }
+		buildings = {
+			infrastructure = 3
+			industrial_complex = 1
+			1412 = {
+				naval_base = 1
+			}
+		}
+	}
+	manpower=56498
+	state_category=rural
+	buildings_max_level_factor=1.000
+}

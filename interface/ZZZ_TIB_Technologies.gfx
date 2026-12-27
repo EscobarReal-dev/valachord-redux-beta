@@ -1,0 +1,51 @@
+spriteTypes = {
+
+	 SpriteType = {	
+		 name = "GFX_TIB_basic_ship_hull_cruiser_medium"
+		 texturefile = "gfx/interface/technologies/Marsheem.png"
+	}
+	
+	 SpriteType = {	
+		 name = "GFX_TIB_ship_hull_cruiser_2_medium"
+		 texturefile = "gfx/interface/technologies/Marsheem.png"
+	}
+	
+	 SpriteType = {	
+		 name = "GFX_TIB_ship_hull_cruiser_2_capital_medium"
+		 texturefile = "gfx/interface/technologies/Marsheem.png"
+	}
+	
+	SpriteType = {
+		name = "GFX_TIB_infantry_weapons1_medium"
+		texturefile = "gfx/interface/technologies/tibrin/tib_2.png"
+	}
+	SpriteType = {	
+		name = "GFX_TIB_infantry_weapons_medium"
+		texturefile = "gfx/interface/technologies/tibrin/tib_1.png"
+	}
+	SpriteType = {	
+		name = "GFX_TIB_improved_infantry_weapons_medium"
+		texturefile = "gfx/interface/technologies/tibrin/tib_3.png"
+	}
+	SpriteType = {	
+		name = "GFX_TIB_advanced_infantry_weapons_medium"
+		texturefile = "gfx/interface/technologies/tibrin/Tib_4.png"
+	}
+	SpriteType = {	
+		name = "GFX_TIB_blaster_cannons_medium"
+		texturefile = "gfx/interface/technologies/tibrin/Tib_cannon.png"
+	}	
+	SpriteType = {
+		name = "GFX_TIB_rotary_blaster_cannon_medium"
+		texturefile = "gfx/interface/technologies/tibrin/Tib_cannon.png"
+	}
+	SpriteType = {
+		name = "GFX_TIB_fighter3_medium"
+		texturefile = "gfx/interface/technologies/tibrin/Piyocua_Interceptor.png"
+	}
+	SpriteType = {
+		name = "GFX_TIB_fighter_equipment_3_medium"
+		texturefile = "gfx/interface/technologies/tibrin/Piyocua_Interceptor.png"
+	}
+	
+}

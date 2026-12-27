@@ -1,0 +1,25 @@
+ideas = {
+
+	country = {
+		slavery_profits = {
+			allowed = {
+				always = no
+			}
+			
+			allowed_civil_war = {
+				always = no
+			}
+			
+			removal_cost = -1
+			
+			picture = slave_profits
+			
+			modifier = {
+				local_resources_factor = 0.3
+				consumer_goods_factor = -0.25
+				weekly_manpower = -100
+				defense_bonus_against_kar = -0.05
+			}
+		}
+	}
+}

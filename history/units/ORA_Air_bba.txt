@@ -1,0 +1,58 @@
+air_wings = {
+	"Executrix" = {
+		small_plane_airframe_1 = { owner = "ORA" version_name = "TIE Fighter" amount = 100 }
+	}
+	"Tyrant" = {
+		small_plane_airframe_1 = { owner = "ORA" version_name = "TIE Fighter" amount = 100 }
+	}
+	"Ultimatum" = {
+		small_plane_airframe_1 = { owner = "ORA" version_name = "TIE Fighter" amount = 100 }
+	}
+	"Subsistence" = {
+		small_plane_airframe_1 = { owner = "ORA" version_name = "TIE Fighter" amount = 100 }
+	}
+	"Advocator" = {
+		small_plane_airframe_1 = { owner = "ORA" version_name = "TIE Fighter" amount = 100 }
+	}
+	"Avenger" = {
+		small_plane_airframe_1 = { owner = "ORA" version_name = "TIE Fighter" amount = 100 }
+	}
+	"Conquest" = {
+		small_plane_airframe_1 = { owner = "ORA" version_name = "TIE Fighter" amount = 100 }
+	}
+	"Stalker" = {
+		small_plane_airframe_1 = { owner = "ORA" version_name = "TIE Fighter" amount = 100 }
+	}
+	"Resolute" = {
+		small_plane_airframe_1 = { owner = "ORA" version_name = "TIE Fighter" amount = 100 }
+	}
+	146 = {
+		small_plane_airframe_1 = {
+			owner = "ORA" version_name = "TIE Fighter" 
+			amount = 100
+		}
+		name = "Delta Squadron"
+		small_plane_airframe_1 = {
+			owner = "ORA" version_name = "TIE Fighter" 
+			amount = 100
+		}
+		name = "Omega Squadron"
+		small_plane_cas_airframe_1 = {
+			owner = "ORA" version_name = "TIE/sk Striker" 
+			amount = 22
+		}
+		name = "Upsilon Squadron"
+	}
+	114 = {
+		small_plane_airframe_1 = {
+			owner = "ORA" version_name = "TIE Fighter" 
+			amount = 100
+		}
+		name = "Dark Blade Squadron"
+		small_plane_airframe_1 = {
+			owner = "ORA" version_name = "TIE Fighter" 
+			amount = 100
+		}
+		name = "Frontier Squadron"
+	}
+}

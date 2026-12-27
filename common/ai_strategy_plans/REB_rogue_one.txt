@@ -1,0 +1,34 @@
+REB_rogue_one_strategy_plan = {
+	name = "Rebel Rogue One push"
+	desc = "Incentivizes the AI to do Rogue One, so it doesn't take an eternity"
+	
+	allowed = {
+		original_tag = ALD
+	}
+	
+	enable = {
+		has_cosmetic_tag = REB_alliance
+		has_completed_focus = REB_corellian_treaty
+	}
+	abort = {
+		has_completed_focus = REB_rogue_one
+	}
+	
+	ai_national_focuses = {
+		REB_establish_proper_chain_of_command
+		REB_organize_our_fighter_force
+		REB_accept_defecting_incom_employees
+		REB_impromptu_intel_agency
+		REB_temple_intelligence
+		REB_extraction_team_bravo
+		REB_authorize_operation_fracture
+		REB_rogue_one
+	}
+	
+	weight = {
+		factor = 1.0
+		modifier = {
+			factor = 1.0
+		}
+	}
+}

@@ -1,0 +1,31 @@
+technology_sharing_group = {
+
+	id = imperial_research
+	name = imperial_research_name
+	desc = imperial_research_desc
+	picture = GFX_tech_sharing_imperial_research
+    
+	research_sharing_per_country_bonus = 0.1
+
+    available = {
+        is_in_faction_with = EMP
+        compare_autonomy_state > autonomy_puppet
+    }
+
+}
+
+technology_sharing_group = {
+
+	id = rebel_research
+	name = rebel_research_name
+	desc = rebel_research_desc
+	picture = GFX_tech_sharing_rebel_research
+    
+	research_sharing_per_country_bonus = 0.1
+
+    available = {
+        is_in_faction_with = ALD
+        compare_autonomy_state > autonomy_puppet
+    }
+
+}

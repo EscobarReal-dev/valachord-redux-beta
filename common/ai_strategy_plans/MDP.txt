@@ -1,0 +1,111 @@
+MDP_historical_strategy_plan = {
+	name = "Tiber Saxon Path"
+	desc = "Incentivizes the AI to go down Tiber Saxon's leadership path"
+	
+	allowed = {
+		original_tag = MDP
+	}
+	
+	enable = {
+		OR = {
+			is_historical_focus_on = yes
+			has_game_rule = {
+				rule = MDP_ai_behavior
+				option = DEFAULT
+			}
+		}
+	}
+	abort = {
+	}
+	
+	ai_national_focuses = {
+		MDP_brothers_ascent
+		MDP_promote_old_comrades
+		MDP_anti_beskar_battalions
+		MDP_leverage_count_alrich
+		MDP_plastoid_troopers
+		MDP_bestowal_of_viceroyalty
+	}
+	
+	weight = {
+		factor = 1.0
+		modifier = {
+			factor = 1.0
+		}
+	}
+}
+
+MDP_alternate_strategy_plan = {
+	name = "Miltin Takel Path"
+	desc = "Incentivizes the AI to go down the Miltin Takel path"
+	
+	allowed = {
+		original_tag = MDP
+	}
+	
+	enable = {
+		OR = {
+			is_historical_focus_on = no
+			has_game_rule = {
+				rule = MDP_ai_behavior
+				option = IMPERIAL_TAKEL
+			}
+		}
+	}
+	abort = {
+	}
+	
+	ai_national_focuses = {
+		MDP_the_emperors_appointee
+		MDP_clear_spice_fields
+		MDP_takels_grand_offensive
+		MDP_disband_supercommandos
+		MDP_monopolize_glitterstim
+		MDP_demand_unilateral_surrender
+		MDP_melt_holy_beskar
+	}
+	
+	weight = {
+		factor = 1.0
+		modifier = {
+			factor = 1.0
+		}
+	}
+}
+
+MDP_alternate_strategy_plan = {
+	name = "Terrinald Screed Path"
+	desc = "Incentivizes the AI to go down the Screed path"
+	
+	allowed = {
+		original_tag = MDP
+	}
+	
+	enable = {
+		OR = {
+			is_historical_focus_on = no
+			has_game_rule = {
+				rule = MDP_ai_behavior
+				option = IMPERIAL_SCREED
+			}
+		}
+	}
+	abort = {
+	}
+	
+	ai_national_focuses = {
+		MDP_veterans_dictat
+		MDP_deploy_loyle_officers
+		MDP_screeds_war_council
+		MDP_bombing_raids_concordia
+		MDP_desperate_offensives
+		MDP_weathering_the_siege
+	}
+	
+	weight = {
+		factor = 1.0
+		modifier = {
+			factor = 1.0
+		}
+	}
+}

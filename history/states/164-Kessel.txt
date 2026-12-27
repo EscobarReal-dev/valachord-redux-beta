@@ -1,0 +1,49 @@
+state={
+	id=164
+	name="STATE_164"
+	provinces={
+		25 242 362 402 424 425 461 688 1324 1328 1330 1333 1339 1340 
+	}
+	resources = {
+		oil = 100
+		rubber = 3
+		tungsten = 20
+	}
+	history = {
+		owner = PYK
+		add_core_of = PYK
+		buildings = {
+			infrastructure = 1
+			air_base = 3
+			anti_air_building = 1
+			radar_station = 1
+			industrial_complex = 3
+			arms_factory = 2
+			461 = {
+				naval_base = 3
+				coastal_bunker = 4
+				bunker = 3
+			}
+			1340 = {
+				naval_base = 3
+				coastal_bunker = 4
+				bunker = 3
+			}
+			242 = {
+				bunker = 3
+			}
+			1333 = {
+				bunker = 2
+			}
+		}
+		add_dynamic_modifier = { modifier = mining_planet }
+		victory_points = { 461 10 }
+		victory_points = { 242 5 }
+		victory_points = { 1333 5 }
+		victory_points = { 1340 10 }
+		victory_points = { 402 3 }
+	}
+	manpower=12487
+	state_category=metropolis
+	buildings_max_level_factor=1.000
+}

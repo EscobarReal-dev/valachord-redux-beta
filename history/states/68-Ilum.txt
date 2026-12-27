@@ -1,0 +1,24 @@
+state={
+	id=68
+	name="STATE_68"
+	provinces={
+		21 99 120 505 684 708 958 1209 1214 1216 1221 1237 
+	}
+	history = {
+		owner = EMP
+		add_core_of = EMP
+		buildings = {
+			infrastructure = 2
+			synthetic_refinery = 2
+			708 = {
+				naval_base = 2
+				coastal_bunker = 1
+			}
+		}
+		victory_points = { 708 5 }
+		add_dynamic_modifier = { modifier = mining_planet }
+	}
+	manpower=9378
+	state_category=town
+	buildings_max_level_factor=1.000
+}

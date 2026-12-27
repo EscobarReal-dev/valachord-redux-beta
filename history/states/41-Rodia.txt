@@ -1,0 +1,31 @@
+state={
+	id=41
+	name="STATE_41"
+	provinces={
+		3 378 405 436 470 586 650 793 1561 1580 
+	}
+	resources = {
+		rubber = 30
+	}
+	history = {
+		owner = ORA
+		add_core_of = ROD
+		buildings = {
+			infrastructure = 2
+			793 = {
+				naval_base = 2
+				coastal_bunker = 1
+			}
+			378 = {
+				naval_base = 2
+				coastal_bunker = 1
+			}
+		}
+		victory_points = { 793 10 }
+		victory_points = { 793 5 }
+		victory_points = { 436 3 }
+	}
+	manpower=4874513
+	state_category=town
+	buildings_max_level_factor=1.000
+}

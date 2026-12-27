@@ -1,0 +1,145 @@
+﻿
+KWN_MIL_01 = {
+	name = "Fief Brigades"
+
+	for_countries = { KWN }
+
+	can_use = { always = yes }
+
+	division_types = { "militia" }
+
+	fallback_name = "%d. Fief Levy Brigade"
+	
+	ordered = {
+		1 = { "Scabbard Militia" }
+		2 = { "Ursa's Roughnecks" }
+		3 = { "'Proud' Fief Levy Brigade" }
+		4 = { "%d. Fief Levy Brigade" }
+		5 = { "%d. Fief Levy Brigade" }
+		6 = { "%d. Fief Levy Brigade" }
+		7 = { "%d. Fief Levy Brigade" }
+		8 = { "%d. Fief Levy Brigade" }
+		9 = { "%d. Fief Levy Brigade" }
+		10 = { "%d. Fief Levy Brigade" }
+	}
+}
+KWN_INF_01 = {
+	name = "Krownest Winter Army"
+	
+	for_countries = { KWN }
+	can_use = { always = yes }
+	
+	division_types = { "infantry" }
+	fallback_name = "%d. Krownest Winter Army Division"
+	
+	ordered = {
+		1 = { "Wren Stronghold Garrison" }
+		2 = { "Krownest Reserve Army Squadron" }
+		3 = { "Forrest Patrol House Wren Army" }
+		4 = { "'Wilderness' KWA Squadron" }
+		5 = { "'Hunters' KWA Squadron" }
+		6 = { "'Apprentice' KWA Squadron" }
+		7 = { "'Learned' KWA Squadron" }
+		8 = { "'Initiate' KWA Squadron" }
+		9 = { "'Squire' KWA Squadron" }
+		10 = { "'Journeymen' KWA Squadron" }
+		11 = { "'Watchers' KWA Squadron" }
+		12 = { "'Hopeful' KWA Squadron" }
+		13 = { "'Prospects' KWA Squadron" }
+		14 = { "'Assasins' KWA Squadron" }
+		15 = { "'Loyalists' KWA Squadron" }
+		16 = { "'Velocious' KWA Squadron" }
+		17 = { "'Disfigured' KWA Squadron" }
+		18 = { "'Frustrated' KWA Squadron" }
+		19 = { "'Obstructing' KWA Squadron" }
+		20 = { "'Striking' KWA Squadron" }
+	}
+}
+KWN_SPEC_01 = {
+	name = "Guard Squadron"
+	
+	for_countries = { KWN }
+	can_use = { always = yes }
+	
+	division_types = { "beskar_commando" "paratrooper" "marine" "mountaineers" }
+	fallback_name = "%d. Guard Squadron"
+	
+	link_numbering_with = { KWN_MOBILE_01 }
+	
+	ordered = {
+		1 = { "Household Guard Squadron" }
+		2 = { "'The Sisko' Guard Squadron" }
+		3 = { "'Unyielding' Guard Squadron" }
+		4 = { "'Enigma' Guard Squadron" }
+		5 = { "'Magnate' Guard Squadron" }
+		6 = { "'Nailbiter' Guard Squadron" }
+		7 = { "'Nomad' Guard Squadron" }
+		8 = { "'Stellar' Guard Squadron" }
+		9 = { "'Aeon' Guard Squadron" }
+		10 = { "'Omega' Guard Squadron" }
+		11 = { "'Shadow' Guard Squadron" }
+		12 = { "'Spectral' Guard Squadron" }
+		13 = { "'Entropy' Guard Squadron" }
+		14 = { "'Voyager' Guard Squadron" }
+		15 = { "'Explorer' Guard Squadron" }
+		16 = { "'Emissary' Guard Squadron" }
+		17 = { "'Wandering' Guard Squadron" }
+		18 = { "'Determined' Guard Squadron" }
+		19 = { "'Stainless' Guard Squadron" }
+		20 = { "'Retaliator' Guard Squadron" }
+		21 = { "'Custodian' Guard Squadron" }
+		22 = { "'Decimator' Guard Squadron" }
+		23 = { "'Vigilant' Guard Squadron" }
+		24 = { "'Devastator' Guard Squadron" }
+		25 = { "'Predator' Guard Squadron" }
+		26 = { "'Ambusher' Guard Squadron" }
+		27 = { "'Dominator' Guard Squadron" }
+		28 = { "'Suppressor' Guard Squadron" }
+		29 = { "'Preserver' Guard Squadron" }
+		30 = { "'Shepard' Guard Squadron" }
+	}
+}
+KWN_MOBILE_01 = {
+	name = "Mobile Guard Squadron"
+	
+	for_countries = { KWN }
+	can_use = { always = yes }
+	
+	division_types = { "motorized" "bicycle_battalion" "mechanized" "light_armor" "medium_armor" "heavy_armor" "modern_armor" }
+	fallback_name = "%d. Mobile Guard Squadron"
+	
+	link_numbering_with = { KWN_SPEC_01 }
+	
+	ordered = {
+		1 = { "Household Mobile Guard Squadron" }
+		2 = { "The Sisko' Mobile Guard Squadron" }
+		3 = { "'Unyielding' Mobile Guard Squadron" }
+		4 = { "'Enigma' Mobile Guard Squadron" }
+		5 = { "'Magnate' Mobile Guard Squadron" }
+		6 = { "'Nailbiter' Mobile Guard Squadron" }
+		7 = { "'Nomad' Mobile Guard Squadron" }
+		8 = { "'Stellar' Mobile Guard Squadron" }
+		9 = { "'Aeon' Mobile Guard Squadron" }
+		10 = { "'Omega' Mobile Guard Squadron" }
+		11 = { "'Shadow' Mobile Guard Squadron" }
+		12 = { "'Spectral' Mobile Guard Squadron" }
+		13 = { "'Entropy' Mobile Guard Squadron" }
+		14 = { "'Voyager' Mobile Guard Squadron" }
+		15 = { "'Explorer' Mobile Guard Squadron" }
+		16 = { "'Emissary' Mobile Guard Squadron" }
+		17 = { "'Wandering' Mobile Guard Squadron" }
+		18 = { "'Determined' Mobile Guard Squadron" }
+		19 = { "'Stainless' Mobile Guard Squadron" }
+		20 = { "'Retaliator' Mobile Guard Squadron" }
+		21 = { "'Custodian' Mobile Guard Squadron" }
+		22 = { "'Decimator' Mobile Guard Squadron" }
+		23 = { "'Vigilant' Mobile Guard Squadron" }
+		24 = { "'Devastator' Mobile Guard Squadron" }
+		25 = { "'Predator' Mobile Guard Squadron" }
+		26 = { "'Ambusher' Mobile Guard Squadron" }
+		27 = { "'Dominator' Mobile Guard Squadron" }
+		28 = { "'Suppressor' Mobile Guard Squadron" }
+		29 = { "'Preserver' Mobile Guard Squadron" }
+		30 = { "'Shepard' Mobile Guard Squadron" }
+	}
+}

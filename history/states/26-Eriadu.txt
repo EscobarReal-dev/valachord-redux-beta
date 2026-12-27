@@ -1,0 +1,37 @@
+state={
+	id=26
+	name="STATE_26"
+	provinces={
+		13 231 232 428 468 491 807 959 1600 1608 1611 1612 1618 
+	}
+	resources = {
+		aluminium = 45
+		steel = 12
+	}
+	history = {
+		owner = EMP
+		add_core_of = ERI
+		add_core_of = EMP
+		buildings = {
+			infrastructure = 2
+			industrial_complex = 3
+			air_base = 4
+			radar_station = 1
+			anti_air_building = 1
+			1600 = {
+				naval_base = 3
+				coastal_bunker = 2
+			}
+			1612 = {
+				naval_base = 4
+				coastal_bunker = 2
+			}
+		}
+		add_dynamic_modifier = { modifier = mining_planet_eriadu }
+		victory_points = { 1600 15 }
+		victory_points = { 231 5 }
+	}
+	manpower=7127368
+	state_category = large_city
+	buildings_max_level_factor=1.000
+}

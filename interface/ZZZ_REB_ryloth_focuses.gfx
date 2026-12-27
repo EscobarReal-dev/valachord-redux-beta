@@ -1,0 +1,153 @@
+spriteTypes = {
+	SpriteType = {
+		name = "GFX_goal_legacy_of_freedom_fighters"
+		texturefile = "gfx/interface/goals/Legacy_of_the_Freedom_Fighters.png"
+	}
+	SpriteType = {
+		name = "GFX_goal_dangerous_gambit"
+		texturefile = "gfx/interface/goals/A_Dangerous_Gambit.png"
+	}
+	SpriteType = {
+		name = "GFX_goal_hammer_of_ryloth"
+		texturefile = "gfx/interface/goals/The_Hammer_of_Ryloth.png"
+	}
+	SpriteType = {
+		name = "GFX_goal_free_ryloth_symbol"
+		texturefile = "gfx/interface/goals/Free_Ryloth_Symbol.png"
+	}	
+	SpriteType = {
+		name = "GFX_goal_gobi_smuggling"
+		texturefile = "gfx/interface/goals/Gobis_Smuggling_Operations.png"
+	}
+	SpriteType = {
+		name = "GFX_goal_generic_border_conflict"
+		texturefile = "gfx/interface/goals/Generic_Border_Conflict.png"
+	}
+	SpriteType = {
+		name = "GFX_goal_denounce_senator_taa"
+		texturefile = "gfx/interface/goals/Denounce_Senator_Taa.png"
+	}
+	SpriteType = {
+		name = "GFX_goal_generic_tie_defence_platform"
+		texturefile = "gfx/interface/goals/Generic_Tie_Defense_Platform.png"
+	}
+	SpriteType = {
+		name = "GFX_goal_embrace_the_radicals_ryloth"
+		texturefile = "gfx/interface/goals/Embrace_the_Radicals_Ryloth.png"
+	}
+	SpriteType = {
+		name = "GFX_goal_stay_true_to_ryloth"
+		texturefile = "gfx/interface/goals/Stay_True_to_Ryloth.png"
+	}
+	SpriteType = {
+		name = "GFX_goal_generic_e11_crate"
+		texturefile = "gfx/interface/goals/Generic_E-11_Crate.png"
+	}
+	SpriteType = {
+		name = "GFX_goal_generic_hands_together"
+		texturefile = "gfx/interface/goals/Restore_Order_with_the_Clans.png"
+	}
+	SpriteType = {
+		name = "GFX_goal_generic_senate_building_politics"
+		texturefile = "gfx/interface/goals/Generic_Senate_Building_Politics.png"
+	}
+	SpriteType = {
+		name = "GFX_goal_mass_recruitment_drive"
+		texturefile = "gfx/interface/goals/Mass_Recruitment_Drive.png"
+	}
+	SpriteType = {
+		name = "GFX_goal_generic_factory3"
+		texturefile = "gfx/interface/goals/Generic_Factory3.png"
+	}
+	SpriteType = {
+		name = "GFX_goal_request_more_autonomy"
+		texturefile = "gfx/interface/goals/Request_More_Autonomy.png"
+	}
+	SpriteType = {
+		name = "GFX_goal_press_the_imperial_garrison"
+		texturefile = "gfx/interface/goals/Press_the_Imperial_Garrison.png"
+	}
+	SpriteType = {
+		name = "GFX_goal_generic_cis_artillery"
+		texturefile = "gfx/interface/goals/Generic_CIS_Artillery.png"
+	}
+	SpriteType = {
+		name = "GFX_goal_tales_of_the_jedi"
+		texturefile = "gfx/interface/goals/Tales_of_the_Jedi.png"
+	}
+	SpriteType = {
+		name = "GFX_goal_fortify_ryloth"
+		texturefile = "gfx/interface/goals/Fortification_of_Ryloth.png"
+	}
+	SpriteType = {
+		name = "GFX_goal_jawa_gun"
+		texturefile = "gfx/interface/goals/Generic_Blaster_Jawa.png"
+	}
+	SpriteType = {
+		name = "GFX_goal_tacticool_droid"
+		texturefile = "gfx/interface/goals/Scraps_of_the_Clone_Wars.png"
+	}
+	SpriteType = {
+		name = "GFX_goal_big_dawg"
+		texturefile = "gfx/interface/goals/Blurrg_Focused_Divisions.png"
+	}
+	SpriteType = {
+		name = "GFX_goal_under_one_cause"
+		texturefile = "gfx/interface/goals/Under_One_Cause.png"
+	}
+	SpriteType = {
+		name = "GFX_goal_rally_the_clans_of_kalauun"
+		texturefile = "gfx/interface/goals/Rally_the_Clans_of_Kalauun.png"
+	}
+	SpriteType = {
+		name = "GFX_goal_nabat_freedom_fighters"
+		texturefile = "gfx/interface/goals/Nabat_Freedom_Fighters.png"
+	}
+	SpriteType = {
+		name = "GFX_goal_generic_investments"
+		texturefile = "gfx/interface/goals/Generic_Investments.png"
+	}
+	SpriteType = {
+		name = "GFX_goal_plunder_the_battlefields"
+		texturefile = "gfx/interface/goals/Plunder_the_Battlefields.png"
+	}
+	
+	### spirits ###
+
+	spriteType = {
+		name = "GFX_idea_sienn_gida"
+		texturefile = "gfx/interface/ideas/RYL/Sienn_Gida.png"
+	}
+	spriteType = {
+		name = "GFX_idea_ryloth_freedom_fighters"
+		texturefile = "gfx/interface/ideas/RYL/Ryloth_Freedom_Fighters.png"
+	}
+	spriteType = {
+		name = "GFX_idea_fractured_clans"
+		texturefile = "gfx/interface/ideas/RYL/Symbol_Freedom_Fighters_Fractured.png"
+	}
+	spriteType = {
+		name = "GFX_idea_tales_of_jedi"
+		texturefile = "gfx/interface/ideas/RYL/Tales_of_the_Jedi_Spirit.png"
+	}
+	spriteType = {
+		name = "GFX_idea_true_to_ryloth"
+		texturefile = "gfx/interface/ideas/RYL/True_to_Ryloth.png"
+	}
+	spriteType = {
+		name = "GFX_idea_radicalist_cause"
+		texturefile = "gfx/interface/ideas/RYL/Embrace_Partisans.png"
+	}
+
+	### BOP ###
+
+	SpriteType = {
+		name = "GFX_bop_valataa"
+		texturefile = "gfx/interface/bop/valabop_OmFree.png"
+	}
+	SpriteType = {
+		name = "GFX_bop_valacham"
+		texturefile = "gfx/interface/bop/valabop_Cham.png"
+	}
+	
+}

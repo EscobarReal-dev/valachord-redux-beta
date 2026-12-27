@@ -1,0 +1,185 @@
+capital = 229
+
+set_oob = Tibrin
+if = {
+	limit = { NOT = { has_dlc = "By Blood Alone" } }
+	set_air_oob = "Tibrin Air"
+}
+
+if = {
+	limit = {
+		has_dlc = "Man the Guns"
+	}
+	set_naval_oob = "Tibrin_MTG_Navy"
+	set_technology = {		
+		basic_naval_mines = 1
+		submarine_mine_laying = 1
+		early_ship_hull_light = 1
+		basic_ship_hull_light = 1
+		early_ship_hull_submarine = 1
+		basic_ship_hull_submarine = 1
+		early_ship_hull_cruiser = 1
+		basic_ship_hull_cruiser = 1
+		basic_battery = 1
+		basic_dp_light_battery = 1
+		basic_cruiser_armor_scheme = 1
+		basic_torpedo = 1
+		basic_depth_charges = 1
+		basic_fire_control_system = 1
+		coastal_defense_ships = 1
+		mtg_transport = 1
+
+	}
+}
+
+
+set_politics = {
+	ruling_party = republican
+	last_election = "992.3.5"
+	election_frequency = 60
+	elections_allowed = yes
+}
+
+set_popularities = {
+	republican = 90
+	neutrality = 6
+	imperial = 4
+}
+
+set_research_slots = 2
+
+set_convoys = 9
+
+set_stability = 0.60
+set_war_support = 0.15
+
+set_technology = {
+	infantry_weapons = 1
+	gw_artillery = 1
+	interwar_antiair = 1
+	tech_recon = 1
+	tech_support = 1		
+	tech_engineers = 1
+	basic_naval_mines = 1
+	submarine_mine_laying = 1
+	early_ship_hull_light = 1
+	basic_ship_hull_light = 1
+	early_ship_hull_submarine = 1
+	basic_ship_hull_submarine = 1
+	early_ship_hull_cruiser = 1
+	basic_battery = 1
+	basic_dp_light_battery = 1
+	basic_cruiser_armor_scheme = 1
+	basic_torpedo = 1
+	basic_depth_charges = 1
+	coastal_defense_ships = 1
+	mtg_transport = 1
+	basic_train = 1
+	fuel_silos = 1
+	synth_oil_experiments = 1
+}
+
+
+#leader
+recruit_character = TIB_kalikeedan
+
+#starting characters
+recruit_character = TIB_mersil_mai
+recruit_character = TIB_divina_slayne
+recruit_character = TIB_elzian
+recruit_character = TIB_alkudi_dak
+recruit_character = TIB_prits_galodin
+recruit_character = TIB_atlacoya_mai
+recruit_character = TIB_eunszi_mazatoc
+recruit_character = TIB_dinsi_mai
+
+#advisors
+recruit_character = TIB_govi
+recruit_character = TIB_tubdil_gluht
+recruit_character = TIB_coruum_sadia
+recruit_character = TIB_cotetchtle
+recruit_character = TIB_drxureretue
+recruit_character = TIB_ral_garas
+recruit_character = TIB_quich_marae
+recruit_character = TIB_gerrick_lond
+recruit_character = TIB_volk_aymeric
+recruit_character = TIB_kazen_pylokam
+recruit_character = TIB_rautog_askol
+
+#recruitables
+recruit_character = TIB_lyiv_agar
+recruit_character = TIB_snibi_thout
+recruit_character = TIB_hapley_kordos
+
+add_ideas = {
+	volunteer_only
+	limited_exports
+	altepeme_kalikeeda
+	marsheem_production_burdens
+	mandate_of_suribrana
+	idea_tib_overburdened_fleetworks
+}
+
+set_power_balance = {
+	id = TIB_power_balance
+}
+set_variable = { var = tib_var_marsheem_cost value = 300 }
+set_variable = { var = tib_var_dockyard_overclocking value = 0.05 }
+
+if = {
+	limit = { has_dlc = "Man the Guns" }
+
+	create_equipment_variant = {
+		name = "Marsheem Class"
+		type = ship_hull_cruiser_2
+		name_group = TIB_C_MARSHEEM
+		parent_version = 0
+		modules = {
+			fixed_ship_battery_slot = ship_medium_battery_1
+			fixed_ship_fire_control_system_slot = ship_fire_control_system_0
+			fixed_ship_radar_slot = empty
+			fixed_ship_engine_slot = cruiser_ship_engine_1
+			fixed_ship_armor_slot = ship_armor_cruiser_1
+			fixed_ship_secondaries_slot = dp_ship_secondaries_1
+			mid_1_custom_slot = ship_torpedo_1
+			mid_2_custom_slot = empty
+			rear_1_custom_slot = empty
+		}
+	}
+		
+}
+
+# avioes com designer
+if = {
+	limit = { has_dlc = "By Blood Alone" }
+	set_air_oob = "Tibrin Air_bba"
+	set_technology = {
+		aa_lmg = 1
+		engines_1 = 1
+		iw_small_airframe = 1
+		basic_small_airframe = 1
+		bba_early_transport_plane = 1
+		engines_2 = 1
+		survivability_studies = 1
+	}
+	create_equipment_variant = {
+		name = "A-wing"
+		type = small_plane_airframe_1
+		allow_without_tech = yes
+		modules = {
+			fixed_main_weapon_slot = light_mg_4x
+			engine_type_slot = engine_2_1x
+			special_type_slot_1 = armor_plate_small
+			special_type_slot_2 = self_sealing_fuel_tanks_small
+		}
+		icon = "GFX_jet_fighter_equipment_1_medium"
+	}
+}
+if = {
+	limit = { NOT = { has_dlc = "By Blood Alone" } }
+	set_technology = {
+		early_fighter = 1
+		fighter1 = 1
+		early_transport_plane = 1
+	}
+}

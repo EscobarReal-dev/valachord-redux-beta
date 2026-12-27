@@ -1,0 +1,21 @@
+state={
+	id=202
+	name="STATE_202"
+	provinces={
+		12751 12752 12753 12754 12755 12756 12757 12758 12759 12760 12761 
+	}
+	history = {
+		owner = DOR
+		add_core_of = DOR
+		buildings = {
+			infrastructure = 1
+			12758 = {
+				naval_base = 3
+			}
+		}
+		victory_points = { 12758 5 }
+	}
+	manpower=805391
+	state_category=pastoral
+	buildings_max_level_factor=1.000
+}

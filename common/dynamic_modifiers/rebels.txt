@@ -1,0 +1,63 @@
+damp_planet = {
+	enable = { always = yes }
+
+	#icon = GFX_EMP_city_in_darkness
+	
+	army_speed_factor = -0.2
+	#army_armor_speed_factor = -0.2
+	army_armor_attack_factor = -0.1
+	cavalry_attack_factor = -0.1
+	motorized_attack_factor = -0.1
+	mechanized_attack_factor = -0.1
+}
+
+asteroid = {
+	enable = { always = yes }
+
+	#icon = GFX_EMP_city_in_darkness
+	
+	army_infantry_attack_factor = -0.1
+	cavalry_attack_factor = -0.1
+}
+
+coral_planet = {
+	enable = { always = yes }
+	
+	army_armor_speed_factor = -0.15
+	army_armor_attack_factor = -0.1
+	air_accidents_factor = 0.1
+	air_defence_factor = 0.1
+	air_close_air_support_org_damage_factor = -0.1
+}
+
+REB_liberation_call = {
+	enable = { always = yes }
+	
+	icon = GFX_rebel_haven
+	
+	resistance_growth = 0.5
+}
+
+REB_liberation_operation_modifier = {
+	enable = { always = yes  }
+	
+	icon = GFX_rebel_haven
+	
+	army_attack_factor = 0.25
+	breakthrough_factor = 0.25
+	naval_invasion_penalty = -0.1
+	shore_bombardment_bonus = 0.1
+}
+
+REB_sabotaged_resources = {
+	enable = { always = yes  }
+
+	icon = GFX_EMP_city_in_darkness
+	
+	temporary_state_resource_oil = sabotaged_oil
+	temporary_state_resource_aluminium = sabotaged_aluminium
+	temporary_state_resource_rubber = sabotaged_rubber
+	temporary_state_resource_tungsten = sabotaged_tungsten
+	temporary_state_resource_steel = sabotaged_steel
+	temporary_state_resource_chromium = sabotaged_chromium
+}

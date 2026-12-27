@@ -1,0 +1,682 @@
+add_namespace = dws
+
+country_event = {
+	id = dws.1
+	
+	hidden = yes
+	
+	is_triggered_only = yes
+	
+	immediate = {
+		deep_space_thangy = yes
+		
+		random_list = {
+			
+		}
+		if = {
+			limit = {
+				check_variable = {
+					var = DSW_random_number
+					value = 0
+					compare = equals
+				}
+				NOT = { has_global_flag = boose_luck_unlocked }
+			}
+			country_event = {
+				id = dws.2
+				days = 12
+				random_days = 20
+			}
+			set_global_flag = boose_luck_unlocked
+			clear_variable = DSW_random_number
+		}
+		if = {
+			limit = {
+				check_variable = {
+					var = DSW_random_number
+					value = 1
+					compare = equals
+				}
+				NOT = { has_global_flag = halliot_sern_unlocked }
+			}
+			country_event = {
+				id = dws.3
+				days = 12
+				random_days = 20
+			}
+			set_global_flag = halliot_sern_unlocked
+			clear_variable = DSW_random_number
+		}
+		if = {
+			limit = {
+				check_variable = {
+					var = DSW_random_number
+					value = 2
+					compare = equals
+				}
+				NOT = { has_global_flag = kaiya_adrimentrum_unlocked }
+			}
+			country_event = {
+				id = dws.4
+				days = 12
+				random_days = 20
+			}
+			set_global_flag = kaiya_adrimentrum_unlocked
+			clear_variable = DSW_random_number
+		}
+		if = {
+			limit = {
+				check_variable = {
+					var = DSW_random_number
+					value = 3
+					compare = equals
+				}
+				NOT = { has_global_flag = uwlla_iillor_unlocked }
+			}
+			country_event = {
+				id = dws.5
+				days = 12
+				random_days = 20
+			}
+			set_global_flag = uwlla_iillor_unlocked
+			clear_variable = DSW_random_number
+		}
+		if = {
+			limit = {
+				check_variable = {
+					var = DSW_random_number
+					value = 4
+					compare = equals
+				}
+				NOT = { has_global_flag = roget_jiriss_unlocked }
+			}
+			country_event = {
+				id = dws.6
+				days = 12
+				random_days = 20
+			}
+			set_global_flag = roget_jiriss_unlocked
+			clear_variable = DSW_random_number
+		}
+		if = {
+			limit = {
+				check_variable = {
+					var = DSW_random_number
+					value = 5
+					compare = equals
+				}
+				NOT = { has_global_flag = sarin_vergilio_unlocked }
+			}
+			country_event = {
+				id = dws.7
+				days = 12
+				random_days = 20
+			}
+			set_global_flag = sarin_vergilio_unlocked
+			clear_variable = DSW_random_number
+		}
+		if = {
+			limit = {
+				check_variable = {
+					var = DSW_random_number
+					value = 6
+					compare = equals
+				}
+				NOT = { has_global_flag = Kado_Oquone_unlocked }
+			}
+			country_event = {
+				id = dws.8
+				days = 12
+				random_days = 20
+			}
+			set_global_flag = Kado_Oquone_unlocked
+			clear_variable = DSW_random_number
+		}
+		if = {
+			limit = {
+				check_variable = {
+					var = DSW_random_number
+					value = 7
+					compare = equals
+				}
+				NOT = { has_global_flag = ferens_avatsara_unlocked }
+			}
+			country_event = {
+				id = dws.9
+				days = 12
+				random_days = 20
+			}
+			set_global_flag = ferens_avatsara_unlocked
+			clear_variable = DSW_random_number
+		}
+		if = {
+			limit = {
+				check_variable = {
+					var = DSW_random_number
+					value = 8
+					compare = equals
+				}
+				NOT = { has_global_flag = deena_shan_unlocked }
+			}
+			country_event = {
+				id = dws.10
+				days = 12
+				random_days = 20
+			}
+			set_global_flag = deena_shan_unlocked
+			clear_variable = DSW_random_number
+		}
+		if = {
+			limit = {
+				check_variable = {
+					var = DSW_random_number
+					value = 8
+					compare = greater_than
+				}
+			}
+			country_event = {
+				id = dws.101
+				days = 12
+				random_days = 20
+			}
+			clear_variable = DSW_random_number
+			
+		}
+		if = {
+			limit = {
+				OR = {
+					has_global_flag = boose_luck_unlocked
+					has_global_flag = halliot_sern_unlocked
+					has_global_flag = kaiya_adrimentrum_unlocked
+					has_global_flag = uwlla_iillor_unlocked
+					has_global_flag = roget_jiriss_unlocked
+					has_global_flag = sarin_vergilio_unlocked
+					has_global_flag = Kado_Oquone_unlocked
+					has_global_flag = ferens_avatsara_unlocked
+					has_global_flag = deena_shan_unlocked
+				}
+				OR = {
+					check_variable = {
+						var = DSW_random_number
+						value = 0
+						compare = equals
+					}
+					check_variable = {
+						var = DSW_random_number
+						value = 1
+						compare = equals
+					}
+					check_variable = {
+						var = DSW_random_number
+						value = 2
+						compare = equals
+					}
+					check_variable = {
+						var = DSW_random_number
+						value = 3
+						compare = equals
+					}
+					check_variable = {
+						var = DSW_random_number
+						value = 4
+						compare = equals
+					}
+					check_variable = {
+						var = DSW_random_number
+						value = 5
+						compare = equals
+					}
+					check_variable = {
+						var = DSW_random_number
+						value = 6
+						compare = equals
+					}
+					check_variable = {
+						var = DSW_random_number
+						value = 7
+						compare = equals
+					}
+					check_variable = {
+						var = DSW_random_number
+						value = 8
+						compare = equals
+					}
+				}
+			}
+			country_event = {
+				id = dws.100
+				days = 12
+				random_days = 20
+			}
+			clear_variable = DSW_random_number
+		}
+	}
+	
+	option = {
+		name = dws.1
+		
+	}
+}
+
+#BOOSE LUCK
+country_event = {
+	id = dws.2
+	title = dws.2.t
+	desc = dws.2.d
+	picture = GFX_news_event_005
+	
+	is_triggered_only = yes
+	
+	immediate = {
+		hidden_effect = {
+			create_ship = {
+				type = ship_hull_heavy_2
+				equipment_variant = "Immunity Class"
+				creator = ZZZ
+				name = "Immunity"
+			}
+			DSW = {
+				DSW_boose_luck = {
+					set_nationality = ROOT
+				}
+			}
+			set_global_flag = boose_luck_unlocked
+			
+		}
+	}
+	
+	option = {
+		name = dws.2.a	
+	}
+}
+
+#Halliot Sern
+country_event = {
+	id = dws.3
+	title = dws.3.t
+	desc = dws.3.d
+	picture = GFX_news_event_005
+	
+	is_triggered_only = yes
+	
+	immediate = {
+		hidden_effect = {
+			create_ship = {
+				type = ship_hull_cruiser_4
+				equipment_variant = "Quark Star Class"
+				creator = ZZZ
+				name = "Sidewinder"
+			}
+			DSW = {
+				DSW_halliot_sern = {
+					set_nationality = ROOT
+				}
+			}
+			set_global_flag = halliot_sern_unlocked
+			
+		}
+	}
+	
+	option = {
+		name = dws.2.a	
+	}
+}
+
+#Kaiya Adrimentrum
+country_event = {
+	id = dws.4
+	title = dws.4.t
+	desc = dws.4.d
+	picture = GFX_news_event_005
+	
+	is_triggered_only = yes
+	
+	immediate = {
+		hidden_effect = {
+			create_ship = {
+				type = ship_hull_heavy_1
+				equipment_variant = "FarStar Class"
+				creator = ZZZ
+				name = "FarStar"
+			}
+			DSW = {
+				DSW_kaiya_adrimentrum = {
+					set_nationality = ROOT
+				}
+			}
+			set_global_flag = kaiya_adrimentrum_unlocked
+			
+		}
+	}
+	
+	option = {
+		name = dws.2.a	
+	}
+}
+
+#Uwlla Iillor
+country_event = {
+	id = dws.5
+	title = dws.5.t
+	desc = dws.5.d
+	picture = GFX_news_event_005
+	
+	is_triggered_only = yes
+	
+	immediate = {
+		hidden_effect = {
+			create_ship = {
+				type = ship_hull_cruiser_3
+				equipment_variant = "Interdictor-Class"
+				creator = ZZZ
+				name = "Corusca Rainbow"
+			}
+			DSW = {
+				DSW_uwlla_iillor = {
+					set_nationality = ROOT
+				}
+			}
+			set_global_flag = uwlla_iillor_unlocked
+			
+		}
+	}
+	
+	option = {
+		name = dws.2.a	
+	}
+}
+
+#Roget Jiriss
+country_event = {
+	id = dws.6
+	title = dws.6.t
+	desc = dws.6.d
+	picture = GFX_news_event_005
+	
+	is_triggered_only = yes
+	
+	immediate = {
+		hidden_effect = {
+			if = {
+				limit = {
+					NOT = {
+						has_country_flag = has_cr90_design
+					}
+				}
+				create_ship = {
+					type = ship_hull_light_3
+					equipment_variant = "CR90"
+					creator = ZZZ
+					name = "Sundered Heart"
+				}
+			}
+			else = {
+				create_ship = {
+					type = ship_hull_light_3
+					equipment_variant = "CR90"
+					creator = ROOT
+					name = "Sundered Heart"
+				}
+			}
+			DSW = {
+				DSW_roget_jiriss = {
+					set_nationality = ROOT
+				}
+			}
+			set_global_flag = roget_jiriss_unlocked
+			
+		}
+	}
+	
+	option = {
+		name = dws.2.a	
+	}
+}
+
+#Sarin Vergillio
+country_event = {
+	id = dws.7
+	title = dws.7.t
+	desc = dws.7.d
+	picture = GFX_news_event_005
+	
+	is_triggered_only = yes
+	
+	immediate = {
+		hidden_effect = {
+			if = {
+				limit = {
+					NOT = {
+						has_country_flag = has_nebulon_design
+					}
+				}
+				create_ship = {
+					type = ship_hull_cruiser_3
+					equipment_variant = "Nebulon-B Light Cruiser"
+					creator = ZZZ
+					name = "Quenfis"
+				}
+			}
+			else = {
+				create_ship = {
+					type = ship_hull_cruiser_3
+					equipment_variant = "Nebulon-B Light Cruiser"
+					creator = ROOT
+					name = "Quenfis"
+				}
+			}
+			DSW = {
+				DSW_Sarin_Vergilio = {
+					set_nationality = ROOT
+				}
+			}
+			set_global_flag = sarin_vergilio_unlocked
+			
+		}
+	}
+	
+	option = {
+		name = dws.2.a
+	}
+}
+
+#Kado Oquone
+country_event = {
+	id = dws.8
+	title = dws.8.t
+	desc = dws.8.d
+	picture = GFX_news_event_005
+	
+	is_triggered_only = yes
+	
+	immediate = {
+		hidden_effect = {
+			if = {
+				limit = {
+					NOT = {
+						has_country_flag = has_hammerhead_design
+					}
+				}
+				create_ship = {
+					type = ship_hull_light_2
+					equipment_variant = "Hammerhead Corvette"
+					creator = ZZZ
+					name = "Lightmaker"
+				}
+			}
+			else = {
+				create_ship = {
+					type = ship_hull_light_2
+					equipment_variant = "Hammerhead Corvette"
+					creator = ROOT
+					name = "Lightmaker"
+				}
+			}
+			DSW = {
+				DSW_kado_oquone = {
+					set_nationality = ROOT
+				}
+			}
+			set_global_flag = Kado_Oquone_unlocked
+			
+		}
+	}
+	
+	option = {
+		name = dws.2.a	
+	}
+}
+
+country_event = {
+	id = dws.9
+	title = dws.9.t
+	desc = dws.9.d
+	picture = GFX_news_event_005
+	
+	is_triggered_only = yes
+	
+	immediate = {
+		hidden_effect = {
+			create_ship = {
+				type = ship_hull_cruiser_3
+				equipment_variant = "Bellicose"
+				creator = ZZZ
+				name = "Bellicose"
+			}
+			DSW = {
+				DSW_ferens_avatsara = {
+					set_nationality = ROOT
+				}
+			}
+			set_global_flag = ferens_avatsara_unlocked
+			
+		}
+	}
+	
+	option = {
+		name = dws.2.a	
+	}
+}
+
+country_event = {
+	id = dws.10
+	title = dws.10.t
+	desc = dws.10.d
+	picture = GFX_news_event_005
+	
+	is_triggered_only = yes
+	
+	immediate = {
+		hidden_effect = {
+			create_ship = {
+				type = ship_hull_heavy_3
+				equipment_variant = "Rebel One"
+				creator = ZZZ
+				name = "Rebel One"
+			}
+			DSW = {
+				DSW_deena_shan = {
+					set_nationality = ROOT
+				}
+			}
+			set_global_flag = deena_shan_unlocked
+			
+		}
+	}
+	
+	option = {
+		name = dws.2.a	
+	}
+}
+
+#Dreadnought Cruiser
+country_event = {
+	id = dws.101
+	title = dws.101.t
+	desc = dws.101.d
+	picture = GFX_news_event_005
+	
+	is_triggered_only = yes
+	
+	immediate = {
+		hidden_effect = {
+			create_ship = {
+				type = ship_hull_light_3
+				equipment_variant = "Dreadnought Cruiser"
+				creator = ZZZ
+			}
+		}
+	}
+	
+	option = {
+		name = dws.2.a
+	}
+}
+
+#Corellian Corvette
+country_event = {
+	id = dws.102
+	title = dws.102.t
+	desc = dws.102.d
+	picture = GFX_news_event_005
+	
+	is_triggered_only = yes
+	
+	immediate = {
+		hidden_effect = {
+			create_ship = {
+				type = ship_hull_light_3
+				equipment_variant = "Corellian Corvette"
+				creator = ZZZ
+			}
+		}
+	}
+	
+	option = {
+		name = dws.2.a	
+	}
+}
+
+#Han Solo Ship
+country_event = {
+	id = dws.103
+	title = dws.103.t
+	desc = dws.103.d
+	picture = GFX_news_event_005
+	
+	is_triggered_only = yes
+	
+	immediate = {
+		hidden_effect = {
+			create_ship = {
+				type = ship_hull_submarine_1
+				equipment_variant = "YT-1300"
+				creator = ZZZ
+			}
+		}
+	}
+	
+	option = {
+		name = dws.2.a	
+	}
+}
+
+#Get whatever else instead
+country_event = {
+	id = dws.100
+	title = dws.100.t
+	desc = dws.100.d
+	picture = GFX_news_event_005
+	
+	is_triggered_only = yes
+	
+	immediate = {
+		hidden_effect = {
+			
+		}
+	}
+	
+	option = {
+		name = dws.2.a	
+	}
+}

@@ -1,0 +1,259 @@
+spriteTypes = {
+	
+# # # # # # # # # # # # # # # # # # # # # # # # #
+#                                               #
+#        # # #  # # #  # # #  # # #  #          #
+#        #   #  #      #   #  #      #          #
+#        # # #  # #    # #    # #    #          #
+#        # #    #      #   #  #      #          #
+#        #   #  # # #  # # #  # # #  # # #      #
+#                                               #
+# # # # # # # # # # # # # # # # # # # # # # # #	#
+	
+	# SpriteType = {	
+		# name = "GFX_CRL_early_ship_hull_light_medium"
+		# texturefile = "gfx/interface/technologies/Dornean_Gunship.png"
+	# }
+	# SpriteType = {
+		# name = "GFX_CRL_basic_ship_hull_light_medium"
+		# texturefile = "gfx/interface/technologies/DP20_Corellian_Gunship.png"
+	# }
+	# SpriteType = {
+		# name = "GFX_CRL_improved_ship_hull_light_medium"
+		# texturefile = "gfx/interface/technologies/CR90.png"
+	# }
+	# SpriteType = {
+		# name = "GFX_CRL_advanced_ship_hull_light_medium"
+		# texturefile = "gfx/interface/technologies/Corona_Class.png"
+	# }
+
+
+# ### REBEL CRUISERS ###
+	
+	# SpriteType = {
+		# name = "GFX_CRL_early_ship_hull_cruiser_medium"
+		# texturefile = "gfx/interface/technologies/Pelta_Frigate.png"
+	# }
+	# SpriteType = {
+		# name = "GFX_CRL_basic_ship_hull_cruiser_medium"
+		# texturefile = "gfx/interface/technologies/Dreadnought_Cruiser.png"
+	# }
+	# SpriteType = {
+		# name = "GFX_CRL_ship_hull_cruiser_2_medium"
+		# texturefile = "gfx/interface/technologies/Dreadnought_Cruiser.png"
+	# }
+	# SpriteType = {
+		# name = "GFX_CRL_improved_ship_hull_cruiser_medium"
+		# texturefile = "gfx/interface/technologies/Nebulon_B.png"
+	# }
+	# SpriteType = {
+		# name = "GFX_CRL_advanced_ship_hull_cruiser_medium"
+		# texturefile = "gfx/interface/technologies/Proficient_Class.png"
+	# }
+	
+
+# ### REBEL BATTLESHIPS ###
+
+	# SpriteType = {	
+		# name = "GFX_CRL_early_ship_hull_heavy_medium"
+		# texturefile = "gfx/interface/technologies/Venator_Cruiser.png"
+	# }
+	# SpriteType = {	
+		# name = "GFX_CRL_basic_ship_hull_heavy_medium"
+		# texturefile = "gfx/interface/technologies/Star_Cruiser.png"
+	# }
+	# SpriteType = {	
+		# name = "GFX_CRL_improved_ship_hull_heavy_medium"
+		# texturefile = "gfx/interface/technologies/MC80B.png"
+	# }
+	# SpriteType = {	
+		# name = "GFX_CRL_advanced_ship_hull_heavy_medium"
+		# texturefile = "gfx/interface/technologies/Home_One.png"
+	# }
+	# SpriteType = {
+		# name = "GFX_CRL_ship_hull_super_heavy_medium"
+		# texturefile = "gfx/interface/technologies/Mediator_Battlecruiser.png"
+	# }
+
+# ### REBEL CARRIERS ###
+	
+	# SpriteType = {	
+		# name = "GFX_CRL_early_ship_hull_carrier_medium"
+		# texturefile = "gfx/interface/technologies/GR75.png"
+	# }
+	# SpriteType = {	
+		# name = "GFX_CRL_basic_ship_hull_carrier_medium"
+		# texturefile = "gfx/interface/technologies/Neutron_Star_Carrier.png"
+	# }
+	# SpriteType = {	
+		# name = "GFX_CRL_improved_ship_hull_carrier_medium"
+		# texturefile = "gfx/interface/technologies/Quasar.png"
+	# }
+	# SpriteType = {	
+		# name = "GFX_CRL_advanced_ship_hull_carrier_medium"
+		# texturefile = "gfx/interface/technologies/Liberator.png"
+	# }
+	
+# ### REBEL SUBMARINES ###
+
+	# SpriteType = {	
+		# name = "GFX_CRL_early_ship_hull_submarine_medium"
+		# texturefile = "gfx/interface/technologies/YT1300.png"
+	# }
+	# SpriteType = {	
+		# name = "GFX_CRL_basic_ship_hull_submarine_medium"
+		# texturefile = "gfx/interface/technologies/YT2400.png"
+	# }
+	# SpriteType = {	
+		# name = "GFX_CRL_improved_ship_hull_submarine_medium"
+		# texturefile = "gfx/interface/technologies/YKL-37R_Nova_Courier.png"
+	# }
+	# SpriteType = {	
+		# name = "GFX_CRL_advanced_ship_hull_submarine_medium"
+		# texturefile = "gfx/interface/technologies/Rogue_Shadow.png"
+	# }
+	
+# ### IMPERIAL FIGHTER TECH ###
+
+	# SpriteType = {	
+		# name = "GFX_early_fighter_medium"
+		# texturefile = "gfx/interface/technologies/Z-95 Headhunter.png"
+	# }
+	# SpriteType = {	
+		# name = "GFX_fighter1_medium"
+		# texturefile = "gfx/interface/technologies/R-60 T-Wing.png"
+	# }
+	# SpriteType = {	
+		# name = "GFX_fighter2_medium"
+		# texturefile = "gfx/interface/technologies/R-22 Spearhead.png"
+	# }
+	# SpriteType = {	
+		# name = "GFX_fighter3_medium"
+		# texturefile = "gfx/interface/technologies/T-65B X-Wing.png"
+	# }
+	# SpriteType = {	
+		# name = "GFX_jet_fighter1_medium"
+		# texturefile = "gfx/interface/technologies/RZ-1 A-Wing.png"
+	# }
+	# SpriteType = {	
+		# name = "GFX_jet_fighter2_medium"
+		# texturefile = "gfx/interface/technologies/E-7 E-Wing.png"
+	# }
+	
+# ### IMPERIAL CAS TECH ###
+
+	# SpriteType = {	
+		# name = "GFX_CAS1_medium"
+		# texturefile = "gfx/interface/technologies/LAATi.png"
+	# }
+	# SpriteType = {	
+		# name = "GFX_CAS2_medium"
+		# texturefile = "gfx/interface/technologies/BT-45 U-Wing.png"
+	# }
+	# SpriteType = {	
+		# name = "GFX_CAS3_medium"
+		# texturefile = "gfx/interface/technologies/UT-60D U-Wing.png"
+	# }
+	
+# ### IMPERIAL NAVAL BOMBER TECH ###
+
+	# SpriteType = {
+		# name = "GFX_naval_bomber1_medium"
+		# texturefile = "gfx/interface/technologies/R-41-2 Starbomber.png"
+	# }
+	# SpriteType = {
+		# name = "GFX_naval_bomber2_medium"
+		# texturefile = "gfx/interface/technologies/BTL-A5 Y-Wing.png"
+	# }
+	# SpriteType = {
+		# name = "GFX_naval_bomber3_medium"
+		# texturefile = "gfx/interface/technologies/ASF-01 n 02 B-Wing.png"
+	# }
+
+# ### IMPERIAL HEAVY FIGHTERS ###
+
+	# SpriteType = {
+		# name = "GFX_CRL_heavy_fighter1_medium"
+		# texturefile = "gfx/interface/technologies/R-41 Starchaser.png"
+	# }
+	# SpriteType = {
+		# name = "GFX_CRL_heavy_fighter2_medium"
+		# texturefile = "gfx/interface/technologies/ARC-170_Starfighter.png"
+	# }
+	# SpriteType = {
+		# name = "GFX_CRL_heavy_fighter3_medium"
+		# texturefile = "gfx/interface/technologies/Toscan 8-Q Starfighter.png"
+	# }
+
+# ### IMPERIAL TACTICAL BOMBERS ###
+
+	# SpriteType = {
+		# name = "GFX_CRL_early_bomber_medium"
+		# texturefile = "gfx/interface/technologies/BTL-B Y-Wing.png"
+	# }
+	# SpriteType = {
+		# name = "GFX_CRL_tactical_bomber1_medium"
+		# texturefile = "gfx/interface/technologies/BTL-A4 Y-Wing.png"
+	# }
+	# SpriteType = {
+		# name = "GFX_CRL_tactical_bomber2_medium"
+		# texturefile = "gfx/interface/technologies/B-6 Blade Wing.png"
+	# }
+	# SpriteType = {
+		# name = "GFX_CRL_tactical_bomber3_medium"
+		# texturefile = "gfx/interface/technologies/ASF-01 n 02 B-Wing.png"
+	# }
+	# SpriteType = {
+		# name = "GFX_CRL_jet_tactical_bomber1_medium"
+		# texturefile = "gfx/interface/technologies/ASF-01 n 02 B-Wing.png"
+	# }
+	# SpriteType = {
+		# name = "GFX_CRL_jet_tactical_bomber2_medium"
+		# texturefile = "gfx/interface/technologies/BTL-S8 K-Wing.png"
+	# }
+	
+# ### IMPERIAL STRATEGIC BOMBERS ###
+
+	# SpriteType = {
+		# name = "GFX_CRL_strat_bomber_equipment_1"
+		# texturefile = "gfx/interface/technologies/BTL-A6 Y-Wing.png"
+	# }
+	# SpriteType = {
+		# name = "GFX_CRL_strat_bomber_equipment_2"
+		# texturefile = "gfx/interface/technologies/ASF-01 n 02 B-Wing.png"
+	# }
+	# SpriteType = {
+		# name = "GFX_CRL_strat_bomber_equipment_3"
+		# texturefile = "gfx/interface/technologies/B-6 Blade Wing.png"
+	# }
+	# SpriteType = {
+		# name = "GFX_CRL_jet_strat_bomber_equipment_1"
+		# texturefile = "gfx/interface/technologies/ASF-01 n 02 B-Wing.png"
+	# }
+	
+	# SpriteType = {
+		# name = "GFX_CRL_amphibious_mechanized_infantry_2_medium"
+		# texturefile = "gfx/interface/technologies/maat.png"
+	# }
+
+# ### IMPERIAL INFANTRY EQUIPMENT ###
+	
+	 SpriteType = {
+		name = "GFX_BKJ_infantry_weapons1_medium"
+		texturefile = "gfx/interface/technologies/dkj_infantry_weapons1.png"
+	 }
+	 
+	# SpriteType = {	
+		# name = "GFX_NAB_infantry_weapons_medium"
+		# texturefile = "gfx/interface/technologies/crl_basic_equipment.png"
+	# }
+	SpriteType = {	
+		name = "GFX_BKJ_improved_infantry_weapons_medium"
+		texturefile = "gfx/interface/technologies/nab_improved_infantry_weapons.png"
+	}
+	# SpriteType = {	
+		# name = "GFX_ALD_advanced_infantry_weapons_medium"
+		# texturefile = "gfx/interface/technologies/Rebels/reb_advanced_infantry_weapons.png"
+	# }
+
+}

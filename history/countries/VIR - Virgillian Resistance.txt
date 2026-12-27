@@ -1,0 +1,80 @@
+﻿capital = 53
+
+oob = "VirgilliaResistance"
+
+set_politics = {
+	ruling_party = republican
+	last_election = "992.3.5"
+	election_frequency = 48
+	elections_allowed = yes
+}
+
+set_popularities = {
+	republican = 52
+	neutrality = 21
+	radical = 27
+}
+
+declare_war_on = {
+	target = VIE
+	type = annex_everything
+}
+
+set_convoys = 17
+
+set_research_slots = 2
+
+set_stability = 0.75
+set_war_support = 0.26
+
+set_technology = {
+	infantry_weapons = 1
+	gw_artillery = 1
+	interwar_antiair = 1
+	tech_recon = 1
+	tech_support = 1		
+	tech_engineers = 1
+	basic_naval_mines = 1
+	submarine_mine_laying = 1
+	early_ship_hull_light = 1
+	basic_ship_hull_light = 1
+	early_ship_hull_submarine = 1
+	basic_ship_hull_submarine = 1
+	early_ship_hull_cruiser = 1
+	basic_battery = 1
+	basic_dp_light_battery = 1
+	basic_cruiser_armor_scheme = 1
+	basic_torpedo = 1
+	basic_depth_charges = 1
+	coastal_defense_ships = 1
+	mtg_transport = 1
+	basic_train = 1
+}
+
+
+add_ideas = {
+	limited_conscription
+	resistance_cell
+}
+
+#leaders
+recruit_character = VIR_alignment_council
+#generals//admirals
+recruit_character = VIR_porro_tillie
+recruit_character = VIR_tessa_manchiso
+recruit_character = VIR_monnda_tebbo
+recruit_character = VIR_rannd_delckis
+#generics
+recruit_character = VIR_U3PO
+
+#### Equipment Stockpile ####
+
+add_equipment_to_stockpile = {
+	type = infantry_equipment_1
+	amount = 800
+}
+
+add_equipment_to_stockpile = {
+	type = support_equipment_1
+	amount = 350
+}

@@ -1,0 +1,25 @@
+state={
+	id=73
+	name="STATE_73"
+	provinces={
+		714 767 920 1219 1225 
+	}
+	history = {
+		owner = EMP
+		add_core_of = EMP
+		buildings = {
+			infrastructure = 2
+			arms_factory = 1
+			industrial_complex = 3
+			714 = {
+				naval_base = 5
+				coastal_bunker = 4
+			}
+		}
+		add_dynamic_modifier = { modifier = imperial_loyalty_vardos }
+		victory_points = { 714 1 }
+	}
+	manpower=866172
+	state_category = city
+	buildings_max_level_factor=1.000
+}

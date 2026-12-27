@@ -1,0 +1,14 @@
+air_wings = {
+	251 = {
+		small_plane_airframe_2 =  {
+			owner = "KWN" version_name = "PF-1 Fang" 
+			amount = 5
+		}
+		name = "Owl Squadron"
+		transport_plane_equipment_2 =  {
+			owner = "KWN" 
+			amount = 1
+		}
+		name = "County Squadron"
+	}
+}

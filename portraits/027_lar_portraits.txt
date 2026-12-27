@@ -1,0 +1,664 @@
+continent = {
+	name = deep_core
+	operative = {
+		female = {
+			"GFX_portrait_Generic_Human_Scumette_Operative"
+			"GFX_portrait_Generic_Human_Scumette_2_Operative"
+			"GFX_portrait_Generic_Quarren_Scum_1_Operative"	
+			"GFX_portrait_Generic_IshTib_Scum1_Operative"
+			"GFX_portrait_Generic_IshTib_Scum2_Operative"
+		}
+		male = {
+			"gfx/leaders/Generics/Generic_Slug_Reaction_Operative.png"
+			
+			"GFX_portrait_Generic_Human_Scum_1_Operative"
+			"GFX_portrait_Generic_Human_Scum_4_Operative"	
+			"GFX_portrait_Generic_Human_Scum_5_Operative"
+			"GFX_portrait_Generic_Human_Scum_6_Operative"
+		}
+	}
+}
+continent = {
+	name = galactic_core
+	operative = {
+		female = {
+			"GFX_portrait_Generic_Human_Scumette_Operative"
+			"GFX_portrait_Generic_Human_Scumette_2_Operative"
+			"GFX_portrait_Generic_Quarren_Scum_1_Operative"	
+			"GFX_portrait_Generic_IshTib_Scum1_Operative"
+			"GFX_portrait_Generic_IshTib_Scum2_Operative"
+		}
+		male = {
+			"gfx/leaders/Generics/Generic_Slug_Reaction_Operative.png"
+			
+			"GFX_portrait_Generic_Gran_Scum_1_Operative"
+			
+			"GFX_portrait_Generic_Human_Scum_1_Operative"
+			"GFX_portrait_Generic_Human_Scum_1_Operative"
+			"GFX_portrait_Generic_Human_Scum_4_Operative"	
+			"GFX_portrait_Generic_Human_Scum_5_Operative"
+			"GFX_portrait_Generic_Human_Scum_6_Operative"
+		}
+	}
+}
+continent = {
+	name = colonies
+	operative = {
+		female = {
+			"GFX_portrait_Generic_Droid_Lady_Operative"
+			"GFX_portrait_Generic_Human_Scumette_Operative"
+			"GFX_portrait_Generic_Human_Scumette_2_Operative"
+			"GFX_portrait_Generic_Quarren_Scum_1_Operative"	
+			"GFX_portrait_Generic_IshTib_Scum1_Operative"
+			"GFX_portrait_Generic_IshTib_Scum2_Operative"
+		}
+		male = {
+			"gfx/leaders/Generics/Generic_Slug_Reaction_Operative.png"
+			
+			"GFX_portrait_Generic_Gran_Scum_1_Operative"
+			"GFX_portrait_Generic_Gran_Scum_2_Operative"
+			
+			"GFX_portrait_Generic_Human_Scum_1_Operative"
+			"GFX_portrait_Generic_Human_Scum_1_Operative"
+			"GFX_portrait_Generic_Human_Scum_4_Operative"	
+			"GFX_portrait_Generic_Human_Scum_5_Operative"
+			"GFX_portrait_Generic_Human_Scum_6_Operative"
+		}
+	}
+}
+continent = {
+	name = inner_rim
+	operative = {
+		female = {
+			"GFX_portrait_Generic_Droid_Lady_Operative"
+			"GFX_portrait_Generic_Human_Scumette_Operative"
+			"GFX_portrait_Generic_Human_Scumette_2_Operative"
+		}
+		male = {
+			"gfx/leaders/Generics/Generic_Slug_Reaction_Operative.png"
+
+			"GFX_portrait_Generic_Gran_Scum_1_Operative"
+			"GFX_portrait_Generic_Gran_Scum_2_Operative"
+			"GFX_portrait_Generic_Quarren_Scum_1_Operative"	
+			"GFX_portrait_Generic_IshTib_Scum1_Operative"
+			"GFX_portrait_Generic_IshTib_Scum2_Operative"
+			
+			"GFX_portrait_Generic_Human_Scum_1_Operative"
+			"GFX_portrait_Generic_Human_Scum_1_Operative"
+			"GFX_portrait_Generic_Human_Scum_4_Operative"	
+			"GFX_portrait_Generic_Human_Scum_5_Operative"
+			"GFX_portrait_Generic_Human_Scum_6_Operative"
+		}
+	}
+}
+continent = {
+	name = expansion_region
+	operative = {
+		female = {
+			"GFX_portrait_Generic_Droid_Lady_Operative"
+			"GFX_portrait_Generic_Human_Scumette_Operative"
+			"GFX_portrait_Generic_Human_Scumette_2_Operative"
+		}
+		male = {
+			"gfx/leaders/Generics/Generic_Slug_Reaction_Operative.png"
+			
+			"GFX_portrait_Generic_Gran_Scum_1_Operative"
+			"GFX_portrait_Generic_Quarren_Scum_1_Operative"	
+			"GFX_portrait_Generic_IshTib_Scum1_Operative"
+			"GFX_portrait_Generic_IshTib_Scum2_Operative"
+			
+			"GFX_portrait_Generic_Human_Scum_1_Operative"
+			"GFX_portrait_Generic_Human_Scum_1_Operative"
+			"GFX_portrait_Generic_Human_Scum_4_Operative"	
+			"GFX_portrait_Generic_Human_Scum_5_Operative"
+			"GFX_portrait_Generic_Human_Scum_6_Operative"
+		}
+	}
+}
+continent = {
+	name = mid_rim
+	operative = {
+		female = {
+			"GFX_portrait_Generic_Droid_Lady_Operative"
+			"GFX_portrait_Generic_Human_Scumette_Operative"
+			"GFX_portrait_Generic_Human_Scumette_2_Operative"
+		}
+		male = {
+			"gfx/leaders/Generics/Generic_Slug_Reaction_Operative.png"
+			
+			"GFX_portrait_Generic_Gran_Scum_1_Operative"
+			"GFX_portrait_Generic_Gran_Scum_2_Operative"
+			"GFX_portrait_Generic_Quarren_Scum_1_Operative"	
+			"GFX_portrait_Generic_IshTib_Scum1_Operative"
+			"GFX_portrait_Generic_IshTib_Scum2_Operative"
+			
+			"GFX_portrait_Generic_Human_Scum_1_Operative"
+			"GFX_portrait_Generic_Human_Scum_1_Operative"
+			"GFX_portrait_Generic_Human_Scum_4_Operative"	
+			"GFX_portrait_Generic_Human_Scum_5_Operative"
+			"GFX_portrait_Generic_Human_Scum_6_Operative"
+		}
+	}
+}
+continent = {
+	name = outer_rim
+	operative = {
+		female = {
+			"GFX_portrait_Generic_Droid_Lady_Operative"
+			"GFX_portrait_Generic_Human_Scumette_Operative"
+			"GFX_portrait_Generic_Human_Scumette_2_Operative"
+		}
+		male = {
+			"gfx/leaders/Generics/Generic_Slug_Reaction_Operative.png"
+			"GFX_portrait_Generic_Gran_Scum_1_Operative"
+			"GFX_portrait_Generic_Quarren_Scum_1_Operative"	
+			"GFX_portrait_Generic_IshTib_Scum1_Operative"
+			"GFX_portrait_Generic_IshTib_Scum2_Operative"
+	
+			
+			"GFX_portrait_Generic_Human_Scum_1_Operative"
+			"GFX_portrait_Generic_Human_Scum_4_Operative"	
+			"GFX_portrait_Generic_Human_Scum_5_Operative"
+			"GFX_portrait_Generic_Human_Scum_6_Operative"	
+		}
+	}
+}
+EMP = {
+	operative = {
+		male = {
+			"gfx/leaders/EMP/Generic_ISB_Operative_1.png"
+			"gfx/leaders/EMP/Generic_ISB_Operative_2.png"
+		}
+		female = {
+			"gfx/leaders/EMP/Generic_ISB_Operative_1.png"
+		}
+	}
+}
+SUL = {
+	operative = {
+		male = {
+			"gfx/leaders/EMP/Generic_ISB_Operative_1.png"
+			"gfx/leaders/EMP/Generic_ISB_Operative_2.png"
+		}
+		female = {
+			"gfx/leaders/EMP/Generic_ISB_Operative_1.png"
+		}
+	}
+}
+SUL = {
+	operative = {
+		male = {
+			"gfx/leaders/EMP/Generic_ISB_Operative_1.png"
+			"gfx/leaders/EMP/Generic_ISB_Operative_2.png"
+		}
+		female = {
+			"gfx/leaders/EMP/Generic_ISB_Operative_1.png"
+		}
+	}
+}
+ORA = {
+	operative = {
+		male = {
+			"gfx/leaders/EMP/Generic_ISB_Operative_1.png"
+			"gfx/leaders/EMP/Generic_ISB_Operative_2.png"
+		}
+		female = {
+			"gfx/leaders/EMP/Generic_ISB_Operative_1.png"
+		}
+	}
+}
+SUL = {
+	operative = {
+		male = {
+			"gfx/leaders/EMP/Generic_ISB_Operative_1.png"
+			"gfx/leaders/EMP/Generic_ISB_Operative_2.png"
+		}
+		female = {
+			"gfx/leaders/EMP/Generic_ISB_Operative_1.png"
+		}
+	}
+}
+KAE = {
+	operative = {
+		male = {
+			"gfx/leaders/EMP/Generic_ISB_Operative_1.png"
+			"gfx/leaders/EMP/Generic_ISB_Operative_2.png"
+		}
+		female = {
+			"gfx/leaders/EMP/Generic_ISB_Operative_1.png"
+		}
+	}
+}
+LOT = {
+	operative = {
+		male = {
+			"gfx/leaders/EMP/Generic_ISB_Operative_1.png"
+			"gfx/leaders/EMP/Generic_ISB_Operative_2.png"
+		}
+		female = {
+			"gfx/leaders/EMP/Generic_ISB_Operative_1.png"
+		}
+	}
+}
+KAM = {
+	operative = {
+		male = {
+			"gfx/leaders/EMP/Generic_ISB_Operative_1.png"
+			"gfx/leaders/EMP/Generic_ISB_Operative_2.png"
+		}
+		female = {
+			"gfx/leaders/EMP/Generic_ISB_Operative_1.png"
+		}
+	}
+}
+SCA = {
+	operative = {
+		male = {
+			"gfx/leaders/EMP/Generic_ISB_Operative_1.png"
+			"gfx/leaders/EMP/Generic_ISB_Operative_2.png"
+		}
+		female = {
+			"gfx/leaders/EMP/Generic_ISB_Operative_1.png"
+		}
+	}
+}
+REB_alliance = {
+	operative = {
+		male = {			
+			"GFX_portrait_Generic_Rebel_2_Urban_Operative"
+			"GFX_portrait_Generic_Rebel_2_Desert_Operative"
+			"GFX_portrait_Generic_Rebel_2_Forest_Operative"
+			"GFX_portrait_Generic_LuthenClone3_Operative"
+			"GFX_portrait_Generic_LuthenClone2_Operative"
+			"GFX_portrait_Generic_LuthenClone1_Operative"
+		}
+		female = {
+			"GFX_portrait_Generic_Rebel_2_Urban_Operative"
+			"GFX_portrait_Generic_Rebel_2_Desert_Operative"
+			"GFX_portrait_Generic_Rebel_2_Forest_Operative"
+		}
+	}
+}
+ALD = {
+	operative = {
+		male = {
+			"gfx/leaders/Generics/Generic_Slug_Reaction_Operative.png"
+			"GFX_portrait_Generic_LuthenClone3_Operative"
+			"GFX_portrait_Generic_LuthenClone2_Operative"
+			"GFX_portrait_Generic_LuthenClone1_Operative"
+		}
+		female = {
+			"GFX_portrait_Generic_Rebel_2_Urban_Operative"
+		}
+	}
+}
+CHA = {
+	operative = {
+		male = {
+			"GFX_portrait_Generic_Rebel_2_Urban_Operative"
+			"GFX_portrait_Generic_LuthenClone3_Operative"
+			"GFX_portrait_Generic_LuthenClone2_Operative"
+			"GFX_portrait_Generic_LuthenClone1_Operative"
+		}
+		female = {
+			"GFX_portrait_Generic_Rebel_2_Urban_Operative"
+		}
+	}
+}
+MAS = {
+	operative = {
+		male = {
+			"GFX_portrait_Generic_Rebel_2_Urban_Operative"
+			"GFX_portrait_Generic_LuthenClone3_Operative"
+			"GFX_portrait_Generic_LuthenClone2_Operative"
+			"GFX_portrait_Generic_LuthenClone1_Operative"
+		}
+		female = {
+			"GFX_portrait_Generic_Rebel_2_Urban_Operative"
+		}
+	}
+}
+CRL = {
+	operative = {
+		male = {
+			"GFX_portrait_Generic_Rebel_2_Urban_Operative"
+			
+			"GFX_portrait_Generic_Human_Scum_1_Operative"
+			"GFX_portrait_Generic_Human_Scum_1_Operative"
+			"GFX_portrait_Generic_LuthenClone3_Operative"
+			"GFX_portrait_Generic_LuthenClone2_Operative"
+			"GFX_portrait_Generic_LuthenClone1_Operative"
+		}
+		female = {
+
+		}
+	}
+}
+KOT = {
+	operative = {
+		male = {
+			"GFX_portrait_Generic_Rebel_2_Urban_Operative"
+			"GFX_portrait_Generic_LuthenClone3_Operative"
+			"GFX_portrait_Generic_LuthenClone2_Operative"
+			"GFX_portrait_Generic_LuthenClone1_Operative"
+		}
+		female = {
+
+		}
+	}
+}
+SPE = {
+	operative = {
+		male = {
+			"GFX_portrait_Generic_Rebel_2_Forest_Operative"
+			"gfx/leaders/Generics/Generic_Slug_Reaction_Operative.png"
+			
+			"GFX_portrait_Generic_Human_Scum_1_Operative"
+		}
+		female = {
+			"GFX_portrait_Generic_Rebel_2_Forest_Operative"
+		}
+	}
+}		
+
+BSP = {
+	operative = {
+		male = {
+			"GFX_portrait_Generic_Rebel_2_Urban_Operative"	
+			"gfx/leaders/Generics/Generic_Slug_Reaction_Operative.png"
+			
+			"GFX_portrait_Generic_Human_Scum_1_Operative"
+		}
+		female = {
+			"GFX_portrait_Generic_Rebel_2_Urban_Operative"
+		}
+	}
+}
+
+PYK = {
+	operative = {
+		male = {
+			"GFX_portrait_Generic_Pyke_Helmet_1_Operative"
+			"GFX_portrait_Generic_Pyke_Helmet_2_Operative"
+			"GFX_portrait_Generic_Quarren_Scum_1_Operative"
+			"GFX_portrait_Generic_Rodian_1_Operative"
+			"GFX_portrait_Generic_Gran_Scum_1_Operative"
+			"GFX_portrait_Generic_IshTib_Scum2_Operative"
+			"GFX_portrait_Generic_Human_Scum_1_Operative"
+			"GFX_portrait_Generic_Human_Scum_4_Operative"	
+		}
+		female = {
+			"GFX_portrait_Generic_Pyke_Helmet_1_Operative"
+			"GFX_portrait_Generic_Pyke_Helmet_2_Operative"
+		}
+	}
+}
+CRI = {
+	operative = {
+		male = {
+			"GFX_portrait_Generic_Quarren_Scum_1_Operative"
+			"GFX_portrait_Generic_Rodian_1_Operative"
+			"GFX_portrait_Generic_Gran_Scum_1_Operative"
+			"GFX_portrait_Generic_IshTib_Scum2_Operative"
+
+			"GFX_portrait_Generic_Human_Scum_1_Operative"
+			"GFX_portrait_Generic_Human_Scum_4_Operative"	
+			"GFX_portrait_Generic_Human_Scum_5_Operative"
+			"GFX_portrait_Generic_Human_Scum_6_Operative"
+		}
+		female = {
+			"GFX_portrait_Generic_Droid_Lady_Operative"
+			"GFX_portrait_Generic_Human_Scumette_Operative"
+			"GFX_portrait_Generic_Human_Scumette_2_Operative"
+		}
+	}
+}
+HUT = {
+	operative = {
+		male = {
+			"GFX_portrait_Generic_Quarren_Scum_1_Operative"
+			"GFX_portrait_Generic_Rodian_1_Operative"
+			"GFX_portrait_Generic_Gran_Scum_1_Operative"
+			"GFX_portrait_Generic_IshTib_Scum2_Operative"
+
+			"GFX_portrait_Generic_Human_Scum_1_Operative"
+			"GFX_portrait_Generic_Human_Scum_4_Operative"	
+		}
+		female = {
+			"GFX_portrait_Generic_Droid_Lady_Operative"
+			"GFX_portrait_Generic_Human_Scumette_Operative"
+			"GFX_portrait_Generic_Human_Scumette_2_Operative"
+		}
+	}
+}
+BLS = {
+	operative = {
+		male = {
+			"GFX_portrait_Generic_Quarren_Scum_1_Operative"
+			"GFX_portrait_Generic_Rodian_1_Operative"
+			"GFX_portrait_Generic_Gran_Scum_1_Operative"
+			"GFX_portrait_Generic_IshTib_Scum2_Operative"
+
+			"GFX_portrait_Generic_Human_Scum_1_Operative"
+			"GFX_portrait_Generic_Human_Scum_4_Operative"	
+			"GFX_portrait_Generic_Human_Scum_5_Operative"
+			"GFX_portrait_Generic_Human_Scum_6_Operative"
+		}
+		female = {
+			"GFX_portrait_Generic_Droid_Lady_Operative"
+			"GFX_portrait_Generic_Human_Scumette_Operative"
+			"GFX_portrait_Generic_Human_Scumette_2_Operative"
+		}
+	}
+}
+LOK = {
+	operative = {
+		male = {
+			"GFX_portrait_Generic_Quarren_Scum_1_Operative"
+			"GFX_portrait_Generic_Gran_Scum_1_Operative"
+			"GFX_portrait_Generic_IshTib_Scum1_Operative"
+			"GFX_portrait_Generic_IshTib_Scum2_Operative"
+
+			"GFX_portrait_Generic_Human_Scum_1_Operative"
+			"GFX_portrait_Generic_Human_Scum_4_Operative"	
+			"GFX_portrait_Generic_Human_Scum_5_Operative"
+			"GFX_portrait_Generic_Human_Scum_6_Operative"
+		}
+		female = {
+			"GFX_portrait_Generic_Droid_Lady_Operative"
+			"GFX_portrait_Generic_Human_Scumette_Operative"
+			"GFX_portrait_Generic_Human_Scumette_2_Operative"
+		}
+	}
+}
+CLR = {
+	operative = {
+		male = {
+			"GFX_portrait_Generic_Quarren_Scum_1_Operative"
+			"GFX_portrait_Generic_Rodian_1_Operative"
+			"GFX_portrait_Generic_Gran_Scum_1_Operative"
+			"GFX_portrait_Generic_Mimban_3_Operative"
+			"GFX_portrait_Generic_IshTib_Scum1_Operative"
+			"GFX_portrait_Generic_IshTib_Scum2_Operative"
+
+			"GFX_portrait_Generic_Human_Scum_1_Operative"
+			"GFX_portrait_Generic_Human_Scum_4_Operative"	
+			"GFX_portrait_Generic_Human_Scum_5_Operative"
+			"GFX_portrait_Generic_Human_Scum_6_Operative"
+		}
+		female = {
+			"GFX_portrait_Generic_Droid_Lady_Operative"
+			"GFX_portrait_Generic_Mimban_3_Operative"
+			"GFX_portrait_Generic_Human_Scumette_Operative"
+			"GFX_portrait_Generic_Human_Scumette_2_Operative"
+			"GFX_portrait_Generic_IshTib_Scum1_Operative"
+			"GFX_portrait_Generic_IshTib_Scum2_Operative"
+		}
+	}
+}
+KAR = {
+	operative = {
+		male = {
+			"GFX_portrait_Generic_Wookiee_1_Operative"
+			"GFX_portrait_Generic_Wookiee_2_Operative"
+		}
+		female = {
+			"GFX_portrait_Generic_Wookiee_1_Operative"
+			"GFX_portrait_Generic_Wookiee_2_Operative"
+		}
+	}
+}
+MAL = {
+	operative = {
+		male = {
+			"GFX_portrait_Generic_Gran_Scum_1_Operative"
+			"GFX_portrait_Generic_Gran_Scum_2_Operative"
+			"GFX_portrait_Generic_Gran_Scum_3_Operative"
+		}
+		female = {
+			"GFX_portrait_Generic_Gran_Scum_1_Operative"
+			"GFX_portrait_Generic_Gran_Scum_2_Operative"
+			"GFX_portrait_Generic_Gran_Scum_3_Operative"
+		}
+	}
+}
+
+MDP = {
+	operative = {
+		male = {
+			"GFX_portrait_Generic_Mandalorian_1_Operative"
+			"GFX_portrait_Generic_Mandalorian_2_Operative"
+			"GFX_portrait_Generic_Mandalorian_3_Operative"
+			"GFX_portrait_Generic_Mandalorian_4_Operative"
+			"GFX_portrait_Generic_Mandalorian_5_Operative"
+			"GFX_portrait_Generic_Mandalorian_6_Operative"
+		}
+		female = {
+			"GFX_portrait_Generic_Mandalorian_1_Operative"
+			"GFX_portrait_Generic_Mandalorian_2_Operative"
+			"GFX_portrait_Generic_Mandalorian_3_Operative"
+			"GFX_portrait_Generic_Mandalorian_4_Operative"
+			"GFX_portrait_Generic_Mandalorian_5_Operative"
+			"GFX_portrait_Generic_Mandalorian_6_Operative"
+		}
+	}
+}
+MDP_EMP = {
+	operative = {
+		male = {
+			"GFX_portrait_Generic_Mandalorian_1_Operative"
+			"GFX_portrait_Generic_Mandalorian_2_Operative"
+			
+			"gfx/leaders/EMP/Generic_ISB_Operative_1.png"
+			"gfx/leaders/EMP/Generic_ISB_Operative_2.png"
+		}
+		female = {
+			"gfx/leaders/EMP/Generic_ISB_Operative_1.png"
+		}
+	}
+}
+MND = {
+	operative = {
+		male = {
+			"GFX_portrait_Generic_Mandalorian_1_Operative"
+			"GFX_portrait_Generic_Mandalorian_3_Operative"
+			"GFX_portrait_Generic_Mandalorian_4_Operative"
+			"GFX_portrait_Generic_Mandalorian_6_Operative"
+		}
+		female = {
+			"GFX_portrait_Generic_Mandalorian_2_Operative"
+			"GFX_portrait_Generic_Mandalorian_3_Operative"
+			"GFX_portrait_Generic_Mandalorian_6_Operative"
+		}
+	}
+}
+CRD = {
+	operative = {
+		male = {
+			"GFX_portrait_Generic_Mandalorian_1_Operative"
+			"GFX_portrait_Generic_Mandalorian_5_Operative"
+			"GFX_portrait_Generic_Mandalorian_6_Operative"
+		}
+		female = {
+			"GFX_portrait_Generic_Mandalorian_1_Operative"
+			"GFX_portrait_Generic_Mandalorian_5_Operative"
+			"GFX_portrait_Generic_Mandalorian_6_Operative"
+		}
+	}
+}
+GRG = {
+	operative = {
+		male = {
+			"GFX_portrait_Generic_Mandalorian_1_Operative"
+			"GFX_portrait_Generic_Mandalorian_5_Operative"
+			"GFX_portrait_Generic_Mandalorian_6_Operative"
+		}
+		female = {
+			"GFX_portrait_Generic_Mandalorian_1_Operative"
+			"GFX_portrait_Generic_Mandalorian_5_Operative"
+			"GFX_portrait_Generic_Mandalorian_6_Operative"
+		}
+	}
+}
+KLV = {
+	operative = {
+		male = {
+			"GFX_portrait_Generic_Mandalorian_2_Operative"
+			"GFX_portrait_Generic_Mandalorian_3_Operative"
+		}
+		female = {
+			"GFX_portrait_Generic_Mandalorian_2_Operative"
+			"GFX_portrait_Generic_Mandalorian_3_Operative"
+		}
+	}
+}
+KWN = {
+	operative = {
+		male = {
+			"GFX_portrait_Generic_Mandalorian_1_Operative"
+			"GFX_portrait_Generic_Mandalorian_6_Operative"
+		}
+		female = {
+			"GFX_portrait_Generic_Mandalorian_1_Operative"
+			"GFX_portrait_Generic_Mandalorian_6_Operative"
+		}
+	}
+}
+
+MIM = {
+	operative = {
+		male = {
+			"GFX_portrait_Generic_Mimban_1_Operative"
+			"GFX_portrait_Generic_Mimban_2_Operative"
+			"GFX_portrait_Generic_Mimban_3_Operative"
+		}
+		female = {
+			"GFX_portrait_Generic_Mimban_1_Operative"
+			"GFX_portrait_Generic_Mimban_2_Operative"
+			"GFX_portrait_Generic_Mimban_3_Operative"
+		}
+	}
+}	
+TIB = {
+	operative = {
+		male = {
+			"GFX_portrait_Generic_IshTib_Scum1_Operative"
+			"GFX_portrait_Generic_IshTib_Scum2_Operative"
+		}
+		female = {
+			"GFX_portrait_Generic_IshTib_Scum1_Operative"
+			"GFX_portrait_Generic_IshTib_Scum2_Operative"
+		}	
+	}
+}
+RYL = {
+	operative = {
+		male = {
+			"GFX_portrait_Generic_Twilek_1_Operative"
+		}
+		female = {
+			"GFX_portrait_Generic_Twilek_2_Operative"
+			"GFX_portrait_Generic_Twilek_3_Operative"
+		}
+	}
+}	

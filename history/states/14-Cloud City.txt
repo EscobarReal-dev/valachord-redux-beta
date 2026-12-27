@@ -1,0 +1,28 @@
+state={
+	id=14
+	name="STATE_14"
+	resources={
+		oil=236.000
+	}
+	provinces={
+		1555 477 788 13334
+	}
+	history = {
+		owner = BSP
+		add_core_of = BSP
+		buildings = {
+			infrastructure = 2
+			air_base = 2
+			industrial_complex = 3
+			1555 = {
+				naval_base = 5
+				coastal_bunker = 4
+			}
+		}
+		add_dynamic_modifier = { modifier = tibanna_deposits_bespin }
+		victory_points = { 1555 20 }
+	}
+	manpower=2354657
+	state_category=city
+	buildings_max_level_factor=1.000
+}

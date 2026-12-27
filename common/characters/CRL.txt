@@ -1,0 +1,366 @@
+characters = {
+	CRL_garm_bel_iblis = {
+		name = "Garm Bel Iblis"
+		country_leader = {
+			desc = "POLITICS_IBLIS_DESC"
+			traits = { seasoned_senator }
+			ideology = liberation_movement
+		}
+		navy_leader = {
+			traits = { cuts_corners superior_tactician bold ironside emp_captain }
+			skill = 4
+			attack_skill = 4
+			defense_skill = 3
+			maneuvering_skill = 3
+			coordination_skill = 3
+		}
+		advisor = {
+			slot = navy_chief
+			idea_token = CRL_garm_bel_iblis_idea
+			ledger = navy
+			cost = 250
+				allowed = {
+					original_tag = CRL
+				}
+				traits = {
+					garm_bel_advisor
+				}
+				ai_will_do = {
+					factor = 5.000
+				}
+		}
+		portraits = {
+			civilian = {
+				large = "gfx/leaders/CRL/Garm_Bel_Iblis.png"
+				small = "gfx/interface/ideas/CRL/Minister_GarmBel.png"
+			}
+		}
+	}
+	CRL_miru_nadrinakar = {
+		name = "Miru Nadrinakar"
+		gender = female
+		corps_commander = {
+			traits = { trait_reckless }
+			skill = 1
+			attack_skill = 2
+			defense_skill = 1
+			planning_skill = 1
+			logistics_skill = 2
+		}
+		advisor = {
+			slot = high_command
+			idea_token = CRL_miru_nadrinakar_idea
+			ledger = army
+			cost = 150
+				allowed = {
+					original_tag = CRL
+				}
+				traits = {
+					army_regrouping_1
+				}
+				ai_will_do = {
+					factor = 1.000
+				}
+		}	
+		portraits = {
+			civilian = {
+				large = "gfx/leaders/CRL/Miru_Nadrinakar.png"
+				small = "gfx/interface/ideas/CRL/Minister_Miru.png"
+			}
+		}
+	}
+	CRL_chetso_lotus = {
+		name = "Chetso Lotus"
+		advisor = {
+			slot = high_command
+			idea_token = CRL_chetso_lotus_idea
+			ledger = air
+			cost = 150
+				traits = {
+					air_bomber_interception_2
+				}
+				ai_will_do = {
+					factor = 5.000
+				}
+		}	
+		portraits = {
+			navy = {
+				large = "gfx/leaders/CRL/Chetso_Lotus.png"
+				small = "gfx/interface/ideas/CRL/Minister_Chetso_Lotus.png"
+			}
+		}
+	}
+	CRL_bria_tharen = {
+		name = "Bria Tharen"
+		gender = female
+		corps_commander = {
+			traits = { harsh_leader infantry_officer commando }
+			skill = 2
+			attack_skill = 2
+			defense_skill = 1
+			planning_skill = 1
+			logistics_skill = 2
+		}
+		advisor = {
+			slot = army_chief
+			idea_token = CRL_bria_tharen_idea
+			ledger = army
+			cost = 150
+				allowed = {
+					OR = {
+						original_tag = CRL
+						has_cosmetic_tag = REB_alliance
+					}
+				}
+				traits = {
+					army_chief_entrenchment_1
+				}
+				ai_will_do = {
+					factor = 1.000
+				}
+		}	
+		portraits = {
+			civilian = {
+				large = "gfx/leaders/CRL/bria_tharen.png"
+				small = "gfx/interface/ideas/CRL/Minister_Bria.png"
+			}
+		} 
+	} 
+	CRL_corran_horn = {
+		name = "Corran Horn"
+		corps_commander = {
+			traits = { commando inflexible_strategist trickster force_sensitive }
+			skill = 3
+			attack_skill = 3
+			defense_skill = 1
+			planning_skill = 3
+			logistics_skill = 2
+		}
+		advisor = {
+			slot = high_command
+			idea_token = CRL_corran_horn_idea
+			ledger = army
+			cost = 150
+				allowed = {
+					OR = {
+						original_tag = CRL
+						has_cosmetic_tag = REB_alliance
+					}
+				}
+				traits = {
+					army_commando_2
+				}
+				ai_will_do = {
+					factor = 1.000
+				}
+		}	
+		portraits = {
+			civilian = {
+				large = "gfx/leaders/CRL/Corran_Horn.png"
+				small = "gfx/interface/ideas/CRL/Minister_Corran.png"
+			}
+		} 
+	} 
+	CRL_sena_midanyl = {
+		name = "Sena Midanyl"
+		gender = female
+		corps_commander = {
+			traits = { infantry_officer organizer politically_connected }
+			skill = 2
+			attack_skill = 2
+			defense_skill = 2
+			planning_skill = 3
+			logistics_skill = 2
+		}
+		advisor = {
+			slot = political_advisor
+			idea_token = CRL_sena_midanyl_idea
+			ledger = civilian
+			cost = 150
+				allowed = {
+					OR = {
+						original_tag = CRL
+						has_cosmetic_tag = REB_alliance
+					}
+				}
+				traits = {
+					tacit_adjutant
+				}
+				ai_will_do = {
+					factor = 2.000
+				}
+		}	
+		portraits = {
+			civilian = {
+				large = "gfx/leaders/CRL/sena_midanyl.png"
+				small = "gfx/interface/ideas/CRL/Minister_Sena.png"
+			}
+		} 
+	} 
+	CRL_irenez = {
+		name = "Irenez"
+		gender = female
+		navy_leader = {
+			traits = { old_guard_navy bold gunnery_expert navy_career_officer emp_commander }
+			skill = 3
+			attack_skill = 3
+			defense_skill = 2
+			maneuvering_skill = 2
+			coordination_skill = 3
+		}
+		advisor = {
+			slot = high_command
+			idea_token = CRL_irenez_idea
+			ledger = army
+			cost = 200
+				allowed = {
+					OR = {
+						original_tag = CRL
+						has_cosmetic_tag = REB_alliance
+					}
+				}
+				traits = {
+					soldierly_negotiator
+				}
+				ai_will_do = {
+					factor = 2.000
+				}
+		}	
+		portraits = {
+			civilian = {
+				large = "gfx/leaders/CRL/Irenez.png"
+				small = "gfx/interface/ideas/CRL/Minister_Irenez.png"
+			}
+		}
+	}
+	CRL_doman_beruss = {
+		name = "Doman Beruss"
+		country_leader = {
+			desc = "POLITICS_DOMAN_DESC"
+			ideology = republican_subtype
+			traits = { subservient_democrat }
+		}
+		advisor = {
+			slot = political_advisor
+			idea_token = CRL_doman_beruss_idea
+			ledger = civilian
+			cost = 150
+				allowed = {
+					OR = {
+						original_tag = CRL
+						has_cosmetic_tag = REB_alliance
+					}
+					NOT = {
+						has_country_leader = {
+							character = CRL_doman_beruss
+						}
+					}
+				}
+				#available = {
+				#	NOT = {
+				#		has_country_leader = {
+				#			character = CRL_doman_beruss
+				#		}
+				#	}
+				#}
+				traits = {
+					subservient_democrat
+				}
+				ai_will_do = {
+					factor = 2.000
+				}
+		}		
+		portraits = {
+			civilian = {
+				large = "gfx/leaders/CRL/Doman_Beruss.png"
+				small = "gfx/interface/ideas/CRL/Minister_Doman.png"
+			}
+		}
+	}
+	CRL_luthen_rael = {
+		name = "Axis"
+		advisor = {
+			slot = political_advisor
+			idea_token = CRL_luthen_rael_idea
+			ledger = civilian
+			cost = 150
+				allowed = {
+					OR = {
+						original_tag = CRL
+					}
+				}
+				traits = {
+					luthen_messenger
+				}
+				ai_will_do = {
+					factor = 2.000
+				}
+		}		
+		portraits = {
+			army = {
+				small = "gfx/interface/ideas/ALD/Minister_Luthen.png"
+			}
+		}
+	}
+	CRL_darro_typhe = {
+		name = "Darro Typhe"
+		advisor = {
+			slot = air_chief
+			idea_token = CRL_darro_typhe_idea
+			ledger = civilian
+			cost = 150
+			allowed = {
+				original_tag = CRL
+			}
+			traits = {
+				air_chief_night_operations_1
+			}
+		}
+		portraits = {
+			civilian = {
+				small = "gfx/interface/ideas/Minister_Rebel Generic2.png"
+			}
+		}
+	}
+	CRL_garo_elnen = {
+		name = "Garo Elnen"
+		advisor = {
+			slot = political_advisor
+			idea_token = CRL_garo_elnen_idea
+			ledger = army
+			cost = 150
+			allowed = {
+				original_tag = CRL
+			}
+			traits = {
+				double_agent
+			}
+		}
+		portraits = {
+			civilian = {
+				small = "gfx/interface/ideas/Minister_ISBOfficer2.png"
+			}
+		}
+	}
+	CRL_G3PO = {
+		name = "G-3PO"
+		advisor = {
+			slot = political_advisor
+			idea_token = CRL_G3P0_advisor
+			ledger = civilian
+			cost = 150
+			allowed = {
+				original_tag = CRL
+			}
+			traits = {
+				droid_trait
+			}
+		}
+		portraits = {
+			civilian = {
+				small = "gfx/interface/ideas/Minister_3PO-3.png"
+			}
+		}
+	}
+}
+

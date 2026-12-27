@@ -1,0 +1,1181 @@
+spriteTypes = {	
+	
+	SpriteType = {
+		name = "GFX_EMP_fighter_equipment_0_medium"
+		texturefile = "gfx/interface/technologies/V-Wing.png"
+	}	
+	SpriteType = {
+		name = "GFX_EMP_fighter_equipment_1_medium"
+		texturefile = "gfx/interface/technologies/TIE_ln_Fighter.png"
+	}
+	SpriteType = {
+		name = "GFX_EMP_fighter_equipment_2_medium"
+		texturefile = "gfx/interface/technologies/TIE_in_Interceptor.png"
+	}	
+	SpriteType = {
+		name = "GFX_EMP_fighter_equipment_3_medium"
+		texturefile = "gfx/interface/technologies/TIE_sk_Striker.png"
+	}
+	SpriteType = {
+		name = "GFX_EMP_jet_fighter_equipment_1_medium"
+		texturefile = "gfx/interface/technologies/TIE_d_Defender.png"
+	}
+	SpriteType = {
+		name = "GFX_EMP_jet_fighter_equipment_2_medium"
+		texturefile = "gfx/interface/technologies/TIE_ph_Phantom.png"
+	}
+
+	SpriteType = {
+		name = "GFX_EMP_air_support_equipment_1_medium"
+		texturefile = "gfx/interface/technologies/TIE_sk_Striker.png"
+	}
+	SpriteType = {
+		name = "GFX_EMP_air_support_equipment_2_medium"
+		texturefile = "gfx/interface/technologies/TIE_gt_Light_Bomber.png"
+	}
+	SpriteType = {
+		name = "GFX_EMP_air_support_equipment_3_medium"
+		texturefile = "gfx/interface/technologies/TIE_ag_Aggressor.png"
+	}
+
+	SpriteType = {
+		name = "GFX_EMP_nav_bomber_equipment_1_medium"
+		texturefile = "gfx/interface/technologies/ARC-170_Starfighter.png"
+	}
+	SpriteType = {
+		name = "GFX_EMP_nav_bomber_equipment_2_medium"
+		texturefile = "gfx/interface/technologies/Tie_Bomber.png"
+	}
+	SpriteType = {
+		name = "GFX_EMP_nav_bomber_equipment_3_medium"
+		texturefile = "gfx/interface/technologies/TIE_ca_Punisher.png"
+	}	
+	
+	SpriteType = {
+		name = "GFX_EMP_heavy_fighter_equipment_1_medium"
+		texturefile = "gfx/interface/technologies/TIE_rb_Brute.png"
+	}
+	SpriteType = {
+		name = "GFX_EMP_heavy_fighter_equipment_2_medium"
+		texturefile = "gfx/interface/technologies/TIE_ad_Avenger.png"
+	}
+	SpriteType = {
+		name = "GFX_EMP_heavy_fighter_equipment_3_medium"
+		texturefile = "gfx/interface/technologies/TIE_hu_Hunter.png"
+	}
+	
+	SpriteType = {
+		name = "GFX_EMP_tac_bomber_equipment_0_medium"
+		texturefile = "gfx/interface/technologies/ARC-170_Starfighter.png"
+	}
+	SpriteType = {
+		name = "GFX_EMP_tac_bomber_equipment_1_medium"
+		texturefile = "gfx/interface/technologies/TIE_gt_Light_Bomber.png"
+	}
+	SpriteType = {
+		name = "GFX_EMP_tac_bomber_equipment_2_medium"
+		texturefile = "gfx/interface/technologies/Tie_Bomber.png"
+	}
+	SpriteType = {
+		name = "GFX_EMP_tac_bomber_equipment_3_medium"
+		texturefile = "gfx/interface/technologies/Tie_Bomber.png"
+	}
+	SpriteType = {
+		name = "GFX_EMP_jet_tac_bomber_equipment_1_medium"
+		texturefile = "gfx/interface/technologies/TIE_in_Interceptor.png"
+	}	
+	SpriteType = {
+		name = "GFX_EMP_jet_tac_bomber_equipment_2_medium"
+		texturefile = "gfx/interface/technologies/TIE_in_Interceptor.png"
+	}
+	
+	SpriteType = {
+		name = "GFX_EMP_strat_bomber_equipment_1_medium"
+		texturefile = "gfx/interface/technologies/TIE_ca_Punisher.png"
+	}
+	SpriteType = {
+		name = "GFX_EMP_strat_bomber_equipment_2_medium"
+		texturefile = "gfx/interface/technologies/XG-1.png"
+	}
+	SpriteType = {
+		name = "GFX_EMP_strat_bomber_equipment_3_medium"
+		texturefile = "gfx/interface/technologies/X4_Gunship.png"
+	}
+	SpriteType = {
+		name = "GFX_EMP_jet_strat_bomber_equipment_1_medium"
+		texturefile = "gfx/interface/technologies/TIE_it_Interdictor.png"
+	}
+
+### empire's mindless vassals ###
+
+	SpriteType = {
+		name = "GFX_WIL_fighter_equipment_0_medium"
+		texturefile = "gfx/interface/technologies/V-Wing.png"
+	}	
+	SpriteType = {
+		name = "GFX_WIL_fighter_equipment_1_medium"
+		texturefile = "gfx/interface/technologies/TIE_ln_Fighter.png"
+	}
+	SpriteType = {
+		name = "GFX_WIL_fighter_equipment_2_medium"
+		texturefile = "gfx/interface/technologies/TIE_in_Interceptor.png"
+	}	
+	SpriteType = {
+		name = "GFX_WIL_fighter_equipment_3_medium"
+		texturefile = "gfx/interface/technologies/TIE_sk_Striker.png"
+	}
+	SpriteType = {
+		name = "GFX_WIL_jet_fighter_equipment_1_medium"
+		texturefile = "gfx/interface/technologies/TIE_d_Defender.png"
+	}
+	SpriteType = {
+		name = "GFX_WIL_jet_fighter_equipment_2_medium"
+		texturefile = "gfx/interface/technologies/TIE_ph_Phantom.png"
+	}
+
+	SpriteType = {
+		name = "GFX_WIL_air_support_equipment_1_medium"
+		texturefile = "gfx/interface/technologies/TIE_sk_Striker.png"
+	}
+	SpriteType = {
+		name = "GFX_WIL_air_support_equipment_2_medium"
+		texturefile = "gfx/interface/technologies/TIE_gt_Light_Bomber.png"
+	}
+	SpriteType = {
+		name = "GFX_WIL_air_support_equipment_3_medium"
+		texturefile = "gfx/interface/technologies/TIE_ag_Aggressor.png"
+	}
+
+	SpriteType = {
+		name = "GFX_WIL_nav_bomber_equipment_1_medium"
+		texturefile = "gfx/interface/technologies/ARC-170_Starfighter.png"
+	}
+	SpriteType = {
+		name = "GFX_WIL_nav_bomber_equipment_2_medium"
+		texturefile = "gfx/interface/technologies/Tie_Bomber.png"
+	}
+	SpriteType = {
+		name = "GFX_WIL_nav_bomber_equipment_3_medium"
+		texturefile = "gfx/interface/technologies/TIE_ca_Punisher.png"
+	}	
+	
+	SpriteType = {
+		name = "GFX_WIL_heavy_fighter_equipment_1_medium"
+		texturefile = "gfx/interface/technologies/TIE_rb_Brute.png"
+	}
+	SpriteType = {
+		name = "GFX_WIL_heavy_fighter_equipment_2_medium"
+		texturefile = "gfx/interface/technologies/TIE_ad_Avenger.png"
+	}
+	SpriteType = {
+		name = "GFX_WIL_heavy_fighter_equipment_3_medium"
+		texturefile = "gfx/interface/technologies/TIE_hu_Hunter.png"
+	}
+	
+	SpriteType = {
+		name = "GFX_WIL_tac_bomber_equipment_0_medium"
+		texturefile = "gfx/interface/technologies/ARC-170_Starfighter.png"
+	}
+	SpriteType = {
+		name = "GFX_WIL_tac_bomber_equipment_1_medium"
+		texturefile = "gfx/interface/technologies/TIE_gt_Light_Bomber.png"
+	}
+	SpriteType = {
+		name = "GFX_WIL_tac_bomber_equipment_2_medium"
+		texturefile = "gfx/interface/technologies/Tie_Bomber.png"
+	}
+	SpriteType = {
+		name = "GFX_WIL_tac_bomber_equipment_3_medium"
+		texturefile = "gfx/interface/technologies/Tie_Bomber.png"
+	}
+	SpriteType = {
+		name = "GFX_WIL_jet_tac_bomber_equipment_1_medium"
+		texturefile = "gfx/interface/technologies/TIE_in_Interceptor.png"
+	}	
+	SpriteType = {
+		name = "GFX_WIL_jet_tac_bomber_equipment_2_medium"
+		texturefile = "gfx/interface/technologies/TIE_in_Interceptor.png"
+	}
+	
+	SpriteType = {
+		name = "GFX_WIL_strat_bomber_equipment_1_medium"
+		texturefile = "gfx/interface/technologies/TIE_ca_Punisher.png"
+	}
+	SpriteType = {
+		name = "GFX_WIL_strat_bomber_equipment_2_medium"
+		texturefile = "gfx/interface/technologies/XG-1.png"
+	}
+	SpriteType = {
+		name = "GFX_WIL_strat_bomber_equipment_3_medium"
+		texturefile = "gfx/interface/technologies/X4_Gunship.png"
+	}
+	SpriteType = {
+		name = "GFX_WIL_jet_strat_bomber_equipment_1_medium"
+		texturefile = "gfx/interface/technologies/TIE_it_Interdictor.png"
+	}
+##############
+
+	SpriteType = {
+		name = "GFX_KAM_fighter_equipment_0_medium"
+		texturefile = "gfx/interface/technologies/V-Wing.png"
+	}	
+	SpriteType = {
+		name = "GFX_KAM_fighter_equipment_1_medium"
+		texturefile = "gfx/interface/technologies/TIE_ln_Fighter.png"
+	}
+	SpriteType = {
+		name = "GFX_KAM_fighter_equipment_2_medium"
+		texturefile = "gfx/interface/technologies/TIE_in_Interceptor.png"
+	}	
+	SpriteType = {
+		name = "GFX_KAM_fighter_equipment_3_medium"
+		texturefile = "gfx/interface/technologies/TIE_sk_Striker.png"
+	}
+	SpriteType = {
+		name = "GFX_KAM_jet_fighter_equipment_1_medium"
+		texturefile = "gfx/interface/technologies/TIE_d_Defender.png"
+	}
+	SpriteType = {
+		name = "GFX_KAM_jet_fighter_equipment_2_medium"
+		texturefile = "gfx/interface/technologies/TIE_ph_Phantom.png"
+	}
+
+	SpriteType = {
+		name = "GFX_KAM_air_support_equipment_1_medium"
+		texturefile = "gfx/interface/technologies/TIE_sk_Striker.png"
+	}
+	SpriteType = {
+		name = "GFX_KAM_air_support_equipment_2_medium"
+		texturefile = "gfx/interface/technologies/TIE_gt_Light_Bomber.png"
+	}
+	SpriteType = {
+		name = "GFX_KAM_air_support_equipment_3_medium"
+		texturefile = "gfx/interface/technologies/TIE_ag_Aggressor.png"
+	}
+
+	SpriteType = {
+		name = "GFX_KAM_nav_bomber_equipment_1_medium"
+		texturefile = "gfx/interface/technologies/ARC-170_Starfighter.png"
+	}
+	SpriteType = {
+		name = "GFX_KAM_nav_bomber_equipment_2_medium"
+		texturefile = "gfx/interface/technologies/Tie_Bomber.png"
+	}
+	SpriteType = {
+		name = "GFX_KAM_nav_bomber_equipment_3_medium"
+		texturefile = "gfx/interface/technologies/TIE_ca_Punisher.png"
+	}	
+	
+	SpriteType = {
+		name = "GFX_KAM_heavy_fighter_equipment_1_medium"
+		texturefile = "gfx/interface/technologies/TIE_rb_Brute.png"
+	}
+	SpriteType = {
+		name = "GFX_KAM_heavy_fighter_equipment_2_medium"
+		texturefile = "gfx/interface/technologies/TIE_ad_Avenger.png"
+	}
+	SpriteType = {
+		name = "GFX_KAM_heavy_fighter_equipment_3_medium"
+		texturefile = "gfx/interface/technologies/TIE_hu_Hunter.png"
+	}
+	
+	SpriteType = {
+		name = "GFX_KAM_tac_bomber_equipment_0_medium"
+		texturefile = "gfx/interface/technologies/ARC-170_Starfighter.png"
+	}
+	SpriteType = {
+		name = "GFX_KAM_tac_bomber_equipment_1_medium"
+		texturefile = "gfx/interface/technologies/TIE_gt_Light_Bomber.png"
+	}
+	SpriteType = {
+		name = "GFX_KAM_tac_bomber_equipment_2_medium"
+		texturefile = "gfx/interface/technologies/Tie_Bomber.png"
+	}
+	SpriteType = {
+		name = "GFX_KAM_tac_bomber_equipment_3_medium"
+		texturefile = "gfx/interface/technologies/Tie_Bomber.png"
+	}
+	SpriteType = {
+		name = "GFX_KAM_jet_tac_bomber_equipment_1_medium"
+		texturefile = "gfx/interface/technologies/TIE_in_Interceptor.png"
+	}	
+	SpriteType = {
+		name = "GFX_KAM_jet_tac_bomber_equipment_2_medium"
+		texturefile = "gfx/interface/technologies/TIE_in_Interceptor.png"
+	}
+	
+	SpriteType = {
+		name = "GFX_KAM_strat_bomber_equipment_1_medium"
+		texturefile = "gfx/interface/technologies/TIE_ca_Punisher.png"
+	}
+	SpriteType = {
+		name = "GFX_KAM_strat_bomber_equipment_2_medium"
+		texturefile = "gfx/interface/technologies/XG-1.png"
+	}
+	SpriteType = {
+		name = "GFX_KAM_strat_bomber_equipment_3_medium"
+		texturefile = "gfx/interface/technologies/X4_Gunship.png"
+	}
+	SpriteType = {
+		name = "GFX_KAM_jet_strat_bomber_equipment_1_medium"
+		texturefile = "gfx/interface/technologies/TIE_it_Interdictor.png"
+	}
+##############
+
+	SpriteType = {
+		name = "GFX_FED_fighter_equipment_0_medium"
+		texturefile = "gfx/interface/technologies/V-Wing.png"
+	}	
+	SpriteType = {
+		name = "GFX_FED_fighter_equipment_1_medium"
+		texturefile = "gfx/interface/technologies/TIE_ln_Fighter.png"
+	}
+	SpriteType = {
+		name = "GFX_FED_fighter_equipment_2_medium"
+		texturefile = "gfx/interface/technologies/TIE_in_Interceptor.png"
+	}	
+	SpriteType = {
+		name = "GFX_FED_fighter_equipment_3_medium"
+		texturefile = "gfx/interface/technologies/TIE_sk_Striker.png"
+	}
+	SpriteType = {
+		name = "GFX_FED_jet_fighter_equipment_1_medium"
+		texturefile = "gfx/interface/technologies/TIE_d_Defender.png"
+	}
+	SpriteType = {
+		name = "GFX_FED_jet_fighter_equipment_2_medium"
+		texturefile = "gfx/interface/technologies/TIE_ph_Phantom.png"
+	}
+
+	SpriteType = {
+		name = "GFX_FED_air_support_equipment_1_medium"
+		texturefile = "gfx/interface/technologies/TIE_sk_Striker.png"
+	}
+	SpriteType = {
+		name = "GFX_FED_air_support_equipment_2_medium"
+		texturefile = "gfx/interface/technologies/TIE_gt_Light_Bomber.png"
+	}
+	SpriteType = {
+		name = "GFX_FED_air_support_equipment_3_medium"
+		texturefile = "gfx/interface/technologies/TIE_ag_Aggressor.png"
+	}
+
+	SpriteType = {
+		name = "GFX_FED_nav_bomber_equipment_1_medium"
+		texturefile = "gfx/interface/technologies/ARC-170_Starfighter.png"
+	}
+	SpriteType = {
+		name = "GFX_FED_nav_bomber_equipment_2_medium"
+		texturefile = "gfx/interface/technologies/Tie_Bomber.png"
+	}
+	SpriteType = {
+		name = "GFX_FED_nav_bomber_equipment_3_medium"
+		texturefile = "gfx/interface/technologies/TIE_ca_Punisher.png"
+	}	
+	
+	SpriteType = {
+		name = "GFX_FED_heavy_fighter_equipment_1_medium"
+		texturefile = "gfx/interface/technologies/TIE_rb_Brute.png"
+	}
+	SpriteType = {
+		name = "GFX_FED_heavy_fighter_equipment_2_medium"
+		texturefile = "gfx/interface/technologies/TIE_ad_Avenger.png"
+	}
+	SpriteType = {
+		name = "GFX_FED_heavy_fighter_equipment_3_medium"
+		texturefile = "gfx/interface/technologies/TIE_hu_Hunter.png"
+	}
+	
+	SpriteType = {
+		name = "GFX_FED_tac_bomber_equipment_0_medium"
+		texturefile = "gfx/interface/technologies/ARC-170_Starfighter.png"
+	}
+	SpriteType = {
+		name = "GFX_FED_tac_bomber_equipment_1_medium"
+		texturefile = "gfx/interface/technologies/TIE_gt_Light_Bomber.png"
+	}
+	SpriteType = {
+		name = "GFX_FED_tac_bomber_equipment_2_medium"
+		texturefile = "gfx/interface/technologies/Tie_Bomber.png"
+	}
+	SpriteType = {
+		name = "GFX_FED_tac_bomber_equipment_3_medium"
+		texturefile = "gfx/interface/technologies/Tie_Bomber.png"
+	}
+	SpriteType = {
+		name = "GFX_FED_jet_tac_bomber_equipment_1_medium"
+		texturefile = "gfx/interface/technologies/TIE_in_Interceptor.png"
+	}	
+	SpriteType = {
+		name = "GFX_FED_jet_tac_bomber_equipment_2_medium"
+		texturefile = "gfx/interface/technologies/TIE_in_Interceptor.png"
+	}
+	
+	SpriteType = {
+		name = "GFX_FED_strat_bomber_equipment_1_medium"
+		texturefile = "gfx/interface/technologies/TIE_ca_Punisher.png"
+	}
+	SpriteType = {
+		name = "GFX_FED_strat_bomber_equipment_2_medium"
+		texturefile = "gfx/interface/technologies/XG-1.png"
+	}
+	SpriteType = {
+		name = "GFX_FED_strat_bomber_equipment_3_medium"
+		texturefile = "gfx/interface/technologies/X4_Gunship.png"
+	}
+	SpriteType = {
+		name = "GFX_FED_jet_strat_bomber_equipment_1_medium"
+		texturefile = "gfx/interface/technologies/TIE_it_Interdictor.png"
+	}
+##############
+
+	SpriteType = {
+		name = "GFX_SUL_fighter_equipment_0_medium"
+		texturefile = "gfx/interface/technologies/V-Wing.png"
+	}	
+	SpriteType = {
+		name = "GFX_SUL_fighter_equipment_1_medium"
+		texturefile = "gfx/interface/technologies/TIE_ln_Fighter.png"
+	}
+	SpriteType = {
+		name = "GFX_SUL_fighter_equipment_2_medium"
+		texturefile = "gfx/interface/technologies/TIE_in_Interceptor.png"
+	}	
+	SpriteType = {
+		name = "GFX_SUL_fighter_equipment_3_medium"
+		texturefile = "gfx/interface/technologies/TIE_sk_Striker.png"
+	}
+	SpriteType = {
+		name = "GFX_SUL_jet_fighter_equipment_1_medium"
+		texturefile = "gfx/interface/technologies/TIE_d_Defender.png"
+	}
+	SpriteType = {
+		name = "GFX_SUL_jet_fighter_equipment_2_medium"
+		texturefile = "gfx/interface/technologies/TIE_ph_Phantom.png"
+	}
+
+	SpriteType = {
+		name = "GFX_SUL_air_support_equipment_1_medium"
+		texturefile = "gfx/interface/technologies/TIE_sk_Striker.png"
+	}
+	SpriteType = {
+		name = "GFX_SUL_air_support_equipment_2_medium"
+		texturefile = "gfx/interface/technologies/TIE_gt_Light_Bomber.png"
+	}
+	SpriteType = {
+		name = "GFX_SUL_air_support_equipment_3_medium"
+		texturefile = "gfx/interface/technologies/TIE_ag_Aggressor.png"
+	}
+
+	SpriteType = {
+		name = "GFX_SUL_nav_bomber_equipment_1_medium"
+		texturefile = "gfx/interface/technologies/ARC-170_Starfighter.png"
+	}
+	SpriteType = {
+		name = "GFX_SUL_nav_bomber_equipment_2_medium"
+		texturefile = "gfx/interface/technologies/Tie_Bomber.png"
+	}
+	SpriteType = {
+		name = "GFX_SUL_nav_bomber_equipment_3_medium"
+		texturefile = "gfx/interface/technologies/TIE_ca_Punisher.png"
+	}	
+	
+	SpriteType = {
+		name = "GFX_SUL_heavy_fighter_equipment_1_medium"
+		texturefile = "gfx/interface/technologies/TIE_rb_Brute.png"
+	}
+	SpriteType = {
+		name = "GFX_SUL_heavy_fighter_equipment_2_medium"
+		texturefile = "gfx/interface/technologies/TIE_ad_Avenger.png"
+	}
+	SpriteType = {
+		name = "GFX_SUL_heavy_fighter_equipment_3_medium"
+		texturefile = "gfx/interface/technologies/TIE_hu_Hunter.png"
+	}
+	
+	SpriteType = {
+		name = "GFX_SUL_tac_bomber_equipment_0_medium"
+		texturefile = "gfx/interface/technologies/ARC-170_Starfighter.png"
+	}
+	SpriteType = {
+		name = "GFX_SUL_tac_bomber_equipment_1_medium"
+		texturefile = "gfx/interface/technologies/TIE_gt_Light_Bomber.png"
+	}
+	SpriteType = {
+		name = "GFX_SUL_tac_bomber_equipment_2_medium"
+		texturefile = "gfx/interface/technologies/Tie_Bomber.png"
+	}
+	SpriteType = {
+		name = "GFX_SUL_tac_bomber_equipment_3_medium"
+		texturefile = "gfx/interface/technologies/Tie_Bomber.png"
+	}
+	SpriteType = {
+		name = "GFX_SUL_jet_tac_bomber_equipment_1_medium"
+		texturefile = "gfx/interface/technologies/TIE_in_Interceptor.png"
+	}	
+	SpriteType = {
+		name = "GFX_SUL_jet_tac_bomber_equipment_2_medium"
+		texturefile = "gfx/interface/technologies/TIE_in_Interceptor.png"
+	}
+	
+	SpriteType = {
+		name = "GFX_SUL_strat_bomber_equipment_1_medium"
+		texturefile = "gfx/interface/technologies/TIE_ca_Punisher.png"
+	}
+	SpriteType = {
+		name = "GFX_SUL_strat_bomber_equipment_2_medium"
+		texturefile = "gfx/interface/technologies/XG-1.png"
+	}
+	SpriteType = {
+		name = "GFX_SUL_strat_bomber_equipment_3_medium"
+		texturefile = "gfx/interface/technologies/X4_Gunship.png"
+	}
+	SpriteType = {
+		name = "GFX_SUL_jet_strat_bomber_equipment_1_medium"
+		texturefile = "gfx/interface/technologies/TIE_it_Interdictor.png"
+	}
+##############
+
+	SpriteType = {
+		name = "GFX_ORA_fighter_equipment_0_medium"
+		texturefile = "gfx/interface/technologies/V-Wing.png"
+	}	
+	SpriteType = {
+		name = "GFX_ORA_fighter_equipment_1_medium"
+		texturefile = "gfx/interface/technologies/TIE_ln_Fighter.png"
+	}
+	SpriteType = {
+		name = "GFX_ORA_fighter_equipment_2_medium"
+		texturefile = "gfx/interface/technologies/TIE_in_Interceptor.png"
+	}	
+	SpriteType = {
+		name = "GFX_ORA_fighter_equipment_3_medium"
+		texturefile = "gfx/interface/technologies/TIE_sk_Striker.png"
+	}
+	SpriteType = {
+		name = "GFX_ORA_jet_fighter_equipment_1_medium"
+		texturefile = "gfx/interface/technologies/TIE_d_Defender.png"
+	}
+	SpriteType = {
+		name = "GFX_ORA_jet_fighter_equipment_2_medium"
+		texturefile = "gfx/interface/technologies/TIE_ph_Phantom.png"
+	}
+
+	SpriteType = {
+		name = "GFX_ORA_air_support_equipment_1_medium"
+		texturefile = "gfx/interface/technologies/TIE_sk_Striker.png"
+	}
+	SpriteType = {
+		name = "GFX_ORA_air_support_equipment_2_medium"
+		texturefile = "gfx/interface/technologies/TIE_gt_Light_Bomber.png"
+	}
+	SpriteType = {
+		name = "GFX_ORA_air_support_equipment_3_medium"
+		texturefile = "gfx/interface/technologies/TIE_ag_Aggressor.png"
+	}
+
+	SpriteType = {
+		name = "GFX_ORA_nav_bomber_equipment_1_medium"
+		texturefile = "gfx/interface/technologies/ARC-170_Starfighter.png"
+	}
+	SpriteType = {
+		name = "GFX_ORA_nav_bomber_equipment_2_medium"
+		texturefile = "gfx/interface/technologies/Tie_Bomber.png"
+	}
+	SpriteType = {
+		name = "GFX_ORA_nav_bomber_equipment_3_medium"
+		texturefile = "gfx/interface/technologies/TIE_ca_Punisher.png"
+	}	
+	
+	SpriteType = {
+		name = "GFX_ORA_heavy_fighter_equipment_1_medium"
+		texturefile = "gfx/interface/technologies/TIE_rb_Brute.png"
+	}
+	SpriteType = {
+		name = "GFX_ORA_heavy_fighter_equipment_2_medium"
+		texturefile = "gfx/interface/technologies/TIE_ad_Avenger.png"
+	}
+	SpriteType = {
+		name = "GFX_ORA_heavy_fighter_equipment_3_medium"
+		texturefile = "gfx/interface/technologies/TIE_hu_Hunter.png"
+	}
+	
+	SpriteType = {
+		name = "GFX_ORA_tac_bomber_equipment_0_medium"
+		texturefile = "gfx/interface/technologies/ARC-170_Starfighter.png"
+	}
+	SpriteType = {
+		name = "GFX_ORA_tac_bomber_equipment_1_medium"
+		texturefile = "gfx/interface/technologies/TIE_gt_Light_Bomber.png"
+	}
+	SpriteType = {
+		name = "GFX_ORA_tac_bomber_equipment_2_medium"
+		texturefile = "gfx/interface/technologies/Tie_Bomber.png"
+	}
+	SpriteType = {
+		name = "GFX_ORA_tac_bomber_equipment_3_medium"
+		texturefile = "gfx/interface/technologies/Tie_Bomber.png"
+	}
+	SpriteType = {
+		name = "GFX_ORA_jet_tac_bomber_equipment_1_medium"
+		texturefile = "gfx/interface/technologies/TIE_in_Interceptor.png"
+	}	
+	SpriteType = {
+		name = "GFX_ORA_jet_tac_bomber_equipment_2_medium"
+		texturefile = "gfx/interface/technologies/TIE_in_Interceptor.png"
+	}
+	
+	SpriteType = {
+		name = "GFX_ORA_strat_bomber_equipment_1_medium"
+		texturefile = "gfx/interface/technologies/TIE_ca_Punisher.png"
+	}
+	SpriteType = {
+		name = "GFX_ORA_strat_bomber_equipment_2_medium"
+		texturefile = "gfx/interface/technologies/XG-1.png"
+	}
+	SpriteType = {
+		name = "GFX_ORA_strat_bomber_equipment_3_medium"
+		texturefile = "gfx/interface/technologies/X4_Gunship.png"
+	}
+	SpriteType = {
+		name = "GFX_ORA_jet_strat_bomber_equipment_1_medium"
+		texturefile = "gfx/interface/technologies/TIE_it_Interdictor.png"
+	}
+##############
+
+	SpriteType = {
+		name = "GFX_MDP_fighter_equipment_0_medium"
+		texturefile = "gfx/interface/technologies/V-Wing.png"
+	}	
+	SpriteType = {
+		name = "GFX_MDP_fighter_equipment_1_medium"
+		texturefile = "gfx/interface/technologies/TIE_ln_Fighter.png"
+	}
+	SpriteType = {
+		name = "GFX_MDP_fighter_equipment_2_medium"
+		texturefile = "gfx/interface/technologies/TIE_in_Interceptor.png"
+	}	
+	SpriteType = {
+		name = "GFX_MDP_fighter_equipment_3_medium"
+		texturefile = "gfx/interface/technologies/TIE_sk_Striker.png"
+	}
+	SpriteType = {
+		name = "GFX_MDP_jet_fighter_equipment_1_medium"
+		texturefile = "gfx/interface/technologies/TIE_d_Defender.png"
+	}
+	SpriteType = {
+		name = "GFX_MDP_jet_fighter_equipment_2_medium"
+		texturefile = "gfx/interface/technologies/TIE_ph_Phantom.png"
+	}
+
+	SpriteType = {
+		name = "GFX_MDP_air_support_equipment_1_medium"
+		texturefile = "gfx/interface/technologies/TIE_sk_Striker.png"
+	}
+	SpriteType = {
+		name = "GFX_MDP_air_support_equipment_2_medium"
+		texturefile = "gfx/interface/technologies/TIE_gt_Light_Bomber.png"
+	}
+	SpriteType = {
+		name = "GFX_MDP_air_support_equipment_3_medium"
+		texturefile = "gfx/interface/technologies/TIE_ag_Aggressor.png"
+	}
+
+	SpriteType = {
+		name = "GFX_MDP_nav_bomber_equipment_1_medium"
+		texturefile = "gfx/interface/technologies/ARC-170_Starfighter.png"
+	}
+	SpriteType = {
+		name = "GFX_MDP_nav_bomber_equipment_2_medium"
+		texturefile = "gfx/interface/technologies/Tie_Bomber.png"
+	}
+	SpriteType = {
+		name = "GFX_MDP_nav_bomber_equipment_3_medium"
+		texturefile = "gfx/interface/technologies/TIE_ca_Punisher.png"
+	}	
+	
+	SpriteType = {
+		name = "GFX_MDP_heavy_fighter_equipment_1_medium"
+		texturefile = "gfx/interface/technologies/TIE_rb_Brute.png"
+	}
+	SpriteType = {
+		name = "GFX_MDP_heavy_fighter_equipment_2_medium"
+		texturefile = "gfx/interface/technologies/TIE_ad_Avenger.png"
+	}
+	SpriteType = {
+		name = "GFX_MDP_heavy_fighter_equipment_3_medium"
+		texturefile = "gfx/interface/technologies/TIE_hu_Hunter.png"
+	}
+	
+	SpriteType = {
+		name = "GFX_MDP_tac_bomber_equipment_0_medium"
+		texturefile = "gfx/interface/technologies/ARC-170_Starfighter.png"
+	}
+	SpriteType = {
+		name = "GFX_MDP_tac_bomber_equipment_1_medium"
+		texturefile = "gfx/interface/technologies/TIE_gt_Light_Bomber.png"
+	}
+	SpriteType = {
+		name = "GFX_MDP_tac_bomber_equipment_2_medium"
+		texturefile = "gfx/interface/technologies/Tie_Bomber.png"
+	}
+	SpriteType = {
+		name = "GFX_MDP_tac_bomber_equipment_3_medium"
+		texturefile = "gfx/interface/technologies/Tie_Bomber.png"
+	}
+	SpriteType = {
+		name = "GFX_MDP_jet_tac_bomber_equipment_1_medium"
+		texturefile = "gfx/interface/technologies/TIE_in_Interceptor.png"
+	}	
+	SpriteType = {
+		name = "GFX_MDP_jet_tac_bomber_equipment_2_medium"
+		texturefile = "gfx/interface/technologies/TIE_in_Interceptor.png"
+	}
+	
+	SpriteType = {
+		name = "GFX_MDP_strat_bomber_equipment_1_medium"
+		texturefile = "gfx/interface/technologies/TIE_ca_Punisher.png"
+	}
+	SpriteType = {
+		name = "GFX_MDP_strat_bomber_equipment_2_medium"
+		texturefile = "gfx/interface/technologies/XG-1.png"
+	}
+	SpriteType = {
+		name = "GFX_MDP_strat_bomber_equipment_3_medium"
+		texturefile = "gfx/interface/technologies/X4_Gunship.png"
+	}
+	SpriteType = {
+		name = "GFX_MDP_jet_strat_bomber_equipment_1_medium"
+		texturefile = "gfx/interface/technologies/TIE_it_Interdictor.png"
+	}
+##############
+
+	SpriteType = {
+		name = "GFX_KAE_fighter_equipment_0_medium"
+		texturefile = "gfx/interface/technologies/V-Wing.png"
+	}	
+	SpriteType = {
+		name = "GFX_KAE_fighter_equipment_1_medium"
+		texturefile = "gfx/interface/technologies/TIE_ln_Fighter.png"
+	}
+	SpriteType = {
+		name = "GFX_KAE_fighter_equipment_2_medium"
+		texturefile = "gfx/interface/technologies/TIE_in_Interceptor.png"
+	}	
+	SpriteType = {
+		name = "GFX_KAE_fighter_equipment_3_medium"
+		texturefile = "gfx/interface/technologies/TIE_sk_Striker.png"
+	}
+	SpriteType = {
+		name = "GFX_KAE_jet_fighter_equipment_1_medium"
+		texturefile = "gfx/interface/technologies/TIE_d_Defender.png"
+	}
+	SpriteType = {
+		name = "GFX_KAE_jet_fighter_equipment_2_medium"
+		texturefile = "gfx/interface/technologies/TIE_ph_Phantom.png"
+	}
+
+	SpriteType = {
+		name = "GFX_KAE_air_support_equipment_1_medium"
+		texturefile = "gfx/interface/technologies/TIE_sk_Striker.png"
+	}
+	SpriteType = {
+		name = "GFX_KAE_air_support_equipment_2_medium"
+		texturefile = "gfx/interface/technologies/TIE_gt_Light_Bomber.png"
+	}
+	SpriteType = {
+		name = "GFX_KAE_air_support_equipment_3_medium"
+		texturefile = "gfx/interface/technologies/TIE_ag_Aggressor.png"
+	}
+
+	SpriteType = {
+		name = "GFX_KAE_nav_bomber_equipment_1_medium"
+		texturefile = "gfx/interface/technologies/ARC-170_Starfighter.png"
+	}
+	SpriteType = {
+		name = "GFX_KAE_nav_bomber_equipment_2_medium"
+		texturefile = "gfx/interface/technologies/Tie_Bomber.png"
+	}
+	SpriteType = {
+		name = "GFX_KAE_nav_bomber_equipment_3_medium"
+		texturefile = "gfx/interface/technologies/TIE_ca_Punisher.png"
+	}	
+	
+	SpriteType = {
+		name = "GFX_KAE_heavy_fighter_equipment_1_medium"
+		texturefile = "gfx/interface/technologies/TIE_rb_Brute.png"
+	}
+	SpriteType = {
+		name = "GFX_KAE_heavy_fighter_equipment_2_medium"
+		texturefile = "gfx/interface/technologies/TIE_ad_Avenger.png"
+	}
+	SpriteType = {
+		name = "GFX_KAE_heavy_fighter_equipment_3_medium"
+		texturefile = "gfx/interface/technologies/TIE_hu_Hunter.png"
+	}
+	
+	SpriteType = {
+		name = "GFX_KAE_tac_bomber_equipment_0_medium"
+		texturefile = "gfx/interface/technologies/ARC-170_Starfighter.png"
+	}
+	SpriteType = {
+		name = "GFX_KAE_tac_bomber_equipment_1_medium"
+		texturefile = "gfx/interface/technologies/TIE_gt_Light_Bomber.png"
+	}
+	SpriteType = {
+		name = "GFX_KAE_tac_bomber_equipment_2_medium"
+		texturefile = "gfx/interface/technologies/Tie_Bomber.png"
+	}
+	SpriteType = {
+		name = "GFX_KAE_tac_bomber_equipment_3_medium"
+		texturefile = "gfx/interface/technologies/Tie_Bomber.png"
+	}
+	SpriteType = {
+		name = "GFX_KAE_jet_tac_bomber_equipment_1_medium"
+		texturefile = "gfx/interface/technologies/TIE_in_Interceptor.png"
+	}	
+	SpriteType = {
+		name = "GFX_KAE_jet_tac_bomber_equipment_2_medium"
+		texturefile = "gfx/interface/technologies/TIE_in_Interceptor.png"
+	}
+	
+	SpriteType = {
+		name = "GFX_KAE_strat_bomber_equipment_1_medium"
+		texturefile = "gfx/interface/technologies/TIE_ca_Punisher.png"
+	}
+	SpriteType = {
+		name = "GFX_KAE_strat_bomber_equipment_2_medium"
+		texturefile = "gfx/interface/technologies/XG-1.png"
+	}
+	SpriteType = {
+		name = "GFX_KAE_strat_bomber_equipment_3_medium"
+		texturefile = "gfx/interface/technologies/X4_Gunship.png"
+	}
+	SpriteType = {
+		name = "GFX_KAE_jet_strat_bomber_equipment_1_medium"
+		texturefile = "gfx/interface/technologies/TIE_it_Interdictor.png"
+	}
+##############
+
+	SpriteType = {
+		name = "GFX_LOT_fighter_equipment_0_medium"
+		texturefile = "gfx/interface/technologies/V-Wing.png"
+	}	
+	SpriteType = {
+		name = "GFX_LOT_fighter_equipment_1_medium"
+		texturefile = "gfx/interface/technologies/TIE_ln_Fighter.png"
+	}
+	SpriteType = {
+		name = "GFX_LOT_fighter_equipment_2_medium"
+		texturefile = "gfx/interface/technologies/TIE_in_Interceptor.png"
+	}	
+	SpriteType = {
+		name = "GFX_LOT_fighter_equipment_3_medium"
+		texturefile = "gfx/interface/technologies/TIE_sk_Striker.png"
+	}
+	SpriteType = {
+		name = "GFX_LOT_jet_fighter_equipment_1_medium"
+		texturefile = "gfx/interface/technologies/TIE_d_Defender.png"
+	}
+	SpriteType = {
+		name = "GFX_LOT_jet_fighter_equipment_2_medium"
+		texturefile = "gfx/interface/technologies/TIE_ph_Phantom.png"
+	}
+
+	SpriteType = {
+		name = "GFX_LOT_air_support_equipment_1_medium"
+		texturefile = "gfx/interface/technologies/TIE_sk_Striker.png"
+	}
+	SpriteType = {
+		name = "GFX_LOT_air_support_equipment_2_medium"
+		texturefile = "gfx/interface/technologies/TIE_gt_Light_Bomber.png"
+	}
+	SpriteType = {
+		name = "GFX_LOT_air_support_equipment_3_medium"
+		texturefile = "gfx/interface/technologies/TIE_ag_Aggressor.png"
+	}
+
+	SpriteType = {
+		name = "GFX_LOT_nav_bomber_equipment_1_medium"
+		texturefile = "gfx/interface/technologies/ARC-170_Starfighter.png"
+	}
+	SpriteType = {
+		name = "GFX_LOT_nav_bomber_equipment_2_medium"
+		texturefile = "gfx/interface/technologies/Tie_Bomber.png"
+	}
+	SpriteType = {
+		name = "GFX_LOT_nav_bomber_equipment_3_medium"
+		texturefile = "gfx/interface/technologies/TIE_ca_Punisher.png"
+	}	
+	
+	SpriteType = {
+		name = "GFX_LOT_heavy_fighter_equipment_1_medium"
+		texturefile = "gfx/interface/technologies/TIE_rb_Brute.png"
+	}
+	SpriteType = {
+		name = "GFX_LOT_heavy_fighter_equipment_2_medium"
+		texturefile = "gfx/interface/technologies/TIE_ad_Avenger.png"
+	}
+	SpriteType = {
+		name = "GFX_LOT_heavy_fighter_equipment_3_medium"
+		texturefile = "gfx/interface/technologies/TIE_hu_Hunter.png"
+	}
+	
+	SpriteType = {
+		name = "GFX_LOT_tac_bomber_equipment_0_medium"
+		texturefile = "gfx/interface/technologies/ARC-170_Starfighter.png"
+	}
+	SpriteType = {
+		name = "GFX_LOT_tac_bomber_equipment_1_medium"
+		texturefile = "gfx/interface/technologies/TIE_gt_Light_Bomber.png"
+	}
+	SpriteType = {
+		name = "GFX_LOT_tac_bomber_equipment_2_medium"
+		texturefile = "gfx/interface/technologies/Tie_Bomber.png"
+	}
+	SpriteType = {
+		name = "GFX_LOT_tac_bomber_equipment_3_medium"
+		texturefile = "gfx/interface/technologies/Tie_Bomber.png"
+	}
+	SpriteType = {
+		name = "GFX_LOT_jet_tac_bomber_equipment_1_medium"
+		texturefile = "gfx/interface/technologies/TIE_in_Interceptor.png"
+	}	
+	SpriteType = {
+		name = "GFX_LOT_jet_tac_bomber_equipment_2_medium"
+		texturefile = "gfx/interface/technologies/TIE_in_Interceptor.png"
+	}
+	
+	SpriteType = {
+		name = "GFX_LOT_strat_bomber_equipment_1_medium"
+		texturefile = "gfx/interface/technologies/TIE_ca_Punisher.png"
+	}
+	SpriteType = {
+		name = "GFX_LOT_strat_bomber_equipment_2_medium"
+		texturefile = "gfx/interface/technologies/XG-1.png"
+	}
+	SpriteType = {
+		name = "GFX_LOT_strat_bomber_equipment_3_medium"
+		texturefile = "gfx/interface/technologies/X4_Gunship.png"
+	}
+	SpriteType = {
+		name = "GFX_LOT_jet_strat_bomber_equipment_1_medium"
+		texturefile = "gfx/interface/technologies/TIE_it_Interdictor.png"
+	}
+##############
+
+	SpriteType = {
+		name = "GFX_SCA_fighter_equipment_0_medium"
+		texturefile = "gfx/interface/technologies/V-Wing.png"
+	}	
+	SpriteType = {
+		name = "GFX_SCA_fighter_equipment_1_medium"
+		texturefile = "gfx/interface/technologies/TIE_ln_Fighter.png"
+	}
+	SpriteType = {
+		name = "GFX_SCA_fighter_equipment_2_medium"
+		texturefile = "gfx/interface/technologies/TIE_in_Interceptor.png"
+	}	
+	SpriteType = {
+		name = "GFX_SCA_fighter_equipment_3_medium"
+		texturefile = "gfx/interface/technologies/TIE_sk_Striker.png"
+	}
+	SpriteType = {
+		name = "GFX_SCA_jet_fighter_equipment_1_medium"
+		texturefile = "gfx/interface/technologies/TIE_d_Defender.png"
+	}
+	SpriteType = {
+		name = "GFX_SCA_jet_fighter_equipment_2_medium"
+		texturefile = "gfx/interface/technologies/TIE_ph_Phantom.png"
+	}
+
+	SpriteType = {
+		name = "GFX_SCA_air_support_equipment_1_medium"
+		texturefile = "gfx/interface/technologies/TIE_sk_Striker.png"
+	}
+	SpriteType = {
+		name = "GFX_SCA_air_support_equipment_2_medium"
+		texturefile = "gfx/interface/technologies/TIE_gt_Light_Bomber.png"
+	}
+	SpriteType = {
+		name = "GFX_SCA_air_support_equipment_3_medium"
+		texturefile = "gfx/interface/technologies/TIE_ag_Aggressor.png"
+	}
+
+	SpriteType = {
+		name = "GFX_SCA_nav_bomber_equipment_1_medium"
+		texturefile = "gfx/interface/technologies/ARC-170_Starfighter.png"
+	}
+	SpriteType = {
+		name = "GFX_SCA_nav_bomber_equipment_2_medium"
+		texturefile = "gfx/interface/technologies/Tie_Bomber.png"
+	}
+	SpriteType = {
+		name = "GFX_SCA_nav_bomber_equipment_3_medium"
+		texturefile = "gfx/interface/technologies/TIE_ca_Punisher.png"
+	}	
+	
+	SpriteType = {
+		name = "GFX_SCA_heavy_fighter_equipment_1_medium"
+		texturefile = "gfx/interface/technologies/TIE_rb_Brute.png"
+	}
+	SpriteType = {
+		name = "GFX_SCA_heavy_fighter_equipment_2_medium"
+		texturefile = "gfx/interface/technologies/TIE_ad_Avenger.png"
+	}
+	SpriteType = {
+		name = "GFX_SCA_heavy_fighter_equipment_3_medium"
+		texturefile = "gfx/interface/technologies/TIE_hu_Hunter.png"
+	}
+	
+	SpriteType = {
+		name = "GFX_SCA_tac_bomber_equipment_0_medium"
+		texturefile = "gfx/interface/technologies/ARC-170_Starfighter.png"
+	}
+	SpriteType = {
+		name = "GFX_SCA_tac_bomber_equipment_1_medium"
+		texturefile = "gfx/interface/technologies/TIE_gt_Light_Bomber.png"
+	}
+	SpriteType = {
+		name = "GFX_SCA_tac_bomber_equipment_2_medium"
+		texturefile = "gfx/interface/technologies/Tie_Bomber.png"
+	}
+	SpriteType = {
+		name = "GFX_SCA_tac_bomber_equipment_3_medium"
+		texturefile = "gfx/interface/technologies/Tie_Bomber.png"
+	}
+	SpriteType = {
+		name = "GFX_SCA_jet_tac_bomber_equipment_1_medium"
+		texturefile = "gfx/interface/technologies/TIE_in_Interceptor.png"
+	}	
+	SpriteType = {
+		name = "GFX_SCA_jet_tac_bomber_equipment_2_medium"
+		texturefile = "gfx/interface/technologies/TIE_in_Interceptor.png"
+	}
+	
+	SpriteType = {
+		name = "GFX_SCA_strat_bomber_equipment_1_medium"
+		texturefile = "gfx/interface/technologies/TIE_ca_Punisher.png"
+	}
+	SpriteType = {
+		name = "GFX_SCA_strat_bomber_equipment_2_medium"
+		texturefile = "gfx/interface/technologies/XG-1.png"
+	}
+	SpriteType = {
+		name = "GFX_SCA_strat_bomber_equipment_3_medium"
+		texturefile = "gfx/interface/technologies/X4_Gunship.png"
+	}
+	SpriteType = {
+		name = "GFX_SCA_jet_strat_bomber_equipment_1_medium"
+		texturefile = "gfx/interface/technologies/TIE_it_Interdictor.png"
+	}
+##############
+
+	SpriteType = {
+		name = "GFX_MON_fighter_equipment_0_medium"
+		texturefile = "gfx/interface/technologies/V-Wing.png"
+	}	
+	SpriteType = {
+		name = "GFX_MON_fighter_equipment_1_medium"
+		texturefile = "gfx/interface/technologies/TIE_ln_Fighter.png"
+	}
+	SpriteType = {
+		name = "GFX_MON_fighter_equipment_2_medium"
+		texturefile = "gfx/interface/technologies/TIE_in_Interceptor.png"
+	}	
+	SpriteType = {
+		name = "GFX_MON_fighter_equipment_3_medium"
+		texturefile = "gfx/interface/technologies/TIE_sk_Striker.png"
+	}
+	SpriteType = {
+		name = "GFX_MON_jet_fighter_equipment_1_medium"
+		texturefile = "gfx/interface/technologies/TIE_d_Defender.png"
+	}
+	SpriteType = {
+		name = "GFX_MON_jet_fighter_equipment_2_medium"
+		texturefile = "gfx/interface/technologies/TIE_ph_Phantom.png"
+	}
+
+	SpriteType = {
+		name = "GFX_MON_air_support_equipment_1_medium"
+		texturefile = "gfx/interface/technologies/TIE_sk_Striker.png"
+	}
+	SpriteType = {
+		name = "GFX_MON_air_support_equipment_2_medium"
+		texturefile = "gfx/interface/technologies/TIE_gt_Light_Bomber.png"
+	}
+	SpriteType = {
+		name = "GFX_MON_air_support_equipment_3_medium"
+		texturefile = "gfx/interface/technologies/TIE_ag_Aggressor.png"
+	}
+
+	SpriteType = {
+		name = "GFX_MON_nav_bomber_equipment_1_medium"
+		texturefile = "gfx/interface/technologies/ARC-170_Starfighter.png"
+	}
+	SpriteType = {
+		name = "GFX_MON_nav_bomber_equipment_2_medium"
+		texturefile = "gfx/interface/technologies/Tie_Bomber.png"
+	}
+	SpriteType = {
+		name = "GFX_MON_nav_bomber_equipment_3_medium"
+		texturefile = "gfx/interface/technologies/TIE_ca_Punisher.png"
+	}	
+	
+	SpriteType = {
+		name = "GFX_MON_heavy_fighter_equipment_1_medium"
+		texturefile = "gfx/interface/technologies/TIE_rb_Brute.png"
+	}
+	SpriteType = {
+		name = "GFX_MON_heavy_fighter_equipment_2_medium"
+		texturefile = "gfx/interface/technologies/TIE_ad_Avenger.png"
+	}
+	SpriteType = {
+		name = "GFX_MON_heavy_fighter_equipment_3_medium"
+		texturefile = "gfx/interface/technologies/TIE_hu_Hunter.png"
+	}
+	
+	SpriteType = {
+		name = "GFX_MON_tac_bomber_equipment_0_medium"
+		texturefile = "gfx/interface/technologies/ARC-170_Starfighter.png"
+	}
+	SpriteType = {
+		name = "GFX_MON_tac_bomber_equipment_1_medium"
+		texturefile = "gfx/interface/technologies/TIE_gt_Light_Bomber.png"
+	}
+	SpriteType = {
+		name = "GFX_MON_tac_bomber_equipment_2_medium"
+		texturefile = "gfx/interface/technologies/Tie_Bomber.png"
+	}
+	SpriteType = {
+		name = "GFX_MON_tac_bomber_equipment_3_medium"
+		texturefile = "gfx/interface/technologies/Tie_Bomber.png"
+	}
+	SpriteType = {
+		name = "GFX_MON_jet_tac_bomber_equipment_1_medium"
+		texturefile = "gfx/interface/technologies/TIE_in_Interceptor.png"
+	}	
+	SpriteType = {
+		name = "GFX_MON_jet_tac_bomber_equipment_2_medium"
+		texturefile = "gfx/interface/technologies/TIE_in_Interceptor.png"
+	}
+	
+	SpriteType = {
+		name = "GFX_MON_strat_bomber_equipment_1_medium"
+		texturefile = "gfx/interface/technologies/TIE_ca_Punisher.png"
+	}
+	SpriteType = {
+		name = "GFX_MON_strat_bomber_equipment_2_medium"
+		texturefile = "gfx/interface/technologies/XG-1.png"
+	}
+	SpriteType = {
+		name = "GFX_MON_strat_bomber_equipment_3_medium"
+		texturefile = "gfx/interface/technologies/X4_Gunship.png"
+	}
+	SpriteType = {
+		name = "GFX_MON_jet_strat_bomber_equipment_1_medium"
+		texturefile = "gfx/interface/technologies/TIE_it_Interdictor.png"
+	}
+##############
+
+}

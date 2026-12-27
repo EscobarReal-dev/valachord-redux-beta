@@ -1,0 +1,36 @@
+state={
+	id=253
+	name="STATE_253"
+
+	state_category = town
+
+	resources = {
+		oil = 33
+		steel = 12
+	}
+
+	history={
+		owner = GRG
+		add_core_of = GRG
+		add_claim_by = MDP
+		buildings = {
+			infrastructure = 2
+			industrial_complex = 2
+			arms_factory = 1
+			air_base = 1
+			13126 = {
+				naval_base = 2
+			}
+		}
+		victory_points = { 13123 5 }
+		victory_points = { 13126 1 }
+	}
+	
+
+	provinces={
+		13126 13115 13127 13128 13129 13118 13123 13122
+	}
+	manpower=549123
+	buildings_max_level_factor=1.000
+	local_supplies=0.000
+}

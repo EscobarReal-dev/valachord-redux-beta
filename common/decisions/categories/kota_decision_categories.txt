@@ -1,0 +1,152 @@
+the_kamino_strategy = {
+	
+	icon = GFX_Decision_Category_Icon_Rebel
+	picture = GFX_decision_category_kamino_strategy
+
+	scripted_gui = KOT_kamino_strategy_ui
+	visible_when_empty = yes
+	priority = 10
+	allowed = {
+		tag = KOT
+	}
+	visible = {
+		has_completed_focus = kot_kamino_strategy
+	}
+}
+rothana_vote = {
+	icon = GFX_Decision_Category_Icon_Rebel
+	picture = GFX_decision_category_rothana
+	priority = 10
+	allowed = {
+		tag = KOT
+	}
+	visible = {
+		has_country_flag = rothana_go
+	}
+}
+
+lobby_for_cala_cruisers = {
+	icon = GFX_Decision_Category_Icon_Dockyard
+	picture = GFX_decision_category_mc75_picture
+	priority = 8
+	allowed = {
+		tag = KOT
+	}
+	visible = {
+		has_completed_focus = kot_lobby_for_cala_cruisers
+	}
+}
+
+kam_communications_blackout = {
+	icon = GFX_Decision_Category_Icon_Datapad
+	picture = GFX_decision_category_rothana
+	priority = 10
+	allowed = {
+		OR = {
+			tag = KOT
+			tag = EMP
+			tag = KAM
+		}
+	}
+	visible = {
+		always = yes
+	}
+}
+
+search_for_survivors = {
+	icon = GFX_Decision_Category_Icon_Anakin_Lightsaber
+	picture = GFX_decision_category_rothana
+	priority = 7
+	allowed = {
+		OR = {
+			tag = KOT
+		}
+	}
+	visible = {
+		has_completed_focus = kot_rebel_saboteur_program
+	}
+}
+
+rein_in_local_cells = {
+	icon = GFX_Decision_Category_Icon_Fleetrooper
+	#picture = GFX_decision_category_rothana
+	priority = 7
+	allowed = {
+		OR = {
+			tag = KOT
+		}
+	}
+	visible = {
+		
+	}
+}
+
+KOT_raiding_decisions = {
+	icon = GFX_Decision_Category_Icon_Blaster_Crate
+	picture = GFX_decision_category_imperial_starpath_unit
+	priority = 10
+	allowed = {
+		OR = {
+			tag = KOT
+		}
+	}
+	visible = {
+		has_completed_focus = kot_lone_jedi
+	}
+}
+
+KOT_cloning_decisions = {
+	icon = GFX_Decision_Category_Icon_Cloning_Tube
+	picture = GFX_decision_category_clone_trooper_helmet
+
+	scripted_gui = KOT_cloning_ui
+	priority = 10
+	allowed = {
+		OR = {
+			tag = KOT
+		}
+	}
+	visible = {
+		has_idea = KOT_limited_cloning
+	}
+	visible_when_empty = yes
+}
+
+outer_rim_commonwealth_decisions = {
+	icon = GFX_Decision_Category_Icon_Rebel
+	picture = GFX_decision_outer_rim_commonwealth
+	priority = 10
+	allowed = {
+		tag = KOT
+	}
+	visible = {
+		always = no
+	}
+}
+
+allies_along_rim_decisions = {
+	icon = GFX_Decision_Category_Icon_Rebel
+	picture = GFX_decision_category_turbolaser_tower
+	priority = 10
+	allowed = {
+		tag = KOT
+	}
+	visible = {
+		has_completed_focus = kot_allies_along_rim
+		NOT = {
+			has_war_with = EMP
+		}
+	}
+}
+
+commonwealth_senate_decisions = {
+	icon = GFX_Decision_Category_Icon_Rebel
+	picture = GFX_decision_category_senate_pod
+	priority = 10
+	allowed = {
+		tag = KOT
+	}
+	visible = {
+		has_completed_focus = kot_political_manuevering
+	}
+}

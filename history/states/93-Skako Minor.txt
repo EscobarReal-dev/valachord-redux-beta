@@ -1,0 +1,24 @@
+state={
+	id=93
+	name="STATE_93"
+	provinces={
+		32 70 482 619 703 833 840 894 1329 1332 1335 1337 1342 
+	}
+	history = {
+		owner = EMP
+		add_core_of = EMP
+		add_core_of = FED
+		buildings = {
+			infrastructure = 1
+			synthetic_refinery = 2
+			619 = {
+				naval_base = 2
+				coastal_bunker = 1
+			}
+		}
+		victory_points = { 619 1 }
+	}
+	manpower=1327
+	state_category = town
+	buildings_max_level_factor=1.000
+}

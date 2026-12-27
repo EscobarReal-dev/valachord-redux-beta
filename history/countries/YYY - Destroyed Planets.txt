@@ -1,0 +1,30 @@
+﻿capital = 17
+
+set_politics = {
+	ruling_party = neutrality
+	last_election = "992.3.5"
+	election_frequency = 48
+	elections_allowed = no
+}
+
+set_popularities = {
+	neutrality = 100
+}
+
+set_convoys = 0
+
+set_research_slots = 0
+
+set_stability = 0
+set_war_support = 0
+
+add_ideas = {
+	disarmed_nation
+	closed_economy
+	undisturbed_isolation
+	pile_of_rocks
+}
+
+set_country_flag = unclaimed_territories
+
+recruit_character = ZZZ_pile_of_rocks

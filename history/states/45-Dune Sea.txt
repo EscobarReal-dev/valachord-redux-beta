@@ -1,0 +1,23 @@
+state={
+	id=45
+	name="STATE_45"
+	provinces={
+		422 1029 1541 1547 2076 13079 13080 13081 13082 13083 13090 13091 13092 13093 13100 
+	}
+	resources = {
+		steel = 2
+		chromium = 1
+		aluminium = 8
+	}
+	history = {
+		owner = DKJ
+		buildings = {
+			infrastructure = 1
+		}
+		victory_points = { 1029 5 }
+		victory_points = { 2076 3 }
+	}
+	manpower=17875
+	state_category=rural
+	buildings_max_level_factor=1.000
+}

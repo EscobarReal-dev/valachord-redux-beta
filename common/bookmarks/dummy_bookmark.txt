@@ -1,0 +1,51 @@
+bookmarks = {
+	bookmark = {
+		name = "EMPIRE_AT_WAR_NAME"
+		desc = "EMPIRE_AT_WAR_DESC"
+		date = 1000.1.1.12
+		picture = "GFX_select_date_1939"
+		default_country = "ALD"
+		default = yes
+		
+		"EMP"={
+			history = "OTHER_GATHERING_STORM_DESC"
+		}
+		"ALD"={
+			history = "OTHER_GATHERING_STORM_DESC"
+		}
+		"CHA"={
+			history = "OTHER_GATHERING_STORM_DESC"
+		}
+		"PAR"={
+			history = "OTHER_GATHERING_STORM_DESC"
+		}
+		"CRL"={
+			history = "OTHER_GATHERING_STORM_DESC"
+		}
+		"BLS"={
+			history = "OTHER_GATHERING_STORM_DESC"
+		}
+		"HUT"={
+			history = "OTHER_GATHERING_STORM_DESC"
+		}
+		
+		"---"={
+			history = "OTHER_GATHERING_STORM_DESC"
+		}
+		
+		
+		# MINOR NATIONS #
+		"CLR" = {
+			minor = yes
+			history = "OTHER_GATHERING_STORM_DESC"
+		}
+		"CHS" = {
+			minor = yes
+			history = "OTHER_GATHERING_STORM_DESC"
+		}
+		effect = {
+			randomize_weather = 22345 # <- Obligatory in every bookmark !
+			#123 = { rain_light = yes }
+		}
+	}
+}

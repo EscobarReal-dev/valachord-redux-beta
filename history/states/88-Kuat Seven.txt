@@ -1,0 +1,22 @@
+state={
+	id=88
+	name="STATE_88"
+	provinces={
+		111 622 870 1000 1449 1452 1459 
+	}
+	resources = {
+		steel = 4
+	}
+	history = {
+		owner = EMP
+		add_core_of = EMP
+		buildings = {
+			infrastructure = 2
+			industrial_complex = 3
+		}
+		victory_points = { 870 3 }
+	}
+	manpower=5478232
+	state_category = city
+	buildings_max_level_factor=1.000
+}

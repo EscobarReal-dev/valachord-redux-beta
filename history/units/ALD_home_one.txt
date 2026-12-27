@@ -1,0 +1,22 @@
+﻿units = {
+	##### NAVAL UNITS #####
+	fleet = {
+		name = "Home One"			
+		naval_base = 726 # Clydebank
+		task_force = {
+			name = "Home One"
+			location = 726 # Clydebank
+			ship = {
+				name = "Home One"
+				definition = battle_cruiser
+				equipment = {
+					ship_hull_heavy_4 = {
+						amount = 1
+						owner = ZZZ
+						version_name = "MC80 Home One"
+					}
+				}
+			}
+		}
+	}
+}

@@ -1,0 +1,1671 @@
+#UPGRADE_RANDOM_STATE_DECMOD = {
+#	random_owned_controlled_state = {
+#		limit = {
+#			is_core_of = PREV
+#			not = {
+#				has_state_category = small_island
+#			}
+#		}
+#		state_category_up = yes
+#	}
+#}
+################################################################################################
+################################################################################################
+################################################################################################
+################################################################################################
+################################################################################################
+################################################################################################
+BUILD_FACTORIES_SLOT_1_DECMOD = {
+	random_owned_controlled_state = {
+		limit = {
+			is_core_of = PREV
+			impassable = no
+			free_building_slots = {
+				building = industrial_complex
+				size > 0
+				include_locked = yes
+			}
+		}
+		add_extra_state_shared_building_slots = 1
+	}
+}
+BUILD_FACTORIES_SLOT_2_DECMOD = {
+	random_owned_controlled_state = {
+		limit = {
+			is_core_of = PREV
+			impassable = no
+			free_building_slots = {
+				building = industrial_complex
+				size > 1
+				include_locked = yes
+			}
+		}
+		add_extra_state_shared_building_slots = 2
+	}
+}
+BUILD_FACTORIES_SLOT_3_DECMOD = {
+	random_owned_controlled_state = {
+		limit = {
+			is_core_of = PREV
+			impassable = no
+			free_building_slots = {
+				building = industrial_complex
+				size > 2
+				include_locked = yes
+			}
+		}
+		add_extra_state_shared_building_slots = 3
+	}
+}
+################################################################################################
+################################################################################################
+################################################################################################
+################################################################################################
+################################################################################################
+################################################################################################
+BUILD_FACTORIES_CIVILIAN_1_STATE_DECMOD = {
+	if = {
+		limit = {
+			free_building_slots = {
+				building = industrial_complex
+				size > 0
+				include_locked = yes
+			}
+		}
+		add_extra_state_shared_building_slots = 1
+		add_building_construction = {
+			type = industrial_complex
+			level = 1
+			instant_build = yes
+		}
+	}
+	else = {
+		PREV = {
+			add_offsite_building = { type = industrial_complex level = 1 }
+		}
+	}
+}
+BUILD_FACTORIES_CIVILIAN_2_STATE_DECMOD = {
+	if = {
+		limit = {
+			free_building_slots = {
+				building = industrial_complex
+				size > 1
+				include_locked = yes
+			}
+		}
+		add_extra_state_shared_building_slots = 2
+		add_building_construction = {
+			type = industrial_complex
+			level = 2
+			instant_build = yes
+		}
+	}
+	else = {
+		PREV = {
+			add_offsite_building = { type = industrial_complex level = 2 }
+		}
+	}
+}
+BUILD_FACTORIES_CIVILIAN_3_STATE_DECMOD = {
+	if = {
+		limit = {
+			free_building_slots = {
+				building = industrial_complex
+				size > 2
+				include_locked = yes
+			}
+		}
+		add_extra_state_shared_building_slots = 3
+		add_building_construction = {
+			type = industrial_complex
+			level = 3
+			instant_build = yes
+		}
+	}
+	else = {
+		PREV = {
+			add_offsite_building = { type = industrial_complex level = 3 }
+		}
+	}
+}
+BUILD_FACTORIES_CIVILIAN_4_STATE_DECMOD = {
+	if = {
+		limit = {
+			free_building_slots = {
+				building = industrial_complex
+				size > 3
+				include_locked = yes
+			}
+		}
+		add_extra_state_shared_building_slots = 4
+		add_building_construction = {
+			type = industrial_complex
+			level = 4
+			instant_build = yes
+		}
+	}
+	else = {
+		PREV = {
+			add_offsite_building = { type = industrial_complex level = 4 }
+		}
+	}
+}
+BUILD_FACTORIES_CIVILIAN_1_DECMOD = {
+	if = {
+		limit = {
+			any_owned_state = {
+				is_controlled_by = PREV
+				is_core_of = PREV
+				impassable = no
+				free_building_slots = {
+					building = industrial_complex
+					size > 0
+					include_locked = yes
+				}
+			}
+		}
+		random_owned_controlled_state = {
+			limit = {
+				is_core_of = PREV
+				impassable = no
+				free_building_slots = {
+					building = industrial_complex
+					size > 0
+					include_locked = yes
+				}
+			}
+			add_extra_state_shared_building_slots = 1
+			add_building_construction = {
+				type = industrial_complex
+				level = 1
+				instant_build = yes
+			}
+		}
+	}
+	else = {
+		add_offsite_building = { type = industrial_complex level = 1 }
+	}
+}
+BUILD_FACTORIES_CIVILIAN_2_DECMOD = {
+	if = {
+		limit = {
+			any_owned_state = {
+				is_controlled_by = PREV
+				is_core_of = PREV
+				impassable = no
+				free_building_slots = {
+					building = industrial_complex
+					size > 1
+					include_locked = yes
+				}
+			}
+		}
+		random_owned_controlled_state = {
+			limit = {
+				is_core_of = PREV
+				impassable = no
+				free_building_slots = {
+					building = industrial_complex
+					size > 1
+					include_locked = yes
+				}
+			}
+			add_extra_state_shared_building_slots = 2
+			add_building_construction = {
+				type = industrial_complex
+				level = 2
+				instant_build = yes
+			}
+		}
+	}
+	else = {
+		add_offsite_building = { type = industrial_complex level = 2 }
+	}
+}
+BUILD_FACTORIES_CIVILIAN_3_DECMOD = {
+	if = {
+		limit = {
+			any_owned_state = {
+				is_controlled_by = PREV
+				is_core_of = PREV
+				impassable = no
+				free_building_slots = {
+					building = industrial_complex
+					size > 2
+					include_locked = yes
+				}
+			}
+		}
+		random_owned_controlled_state = {
+			limit = {
+				is_core_of = PREV
+				impassable = no
+				free_building_slots = {
+					building = industrial_complex
+					size > 2
+					include_locked = yes
+				}
+			}
+			add_extra_state_shared_building_slots = 3
+			add_building_construction = {
+				type = industrial_complex
+				level = 3
+				instant_build = yes
+			}
+		}
+	}
+	else = {
+		add_offsite_building = { type = industrial_complex level = 3 }
+	}
+}
+################################################################################################
+################################################################################################
+################################################################################################
+################################################################################################
+################################################################################################
+################################################################################################
+BUILD_FACTORIES_DOCKYARD_1_STATE_DECMOD = {
+	if = {
+		limit = {
+			free_building_slots = {
+				building = dockyard
+				size > 0
+				include_locked = yes
+			}
+		}
+		add_extra_state_shared_building_slots = 1
+		add_building_construction = {
+			type = dockyard
+			level = 1
+			instant_build = yes
+		}
+	}
+	else = {
+		PREV = {
+			add_offsite_building = { type = dockyard level = 1 }
+		}
+	}
+}
+BUILD_FACTORIES_DOCKYARD_2_STATE_DECMOD = {
+	if = {
+		limit = {
+			free_building_slots = {
+				building = dockyard
+				size > 1
+				include_locked = yes
+			}
+		}
+		add_extra_state_shared_building_slots = 2
+		add_building_construction = {
+			type = dockyard
+			level = 2
+			instant_build = yes
+		}
+	}
+	else = {
+		PREV = {
+			add_offsite_building = { type = dockyard level = 2 }
+		}
+	}
+}
+BUILD_FACTORIES_DOCKYARD_3_STATE_DECMOD = {
+	if = {
+		limit = {
+			free_building_slots = {
+				building = dockyard
+				size > 2
+				include_locked = yes
+			}
+		}
+		add_extra_state_shared_building_slots = 3
+		add_building_construction = {
+			type = dockyard
+			level = 3
+			instant_build = yes
+		}
+	}
+	else = {
+		PREV = {
+			add_offsite_building = { type = dockyard level = 3 }
+		}
+	}
+}
+BUILD_FACTORIES_DOCKYARD_1_DECMOD = {
+	if = {
+		limit = {
+			any_owned_state = {
+				is_controlled_by = PREV
+				is_core_of = PREV
+				impassable = no
+				free_building_slots = {
+					building = dockyard
+					size > 0
+					include_locked = yes
+				}
+			}
+		}
+		random_owned_controlled_state = {
+			limit = {
+				is_core_of = PREV
+				impassable = no
+				free_building_slots = {
+					building = dockyard
+					size > 0
+					include_locked = yes
+				}
+			}
+			add_extra_state_shared_building_slots = 1
+			add_building_construction = {
+				type = dockyard
+				level = 1
+				instant_build = yes
+			}
+		}
+	}
+	else = {
+		add_offsite_building = { type = dockyard level = 1 }
+	}
+}
+BUILD_FACTORIES_DOCKYARD_2_DECMOD = {
+	if = {
+		limit = {
+			any_owned_state = {
+				is_controlled_by = PREV
+				is_core_of = PREV
+				impassable = no
+				free_building_slots = {
+					building = dockyard
+					size > 1
+					include_locked = yes
+				}
+			}
+		}
+		random_owned_controlled_state = {
+			limit = {
+				is_core_of = PREV
+				impassable = no
+				free_building_slots = {
+					building = dockyard
+					size > 1
+					include_locked = yes
+				}
+			}
+			add_extra_state_shared_building_slots = 2
+			add_building_construction = {
+				type = dockyard
+				level = 2
+				instant_build = yes
+			}
+		}
+	}
+	else = {
+		add_offsite_building = { type = dockyard level = 2 }
+	}
+}
+BUILD_FACTORIES_DOCKYARD_3_DECMOD = {
+	if = {
+		limit = {
+			any_owned_state = {
+				is_controlled_by = PREV
+				is_core_of = PREV
+				impassable = no
+				free_building_slots = {
+					building = dockyard
+					size > 2
+					include_locked = yes
+				}
+			}
+		}
+		random_owned_controlled_state = {
+			limit = {
+				is_core_of = PREV
+				impassable = no
+				free_building_slots = {
+					building = dockyard
+					size > 2
+					include_locked = yes
+				}
+			}
+			add_extra_state_shared_building_slots = 3
+			add_building_construction = {
+				type = dockyard
+				level = 3
+				instant_build = yes
+			}
+		}
+	}
+	else = {
+		add_offsite_building = { type = dockyard level = 3 }
+	}
+}
+################################################################################################
+################################################################################################
+################################################################################################
+################################################################################################
+################################################################################################
+################################################################################################
+BUILD_FACTORIES_MILITARY_1_STATE_DECMOD = {
+	if = {
+		limit = {
+			free_building_slots = {
+				building = arms_factory
+				size > 0
+				include_locked = yes
+			}
+		}
+		add_extra_state_shared_building_slots = 1
+		add_building_construction = {
+			type = arms_factory
+			level = 1
+			instant_build = yes
+		}
+	}
+	else = {
+		PREV = {
+			add_offsite_building = { type = arms_factory level = 1 }
+		}
+	}
+}
+BUILD_FACTORIES_MILITARY_2_STATE_DECMOD = {
+	if = {
+		limit = {
+			free_building_slots = {
+				building = arms_factory
+				size > 1
+				include_locked = yes
+			}
+		}
+		add_extra_state_shared_building_slots = 2
+		add_building_construction = {
+			type = arms_factory
+			level = 2
+			instant_build = yes
+		}
+	}
+	else = {
+		PREV = {
+			add_offsite_building = { type = arms_factory level = 2 }
+		}
+	}
+}
+BUILD_FACTORIES_MILITARY_3_STATE_DECMOD = {
+	if = {
+		limit = {
+			free_building_slots = {
+				building = arms_factory
+				size > 2
+				include_locked = yes
+			}
+		}
+		add_extra_state_shared_building_slots = 3
+		add_building_construction = {
+			type = arms_factory
+			level = 3
+			instant_build = yes
+		}
+	}
+	else = {
+		PREV = {
+			add_offsite_building = { type = arms_factory level = 3 }
+		}
+	}
+}
+BUILD_FACTORIES_MILITARY_4_STATE_DECMOD = {
+	if = {
+		limit = {
+			free_building_slots = {
+				building = arms_factory
+				size > 3
+				include_locked = yes
+			}
+		}
+		add_extra_state_shared_building_slots = 4
+		add_building_construction = {
+			type = arms_factory
+			level = 4
+			instant_build = yes
+		}
+	}
+	else = {
+		PREV = {
+			add_offsite_building = { type = arms_factory level = 4 }
+		}
+	}
+}
+BUILD_FACTORIES_MILITARY_1_DECMOD = {
+	if = {
+		limit = {
+			any_owned_state = {
+				is_controlled_by = PREV
+				is_core_of = PREV
+				impassable = no
+				free_building_slots = {
+					building = arms_factory
+					size > 0
+					include_locked = yes
+				}
+			}
+		}
+		random_owned_controlled_state = {
+			limit = {
+				is_core_of = PREV
+				impassable = no
+				free_building_slots = {
+					building = arms_factory
+					size > 0
+					include_locked = yes
+				}
+			}
+			add_extra_state_shared_building_slots = 1
+			add_building_construction = {
+				type = arms_factory
+				level = 1
+				instant_build = yes
+			}
+		}
+	}
+	else = {
+		add_offsite_building = { type = arms_factory level = 1 }
+	}
+}
+BUILD_FACTORIES_MILITARY_2_DECMOD = {
+	if = {
+		limit = {
+			any_owned_state = {
+				is_controlled_by = PREV
+				is_core_of = PREV
+				impassable = no
+				free_building_slots = {
+					building = arms_factory
+					size > 1
+					include_locked = yes
+				}
+			}
+		}
+		random_owned_controlled_state = {
+			limit = {
+				is_core_of = PREV
+				impassable = no
+				free_building_slots = {
+					building = arms_factory
+					size > 1
+					include_locked = yes
+				}
+			}
+			add_extra_state_shared_building_slots = 2
+			add_building_construction = {
+				type = arms_factory
+				level = 2
+				instant_build = yes
+			}
+		}
+	}
+	else = {
+		add_offsite_building = { type = arms_factory level = 2 }
+	}
+}
+BUILD_FACTORIES_MILITARY_3_DECMOD = {
+	if = {
+		limit = {
+			any_owned_state = {
+				is_controlled_by = PREV
+				is_core_of = PREV
+				impassable = no
+				free_building_slots = {
+					building = arms_factory
+					size > 2
+					include_locked = yes
+				}
+			}
+		}
+		random_owned_controlled_state = {
+			limit = {
+				is_core_of = PREV
+				impassable = no
+				free_building_slots = {
+					building = arms_factory
+					size > 2
+					include_locked = yes
+				}
+			}
+			add_extra_state_shared_building_slots = 3
+			add_building_construction = {
+				type = arms_factory
+				level = 3
+				instant_build = yes
+			}
+		}
+	}
+	else = {
+		add_offsite_building = { type = arms_factory level = 3 }
+	}
+}
+################################################################################################
+################################################################################################
+################################################################################################
+################################################################################################
+################################################################################################
+################################################################################################
+BUILD_FACTORIES_SYNTH_1_STATE_DECMOD = {
+	if = {
+		limit = {
+			free_building_slots = {
+				building = synthetic_refinery
+				size > 0
+				include_locked = yes
+			}
+		}
+		add_extra_state_shared_building_slots = 1
+		add_building_construction = {
+			type = synthetic_refinery
+			level = 1
+			instant_build = yes
+		}
+	}
+	else = {
+		PREV = {
+			add_offsite_building = { type = synthetic_refinery level = 1 }
+		}
+	}
+}
+BUILD_FACTORIES_SYNTH_2_STATE_DECMOD = {
+	if = {
+		limit = {
+			free_building_slots = {
+				building = synthetic_refinery
+				size > 1
+				include_locked = yes
+			}
+		}
+		add_extra_state_shared_building_slots = 2
+		add_building_construction = {
+			type = synthetic_refinery
+			level = 2
+			instant_build = yes
+		}
+	}
+	else = {
+		PREV = {
+			add_offsite_building = { type = synthetic_refinery level = 2 }
+		}
+	}
+}
+BUILD_FACTORIES_SYNTH_2_STATE_DECMOD = {
+	if = {
+		limit = {
+			free_building_slots = {
+				building = synthetic_refinery
+				size > 2
+				include_locked = yes
+			}
+		}
+		add_extra_state_shared_building_slots = 3
+		add_building_construction = {
+			type = synthetic_refinery
+			level = 3
+			instant_build = yes
+		}
+	}
+	else = {
+		PREV = {
+			add_offsite_building = { type = synthetic_refinery level = 3 }
+		}
+	}
+}
+BUILD_FACTORIES_SYNTH_1_DECMOD = {
+	if = {
+		limit = {
+			any_owned_state = {
+				is_controlled_by = PREV
+				is_core_of = PREV
+				impassable = no
+				free_building_slots = {
+					building = synthetic_refinery
+					size > 0
+					include_locked = yes
+				}
+			}
+		}
+		random_owned_controlled_state = {
+			limit = {
+				is_core_of = PREV
+				impassable = no
+				free_building_slots = {
+					building = synthetic_refinery
+					size > 0
+					include_locked = yes
+				}
+			}
+			add_extra_state_shared_building_slots = 1
+			add_building_construction = {
+				type = synthetic_refinery
+				level = 1
+				instant_build = yes
+			}
+		}
+	}
+	else = {
+		add_offsite_building = { type = synthetic_refinery level = 1 }
+	}
+}
+BUILD_FACTORIES_SYNTH_2_DECMOD = {
+	if = {
+		limit = {
+			any_owned_state = {
+				is_controlled_by = PREV
+				is_core_of = PREV
+				impassable = no
+				free_building_slots = {
+					building = synthetic_refinery
+					size > 1
+					include_locked = yes
+				}
+			}
+		}
+		random_owned_controlled_state = {
+			limit = {
+				is_core_of = PREV
+				impassable = no
+				free_building_slots = {
+					building = synthetic_refinery
+					size > 1
+					include_locked = yes
+				}
+			}
+			add_extra_state_shared_building_slots = 2
+			add_building_construction = {
+				type = synthetic_refinery
+				level = 2
+				instant_build = yes
+			}
+		}
+	}
+	else = {
+		add_offsite_building = { type = synthetic_refinery level = 2 }
+	}
+}
+BUILD_FACTORIES_SYNTH_3_DECMOD = {
+	if = {
+		limit = {
+			any_owned_state = {
+				is_controlled_by = PREV
+				is_core_of = PREV
+				impassable = no
+				free_building_slots = {
+					building = synthetic_refinery
+					size > 2
+					include_locked = yes
+				}
+			}
+		}
+		random_owned_controlled_state = {
+			limit = {
+				is_core_of = PREV
+				impassable = no
+				free_building_slots = {
+					building = synthetic_refinery
+					size > 2
+					include_locked = yes
+				}
+			}
+			add_extra_state_shared_building_slots = 3
+			add_building_construction = {
+				type = synthetic_refinery
+				level = 3
+				instant_build = yes
+			}
+		}
+	}
+	else = {
+		add_offsite_building = { type = synthetic_refinery level = 3 }
+	}
+}
+################################################################################################
+################################################################################################
+################################################################################################
+################################################################################################
+################################################################################################
+################################################################################################
+BUILD_FACTORIES_INFRASTRUCTURE_1_STATE_DECMOD = {
+	if = {
+		limit = {
+			infrastructure < 5
+		}
+		add_building_construction = {
+			type = infrastructure
+			level = 1
+			instant_build = yes
+		}
+	}
+}
+BUILD_FACTORIES_INFRASTRUCTURE_2_STATE_DECMOD = {
+	if = {
+		limit = {
+			infrastructure < 4
+		}
+		add_building_construction = {
+			type = infrastructure
+			level = 2
+			instant_build = yes
+		}
+	}
+	else_if = {
+		limit = {
+			infrastructure > 3
+			infrastructure < 5
+		}
+		add_building_construction = {
+			type = infrastructure
+			level = 1
+			instant_build = yes
+		}
+	}
+}
+BUILD_FACTORIES_INFRASTRUCTURE_3_STATE_DECMOD = {
+	if = {
+		limit = {
+			infrastructure > 1
+			infrastructure < 3
+		}
+		add_building_construction = {
+			type = infrastructure
+			level = 3
+			instant_build = yes
+		}
+	}
+	else_if = {
+		limit = {
+			infrastructure > 2
+			infrastructure < 4
+		}
+		add_building_construction = {
+			type = infrastructure
+			level = 2
+			instant_build = yes
+		}
+	}
+	else_if = {
+		limit = {
+			infrastructure > 3
+			infrastructure < 5
+		}
+		add_building_construction = {
+			type = infrastructure
+			level = 1
+			instant_build = yes
+		}
+	}
+}
+BUILD_FACTORIES_INFRASTRUCTURE_4_STATE_DECMOD = {
+	if = {
+		limit = {
+			infrastructure > 0
+			infrastructure < 2
+		}
+		add_building_construction = {
+			type = infrastructure
+			level = 4
+			instant_build = yes
+		}
+	}
+	else_if = {
+		limit = {
+			infrastructure > 1
+			infrastructure < 3
+		}
+		add_building_construction = {
+			type = infrastructure
+			level = 3
+			instant_build = yes
+		}
+	}
+	else_if = {
+		limit = {
+			infrastructure > 2
+			infrastructure < 4
+		}
+		add_building_construction = {
+			type = infrastructure
+			level = 2
+			instant_build = yes
+		}
+	}
+	else_if = {
+		limit = {
+			infrastructure > 3
+			infrastructure < 5
+		}
+		add_building_construction = {
+			type = infrastructure
+			level = 1
+			instant_build = yes
+		}
+	}
+}
+BUILD_FACTORIES_INFRASTRUCTURE_1_DECMOD = {
+	if = {
+		limit = {
+			any_owned_state = {
+				is_controlled_by = PREV
+				is_core_of = PREV
+				free_building_slots = {
+					building = infrastructure
+					size < 5
+				}
+			}
+		}
+		random_owned_controlled_state = {
+			limit = {
+				is_core_of = PREV
+				free_building_slots = {
+					building = infrastructure
+					size < 5
+				}
+			}
+			add_building_construction = {
+				type = infrastructure
+				level = 1
+				instant_build = yes
+			}
+		}
+	}
+}
+BUILD_FACTORIES_INFRASTRUCTURE_2_DECMOD = {
+	if = {
+		limit = {
+			any_owned_state = {
+				is_controlled_by = PREV
+				is_core_of = PREV
+				free_building_slots = {
+					building = infrastructure
+					size < 5
+				}
+			}
+		}
+		random_owned_controlled_state = {
+			limit = {
+				is_core_of = PREV
+				free_building_slots = {
+					building = infrastructure
+					size < 5
+				}
+			}
+			add_building_construction = {
+				type = infrastructure
+				level = 2
+				instant_build = yes
+			}
+		}
+	}
+}
+BUILD_FACTORIES_INFRASTRUCTURE_3_DECMOD = {
+	if = {
+		limit = {
+			any_owned_state = {
+				is_controlled_by = PREV
+				is_core_of = PREV
+				free_building_slots = {
+					building = infrastructure
+					size < 5
+				}
+			}
+		}
+		random_owned_controlled_state = {
+			limit = {
+				is_core_of = PREV
+				free_building_slots = {
+					building = infrastructure
+					size < 5
+				}
+			}
+			add_building_construction = {
+				type = infrastructure
+				level = 3
+				instant_build = yes
+			}
+		}
+	}
+}
+BUILD_FACTORIES_INFRASTRUCTURE_4_DECMOD = {
+	if = {
+		limit = {
+			any_owned_state = {
+				is_controlled_by = PREV
+				is_core_of = PREV
+				free_building_slots = {
+					building = infrastructure
+					size < 5
+				}
+			}
+		}
+		random_owned_controlled_state = {
+			limit = {
+				is_core_of = PREV
+				free_building_slots = {
+					building = infrastructure
+					size < 5
+				}
+			}
+			add_building_construction = {
+				type = infrastructure
+				level = 4
+				instant_build = yes
+			}
+		}
+	}
+}
+BUILD_FACTORIES_INFRASTRUCTURE_5_DECMOD = {
+	if = {
+		limit = {
+			any_owned_state = {
+				is_controlled_by = PREV
+				is_core_of = PREV
+				free_building_slots = {
+					building = infrastructure
+					size < 5
+				}
+			}
+		}
+		random_owned_controlled_state = {
+			limit = {
+				is_core_of = PREV
+				free_building_slots = {
+					building = infrastructure
+					size < 5
+				}
+			}
+			add_building_construction = {
+				type = infrastructure
+				level = 5
+				instant_build = yes
+			}
+		}
+	}
+}
+################################################################################################
+################################################################################################
+################################################################################################
+################################################################################################
+################################################################################################
+################################################################################################
+BUILD_FACTORIES_AIRBASE_1_DECMOD = {
+	if = {
+		limit = {
+			any_owned_state = {
+				is_controlled_by = PREV
+				is_core_of = PREV
+				free_building_slots = {
+					building = air_base
+					size < 10
+				}
+			}
+		}
+		random_owned_controlled_state = {
+			limit = {
+				is_core_of = PREV
+				free_building_slots = {
+					building = air_base
+					size < 10
+				}
+			}
+			add_building_construction = {
+				type = air_base
+				level = 1
+				instant_build = yes
+			}
+		}
+	}
+}
+BUILD_FACTORIES_AIRBASE_2_DECMOD = {
+	if = {
+		limit = {
+			any_owned_state = {
+				is_controlled_by = PREV
+				is_core_of = PREV
+				free_building_slots = {
+					building = air_base
+					size < 10
+				}
+			}
+		}
+		random_owned_controlled_state = {
+			limit = {
+				is_core_of = PREV
+				free_building_slots = {
+					building = air_base
+					size < 10
+				}
+			}
+			add_building_construction = {
+				type = air_base
+				level = 2
+				instant_build = yes
+			}
+		}
+	}
+}
+BUILD_FACTORIES_AIRBASE_3_DECMOD = {
+	if = {
+		limit = {
+			any_owned_state = {
+				is_controlled_by = PREV
+				is_core_of = PREV
+				free_building_slots = {
+					building = air_base
+					size < 10
+				}
+			}
+		}
+		random_owned_controlled_state = {
+			limit = {
+				is_core_of = PREV
+				free_building_slots = {
+					building = air_base
+					size < 10
+				}
+			}
+			add_building_construction = {
+				type = air_base
+				level = 3
+				instant_build = yes
+			}
+		}
+	}
+}
+################################################################################################
+################################################################################################
+################################################################################################
+################################################################################################
+################################################################################################
+################################################################################################
+BUILD_FACTORIES_AA_1_STATE_DECMOD = {
+	if = {
+		limit = {
+			anti_air_building < 5
+		}
+		add_building_construction = {
+			type = anti_air_building
+			level = 1
+			instant_build = yes
+		}
+	}
+}
+BUILD_FACTORIES_AA_2_STATE_DECMOD = {
+	if = {
+		limit = {
+			anti_air_building < 4
+		}
+		add_building_construction = {
+			type = anti_air_building
+			level = 2
+			instant_build = yes
+		}
+	}
+	else_if = {
+		limit = {
+			anti_air_building > 3
+			anti_air_building < 5
+		}
+		add_building_construction = {
+			type = anti_air_building
+			level = 1
+			instant_build = yes
+		}
+	}
+}
+BUILD_FACTORIES_AA_3_STATE_DECMOD = {
+	if = {
+		limit = {
+			anti_air_building < 3
+		}
+		add_building_construction = {
+			type = anti_air_building
+			level = 3
+			instant_build = yes
+		}
+	}
+	else_if = {
+		limit = {
+			anti_air_building > 2
+			anti_air_building < 4
+		}
+		add_building_construction = {
+			type = anti_air_building
+			level = 2
+			instant_build = yes
+		}
+	}
+	else_if = {
+		limit = {
+			anti_air_building > 3
+			anti_air_building < 5
+		}
+		add_building_construction = {
+			type = anti_air_building
+			level = 1
+			instant_build = yes
+		}
+	}
+}
+BUILD_FACTORIES_AA_4_STATE_DECMOD = {
+	if = {
+		limit = {
+			anti_air_building < 2
+		}
+		add_building_construction = {
+			type = anti_air_building
+			level = 4
+			instant_build = yes
+		}
+	}
+	else_if = {
+		limit = {
+			anti_air_building > 1
+			anti_air_building < 3
+		}
+		add_building_construction = {
+			type = anti_air_building
+			level = 3
+			instant_build = yes
+		}
+	}
+	else_if = {
+		limit = {
+			anti_air_building > 2
+			anti_air_building < 4
+		}
+		add_building_construction = {
+			type = anti_air_building
+			level = 2
+			instant_build = yes
+		}
+	}
+	else_if = {
+		limit = {
+			anti_air_building > 3
+			anti_air_building < 5
+		}
+		add_building_construction = {
+			type = anti_air_building
+			level = 1
+			instant_build = yes
+		}
+	}
+}
+BUILD_FACTORIES_AA_5_STATE_DECMOD = {
+	if = {
+		limit = {
+			anti_air_building < 1
+		}
+		add_building_construction = {
+			type = anti_air_building
+			level = 5
+			instant_build = yes
+		}
+	}
+	else_if = {
+		limit = {
+			anti_air_building > 1
+			anti_air_building < 2
+		}
+		add_building_construction = {
+			type = anti_air_building
+			level = 4
+			instant_build = yes
+		}
+	}
+	else_if = {
+		limit = {
+			anti_air_building > 1
+			anti_air_building < 3
+		}
+		add_building_construction = {
+			type = anti_air_building
+			level = 3
+			instant_build = yes
+		}
+	}
+	else_if = {
+		limit = {
+			anti_air_building > 2
+			anti_air_building < 4
+		}
+		add_building_construction = {
+			type = anti_air_building
+			level = 2
+			instant_build = yes
+		}
+	}
+	else_if = {
+		limit = {
+			anti_air_building > 3
+			anti_air_building < 5
+		}
+		add_building_construction = {
+			type = anti_air_building
+			level = 1
+			instant_build = yes
+		}
+	}
+}
+BUILD_FACTORIES_AA_1_DECMOD = {
+	if = {
+		limit = {
+			any_owned_state = {
+				is_controlled_by = PREV
+				is_core_of = PREV
+				free_building_slots = {
+					building = anti_air_building
+					size < 5
+				}
+			}
+		}
+		random_owned_controlled_state = {
+			limit = {
+				is_core_of = PREV
+				free_building_slots = {
+					building = anti_air_building
+					size < 5
+				}
+			}
+			add_building_construction = {
+				type = anti_air_building
+				level = 1
+				instant_build = yes
+			}
+		}
+	}
+}
+BUILD_FACTORIES_AA_2_DECMOD = {
+	if = {
+		limit = {
+			any_owned_state = {
+				is_controlled_by = PREV
+				is_core_of = PREV
+				free_building_slots = {
+					building = anti_air_building
+					size < 5
+				}
+			}
+		}
+		random_owned_controlled_state = {
+			limit = {
+				is_core_of = PREV
+				free_building_slots = {
+					building = anti_air_building
+					size < 5
+				}
+			}
+			add_building_construction = {
+				type = anti_air_building
+				level = 2
+				instant_build = yes
+			}
+		}
+	}
+}
+BUILD_FACTORIES_AA_3_DECMOD = {
+	if = {
+		limit = {
+			any_owned_state = {
+				is_controlled_by = PREV
+				is_core_of = PREV
+				free_building_slots = {
+					building = anti_air_building
+					size < 5
+				}
+			}
+		}
+		random_owned_controlled_state = {
+			limit = {
+				is_core_of = PREV
+				free_building_slots = {
+					building = anti_air_building
+					size < 5
+				}
+			}
+			add_building_construction = {
+				type = anti_air_building
+				level = 3
+				instant_build = yes
+			}
+		}
+	}
+}
+BUILD_FACTORIES_AA_4_DECMOD = {
+	if = {
+		limit = {
+			any_owned_state = {
+				is_controlled_by = PREV
+				is_core_of = PREV
+				free_building_slots = {
+					building = anti_air_building
+					size < 5
+				}
+			}
+		}
+		random_owned_controlled_state = {
+			limit = {
+				is_core_of = PREV
+				free_building_slots = {
+					building = anti_air_building
+					size < 5
+				}
+			}
+			add_building_construction = {
+				type = anti_air_building
+				level = 4
+				instant_build = yes
+			}
+		}
+	}
+}
+BUILD_FACTORIES_AA_5_DECMOD = {
+	if = {
+		limit = {
+			any_owned_state = {
+				is_controlled_by = PREV
+				is_core_of = PREV
+				free_building_slots = {
+					building = anti_air_building
+					size < 5
+				}
+			}
+		}
+		random_owned_controlled_state = {
+			limit = {
+				is_core_of = PREV
+				free_building_slots = {
+					building = anti_air_building
+					size < 5
+				}
+			}
+			add_building_construction = {
+				type = anti_air_building
+				level = 5
+				instant_build = yes
+			}
+		}
+	}
+}
+################################################################################################
+################################################################################################
+################################################################################################
+################################################################################################
+################################################################################################
+################################################################################################
+BUILD_FACTORIES_FUEL_SILO_1_STATE_DECMOD = {
+	if = {
+		limit = {
+			free_building_slots = {
+				building = fuel_silo
+				size > 0
+				include_locked = yes
+			}
+		}
+		add_extra_state_shared_building_slots = 1
+		add_building_construction = {
+			type = fuel_silo
+			level = 1
+			instant_build = yes
+		}
+	}
+	else = {
+		PREV = {
+			add_offsite_building = { type = fuel_silo level = 1 }
+		}
+	}
+}
+BUILD_FACTORIES_FUEL_SILO_2_STATE_DECMOD = {
+	if = {
+		limit = {
+			free_building_slots = {
+				building = fuel_silo
+				size > 1
+				include_locked = yes
+			}
+		}
+		add_extra_state_shared_building_slots = 2
+		add_building_construction = {
+			type = fuel_silo
+			level = 2
+			instant_build = yes
+		}
+	}
+	else = {
+		PREV = {
+			add_offsite_building = { type = fuel_silo level = 2 }
+		}
+	}
+}
+BUILD_FACTORIES_FUEL_SILO_3_STATE_DECMOD = {
+	if = {
+		limit = {
+			free_building_slots = {
+				building = fuel_silo
+				size > 2
+				include_locked = yes
+			}
+		}
+		add_extra_state_shared_building_slots = 3
+		add_building_construction = {
+			type = fuel_silo
+			level = 3
+			instant_build = yes
+		}
+	}
+	else = {
+		PREV = {
+			add_offsite_building = { type = fuel_silo level = 3 }
+		}
+	}
+}
+BUILD_FACTORIES_FUEL_SILO_1_DECMOD = {
+	if = {
+		limit = {
+			any_owned_state = {
+				is_controlled_by = PREV
+				is_core_of = PREV
+				impassable = no
+				free_building_slots = {
+					building = fuel_silo
+					size > 0
+					include_locked = yes
+				}
+			}
+		}
+		random_owned_controlled_state = {
+			limit = {
+				is_core_of = PREV
+				impassable = no
+				free_building_slots = {
+					building = fuel_silo
+					size > 0
+					include_locked = yes
+				}
+			}
+			add_extra_state_shared_building_slots = 1
+			add_building_construction = {
+				type = fuel_silo
+				level = 1
+				instant_build = yes
+			}
+		}
+	}
+	else = {
+		add_offsite_building = { type = fuel_silo level = 1 }
+	}
+}
+BUILD_FACTORIES_FUEL_SILO_2_DECMOD = {
+	if = {
+		limit = {
+			any_owned_state = {
+				is_controlled_by = PREV
+				is_core_of = PREV
+				impassable = no
+				free_building_slots = {
+					building = fuel_silo
+					size > 1
+					include_locked = yes
+				}
+			}
+		}
+		random_owned_controlled_state = {
+			limit = {
+				is_core_of = PREV
+				impassable = no
+				free_building_slots = {
+					building = fuel_silo
+					size > 1
+					include_locked = yes
+				}
+			}
+			add_extra_state_shared_building_slots = 2
+			add_building_construction = {
+				type = fuel_silo
+				level = 2
+				instant_build = yes
+			}
+		}
+	}
+	else = {
+		add_offsite_building = { type = fuel_silo level = 2 }
+	}
+}
+BUILD_FACTORIES_FUEL_SILO_3_DECMOD = {
+	if = {
+		limit = {
+			any_owned_state = {
+				is_controlled_by = PREV
+				is_core_of = PREV
+				impassable = no
+				free_building_slots = {
+					building = fuel_silo
+					size > 2
+					include_locked = yes
+				}
+			}
+		}
+		random_owned_controlled_state = {
+			limit = {
+				is_core_of = PREV
+				impassable = no
+				free_building_slots = {
+					building = fuel_silo
+					size > 2
+					include_locked = yes
+				}
+			}
+			add_extra_state_shared_building_slots = 3
+			add_building_construction = {
+				type = fuel_silo
+				level = 3
+				instant_build = yes
+			}
+		}
+	}
+	else = {
+		add_offsite_building = { type = fuel_silo level = 3 }
+	}
+}

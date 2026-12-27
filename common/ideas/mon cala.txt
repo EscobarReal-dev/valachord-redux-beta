@@ -1,0 +1,80 @@
+ideas = {
+
+	country = {
+		MON_mon_calamari_shipbuilding = {
+			name = MON_mon_calamari_shipbuilding			
+
+			allowed = {
+				always = yes
+			}
+			
+			allowed_civil_war = {
+				always = yes
+			}
+			
+			removal_cost = -1
+			
+			picture = mon_cala_shipyards_spirit
+			
+			modifier = {
+				consumer_goods_factor = 0.1
+				industrial_capacity_dockyard = 0.25
+				repair_speed_factor = 0.25
+				refit_speed = 0.25
+			}
+		}
+		
+		MON_king_lee_char = {
+			name = MON_king_lee_char
+		
+			allowed = {
+				always = yes
+			}
+			
+			allowed_civil_war = {
+				always = yes
+			}
+			
+			removal_cost = -1
+			
+			picture = MON_king_lee_char
+			
+			modifier = {
+				stability_factor = 0.15
+			}
+		}
+		
+		MON_garrison_in_disarray = {
+			allowed = { always = no }
+			allowed_civil_war = { always = no }
+			removal_cost = -1
+			picture = split_officer_corps
+			modifier = {
+				army_attack_factor = -0.15
+				army_defence_factor = -0.1
+				army_org_factor = -0.1
+				industrial_capacity_factory = -0.15
+			}
+		}
+		collapse_of_command = {
+			allowed = {
+				always = no
+			}
+			
+			allowed_civil_war = {
+				always = no
+			}
+			
+			removal_cost = -1
+			
+			picture = split_officer_corps
+			
+			modifier = {
+				stability_factor = -0.20
+				command_power_gain_mult = -0.60
+				max_command_power_mult = -0.40
+				experience_gain_army_factor = -0.2
+			}
+		}
+	}
+}

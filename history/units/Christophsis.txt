@@ -1,0 +1,129 @@
+division_template = {
+	name = "Stormtrooper Legion"
+	division_names_group = EMP_ARM_01
+
+	regiments = {
+		stormtrooper = { x = 0 y = 0 }
+		stormtrooper = { x = 0 y = 1 }
+		stormtrooper = { x = 0 y = 2 }
+		stormtrooper = { x = 1 y = 0 }
+		stormtrooper = { x = 1 y = 1 }
+		stormtrooper = { x = 1 y = 2 }
+		stormtrooper = { x = 2 y = 0 }
+	}
+	support = {
+		engineer = { x = 0 y = 0}
+	}
+}
+division_template = {
+	name = "Imperial Regular"
+	division_names_group = EMP_ARM_02
+
+	regiments = {
+		infantry = { x = 0 y = 0 }
+		infantry = { x = 0 y = 1 }
+		infantry = { x = 0 y = 2 }
+		infantry = { x = 1 y = 0 }
+		infantry = { x = 1 y = 1 }
+		infantry = { x = 1 y = 2 }
+	}
+	support = {
+		engineer = { x = 0 y = 0}
+	}
+}
+division_template = {
+	name = "Christophsis Security"
+	division_names_group = EMP_ARM_02
+
+	regiments = {
+		infantry = { x = 0 y = 0 }
+		infantry = { x = 0 y = 1 }
+		infantry = { x = 0 y = 2 }
+		infantry = { x = 1 y = 0 }
+		infantry = { x = 1 y = 1 }
+	}
+	support = {
+		engineer = { x = 0 y = 0}
+	}
+}
+units = {
+	division= {	# "1era División del Ejaculate"
+		name = "Derrem City Guards"
+		location = 1490 # Aldera City
+		division_template = "Kaminoan Security"
+		start_experience_factor = 0.1
+		start_equipment_factor = 0.8
+	}
+	division= {	# "1era División del Ejaculate"
+		name = "Derrem City Guards"
+		location = 1490 # Aldera City
+		division_template = "Kaminoan Security"
+		start_experience_factor = 0.1
+		start_equipment_factor = 0.8
+	}
+	division= {	# "1era División del Ejaculate"
+		name = "Timira City Guard"
+		location = 615 # Aldera City
+		division_template = "Kaminoan Security"
+		start_experience_factor = 0.1
+		start_equipment_factor = 0.9
+	}
+	division= {	# "1era División del Ejaculate"
+		name = "Tipoca City Guard"
+		location = 215 # Aldera City
+		division_template = "Kaminoan Security"
+		start_experience_factor = 0.1
+		start_equipment_factor = 1.0
+	}
+	division= {	# "1era División del Ejaculate"
+		name = "Tipoca City Guard"
+		location = 215 # Aldera City
+		division_template = "Kaminoan Security"
+		start_experience_factor = 0.1
+		start_equipment_factor = 0.95
+	}
+	division= {	# "1era División del Ejaculate"
+		name = "Tipoca City Guard"
+		location = 215 # Aldera City
+		division_template = "Kaminoan Security"
+		start_experience_factor = 0.1
+		start_equipment_factor = 1.0
+	}
+	division= {	# "1era División del Ejaculate"
+		name = "Kaminoan Surface Guard"
+		location = 20 # Aldera City
+		division_template = "Kaminoan Security"
+		start_experience_factor = 0.1
+		start_equipment_factor = 0.65
+	}
+	division= {	# "1era División del Ejaculate"
+		name = "Kaminoan Surface Guard"
+		location = 1009 # Aldera City
+		division_template = "Kaminoan Security"
+		start_experience_factor = 0.1
+		start_equipment_factor = 0.65
+	}
+}
+
+instant_effect = {
+
+	add_equipment_production = {
+		equipment = {
+			type = infantry_equipment_1
+			creator = "KAM"
+		}
+		requested_factories = 2
+		progress = 0.1
+		efficiency = 50
+	}
+	
+	add_equipment_production = {
+		equipment = {
+			type = support_equipment_1
+			creator = "KAM"
+		}
+		requested_factories = 1
+		progress = 0.1
+		efficiency = 50
+	}
+}

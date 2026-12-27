@@ -1,0 +1,770 @@
+add_namespace = impmandalore
+
+#Close Living Mines
+country_event = {
+	id = impmandalore.1
+	title = impmandalore.1.t
+	desc = impmandalore.1.d
+	picture = GFX_report_event_generic_industry
+	
+	is_triggered_only = yes
+	
+	option = {
+		name = impmandalore.1.a
+		upgrade_economy_law = yes
+	}
+}
+
+#Concord Dawn Raid
+country_event = {
+	id = impmandalore.2
+	title = impmandalore.2.t
+	desc = impmandalore.2.d
+	picture = GFX_report_event_generic_isd
+	
+	is_triggered_only = yes
+	
+	option = {
+		name = impmandalore.2.a
+		hidden_effect = {
+			country_event = impmandalore.3
+		}
+		custom_effect_tooltip = MDP_raid
+	}
+}
+
+#Attack Rau Camp
+country_event = {
+	id = impmandalore.3
+	title = impmandalore.3.t
+	desc = impmandalore.3.d
+	picture = GFX_report_event_generic_isd
+	
+	is_triggered_only = yes
+	
+	option = {
+		name = impmandalore.3.a
+		MND = {
+			country_event = impmandalore.4
+		}
+		117 = {
+			damage_building = {
+				type = arms_factory
+				damage = 2
+			}
+		}
+	}
+}
+
+#MND Concord Dawn Raided
+country_event = {
+	id = impmandalore.4
+	title = impmandalore.4.t
+	desc = impmandalore.4.d
+	picture = GFX_report_event_hologram
+	
+	is_triggered_only = yes
+	
+	option = {
+		name = impmandalore.4.a
+		effect_tooltip = {
+			117 = {
+				damage_building = {
+					type = arms_factory
+					damage = 2
+				}
+			}
+		}
+	}
+}
+
+#Saxon's Decree
+news_event = {
+	id = impmandalore.5
+	title = impmandalore.5.t
+	desc = impmandalore.5.d
+	picture = GFX_report_event_MDP_saxons_decree
+	
+	is_triggered_only = yes
+	
+	option = {
+		name = impmandalore.5.a
+		trigger = {
+			NOT = {
+				OR = {
+					original_tag = EMP
+					is_puppet_of = EMP
+				}
+			}
+		}
+	}
+	option = {
+		name = impmandalore.5.b
+		trigger = { OR = { original_tag = EMP is_puppet_of = EMP }  }
+	}
+}
+
+#Countess Compliance
+country_event = {
+	id = impmandalore.6
+	title = impmandalore.6.t
+	desc = impmandalore.6.d
+	picture = GFX_event_valachord_event_17
+	
+	is_triggered_only = yes
+	
+	option = {
+		name = impmandalore.6.a
+		KWN = {
+			country_event = {
+				id = impmandalore.7
+				days = 1
+			}
+		}
+	}
+}
+
+
+#KWN Response
+country_event = {
+	id = impmandalore.7
+	title = impmandalore.7.t
+	desc = impmandalore.7.d
+
+	picture = GFX_event_valachord_event_17
+	
+	is_triggered_only = yes
+	
+	option = {
+		name = impmandalore.7.a
+		MDP = {
+			country_event = impmandalore.8
+			add_ideas = offworld_viceroy
+		}
+	}
+}
+
+#Ursa Wren Accepted
+country_event = {
+	id = impmandalore.8
+	title = impmandalore.8.t
+	desc = impmandalore.8.d
+	picture = GFX_event_valachord_event_17
+	
+	is_triggered_only = yes
+	
+	option = {
+		name = impmandalore.8.a
+		effect_tooltip = {
+			add_ideas = offworld_viceroy
+		}
+	}
+}
+
+#Confront Ursa Wren
+country_event = {
+	id = impmandalore.10
+	title = impmandalore.10.t
+	desc = impmandalore.10.d
+	picture = GFX_event_valachord_event_17
+	
+	is_triggered_only = yes
+	
+	option = {
+		name = impmandalore.10.a
+		hidden_effect = {
+			country_event = {
+				id = impmandalore.9
+				days = 3
+			}
+		}
+	}
+}
+
+#Saxon Dies and Civil War Begins
+country_event = {
+	id = impmandalore.9
+	title = impmandalore.9.t
+	desc = impmandalore.9.d
+	picture = GFX_report_event_generic_fighting
+	
+	is_triggered_only = yes
+	
+	option = {
+		name = impmandalore.9.a
+		leave_faction = yes
+		kill_country_leader = yes
+		remove_ideas = offworld_viceroy
+		add_country_leader_role = {
+			character = MDP_broken_leadership
+			promote_leader = yes
+			country_leader = {
+				ideology = imperial_subtype
+			}
+		}
+			EMP = {
+				set_autonomy = {
+					target = MDP
+					autonomous_state = autonomy_free
+					end_wars = yes
+					end_civil_wars = no
+				}
+			}
+			every_enemy_country = {
+				limit = {
+					MANDO_is_mandalorian_splinter_tag = no
+				}
+				white_peace = MDP
+			}
+			hidden_effect = {
+				add_ideas = mandalorian_civil_war
+				declare_war_on = {
+					target = CRD
+					type = civil_war
+				}
+				add_civil_war_target = CRD
+				declare_war_on = {
+					target = KWN
+					type = civil_war
+				}
+				add_civil_war_target = KWN
+				declare_war_on = {
+					target = MND
+					type = civil_war
+				}
+				add_civil_war_target = MND
+				declare_war_on = {
+					target = KLV
+					type = civil_war
+				}
+				add_civil_war_target = KLV
+				declare_war_on = {
+					target = GRG
+					type = civil_war
+				}
+				add_civil_war_target = GRG
+				CRD = {
+					country_event = impmandalore.11
+					add_ideas = mandalorian_civil_war
+					declare_war_on = {
+						target = MDP
+						type = civil_war
+					}
+					add_civil_war_target = MDP
+					declare_war_on = {
+						target = KWN
+						type = civil_war
+					}
+					add_civil_war_target = KWN
+					declare_war_on = {
+						target = MND
+						type = civil_war
+					}
+					add_civil_war_target = MND
+					declare_war_on = {
+						target = KLV
+						type = civil_war
+					}
+					add_civil_war_target = KLV
+					declare_war_on = {
+						target = GRG
+						type = civil_war
+					}
+					add_civil_war_target = GRG
+				}
+				KWN = {
+					country_event = impmandalore.11
+					add_ideas = mandalorian_civil_war
+					declare_war_on = {
+						target = MDP
+						type = civil_war
+					}
+					add_civil_war_target = MDP
+					declare_war_on = {
+						target = CRD
+						type = civil_war
+					}
+					add_civil_war_target = CRD
+					declare_war_on = {
+						target = MND
+						type = civil_war
+					}
+					add_civil_war_target = MND
+					declare_war_on = {
+						target = KLV
+						type = civil_war
+					}
+					add_civil_war_target = KLV
+					declare_war_on = {
+						target = GRG
+						type = civil_war
+					}
+					add_civil_war_target = GRG
+				}
+				MND = {
+					country_event = impmandalore.11
+					add_ideas = mandalorian_civil_war
+					declare_war_on = {
+						target = MDP
+						type = civil_war
+					}
+					add_civil_war_target = MDP
+					declare_war_on = {
+						target = KWN
+						type = civil_war
+					}
+					add_civil_war_target = KWN
+					declare_war_on = {
+						target = CRD
+						type = civil_war
+					}
+					add_civil_war_target = CRD
+					declare_war_on = {
+						target = KLV
+						type = civil_war
+					}
+					add_civil_war_target = KLV
+					declare_war_on = {
+						target = GRG
+						type = civil_war
+					}
+					add_civil_war_target = GRG
+				}
+				KLV = {
+					country_event = impmandalore.11
+					add_ideas = mandalorian_civil_war
+					declare_war_on = {
+						target = MDP
+						type = civil_war
+					}
+					add_civil_war_target = MDP
+					declare_war_on = {
+						target = KWN
+						type = civil_war
+					}
+					add_civil_war_target = KWN
+					declare_war_on = {
+						target = MND
+						type = civil_war
+					}
+					add_civil_war_target = MND
+					declare_war_on = {
+						target = CRD
+						type = civil_war
+					}
+					add_civil_war_target = CRD
+					declare_war_on = {
+						target = GRG
+						type = civil_war
+					}
+					add_civil_war_target = GRG
+				}
+				GRG = {
+					country_event = impmandalore.11
+					add_ideas = mandalorian_civil_war
+					declare_war_on = {
+						target = MDP
+						type = civil_war
+					}
+					add_civil_war_target = MDP
+					declare_war_on = {
+						target = KWN
+						type = civil_war
+					}
+					add_civil_war_target = KWN
+					declare_war_on = {
+						target = MND
+						type = civil_war
+					}
+					add_civil_war_target = MND
+					declare_war_on = {
+						target = KLV
+						type = civil_war
+					}
+					add_civil_war_target = KLV
+					declare_war_on = {
+						target = CRD
+						type = civil_war
+					}
+					add_civil_war_target = CRD
+				}
+			}
+	}
+}
+
+#Civil War Fired
+country_event = {
+	id = impmandalore.11
+	title = impmandalore.11.t
+	desc = impmandalore.11.d
+	picture = GFX_report_event_generic_fighting
+	
+	is_triggered_only = yes
+	
+	option = {
+		name = impmandalore.11.a
+		effect_tooltip = {
+			MANDO_add_mando_cw = yes
+		}
+	}
+}
+
+#EMP Oath of Allegiance
+country_event = {
+	id = impmandalore.12
+	title = impmandalore.12.t
+	desc = impmandalore.12.d
+	picture = GFX_report_event_hologram
+	
+	is_triggered_only = yes
+	
+	option = {
+		name = impmandalore.12.a
+	}
+}
+
+#Leverage Count Alrich
+country_event = {
+	id = impmandalore.13
+	title = impmandalore.13.t
+	desc = impmandalore.13.d
+	picture = GFX_report_event_hologram
+	
+	is_triggered_only = yes
+	
+	option = {
+		name = impmandalore.13.a
+		set_country_flag = wren_ambush
+	}
+	option = {
+		name = impmandalore.13.b
+		set_country_flag = wren_negotiate
+	}
+}
+
+#KWN Ambush Decision
+country_event = {
+	id = impmandalore.14
+	title = impmandalore.14.t
+	desc = impmandalore.14.d
+	picture = GFX_report_event_hologram
+	
+	is_triggered_only = yes
+	
+	option = {
+		name = impmandalore.14.a
+		custom_effect_tooltip = KWN_ambush
+		hidden_effect= {
+			random_list = {
+				50 = {
+					country_event = { 
+						id = impmandalore.15
+						days = 3
+					}
+				}
+				50 = {
+					country_event = { 
+						id = impmandalore.16
+						days = 3
+					}
+				}
+			}
+		}
+	}
+	option = {
+		name = impmandalore.14.b
+		add_timed_idea = { 
+			idea = kin_abandonment
+			years = 1
+		}
+	}
+}
+
+#KWN Success
+country_event = {
+	id = impmandalore.15
+	title = impmandalore.15.t
+	desc = impmandalore.15.d
+	picture = GFX_report_event_hologram
+	
+	is_triggered_only = yes
+	
+	option = {
+		name = impmandalore.15.a
+		set_country_flag = KWN_alrich_rescued
+		MDP = {
+			country_event = { 
+				id = impmandalore.17
+				days = 3
+			}	
+		}
+	}
+}
+
+#KWN Failure
+country_event = {
+	id = impmandalore.16
+	title = impmandalore.16.t
+	desc = impmandalore.16.d
+	picture = GFX_report_event_hologram
+	
+	is_triggered_only = yes
+	
+	option = {
+		name = impmandalore.16.a
+		kill_country_leader = yes
+		MDP = {
+			country_event = {
+				id = impmandalore.18
+				days = 3
+			}
+			annex_country = {
+				target = KWN
+				transfer_troops = yes
+			}
+		}
+	}
+}
+
+#Wren Succeeds We Lose
+country_event = {
+	id = impmandalore.17
+	title = impmandalore.17.t
+	desc = impmandalore.17.d
+	picture = GFX_report_event_generic_fighting
+	
+	is_triggered_only = yes
+	
+	option = {
+		name = impmandalore.17.a
+	}
+}
+
+#Wren Loses We Eat Her
+country_event = {
+	id = impmandalore.18
+	title = impmandalore.18.t
+	desc = impmandalore.18.d
+	picture = GFX_report_event_generic_fighting
+	
+	is_triggered_only = yes
+	
+	option = {
+		name = impmandalore.18.a
+	}
+}
+
+#KWN Saxons Deal
+country_event = {
+	id = impmandalore.19
+	title = impmandalore.19.t
+	desc = impmandalore.19.d
+	picture = GFX_report_event_hologram
+	
+	is_triggered_only = yes
+	
+	option = {
+		name = impmandalore.19.a
+		EMP = {
+			puppet = {
+				target = KWN
+				end_wars = yes
+			}
+			add_to_faction = KWN
+		}
+		set_country_flag = KWN_alrich_rescued
+		MDP = {
+			country_event = { 
+				id = impmandalore.20
+				days = 3
+			}	
+		}
+	}
+	option = {
+		name = impmandalore.19.b
+		add_ideas = blood_feud
+		MDP = {
+			country_event = { 
+				id = impmandalore.21
+				days = 3
+			}	
+		}
+	}
+}
+
+#Wren Accepts Deal
+country_event = {
+	id = impmandalore.20
+	title = impmandalore.20.t
+	desc = impmandalore.20.d
+	picture = GFX_report_event_generic_fighting
+	
+	is_triggered_only = yes
+	
+	option = {
+		name = impmandalore.20.a
+		add_political_power = 100
+	}
+}
+
+#Wren Refuses Deal
+country_event = {
+	id = impmandalore.21
+	title = impmandalore.21.t
+	desc = impmandalore.21.d
+	picture = GFX_report_event_generic_fighting
+	
+	is_triggered_only = yes
+	
+	option = {
+		name = impmandalore.21.a
+	}
+}
+
+#Concord Dawn Duel
+country_event = {
+	id = impmandalore.22
+	title = impmandalore.22.t
+	desc = impmandalore.22.d
+	picture = GFX_report_event_generic_fighting
+	
+	is_triggered_only = yes
+	
+	option = {
+		name = impmandalore.22.a
+		hidden_effect = {
+			country_event = {
+				id = impmandalore.23
+				days = 1
+			}
+		}
+	}
+}
+
+#Ouch
+country_event = {
+	id = impmandalore.23
+	title = impmandalore.23.t
+	desc = impmandalore.23.d
+	picture = GFX_report_event_generic_fighting
+	
+	is_triggered_only = yes
+	
+	option = {
+		name = impmandalore.23.a
+		add_country_leader_trait = battle_scarred
+		MND = {
+			country_event = {
+				id = impmandalore.24
+				days = 1
+			}
+		}
+	}
+}
+
+#MND Ouch
+country_event = {
+	id = impmandalore.24
+	title = impmandalore.24.t
+	desc = impmandalore.24.d
+	picture = GFX_report_event_generic_fighting
+	
+	is_triggered_only = yes
+	
+	option = {
+		name = impmandalore.24.a
+		add_country_leader_trait = battle_scarred
+	}
+}
+
+#Base Delta Zero
+country_event = {
+	id = impmandalore.25
+	title = impmandalore.25.t
+	desc = impmandalore.25.d
+	picture = GFX_report_event_generic_isd
+	
+	is_triggered_only = yes
+	
+	option = {
+		name = impmandalore.25.a
+		hidden_effect = {
+			MND = {
+				country_event = impmandalore.26
+			}
+		}
+		damage_units = {
+			state = 117
+			damage = 0.5
+			army = yes
+			navy = no
+		}
+		117 = {
+			damage_building = {
+				type = infrastructure
+				damage = 1
+			}
+			damage_building = {
+				type = arms_factory
+				damage = 1
+			}
+		}
+	}
+}
+
+#MND Base Delta Zero
+country_event = {
+	id = impmandalore.26
+	title = impmandalore.26.t
+	desc = impmandalore.26.d
+	picture = GFX_report_event_generic_isd
+	
+	is_triggered_only = yes
+	
+	option = {
+		name = impmandalore.26.a
+	}
+}
+
+country_event = {
+	id = impmandalore.27
+	title = impmandalore.27.t
+	desc = impmandalore.27.d
+	picture = GFX_report_event_generic_industry
+	
+	is_triggered_only = yes
+	
+	option = {
+		name = impmandalore.27.a
+		add_political_power = 150
+		EMP = {
+			add_to_faction = MDP
+		}
+	}
+}
+
+#Night of a Thousand Tears
+news_event = {
+	id = impmandalore.28
+	title = impmandalore.28.t
+	desc = impmandalore.28.d
+	picture = GFX_event_battle_of_naboo
+	
+	is_triggered_only = yes
+	
+	option = {
+		name = impmandalore.28.a
+		trigger = {
+			NOT = {
+				OR = {
+					TAG = EMP
+					is_puppet_of = EMP
+				}
+			}
+		}
+	}
+	option = {
+		name = impmandalore.28.b
+		trigger = { OR = { TAG = EMP is_puppet_of = EMP }  }
+	}
+}

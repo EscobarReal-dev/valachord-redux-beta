@@ -1,0 +1,25 @@
+state={
+	id=111
+	name="STATE_111"
+	provinces={
+		112 188 474 636 691 780 928 962 1397 1410 
+	}
+	history = {
+		owner = ORA
+		add_core_of = VAN
+		buildings = {
+			infrastructure = 1
+			474 = {
+				naval_base = 1
+			}
+		}
+		victory_points = { 474 3 }
+	}
+	resources = {
+		steel = 3
+		oil = 22
+	}
+	manpower=17423
+	state_category=rural
+	buildings_max_level_factor=1.000
+}

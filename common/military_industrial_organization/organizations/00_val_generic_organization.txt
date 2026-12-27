@@ -1,0 +1,585 @@
+#####################
+
+###  ##  #  # # #  ## 
+ #  #  # ## # # # #   
+ #  #### # ## ##   #  
+ #  #  # #  # # #   # 
+ #  #  # #  # # # ## 
+
+##################### 
+
+MIO_nervian_industries = {
+	name = nervian_industries
+	include = generic_tank_organization
+	icon = GFX_idea_nervian_industries
+	
+	allowed = {
+		always = yes
+		
+		NOT = {
+			OR = {
+				original_tag = EMP
+				original_tag = SUL
+				original_tag = KAM
+				original_tag = FED
+				original_tag = ORA
+				original_tag = KAE
+				original_tag = RYE
+				original_tag = LOT
+				original_tag = MDP
+				
+				original_tag = ALD
+				original_tag = CRL
+				original_tag = KOT
+				original_tag = MAS
+				original_tag = CHA
+				original_tag = SPE
+				original_tag = KAR
+				original_tag = RYL
+				original_tag = PAR
+				original_tag = MIM
+				original_tag = HAP
+				
+				#original_tag = CHS
+			}
+		}
+	}
+
+	visible = {
+	
+	}
+	
+	available = {
+		
+	}
+}
+
+#####################
+
+ ## #  # ### ###   ## 
+#   #  #  #  #  # #   
+ #  ####  #  ###   #  
+  # #  #  #  #      # 
+##  #  # ### #    ##  
+ 
+#####################
+
+MIO_corellian_nav = {
+	name = corellian_nav
+	include = generic_submarine_organization
+	icon = GFX_idea_corellian_nav
+	
+	allowed = {
+		always = yes
+		
+		NOT = {
+			OR = {
+				original_tag = EMP
+				original_tag = SUL
+				original_tag = KAM
+				original_tag = FED
+				original_tag = ORA
+				original_tag = KAE
+				original_tag = RYE
+				original_tag = LOT
+				original_tag = MDP
+				
+				original_tag = CHS
+			}
+		}
+	}
+
+	visible = {
+	
+	}
+	
+	available = {
+		
+	}
+
+	initial_trait = {
+		name = generic_mio_initial_trait_submarine_designer
+
+		organization_modifier = {
+			military_industrial_organization_research_bonus = 0.05
+		}
+		equipment_bonus = {
+			surface_visibility = -0.1
+			naval_speed = 0.1
+			sub_detection = 0.1
+			build_cost_ic = 0.20
+		}
+	}
+}
+
+MIO_hoersch_kessel_drive = {
+	name = hoersch_kessel_drive
+	include = generic_escort_ship_organization
+	icon = GFX_idea_hoersch_kessel_drive
+	
+	allowed = {
+		always = yes
+		
+		NOT = {
+			OR = {
+				original_tag = EMP
+				original_tag = SUL
+				original_tag = KAM
+				original_tag = FED
+				original_tag = ORA
+				original_tag = KAE
+				original_tag = RYE
+				original_tag = LOT
+				original_tag = MDP
+				
+				original_tag = CHS
+			}
+		}
+	}
+
+	visible = {
+	
+	}
+	
+	available = {
+		
+	}
+
+	initial_trait = {
+		name = generic_mio_initial_trait_escort_fleet
+
+		organization_modifier = {
+			military_industrial_organization_research_bonus = 0.05
+		}
+		production_bonus = {
+			production_capacity_factor = 0.05
+		}
+	}
+}
+
+MIO_transgalmeg_industries = {
+	name = transgalmeg_industries
+	include = generic_refurbishment_repair_organization
+	icon = GFX_idea_transgalmeg_industries
+	
+	allowed = {
+		always = yes
+		
+		NOT = {
+			OR = {
+				original_tag = EMP
+				original_tag = SUL
+				original_tag = KAM
+				original_tag = FED
+				original_tag = ORA
+				original_tag = KAE
+				original_tag = RYE
+				original_tag = LOT
+				original_tag = MDP
+				
+				original_tag = ALD
+				original_tag = CRL
+				original_tag = KOT
+				original_tag = MAS
+				original_tag = CHA
+				original_tag = SPE
+				original_tag = KAR
+				original_tag = RYL
+				original_tag = PAR
+				original_tag = MIM
+				original_tag = HAP
+				
+				original_tag = CHS
+			}
+		}
+	}
+
+	visible = {
+	
+	}
+	
+	available = {
+		
+	}
+	
+
+	initial_trait = {
+		name = generic_mio_refurbishment_repair_organization
+		limit_to_equipment_type = { capital_ship screen_ship ship_hull_submarine }
+		
+		equipment_bonus = {
+			armor_value = -0.07
+			hg_attack = -0.05
+			naval_speed = 0.10
+		}
+
+		organization_modifier = {
+			military_industrial_organization_research_bonus = 0.01
+		}
+	}
+}
+
+MIO_rendili_stardrive = {
+	name = rendili_stardrive
+	include = generic_battle_line_ship_organization
+	icon = GFX_idea_rendili_stardrive
+	
+	allowed = {
+		always = yes
+		
+		NOT = {
+			OR = {
+				original_tag = EMP
+				original_tag = SUL
+				original_tag = KAM
+				original_tag = FED
+				original_tag = ORA
+				original_tag = KAE
+				original_tag = RYE
+				original_tag = LOT
+				original_tag = MDP
+				
+				original_tag = ALD
+				original_tag = CRL
+				original_tag = KOT
+				original_tag = MAS
+				original_tag = CHA
+				original_tag = SPE
+				original_tag = KAR
+				original_tag = RYL
+				original_tag = PAR
+				original_tag = MIM
+				original_tag = HAP
+				
+				original_tag = CHS
+				
+				original_tag = TIB
+			}
+		}
+	}
+
+	visible = {
+	
+	}
+	
+	available = {
+		
+	}
+	
+
+	initial_trait = {
+		name = generic_mio_initial_trait_battle_line_ship_builders
+
+		organization_modifier = {
+			military_industrial_organization_research_bonus = 0.05
+		}
+		production_bonus = {
+			production_capacity_factor = 0.05
+		}
+		
+		
+		equipment_bonus = {
+			armor_value = 0.10
+			hg_attack = 0.05
+			naval_speed = -0.05
+		}
+	}
+}
+
+###########################
+
+###  #    ##  #  # ###  ## 
+#  # #   #  # ## # #   #   
+###  #   #### # ## ##   #  
+#    #   #  # #  # #     # 
+#    ### #  # #  # ### ##  
+
+###########################
+
+MIO_trilon_inc = {
+	name = trilon_inc
+	include = generic_light_aircraft_organization
+	icon = GFX_idea_trilon_inc
+	
+	allowed = {
+		always = yes
+		
+		NOT = {
+			OR = {
+				original_tag = EMP
+				original_tag = SUL
+				original_tag = KAM
+				original_tag = FED
+				original_tag = ORA
+				original_tag = KAE
+				original_tag = RYE
+				original_tag = LOT
+				original_tag = MDP
+				
+				original_tag = ALD
+				original_tag = CRL
+				original_tag = KOT
+				original_tag = MAS
+				original_tag = CHA
+				original_tag = SPE
+				original_tag = KAR
+				original_tag = RYL
+				original_tag = PAR
+				original_tag = MIM
+				original_tag = HAP
+				
+				original_tag = CHS
+			}
+		}
+	}
+
+	visible = {
+	
+	}
+	
+	available = {
+		
+	}
+}
+
+MIO_leisuremech_enterprises = {
+	name = leisuremech_enterprises
+	include = generic_medium_aircraft_organization
+	icon = GFX_idea_leisuremech_enterprises
+	
+	allowed = {
+		always = yes
+		
+		NOT = {
+			OR = {
+				original_tag = EMP
+				original_tag = SUL
+				original_tag = KAM
+				original_tag = FED
+				original_tag = ORA
+				original_tag = KAE
+				original_tag = RYE
+				original_tag = LOT
+				original_tag = MDP
+				
+				original_tag = ALD
+				original_tag = CRL
+				original_tag = KOT
+				original_tag = MAS
+				original_tag = CHA
+				original_tag = SPE
+				original_tag = KAR
+				original_tag = RYL
+				original_tag = PAR
+				original_tag = MIM
+				original_tag = HAP
+				
+				original_tag = CHS
+			}
+		}
+	}
+
+	visible = {
+	
+	}
+	
+	available = {
+		
+	}
+}
+
+MIO_wesar_driveyards = {
+	name = leisuremech_enterprises
+	include = generic_heavy_aircraft_organization
+	icon = GFX_idea_wesar_driveyards
+	
+	allowed = {
+		always = yes
+		
+		NOT = {
+			OR = {
+				original_tag = EMP
+				original_tag = SUL
+				original_tag = KAM
+				original_tag = FED
+				original_tag = ORA
+				original_tag = KAE
+				original_tag = RYE
+				original_tag = LOT
+				original_tag = MDP
+				
+				original_tag = ALD
+				original_tag = CRL
+				original_tag = KOT
+				original_tag = MAS
+				original_tag = CHA
+				original_tag = SPE
+				original_tag = KAR
+				original_tag = RYL
+				original_tag = PAR
+				original_tag = MIM
+				original_tag = HAP
+				
+				original_tag = CHS
+			}
+		}
+	}
+
+	visible = {
+	
+	}
+	
+	available = {
+		
+	}
+}
+
+MIO_ulban_shipyards = {
+	name = ulban_shipyards
+	include = generic_naval_aircraft_organization
+	icon = GFX_idea_ulban_shipyards
+	
+	allowed = {
+		always = yes
+		
+		NOT = {
+			OR = {
+				original_tag = EMP
+				original_tag = SUL
+				original_tag = KAM
+				original_tag = FED
+				original_tag = ORA
+				original_tag = KAE
+				original_tag = RYE
+				original_tag = LOT
+				original_tag = MDP
+				
+				original_tag = ALD
+				original_tag = CRL
+				original_tag = KOT
+				original_tag = MAS
+				original_tag = CHA
+				original_tag = SPE
+				original_tag = KAR
+				original_tag = RYL
+				original_tag = PAR
+				original_tag = MIM
+				original_tag = HAP
+				
+				original_tag = CHS
+			}
+		}
+	}
+
+	visible = {
+	
+	}
+	
+	available = {
+		
+	}
+}
+
+################################### 
+
+#   #  ##  ### ### ###  ### ### #   
+## ## #  #  #  #   #  #  #  #   #   
+# # # ####  #  ##  ###   #  ##  #   
+#   # #  #  #  #   #  #  #  #   #   
+#   # #  #  #  ### #  # ### ### ### 
+
+###################################
+
+MIO_blastech = {
+	name = blastech
+	include = generic_infantry_equipment_organization
+	icon = GFX_idea_blastech
+	
+	allowed = {
+		always = yes
+	}
+
+	visible = {
+	
+	}
+	
+	available = {
+		
+	}
+}
+
+MIO_de_sheke_corporation = {
+	name = de_sheke_corporation
+	include = generic_artillery_organization
+	icon = GFX_idea_de_sheke_corporation
+	
+	allowed = {
+		always = yes
+		
+		NOT = {
+			OR = {
+				original_tag = EMP
+				original_tag = SUL
+				original_tag = KAM
+				original_tag = FED
+				original_tag = ORA
+				original_tag = KAE
+				original_tag = RYE
+				original_tag = LOT
+				original_tag = MDP
+			}
+		}
+	}
+
+	visible = {
+	
+	}
+	
+	available = {
+		
+	}
+}
+
+MIO_timms_unistar = {
+	name = timms_unistar
+	include = generic_motorized_mechanized_organization
+	icon = GFX_idea_timms_unistar
+	
+	allowed = {
+		always = yes
+		
+		NOT = {
+			OR = {
+				original_tag = EMP
+				original_tag = SUL
+				original_tag = KAM
+				original_tag = FED
+				original_tag = ORA
+				original_tag = KAE
+				original_tag = RYE
+				original_tag = LOT
+				original_tag = MDP
+				
+				original_tag = ALD
+				original_tag = CRL
+				original_tag = KOT
+				original_tag = MAS
+				original_tag = CHA
+				original_tag = SPE
+				original_tag = KAR
+				original_tag = RYL
+				original_tag = PAR
+				original_tag = MIM
+				original_tag = HAP
+			}
+		}
+	}
+
+	visible = {
+	
+	}
+	
+	available = {
+		
+	}
+}

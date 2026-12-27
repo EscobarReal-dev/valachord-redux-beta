@@ -1,0 +1,15 @@
+characters = {	
+	YIN_elder_council = {
+		country_leader = {
+			desc = POLITICS_YIN_ELDER_DESC
+			ideology = oligarchy
+			traits = { council_of_elders }
+		}
+		name = "Council of Elders"
+		portraits = {
+			civilian = {
+				large = "gfx/leaders/YIN/Yinchorr.png"
+			}
+		}
+	}
+}

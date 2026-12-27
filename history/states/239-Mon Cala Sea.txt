@@ -1,0 +1,17 @@
+
+state={
+	id=239
+	name="STATE_239"
+	provinces={
+		978
+	}
+	history = {
+		owner = MON
+		add_core_of = MON
+		add_core_of = MNR
+	}
+	manpower=1
+	state_category=wasteland
+	impassable = yes
+	buildings_max_level_factor=1.000
+}

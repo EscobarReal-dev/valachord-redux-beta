@@ -1,0 +1,30 @@
+state={
+	id=140
+	name="STATE_140"
+	provinces={
+		449 560 603 653 773 1135 1139 1147 1153 1158 
+	}
+	resources = {
+		chromium = 31
+	}
+	history = {
+		owner = BLS
+		add_core_of = FEL
+		buildings = {
+			infrastructure = 2
+			1147 = {
+				naval_base = 2
+				coastal_bunker = 1
+			}
+			773 = {
+				naval_base = 1
+			}
+		}
+		victory_points = { 1147 5 }
+		victory_points = { 1153 3 }
+		victory_points = { 773 5 }
+	}
+	manpower=3487452
+	state_category=town
+	buildings_max_level_factor=1.000
+}

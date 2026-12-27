@@ -1,0 +1,30 @@
+state={
+	id=155
+	name="STATE_155"
+	provinces={
+		211 235 247 469 476 738 956 1036 1416 1422 1426 1429 
+	}
+	history = {
+		owner = HUT
+		add_core_of = HUT
+
+		buildings = {
+			infrastructure = 3
+			radar_station = 1
+			air_base = 2
+			anti_air_building = 1
+			industrial_complex = 3
+			arms_factory = 2
+			476 = {
+				naval_base = 4
+				coastal_bunker = 3
+			}
+		}
+		add_dynamic_modifier = { modifier = bustling_ecumenopolis }
+		add_dynamic_modifier = { modifier = HUT_criminal_underworld }
+		victory_points = { 476 15 }
+	}
+	manpower=38487265
+	state_category=megalopolis
+	buildings_max_level_factor=1.000
+}

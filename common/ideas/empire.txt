@@ -1,0 +1,1703 @@
+ideas = {
+
+	country = {
+		aid_for_companies = {
+			allowed = {
+				always = no
+			}
+			
+			allowed_civil_war = {
+				always = no
+			}
+			
+			removal_cost = -1
+			
+			#picture = imperial_subject_icon
+			
+			modifier = {
+				production_speed_buildings_factor = 0.1
+				tank_manufacturer_cost_factor = -0.25
+				
+				#unit_ship_design_cost_factor = -0.25
+				ship_hull_light_design_cost_factor = -0.25
+				ship_hull_cruiser_design_cost_factor = -0.25
+				ship_hull_heavy_design_cost_factor = -0.25
+				ship_hull_carrier_design_cost_factor = -0.25
+				ship_hull_submarine_design_cost_factor = -0.25
+				ship_hull_dreadnought_design_cost_factor = -0.25
+				
+				materiel_manufacturer_cost_factor = -0.25
+				aircraft_manufacturer_cost_factor = -0.25
+				naval_manufacturer_cost_factor = -0.25
+				political_power_factor = -0.15
+			}
+		}
+		oversector_elites = {
+			name = high_core_standards
+			allowed = {
+				always = no
+			}
+			
+			allowed_civil_war = {
+				always = no
+			}
+			
+			removal_cost = -1
+			
+			picture = dedication_to_the_core
+			
+			modifier = {
+				consumer_goods_factor = 0.05
+			}
+		}
+		imperialization_doctrine = {
+			allowed = {
+				always = no
+			}
+			
+			allowed_civil_war = {
+				always = no
+			}
+			
+			removal_cost = -1
+			
+			picture = stormtrooper_legions
+			
+			modifier = {
+				training_time_factor = -0.1
+			}
+		}
+		prisoner_holding_scheme = {
+			allowed = {
+				always = no
+			}
+			
+			allowed_civil_war = {
+				always = no
+			}
+			
+			removal_cost = -1
+			
+			picture = stormtrooper_legions
+			
+			modifier = {
+				production_factory_efficiency_gain_factor = 0.1
+				production_speed_buildings_factor = 0.1
+			}
+		}
+		reshape_planetary_culture = {
+			allowed = {
+				always = no
+			}
+			
+			allowed_civil_war = {
+				always = no
+			}
+			
+			removal_cost = -1
+			
+			picture = generic_planetary_submission
+			
+			modifier = {
+				production_factory_efficiency_gain_factor = 0.1
+				production_speed_buildings_factor = 0.1
+			}
+		}
+		isb_investments_3 = {
+			name = isb_investments
+			allowed = {
+				always = no
+			}
+			
+			allowed_civil_war = {
+				always = no
+			}
+			
+			removal_cost = -1
+			
+			picture = imperial_subject_icon
+			
+			modifier = {
+				consumer_goods_factor = 0.15
+				political_power_factor = -0.3
+			}
+		}
+		isb_investments_2 = {
+			name = isb_investments
+			allowed = {
+				always = no
+			}
+			
+			allowed_civil_war = {
+				always = no
+			}
+			
+			removal_cost = -1
+			
+			picture = imperial_subject_icon
+			
+			modifier = {
+				consumer_goods_factor = 0.10
+				political_power_factor = -0.2
+			}
+		}
+		isb_investments_1 = {
+			name = isb_investments
+			allowed = {
+				always = no
+			}
+			
+			allowed_civil_war = {
+				always = no
+			}
+			
+			removal_cost = -1
+			
+			picture = imperial_subject_icon
+			
+			modifier = {
+				consumer_goods_factor = 0.05
+				political_power_factor = -0.1
+			}
+		}
+	
+		combat_analysis_division = {
+			name = EMP_combat_analysis_division
+			allowed = {
+				always = no
+			}
+			
+			allowed_civil_war = {
+				always = no
+			}
+			
+			removal_cost = -1
+			
+			picture = stormtrooper_legions
+
+			modifier = {
+				land_doctrine_cost_factor = -0.1
+				max_training = 0.10
+				minimum_training_level = 0.20
+			}
+		}
+		sienar_advanced_research = {
+			allowed = {
+				always = no
+			}
+			
+			allowed_civil_war = {
+				always = no
+			}
+			
+			removal_cost = -1
+			
+			modifier = {
+				air_doctrine_cost_factor = -0.1
+			}
+			
+			research_bonus = {
+				light_air = 0.15
+			}
+		}
+		kuat_licence = {
+			allowed = {
+				always = no
+			}
+			
+			allowed_civil_war = {
+				always = no
+			}
+			
+			removal_cost = -1
+			
+			picture = kuat_licencing_agreement
+			
+			equipment_bonus = {
+				ship_hull_heavy_1 = {
+					build_cost_ic = -0.10 instant = yes
+				}
+				ship_hull_heavy_2 = {
+					build_cost_ic = -0.10 instant = yes
+				}
+				ship_hull_heavy_3 = {
+					build_cost_ic = -0.10 instant = yes
+				}
+				ship_hull_cruiser_2 = {
+					build_cost_ic = -0.10 instant = yes
+				}
+			}
+		}
+		sienar_deal = {
+			allowed = {
+				always = no
+			}
+			
+			allowed_civil_war = {
+				always = no
+			}
+			
+			removal_cost = -1
+			
+			picture = sienar_licencing_agreement
+			
+			equipment_bonus = {
+				small_plane_airframe = {
+				  build_cost_ic = -0.15
+				  instant = yes
+				}
+				small_plane_naval_bomber_airframe = {
+				  build_cost_ic = -0.15
+				  instant = yes
+				}
+			}
+		}
+		empire_futures_program_revival = {
+			allowed = {
+				always = no
+			}
+			
+			allowed_civil_war = {
+				always = no
+			}
+			
+			removal_cost = -1
+			
+			picture = empire_futures_program_revival
+			
+			modifier = {
+				
+			}
+		}
+		damorian_production_deal = {
+			allowed = {
+				always = no
+			}
+			
+			allowed_civil_war = {
+				always = no
+			}
+			
+			removal_cost = -1
+			
+			picture = damorian_production_deal
+			
+			equipment_bonus = {
+				ship_hull_cruiser_1 = {
+					build_cost_ic = -0.15
+				}
+			}
+		}
+		EMP_defender_mass_production = {
+			allowed = {
+				always = no
+			}
+			
+			allowed_civil_war = {
+				always = no
+			}
+			
+			removal_cost = -1
+			
+			picture = GFX_idea_defender_production
+			
+			equipment_bonus = {
+				jet_fighter_equipment = {
+					build_cost_ic = -0.15
+				}
+			}
+		}
+		EMP_bora_vio_repaired = {
+			allowed = {
+				always = no
+			}
+			
+			allowed_civil_war = {
+				always = no
+			}
+			
+			removal_cost = -1
+			
+			picture = MTG_naval_treaty_adherent_reduced
+			
+			modifier = {
+				training_time_factor = -0.12
+				consumer_goods_factor = 0.1
+
+			}
+		}
+		EMP_penal_labor = {
+			allowed = {
+				always = no
+			}
+			
+			allowed_civil_war = {
+				always = no
+			}
+			
+			removal_cost = -1
+			
+			picture = penal_labour
+			
+			modifier = {
+				production_speed_buildings_factor = 0.05
+			}
+		}
+		EMP_invest_in_isb_lar = {
+			allowed = {
+				always = no
+			}
+			
+			allowed_civil_war = {
+				always = no
+			}
+			
+			removal_cost = -1
+			
+			picture = ISB_Investments
+			
+			modifier = {
+				operative_slot = 2
+				decryption_power = 10
+			}
+		}
+		EMP_invest_in_isb = {
+			allowed = {
+				always = no
+			}
+			
+			allowed_civil_war = {
+				always = no
+			}
+			
+			removal_cost = -1
+			
+			picture = GFX_idea_isb_investments
+			
+			modifier = {
+				decryption = 2
+				encryption = 1
+			}
+		}
+		imperial_subject_3 = {
+			name = imperial_subject
+			allowed = {
+				always = no
+			}
+			
+			allowed_civil_war = {
+				always = no
+			}
+			
+			removal_cost = -1
+			
+			picture = imperial_subject_icon
+			
+			modifier = {
+				ai_join_ally_desire_factor = -5000
+				autonomy_gain = -0.5
+				autonomy_gain_ll_to_overlord_factor = -0.30
+				autonomy_gain_trade_factor = -0.20
+				autonomy_gain_warscore_factor = -0.2
+			}
+		}
+		
+		imperial_subject_2 = {
+			name = imperial_subject
+			allowed = {
+				always = no
+			}
+			
+			allowed_civil_war = {
+				always = no
+			}
+			
+			removal_cost = -1
+			
+			picture = imperial_subject_icon
+			
+			modifier = {
+				ai_join_ally_desire_factor = -5000
+				autonomy_gain = -0.5
+				autonomy_gain_ll_to_overlord_factor = -0.20
+				autonomy_gain_trade_factor = -0.10
+				autonomy_gain_warscore_factor = -0.10
+			}
+		}
+		
+		imperial_subject_1 = {
+			name = imperial_subject
+			allowed = {
+				always = no
+			}
+			
+			allowed_civil_war = {
+				always = no
+			}
+			
+			removal_cost = -1
+			
+			picture = imperial_subject_icon
+			
+			modifier = {
+				ai_join_ally_desire_factor = -5000
+				autonomy_gain = -0.40
+				autonomy_gain_ll_to_overlord_factor = -0.10
+			}
+		}
+		
+		imperial_dependency = {
+			allowed = {
+				always = no
+			}
+			
+			allowed_civil_war = {
+				always = no
+			}
+			
+			removal_cost = -1
+			
+			picture = imperial_dependency
+			
+			modifier = {
+				consumer_goods_factor = 0.25
+				stability_factor = -0.1
+				war_support_factor = -0.25
+			}
+		}
+		
+		# Imperio nao entra em guerra por conta propria ate 70% de tensao mundial
+		EMP_illusion_of_order = {
+			allowed = {
+				always = no
+			}
+			
+			allowed_civil_war = {
+				always = no
+			}
+			
+			cancel = {
+				threat > 0.699
+			}
+			
+			removal_cost = -1
+			
+			picture = senate_laurel
+			
+			modifier = {
+				generate_wargoal_tension = 0.70
+				ai_join_ally_desire_factor = -10000
+			}
+			
+			rule = {
+				can_not_declare_war = yes
+				can_decline_call_to_war = yes
+			}
+		}
+		
+		EMP_exploitation_outer_rim = {
+			allowed = {
+				always = no
+			}
+			
+			allowed_civil_war = {
+				always = no
+			}
+			
+			removal_cost = -1
+			
+			picture = mining_droid
+			
+			modifier = {
+				consumer_goods_factor = -0.30
+				political_power_factor = 0.15
+				conscription = -0.01
+			}
+		}
+		
+		# 1 planeta(s) perdido(s): consumer goods -0.20
+		EMP_exploitation_outer_rim_1 = {
+			name = EMP_exploitation_outer_rim
+			allowed = {
+				always = no
+			}
+			allowed_civil_war = {
+				always = no
+			}
+			removal_cost = -1
+			picture = mining_droid
+			modifier = {
+				consumer_goods_factor = -0.20
+				political_power_factor = 0.15
+				conscription = -0.01
+			}
+		}
+
+		# 2 planeta(s) perdido(s): consumer goods -0.10
+		EMP_exploitation_outer_rim_2 = {
+			name = EMP_exploitation_outer_rim
+			allowed = {
+				always = no
+			}
+			allowed_civil_war = {
+				always = no
+			}
+			removal_cost = -1
+			picture = mining_droid
+			modifier = {
+				consumer_goods_factor = -0.10
+				political_power_factor = 0.15
+				conscription = -0.01
+			}
+		}
+
+		# 3 planeta(s) perdido(s): consumer goods 0
+		EMP_exploitation_outer_rim_3 = {
+			name = EMP_exploitation_outer_rim
+			allowed = {
+				always = no
+			}
+			allowed_civil_war = {
+				always = no
+			}
+			removal_cost = -1
+			picture = mining_droid
+			modifier = {
+				political_power_factor = 0.15
+				conscription = -0.01
+			}
+		}
+
+		# 4 planeta(s) perdido(s): consumer goods 0.10
+		EMP_exploitation_outer_rim_4 = {
+			name = EMP_exploitation_outer_rim
+			allowed = {
+				always = no
+			}
+			allowed_civil_war = {
+				always = no
+			}
+			removal_cost = -1
+			picture = mining_droid
+			modifier = {
+				consumer_goods_factor = 0.10
+				political_power_factor = 0.15
+				conscription = -0.01
+			}
+		}
+
+		overextended_administration = {
+			allowed = {
+				always = no
+			}
+			
+			allowed_civil_war = {
+				always = no
+			}
+			
+			removal_cost = -1
+			
+			picture = overextended_admin
+			
+			modifier = {
+				political_power_factor = -0.2
+				trade_laws_cost_factor = 0.25
+				mobilization_laws_cost_factor = 0.25
+				economy_cost_factor = 0.25
+				mobilization_speed = -0.15
+			}
+		}
+		
+		high_core_standards = {
+			allowed = {
+				always = no
+			}
+			
+			allowed_civil_war = {
+				always = no
+			}
+			
+			removal_cost = -1
+			
+			picture = dedication_to_the_core
+			
+			modifier = {
+				consumer_goods_factor = 0.10
+			}
+		}
+		
+		underdeveloped_worlds_1 = {
+			name = underdeveloped_worlds
+			allowed = {
+				always = no
+			}
+			
+			allowed_civil_war = {
+				always = no
+			}
+			
+			removal_cost = -1
+			
+			picture = underdeveloped_worlds_icon
+			
+			modifier = {
+				consumer_goods_factor = 0.10
+			}
+		}
+		
+		underdeveloped_worlds_2 = {
+			name = underdeveloped_worlds
+			allowed = {
+				always = no
+			}
+			
+			allowed_civil_war = {
+				always = no
+			}
+			
+			removal_cost = -1
+			
+			picture = underdeveloped_worlds_icon
+			
+			modifier = {
+				consumer_goods_factor = 0.15
+			}
+		}
+		
+		underdeveloped_worlds_3 = {
+			name = underdeveloped_worlds
+			allowed = {
+				always = no
+			}
+			
+			allowed_civil_war = {
+				always = no
+			}
+			
+			removal_cost = -1
+			
+			picture = underdeveloped_worlds_icon
+			
+			modifier = {
+				consumer_goods_factor = 0.20
+			}
+		}
+		
+		large_alien_population = {
+			allowed = {
+				always = no
+			}
+			
+			allowed_civil_war = {
+				always = no
+			}
+			
+			removal_cost = -1
+			
+			picture = large_alien_population
+			
+			modifier = {
+				conscription_factor = -0.85
+			}
+		}
+		
+		EMP_draft_evasion = {
+			allowed = {
+				always = no
+			}
+			
+			allowed_civil_war = {
+				always = no
+			}
+			
+			removal_cost = -1
+			
+			picture = MTG_naval_treaty_adherent_reduced
+			
+			modifier = {
+				conscription_factor = -0.70
+			}
+		}
+		
+		EMP_the_cloning_process = {
+			allowed = {
+				always = no
+			}
+			
+			allowed_civil_war = {
+				always = no
+			}
+			
+			removal_cost = -1
+			
+			picture = MTG_naval_treaty_adherent_reduced
+			
+			modifier = {
+				consumer_goods_factor = 0.15
+			}
+		}
+		
+		EMP_lessons_of_the_clonewars = {
+			allowed = {
+				always = no
+			}
+			
+			allowed_civil_war = {
+				always = no
+			}
+			
+			removal_cost = -1
+			
+			picture = lessons_of_the_clone_wars
+			
+			modifier = {
+				army_org = 5
+				army_defence_factor = 0.05
+				army_attack_factor = 0.05
+			}
+		}
+		
+		EMP_split_officer_corps = {
+			allowed = {
+				always = no
+			}
+			
+			allowed_civil_war = {
+				always = no
+			}
+			
+			removal_cost = -1
+			
+			picture = split_officer_corps
+			
+			modifier = {
+				planning_speed = -0.2
+				army_org = -5
+				war_support_factor = -0.05
+			}
+		}
+		
+		officer_corps_infighting = {
+			allowed = {
+				always = no
+			}
+			
+			allowed_civil_war = {
+				always = no
+			}
+			
+			removal_cost = -1
+			
+			picture = split_officer_corps
+			
+			modifier = {
+				planning_speed = -0.5
+				army_org = -15
+				war_support_factor = -0.15
+				stability_factor = -0.1
+				political_power_factor = -0.05
+				army_morale_factor = -0.05
+			}
+		}
+		
+		imperial_research_facilities = {
+			allowed = {
+				always = no
+			}
+			
+			allowed_civil_war = {
+				always = no
+			}
+			
+			removal_cost = -1
+			
+			picture = generic_research_bonus
+			
+			modifier = {
+				research_speed_factor = -0.35
+				political_power_factor = -0.15
+			}
+		}
+		
+		value_imperial_researchers = {
+			allowed = {
+				always = no
+			}
+			
+			allowed_civil_war = {
+				always = no
+			}
+			
+			removal_cost = -1
+			
+			picture = generic_research_bonus
+			
+			modifier = {
+				research_speed_factor = 0.05
+			}
+		}
+		
+		stormtroopers = {
+			allowed = {
+				always = no
+			}
+			
+			allowed_civil_war = {
+				always = no
+			}
+			
+			removal_cost = -1
+			
+			picture = stormtrooper_legions
+			
+			modifier = {
+				special_forces_cap = 0.1
+				special_forces_training_time_factor = -0.1
+			}
+		}
+
+		isb_survelliance = {
+			allowed = {
+				always = no
+			}
+			
+			allowed_civil_war = {
+				always = no
+			}
+			
+			removal_cost = -1
+			
+			picture = generic_isb_agent
+			
+			modifier = {
+				political_power_factor = -0.05
+				trade_laws_cost_factor = 0.15
+				mobilization_laws_cost_factor = 0.25
+				economy_cost_factor = 0.15
+				mobilization_speed = -0.25
+			}
+		}
+		
+		joint_staffs_committee = {
+			allowed = {
+				always = no
+			}
+			
+			allowed_civil_war = {
+				always = no
+			}
+			
+			removal_cost = -1
+			
+			picture = joint_chiefs_committee
+			
+			modifier = {
+				max_command_power = 50
+				command_power_gain_mult = -0.1
+				planning_speed = -0.1
+			}
+		}
+		
+		capital_ship_dedication = {
+			allowed = {
+				always = no
+			}
+			
+			allowed_civil_war = {
+				always = no
+			}
+			
+			removal_cost = -1
+			
+			picture = tarkin_doctrine
+			
+			modifier = {
+				screening_efficiency = -0.05
+			}
+			
+			equipment_bonus = {
+				capital_ship = {
+					build_cost_ic = -0.1 instant = yes
+				}
+			}
+		}
+		
+		yularen_doctrine = {
+			allowed = {
+				always = no
+			}
+			
+			allowed_civil_war = {
+				always = no
+			}
+			
+			removal_cost = -1
+			
+			picture = GFX_idea_yularen_doctrine
+			
+			equipment_bonus = {
+				ship_hull_light_1 = {
+					build_cost_ic = -0.12
+				}
+				ship_hull_light_2 = {
+					build_cost_ic = -0.12
+				}
+				ship_hull_light_3 = {
+					build_cost_ic = -0.12
+				}
+				ship_hull_light_4 = {
+					build_cost_ic = -0.12
+				}
+			}
+		}
+		
+		tarkin_doctrine_ii = {
+			allowed = {
+				always = no
+			}
+			
+			allowed_civil_war = {
+				always = no
+			}
+			
+			removal_cost = -1
+			
+			picture = tarkin_doctrine
+			
+			modifier = {
+				screening_efficiency = -0.30
+				navy_screen_attack_factor = -0.20
+				navy_capital_ship_attack_factor = 0.1
+			}
+			
+			equipment_bonus = {
+				capital_ship = {
+					build_cost_ic = -0.25
+				}
+			}
+		}
+		
+		galaxy_wide_development = {
+			allowed = {
+				always = no
+			}
+			
+			allowed_civil_war = {
+				always = no
+			}
+			
+			removal_cost = -1
+			
+			picture = MTG_naval_treaty_adherent_reduced
+			
+			modifier = {
+				production_speed_infrastructure_factor = 0.1
+			}
+		}
+		
+		EMP_has_death_star = {
+			allowed = { always = no }
+			
+			allowed_civil_war = { always = no }
+			
+			removal_cost = -1
+			
+			picture = death_star
+			
+			modifier = {
+				army_morale_factor = 0.25
+				naval_morale_factor = 0.25
+			}
+		}
+		EMP_burdened_bureaucracy = {
+			allowed = { always = no }
+			
+			allowed_civil_war = { always = no }
+			
+			removal_cost = -1
+			
+			picture = burdened_bureaucracy
+			
+			modifier = {
+				political_power_factor = -0.10
+				trade_laws_cost_factor = 0.10
+				mobilization_laws_cost_factor = 0.10
+				economy_cost_factor = 0.10
+				mobilization_speed = -0.07
+			}
+		}
+		
+		EMP_corruption_crackdown = {
+			allowed = { always = no }
+			
+			allowed_civil_war = { always = no }
+			
+			removal_cost = -1
+			
+			picture = crackdown_on_corruption
+			
+			modifier = {
+				political_power_factor = -0.08
+				trade_laws_cost_factor = 0.10
+				mobilization_laws_cost_factor = 0.10
+				economy_cost_factor = 0.10
+				mobilization_speed = -0.13
+			}
+		}
+		
+		EMP_emperor_palpatine = {
+			allowed = { always = no }
+
+			
+			allowed_civil_war = { always = no }
+			
+			removal_cost = -1
+			
+			picture = EMP_emperor_palpatine
+			
+			modifier = {
+				offensive_war_stability_factor = 0.15
+				drift_defence_factor = 0.2
+				stability_factor = 0.05
+				industrial_capacity_dockyard = 0.05
+			}
+		}
+		trooper_drills = {
+			allowed = {
+				always = no
+			}
+			
+			allowed_civil_war = {
+				always = no
+			}
+			
+			removal_cost = -1
+			
+			picture = army_training
+			
+			modifier = {
+				air_accidents_factor = -0.1
+				army_speed_factor = 0.05
+			}
+		}
+		
+		EMP_ssd_limit = {
+			name = EMP_ssd_limit
+			allowed = {
+				always = no
+			}
+			
+			allowed_civil_war = {
+				always = no
+			}
+			
+			removal_cost = -1
+			
+			picture = dedication_to_the_core
+			
+			do_effect = {
+				has_navy_size = {
+					size > 1
+					unit = dreadnought
+				}
+            }
+			modifier = {
+				production_cost_max_ship_hull_dreadnought = 20000
+			}
+		}
+	}
+	
+	naval_manufacturer = {
+	
+		designer = yes
+		
+		kuat_nav = {
+			
+			allowed = {
+				OR = {
+					original_TAG = EMP
+					TAG = SUL
+					TAG = KAM
+					TAG = FED
+					TAG = ORA
+					TAG = KAE
+					TAG = RYE
+					TAG = LOT
+					TAG = MDP
+				}
+			}
+						
+			research_bonus = {
+				naval_equipment = 0.15
+			}
+			
+			traits = { kuat_designer }
+			
+			ai_will_do = {
+				factor = 100
+			}
+
+		}
+		
+		telgorn = {
+			
+			allowed = {
+				OR = {
+					original_TAG = EMP
+					TAG = SUL
+					TAG = KAM
+					TAG = FED
+					TAG = ORA
+					TAG = KAE
+					TAG = RYE
+					TAG = LOT
+					TAG = MDP
+				}
+			}
+						
+			research_bonus = {
+				naval_equipment = 0.15
+			}
+			
+			traits = { telgorn_trait }
+			
+			ai_will_do = {
+				factor = 100
+			}
+
+		}
+		
+		sorosuub_nav = {
+			
+			allowed = {
+				OR = {
+					original_TAG = EMP
+					TAG = SUL
+					TAG = KAM
+					TAG = FED
+					TAG = ORA
+					TAG = KAE
+					TAG = RYE
+					TAG = LOT
+					TAG = MDP
+				}
+			}
+						
+			research_bonus = {
+				naval_equipment = 0.15
+			}
+			
+			traits = { sorosuub_naval }
+
+			ai_will_do = {
+				factor = 0
+			}
+		}
+		
+		cygnus_nav = {
+			
+			allowed = {
+				OR = {
+					original_TAG = EMP
+					TAG = SUL
+					TAG = KAM
+					TAG = FED
+					TAG = ORA
+					TAG = KAE
+					TAG = RYE
+					TAG = LOT
+					TAG = MDP
+				}
+			}
+						
+			research_bonus = {
+				naval_equipment = 0.15
+			}
+			
+			traits = { cygnus_naval }
+
+			ai_will_do = {
+				factor = 0
+			}
+		}
+	}
+	
+	aircraft_manufacturer = {
+		
+		designer = yes
+		
+		incom_air = {
+			
+			allowed = {
+				OR = {
+					original_TAG = EMP
+					TAG = SUL
+					TAG = KAM
+					TAG = FED
+					TAG = ORA
+					TAG = KAE
+					TAG = RYE
+					TAG = LOT
+					TAG = MDP
+				}
+			}
+						
+			research_bonus = {
+				air_equipment = 0.15
+			}
+			
+			traits = { incom_aircraft_bad }
+
+			ai_will_do = {
+				factor = 0
+			}
+		}
+		
+		sienar_air = {
+			
+			allowed = {
+				OR = {
+					original_TAG = EMP
+					TAG = SUL
+					TAG = KAM
+					TAG = FED
+					TAG = ORA
+					TAG = KAE
+					TAG = RYE
+					TAG = LOT
+					TAG = MDP
+				}
+			}
+						
+			research_bonus = {
+				air_equipment = -0.15
+			}
+			
+			traits = { sienar_systems }
+
+			ai_will_do = {
+				factor = 100
+			}
+		}
+		
+		kuat_air = {
+			
+			allowed = {
+				OR = {
+					original_TAG = EMP
+					TAG = SUL
+					TAG = KAM
+					TAG = FED
+					TAG = ORA
+					TAG = KAE
+					TAG = RYE
+					TAG = LOT
+					TAG = MDP
+				}
+			}
+						
+			research_bonus = {
+				air_equipment = 0.15
+			}
+			
+			traits = { kuat_aircraft }
+
+			ai_will_do = {
+				factor = 0
+			}
+		}
+	}
+	
+	materiel_manufacturer = {
+		designer = yes
+		
+		ubrikkian = {
+			allowed = {
+				OR = {
+					original_TAG = EMP
+					TAG = SUL
+					TAG = KAM
+					TAG = FED
+					TAG = ORA
+					TAG = KAE
+					TAG = RYE
+					TAG = LOT
+					TAG = MDP
+				}
+			}
+						
+			research_bonus = {
+				motorized_equipment = 0.15
+			}
+			
+			traits = { ubrikkian_industries }
+
+			ai_will_do = {
+				factor = 0
+			}
+		}
+		
+		rothana_materiel_idea = {
+			allowed = {
+				OR = {
+					original_TAG = EMP
+					TAG = SUL
+					TAG = KAM
+					TAG = FED
+					TAG = ORA
+					TAG = KAE
+					TAG = RYE
+					TAG = LOT
+					TAG = MDP
+				}
+			}
+						
+			research_bonus = {
+				artillery = 0.15
+			}
+			
+			traits = { rothana_materiel_trait }
+
+			ai_will_do = {
+				factor = 0
+			}
+		}
+	}
+	
+	industrial_concern = {
+		
+		
+	}
+	
+	tank_manufacturer = {
+		rothana_tank = {
+			
+			allowed = {
+				OR = {
+					original_TAG = EMP
+					TAG = SUL
+					TAG = KAM
+					TAG = FED
+					TAG = ORA
+					TAG = KAE
+					TAG = RYE
+					TAG = LOT
+					TAG = MDP
+				}
+			}
+			
+
+			
+			research_bonus = {
+				armor = 0.15
+			}
+			
+			traits = { medium_tank_manufacturer }
+			
+			modifier = {
+			}
+			
+			ai_will_do = {
+				factor = 100
+			}
+		}
+		
+		kuat_tank = {
+			
+			allowed = {
+				OR = {
+					original_TAG = EMP
+					TAG = SUL
+					TAG = KAM
+					TAG = FED
+					TAG = ORA
+					TAG = KAE
+					TAG = RYE
+					TAG = LOT
+					TAG = MDP
+				}
+			}
+			
+
+			
+			research_bonus = {
+				armor = 0.15
+			}
+			
+			traits = { rothana_tank_manufacturer }
+			
+			modifier = {
+			}
+			
+			ai_will_do = {
+				factor = 100
+			}
+		}
+		
+		ubrikkian_tank = {
+			
+			allowed = {
+				OR = {
+					original_TAG = EMP
+					TAG = SUL
+					TAG = KAM
+					TAG = FED
+					TAG = ORA
+					TAG = KAE
+					TAG = RYE
+					TAG = LOT
+					TAG = MDP
+				}
+			}
+			
+
+			
+			research_bonus = {
+				armor = 0.15
+			}
+			
+			traits = { armored_car_manufacturer }
+			
+			modifier = {
+			}
+			
+			ai_will_do = {
+				factor = 100
+			}
+		}
+		
+		sienar_tank = {
+			
+			allowed = {
+				OR = {
+					original_TAG = EMP
+					TAG = SUL
+					TAG = KAM
+					TAG = FED
+					TAG = ORA
+					TAG = KAE
+					TAG = RYE
+					TAG = LOT
+					TAG = MDP
+				}
+			}
+			
+
+			
+			research_bonus = {
+				armor = 0.15
+			}
+			
+			traits = { fast_tank_manufacturer }
+			
+			modifier = {
+			}
+			
+			ai_will_do = {
+				factor = 100
+			}
+		}
+	}
+	
+	army_chief = {
+		
+		henry_milne = {
+			
+			allowed = {
+				original_TAG = EMP
+			}
+			
+			traits = { army_chief_planning_2 }
+		}
+
+		william_murray = {
+			
+			allowed = {
+				original_TAG = EMP
+			}
+			
+			traits = { army_chief_defensive_1 }
+		}
+		
+		william_harding = {
+			allowed = {
+				original_TAG = EMP
+			}
+			
+			traits = { army_chief_offensive_1 }
+		}
+		
+		neville_nicholson = {
+			allowed = {
+				original_TAG = EMP
+			}
+			
+			traits = { army_chief_entrenchment_2 }
+		}
+		
+		rudolph_ironside = {
+			allowed = {
+				original_TAG = EMP
+			}
+			
+			traits = { army_artillery_2 }
+		}
+	}
+	
+	navy_chief = {		
+
+		arthur_herbert = {
+			
+			allowed = {
+				original_TAG = EMP
+			}
+			
+			traits = { navy_chief_old_guard }
+		}
+
+		david_jones = {
+			
+			allowed = {
+				original_TAG = EMP
+			}
+			
+			traits = { david_jones_trait }
+		}
+		
+		george_cockburn = {
+			
+			allowed = {
+				original_TAG = EMP
+			}
+			
+			traits = { navy_chief_maneuver_3 }
+		}
+		
+		edward_orford = {
+			allowed = {
+				original_TAG = EMP
+			}
+			
+			traits = { navy_chief_naval_aviation_3 }
+		}
+		
+		archibald_anson = {
+			allowed = {
+				original_TAG = EMP
+			}
+			
+			traits = { navy_chief_commerce_raiding_1 }
+		}
+	}
+	
+	air_chief = {
+		
+		william_gold = {
+			
+			allowed = {
+				original_TAG = EMP
+			}
+			
+			traits = { air_air_superiority_2 }
+		}
+		
+		hugh_constantine = {
+			
+			allowed = {
+				original_TAG = EMP
+			}
+			
+			traits = { air_chief_ground_support_3 }
+		}
+		
+		douglas_foster = {
+			
+			allowed = {
+				original_TAG = EMP
+			}
+			
+			traits = { air_naval_strike_2 }
+		}
+		
+		richard_squire = {
+			allowed = {
+				original_TAG = EMP
+			}
+			
+			traits = { air_air_superiority_3 }
+		}
+	}
+	
+	high_command = {
+		cassio_tagge = {
+			ledger = army
+			
+			allowed = {
+				original_TAG = EMP
+			}
+			
+			traits = { army_infantry_2 }
+		}
+		kendal_ozzel = {
+			ledger = navy
+			
+			allowed = {
+				original_TAG = EMP
+			}
+			
+			traits = { navy_capital_ship_1 }
+		}
+		tiaan_jerjerrod = {
+			ledger = navy
+			
+			allowed = {
+				original_TAG = EMP
+			}
+			
+			traits = { navy_fleet_logistics_2 }
+		}
+		nils_tenant = {
+			ledger = navy
+			
+			allowed = {
+				original_TAG = EMP
+			}
+			
+			traits = { navy_naval_air_defense_1 }
+		}
+		conan_antonio_motti = {
+			ledger = navy
+			
+			allowed = {
+				original_TAG = EMP
+			}
+			
+			traits = { navy_capital_ship_2 }
+		}
+	}
+	
+	political_advisor = {
+	
+		wullf_yularen = {
+			allowed = { 
+				has_dlc = "La Resistance"
+			}
+			visible = {
+				original_TAG = EMP
+			}
+			available = {
+				has_intelligence_agency = yes
+			}
+			traits = { head_of_intelligence }
+
+			ai_will_do = {
+				factor = 1
+				modifier = {
+					has_intelligence_agency = no
+					factor = 0
+				}
+			}
+
+		}
+	}
+}

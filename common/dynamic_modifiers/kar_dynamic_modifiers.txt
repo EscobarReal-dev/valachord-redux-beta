@@ -1,0 +1,68 @@
+KAR_hidden_industry_dynamic_modifier = {
+	enable = { always = yes }
+	
+	icon = GFX_idea_hidden_industry
+	
+	production_speed_buildings_factor = KAR_construction_speed_modifier
+	industry_air_damage_factor = KAR_factory_bomb_damage_modifier
+	production_factory_efficiency_gain_factor = KAR_efficiency_gain_modifier
+	production_factory_max_efficiency_factor = KAR_efficiency_max_modifier
+	production_lack_of_resource_penalty_factor = KAR_resource_penalty_modifier
+	industrial_capacity_factory = KAR_industrial_output
+	local_building_slots_factor = KAR_building_slots_modifier
+	local_resources_factor = KAR_resources_modifier
+	state_production_speed_arms_factory_factor = KAR_military_factory_modifier
+	state_production_speed_industrial_complex_factor = KAR_civilian_factory_modifier
+	
+}
+KAR_exhausted_militia_dynamic_modifier = {
+	enable = { always = yes }
+	
+	icon = GFX_idea_exhausted_militia
+	
+	army_org_factor = KAR_army_org_modifier
+	max_dig_in_factor = KAR_entrenchment_modifier
+	supply_consumption_factor = KAR_supply_modifier
+	land_doctrine_cost_factor = KAR_land_doctrine_cost_modifier
+	war_support_factor = KAR_war_support_modifier
+	mobilization_speed = KAR_recruiment_speed_modifier
+	max_planning_factor = KAR_max_planning_modifier
+	planning_speed =  KAR_planning_speed_modifier
+	army_attack_factor = KAR_attack_modifier
+	army_defence_factor = KAR_defense_modifier
+	equipment_capture_factor = KAR_salvage_modifier
+	surrender_limit = KAR_surrender_limit_modifier
+}
+KAR_exhausted_militia_dynamic_modifier_2 = {
+	enable = { always = yes }
+	
+	icon = GFX_idea_exhausted_militia
+	
+	army_org_factor = KAR_army_org_modifier
+	max_dig_in_factor = KAR_entrenchment_modifier
+	supply_consumption_factor = KAR_supply_modifier
+	land_doctrine_cost_factor = KAR_land_doctrine_cost_modifier
+	war_support_factor = KAR_war_support_modifier
+	mobilization_speed = KAR_recruiment_speed_modifier
+	max_planning_factor = KAR_max_planning_modifier
+	planning_speed =  KAR_planning_speed_modifier
+	army_attack_factor = KAR_attack_modifier
+	army_defence_factor = KAR_defense_modifier
+	equipment_capture_factor = KAR_salvage_modifier
+	surrender_limit = KAR_surrender_limit_modifier
+}
+KAR_shadowed_airforce_dynamic_modifier = {
+	enable = { always = yes}
+	
+	icon = GFX_idea_shadowed_airforce
+	
+	air_ace_generation_chance_factor = KAR_air_ace_generation_chance_factor_modifier
+	air_superiority_bonus_in_combat = KAR_air_superiority_bonus_in_combat_modifier
+	air_doctrine_cost_factor = KAR_air_doctrine_cost_factor_modifier
+	air_night_penalty = KAR_air_night_penalty_modifier
+	air_accidents_factor = KAR_air_accidents_factor_modifier
+	cas_damage_reduction = KAR_cas_damage_reduction_modifier
+	air_training_xp_gain_factor = KAR_air_training_modifier
+	air_mission_efficiency = KAR_air_mission_efficiency_modifier
+	static_anti_air_hit_chance_factor = KAR_anti_air_modifier
+}

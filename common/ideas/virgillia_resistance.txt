@@ -1,0 +1,25 @@
+ideas = {
+
+	country = {
+		virgillia_idea = {
+			name = virgillia_idea
+			allowed = {
+				always = no
+			}
+			
+			allowed_civil_war = {
+				always = no
+			}
+			
+			removal_cost = -1
+			
+			picture = MTG_naval_treaty_adherent_reduced
+			
+			modifier = {
+				
+			}
+		}
+		
+		
+	}
+}

@@ -1,0 +1,13 @@
+﻿l_english:
+ #Infantry
+ UMB_infantry_equipment_0:0 "Zinnoti Personal Carbine"
+ UMB_infantry_equipment_0_short:0 "Zinnoti Carbine"
+ UMB_infantry_equipment_1:0 "Ausis Blaster Pistol"
+ UMB_infantry_equipment_1_short:0 "Ausis Pistol"
+ UMB_infantry_equipment_2:0 "Vanduo Light Repeater"
+ UMB_infantry_equipment_2_short:0 "Vanduo Repeater"
+ UMB_infantry_equipment_3:0 "Koja-Nosis Targeting Rifle"
+ UMB_infantry_equipment_3_short:0 "Koja-Nosis Rifle"
+ UMB_rotary_blaster_cannon:0 "Zomuas Repeating Cannon"
+ UMB_rotary_blaster_cannon_short:0 "Zomuas Cannon"
+

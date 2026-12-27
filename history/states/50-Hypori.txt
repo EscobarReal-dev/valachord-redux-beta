@@ -1,0 +1,20 @@
+state={
+	id=50
+	name="STATE_50"
+	provinces={
+		51 119 533 578 627 683 700 816 1015 1560 1563 
+	}
+	history = {
+		owner = SCA
+		buildings = {
+			infrastructure = 1
+			1560 = {
+				naval_base = 1
+			}
+		}
+		victory_points = { 1560 1 }
+	}
+	manpower=23
+	state_category=enclave
+	buildings_max_level_factor=1.000
+}

@@ -1,0 +1,128 @@
+REB_alliance = {
+	color = rgb { 135 0 0 }
+	color_ui = rgb { 135 0 0 }
+}
+
+KOT_republic_remnants = {
+	color = rgb { 101 88 128 }
+	color_ui = rgb { 101 88 128 }
+}
+EMP_empire_of_hand = {
+	color = rgb { 11 146 161 }
+	color_ui = rgb { 11 146 161 }
+}
+MUN_EMP = {
+	color = rgb { 92 158 117 }
+	color_ui = rgb { 92 158 117 }
+}
+ALD_new_republic = {
+	color = rgb { 72 175 254 }
+	color_ui = rgb { 72 175 254 }
+}
+ALD_republic = {
+	color = rgb { 17 27 69 }
+	color_ui = rgb { 17 27 69 }
+}
+PAR_dreamers = {
+	color = rgb { 84 208 237 }
+	color_ui = rgb { 84 208 237 }
+}
+KOT_expansionary_command = {
+	color = rgb { 74 99 99 }
+	color_ui = rgb { 74 99 99 }
+}
+RYL_ryloth = {
+	color = rgb { 224 144 112 }
+	color_ui = rgb { 224 144 112 }
+}
+MND_shysa = {
+	color = rgb { 128 168 136 }
+	color_ui = rgb { 128 168 136 }
+}
+CRD_maul_watch = {
+	color = rgb { 168 31 34 }
+	color_ui = rgb { 168 31 34 }
+}
+CRI_qira = {
+	color = rgb { 179 149 96 }
+	color_ui = rgb { 179 149 96 }
+}
+
+MANDO_confederation = {
+	color = rgb { 12 72 52 }
+	color_ui = rgb { 12 72 52 }
+}
+
+MANDO_new_mandalore = {
+	color = rgb { 64 22 52 }
+	color_ui = rgb { 64 22 52 }
+}
+
+MANDO_mandalorian_legion = {
+	color = rgb { 66 38 35 }
+	color_ui = rgb { 66 38 35 }
+}
+
+MANDO_watch = {
+	color = rgb { 134 3 4 }
+	color_ui = rgb { 134 3 4 }
+}
+
+MANDO_sith = {
+	color = rgb { 171 30 32 }
+	color_ui = rgb { 171 30 32 }
+}
+
+MANDO_crusaders = {
+	color = rgb { 255 138 0 }
+	color_ui = rgb { 255 138 0 }
+}
+
+notag_mandalore = {
+	color = rgb { 183 183 183 }
+	color_ui = rgb { 183 183 183 }
+}
+
+OND_mariodeme = {
+	color = rgb { 33 108 53 }
+	color_ui = rgb { 33 108 53 }
+}
+
+TAN_mariodeme = {
+	color = rgb { 33 108 53 }
+	color_ui = rgb { 33 108 53 }
+}
+
+VAN_mariodeme = {
+	color = rgb { 33 108 53 }
+	color_ui = rgb { 33 108 53 }
+}
+
+PAR_dreamers = {
+	color = rgb { 50 131 168 }
+	color_ui = rgb { 50 131 168 }
+}
+
+PAR_angels = {
+	color = rgb { 110 94 87 }
+	color_ui = rgb { 110 94 87 }
+}
+
+PAR_alliance = {
+	color = rgb { 59 94 61 }
+	color_ui = rgb { 59 94 61 }
+}
+
+PAR_onderon = {
+	color = rgb { 173 123 111 }
+	color_ui = rgb { 173 123 11 }
+}
+KAE_greater_trandosha = {
+	color = rgb { 120 84 40 }
+	color_ui = rgb { 120 84 40 }
+}
+
+MNR_united = {
+	color = rgb { 3 177 252 }
+	color_ui = rgb { 3 177 252 }
+}

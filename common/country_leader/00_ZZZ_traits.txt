@@ -1,0 +1,2725 @@
+@tier1_cp_cap_increase = 10
+@tier2_cp_cap_increase = 20
+@tier3_cp_cap_increase = 30
+
+@tier1_cp_cost = 0
+@tier2_cp_cost = 0
+@tier3_cp_cost = 0
+
+@experience_gain_low = 0.03
+@experience_gain_medium = 0.06
+@experience_gain_high = 0.08
+
+@chief_experience_gain_low = 0.20
+@chief_experience_gain_medium = 0.30
+@chief_experience_gain_high = 0.40
+
+@army_chief_factor_1 = 0.42
+@army_chief_factor_2 = 0.68
+@army_chief_factor_3 = 0.84
+
+@navy_chief_factor_1 = 0.31
+@navy_chief_factor_2 = 0.57
+@navy_chief_factor_3 = 0.73
+
+@air_chief_factor_1 = 0.10
+@air_chief_factor_2 = 0.13
+@air_chief_factor_3 = 0.16
+
+@army_command_factor_1 = 0.42
+@army_command_factor_2 = 0.64
+@army_command_factor_3 = 0.86
+
+@navy_command_factor_1 = 0.41
+@navy_command_factor_2 = 0.62
+@navy_command_factor_3 = 0.83
+
+@air_command_factor_1 = 0.40
+@air_command_factor_2 = 0.60
+@air_command_factor_3 = 0.80
+
+leader_traits = {
+
+
+
+	###############
+	#LEADER TRAITS#
+	###############
+	
+	
+	
+	### IDEA TRAITS ###
+	
+	# drift is a percent applied weekly
+	radical_revolutionary = {
+		random = no
+		# Boosts radical
+		sprite = 13
+		radical_drift = 0.1
+		
+		ai_will_do = {
+			factor = 1
+		}
+	}
+	
+	lord_protector_of_the_core = {
+		random = no
+		sprite = 3
+		
+		navy_anti_air_attack_factor = 0.1
+		naval_defense_factor = 0.15
+		navy_capital_ship_defence_factor = 0.15
+		experience_gain_navy = 0.06
+		
+		ai_will_do = {
+			factor = 1
+		}
+	}
+
+	lunatic = {
+		random = no
+		non_core_manpower = 0.015
+		resistance_activity = 0.1
+		stability_factor = -0.1
+	}
+
+	phantom_apprentice = {
+		random = no
+		surrender_limit = 1
+		trade_opinion_factor = -1
+		war_support_factor = 0.1
+		no_compliance_gain = 1
+		land_reinforce_rate = 0.25
+	}
+
+	prince_of_the_underworld = {
+		random = no
+		political_advisor_cost_factor = -0.25
+		trade_laws_cost_factor = -0.25
+		economy_cost_factor = -0.25
+		opinion_gain_monthly_factor = 0.10
+		enemy_justify_war_goal_time = 0.10
+	}
+
+	caporegime = {
+		sprite = 13
+		random = no
+
+		political_power_factor = 0.05
+		#figure out what to do with this
+	}
+	
+	proxy_trait = {
+		sprite = 23
+		random = no
+				
+		political_power_factor = 0.1
+		trade_opinion_factor = 0.15
+		opinion_gain_monthly_same_ideology_factor = 0.15
+	}
+	
+	droid_trait = {
+		sprite = 23
+		random = no
+
+		political_power_factor = 0.15
+	}
+	
+	droid_trait_empire = {
+		sprite = 23
+		random = no
+
+		political_power_factor = 0.05
+	}
+
+	medical_droid_trait = {
+		sprite = 23
+		random = no
+
+		army_morale_factor = 0.05
+		army_org_factor = 0.05
+		weekly_manpower = 50
+	}
+
+	imperial_science_officer = {
+		random = no 
+		sprite = 14 
+
+		research_speed_factor = 0.05
+		consumer_goods_factor = -0.1
+	}
+
+	short = {
+		political_advisor_cost_factor = 0.1
+		dig_in_speed_factor = -0.05
+	}
+	
+	no_leader = {
+		random = no
+		political_power_factor = -0.5
+		stability_factor = -0.1
+	}
+	
+	former_security_captain = {
+		random = no
+		army_morale_factor = 0.1
+		trade_laws_cost_factor = 0.33
+		mobilization_laws_cost_factor = 0.33
+		economy_cost_factor = 0.33
+	}
+	
+	
+	pragmatic_imperator = {
+		random = no
+		political_power_factor = 0.05
+		improve_relations_maintain_cost_factor = -1
+		imperial_acceptance = 25
+		neutrality_acceptance = 25
+	}
+
+	elected_monarchist = {
+		sprite = 12
+		random = no
+		
+		stability_factor = 0.15
+	}
+	
+	jizz_wailers_leader = {
+		sprite = 13
+		random = no
+
+		political_power_factor = 0.05
+		enemy_justify_war_goal_time = 0.1
+		opinion_gain_monthly = 5
+	}
+	
+	jester = {
+		sprite = 13
+		political_power_factor = 0.05
+		political_advisor_cost_factor = 0.05
+	}
+
+	gullet_gang_don = {
+		sprite = 13
+		random = no
+
+		non_core_manpower = 0.01
+		weekly_manpower = 250
+		radical_drift = 0.05
+		
+		ai_will_do = {
+			factor = 1
+		}
+	}
+	
+	lord_protector_of_the_rim = {
+		random = no
+		
+		stability_factor = 0.1
+		political_power_factor = 0.1
+		
+		ai_will_do = {
+			factor = 1
+		}
+	}
+	
+	captain_of_liberation = {
+		random = no
+		
+		war_support_factor = 0.1
+		political_power_factor = 0.1
+		
+		ai_will_do = {
+			factor = 1
+		}
+	}
+	
+	imperial_viceroy = {
+		random = no
+		sprite = 13
+		imperial_drift = 0.1
+		political_power_factor = 0.05
+	}
+	
+	regent_admiral = {
+		random = no
+		
+		war_support_factor = 0.1
+		political_power_factor = 0.1
+		
+		ai_will_do = {
+			factor = 1
+		}
+	}
+	
+	regent_general = {
+		random = no
+		
+		war_support_factor = 0.1
+		political_power_factor = 0.1
+		
+		ai_will_do = {
+			factor = 1
+		}
+	}
+	
+	battle_scarred = {
+		random = no
+		
+		war_support_factor = 0.15
+		army_morale_factor = 0.15
+		
+		ai_will_do = {
+			factor = 1
+		}
+	}
+	
+	bootlicker = {
+		random = no
+		
+		war_support_factor = -0.1
+		political_power_factor = 0.1
+		
+		ai_will_do = {
+			factor = 1
+		}
+	}
+	
+	republican_reformer = {
+		random = no
+		# Boosts Democracy
+		sprite = 13
+		republican_drift = 0.1
+		
+		ai_will_do = {
+			factor = 0
+		}
+	}
+	
+	imperial_demagogue = {
+		random = no
+		# Boosts imperial
+		sprite = 13
+		imperial_drift = 0.1
+		
+		ai_will_do = {
+			factor = 1
+		}
+	}
+	
+	imperial_militia_leader = {
+		random = no
+		war_support_factor = 0.05
+		ai_will_do = {
+			factor = 1
+		}
+	}	
+	imperial_sympathies = {
+		random = no		
+		imperial_acceptance = 70
+
+		ai_will_do = {
+			factor = 1
+		}
+	}
+	anti_radical = {
+		random = no
+		radical_acceptance = -50
+		radical_drift = -0.01
+
+		ai_will_do = {
+			factor = 1
+		}
+	}
+	anti_republican = {
+		random = no
+		republican_acceptance = -50
+		republican_drift = -0.02
+		stability_factor = 0.10
+
+		ai_will_do = {
+			factor = 1
+		}
+	}
+	veteran_radical = {
+		random = no
+		stability_factor = 0.05
+		industrial_capacity_factory = 0.05
+	}
+	seasoned_liberator = {
+		random = no
+		naval_invasion_prep_speed = 0.5
+		non_core_manpower = 0.15
+
+		ai_will_do = {
+			factor = 1
+		}
+	}
+	stubborn_fanatic = {
+		random = no
+		army_core_defence_factor = 0.10
+		army_core_attack_factor = 0.15
+		amphibious_invasion_defence = 0.25
+
+		ai_will_do = {
+			factor = 1
+		}
+	}
+	anti_radical_crusader = {
+		sprite = 13
+		stability_factor = 0.05
+		radical_drift = -0.1
+
+		ai_will_do = {
+			factor = 1
+		}
+	}
+	##############################
+	
+	dark_trooper_architect = {
+		sprite = 5
+		
+		special_forces_cap = 0.1
+		army_infantry_attack_factor = 0.1
+		army_org_factor = 0.05
+		experience_gain_army = 0.06
+		
+		ai_will_do = {
+			factor = 3
+		}
+	}
+	
+	cunning_career_officer = {
+		sprite = 18
+		naval_coordination = 0.1
+		navy_org_factor = 0.1
+		navy_capital_ship_attack_factor = 0.1
+		navy_capital_ship_defence_factor = 0.1
+		experience_gain_navy = 0.09
+		
+		command_cap_increase = @tier2_cp_cap_increase
+		command_power = @tier2_cp_cost
+		
+		ai_will_do = {
+			factor = 2
+		}
+	}
+	
+	by_the_book_officer = {
+		sprite = 18
+		naval_retreat_chance = 0.1
+		naval_speed_factor = 0.05
+		navy_capital_ship_attack_factor = 0.05
+		experience_gain_navy = 0.06
+		
+		command_cap_increase = @tier1_cp_cap_increase
+		command_power = @tier1_cp_cost
+		
+		ai_will_do = {
+			factor = 1
+		}
+	}
+
+	appointee_governor = {
+		random = no		
+		war_support_factor = 0.1
+		imperial_acceptance = 70
+
+		ai_will_do = {
+			factor = 1
+		}
+	}
+	
+	the_hammer = {
+		sprite = 19
+		
+		naval_retreat_chance = -0.3
+		experience_gain_navy_unit_factor = 0.1
+		naval_critical_score_chance_factor = 0.1
+		critical_receive_chance = 0.1
+		
+		equipment_bonus = {
+			ship_hull_heavy = {
+				hg_attack = 0.10 lg_attack = 0.15 instant = yes
+			}
+			
+			ship_hull_light = {
+				hg_attack = 0.10 lg_attack = 0.15 instant = yes
+			}		
+		}
+		
+		command_cap_increase = @tier2_cp_cap_increase
+		command_power = @tier2_cp_cost
+	}
+	
+	the_scalpel = {
+		sprite = 19
+		
+		naval_retreat_chance = 0.2
+		experience_gain_navy_unit_factor = 0.1
+		submarine_attack = 0.15
+		naval_critical_score_chance_factor = 0.1
+		critical_receive_chance = -0.1
+		
+		equipment_bonus = {
+			ship_hull_cruiser = {
+				hg_attack = 0.10 lg_attack = 0.5 instant = yes
+			}
+		}
+		
+		command_cap_increase = @tier2_cp_cap_increase
+		command_power = @tier2_cp_cost
+	}
+	
+	blind_man_and_a_fool = {
+		random = no
+		sprite = 20
+	
+		experience_gain_army_unit_factor = 0.2
+		breakthrough_factor = 0.10
+		army_morale = 10
+		army_defence_factor = 0.1
+		army_attack_factor = 0.1
+		initiative_factor = 0.15
+		command_power_gain_mult = 0.05
+		experience_gain_army = @chief_experience_gain_medium
+
+		command_cap_increase = @tier3_cp_cap_increase
+		command_power = @tier3_cp_cost
+	}
+	
+	fulcrum = {
+		random = no
+		sprite = 20
+	
+		experience_gain_army_unit_factor = 0.1
+		breakthrough_factor = 0.10
+		army_morale = 10
+		army_attack_factor = 0.15
+		command_power_gain_mult = 0.05
+		
+		command_cap_increase = @tier3_cp_cap_increase
+		command_power = @tier3_cp_cost
+	}
+
+	rogue_squadron_leader = {
+		random = no
+		sprite = 2
+		
+		experience_gain_air = 0.09
+		air_superiority_efficiency = 0.05
+		air_range_factor = 0.1
+		army_bonus_air_superiority_factor = 0.1	
+		air_doctrine_cost_factor = -0.10
+		equipment_bonus = {
+			small_plane_airframe = {
+				air_agility = 0.2 maximum_speed = 0.1
+			}
+		}
+	}
+	
+	dodanna_supreme_advisor = {
+		random = no
+		sprite = 3
+		
+		navy_max_range_factor = 0.15
+		naval_morale_factor = 0.15
+		naval_light_gun_hit_chance_factor = 0.1
+		naval_heavy_gun_hit_chance_factor = 0.1
+		night_spotting_chance = 0.15
+	
+		experience_gain_navy = 0.09
+		
+		navy_org_factor = 0.1
+		
+		command_cap_increase = @tier3_cp_cap_increase
+		command_power = @tier3_cp_cost
+	}
+
+	garm_bel_supreme_advisor = {
+		random = no
+		sprite = 3
+	
+		high_command_cost_factor = -0.15
+		navy_screen_attack_factor = 0.10
+		navy_screen_defence_factor = 0.10
+		naval_speed_factor = 0.05
+		naval_coordination = 0.1
+		
+		experience_gain_navy = 0.06
+		
+		navy_org_factor = 0.1
+		
+		command_cap_increase = @tier3_cp_cap_increase
+		command_power = @tier3_cp_cost
+	}
+	
+	ackbar_supreme_advisor = {
+		random = no
+		sprite = 3
+	
+		navy_capital_ship_attack_factor = 0.15
+		navy_capital_ship_defence_factor = 0.15
+		naval_retreat_chance = -0.1
+		convoy_raiding_efficiency_factor = 0.15
+		
+		experience_gain_navy = 0.12
+		
+		navy_org_factor = 0.1
+		
+		command_cap_increase = @tier3_cp_cap_increase
+		command_power = @tier3_cp_cost
+	}
+
+	garm_bel_advisor = {
+		random = no
+		sprite = 5
+	
+		high_command_cost_factor = -0.15
+		navy_screen_attack_factor = 0.10
+		navy_screen_defence_factor = 0.10
+		naval_speed_factor = 0.05
+		experience_gain_navy = 0.05
+		naval_coordination = 0.1
+		navy_org_factor = 0.1
+		
+		command_cap_increase = @tier3_cp_cap_increase
+		command_power = @tier3_cp_cost
+	}
+
+	ackbar_advisor = {
+		random = no
+		sprite = 5
+	
+		navy_capital_ship_attack_factor = 0.15
+		navy_capital_ship_defence_factor = 0.15
+		experience_gain_navy = 0.12
+		navy_org_factor = 0.1
+		naval_retreat_chance = -0.1
+		convoy_raiding_efficiency_factor = 0.1
+		
+		command_cap_increase = @tier3_cp_cap_increase
+		command_power = @tier3_cp_cost
+	}
+	
+	accomplished_tactician = {
+		sprite = 3
+		navy_capital_ship_attack_factor = 0.1
+		navy_capital_ship_defence_factor = 0.1
+		navy_screen_attack_factor = 0.05
+		navy_screen_defence_factor = 0.05
+		experience_gain_navy = 0.2
+		
+		command_cap_increase = @tier3_cp_cap_increase
+		command_power = @tier3_cp_cost
+		
+		ai_will_do = {
+			factor = 1
+		}
+	}
+
+	jun_sato_advisor = {
+		random = no
+		sprite = 4
+	
+		navy_screen_attack_factor = 0.10
+		naval_speed_factor = 0.1
+		sortie_efficiency = 0.2
+		experience_gain_navy = 0.12
+		naval_coordination = 0.1
+		navy_org_factor = 0.1
+		
+		command_cap_increase = @tier3_cp_cap_increase
+		command_power = @tier3_cp_cost
+	}
+
+	kyle_katarn_advisor = {
+		sprite = 20
+		random = no
+		
+		compliance_growth_on_our_occupied_states = -0.1
+		army_morale = 5
+		army_defence_factor = 0.1
+		army_attack_factor = 0.1
+		attrition = -0.10		
+		army_speed_factor = 0.1	
+		
+		
+		command_cap_increase = @tier2_cp_cap_increase
+		command_power = @tier2_cp_cost
+	}
+
+	freighter_captain = {
+		random = no
+		sprite = 4
+		
+		navy_submarine_attack_factor = 0.2
+		navy_submarine_defence_factor = 0.15
+		navy_anti_air_attack_factor = 0.15
+		experience_gain_navy = 0.1
+	}
+
+	traditional_chieftain = {
+		random = no
+		sprite = 5
+	
+		conscription = 0.02
+		non_core_manpower = 0.05
+		army_core_attack_factor = 0.1
+		army_core_defence_factor = 0.1
+		political_power_gain = -0.25
+
+		command_cap_increase = @tier1_cp_cap_increase
+		command_power = @tier1_cp_cost
+	}
+
+	b_wing_engineer = {
+		random = no
+		sprite = 1
+		
+		air_attack_factor = 0.1
+		air_bombing_targetting = 0.1
+	}
+
+	inspired_engineer = {
+		random = no
+		sprite = 10
+
+		industrial_capacity_dockyard = 0.05
+		research_speed_factor = 0.05
+		air_doctrine_cost_factor = -0.05
+		naval_doctrine_cost_factor = -0.05
+
+		ai_will_do = {
+			factor = 3
+		}
+	}
+	
+	kuat_representative = {
+		random = no
+		sprite = 10
+		
+		political_power_gain = -0.1
+		industrial_capacity_dockyard = 0.1
+		production_speed_dockyard_factor = 0.1
+		
+		ai_will_do = {
+			factor = 3
+		}
+	}
+	
+	inferno_squad_architect = {
+		random = no
+		sprite = 5
+		
+		special_forces_cap = 0.1
+		army_infantry_attack_factor = 0.05
+		resistance_growth = -0.1
+		
+		ai_will_do = {
+			factor = 3
+		}
+	}
+
+	council_of_elders = {
+		random = no
+
+		party_popularity_stability_factor = 0.1
+		mobilization_speed = -0.1
+		war_support_factor = -0.1
+	}
+	
+	uniformed_aristocrat = {
+		random = no
+		sprite = 25
+
+		political_power_factor = -0.05
+		resistance_growth = -0.1
+		party_popularity_stability_factor = -0.1
+		mobilization_laws_cost_factor = -0.12
+		economy_cost_factor = 0.12
+		conversion_cost_civ_to_mil_factor = -0.15
+		war_support_factor = 0.1
+		mobilization_speed = 0.1
+
+	}
+
+	aspiring_moff = {
+		random = no
+		sprite = 25
+
+		resistance_growth = -0.1
+		drift_defence_factor = 0.1
+		political_power_factor = -0.1
+		party_popularity_stability_factor = 0.15
+		subjects_autonomy_gain = -0.15
+		consumer_goods_factor = -0.03
+		mobilization_speed = 0.15
+	}
+
+	born_schemer = {
+		random = no
+		sprite = 13
+
+		political_power_factor = 0.1
+		stability_factor = -0.05
+	}
+
+	cowardly_exploiter = {
+		random = no
+		sprite = 13
+
+		political_power_factor = 0.05
+		consumer_goods_factor = -0.08
+		resistance_growth = 0.1
+		subjects_autonomy_gain = -0.1
+		weekly_manpower = -1000
+		conscription_factor = 0.1
+	}
+
+	autocratic_imperialist = {	
+		random = no
+		sprite = 25
+
+		political_advisor_cost_factor = -0.33
+		high_command_cost_factor = -0.33
+		political_power_factor = -0.05
+		subjects_autonomy_gain = -0.3
+		production_speed_arms_factory_factor = 0.05
+		production_speed_dockyard_factor = 0.05
+		mobilization_laws_cost_factor = 0.25
+		economy_cost_factor = 0.25
+                experience_gain_navy = 0.05
+                experience_gain_army = 0.05
+
+		ai_will_do = {
+			factor = 4
+		}
+	}
+
+	father_of_rebellion = {	
+		random = no
+		sprite = 19
+
+		political_power_gain = 0.05
+		drift_defence_factor = 0.15
+		high_command_cost_factor = -0.15
+		air_chief_cost_factor = -0.15
+		army_chief_cost_factor = -0.15
+		navy_chief_cost_factor = -0.15
+		opinion_gain_monthly_factor = 0.25
+		trade_opinion_factor = 0.25
+		
+		ai_will_do = {
+			factor = 4
+		}
+	}
+	
+	mon_mothma_charter = {	
+		random = no
+		sprite = 19
+
+		political_power_gain = 0.25
+		command_power_gain_mult = 0.25
+		high_command_cost_factor = -0.25
+		air_chief_cost_factor = -0.25
+		army_chief_cost_factor = -0.25
+		navy_chief_cost_factor = -0.25
+		
+		ai_will_do = {
+			factor = 4
+		}
+	}
+
+	clone_war_hero = {
+		war_support_factor = 0.05
+		army_core_attack_factor = 0.05
+		army_core_defence_factor = 0.05
+	}
+
+	the_hammer_ryloth = {
+		war_support_factor = 0.1
+		army_core_attack_factor = 0.2
+		army_core_defence_factor = 0.2
+		command_power_gain_mult = 0.1
+	}
+
+	borsk_advisor_trait = {
+		random = no
+		sprite = 19
+
+		political_power_gain = -0.05
+		non_core_manpower = 0.02
+		drift_defence_factor = 0.2
+		resistance_damage_to_garrison = -0.2 
+		foreign_subversive_activites = -0.2
+		army_intel_factor = 0.1
+		navy_intel_factor = 0.1
+		airforce_intel_factor = 0.1
+
+		ai_will_do = {
+			factor = 3
+		}
+	}
+
+	wade_fifer = {
+		random = no
+		sprite = 21
+
+		army_morale_factor = 0.15
+		army_org_factor = 0.15
+		army_core_defence_factor = 0.1
+
+		command_cap_increase = @tier2_cp_cap_increase
+		command_power = @tier2_cp_cost
+		ai_will_do = {
+			factor = 1
+		}
+	}
+
+	seasoned_senator = {
+		random = no
+		
+		political_power_factor = 0.07
+		stability_factor = 0.1
+		trade_opinion_factor = 0.5
+		republican_drift = 0.02
+	}
+
+	unbowed_senator = {	
+		random = no
+		sprite = 13
+
+		consumer_goods_factor = -0.03
+		political_power_gain = 0.1
+		political_advisor_cost_factor = -0.15
+		economy_cost_factor = -0.15
+		drift_defence_factor = 0.25
+		opinion_gain_monthly_factor = -0.25
+		trade_opinion_factor = -0.25
+		
+		ai_will_do = {
+			factor = 3
+		}
+	}
+
+	senatorial_scholar = {	
+		random = no
+		sprite = 13
+
+		research_speed_factor = 0.05
+		war_support_factor = -0.1
+
+		ai_will_do = {
+			factor = 2
+		}
+	}
+
+	prudent_senator = {	
+		random = no
+		sprite = 13
+
+		republican_drift = 0.01
+		stability_factor = 0.1
+		production_speed_industrial_complex_factor = 0.1
+		production_speed_infrastructure_factor = 0.1
+
+		ai_will_do = {
+			factor = 2
+		}
+	}
+
+	adept_insurrectionist = {
+		random = no
+		sprite = 19
+
+		radical_drift = 0.1
+		defensive_war_stability_factor = 0.1
+		war_support_factor = 0.1	
+
+		ai_will_do = {
+			factor = 1
+		}
+	}
+
+	luthen_emissary = {
+		random = no
+		sprite = 19
+
+		political_power_factor = -0.05
+		trade_opinion_factor = 0.15
+		opinion_gain_monthly_same_ideology_factor = 0.15
+		consumer_goods_factor = -0.1
+		drift_defence_factor = 0.15
+		imperial_drift = -0.02
+
+		ai_will_do = {
+			factor = 2
+		}
+	}
+
+	luthen_messenger = {
+		random = no
+		sprite = 19
+
+		political_power_factor = -0.1
+		civilian_intel_factor = 0.1
+		army_intel_factor = 0.15
+		navy_intel_factor = 0.15
+		airforce_intel_factor = 0.15
+		imperial_drift = -0.02
+
+		ai_will_do = {
+			factor = 3
+		}
+	}
+
+	luthen_enforcer = {
+		random = no
+		sprite = 19
+
+		political_power_gain = -0.1
+		resistance_damage_to_garrison = -0.10
+		foreign_subversive_activites = -0.20
+		army_attack_factor = 0.1
+		army_defence_factor = 0.1
+		stability_factor = -0.05
+		imperial_drift = -0.02
+		custom_modifier_tooltip = luthen_enforcer_tt
+
+		ai_will_do = {
+			factor = 3
+		}
+	}
+
+	gullet_mairan_interrogator = {
+		random = no
+		sprite = 15
+		
+		political_power_gain = -0.1
+		stability_factor = -0.1
+		enemy_operative_detection_chance = 5
+		enemy_operative_capture_chance_factor = 0.15
+		agency_upgrade_time = -0.1
+		foreign_subversive_activites = -0.15
+		imperial_drift = -0.02
+		custom_modifier_tooltip = bor_gullet_interrogator_tt
+
+		ai_will_do = {
+			factor = 3
+		}
+	}
+
+	iziz_triumphator = {
+		random = no
+		
+		army_core_attack_factor = 0.1
+		army_core_defence_factor = 0.1
+
+		ai_will_do = {
+			factor = 3
+		}
+	}
+
+	secret_sniffer = {
+		random = no
+		sprite = 15
+
+		stability_factor = -0.1
+		enemy_operative_detection_chance = 5
+		enemy_operative_capture_chance_factor = 0.1
+		civilian_intel_to_others = -10
+		agency_upgrade_time = -0.1
+
+		ai_will_do = {
+			factor = 3
+		}
+	}
+
+	prodigal_son = {
+		random = no
+		sprite = 13
+
+		stability_factor = 0.10
+
+		ai_will_do = {
+			factor = 3
+		}
+	}
+
+	eminence_of_tatooine = {
+		random = no
+		sprite = 13
+
+		encryption_factor = 0.03
+		decryption_factor = 0.03
+		trade_opinion_factor = 0.15
+		political_power_factor = -0.15
+		foreign_subversive_activites = 0.5
+
+		ai_will_do = {
+			factor = 3
+		}
+	}
+
+	luthen_supplier = {
+		random = no
+		sprite = 19
+
+		political_power_factor = -0.1
+		production_speed_industrial_complex_factor = 0.05
+		production_speed_air_base_factor = 0.15
+		production_speed_naval_base_factor = 0.15
+		industrial_capacity_factory = 0.1
+		industrial_capacity_dockyard = 0.1
+		imperial_drift = -0.02
+
+		ai_will_do = {
+			factor = 3
+		}
+	}
+
+	admiraltys_star = {
+		random = no
+		sprite = 18
+
+		political_power_factor = -0.05
+		party_popularity_stability_factor = -0.1
+		navy_capital_ship_attack_factor = 0.05
+		navy_capital_ship_defence_factor = 0.05
+		experience_gain_navy = 0.08
+		industrial_capacity_dockyard = 0.1
+
+		ai_will_do = {
+			factor = 2
+		}
+	}
+
+	astrographic_surveyor = {
+		random = no
+		sprite = 3
+
+		experience_gain_navy = 0.08
+		naval_speed_factor = 0.05
+		navy_submarine_detection_factor = 0.10
+		navy_max_range_factor = 0.10
+
+		ai_will_do = {
+			factor = 2
+		}
+	}
+
+	taciturn_servant = {
+		random = no
+		sprite = 18
+
+		stability_factor = 0.05
+		political_power_factor = -0.05
+		consumer_goods_factor = 0.1
+		drift_defence_factor = 0.25
+		local_resources_factor = 0.1
+		conscription_factor = 0.1
+
+		ai_will_do = {
+			factor = 2
+		}
+	}
+
+	emperors_voice = {
+		random = no
+		sprite = 18
+
+		political_power_factor = -0.15
+		subjects_autonomy_gain = -0.15
+		subversive_activites_upkeep = -0.15
+		justify_war_goal_time = -0.1
+		generate_wargoal_tension = -0.25
+		consumer_goods_factor = -0.07
+
+		ai_will_do = {
+			factor = 2
+		}
+	}
+
+	gonkatine = {
+		random = no
+		sprite = 24
+
+		drift_defence_factor = 0.05
+		stability_factor = 0.02
+
+		ai_will_do = {
+			factor = 1
+		}
+	}
+
+	master_fighter_architect = {
+		random = no
+		sprite = 1
+
+		air_accidents_factor = -0.05
+		navy_carrier_air_attack_factor = 0.06
+		navy_carrier_air_targetting_factor = 0.07
+		navy_carrier_air_agility_factor = 0.08
+		air_ace_generation_chance_factor = -0.1
+		navy_anti_air_attack_factor = -0.1
+		experience_gain_air = 0.15
+		air_training_xp_gain_factor = 0.15		
+		production_speed_air_base_factor = 0.15
+
+		ai_will_do = {
+			factor = 3
+		}
+	}
+
+	the_invisible_admiral = {
+		random = no
+		sprite = 1
+
+		experience_gain_air = 0.15
+		air_training_xp_gain_factor = 0.15		
+		production_speed_air_base_factor = 0.15
+		equipment_bonus = {
+			medium_plane_fighter_airframe = {
+				air_range = 0.1
+				reliability = 0.2
+				build_cost_ic = -0.025
+			}
+		}
+
+		ai_will_do = {
+			factor = 3
+		}
+	}
+
+	trusted_liasion = {
+		sprite = 5
+		random = no
+
+		army_morale_factor = 0.05
+		army_defence_factor = 0.15
+		army_attack_factor = -0.05
+		army_core_attack_factor = 0.1
+		army_core_defence_factor = 0.1
+		experience_gain_army = -0.1
+		max_command_power = 20
+
+		ai_will_do = {
+			factor = 1
+		}
+	}
+
+	stoic_princess = {
+		sprite = 15
+		random = no
+
+		war_support_factor = 0.05
+		navy_intel_to_others = -5
+		army_intel_to_others = -5
+		airforce_intel_to_others = -5
+		civilian_intel_to_others = -10
+		civilian_intel_factor = 0.05
+
+		ai_will_do = {
+			factor = 2
+		}
+	}
+
+	princess_of_alderaan = {
+		sprite = 19
+		random = no
+
+		political_power_factor = 0.1
+		mobilization_laws_cost_factor = -0.25
+		economy_cost_factor = -0.25
+		trade_laws_cost_factor = -0.25
+		stability_weekly = 0.001
+		trade_opinion_factor = 0.25
+
+		ai_will_do = {
+			factor = 5
+		}
+	}
+
+	mystical_exarch = {
+		random = no
+		sprite = 13
+
+		political_power_factor = 0.05
+		dig_in_speed_factor = 0.05
+		consumer_goods_factor = 0.05
+
+		ai_will_do = {
+			factor = 3
+		}
+	}
+
+	portly_genetic_engineer = {
+		sprite = 25
+		random = no
+
+		political_power_factor = -0.05
+		research_speed_factor = 0.15
+		resistance_growth = -0.1
+		weekly_manpower = -500
+
+		ai_will_do = {
+			factor = 2
+		}
+	}
+
+	master_of_projects = {
+		sprite = 25
+		random = no
+
+		political_power_factor = -0.1
+		research_speed_factor = 0.15
+
+		ai_will_do = {
+			factor = 2
+		}
+	}
+
+	salvage_engineer = {
+		sprite = 25
+		random = no
+
+		political_power_factor = -0.05
+		research_speed_factor = 0.1
+		equipment_capture = 0.03
+
+		ai_will_do = {
+			factor = 2
+		}
+	}
+
+	xenophobic_thug = {
+		sprite = 13
+		random = no
+
+		resistance_growth = -0.45
+		stability_factor = -0.08
+		root_out_resistance_effectiveness_factor = 0.15
+		weekly_manpower = -1000
+
+		ai_will_do = {
+			factor = 1
+		}
+	}
+
+	perfervid_slugggard = {
+		sprite = 13
+		random = no
+
+		industrial_capacity_factory = 0.1
+		trade_opinion_factor = 0.2
+		improve_relations_maintain_cost_factor = -0.15
+		drift_defence_factor = 0.15
+		political_power_factor = -0.15
+
+		ai_will_do = {
+			factor = 3
+		}
+	}
+
+	champion_of_slavery = {
+		sprite = 13
+		random = no
+
+		stability_factor = -0.05
+		production_speed_buildings_factor = 0.25
+		conscription_factor = -0.05
+
+		ai_will_do = {
+			factor = 3
+		}
+	}
+
+	hired_gun = { 
+		sprite = 21
+
+		army_attack_factor = 0.15
+		army_defence_factor = 0.15				
+		political_power_gain = -0.15
+
+		command_cap_increase = @tier1_cp_cap_increase
+		command_power = @tier1_cp_cost
+		
+		ai_will_do = {
+			factor = 1
+		}
+	}
+
+	witless_underboss = { 
+		sprite = 13
+
+		production_speed_arms_factory_factor = 0.1
+		production_speed_dockyard_factor = 0.1
+		production_speed_fuel_silo_factor = 0.1
+		political_power_gain = -0.05
+
+		
+		ai_will_do = {
+			factor = 1
+		}
+	}	
+
+	competent_underboss = { 
+		sprite = 13
+
+		production_speed_arms_factory_factor = 0.1
+		production_speed_dockyard_factor = 0.1
+		production_speed_fuel_silo_factor = 0.1
+		political_power_gain = -0.05
+
+		
+		ai_will_do = {
+			factor = 1
+		}
+	}	
+
+	tacit_adjutant = {
+		sprite = 18
+		random = no
+
+		war_support_factor = 0.05
+		political_power_factor = 0.05
+		drift_defence_factor = 0.1
+		trade_laws_cost_factor = -0.12
+		mobilization_laws_cost_factor = -0.12
+		economy_cost_factor = -0.12
+
+		ai_will_do = {
+			factor = 1
+		}
+	}
+
+	army_drill_1 = { 
+		sprite = 5
+		training_time_army_factor = -0.03
+
+		command_cap_increase = @tier1_cp_cap_increase
+		command_power = @tier1_cp_cost
+
+		ai_will_do = {
+			factor = @army_command_factor_1
+			modifier = {
+				factor = 0
+				command_power < @tier1_cp_cost
+			}
+		}
+	}
+
+	army_drill_2 = { 
+		sprite = 5
+		training_time_army_factor = -0.08
+
+		command_cap_increase = @tier2_cp_cap_increase
+		command_power = @tier2_cp_cost
+
+		ai_will_do = {
+			factor = @army_command_factor_2
+			modifier = {
+				factor = 0
+				command_power < @tier2_cp_cost
+			}
+		}
+	}
+
+	army_drill_3 = { 
+		sprite = 5
+		training_time_army_factor = -0.12
+
+		command_cap_increase = @tier3_cp_cap_increase
+		command_power = @tier3_cp_cost
+
+		ai_will_do = {
+			factor = @army_command_factor_3
+			modifier = {
+				factor = 0
+				command_power < @tier3_cp_cost
+			}
+		}
+	}
+
+	navy_maneuver_1 = { 
+		sprite = 3
+		naval_speed_factor = 0.03
+
+		command_cap_increase = @tier1_cp_cap_increase
+		command_power = @tier1_cp_cost
+
+		ai_will_do = {
+			factor = @navy_command_factor_1
+			modifier = {
+				factor = 0
+				command_power < @tier1_cp_cost
+			}
+		}
+	}
+
+	navy_maneuver_2 = { 
+		sprite = 3
+		naval_speed_factor = 0.08
+
+		command_cap_increase = @tier2_cp_cap_increase
+		command_power = @tier2_cp_cost
+
+		ai_will_do = {
+			factor = @navy_command_factor_2
+			modifier = {
+				factor = 0
+				command_power < @tier2_cp_cost
+			}
+		}
+	}
+
+	navy_maneuver_3 = { 
+		sprite = 3
+		naval_speed_factor = 0.12
+
+		command_cap_increase = @tier3_cp_cap_increase
+		command_power = @tier3_cp_cost
+
+		ai_will_do = {
+			factor = @navy_command_factor_3
+			modifier = {
+				factor = 0
+				command_power < @tier3_cp_cost
+			}
+		}
+	}
+
+	disciple_of_the_whills = {
+		sprite = 13
+		random = no
+
+		war_support_factor = 0.05
+		stability_factor = 0.10
+
+		ai_will_do = {
+			factor = 1
+		}
+	}
+
+	elder_disciple = {
+		sprite = 13
+		random = no
+
+		opinion_gain_monthly_factor = 0.1
+		compliance_growth = 0.02
+		resistance_target = -0.05
+
+		ai_will_do = {
+			factor = 1
+		}
+	}
+
+	silent_disciple = {
+		sprite = 13
+		random = no
+
+		political_power_factor = 0.10
+
+		ai_will_do = {
+			factor = 1
+		}
+	}
+
+	painting_pacifist = {
+		sprite = 13
+		random = no
+
+		war_support_factor = -0.05
+		political_power_factor = 0.1
+		stability_weekly = 0.001
+
+		ai_will_do = {
+			factor = 1
+		}
+	}
+
+	soldierly_negotiator = {
+		sprite = 13
+		random = no
+
+		navy_screen_attack_factor = 0.1
+		navy_capital_ship_attack_factor = 0.1
+		experience_gain_navy = 0.04
+		dig_in_speed_factor = 0.05
+		army_morale_factor = 0.05
+		experience_gain_army = 0.04
+
+		ai_will_do = {
+			factor = 1
+		}
+	}
+
+	shadow_director = {
+		random = no
+		sprite = 15
+
+		political_power_factor = -0.15
+		party_popularity_stability_factor = -0.15
+		resistance_growth = -0.3
+		compliance_growth = 0.25
+		improve_relations_maintain_cost_factor = -0.1
+		civilian_intel_to_others = -10
+
+		ai_will_do = {
+			factor = 2
+		}
+	}
+
+	imperial_engineer = {
+		sprite = 25
+		random = no
+		production_speed_buildings_factor = 0.05
+		industrial_capacity_dockyard = 0.05
+
+		ai_will_do = {
+			factor = 1
+		}
+	}
+	
+	director_of_imp_intelligence = {
+		random = no
+		sprite = 15
+		
+		recon_factor = 0.10
+		resistance_damage_to_garrison_on_our_occupied_states  = -0.2
+		resistance_growth = -0.2
+		offensive_war_stability_factor = -0.1
+		political_power_factor = 0.05
+
+		ai_will_do = {
+			factor = 1
+		}
+	}
+	
+	promising_officer = {
+		random = no
+		sprite = 18
+		political_power_factor = 0.05
+		choose_preferred_tactics_cost = -0.05
+
+		ai_will_do = {
+			factor = 1
+		}
+	}
+	
+	grand_inquisitor = {
+		random = no
+		sprite = 22
+
+		political_power_factor = -0.05
+		planning_speed = 0.05
+		experience_gain_army = 0.06
+		out_of_supply_factor = -0.03
+
+		ai_will_do = {
+			factor = 1
+		}
+	}
+
+	grand_vizier = {
+		random = no
+		sprite = 13
+
+		generate_wargoal_tension = -0.5
+		offensive_war_stability_factor = 0.05
+		trade_opinion_factor = 0.10
+		political_power_factor = 0.05
+		consumer_goods_factor = 0.04
+		imperial_acceptance = 40
+
+		ai_will_do = {
+			factor = 1
+		}
+	}
+	
+	crystallographer = {
+		random = no
+		sprite = 25
+
+		political_power_factor = -0.05
+		research_speed_factor = 0.15
+		war_support_factor = -0.1
+
+		ai_will_do = {
+			factor = 1
+		}
+	}
+
+	idm_researcher = {
+		random = no
+		sprite = 25
+
+		consumer_goods_factor = 0.05
+		research_speed_factor = 0.15
+		imperial_acceptance = 50
+
+		ai_will_do = {
+			factor = 2
+		}
+	}
+	
+	sussy_amogus = {
+		random = no
+		
+		political_power_factor = 1
+		stability_factor = -0.5
+		justify_war_goal_time = -0.95
+		war_support_factor = 0.5
+		
+		ai_will_do = {
+			factor = 1
+		}
+	}
+	
+	skill_issue = {
+		random = no
+		
+		political_power_factor = 1
+		justify_war_goal_time = -0.95
+	}
+	
+	the_emperor = {
+		random = no
+		
+		offensive_war_stability_factor = 0.15
+		drift_defence_factor = 0.2
+		stability_factor = 0.05
+		industrial_capacity_dockyard = 0.05
+	}
+
+	corpulent = {
+		random = no
+		
+		political_power_factor = -0.5
+		attrition = -0.05
+		production_speed_supply_node_factor = 0.15
+	}
+
+	five_voices = {
+		random = no
+		
+		political_power_factor = -0.15
+	}
+
+	budhilas_chamber = {
+		random = no
+		
+		stability_factor = 0.10
+		drift_defence_factor = 0.85
+	}
+	
+	jedi_knight = {
+		random = no
+		
+		compliance_growth_on_our_occupied_states = -0.1
+		army_morale_factor = 0.05
+		army_defence_factor = 0.1
+		army_attack_factor = 0.1
+	}
+	
+	jedi_knight_advisor = {
+		sprite = 20
+		random = no
+
+		compliance_growth_on_our_occupied_states = -0.1
+		army_morale_factor = 0.05
+		army_defence_factor = 0.1
+		army_attack_factor = 0.1
+		experience_gain_army = 0.10
+
+		command_cap_increase = @tier2_cp_cap_increase
+		command_power = @tier2_cp_cost
+
+		ai_will_do = {
+			factor = 1
+		}
+	}
+	
+	jedi_archaeologist = {
+		sprite = 20
+		random = no
+
+		research_speed_factor = 0.1
+		stability_factor = 0.05
+
+		ai_will_do = {
+			factor = 1
+		}
+	}
+
+	smuggler_advisor = {
+		sprite = 4
+		random = no
+
+		air_mission_xp_gain_factor = 0.2
+		air_superiority_efficiency = 0.1
+		air_range_factor = 0.20
+		supply_factor = 0.1
+		experience_gain_air = @chief_experience_gain_medium
+
+		command_cap_increase = @tier2_cp_cap_increase
+		command_power = @tier2_cp_cost
+
+		ai_will_do = {
+			factor = 1
+		}
+	}
+	
+	chancellor = {
+		random = no
+		
+		stability_factor = 0.1
+	}
+	
+	extremist = {
+		random = no
+		
+		war_support_factor = 0.1
+		required_garrison_factor = -0.2
+		no_compliance_gain = 1
+		surrender_limit = 1
+		trade_opinion_factor = -0.3
+		opinion_gain_monthly_factor = -0.5
+		opinion_gain_monthly_same_ideology_factor = 0.1
+	}
+
+	assumed_control = {
+		random = no
+		
+		stability_weekly = -0.1
+	}
+	
+	duke_of_serenno = {
+		random = no
+		neutrality_drift = 0.1
+		political_power_gain = 0.05
+		war_support_factor = -0.05
+	}
+	
+	x_wing = {
+		random = no
+		sprite = 1
+		army_bonus_air_superiority_factor = 0.1
+		air_superiority_efficiency = 0.05
+		air_range_factor = 0.1
+		air_doctrine_cost_factor = -0.05
+		experience_gain_air = @chief_experience_gain_medium
+
+		command_cap_increase = @tier2_cp_cap_increase
+		command_power = @tier2_cp_cost
+
+		ai_will_do = {
+			factor = 1
+		}
+	}
+	
+	crime_syndicate = {
+		random = no
+		
+		trade_opinion_factor = 0.1
+		surrender_limit = 0.98
+		political_power_factor = 0.02
+	}
+
+	foultrader = {
+		random = no
+		
+		trade_opinion_factor = 0.1
+		surrender_limit = 0.98
+		political_power_factor = 0.02
+	}
+	
+	sith_lorde = {
+		random = no
+		
+		war_support_factor = 0.05
+		army_attack_factor = 0.1
+		resistance_damage_to_garrison_on_our_occupied_states = 0.1
+	}
+	
+	sith_lorde_advisor = {
+		random = no
+		sprite = 22
+		
+		breakthrough_factor = 0.15
+		planning_speed = 0.15		
+		army_attack_factor = 0.1
+		army_speed_factor = 0.05
+		mobilization_speed = 0.05
+		experience_gain_army_unit_factor = 0.05
+
+		command_cap_increase = @tier2_cp_cap_increase
+		command_power = @tier2_cp_cost
+	}
+
+	cham_hammer_advisor = {
+		random = no
+		sprite = 19
+		
+		breakthrough_factor = 0.15
+		cavalry_attack_factor = 0.15
+		cavalry_defence_factor = 0.15
+		army_speed_factor = 0.10
+		experience_gain_army = 0.09
+
+		command_cap_increase = @tier2_cp_cap_increase
+		command_power = @tier2_cp_cost
+	}
+
+	nightswan_leader = {
+		random = no
+		
+		army_core_attack_factor = 0.1
+		army_core_defence_factor = 0.1
+		army_attack_against_major_factor = 0.1
+		army_defence_against_major_factor = 0.1
+	}
+	
+	resolute_wullf = {
+		random = no
+		
+		army_morale = 5
+		naval_coordination = 0.1
+		resistance_damage_to_garrison_on_our_occupied_states  = -0.1
+		resistance_growth = -0.1
+	}
+	
+	imperial_architect = {
+		sprite = 25
+		random = no
+		
+		research_speed_factor = 0.1
+		production_speed_buildings_factor = 0.05
+		production_factory_max_efficiency_factor = 0.1
+	}
+	
+	queen_mother = {
+		random = no
+		stability_factor = 0.05
+		war_support_factor = 0.05
+		army_core_defence_factor = 0.1
+		political_power_factor = 0.15
+	}
+
+	imperial_paramilitarist = {
+		random = no
+		sprite = 5
+
+		training_time_factor = -0.05
+		imperial_drift = 0.1
+	}
+
+	dirty_auditor = {
+		random = no
+		sprite = 13
+
+		equipment_capture_factor = 0.15
+		production_factory_efficiency_gain_factor = 0.15
+		no_supply_grace = 30
+	}
+
+	mandalorian_legionary = {
+		random = no
+		sprite = 21
+
+		weekly_manpower = 500
+		army_core_attack_factor = 0.15
+		army_core_defence_factor = 0.15
+		
+		command_cap_increase = @tier2_cp_cap_increase
+		command_power = @tier2_cp_cost
+	}
+
+	mandalorian_of_old = {
+		random = no
+		sprite = 21
+
+		stability_factor = 0.10
+		surrender_limit = 0.10
+		conscription_factor = 0.05
+	}
+
+	governor_of_terror = {
+		sprite = 13
+		resistance_damage_to_garrison = -0.15
+		foreign_subversive_activites = -0.15
+		non_core_manpower = 0.01
+
+		ai_will_do = {
+			factor = 1
+		}
+	}
+
+	respected_constable = {
+		sprite = 15
+		random = no
+
+		intel_network_gain_factor = 0.2
+		agency_upgrade_time = -0.2
+		operative_slot = 1
+
+		ai_will_do = {
+			factor = 1
+		}
+	}
+
+	pacifist_economist = {
+		sprite = 13
+		random = no
+
+		weekly_manpower = 300 
+		consumer_goods_factor = -0.05
+		war_support_factor = -0.10
+	}
+
+	supplies_commisioner = {
+		sprite = 10
+		random = no
+		
+		consumer_goods_factor = -0.1
+		winter_attrition_factor = -0.1
+		trade_laws_cost_factor = -0.2
+	}
+
+	fortress_buster = { 
+		sprite = 7
+		random = no
+
+		coastal_bunker_effectiveness_factor = 0.05
+		land_bunker_effectiveness_factor = 0.1 
+		initiative_factor = 0.02
+	}
+
+	strategic_command_veteran = {
+		random = no
+		sprite = 6
+		
+		army_org_factor = 0.1
+		planning_speed = 0.1		
+		experience_gain_army_unit_factor = 0.05
+
+		command_cap_increase = @tier2_cp_cap_increase
+		command_power = @tier2_cp_cost
+	}
+
+	merchant_prince_admiral = {
+		random = no
+		political_power_factor = 0.1
+		consumer_goods_factor = -0.05
+		industrial_capacity_factory = 0.05
+	}
+
+	groundskeeper = {
+		random = no
+		operative_slot = 1
+		drift_defence_factor = 0.5
+	}
+
+	gang_accountant = {
+		sprite = 10
+		random = no
+		political_power_factor = 0.10
+		consumer_goods_factor = -0.05
+	}
+	
+	steely_eyed_pacifist = {
+		sprite = 3
+		random = yes
+		stability_factor = 0.15
+		drift_defence_factor = 0.15
+		war_support_factor = -0.1
+	}
+
+	criminal_crusader = {
+		random = no
+		naval_invasion_penalty = -0.2
+		naval_invasion_prep_speed = 0.15
+		breakthrough_factor = 0.15
+	}
+
+	agas_heir = {
+		random = no
+		stability_weekly_factor = 0.2
+		army_strength_factor = 0.15
+		army_morale_factor = 0.15
+	}
+
+	fenn_rau_governor = {
+		random = no
+		political_power_factor = 0.15
+		stability_factor = 0.1
+	}
+
+	MND_the_new_protector = {
+		random = no
+		political_power_factor = 0.05
+		ai_get_ally_desire_factor = 100
+		ai_join_ally_desire_factor = 100
+		join_faction_tension = -0.1
+	}
+
+	CRD_overlord_0 = {
+		random = no
+		political_power_factor = 0.05
+		coastal_bunker_effectiveness_factor = 0.05
+		land_bunker_effectiveness_factor = 0.1 
+	}
+
+	CRD_overlord_1 = {
+		random = no
+		political_power_factor = 0.05
+		coastal_bunker_effectiveness_factor = 0.05
+		land_bunker_effectiveness_factor = 0.1 
+		required_garrison_factor = -0.1
+		planning_speed = 0.1
+		non_core_manpower = 0.1
+	}
+
+	MANDO_the_unifier = {
+		random = no
+		stability_factor = 0.15
+		compliance_growth = 0.1
+		mobilization_laws_cost_factor = -0.25
+		trade_laws_cost_factor = -0.25
+		economy_cost_factor = -0.25
+		monthly_population = 0.25
+	}
+
+	MANDO_the_liberator = {
+		random = no
+		non_core_manpower = 0.1
+		war_stability_factor = 0.2
+		max_planning_factor = 0.25
+		generate_wargoal_tension = -0.5
+	}
+
+	MANDO_the_brave = {
+		random = no
+		war_support_factor = 0.2
+		army_morale_factor = 0.1
+		terrain_penalty_reduction = 0.1
+		weekly_casualties_war_support = 0.002
+	}
+
+	MANDO_the_conciliator = {
+		random = no
+		research_speed_factor = 0.1
+		defensive_war_stability_factor = 0.15
+		guarantee_tension = -1
+		ai_focus_peaceful_factor = 0.25
+		improve_relations_maintain_cost_factor = -0.5
+		stability_weekly = 0.001
+	}
+
+	MANDO_the_crusader = {
+		random = no
+		conscription = 0.05
+		justify_war_goal_when_in_major_war_time = -0.8
+		ai_focus_aggressive_factor = 0.5
+		invasion_preparation = -0.5
+		naval_has_potf_in_combat_attack = 0.2
+		naval_has_potf_in_combat_defense = 0.2
+	}
+
+	MANDO_the_legionary = {
+		random = no
+		conscription = 0.02
+		training_time_factor = -0.1
+		command_power_gain = 0.1
+		special_forces_cap = 0.1
+	}
+
+	MANDO_the_unyielding = {
+		random = no
+		army_core_defence_factor = 0.25
+		conscription_factor = 0.25
+		weekly_casualties_war_support = 0.001
+		weekly_convoys_war_support = 0.001
+		weekly_bombing_war_support = 0.001
+	}
+	
+	GRG_kleef_right_hand_man = {
+		random = no
+		
+		sprite = 13
+		political_advisor_cost_factor = -0.333
+		trade_laws_cost_factor = -0.333
+		mobilization_laws_cost_factor = -0.333
+		command_power_gain_mult = 0.1
+		operative_slot = 1
+	}
+	
+	GRG_drexl_roosh_scavenger = {
+		random = no
+	
+		sprite = 14
+		equipment_capture = 0.05
+		production_lack_of_resource_penalty_factor = -0.2
+		supply_consumption_factor = -0.05
+	}
+	
+	MANDO_isolationist = {
+		random = no
+	
+		sprite = 13
+		production_speed_buildings_factor = 0.1
+		min_export = -0.1
+		improve_relations_maintain_cost_factor = 0.25
+	}
+	
+	MANDO_corrupt_official = {
+		random = no
+	
+		sprite = 13
+		stability_factor = -0.1
+		consumer_goods_factor = -0.15
+		resource_trade_cost_bonus_per_factory = 1
+	}
+	
+	MANDO_weapons_smith = {
+		random = no
+	
+		sprite = 14
+		production_factory_max_efficiency_factor = 0.1
+		
+		equipment_bonus = {
+			infantry_equipment = {
+				soft_attack = 0.05
+				build_cost_ic = -0.05
+				reliability = 0.05
+				instant = yes
+			}
+		}
+		
+	}
+	
+	MANDO_bounty_hunter = {
+		random = no
+	
+		sprite = 21
+		
+		send_volunteer_divisions_required = -1
+		send_volunteer_size = 1
+		terrain_penalty_reduction = 0.05
+		experience_gain_army_factor = 0.2
+		experience_gain_navy_factor = 0.2
+		experience_gain_air_factor = 0.2
+	}
+	
+	MANDO_crime_fighter = {
+		random = no
+	
+		sprite = 13
+		
+		political_power_factor = 0.1
+		stability_weekly = 0.001
+		resistance_growth = -0.2
+	}
+	
+	MANDO_royal_guard_veteran = {
+		random = no
+	
+		sprite = 13
+		
+		army_core_defence_factor = 0.1
+		experience_gain_army_factor = -0.1
+		required_garrison_factor = -0.25
+	}
+
+	MANDO_noble_burocrat = {
+		random = no
+	
+		sprite = 13
+		
+		stability_factor = 0.1
+		
+		political_advisor_cost_factor = -0.333
+		mobilization_laws_cost_factor = -0.333
+		trade_laws_cost_factor = -0.333
+		economy_cost_factor = -0.333
+		intelligence_agency_defense = 1
+	}
+
+	MANDO_galant_republican = {
+		random = no
+	
+		sprite = 13
+		
+		republican_acceptance = 50
+		war_stability_factor = 0.1
+		war_support_weekly = 0.001
+	}
+
+	MANDO_vindictive = {
+		random = no
+	
+		sprite = 13
+		
+		stability_factor = -0.05
+		army_attack_factor = 0.05
+		political_power_gain = 0.15
+		war_support_factor = 0.05
+	}
+
+	unpopular_viceroy_gar = {
+		random = no
+		
+		stability_factor = -0.25
+		political_advisor_cost_factor = 0.33
+		trade_laws_cost_factor = 0.33
+		mobilization_laws_cost_factor = 0.33
+		economy_cost_factor = 0.33
+		high_command_cost_factor = 0.33
+		drift_defence_factor = -0.25
+		autonomy_gain_ll_to_overlord_factor = -0.25
+	}
+	
+	mining_guild = {
+		random = no
+		
+		local_resources_factor = 0.05
+		
+		ai_will_do = {
+			factor = 1
+		}
+	}
+
+	TIB_shipping_magnate = {
+		random = no
+	
+		sprite = 4
+		
+		resource_trade_cost_bonus_per_factory = 4
+		trade_laws_cost_factor = -0.5
+		local_resources_factor = 0.1
+		equipment_bonus = {
+			convoy = {
+				instant = yes
+				build_cost_ic = -0.1
+			}
+		}
+	}
+
+	TIB_friendly_drue = {
+		random = no
+	
+		sprite = 15
+		
+		operative_slot = 1
+		navy_intel_factor = 0.25
+		army_intel_factor = 0.25
+		airforce_intel_factor = 0.25
+		civilian_intel_factor = 0.25
+	}
+
+	KOT_opposed_to_cloning_0 = {
+		random = no
+		
+		custom_modifier_tooltip = KOT_opposed_to_cloning_tt
+	}
+
+	KOT_opposed_to_cloning_1 = {
+		random = no
+		
+		stability_weekly = -0.001
+		war_support_weekly = -0.001
+		command_power_gain_mult = -0.1
+	}
+
+	####################
+	#### ESPIONAGE #####
+	####################
+
+	resolute_wullf_advisor = {
+		random = no
+		sprite = 15
+		
+		recon_factor = 0.1
+		naval_retreat_chance = 0.1
+		improve_relations_maintain_cost_factor = -0.1
+		production_speed_dockyard_factor = 0.1
+		opinion_gain_monthly_factor = 0.2
+		resistance_damage_to_garrison_on_our_occupied_states  = -0.1
+	}
+	interim_spy_chief = {
+		random = no
+		sprite = 15
+		
+		navy_intel_factor = 0.5
+		army_intel_factor = 0.5
+		resistance_growth = -0.2
+		war_support_factor = 0.05
+	}
+	double_agent = {
+		random = no 
+		sprite = 15
+		recon_factor = 0.1
+		required_garrison_factor = -0.1
+		planning_speed = 0.1
+	}
+	isb_agent = {
+		random = no 
+		sprite = 15
+		recon_factor = 0.1
+		required_garrison_factor = -0.1
+		civilian_intel_factor = 0.5
+		airforce_intel_factor = 0.5
+	}
+
+	####################
+	#### DESIGNERS #####
+	####################
+
+	kuat_designer = {
+		random = no
+		equipment_bonus = {
+			capital_ship = {
+				armor_value = 0.15
+				hg_attack = 0.15
+				naval_speed = -0.1  
+			}
+		}
+		
+		ai_will_do = {
+			factor = 10
+		}
+	}
+	
+	sorosuub_naval = {
+		random = no
+		equipment_bonus = {
+			capital_ship = {
+				armor_value = -0.10
+				hg_attack = -0.05
+				naval_speed = 0.15
+			}
+		}
+		
+		ai_will_do = {
+			factor = 1
+		}
+	}
+	
+	cygnus_naval = {
+		random = no
+		equipment_bonus = {
+			carrier = {
+				carrier_size = 0.15
+				build_cost_ic = 0.2
+			}
+			small_plane_airframe = {
+				air_agility = 0.1
+				maximum_speed = 0.1
+			}
+		}
+		
+		ai_will_do = {
+			factor = 1
+		}
+	}
+	
+	corellian_naval = {
+		random = no
+		equipment_bonus = {
+			screen_ship = {
+				  surface_visibility = -0.1 naval_speed = 0.1 sub_detection = 0.1 build_cost_ic = 0.30
+			}
+			submarine = {
+				  sub_visibility = -0.1 surface_visibility = -0.1 naval_speed = 0.1 build_cost_ic = 0.20
+			}
+		}
+		
+		ai_will_do = {
+			factor = 1
+		}
+	}
+	
+	rothana_tank_manufacturer = {
+		random = no
+		equipment_bonus = {
+			armor = {
+				  reliability = 0.05 armor_value = 0.05 hard_attack = 0.1 maximum_speed = -0.15
+			}
+		}
+		
+		ai_will_do = {
+			factor = 1
+		}
+	}
+	
+	incom_aircraft = {
+		random = no
+		equipment_bonus = {
+			small_plane_airframe = {
+				  reliability = 0.2 air_agility = -0.1 maximum_speed = -0.1 air_range = 0.5 build_cost_ic = 0.33
+			}
+			small_plane_naval_bomber_airframe = {
+				  reliability = 0.2 air_agility = -0.1 maximum_speed = -0.1 air_range = 0.5 build_cost_ic = 0.33
+			}
+		}
+		
+		ai_will_do = {
+			factor = 1
+		}
+	}
+	
+	sienar_systems = {
+		random = no
+		equipment_bonus = {
+			small_plane_airframe = {
+				  reliability = -0.4 build_cost_ic = -0.5 air_agility = 0.5 maximum_speed = 0.5 air_range = -0.5
+			}
+			small_plane_naval_bomber_airframe = {
+				  reliability = -0.4 build_cost_ic = -0.5 air_agility = 0.5 maximum_speed = 0.5 air_range = -0.5
+			}
+		}
+		air_accidents_factor = -0.15
+		
+		ai_will_do = {
+			factor = 10
+		}
+	}
+	
+	kuat_aircraft = {
+		random = no
+		equipment_bonus = {
+			small_plane_airframe = {
+				  air_range = 0.1 naval_strike_attack = 0.1 build_cost_ic = 0.25
+			}
+			small_plane_naval_bomber_airframe = {
+				  air_range = 0.1 naval_strike_attack = 0.1 build_cost_ic = 0.25
+			}
+		}
+		
+		ai_will_do = {
+			factor = 1
+		}
+	}
+	
+	rothana_materiel_trait = {
+		random = no
+		
+		equipment_bonus = {
+			artillery = {
+				build_cost_ic = -0.1
+				reliability = 0.1
+			}
+		}
+		
+		ai_will_do = {
+			factor = 1
+		}
+	}
+	
+	blastech_industries = {
+		random = no
+		
+		equipment_bonus = {
+			infantry = {
+				build_cost_ic = -0.1
+				reliability = 0.1
+			}
+		}
+		
+		ai_will_do = {
+			factor = 1
+		}
+	}
+	
+	ubrikkian_industries = {
+		random = no
+		
+		equipment_bonus = {
+			motorized = {
+				build_cost_ic = -0.1
+				reliability = 0.1
+			}
+		}
+		
+		ai_will_do = {
+			factor = 1
+		}
+	}
+	
+	rothana_materiel = {
+		random = no
+		#generic
+		
+		ai_will_do = {
+			factor = 1
+		}
+	}
+	
+	telgorn_trait = {
+		random = no
+		
+		equipment_bonus = {
+			convoy = {
+				build_cost_ic = -0.1 instant = yes
+			}
+		}
+		
+		ai_will_do = {
+			factor = 1
+		}
+	}
+	
+	#####################
+	#REBEL MANUFACTURERS#
+	#####################
+	
+	mon_cala_designer = {
+		random = no
+		equipment_bonus = {
+			capital_ship = { armor_value = 0.20 naval_speed = 0.05  }
+		}
+		
+		ai_will_do = {
+			factor = 10
+		}
+	}
+	
+	kuat_designer_bad = {
+		random = no
+		equipment_bonus = {
+			capital_ship = { armor_value = 0.10 hg_attack = 0.05 naval_speed = -0.05  }
+		}
+		
+		ai_will_do = {
+			factor = 10
+		}
+	}
+	
+	rendili = {
+		random = no
+		equipment_bonus = {
+			capital_ship = { armor_value = 0.10 hg_attack = 0.05 naval_speed = -0.05  }
+		}
+		
+		ai_will_do = {
+			factor = 10
+		}
+	}
+	
+	sorosuub_naval_bad = {
+		random = no
+		equipment_bonus = {
+			capital_ship = {
+				armor_value = -0.07
+				hg_attack = -0.05
+				naval_speed = 0.10
+			}
+		}
+		
+		ai_will_do = {
+			factor = 1
+		}
+	}
+	
+	transgalmeg = {
+		random = no
+		equipment_bonus = {
+			capital_ship = {
+				armor_value = -0.07
+				hg_attack = -0.05
+				naval_speed = 0.10
+			}
+		}
+		
+		ai_will_do = {
+			factor = 1
+		}
+	}
+	
+	#Air manufacturers
+	
+	incom_aircraft_bad = {
+		random = no
+		equipment_bonus = {
+			small_plane_airframe = {
+				  reliability = 0.1 air_agility = -0.05 maximum_speed = -0.05 air_range = 0.25 build_cost_ic = 0.20
+			}
+		}
+		
+		ai_will_do = {
+			factor = 1
+		}
+	}
+	
+	slayn_korpil_trait = {
+		random = no
+		equipment_bonus = {
+			small_plane_naval_bomber_airframe = {
+				  reliability = 0.1 air_agility = -0.05 maximum_speed = -0.05 air_range = 0.25 build_cost_ic = 0.20
+			}
+		}
+		
+		ai_will_do = {
+			factor = 1
+		}
+	}
+	
+	kuat_aircraft_bad = {
+		random = no
+		equipment_bonus = {
+			small_plane_naval_bomber_airframe = {
+				  air_range = 0.05 naval_strike_attack = 0.05 build_cost_ic = 0.15
+			}
+			small_plane_airframe = {
+				  air_range = 0.05 naval_strike_attack = 0.05 build_cost_ic = 0.15
+			}
+		}
+		
+		ai_will_do = {
+			factor = 1
+		}
+	}
+	
+	chempat_trait = {
+		random = no
+		equipment_bonus = {
+			small_plane_airframe = {
+				  reliability = 0.2 build_cost_ic = 0.1
+			}
+		}
+		
+		ai_will_do = {
+			factor = 1
+		}
+	}
+	
+	koensayr_trait = {
+		random = no
+		equipment_bonus = {
+			tactical_bomber = {
+				   air_range = 0.05 reliability = 0.1 air_attack = 0.1 build_cost_ic = 0.20
+			}
+		}
+		
+		ai_will_do = {
+			factor = 1
+		}
+	}
+	
+	#Tank manufacturers
+	
+	naboo_tank_trait = {
+		random = no
+		equipment_bonus = {
+			light_tank_chassis = {
+				  reliability = 0.05 maximum_speed = 0.1
+			}
+		}
+		
+		ai_will_do = {
+			factor = 1
+		}
+	}
+	
+}

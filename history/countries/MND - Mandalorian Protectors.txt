@@ -1,0 +1,194 @@
+capital = 117
+
+oob = "Mando Protectors"
+if = {
+	limit = { has_dlc = "By Blood Alone" }
+	set_air_oob = "Mando Protectors Air_bba"
+}
+if = {
+	limit = { NOT = { has_dlc = "By Blood Alone" } }
+	set_air_oob = "Mando Protectors Air"
+}
+set_politics = {
+	ruling_party = neutrality
+	elections_allowed = no
+}
+
+set_popularities = {
+	neutrality = 90
+	republican = 10
+}
+
+set_convoys = 33
+
+set_research_slots = 2
+
+set_stability = 0.75
+set_war_support = 0.26
+
+set_technology = {
+	infantry_weapons = 1
+	gw_artillery = 1
+	interwar_antiair = 1
+	tech_recon = 1
+	tech_support = 1		
+	tech_engineers = 1
+	basic_naval_mines = 1
+	submarine_mine_laying = 1
+	early_ship_hull_light = 1
+	basic_ship_hull_light = 1
+	early_ship_hull_submarine = 1
+	basic_ship_hull_submarine = 1
+	early_ship_hull_cruiser = 1
+	basic_battery = 1
+	basic_light_battery = 1
+	basic_medium_battery = 1
+	basic_heavy_battery = 1
+	basic_torpedo = 1
+	sonar = 1
+	smoke_generator = 1
+	basic_depth_charges = 1
+	basic_cruiser_armor_scheme = 1
+	basic_heavy_armor_scheme = 1
+	mtg_transport = 1
+	basic_fire_control_system = 1
+	basic_dp_light_battery = 1
+	basic_train = 1
+}
+
+set_power_balance = {
+	id = MND_LEGIT_power_balance
+	set_value = -0.9
+}
+
+add_manpower = 30000
+
+
+add_ideas = {
+	limited_conscription
+	limited_exports
+	mandalore_civil_war_scars
+	imperial_dependency
+	MND_journeymann_protectors
+	MND_skull_squadron_veterans
+}
+
+MANDO_hate_maul_and_quislings = yes
+add_opinion_modifier = {
+	target = MDP
+	modifier = MANDO_allies_in_name_only
+}
+
+#starting characters
+recruit_character = MND_fenn_rau
+recruit_character = MND_fenn_shysa
+
+#admirls//generals
+recruit_character = MND_mij_gilamar
+recruit_character = MND_wade_tayhaai
+recruit_character = MND_cort_davin
+recruit_character = MND_joy_rekkoff
+recruit_character = MND_purton
+recruit_character = MND_suvar_detta
+
+#recruitables
+recruit_character = MND_kal_skirata
+recruit_character = MND_llats_ward
+recruit_character = MND_walon_vau
+recruit_character = MND_venku_skirata
+recruit_character = MND_tobbi_dala
+recruit_character = MND_niner_skirata
+
+#advisors
+recruit_character = MND_R3PO
+
+#theorists
+recruit_character = MND_ruusaan_bralor
+recruit_character = MND_corbro_cikartan
+recruit_character = MND_teuro_mekket
+
+#chiefs of army
+recruit_character = MND_elli_reevar
+recruit_character = MND_mav_cadoruso
+
+#Stockpile
+add_equipment_to_stockpile = {
+	type = infantry_equipment_0
+	amount = 1300
+}
+
+add_equipment_to_stockpile = {
+	type = support_equipment_1
+	amount = 120
+}
+
+if = {
+	limit = { NOT = { has_dlc = "By Blood Alone" } }
+	add_equipment_to_stockpile = {
+		type = fighter_equipment_2
+		amount = 50
+	}
+}
+
+#Var
+set_variable = { var = MND_captives_in_118_var value = 7500 }
+set_variable = { var = MND_captives_in_119_var value = 1500 }
+set_variable = { var = MND_captives_in_120_var value = 4000 }
+set_variable = { var = MND_captives_in_121_var value = 2500 }
+set_variable = { var = MND_captives_in_122_var value = 500 }
+
+# avioes com designer
+if = {
+	limit = { has_dlc = "By Blood Alone" }
+	set_technology = {
+		aa_lmg = 1
+		engines_1 = 1
+		iw_small_airframe = 1
+		basic_small_airframe = 1
+		engines_2 = 1
+		improved_small_airframe = 1
+		iw_medium_airframe = 1
+		bba_early_transport_plane = 1
+		bba_improved_transport_plane = 1
+		basic_medium_airframe = 1
+		improved_medium_airframe = 1
+	}
+	create_equipment_variant = {
+		name = "PF-1 Fang"
+		type = small_plane_airframe_2
+		allow_without_tech = yes
+		modules = {
+			fixed_main_weapon_slot = light_mg_4x
+			engine_type_slot = engine_2_1x
+			special_type_slot_1 = empty
+		}
+	}
+	create_equipment_variant = {
+		name = "Firespray Pursuit Special"
+		type = medium_plane_fighter_airframe_2
+		allow_without_tech = yes
+		modules = {
+			fixed_main_weapon_slot = light_mg_4x
+			engine_type_slot = engine_2_2x
+			special_type_slot_1 = empty
+		}
+	}
+	add_equipment_to_stockpile = {
+		type = small_plane_airframe_2
+		variant_name = "PF-1 Fang"
+		amount = 50
+	}
+}
+if = {
+	limit = { NOT = { has_dlc = "By Blood Alone" } }
+	set_technology = {
+		early_fighter = 1
+		fighter1 = 1
+		fighter2 = 1
+		early_bomber = 1
+		early_transport_plane = 1
+		improved_transport_plane = 1
+		heavy_fighter1 = 1
+		heavy_fighter2 = 1
+	}
+}

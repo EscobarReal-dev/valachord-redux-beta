@@ -1,0 +1,42 @@
+ideas = {
+
+	country = {
+		imperial_audits = {
+			allowed = {
+				always = no
+			}
+			
+			allowed_civil_war = {
+				always = no
+			}
+			
+			removal_cost = -1
+			
+			picture = underdeveloped_worlds_icon
+			
+			modifier = {
+				consumer_goods_factor = 0.1
+				political_power_factor = -0.1
+			}
+		}
+		
+		CHA_chandrillan_pacifism = {
+			allowed = {
+				always = no
+			}
+			
+			allowed_civil_war = {
+				always = no
+			}
+			
+			removal_cost = -1
+			
+			picture = steadfast_pacifism
+			
+			modifier = {
+				conscription_factor = -0.8
+				war_support_factor = -0.5
+			}
+		}
+	}
+}

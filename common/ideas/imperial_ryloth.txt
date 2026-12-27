@@ -1,0 +1,262 @@
+ideas = {
+	
+	country = {
+		#Starting Ideas
+		RYE_hutt_corruption = {
+		
+			name = RYE_hutt_corruption
+		
+			allowed = {
+				always = no
+			}
+			
+			allowed_civil_war = {
+				always = no
+			}
+			
+			removal_cost = -1
+			
+			picture = hutt_corruption
+			
+			modifier = {
+				political_power_factor = 0.05
+				consumer_goods_factor = 0.15
+				stability_factor = -0.1
+			}
+		}
+
+		RYE_non_native_population = {
+		
+			name = RYE_non_native_population
+		
+			allowed = {
+				always = no
+			}
+			
+			allowed_civil_war = {
+				always = no
+			}
+			
+			removal_cost = -1
+			
+			picture = ryloth_non_native_population
+			
+			modifier = {
+				conscription_factor = -0.90
+				stability_factor = -0.10
+				max_command_power = -25
+			}
+		}
+		
+		RYE_non_native_population_ii = {
+		
+			name = RYE_non_native_population_ii
+		
+			allowed = {
+				always = no
+			}
+			
+			allowed_civil_war = {
+				always = no
+			}
+			
+			removal_cost = -1
+			
+			picture = ryloth_non_native_population
+			
+			modifier = {
+				conscription_factor = -0.50
+				stability_factor = 0.05
+			}
+		}
+		
+		RYE_doonium_mine_quotas = {
+		
+			name = RYE_doonium_mine_quotas
+
+			allowed = {
+				always = no
+			}
+			
+			allowed_civil_war = {
+				always = no
+			}
+			
+			removal_cost = -1
+			
+			picture = generic_doonium_bars
+			
+			modifier = {
+				production_factory_efficiency_gain_factor = 0.1
+				production_speed_buildings_factor = 0.1
+				conscription = -0.02
+			}
+		}
+		#Other Ones
+		
+		RYE_doonium_mine_quotas_ii = {
+		
+			name = RYE_doonium_mine_quotas_ii
+
+			allowed = {
+				always = no
+			}
+			
+			allowed_civil_war = {
+				always = no
+			}
+			
+			removal_cost = -1
+			
+			picture = generic_doonium_bars
+			
+			modifier = {
+				production_factory_efficiency_gain_factor = 0.05
+				production_speed_buildings_factor = 0.05
+				resistance_growth = -0.025
+				compliance_growth = -0.025
+			}
+		}
+		
+		RYE_unpopular_senator = {
+		
+			name = RYE_unpopular_senator
+		
+			allowed = {
+				always = no
+			}
+			
+			allowed_civil_war = {
+				always = no
+			}
+			
+			removal_cost = -1
+			
+			picture = orn_free_taa_bust
+			
+			modifier = {
+				political_power_factor = 0.025
+				war_support_factor = -0.015
+				stability_factor = -0.25
+			}
+		}
+		RYE_gaulus_sector_reinforced = {
+		
+			name = RYE_gaulus_sector_reinforced
+		
+			allowed = {
+				always = no
+			}
+			
+			allowed_civil_war = {
+				always = no
+			}
+			
+			removal_cost = -1
+			
+			picture = stormtrooper_legions
+			
+			modifier = {
+				weekly_manpower = 1000
+				training_time_factor = -0.25
+				compliance_growth = 0.05
+				resistance_growth = -0.05
+			}
+		}
+		
+		RYE_stormtrooper_cadet_influx = {
+		
+			name = RYE_stormtrooper_cadet_influx
+		
+			allowed = {
+				always = no
+			}
+			
+			allowed_civil_war = {
+				always = no
+			}
+			
+			removal_cost = -1
+			
+			picture = stormtrooper_helmet_good
+			
+			modifier = {
+				weekly_manpower = 1000
+				training_time_factor = -0.20
+				conscription_factor = 0.25
+				war_support_weekly = 0.005
+			}
+		}
+		
+		RYE_workers_unions_muzzled = {
+		
+			name = RYE_workers_unions_muzzled
+		
+			allowed = {
+				always = no
+			}
+			
+			allowed_civil_war = {
+				always = no
+			}
+			
+			removal_cost = -1
+			
+			picture = generic_factory_imperial
+			
+			modifier = {
+				army_morale_factor = 0.05
+				production_factory_efficiency_gain_factor = 0.1
+				resistance_growth = -0.05
+				drift_defence_factor = 0.2
+			}
+		}
+		
+		RYE_cooperation_with_HUT = {
+		
+			name = RYE_cooperation_with_HUT
+		
+			allowed = {
+				always = no
+			}
+			
+			allowed_civil_war = {
+				always = no
+			}
+			
+			removal_cost = -1
+			
+			picture = hutt_cartel
+			
+			modifier = {
+				political_power_factor = 0.025
+				stability_factor = 0.05
+				resistance_growth = 0.05
+			}
+		}
+		
+		RYE_indiscriminate_warfare = {
+		
+			name = RYE_indiscriminate_warfare
+		
+			allowed = {
+				always = no
+			}
+			
+			allowed_civil_war = {
+				always = no
+			}
+			
+			removal_cost = -1
+			
+			picture = stormtrooper_salute
+			
+			modifier = {
+				army_org = 2.5
+				army_defence_factor = 0.2
+				army_attack_factor = 0.1
+			}
+		}
+		
+	}
+}

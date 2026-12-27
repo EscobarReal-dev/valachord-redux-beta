@@ -1,0 +1,2040 @@
+fascism_on_the_rise = {
+	prepare_for_fascist_civil_war = {
+
+		icon = generic_prepare_civil_war
+
+		available = {
+			imperial > 0.1
+			num_of_controlled_states > 1
+		}
+
+		visible = {
+			NOT = { has_country_flag = preparation_for_fascist_civil_war }
+			NOT = { has_government = imperial }
+			#check_has_focus_tree_to_switch_to_imperial = yes
+		}
+		
+		fire_only_once = yes
+		
+		cost = 50
+		
+		complete_effect = {
+			set_country_flag = preparation_for_fascist_civil_war
+		}
+		
+		ai_will_do = {
+			factor = 0
+		}
+	}
+	
+	expand_civil_imperial_support = {
+
+		icon = generic_civil_support
+
+		visible = {
+			OR = {
+				has_country_flag = preparation_for_fascist_civil_war
+				has_country_flag = open_up_political_discourse_imperial
+			}
+			OR = {
+				has_idea_with_trait = fascist_demagogue
+				has_idea_with_trait = syncretic_revanchist
+			}
+			NOT = { has_government = imperial }
+			#check_has_focus_tree_to_switch_to_imperial = yes
+		}
+
+		cancel_trigger = {
+			hidden_trigger = {
+				has_civil_war = yes
+			}
+		}
+		
+		fire_only_once = no
+		
+		cost = 25
+
+		days_remove = 30
+
+		modifier = {
+			imperial_drift = 0.02
+			stability_weekly = -0.03
+ 			political_power_gain = -0.2
+		}
+		
+		ai_will_do = {
+			factor = 1
+		}
+	}
+	
+	army_support_for_fascist_civil_war = {
+
+		icon = generic_army_support
+
+		visible = {
+			has_country_flag = preparation_for_fascist_civil_war
+			OR = {
+				has_idea_with_trait = fascist_demagogue
+				has_idea_with_trait = syncretic_revanchist
+			}
+			NOT = { has_government = imperial }
+			#check_has_focus_tree_to_switch_to_imperial = yes
+		}
+
+		cancel_trigger = {
+			hidden_trigger = {
+				has_civil_war = yes
+			}
+		}
+	
+		fire_only_once = no
+	
+		cost = 50
+
+		days_remove = 30
+
+		modifier = {
+			command_power_gain = -0.2
+		}
+
+		remove_effect = {
+			if = {
+				limit = {
+					check_variable = { var = army_support_var value = 0.1 compare = less_than }
+				}
+				set_variable = { var = army_support_var value = 0.1 } 
+			}
+			if = {
+				limit = {
+					check_variable = { var = army_support_var value = 0.1 compare = greater_than_or_equals }
+				}
+				add_to_variable = { var = army_support_var value = 0.1 } 
+			}
+			set_country_flag = military_support_for_fascist_civil_war
+			custom_effect_tooltip = army_support_TT
+		}
+		
+		complete_effect = {
+		}
+		
+		ai_will_do = {
+			factor = 0
+		}
+	}
+
+	ensure_general_loyalty_for_fascist_civil_war = {
+
+		icon = generic_army_support
+
+		available = {
+			has_country_flag = military_support_for_fascist_civil_war
+		}
+
+		visible = {
+			has_country_flag = preparation_for_fascist_civil_war
+			OR = {
+				has_idea_with_trait = fascist_demagogue
+				has_idea_with_trait = syncretic_revanchist
+			}
+			NOT = { has_government = imperial }
+			any_army_leader = {
+				is_field_marshal = no
+				NOT = { has_trait = hidden_sympathies }
+			}
+			#check_has_focus_tree_to_switch_to_imperial = yes
+		}
+	
+		fire_only_once = yes
+	
+		cost = 50
+		
+		complete_effect = {
+			country_event = { id = decisions.1 }
+		}
+		
+		ai_will_do = {
+			factor = 0
+		}
+	}
+
+	ensure_marshal_loyalty_for_fascist_civil_war = {
+
+		icon = generic_army_support
+
+		available = {
+			has_country_flag = military_support_for_fascist_civil_war
+		}
+
+		visible = {
+			has_country_flag = preparation_for_fascist_civil_war
+			OR = {
+				has_idea_with_trait = fascist_demagogue
+				has_idea_with_trait = syncretic_revanchist
+			}
+			NOT = { has_government = imperial }
+			any_army_leader = {
+				NOT = { has_trait = hidden_sympathies }
+			}
+			#check_has_focus_tree_to_switch_to_imperial = yes
+			any_army_leader = {
+				is_field_marshal = yes
+				NOT = { has_unit_leader_flag = hidden_sympathies_marshal }
+			}
+		}
+	
+		fire_only_once = yes
+	
+		cost = 50
+		
+		complete_effect = {
+			country_event = { id = decisions.2 }
+		}
+		
+		ai_will_do = {
+			factor = 0
+		}
+	}
+
+	siphon_equipment_stockpiles_for_fascist_civil_war = {
+
+		icon = generic_prepare_civil_war
+
+		available = {
+			has_country_flag = military_support_for_fascist_civil_war
+			has_equipment = { infantry_equipment > 1000 }
+			command_power > 2
+		}
+
+		visible = {
+			has_country_flag = preparation_for_fascist_civil_war
+			has_country_flag = military_support_for_fascist_civil_war
+			OR = {
+				has_idea_with_trait = fascist_demagogue
+				has_idea_with_trait = syncretic_revanchist
+			}
+			NOT = { has_government = imperial }
+			#check_has_focus_tree_to_switch_to_imperial = yes
+		}
+	
+		fire_only_once = no
+	
+		cost = 50
+		
+		complete_effect = {
+			add_command_power = -2
+			add_equipment_to_stockpile = {
+				type = infantry_equipment
+				amount = -1000
+			}
+			set_country_flag = siphoned_equipment_stockpiles_for_civil_war
+		}
+		
+		ai_will_do = {
+			factor = 0
+		}
+	}
+
+	formulate_surprise_attack_plan_for_fascist_civil_war = {
+
+		icon = generic_army_support
+
+		available = {
+			has_country_flag = military_support_for_fascist_civil_war
+			command_power > 2
+		}
+
+		visible = {
+			has_country_flag = preparation_for_fascist_civil_war
+			NOT = { has_government = imperial }
+			#check_has_focus_tree_to_switch_to_imperial = yes
+		}
+	
+		fire_only_once = yes
+	
+		cost = 50
+		
+		complete_effect = {
+			add_command_power = -2
+			custom_effect_tooltip = formulate_surprise_attack_plan_for_civil_war_tt
+			set_country_flag = formulated_surprise_attack_plan_for_civil_war
+		}
+		
+		ai_will_do = {
+			factor = 0
+		}
+	}
+	
+	ignite_the_fascist_civil_war_single_state = {
+		icon = generic_ignite_civil_war
+		name = ignite_the_fascist_civil_war
+
+		available = {
+			has_stability < 0.5
+			imperial > 0.50
+		}
+
+		visible = {
+			has_country_flag = preparation_for_fascist_civil_war
+			NOT = { has_government = imperial }
+			#check_has_focus_tree_to_switch_to_imperial = yes
+			check_variable = { num_owned_states = 1 }
+		}
+	
+		fire_only_once = yes
+	
+		cost = 50
+		
+		complete_effect = {
+			set_politics = { ruling_party = imperial elections_allowed = no }
+			clr_country_flag = preparation_for_imperial_civil_war
+			clr_country_flag = military_support_for_imperial_civil_war
+			clr_country_flag = civil_support_for_imperial_civil_war
+		}
+		
+		ai_will_do = {
+			factor = 0
+		}
+	}
+	
+	ignite_the_fascist_civil_war = {
+
+		icon = generic_ignite_civil_war
+
+		available = {
+			has_stability < 0.5
+		}
+
+		visible = {
+			has_country_flag = preparation_for_fascist_civil_war
+			NOT = { has_government = imperial }
+			#check_has_focus_tree_to_switch_to_imperial = yes
+			check_variable = { num_owned_states > 1 }
+		}
+	
+		fire_only_once = yes
+	
+		cost = 50
+		
+		complete_effect = {
+			if = {
+				limit = {
+					has_government = republican
+				}
+				set_variable = {
+					var = civil_war_size_var
+					value = party_popularity@republican
+				}
+			}
+			if = {
+				limit = {
+					has_government = radical
+				}
+				set_variable = {
+					var = civil_war_size_var
+					value = party_popularity@radical
+				}
+			}
+			if = {
+				limit = {
+					has_government = neutrality
+				}
+				set_variable = {
+					var = civil_war_size_var
+					value = party_popularity@neutrality
+				}
+			}
+			subtract_from_variable = {
+				var = civil_war_size_var
+				value = army_support_var
+			}
+			if = {
+				limit = {
+					check_variable = {
+						var = civil_war_size_var
+						value = 0.3
+						compare = less_than
+					}
+				}
+				set_variable = {
+					var = civil_war_size_var
+					value = 0.3
+				}
+			}
+			start_civil_war = {
+				ruling_party = imperial
+				ideology = ROOT
+				size = civil_war_size_var
+				keep_unit_leaders_trigger = {
+					has_trait = hidden_sympathies
+				}
+			}
+			clr_country_flag = preparation_for_imperial_civil_war
+			clr_country_flag = military_support_for_imperial_civil_war
+			clr_country_flag = civil_support_for_imperial_civil_war
+			set_country_flag = ideology_civil_war
+		}
+		
+		ai_will_do = {
+			factor = 0
+		}
+	}
+
+	rebuild_the_nation_imperial = {
+
+		icon = generic_construction
+
+		visible = {
+			has_government = imperial
+			has_country_flag = won_ideology_civil_war
+		}
+
+		fire_only_once = yes
+	
+		cost = 25
+
+		days_remove = 365
+
+		modifier = {
+			political_power_gain = -1
+			industry_repair_factor = 0.20
+			production_speed_industrial_complex_factor = 0.1
+			production_speed_infrastructure_factor = 0.1
+			industrial_capacity_factory = 0.1
+			industrial_capacity_dockyard = 0.1
+		}
+		
+		ai_will_do = {
+			factor = 200
+		}
+	}
+
+	open_up_political_discourse_imperial = {
+
+		icon = generic_political_discourse
+
+		available = {
+			imperial < 0.9
+			republican < 0.9
+			radical < 0.9
+			neutrality < 0.9
+		}
+
+		visible = {
+			NOT = { has_country_flag = open_up_political_discourse_imperial }
+			NOT = { has_government = imperial }
+			#check_has_focus_tree_to_switch_to_imperial = yes
+		}
+		
+		remove_trigger = {
+			has_government = imperial
+		}
+		
+		fire_only_once = yes
+		
+		cost = 75
+		
+		complete_effect = {
+			set_country_flag = open_up_political_discourse_imperial
+		}
+		
+		ai_will_do = {
+			factor = 1
+		}
+	}
+	
+	discredit_government_imperial = {
+
+		icon = generic_political_discourse
+
+		available = {
+			imperial < 0.8
+			republican < 0.8
+			radical < 0.8
+			neutrality < 0.8
+		}
+
+		visible = {
+			has_country_flag = open_up_political_discourse_imperial
+			NOT = { has_government = imperial }
+			#check_has_focus_tree_to_switch_to_imperial = yes
+		}
+		
+		remove_trigger = {
+			has_government = imperial
+		}
+		
+		fire_only_once = yes
+		
+		cost = 50
+		
+		complete_effect = {
+			add_stability = -0.010
+			if = {
+				limit = {
+					has_government = republican
+				}
+				add_popularity = {
+					ideology = republican
+					popularity = -0.1
+				}
+			}
+			if = {
+				limit = {
+					has_government = radical
+				}
+				add_popularity = {
+					ideology = radical
+					popularity = -0.1
+				}
+			}
+			if = {
+				limit = {
+					has_government = neutrality
+				}
+				add_popularity = {
+					ideology = neutrality
+					popularity = -0.1
+				}
+			}
+		}
+		
+		ai_will_do = {
+			factor = 1
+		}
+	}
+	
+	hold_the_fascist_national_referendum = {
+
+		icon = generic_political_discourse
+
+		available = {
+			imperial > 0.5
+		}
+
+		visible = {
+			NOT = { has_government = imperial }
+			OR = {
+				imperial > 0.6
+				has_country_flag = open_up_political_discourse_imperial
+			}
+			#check_has_focus_tree_to_switch_to_imperial = yes
+		}
+		
+		remove_trigger = {
+			has_government = imperial
+		}
+		
+		fire_only_once = yes
+		
+		cost = 100
+		
+		complete_effect = {
+			country_event = { id = political.18 }
+		}
+		
+		ai_will_do = {
+			factor = 210
+			modifier = {
+				imperial > 0.6
+				factor = 10
+			}
+		}
+	}
+}
+
+democratic_on_the_rise = {
+	prepare_for_republican_civil_war = {
+
+		icon = generic_prepare_civil_war
+
+		available = {
+			republican > 0.1
+			num_of_controlled_states > 1
+		}
+
+		visible = {
+			NOT = { has_country_flag = preparation_for_republican_civil_war }
+			NOT = { has_government = republican }
+			#check_has_focus_tree_to_switch_to_republican = yes
+		}
+		
+		fire_only_once = yes
+		
+		cost = 50
+		
+		complete_effect = {
+			set_country_flag = preparation_for_republican_civil_war
+		}
+		
+		ai_will_do = {
+			factor = 0
+		}
+	}
+	
+	expand_civil_republican_support = {
+
+		icon = generic_civil_support
+
+		visible = {
+			OR = {
+				has_country_flag = preparation_for_republican_civil_war
+				has_country_flag = open_up_political_discourse_republican
+			}
+			NOT = { has_government = republican }
+			#check_has_focus_tree_to_switch_to_republican = yes
+		}
+
+		cancel_trigger = {
+			hidden_trigger = {
+				has_civil_war = yes
+			}
+		}
+		
+		fire_only_once = no
+		
+		cost = 25
+
+		days_remove = 30
+
+		modifier = {
+			republican_drift = 0.05
+			stability_weekly = -0.003
+ 			political_power_gain = -0.2
+		}
+		
+		ai_will_do = {
+			factor = 1
+		}
+	}
+	
+	army_support_for_republican_civil_war = {
+
+		icon = generic_army_support
+
+		visible = {
+			has_country_flag = preparation_for_republican_civil_war
+			NOT = { has_government = republican }
+			#check_has_focus_tree_to_switch_to_republican = yes
+		}
+
+		cancel_trigger = {
+			hidden_trigger = {
+				has_civil_war = yes
+			}
+		}
+	
+		fire_only_once = no
+	
+		cost = 50
+
+		days_remove = 30
+
+		modifier = {
+			command_power_gain = -0.2
+		}
+
+		remove_effect = {
+			if = {
+				limit = {
+					check_variable = { var = army_support_var value = 0.1 compare = less_than }
+				}
+				set_variable = { var = army_support_var value = 0.1 } 
+			}
+			if = {
+				limit = {
+					check_variable = { var = army_support_var value = 0.1 compare = greater_than_or_equals }
+				}
+				add_to_variable = { var = army_support_var value = 0.1 } 
+			}
+			set_country_flag = military_support_for_republican_civil_war
+		}
+		
+		complete_effect = {
+		}
+		
+		ai_will_do = {
+			factor = 0
+		}
+	}
+
+	ensure_general_loyalty_for_republican_civil_war = {
+
+		icon = generic_army_support
+
+		available = {
+			has_country_flag = military_support_for_republican_civil_war
+			command_power > 2
+		}
+
+		visible = {
+			has_country_flag = preparation_for_republican_civil_war
+			OR = {
+				has_idea_with_trait = republican_reformer
+				has_idea_with_trait = social_reformer
+			}
+			NOT = { has_government = republican }
+			any_army_leader = {
+				is_field_marshal = no
+				NOT = { has_trait = hidden_sympathies }
+			}
+			#check_has_focus_tree_to_switch_to_republican = yes
+		}
+	
+		fire_only_once = yes
+	
+		cost = 50
+		
+		complete_effect = {
+			country_event = { id = decisions.1 }
+		}
+		
+		ai_will_do = {
+			factor = 0
+		}
+	}
+
+	ensure_marshal_loyalty_for_republican_civil_war = {
+
+		icon = generic_army_support
+
+		available = {
+			has_country_flag = military_support_for_republican_civil_war
+			command_power > 2
+		}
+
+		visible = {
+			has_country_flag = preparation_for_republican_civil_war
+			OR = {
+				has_idea_with_trait = republican_reformer
+				has_idea_with_trait = social_reformer
+			}
+			NOT = { has_government = republican }
+			any_army_leader = {
+				NOT = { has_trait = hidden_sympathies }
+			}
+			#check_has_focus_tree_to_switch_to_republican = yes
+			any_army_leader = {
+				is_field_marshal = yes
+				NOT = { has_unit_leader_flag = hidden_sympathies_marshal }
+			}
+		}
+	
+		fire_only_once = yes
+	
+		cost = 50
+		
+		complete_effect = {
+			country_event = { id = decisions.2 }
+		}
+		
+		ai_will_do = {
+			factor = 0
+		}
+	}
+
+	siphon_equipment_stockpiles_for_republican_civil_war = {
+
+		icon = generic_prepare_civil_war
+
+		available = {
+			has_country_flag = military_support_for_republican_civil_war
+			has_equipment = { infantry_equipment > 1000 }
+			command_power > 2
+		}
+
+		visible = {
+			has_country_flag = preparation_for_republican_civil_war
+			has_country_flag = military_support_for_republican_civil_war
+			OR = {
+				has_idea_with_trait = republican_reformer
+				has_idea_with_trait = social_reformer
+			}
+			NOT = { has_government = republican }
+			#check_has_focus_tree_to_switch_to_republican = yes
+		}
+	
+		fire_only_once = no
+	
+		cost = 50
+		
+		complete_effect = {
+			add_command_power = -2
+			add_equipment_to_stockpile = {
+				type = infantry_equipment
+				amount = -1000
+			}
+			set_country_flag = siphoned_equipment_stockpiles_for_civil_war
+		}
+		
+		ai_will_do = {
+			factor = 0
+		}
+	}
+
+	formulate_surprise_attack_plan_for_republican_civil_war = {
+
+		icon = generic_army_support
+
+		available = {
+			has_country_flag = military_support_for_republican_civil_war
+			command_power > 2
+		}
+
+		visible = {
+			has_country_flag = preparation_for_republican_civil_war
+			OR = {
+				has_idea_with_trait = republican_reformer
+				has_idea_with_trait = social_reformer
+			}
+			NOT = { has_government = republican }
+			#check_has_focus_tree_to_switch_to_republican = yes
+		}
+	
+		fire_only_once = yes
+	
+		cost = 50
+		
+		complete_effect = {
+			add_command_power = -2
+			custom_effect_tooltip = formulate_surprise_attack_plan_for_civil_war_tt
+			set_country_flag = formulated_surprise_attack_plan_for_civil_war
+		}
+		
+		ai_will_do = {
+			factor = 0
+		}
+	}
+	
+	ignite_the_republican_civil_war_single_state = {
+		icon = generic_ignite_civil_war
+		name = ignite_the_republican_civil_war
+		
+		available = {
+			has_stability < 0.5
+			republican > 0.50
+		}
+
+		visible = {
+			has_country_flag = preparation_for_republican_civil_war
+			OR = {
+				has_idea_with_trait = republican_reformer
+				has_idea_with_trait = social_reformer
+			}
+			NOT = { has_government = republican }
+			#check_has_focus_tree_to_switch_to_republican = yes
+			check_variable = { num_owned_states = 1 }
+		}
+	
+		fire_only_once = yes
+	
+		cost = 50
+		
+		complete_effect = {
+			set_politics = { ruling_party = republican elections_allowed = yes }
+			clr_country_flag = preparation_for_republican_civil_war
+			clr_country_flag = military_support_for_republican_civil_war
+			clr_country_flag = civil_support_for_republican_civil_war
+		}
+		
+		ai_will_do = {
+			factor = 0
+		}
+	}
+	
+	ignite_the_republican_civil_war = {
+
+		icon = generic_ignite_civil_war
+
+		available = {
+			has_stability < 0.5
+		}
+
+		visible = {
+			has_country_flag = preparation_for_republican_civil_war
+			OR = {
+				has_idea_with_trait = republican_reformer
+				has_idea_with_trait = social_reformer
+			}
+			NOT = { has_government = republican }
+			#check_has_focus_tree_to_switch_to_republican = yes
+			check_variable = { num_owned_states > 1 }
+		}
+	
+		fire_only_once = yes
+	
+		cost = 50
+		
+		complete_effect = {
+			if = {
+				limit = {
+					has_government = imperial
+				}
+				set_variable = {
+					var = civil_war_size_var
+					value = party_popularity@imperial
+				}
+			}
+			if = {
+				limit = {
+					has_government = radical
+				}
+				set_variable = {
+					var = civil_war_size_var
+					value = party_popularity@radical
+				}
+			}
+			if = {
+				limit = {
+					has_government = neutrality
+				}
+				set_variable = {
+					var = civil_war_size_var
+					value = party_popularity@neutrality
+				}
+			}
+			subtract_from_variable = {
+				var = civil_war_size_var
+				value = army_support_var
+			}
+			if = {
+				limit = {
+					check_variable = {
+						var = civil_war_size_var
+						value = 0.3
+						compare = less_than
+					}
+				}
+				set_variable = {
+					var = civil_war_size_var
+					value = 0.3
+				}
+			}
+			start_civil_war = {
+				ruling_party = republican
+				ideology = ROOT
+				size = civil_war_size_var
+				keep_unit_leaders_trigger = {
+					has_trait = hidden_sympathies
+				}
+			}
+			clr_country_flag = preparation_for_republican_civil_war
+			clr_country_flag = military_support_for_republican_civil_war
+			clr_country_flag = civil_support_for_republican_civil_war
+		}
+		
+		ai_will_do = {
+			factor = 0
+		}
+	}
+
+	rebuild_the_nation_republican = {
+
+		icon = generic_construction
+
+		visible = {
+			has_government = republican
+			has_country_flag = won_ideology_civil_war
+		}
+
+		fire_only_once = yes
+	
+		cost = 25
+
+		days_remove = 365
+
+		modifier = {
+			political_power_gain = -1
+			industry_repair_factor = 0.20
+			production_speed_industrial_complex_factor = 0.1
+			production_speed_infrastructure_factor = 0.1
+			industrial_capacity_factory = 0.1
+			industrial_capacity_dockyard = 0.1
+		}
+		
+		ai_will_do = {
+			factor = 200
+		}
+	}
+
+	open_up_political_discourse_republican = {
+
+		icon = generic_political_discourse
+
+		available = {
+			imperial < 0.9
+			republican < 0.9
+			radical < 0.9
+			neutrality < 0.9
+		}
+
+		visible = {
+			OR = {
+				has_idea_with_trait = republican_reformer
+				has_idea_with_trait = social_reformer
+			}
+			NOT = { has_government = republican }
+			#check_has_focus_tree_to_switch_to_republican = yes
+		}
+		
+		remove_trigger = {
+			has_government = republican
+		}
+		
+		fire_only_once = yes
+		
+		cost = 75
+		
+		complete_effect = {
+			set_country_flag = open_up_political_discourse_republican
+		}
+		
+		ai_will_do = {
+			factor = 1
+		}
+	}
+	
+	discredit_government_republican = {
+
+		icon = generic_political_discourse
+
+		available = {
+			imperial < 0.8
+			republican < 0.8
+			radical < 0.8
+			neutrality < 0.8
+			OR = {
+				has_idea_with_trait = republican_reformer
+				has_idea_with_trait = social_reformer
+			}
+		}
+
+		visible = {
+			has_country_flag = open_up_political_discourse_republican
+			NOT = { has_government = republican }
+			#check_has_focus_tree_to_switch_to_republican = yes
+		}
+		
+		remove_trigger = {
+			has_government = republican
+		}
+		
+		fire_only_once = yes
+		
+		cost = 50
+		
+		complete_effect = {
+			add_stability = -0.010
+			if = {
+				limit = {
+					has_government = imperial
+				}
+				add_popularity = {
+					ideology = imperial
+					popularity = -0.1
+				}
+			}
+			if = {
+				limit = {
+					has_government = radical
+				}
+				add_popularity = {
+					ideology = radical
+					popularity = -0.1
+				}
+			}
+			if = {
+				limit = {
+					has_government = neutrality
+				}
+				add_popularity = {
+					ideology = neutrality
+					popularity = -0.1
+				}
+			}
+		}
+		
+		ai_will_do = {
+			factor = 1
+		}
+	}
+	
+	hold_the_republican_national_referendum = {
+
+		icon = generic_political_discourse
+
+		available = {
+			republican > 0.5
+		}
+
+		visible = {
+			NOT = { has_government = republican }
+			OR = {
+				republican > 0.6
+				has_country_flag = open_up_political_discourse_republican
+			}
+			#check_has_focus_tree_to_switch_to_republican = yes
+		}
+		
+		remove_trigger = {
+			has_government = republican
+		}
+		
+		fire_only_once = yes
+		
+		cost = 100
+		
+		complete_effect = {
+			country_event = { id = political.20 }
+		}
+		
+		ai_will_do = {
+			factor = 210
+			modifier = {
+				republican > 0.6
+				factor = 10
+			}
+		}
+	}
+}
+
+communism_on_the_rise = {
+	prepare_for_communist_civil_war = {
+
+		icon = generic_prepare_civil_war
+
+		available = {
+			radical > 0.1
+			num_of_controlled_states > 1
+		}
+
+		visible = {
+			NOT = { has_country_flag = preparation_for_radical_civil_war }
+			OR = {
+				has_idea_with_trait = communist_revolutionary
+				has_idea_with_trait = ambitious_union_boss
+			}
+			NOT = { has_government = radical }
+			#check_has_focus_tree_to_switch_to_radical = yes
+		}
+		
+		fire_only_once = yes
+		
+		cost = 50
+		
+		complete_effect = {
+			set_country_flag = preparation_for_communist_civil_war
+		}
+		
+		ai_will_do = {
+			factor = 0
+		}
+	}
+	
+	expand_civil_communist_support = {
+
+		icon = generic_civil_support
+
+		visible = {
+			OR = {
+				has_country_flag = preparation_for_communist_civil_war
+				has_country_flag = open_up_political_discourse_radical
+			}
+			OR = {
+				has_idea_with_trait = communist_revolutionary
+				has_idea_with_trait = ambitious_union_boss
+			}
+			NOT = { has_government = radical }
+			#check_has_focus_tree_to_switch_to_radical = yes
+		}
+
+		cancel_trigger = {
+			hidden_trigger = {
+				has_civil_war = yes
+			}
+		}
+		
+		fire_only_once = no
+		
+		cost = 25
+
+		days_remove = 30
+
+		modifier = {
+			radical_drift = 0.02
+			stability_weekly = -0.03
+ 			political_power_gain = -0.2
+		}
+		
+		ai_will_do = {
+			factor = 1
+		}
+	}
+	
+	army_support_for_communist_civil_war = {
+
+		icon = generic_army_support
+
+		visible = {
+			has_country_flag = preparation_for_communist_civil_war
+			OR = {
+				has_idea_with_trait = communist_revolutionary
+				has_idea_with_trait = ambitious_union_boss
+			}
+			NOT = { has_government = radical }
+			#check_has_focus_tree_to_switch_to_radical = yes
+		}
+
+		cancel_trigger = {
+			hidden_trigger = {
+				has_civil_war = yes
+			}
+		}
+	
+		fire_only_once = no
+	
+		cost = 50
+
+		days_remove = 30
+
+		modifier = {
+			command_power_gain = -0.2
+		}
+
+		remove_effect = {
+			if = {
+				limit = {
+					check_variable = { var = army_support_var value = 0.1 compare = less_than }
+				}
+				set_variable = { var = army_support_var value = 0.1 } 
+			}
+			if = {
+				limit = {
+					check_variable = { var = army_support_var value = 0.1 compare = greater_than_or_equals }
+				}
+				add_to_variable = { var = army_support_var value = 0.1 } 
+			}
+			set_country_flag = military_support_for_communist_civil_war
+		}
+		
+		complete_effect = {
+		}
+		
+		ai_will_do = {
+			factor = 0
+		}
+	}
+
+	ensure_general_loyalty_for_communist_civil_war = {
+
+		icon = generic_army_support
+
+		available = {
+			has_country_flag = military_support_for_communist_civil_war
+			command_power > 2
+		}
+
+		visible = {
+			has_country_flag = preparation_for_communist_civil_war
+			OR = {
+				has_idea_with_trait = communist_revolutionary
+				has_idea_with_trait = ambitious_union_boss
+			}
+			NOT = { has_government = radical }
+			any_army_leader = {
+				is_field_marshal = no
+				NOT = { has_trait = hidden_sympathies }
+			}
+			#check_has_focus_tree_to_switch_to_radical = yes
+		}
+	
+		fire_only_once = yes
+	
+		cost = 50
+		
+		complete_effect = {
+			country_event = { id = decisions.1 }
+		}
+		
+		ai_will_do = {
+			factor = 0
+		}
+	}
+
+	ensure_marshal_loyalty_for_communist_civil_war = {
+
+		icon = generic_army_support
+
+		available = {
+			has_country_flag = military_support_for_communist_civil_war
+			command_power > 2
+		}
+
+		visible = {
+			has_country_flag = preparation_for_communist_civil_war
+			OR = {
+				has_idea_with_trait = communist_revolutionary
+				has_idea_with_trait = ambitious_union_boss
+			}
+			NOT = { has_government = radical }
+			any_army_leader = {
+				NOT = { has_trait = hidden_sympathies }
+			}
+			#check_has_focus_tree_to_switch_to_radical = yes
+			any_army_leader = {
+				is_field_marshal = yes
+				NOT = { has_unit_leader_flag = hidden_sympathies_marshal }
+			}
+		}
+	
+		fire_only_once = yes
+	
+		cost = 50
+		
+		complete_effect = {
+			country_event = { id = decisions.2 }
+		}
+		
+		ai_will_do = {
+			factor = 0
+		}
+	}
+
+	siphon_equipment_stockpiles_for_communist_civil_war = {
+
+		icon = generic_prepare_civil_war
+
+		available = {
+			has_country_flag = military_support_for_communist_civil_war
+			has_equipment = { infantry_equipment > 1000 }
+			command_power > 2
+		}
+
+		visible = {
+			has_country_flag = preparation_for_communist_civil_war
+			has_country_flag = military_support_for_communist_civil_war
+			OR = {
+				has_idea_with_trait = communist_revolutionary
+				has_idea_with_trait = ambitious_union_boss
+			}
+			NOT = { has_government = radical }
+			#check_has_focus_tree_to_switch_to_radical = yes
+		}
+	
+		fire_only_once = no
+	
+		cost = 50
+		
+		complete_effect = {
+			add_command_power = -2
+			add_equipment_to_stockpile = {
+				type = infantry_equipment
+				amount = -1000
+			}
+			set_country_flag = siphoned_equipment_stockpiles_for_civil_war
+		}
+		
+		ai_will_do = {
+			factor = 0
+		}
+	}
+
+	formulate_surprise_attack_plan_for_communist_civil_war = {
+
+		icon = generic_army_support
+
+		available = {
+			has_country_flag = military_support_for_communist_civil_war
+			command_power > 2
+		}
+
+		visible = {
+			has_country_flag = preparation_for_communist_civil_war
+			OR = {
+				has_idea_with_trait = communist_revolutionary
+				has_idea_with_trait = ambitious_union_boss
+			}
+			NOT = { has_government = radical }
+			#check_has_focus_tree_to_switch_to_radical = yes
+		}
+	
+		fire_only_once = yes
+	
+		cost = 50
+		
+		complete_effect = {
+			add_command_power = -2
+			custom_effect_tooltip = formulate_surprise_attack_plan_for_civil_war_tt
+			set_country_flag = formulated_surprise_attack_plan_for_civil_war
+		}
+		
+		ai_will_do = {
+			factor = 0
+		}
+	}
+	
+	ignite_the_communist_civil_war_single_state = {
+		icon = generic_ignite_civil_war
+		name = ignite_the_communist_civil_war
+
+		available = {
+			has_stability < 0.5
+			radical > 0.50
+		}
+
+		visible = {
+			has_country_flag = preparation_for_communist_civil_war
+			OR = {
+				has_idea_with_trait = communist_revolutionary
+				has_idea_with_trait = ambitious_union_boss
+			}
+			NOT = { has_government = radical }
+			#check_has_focus_tree_to_switch_to_radical = yes
+			check_variable = { num_owned_states = 1 }
+		}
+	
+		fire_only_once = yes
+	
+		cost = 50
+		
+		complete_effect = {
+			set_politics = { ruling_party = radical elections_allowed = no }
+			clr_country_flag = preparation_for_communist_civil_war
+			clr_country_flag = military_support_for_communist_civil_war
+			clr_country_flag = civil_support_for_communist_civil_war
+		}
+		
+		ai_will_do = {
+			factor = 0
+		}
+	}
+	
+	ignite_the_communist_civil_war = {
+
+		icon = generic_ignite_civil_war
+
+		available = {
+			has_stability < 0.5
+		}
+
+		visible = {
+			has_country_flag = preparation_for_communist_civil_war
+			OR = {
+				has_idea_with_trait = communist_revolutionary
+				has_idea_with_trait = ambitious_union_boss
+			}
+			NOT = { has_government = radical }
+			#check_has_focus_tree_to_switch_to_radical = yes
+			check_variable = { num_owned_states > 1 }
+		}
+	
+		fire_only_once = yes
+	
+		cost = 50
+		
+		complete_effect = {
+			if = {
+				limit = {
+					has_government = imperial
+				}
+				set_variable = {
+					var = civil_war_size_var
+					value = party_popularity@imperial
+				}
+			}
+			if = {
+				limit = {
+					has_government = republican
+				}
+				set_variable = {
+					var = civil_war_size_var
+					value = party_popularity@republican
+				}
+			}
+			if = {
+				limit = {
+					has_government = neutrality
+				}
+				set_variable = {
+					var = civil_war_size_var
+					value = party_popularity@neutrality
+				}
+			}
+			subtract_from_variable = {
+				var = civil_war_size_var
+				value = army_support_var
+			}
+			if = {
+				limit = {
+					check_variable = {
+						var = civil_war_size_var
+						value = 0.3
+						compare = less_than
+					}
+				}
+				set_variable = {
+					var = civil_war_size_var
+					value = 0.3
+				}
+			}
+			start_civil_war = {
+				ruling_party = radical
+				ideology = ROOT
+				size = civil_war_size_var
+				keep_unit_leaders_trigger = {
+					has_trait = hidden_sympathies
+				}				
+			}
+			clr_country_flag = preparation_for_communist_civil_war
+			clr_country_flag = military_support_for_communist_civil_war
+			clr_country_flag = civil_support_for_communist_civil_war
+		}
+		
+		ai_will_do = {
+			factor = 0
+		}
+	}
+
+	rebuild_the_nation_radical = {
+
+		icon = generic_construction
+
+		visible = {
+			has_government = radical
+			has_country_flag = won_ideology_civil_war
+		}
+
+		fire_only_once = yes
+	
+		cost = 25
+
+		days_remove = 365
+
+		modifier = {
+			political_power_gain = -1
+			industry_repair_factor = 0.20
+			production_speed_industrial_complex_factor = 0.1
+			production_speed_infrastructure_factor = 0.1
+			industrial_capacity_factory = 0.1
+			industrial_capacity_dockyard = 0.1
+		}
+		
+		ai_will_do = {
+			factor = 200
+		}
+	}
+
+	open_up_political_discourse_communist = {
+
+		icon = generic_political_discourse
+
+		available = {
+			imperial < 0.9
+			republican < 0.9
+			radical < 0.9
+			neutrality < 0.9
+		}
+
+		visible = {
+			OR = {
+				has_idea_with_trait = communist_revolutionary
+				has_idea_with_trait = ambitious_union_boss
+			}
+			NOT = { has_government = radical }
+			#check_has_focus_tree_to_switch_to_radical = yes
+		}
+		
+		remove_trigger = {
+			has_government = radical
+		}
+		
+		fire_only_once = yes
+		
+		cost = 75
+		
+		complete_effect = {
+			set_country_flag = open_up_political_discourse_communist
+		}
+		
+		ai_will_do = {
+			factor = 1
+		}
+	}
+	
+	discredit_government_radical = {
+
+		icon = generic_political_discourse
+
+		available = {
+			imperial < 0.8
+			republican < 0.8
+			radical < 0.8
+			neutrality < 0.8
+			OR = {
+				has_idea_with_trait = communist_revolutionary
+				has_idea_with_trait = ambitious_union_boss
+			}
+		}
+
+		visible = {
+			has_country_flag = open_up_political_discourse_communist
+			NOT = { has_government = radical }
+			#check_has_focus_tree_to_switch_to_radical = yes
+		}
+		
+		remove_trigger = {
+			has_government = radical
+		}
+		
+		fire_only_once = yes
+		
+		cost = 50
+		
+		complete_effect = {
+			add_stability = -0.010
+			if = {
+				limit = {
+					has_government = imperial
+				}
+				add_popularity = {
+					ideology = imperial
+					popularity = -0.1
+				}
+			}
+			if = {
+				limit = {
+					has_government = republican
+				}
+				add_popularity = {
+					ideology = republican
+					popularity = -0.1
+				}
+			}
+			if = {
+				limit = {
+					has_government = neutrality
+				}
+				add_popularity = {
+					ideology = neutrality
+					popularity = -0.1
+				}
+			}
+		}
+		
+		ai_will_do = {
+			factor = 1
+		}
+	}
+	
+	hold_the_communist_national_referendum = {
+
+		icon = generic_political_discourse
+
+		available = {
+			radical > 0.5
+		}
+
+		visible = {
+			NOT = { has_government = radical }
+			OR = {
+				radical > 0.6
+				has_country_flag = open_up_political_discourse_communist
+			}
+			#check_has_focus_tree_to_switch_to_radical = yes
+		}
+		
+		remove_trigger = {
+			has_government = radical
+		}
+		
+		fire_only_once = yes
+		
+		cost = 100
+		
+		complete_effect = {
+			country_event = { id = political.19 }
+		}
+		
+		ai_will_do = {
+			factor = 210
+			modifier = {
+				radical > 0.6
+				factor = 10
+			}
+		}
+	}
+}
+
+political_actions = {
+    anti_fascist_raids = {
+
+    	icon = generic_civil_support
+
+    	visible = {
+			NOT = { has_government = imperial }
+		}
+
+		available = {
+            imperial > 0.1
+        }
+	
+		modifier = {
+			imperial_drift = -0.05
+			stability_weekly = 0.007
+		}
+	
+		days_remove = 120
+		cost = 50
+
+		complete_effect = {
+			add_stability = -0.1
+		}
+		
+		remove_effect = {
+		}
+		
+		cancel_trigger = {
+			has_government = imperial
+		}
+		
+		ai_will_do = {
+			base = 0
+		}
+    }
+
+    anti_republican_raids = {
+
+    	icon = generic_civil_support
+
+    	visible = {
+			NOT = { has_government = republican }
+		}
+
+		available = {
+            republican > 0.1
+        }
+	
+		modifier = {
+			republican_drift = -0.05
+			stability_weekly = 0.007
+		}
+	
+		days_remove = 120
+		cost = 50
+
+		complete_effect = {
+			add_stability = -0.1
+		}
+		
+		remove_effect = {
+		}
+		
+		cancel_trigger = {
+			has_government = republican
+		}
+		
+		ai_will_do = {
+			factor = 0
+		}
+    }
+
+    anti_communist_raids = {
+
+    	icon = generic_civil_support
+
+    	visible = {
+			NOT = { has_government = radical }
+		}
+
+		available = {
+            radical > 0.1
+        }
+	
+		modifier = {
+			radical_drift = -0.05
+			stability_weekly = 0.007
+		}
+	
+		days_remove = 120
+		cost = 50
+
+		complete_effect = {
+			add_stability = -0.1
+		}
+		
+		remove_effect = {
+		}
+		
+		cancel_trigger = {
+			has_government = radical
+		}
+		
+		ai_will_do = {
+			factor = 0
+		}
+    }
+    
+	ban_fascist_party = {
+
+		icon = generic_civil_support
+
+		available = {
+			imperial < 0.2
+		}
+
+		visible = {
+			NOT = { has_government = imperial }
+			imperial > 0
+		}
+
+		remove_trigger = {
+			hidden_trigger = {
+				has_government = imperial
+			}
+		}
+	
+		modifier = {
+			imperial_drift = -0.05
+		}
+	
+		days_remove = -1
+		cost = 100
+		
+		complete_effect = {
+			set_temp_variable = {
+				var = ban_ideology_var
+				value = party_popularity@imperial
+			}
+			multiply_temp_variable = {
+				var = ban_ideology_var
+				value = -1
+			}
+			add_popularity = {
+				ideology = imperial
+				popularity = ban_ideology_var
+			}
+			multiply_temp_variable = {
+				var = ban_ideology_var
+				value = 0.66
+			}
+			set_country_flag = banned_imperial_flag
+			remove_fascist_spirits_effect = yes
+			add_stability = ban_ideology_var
+		}
+
+		ai_will_do = {
+			factor = 0
+		}
+	}
+
+	ban_republican_party = {
+
+		icon = generic_civil_support
+
+		available = {
+			republican < 0.2
+		}
+
+		visible = {
+			NOT = { has_government = republican }
+			republican > 0
+		}
+
+		remove_trigger = {
+			hidden_trigger = {
+				has_government = republican
+			}
+		}
+	
+		modifier = {
+			republican_drift = -0.05
+		}
+	
+		days_remove = -1
+		cost = 100
+		
+		complete_effect = {
+			set_temp_variable = {
+				var = ban_ideology_var
+				value = party_popularity@republican
+			}
+			multiply_temp_variable = {
+				var = ban_ideology_var
+				value = -1
+			}
+			add_popularity = {
+				ideology = republican
+				popularity = ban_ideology_var
+			}
+			multiply_temp_variable = {
+				var = ban_ideology_var
+				value = 0.66
+			}
+			set_country_flag = banned_republican_flag
+			remove_republican_spirits_effect = yes 
+			add_stability = ban_ideology_var
+		}
+
+		ai_will_do = {
+			factor = 0
+		}
+	}
+	
+	ban_communist_party = {
+
+		icon = generic_civil_support
+
+		available = {
+			radical < 0.2
+		}
+
+		visible = {
+			NOT = { has_government = radical }
+			radical > 0
+		}
+
+		remove_trigger = {
+			hidden_trigger = {
+				has_government = radical
+			}
+		}
+	
+		modifier = {
+			radical_drift = -0.05
+		}
+	
+		days_remove = -1
+		cost = 100
+		
+		complete_effect = {
+			set_temp_variable = {
+				var = ban_ideology_var
+				value = party_popularity@radical
+			}
+			multiply_temp_variable = {
+				var = ban_ideology_var
+				value = -1
+			}
+			add_popularity = {
+				ideology = radical
+				popularity = ban_ideology_var
+			}
+			multiply_temp_variable = {
+				var = ban_ideology_var
+				value = 0.66
+			}
+			set_country_flag = banned_radical_flag
+			remove_communist_spirits_effect = yes
+			add_stability = ban_ideology_var
+		}
+		
+		ai_will_do = {
+			factor = 0
+		}
+	}
+	
+	institute_press_censorship_fascist_state = {
+
+		icon = generic_political_discourse
+
+		available = {
+		}
+
+		visible = {
+			has_government = imperial
+		}
+	
+		modifier = {
+			radical_drift = -0.01
+			imperial_drift = 0.03
+			republican_drift = -0.01
+			neutrality_drift = -0.01
+		}
+	
+		days_remove = 360
+		cost = 150
+	
+		ai_will_do = {
+			factor = 0
+		}
+	}
+	
+	institute_press_censorship_republican_state = {
+
+		icon = generic_political_discourse
+
+		available = {
+			
+		}
+
+		visible = {
+			has_government = republican
+		}
+		
+		modifier = {
+			radical_drift = -0.01
+			imperial_drift = -0.01
+			republican_drift = 0.03
+			neutrality_drift = -0.01
+		}
+	
+		days_remove = 360
+		cost = 150
+	
+		ai_will_do = {
+			factor = 0
+		}
+	}
+	
+	institute_press_censorship_communist_state = {
+
+		icon = generic_political_discourse
+
+		available = {
+		}
+
+		visible = {
+			has_government = radical
+		}
+	
+		modifier = {
+			radical_drift = 0.03
+			imperial_drift = -0.01
+			republican_drift = -0.01
+			neutrality_drift = -0.01
+		}
+	
+		days_remove = 360
+		cost = 150
+		
+		ai_will_do = {
+			factor = 0
+		}
+	}
+	
+	institute_press_censorship_neutrality_state = {
+
+		icon = generic_political_discourse
+
+		available = {
+		
+		}
+
+		visible = {
+			has_government = neutrality
+		}
+	
+		modifier = {
+			radical_drift = -0.01
+			imperial_drift = -0.01
+			republican_drift = -0.01
+			neutrality_drift = 0.03
+		}
+	
+		days_remove = 360
+		cost = 150
+		
+		ai_will_do = {
+			factor = 0
+		}
+	}
+}

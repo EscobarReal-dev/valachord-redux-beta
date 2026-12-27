@@ -1,0 +1,14 @@
+air_wings = {
+	135 = {
+		small_plane_airframe_1 =  {
+			owner = "MAS" version_name = "A-wing" 
+			amount = 100
+		}
+		name = "Red Squadron"
+		medium_plane_airframe_0 =  {
+			owner = "MAS" version_name = "BTL-B Y-Wing" 
+			amount = 100
+		}
+		name = "Gold Squadron"
+	}
+}

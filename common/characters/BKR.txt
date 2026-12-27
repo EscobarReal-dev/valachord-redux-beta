@@ -1,0 +1,108 @@
+characters = {
+	BKR_yeorg_captison = {
+		name = "Bakuran Senate"
+		portraits = {
+			civilian = {
+				large = "gfx/leaders/BKR/Bakura_Senate.png"
+			}
+		}
+		country_leader = {
+			desc = ""
+			traits = {  }
+			ideology = republican_subtype
+			desc = POLITICS_BAKURAN_SENATE_DESC
+		}
+		country_leader = {
+			desc = ""
+			traits = {  }
+			ideology = neutrality_subtype
+			desc = POLITICS_BAKURAN_SENATE_DESC
+		}
+	}
+	
+	BKR_wilek_nereus = {
+		name = "Wilek Nereus"
+		portraits = {
+			civilian = {
+				large = "gfx/leaders/BKR/Wilek_Nereus.png"
+				small = "gfx/interface/ideas/BKR/Minister_Wilek.png"
+			}
+		}
+		country_leader = {
+			desc = ""
+			traits = { anti_republican }
+			ideology = imperial_subtype
+		}
+	}
+	
+	BKR_eppie_belden = {
+		name = "Eppie Belden"
+		gender = female
+		portraits = {
+			civilian = {
+				large = "gfx/leaders/Generics/HumanSenator6.png"
+				small = "gfx/interface/ideas/Minister_Generic5.png"
+			}
+		}
+		country_leader = {
+			desc = ""
+			traits = {  }
+			ideology = radical_subtype
+		}
+	}
+	
+	BKR_blaine_harris = {
+		name = "Blaine Harris"
+		portraits = {
+			civilian = {
+				large = "gfx/leaders/EMP/Generic_Imperial_7.png"
+				small = "gfx/interface/ideas/Minister_Generic_Imp_7.png"
+			}
+		}
+		advisor = {
+			slot = political_advisor
+			idea_token = BKR_blaine_harris_advisor
+			ledger = civilian
+			cost = 150
+			allowed = {
+				original_tag = BKR
+			}
+			traits = {
+				armaments_organizer
+			}
+			ai_will_do = {
+				factor = 1.000
+			}
+		}
+	}
+	
+	#dies in annexation
+	BKR_dol_captison = {
+		name = "Dol Captison"
+		portraits = {
+			civilian = {
+				large = "gfx/leaders/Generics/HumanSenator7.png"
+				small = "gfx/interface/ideas/Minister_Generic1.png"
+			}
+		}
+		advisor = {
+			slot = political_advisor
+			idea_token = BKR_dol_captison_advisor
+			ledger = civilian
+			cost = 150
+			allowed = {
+				original_tag = BKR
+			}
+			available = {
+				NOT = { has_government = imperial }
+			}
+			traits = {
+				seasoned_senator
+			}
+			ai_will_do = {
+				factor = 1.000
+			}
+		}
+	}
+	
+}

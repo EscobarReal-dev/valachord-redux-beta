@@ -1,0 +1,28 @@
+state={
+	id=63
+	name="STATE_63"
+	provinces={
+		9 72 343 638 704 782 1055 1057 1338 1341 1343 1344 1345 1351 
+	}
+	resources = {
+		oil = 29
+		aluminium = 14
+	}
+	history = {
+		owner = CHS
+		add_core_of = CHS
+		buildings = {
+			infrastructure = 3
+			industrial_complex = 2
+			arms_factory = 2
+			1344 = {
+				naval_base = 2
+				coastal_bunker = 1
+			}
+		}
+		victory_points = { 1344 5 }
+	}
+	manpower=2135752
+	state_category = town
+	buildings_max_level_factor=1.000
+}

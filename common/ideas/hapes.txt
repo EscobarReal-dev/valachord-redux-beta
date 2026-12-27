@@ -1,0 +1,107 @@
+ideas = {
+
+	country = {		
+		political_isolation = {
+			allowed = {
+				always = no
+			}
+			
+			allowed_civil_war = {
+				always = no
+			}
+			
+			removal_cost = -1
+			
+			picture = political_isolation
+			
+			modifier = {
+				political_power_gain = 0.1
+				ai_get_ally_desire_factor = -1000
+				ai_join_ally_desire_factor = -1000
+				join_faction_tension = 1
+			}
+			rule = {
+				can_join_factions = no
+				can_send_volunteers = no
+				can_only_justify_war_on_threat_country = yes
+			}
+		}
+		star_home = {
+			allowed = {
+				always = no
+			}
+			
+			allowed_civil_war = {
+				always = no
+			}
+			
+			removal_cost = -1
+			
+			modifier = {
+				stability_factor = 0.2
+				war_support_factor = -0.1
+				conscription_factor = 0.05
+				female_random_army_leader_chance = 1.5
+				female_random_admiral_chance = 1.5
+				female_random_country_leader_chance = 1.5
+				naval_night_attack = -0.1
+			}
+		}
+		astrographic_isolation = {
+			allowed = {
+				always = no
+			}
+			
+			allowed_civil_war = {
+				always = no
+			}
+			
+			removal_cost = -1
+			
+			modifier = {
+				trade_opinion_factor = -0.1
+				transport_capacity = 0.1
+				navy_max_range_factor = -0.1
+			}
+			rule = {
+				can_access_market = no
+			}
+		}
+		technological_stagnation = {
+			allowed = {
+				always = no
+			}
+			
+			allowed_civil_war = {
+				always = no
+			}
+			
+			removal_cost = -1
+			
+			picture = generic_turbolaser_bad
+			
+			research_bonus = {
+				cv_tech = -0.20
+				bb_tech = -0.20
+				cl_tech = -0.20
+				ca_tech = -0.20
+				dd_tech = -0.20
+				ss_tech = -0.20
+				
+				}
+				
+			modifier = {
+				research_speed_factor = -0.5
+				land_doctrine_cost_factor = 0.1
+				air_doctrine_cost_factor = 0.1
+				naval_doctrine_cost_factor = 0.1
+				refit_speed = -0.25
+				repair_speed_factor = -0.15
+				naval_critical_score_chance_factor = -0.15
+				navy_screen_attack_factor = -0.1
+
+
+			}
+		}
+	}
+}

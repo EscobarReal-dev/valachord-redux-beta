@@ -1,0 +1,19 @@
+spriteTypes = {	
+
+	SpriteType = {
+		name = "GFX_ship_hull_cruiser_4_medium"
+		texturefile = "gfx/interface/technologies/Dreadnought_Frigate.png"
+	}
+	SpriteType = {
+		name = "GFX_ship_hull_cruiser_3_medium"
+		texturefile = "gfx/interface/technologies/Nebulon_B.png"
+	}
+	SpriteType = {
+		name = "GFX_ship_hull_cruiser_2_medium"
+		texturefile = "gfx/interface/technologies/Dreadnought_Cruiser.png"
+	}
+	SpriteType = {
+		name = "GFX_ship_hull_cruiser_1_medium"
+		texturefile = "gfx/interface/technologies/Pelta_Frigate.png"
+	}
+}

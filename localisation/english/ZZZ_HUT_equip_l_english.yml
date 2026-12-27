@@ -1,0 +1,290 @@
+﻿l_english:
+ HUT_infantry_equipment_0:0 "DC-15A Blaster Rifle"
+ HUT_infantry_equipment_0_short:0 "DC-15A Blaster Rifle"
+ HUT_infantry_equipment_1:0 "A280 Blaster Rifle"
+ HUT_infantry_equipment_1_short:0 "A280 Blaster Rifle"
+ HUT_infantry_equipment_2:0 "A310 Blaster Rifle"
+ HUT_infantry_equipment_2_short:0 "A310 Blaster Rifle"
+ HUT_infantry_equipment_3:0 "EL-16 Blaster Rifle"
+ HUT_infantry_equipment_3_short:0 "EL-16 Blaster Rifle"
+ 
+ HUT_infantry_at:0 "E60-R Rocket Launcher"
+ HUT_infantry_at2:0 "RPS-6 Rocket Launcher"
+ 
+ HUT_support_weapons:0 "EWHB-12 Heavy Repeating Blaster"
+ HUT_support_weapons2:0 "E-Web Heavy Repeating Blaster"
+ HUT_support_weapons3:0 "F-Web Heavy Repeating Blaster"
+ HUT_support_weapons4:0 "DF-90 Mortar and HOB Heavy Repeating Blaster"
+ 
+ HUT_mechanized_equipment_1:0 "Seraph-Class Urban-2 Landspeeder"
+ HUT_mechanized_equipment_1_short:0 "SC-U2 Landspeeder"
+ HUT_mechanized_equipment_2:0 "A-F5 Heavy Shuttle"
+ HUT_mechanized_equipment_2_short:0 "A-F5"
+ HUT_mechanized_equipment_3:0 "HTT-26 Heavy Troop Transport"
+ HUT_mechanized_equipment_3_short:0 "HTT-26"
+ 
+ HUT_amphibious_tank_equipment_1:0 "LAAT/atmo"
+ HUT_amphibious_tank_equipment_2:0 "UT-60A U-Wing"
+ HUT_amphibious_mechanized_equipment_1:0 "Low-Altitude Assault Transport/infantry Gunship"
+ HUT_amphibious_mechanized_equipment_1_short:0 "LAAT/i Gunship"
+ HUT_amphibious_mechanized_equipment_2:0 "MAAT"
+ HUT_amphibious_mechanized_equipment_2_short:0 "Multi-Altitude Assault Transport"
+ 
+ HUT_motorized_equipment_1:1 "V-35 Courier"
+ HUT_motorized_rocket_equipment_1:0 "V-35 Mobile Proton Torpedo Launcher"
+ HUT_motorized_rocket_equipment_1_short:0 "V-35 MPTL"
+ 
+ #
+ # Light Tanks
+ #
+ gw_tank_equipment:0 "V-25 Combat Speeder"
+ gw_tank_equipment_short:0 "V-25"
+ light_tank_equipment_1:0 "Seraph-Class Urban Landspeeder"
+ light_tank_equipment_1_short:0 "SC-U Landspeeder"
+ light_tank_equipment_2:0 "AAC-1 Speeder Tank"
+ light_tank_equipment_2_short:0 "AAC-1"
+ light_tank_equipment_3:0 "AAC-3 Speeder Tank"
+ light_tank_equipment_3_short:0 "AAC-3"
+ #NSB Variants
+ gwtank_chassis:0 "V-25 Combat Speeder"
+ gwtank_chassis_short:0 "V-25"
+ basic_light_tank_chassis:0 "Seraph-Class Urban Landspeeder"
+ basic_light_tank_chassis_short:0 "SC-U Landspeeder"
+ basic_light_tank_chassis_desc:0 "Technological advances have made the designs of the immediate post-war period effectively obsolete. The modern battlefield requires a new, clean design incorporating advances in metallurgy and interior layout."
+ improved_light_tank_chassis:0 "AAC-1 Speeder Tank"
+ improved_light_tank_chassis_short:0 "AAC-1"
+ improved_light_tank_chassis_desc:0 "A further iteration based on the experiences gained with previous light tanks, this chassis allows for better reliability and maintenance."
+ advanced_light_tank_chassis:0 "AAC-3 Speeder Tank"
+ advanced_light_tank_chassis_short:0 "AAC-3"
+ advanced_light_tank_chassis_desc:0 "With medium tanks increasingly taking center stage in the fight, light tanks have largely been relegated to supporting roles. A new chassis design is needed that takes the needs of these roles into account."
+ 
+ #
+ # Medium Tanks
+ #
+ medium_tank_equipment_1:0 "T1-A Hovertank"
+ medium_tank_equipment_1_short:0 "T1-A"
+ medium_tank_equipment_2:0 "T1-B Hovertank"
+ medium_tank_equipment_2_short:0 "T1-B"
+ medium_tank_equipment_3:0 "T3-C Hovertank"
+ medium_tank_equipment_3_short:0 "T3-C"
+ #NSB Variants
+ medium_tank_chassis_0:0 "V-25 Combat Speeder"
+ basic_medium_tank_chassis:0 "T1-A Hovertank"
+ basic_medium_tank_chassis_short:0 "T1-A"
+ basic_medium_tank_chassis_desc:0 "While light tanks have formed the backbone of mechanized formations in past years, it is becoming clear that their growth potential is nearly exhausted. In the future, we will need a bigger vehicle, which still retains a high level of mobility."
+ improved_medium_tank_chassis:0 "T1-B Hovertank"
+ improved_medium_tank_chassis_short:0 "T1-B"
+ improved_medium_tank_chassis_desc:0 "Building on the experiences of previous generation of medium tanks, it is clear that a new design with greater carrying capacity is needed to stay relevant."
+ advanced_medium_tank_chassis:0 "T3-C Hovertank"
+ advanced_medium_tank_chassis_short:0 "T3-C"
+ advanced_medium_tank_chassis_desc:0 "The rapid growth of weight in weapon systems and armor strength requires an even bigger chassis, creating a vehicle the size of earlier heavy tanks."
+ 
+ #
+ #Hutt Heavy Tanks
+ #
+ HUT_heavy_tank_equipment_1:0 "T2-B Repulsor Tank"
+ HUT_heavy_tank_equipment_1_short:0 "T2-B"
+ HUT_heavy_tank_equipment_2:0 "T3-H Hovertank"
+ HUT_heavy_tank_equipment_2_short:0 "T3-H"
+ HUT_heavy_tank_equipment_3:0 "T3-B Heavy Tank"
+ HUT_heavy_tank_equipment_3_short:0 "T3-B"
+ HUT_super_heavy_tank_equipment_1:0 "Garguantan Heavy Tank"
+ HUT_super_heavy_tank_equipment_1_short:0 "Gargantuan Tank"
+ #NSB Variants
+ basic_heavy_tank_chassis:0 "T2-B Repulsor Tank"
+ basic_heavy_tank_chassis_short:0 "T2-B"
+ basic_heavy_tank_chassis_desc:0 "A thorough analysis of the Great War has shown that there is a need for a heavy vehicle to break through the enemy trench line and open up the way for lighter forces to exploit the breakthrough. Such a vehicle should be heavily armed and well armored, but doesn't have to be very fast."
+ improved_heavy_tank_chassis:0 "T3-H Hovertank"
+ improved_heavy_tank_chassis_short:0 "T3-H"
+ improved_heavy_tank_chassis_desc:0 "While the nature of warfare has changed, there is still a place for a heavy vehicle with thick armor to create a breakthrough in the enemy lines, or to shore up defenses against an enemy attack."
+ advanced_heavy_tank_chassis:0 "T3-B Heavy Tank"
+ advanced_heavy_tank_chassis_short:0 "T3-B"
+ advanced_heavy_tank_chassis_desc:0 "With the advances in armor and firepower, a modern tank needs to carry thick armor and a large gun to be effective. This necessitates a large vehicle."
+ super_heavy_tank_chassis:0 "Freerunner Heavy Tank"
+ super_heavy_tank_chassis_short:0 "Freerunner Tank"
+ #
+ #Hutt Modern Tanks
+ #
+ modern_tank_equipment_1:1 "T4-B Heavy Tank"
+ modern_tank_equipment_1_short:1 "T4-B"
+ #NSB Variants
+ modern_tank_chassis:1 "T4-B Heavy Tank"
+ modern_tank_chassis_1_short:1 "T4-B"
+ modern_tank_chassis_desc:0 "A modernized chassis that borrows heavily from previous medium tanks, but puts a much bigger emphasis on speed and maneuverability, while also allowing for more armor and bigger guns than usually carried on medium tanks. The result is a vehicle that can fill a wide variety of roles."
+ main_battle_tank_chassis:0 "T4-B Heavy Tank" 
+ main_battle_tank_chassis_short:0 "T4-B" 
+ main_battle_tank_chassis_desc:0 "Experience has shown that the designs of light, medium, and heavy tank are converging more and more. heavy tanks have gotten more mobile, while light tanks are carrying heavier armament and armor to survive. there is therefore value in unifying all three designs into a single type, which will be a universal Main Battle Tank."
+ 
+ 
+ 
+ #Hutt Light Tank Artillery
+ HUT_light_tank_artillery_equipment_1:0 "Seraph-Class Urban Landspeeder Artillery"
+ HUT_light_tank_artillery_equipment_1_short:0 "SC-U Artillery"
+ HUT_light_tank_artillery_equipment_2:0 "AAC-1 Speeder Tank Artillery"
+ HUT_light_tank_artillery_equipment_2_short:0 "AAC-1 Artillery"
+ HUT_light_tank_artillery_equipment_3:0 "AAC-3 Speeder Tank Artillery"
+ HUT_light_tank_artillery_equipment_3_short:0 "AAC-3 Artillery"
+ #Hutt Light Tank Destroyers
+ HUT_light_tank_destroyer_equipment_3:0 "AAC-3 Speeder Tank Destroyer"
+ HUT_light_tank_destroyer_equipment_3_short:0 "AAC-3 Tank Destroyer"
+ HUT_light_tank_destroyer_equipment_1:0 "Seraph-Class Urban Landspeeder Tank Destroyer"
+ HUT_light_tank_destroyer_equipment_1_short:0 "SC-U Tank Destroyer"
+ HUT_light_tank_destroyer_equipment_2:0 "AAC-1 Speeder Tank Destroyer"
+ HUT_light_tank_destroyer_equipment_2_short:0 "AAC-1 Destroyer"
+ #Hutt Light Tank A.A.
+ HUT_light_tank_aa_equipment_1:0 "Seraph-Class Urban Landspeeder Anti-Aircraft"
+ HUT_light_tank_aa_equipment_1_short:0 "SC-U A.A."
+ HUT_light_tank_aa_equipment_2:0 "AAC-1 Speeder Tank Anti-Aircraft"
+ HUT_light_tank_aa_equipment_2_short:0 "AAC-1 A.A."
+ HUT_light_tank_aa_equipment_3:0 "AAC-3 Speeder Tank Anti-Aircraft"
+ HUT_light_tank_aa_equipment_3_short:0 "AAC-3 A.A."
+ 
+ 
+ 
+ #Hutt Medium Tank Artillery
+ HUT_medium_tank_artillery_equipment_1:0 "T1-A Hovertank Artillery"
+ HUT_medium_tank_artillery_equipment_1_short:0 "T1-A Artillery"
+ HUT_medium_tank_artillery_equipment_2:0 "T1-B Hovertank Artillery"
+ HUT_medium_tank_artillery_equipment_2_short:0 "T1-B Artillery"
+ HUT_medium_tank_artillery_equipment_3:0 "T3-C Hovertank Artillery"
+ HUT_medium_tank_artillery_equipment_3_short:0 "T3-C Artillery"
+ #Hutt Medium Tank Destroyers
+ HUT_medium_tank_destroyer_equipment_1:0 "T1-A Hovertank Destroyer"
+ HUT_medium_tank_destroyer_equipment_1_short:0 "T1-A Tank Destroyer"
+ HUT_medium_tank_destroyer_equipment_2:0 "T1-B Hovertank Artillery"
+ HUT_medium_tank_destroyer_equipment_2_short:0 "T1-B Tank Destroyer"
+ HUT_medium_tank_destroyer_equipment_3:0 "T3-C Hovertank Tank Destroyer"
+ HUT_medium_tank_destroyer_equipment_3_short:0 "T3-C Tank Destroyer"
+ #Hutt Medium Anti-Aircraft
+ HUT_medium_tank_aa_equipment_1:0 "T1-A Hovertank Anti-Aircraft"
+ HUT_medium_tank_aa_equipment_1_short:0 "T1-A A.A."
+ HUT_medium_tank_aa_equipment_2:0 "T1-B Hovertank Artillery"
+ HUT_medium_tank_aa_equipment_2_short:0 "T1-B A.A."
+ HUT_medium_tank_aa_equipment_3:0 "T3-C Hovertank Anti-Aircraft"
+ HUT_medium_tank_aa_equipment_3_short:0 "T3-C Occupier A.A."
+ 
+ 
+ 
+ #Hutt Super/Heavy Tank Artillery
+ HUT_heavy_tank_artillery_equipment_1:0 "T2-B Repulsor Tank Artillery"
+ HUT_heavy_tank_artillery_equipment_1_short:0 "T2-B Artillery"
+ HUT_heavy_tank_artillery_equipment_2:0 "T3-H Hovertank Artillery"
+ HUT_heavy_tank_artillery_equipment_2_short:0 "T3-H Artillery"
+ HUT_heavy_tank_artillery_equipment_3:0 "T3-B Heavy Tank Artillery"
+ HUT_heavy_tank_artillery_equipment_3_short:0 "T3-B Artillery"
+ HUT_super_heavy_tank_artillery_equipment_1:0 "Garguantan Heavy Tank Artillery"
+ HUT_super_heavy_tank_artillery_equipment_1_short:0 "Gargantuan Artillery"
+ #Hutt Super/Heavy Tank Destroyer
+ HUT_heavy_tank_destroyer_equipment_1:0 "T2-B Repulsor Tank Destroyer"
+ HUT_heavy_tank_destroyer_equipment_1_short:0 "T2-B Tank Destroyer"
+ HUT_heavy_tank_destroyer_equipment_2:0 "T3-H Hovertank Tank Destroyer"
+ HUT_heavy_tank_destroyer_equipment_2_short:0 "T3-H Tank Destroyer"
+ HUT_heavy_tank_destroyer_equipment_3:0 "T3-B Heavy Tank Destroyer"
+ HUT_heavy_tank_destroyer_equipment_3_short:0 "T3-B Tank Destroyer"
+ HUT_super_heavy_tank_destroyer_equipment_1:0 "Garguantan Heavy Tank Destroyer"
+ HUT_super_heavy_tank_destroyer_equipment_1_short:0 "Gargantuan Tank Destroyer"
+ #Hutt Super/Heavy Tank Anti-Aircraft
+ HUT_heavy_tank_aa_equipment_1:0 "T2-B Repulsor Tank Anti-Aircraft"
+ HUT_heavy_tank_aa_equipment_1_short:0 "T2-B A.A."
+ HUT_heavy_tank_aa_equipment_2:0 "T3-H Hovertank Anti-Aircraft"
+ HUT_heavy_tank_aa_equipment_2_short:0 "T3-H A.A."
+ HUT_heavy_tank_aa_equipment_3:0 "T3-B Heavy Tank Anti-Aircraft"
+ HUT_heavy_tank_aa_equipment_3_short:0 "T3-B A.A."
+ HUT_super_heavy_tank_aa_equipment_1:0 "Garguantan Heavy Tank Anti-Aircraft"
+ HUT_super_heavy_tank_aa_equipment_1_short:0 "Gargantuan A.A."
+ 
+ HUT_ship_hull_light_1:2 "Crusader-Class"
+ HUT_ship_hull_light_2:2 "Skandrei-Class"
+ HUT_ship_hull_light_3:2 "Minstrel-Class"
+ HUT_ship_hull_light_4:2 "CR92-Class"
+ 
+ HUT_ship_hull_cruiser_1:1 "Ubrikkian-Class"
+ HUT_ship_hull_cruiser_2:1 "Kossak-Class"
+ HUT_ship_hull_cruiser_3:1 "Juvard-Class"
+ HUT_ship_hull_cruiser_4:1 "Barabbula-Class"
+ 
+ HUT_ship_hull_heavy_1:1 "Invincible-Class"
+ HUT_ship_hull_heavy_2:1 "Bulwark II-Class"
+ HUT_ship_hull_heavy_3:1 "Kaloth-Class"
+ HUT_ship_hull_heavy_4:1 "Dor'bulla-Class"
+ HUT_ship_hull_super_heavy_1:0 "Bulwark III-Class"
+ 
+ HUT_ship_hull_carrier_conversion_bb:1 "Super VI-Class"
+ HUT_ship_hull_carrier_conversion_ca:1 "Super IV-Class"
+ HUT_early_ship_hull_carrier:1 "Super-Class"
+ HUT_early_ship_hull_carrier_short:0 "Super-Class"
+ HUT_ship_hull_carrier_1:1 "Galleon-Class"
+ HUT_ship_hull_carrier_2:1 "Star Galleon-Class"
+ HUT_ship_hull_carrier_3:1 "Altor-Class"
+ 
+ HUT_ship_hull_submarine_1:1 "YT-1300 Freighter"
+ HUT_ship_hull_submarine_2:1 "YT-2400 Freighter"
+ HUT_ship_hull_submarine_3:1 "YKL-37R Nova Courier"
+ HUT_ship_hull_submarine_4:1 "YV-929 Freighter"
+ 
+ #Hutt Modern Tank Artillery
+ HUT_modern_tank_artillery_equipment_1:1 "Imperial Modern Tank"
+ HUT_modern_tank_artillery_equipment_1_short:1 "Imp. Mod. Tank"
+ #Hutt Modern Tank Destroyer
+ HUT_modern_tank_destroyer_equipment_1:1 "Imperial Modern Tank"
+ HUT_modern_tank_destroyer_equipment_1_short:1 "Imp. Mod. Tank"
+ #Hutt Modern Anti-Aircraft
+ HUT_modern_tank_aa_equipment_1:1 "Imperial Modern Tank"
+ HUT_modern_tank_aa_equipment_1_short:1 "Imp. Mod. Tank"
+ 
+ 
+ HUT_fighter_equipment_0_short:0 "Z-95 Headhunter"
+ HUT_fighter_equipment_1_short:0 "R-60 T-Wing"
+ HUT_fighter_equipment_2_short:0 "R-22 Spearhead"
+ HUT_fighter_equipment_3_short:0 "T-65B X-Wing"
+ HUT_jet_fighter_equipment_1_short:0 "RZ-1 A-Wing"
+ HUT_jet_fighter_equipment_2_short:0 "E-7 E-Wing"
+ HUT_fighter_equipment_0:0 "Z-95 Headhunter"
+ HUT_fighter_equipment_1:0 "R-60 T-Wing"
+ HUT_fighter_equipment_2:0 "R-22 Spearhead"
+ HUT_fighter_equipment_3:0 "T-65B X-Wing"
+ HUT_jet_fighter_equipment_1:0 "RZ-1 A-Wing"
+ HUT_jet_fighter_equipment_2:0 "E-7 E-Wing"
+ 
+ HUT_CAS_equipment_1_short:0 "LAAT/i Gunship"
+ HUT_CAS_equipment_2_short:0 "BT-45 U-Wing"
+ HUT_CAS_equipment_3_short:0 "UT-60D U-Wing"
+ HUT_CAS_equipment_1:0 "LAAT/i Gunship"
+ HUT_CAS_equipment_2:0 "BT-45 U-Wing"
+ HUT_CAS_equipment_3:0 "UT-60D U-Wing"
+ 
+ HUT_nav_bomber_equipment_1_short:0 "R-41-2 Starbomber"
+ HUT_nav_bomber_equipment_2_short:0 "BTL-A5 Y-Wing"
+ HUT_nav_bomber_equipment_3_short:0 "A/SF-02 B-Wing"
+ HUT_nav_bomber_equipment_1:0 "R-41-2 Starbomber"
+ HUT_nav_bomber_equipment_2:0 "BTL-A5 Y-Wing"
+ HUT_nav_bomber_equipment_3:0 "A/SF-02 B-Wing"
+ 
+ HUT_heavy_fighter_equipment_1_short:0 "R-41 Starchaser"
+ HUT_heavy_fighter_equipment_2_short:0 "ARC-170 Starfighter"
+ HUT_heavy_fighter_equipment_3_short:0 "Toscan 8-Q Starfighter"
+ HUT_heavy_fighter_equipment_1:0 "R-41 Starchaser"
+ HUT_heavy_fighter_equipment_2:0 "ARC-170 Starfighter"
+ HUT_heavy_fighter_equipment_3:0 "Toscan 8-Q Starfighter"
+ 
+ HUT_tac_bomber_equipment_0_short:0 "BTL-B Y-Wing"
+ HUT_tac_bomber_equipment_1_short:0 "BTL-A4 Y-Wing"
+ HUT_tac_bomber_equipment_2_short:0 "B-6 Blade Wing"
+ HUT_tac_bomber_equipment_3_short:0 "A/SF-01 B-Wing"
+ HUT_jet_tac_bomber_equipment_1_short:0 "A/SF-02 B-Wing"
+ HUT_jet_tac_bomber_equipment_2_short:0 "BTL-S8 K-Wing"
+ HUT_tac_bomber_equipment_0:0 "BTL-B Y-Wing"
+ HUT_tac_bomber_equipment_1:0 "BTL-A4 Y-Wing"
+ HUT_tac_bomber_equipment_2:0 "B-6 Blade Wing"
+ HUT_tac_bomber_equipment_3:0 "A/SF-01 B-Wing"
+ HUT_jet_tac_bomber_equipment_1:0 "A/SF-02 B-Wing"
+ HUT_jet_tac_bomber_equipment_2:0 "BTL-S8 K-Wing"
+ 
+ HUT_strat_bomber_equipment_1_short:0 "BTL-A6 Y-Wing"
+ HUT_strat_bomber_equipment_2_short:0 "A/SF-01 B-Wing"
+ HUT_strat_bomber_equipment_3_short:0 "BTL-S10 K-Wing"
+ HUT_jet_strat_bomber_equipment_1_short:0 "XG-1 Star Wing"
+ 
+ HUT_train_equipment_1:0 "15-5E Railspeeder"
+ HUT_train_equipment_2:0 "20-T Railcrawler Conveyex"
+ HUT_railway_gun_equipment_1:0 "Modified Railcrawler"

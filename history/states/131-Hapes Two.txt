@@ -1,0 +1,24 @@
+
+state={
+	id=131
+	name="STATE_131"
+	provinces={
+		94 187 322 666 877 1245 1246 1250 
+	}
+	resources = {
+		steel = 21
+		aluminium = 26
+	}
+	history = {
+		owner = HAP
+		add_core_of = HAP
+		buildings = {
+			infrastructure = 3
+			arms_factory = 2
+			industrial_complex = 2
+		}
+	}
+	manpower=18753153
+	state_category=metropolis
+	buildings_max_level_factor=1.000
+}

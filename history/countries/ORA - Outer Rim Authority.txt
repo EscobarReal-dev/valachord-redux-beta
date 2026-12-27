@@ -1,0 +1,324 @@
+capital = 114
+
+oob = "ORA_Mimban"
+if = {
+	limit = { NOT = { has_dlc = "By Blood Alone" } }
+	set_air_oob = "ORA_Air"
+}
+
+set_politics = {
+	ruling_party = imperial
+	elections_allowed = no
+}
+
+set_popularities = {
+	imperial = 100
+}
+
+set_convoys = 154
+
+set_research_slots = 3
+
+if = {
+	limit = {
+		OR = {
+			has_dlc = "Together for Victory"
+			has_dlc = "Man the Guns"
+		}
+	}
+
+set_autonomy = {
+		target = KAM
+		autonomous_state = autonomy_authority
+		freedom_level = 0.2
+               }
+set_autonomy = {
+		target = MON
+		autonomous_state = autonomy_oversector
+		freedom_level = 0.1
+	}
+set_autonomy = {
+		target = JAB
+		autonomous_state = autonomy_senate_oversight
+		freedom_level = 0.1
+	}
+set_autonomy = {
+		target = KAE
+		autonomous_state = autonomy_protectorate
+		freedom_level = 0.4
+	}
+	set_autonomy = {
+		target = LOT
+		autonomous_state = autonomy_protectorate
+		freedom_level = 0.25
+	}
+}
+
+set_stability = 0.47
+set_war_support = 0.26
+
+set_technology = {
+	infantry_weapons = 1
+	gw_artillery = 1
+	interwar_antiair = 1
+	tech_recon = 1
+	tech_support = 1		
+	tech_engineers = 1
+	stormtrooper_tech = 1
+	basic_train = 1
+}
+
+if = {
+	limit = {
+		has_dlc = "Man the Guns"
+	}
+	set_naval_oob = "ORA_MTG"
+	set_technology = {
+		basic_naval_mines = 1
+		submarine_mine_laying = 1
+		early_ship_hull_light = 1
+		basic_ship_hull_light = 1
+		early_ship_hull_submarine = 1
+		early_ship_hull_cruiser = 1
+		basic_ship_hull_cruiser = 1
+		early_ship_hull_heavy = 1
+		basic_battery = 1
+		basic_light_battery = 1
+		basic_medium_battery = 1
+		basic_heavy_battery = 1
+		basic_torpedo = 1
+		sonar = 1
+		smoke_generator = 1
+		basic_depth_charges = 1
+		basic_cruiser_armor_scheme = 1
+		basic_heavy_armor_scheme = 1
+		mtg_transport = 1
+		basic_fire_control_system = 1
+		basic_dp_light_battery = 1
+	}
+}
+
+
+if = {
+	limit = {
+		has_dlc = "Together for Victory"
+	}
+	add_ideas = { imperial_subject_2 }
+}
+
+add_ideas = {
+	volunteer_only
+	alien_population
+	ORA_outer_rim_volunteers
+        Under_developed_Planets
+}
+#leaders
+recruit_character = ORA_wilhuff_tarkin
+recruit_character = ORA_ardus_kaine
+
+#generals/admirals
+recruit_character = ORA_fulik
+recruit_character = ORA_zsinj
+recruit_character = ORA_natasi_daala
+recruit_character = ORA_bernard_vota
+recruit_character = ORA_sander_delvardus
+recruit_character = ORA_heget
+recruit_character = ORA_klemp
+recruit_character = ORA_alfo_hundt
+recruit_character = ORA_raloff_selik
+recruit_character = ORA_miltin_takel
+recruit_character = ORA_josef_grunger
+recruit_character = ORA_tarnyll_arodeen
+recruit_character = ORA_zel_johans
+recruit_character = ORA_hurst_romodi
+
+#advisors
+recruit_character = ORA_imp22
+recruit_character = ORA_meebur_gascon
+recruit_character = ORA_C2B5
+recruit_character = ORA_grammel
+recruit_character = ORA_valin_hess
+
+#generic advisors
+recruit_character = ORA_rafan_janrav
+recruit_character = ORA_stylo_berenk
+recruit_character = ORA_dronhor_tanau
+recruit_character = ORA_kuna
+recruit_character = ORA_tnor_renda
+recruit_character = ORA_harik
+recruit_character = ORA_valsi_tillie
+recruit_character = ORA_nieldomo
+
+add_ace = {
+	name = "Tam"
+	surname = "Blackstar"
+	callsign = "Dark Blade Leader"
+	type = fighter_good
+}
+
+if = {
+	limit = { has_dlc = "Man the Guns" }
+	
+	create_equipment_variant = {
+		name = "Victory I Class"
+		type = ship_hull_heavy_1
+		name_group = EMP_BB_HISTORICAL
+		model = "EMP_battle_cruiser_entity"
+		parent_version = 0
+		modules = {
+			fixed_ship_battery_slot = ship_heavy_battery_2
+			fixed_ship_anti_air_slot = ship_anti_air_1
+			fixed_ship_fire_control_system_slot = ship_fire_control_system_1
+			fixed_ship_radar_slot = empty
+			fixed_ship_engine_slot = heavy_ship_engine_1
+			fixed_ship_secondaries_slot = ship_secondaries_1
+			fixed_ship_armor_slot = ship_armor_bc_1
+			front_1_custom_slot = ship_heavy_battery_2
+			mid_1_custom_slot = ship_heavy_battery_2
+			mid_2_custom_slot = ship_heavy_battery_2
+			rear_1_custom_slot = ship_heavy_battery_2
+		}
+		obsolete = yes
+	}
+	
+	create_equipment_variant = {
+		name = "Imperial Class"
+		type = ship_hull_heavy_2
+		name_group = EMP_BB_HISTORICAL
+		model = "EMP_battleship_entity"
+		parent_version = 0
+		modules = {
+			fixed_ship_battery_slot = ship_heavy_battery_2
+			fixed_ship_anti_air_slot = ship_anti_air_1
+			fixed_ship_fire_control_system_slot = ship_fire_control_system_1
+			fixed_ship_radar_slot = empty
+			fixed_ship_engine_slot = heavy_ship_engine_1
+			fixed_ship_secondaries_slot = ship_secondaries_1
+			fixed_ship_armor_slot = ship_armor_bb_1
+			front_1_custom_slot = ship_heavy_battery_2
+			mid_1_custom_slot = ship_heavy_battery_2
+			mid_2_custom_slot = ship_heavy_battery_2
+			rear_1_custom_slot = ship_heavy_battery_2
+		}
+	}
+	
+	create_equipment_variant = {
+		name = "Arquitens Class"
+		type = ship_hull_cruiser_2
+		name_group = EMP_C_HISTORICAL
+		model="EMP_light_cruiser_1_entity"
+		parent_version = 0
+		modules = {
+			fixed_ship_battery_slot = ship_light_medium_battery_1
+			fixed_ship_anti_air_slot = ship_anti_air_1
+			fixed_ship_fire_control_system_slot = ship_fire_control_system_0
+			fixed_ship_radar_slot = empty
+			fixed_ship_engine_slot = cruiser_ship_engine_1
+			fixed_ship_armor_slot = ship_armor_cruiser_1
+			mid_1_custom_slot = ship_torpedo_1
+			mid_2_custom_slot = empty
+			rear_1_custom_slot = empty
+		}
+	}
+	create_equipment_variant = {
+		name = "Carrack Class"
+		type = ship_hull_cruiser_1
+		name_group = EMP_C_HISTORICAL
+		parent_version = 0
+		modules = {
+			fixed_ship_battery_slot = ship_light_medium_battery_1
+			fixed_ship_anti_air_slot = empty
+			fixed_ship_fire_control_system_slot = ship_fire_control_system_0
+			fixed_ship_radar_slot = empty
+			fixed_ship_engine_slot = cruiser_ship_engine_1
+			fixed_ship_armor_slot = ship_armor_cruiser_1
+			mid_1_custom_slot = ship_torpedo_1
+			mid_2_custom_slot = empty
+			rear_1_custom_slot = empty
+		}
+		obsolete = yes
+	}
+
+}
+
+# avioes com designer
+if = {
+	limit = { has_dlc = "By Blood Alone" }
+	set_air_oob = "ORA_Air_bba"
+	set_technology = {
+		aa_lmg = 1
+		engines_1 = 1
+		iw_small_airframe = 1
+		basic_small_airframe = 1
+		engines_2 = 1
+		improved_small_airframe = 1
+		early_bombs = 1
+	}
+	create_equipment_variant = {
+		name = "TIE/sk Striker"
+		type = small_plane_cas_airframe_1
+		allow_without_tech = yes
+		modules = {
+			fixed_main_weapon_slot = bomb_locks
+			engine_type_slot = engine_2_1x
+			special_type_slot_1 = empty
+		}
+		icon = "GFX_EMP_fighter_equipment_3_medium"
+	}
+	create_equipment_variant = {
+		name = "TIE Fighter"
+		type = small_plane_airframe_1
+		allow_without_tech = yes
+		modules = {
+			fixed_main_weapon_slot = light_mg_2x
+			engine_type_slot = engine_2_1x
+			special_type_slot_1 = empty
+		}
+		icon = "GFX_EMP_fighter_equipment_1_medium"
+	}
+}
+if = {
+	limit = { NOT = { has_dlc = "By Blood Alone" } }
+	set_technology = {
+		early_fighter = 1
+		fighter1 = 1
+		fighter2 = 1
+		CAS1 = 1
+	}
+}
+
+# guerra de Mimban
+declare_war_on = {
+	target = MIM
+	type = annex_everything
+}
+
+# depois da guerra de Mimban, para nao atrapalhar o declare_war_on
+add_ideas = ORA_non_intervention
+add_ideas = ORA_imperial_morale_high
+
+# frente de Mimban
+set_province_controller = 62
+set_province_controller = 815
+set_province_controller = 227
+
+# AT-AT de Mimban
+if = {
+	limit = { has_dlc = "No Step Back" }
+	set_technology = { ora_atat_chassis = 1 }
+	create_equipment_variant = {
+		name = "All Terrain Armoured Transport"
+		type = heavy_tank_chassis_1
+		allow_without_tech = yes
+		modules = {
+			main_armament_slot = tank_heavy_cannon
+			turret_type_slot = tank_heavy_three_man_tank_turret
+			suspension_type_slot = tank_christie_suspension
+			armor_type_slot = tank_riveted_armor
+			engine_type_slot = tank_gasoline_engine
+		}
+		upgrades = {
+			tank_nsb_engine_upgrade = 5
+		}
+	}
+}

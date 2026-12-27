@@ -1,0 +1,47 @@
+imperial_withdrawal = {
+
+	MIM_emp_withdraw = {
+
+		priority = 10
+
+		icon = GFX_decision_thermal_det
+
+		available = {
+			hidden_trigger = { always = no }
+		}
+
+		days_mission_timeout = 60
+
+		activation = {
+			MIM = {
+				has_country_flag = countdown_began
+			}
+		}
+
+		visible = {
+			OR = {
+				tag = MIM
+				tag = EMP
+				tag = ORA
+			}
+			NOT = { has_global_flag = mim_peace_out }
+			MIM = {
+				OR = { has_war_with = ORA has_war_with = EMP }
+			}
+		}
+
+		cancel_if_not_visible = yes
+
+		is_good = yes
+
+		timeout_effect = {
+			#custom_effect_tooltip = mon_cala_uprising_start
+			#hidden_effect = {
+				ORA = {
+					country_event = mimban.1
+				}
+				set_global_flag = mim_peace_out
+			#}
+		}
+	}
+}

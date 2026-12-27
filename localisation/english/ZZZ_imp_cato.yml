@@ -1,0 +1,25 @@
+﻿l_english:
+ #focuses
+
+ #Focus descriptions
+
+ #Decisions and Categories
+
+ #Custom effect tooltips
+
+ #Trigger Tooltips
+
+ #Focus Filters
+
+ #Balance of Power
+
+ #Custom Decision Costs
+ 
+ #Events
+ cato.1.t:0 "Raid on Cato Neimoidia"
+ cato.1.d "The raid on Cato Neimoidia had grim consequences, with numerous lives lost, including that of Governor Otto Andii, whose demise, despite being perceived as a victory by some, is a grave occasion for the Empire as they grieve the loss of a capable leader. However, the pilllage of a considerable arsenal of weapons and equipment highlights a vulnerability in the Empire's ability to maintain control over Cato Neimoidia."
+ cato.1.a:0 "This is a devastating setback that we must work to overcome"
+ #World Tension
+
+ #Bounty Hunter System
+ 

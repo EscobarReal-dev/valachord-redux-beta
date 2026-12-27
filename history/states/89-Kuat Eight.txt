@@ -1,0 +1,19 @@
+state={
+	id=89
+	name="STATE_89"
+	provinces={
+		333 484 618 644 868 1476 1485 
+	}
+	history = {
+		owner = EMP
+		add_core_of = EMP
+		buildings = {
+			infrastructure = 2
+			industrial_complex = 2
+		}
+		victory_points = { 1476 1 }
+	}
+	manpower=4213849
+	state_category = city
+	buildings_max_level_factor=1.000
+}

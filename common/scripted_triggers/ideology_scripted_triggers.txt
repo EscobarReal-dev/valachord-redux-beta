@@ -1,0 +1,32 @@
+
+is_enemy_ideology = {
+	OR = {
+		AND = {
+			has_government = radical
+			ROOT = {
+				OR = {
+					has_government = imperial
+					has_government = republican
+				}
+			}
+		}
+		AND = {
+			has_government = republican
+			ROOT = {
+				OR = {
+					has_government = radical
+					has_government = imperial
+				}
+			}
+		}
+		AND = {
+			has_government = imperial
+			ROOT = {
+				OR = {
+					has_government = republican
+					has_government = radical
+				}
+			}
+		}
+	}
+}

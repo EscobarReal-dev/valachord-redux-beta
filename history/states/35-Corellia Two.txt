@@ -1,0 +1,34 @@
+state={
+	id=35
+	name="STATE_35"
+	provinces={
+		14 446 835 1514 1519 1522 1529 1531
+	}
+	history = {
+		owner = EMP
+		add_core_of = CRL
+		add_core_of = EMP
+		buildings = {
+			infrastructure = 3
+			dockyard = 3
+			1531 = {
+				naval_base = 3
+				coastal_bunker = 2
+			}
+			1519 = {
+				naval_base = 2
+				coastal_bunker = 1
+			}
+			air_base = 6
+			radar_station = 1
+		}
+		victory_points = { 1531 25 }
+		victory_points = { 1519 10 }
+	}
+	resources = {
+		steel = 12
+	}
+	manpower=15381470
+	state_category=metropolis
+	buildings_max_level_factor=1.000
+}

@@ -1,0 +1,180 @@
+﻿
+PAR_MIL_01 = {
+	name = "Militia"
+
+	for_countries = { PAR }
+	
+	can_use = { always = yes }
+
+	division_types = { "militia" }
+
+	fallback_name = "%d. Partisan Militia"
+	
+	ordered = {
+		1 = { "%d. 'Unyielding' Partisan Militia" }
+		2 = { "%d. 'Bold' Partisan Militia" }
+		3 = { "%d. 'Fortunate' Partisan Militia" }
+		4 = { "%d. 'Unpredictable' Partisan Militia" }
+		5 = { "%d. 'Magnificent' Partisan Militia" }
+		6 = { "%d. 'Steadfast' Partisan Militia" }
+		7 = { "%d. 'Firm' Partisan Militia" }
+		8 = { "%d. 'Courageous' Partisan Militia" }
+		9 = { "%d. 'Resolute' Partisan Militia" }
+		10 = { "%d. 'Dependable' Partisan Militia" }
+		11 = { "%d. 'Determined' Partisan Militia" }
+		12 = { "%d. 'Tenacious' Partisan Militia" }
+		13 = { "%d. 'Stubborn' Partisan Militia" }
+		14 = { "%d. 'Decisive' Partisan Militia" }
+		15 = { "%d. 'Invincible' Partisan Militia" }
+		16 = { "%d. 'Merciful' Partisan Militia" }
+		17 = { "%d. 'Sharp' Partisan Militia" }
+		18 = { "%d. 'Martyr' Partisan Militia" }
+		19 = { "%d. 'Mighty' Partisan Militia" }
+		20 = { "%d. 'Powerful' Partisan Militia" }
+		21 = { "%d. 'Redeemer' Partisan Militia" }
+		22 = { "%d. 'Restorer' Partisan Militia" }
+		23 = { "%d. 'Righteous' Partisan Militia" }
+		24 = { "%d. 'Savior' Partisan Militia" }
+		25 = { "%d. 'Gallant' Partisan Militia" }
+		26 = { "%d. 'Valiant' Partisan Militia" }
+		27 = { "%d. 'Victorious' Partisan Militia" }
+		28 = { "%d. 'Champion' Partisan Militia" }
+		29 = { "%d. 'Fair' Partisan Militia" }
+		30 = { "%d. 'Merry' Partisan Militia" }
+	}
+}
+
+PAR_MIL_02 = {
+	name = "Guerillas"
+
+	for_countries = { PAR }
+	
+	can_use = { always = yes }
+
+	division_types = { "militia" }
+
+	fallback_name = "%d. Partisan Guerillas"
+	
+	ordered = {
+		1 = { "%d. 'Unyielding' Partisan Guerillas" }
+		2 = { "%d. 'Bold' Partisan Guerillas" }
+		3 = { "%d. 'Fortunate' Partisan Guerillas" }
+		4 = { "%d. 'Unpredictable' Partisan Guerillas" }
+		5 = { "%d. 'Magnificent' Partisan Guerillas" }
+		6 = { "%d. 'Steadfast' Partisan Guerillas" }
+		7 = { "%d. 'Firm' Partisan Guerillas" }
+		8 = { "%d. 'Courageous' Partisan Guerillas" }
+		9 = { "%d. 'Resolute' Partisan Guerillas" }
+		10 = { "%d. 'Dependable' Partisan Guerillas" }
+		11 = { "%d. 'Determined' Partisan Guerillas" }
+		12 = { "%d. 'Tenacious' Partisan Guerillas" }
+		13 = { "%d. 'Stubborn' Partisan Guerillas" }
+		14 = { "%d. 'Decisive' Partisan Guerillas" }
+		15 = { "%d. 'Invincible' Partisan Guerillas" }
+		16 = { "%d. 'Merciful' Partisan Guerillas" }
+		17 = { "%d. 'Sharp' Partisan Guerillas" }
+		18 = { "%d. 'Martyr' Partisan Guerillas" }
+		19 = { "%d. 'Mighty' Partisan Guerillas" }
+		20 = { "%d. 'Powerful' Partisan Guerillas" }
+		21 = { "%d. 'Redeemer' Partisan Guerillas" }
+		22 = { "%d. 'Restorer' Partisan Guerillas" }
+		23 = { "%d. 'Righteous' Partisan Guerillas" }
+		24 = { "%d. 'Savior' Partisan Guerillas" }
+		25 = { "%d. 'Gallant' Partisan Guerillas" }
+		26 = { "%d. 'Valiant' Partisan Guerillas" }
+		27 = { "%d. 'Victorious' Partisan Guerillas" }
+		28 = { "%d. 'Champion' Partisan Guerillas" }
+		29 = { "%d. 'Fair' Partisan Guerillas" }
+		30 = { "%d. 'Merry' Partisan Guerillas" }
+	}
+}
+
+PAR_VAN_01 = {
+	name = "Vanguard"
+
+	for_countries = { PAR }
+	
+	can_use = { always = yes }
+
+	division_types = { "vanguard_infantry" }
+
+	fallback_name = "%d. Partisan Vanguard Division"
+	
+	ordered = {
+		1 = { "%d. 'Unyielding' Partisan Vanguard Division" }
+		2 = { "%d. 'Bold' Partisan Vanguard Division" }
+		3 = { "%d. 'Fortunate' Partisan Vanguard Division" }
+		4 = { "%d. 'Unpredictable' Partisan Vanguard Division" }
+		5 = { "%d. 'Magnificent' Partisan Vanguard Division" }
+		6 = { "%d. 'Steadfast' Partisan Vanguard Division" }
+		7 = { "%d. 'Firm' Partisan Vanguard Division" }
+		8 = { "%d. 'Courageous' Partisan Vanguard Division" }
+		9 = { "%d. 'Resolute' Partisan Vanguard Division" }
+		10 = { "%d. 'Dependable' Partisan Vanguard Division" }
+		11 = { "%d. 'Determined' Partisan Vanguard Division" }
+		12 = { "%d. 'Tenacious' Partisan Vanguard Division" }
+		13 = { "%d. 'Stubborn' Partisan Vanguard Division" }
+		14 = { "%d. 'Decisive' Partisan Vanguard Division" }
+		15 = { "%d. 'Invincible' Partisan Vanguard Division" }
+		16 = { "%d. 'Merciful' Partisan Vanguard Division" }
+		17 = { "%d. 'Sharp' Partisan Vanguard Division" }
+		18 = { "%d. 'Martyr' Partisan Vanguard Division" }
+		19 = { "%d. 'Mighty' Partisan Vanguard Division" }
+		20 = { "%d. 'Powerful' Partisan Vanguard Division" }
+		21 = { "%d. 'Redeemer' Partisan Vanguard Division" }
+		22 = { "%d. 'Restorer' Partisan Vanguard Division" }
+		23 = { "%d. 'Righteous' Partisan Vanguard Division" }
+		24 = { "%d. 'Savior' Partisan Vanguard Division" }
+		25 = { "%d. 'Gallant' Partisan Vanguard Division" }
+		26 = { "%d. 'Valiant' Partisan Vanguard Division" }
+		27 = { "%d. 'Victorious' Partisan Vanguard Division" }
+		28 = { "%d. 'Champion' Partisan Vanguard Division" }
+		29 = { "%d. 'Fair' Partisan Vanguard Division" }
+		30 = { "%d. 'Merry' Partisan Vanguard Division" }
+	}
+}
+
+PAR_VAN_02 = {
+	name = "Shocktroops"
+
+	for_countries = { PAR }
+	
+	can_use = { always = yes }
+
+	division_types = { "vanguard_infantry" }
+
+	fallback_name = "%d. Partisan Shocktroops"
+	
+	ordered = {
+		1 = { "%d. 'Unyielding' Partisan Shocktroops" }
+		2 = { "%d. 'Bold' Partisan Shocktroops" }
+		3 = { "%d. 'Fortunate' Partisan Shocktroops" }
+		4 = { "%d. 'Unpredictable' Partisan Shocktroops" }
+		5 = { "%d. 'Magnificent' Partisan Shocktroops" }
+		6 = { "%d. 'Steadfast' Partisan Shocktroops" }
+		7 = { "%d. 'Firm' Partisan Shocktroops" }
+		8 = { "%d. 'Courageous' Partisan Shocktroops" }
+		9 = { "%d. 'Resolute' Partisan Shocktroops" }
+		10 = { "%d. 'Dependable' Partisan Shocktroops" }
+		11 = { "%d. 'Determined' Partisan Shocktroops" }
+		12 = { "%d. 'Tenacious' Partisan Shocktroops" }
+		13 = { "%d. 'Stubborn' Partisan Shocktroops" }
+		14 = { "%d. 'Decisive' Partisan Shocktroops" }
+		15 = { "%d. 'Invincible' Partisan Shocktroops" }
+		16 = { "%d. 'Merciful' Partisan Shocktroops" }
+		17 = { "%d. 'Sharp' Partisan Shocktroops" }
+		18 = { "%d. 'Martyr' Partisan Shocktroops" }
+		19 = { "%d. 'Mighty' Partisan Shocktroops" }
+		20 = { "%d. 'Powerful' Partisan Shocktroops" }
+		21 = { "%d. 'Redeemer' Partisan Shocktroops" }
+		22 = { "%d. 'Restorer' Partisan Shocktroops" }
+		23 = { "%d. 'Righteous' Partisan Shocktroops" }
+		24 = { "%d. 'Savior' Partisan Shocktroops" }
+		25 = { "%d. 'Gallant' Partisan Shocktroops" }
+		26 = { "%d. 'Valiant' Partisan Shocktroops" }
+		27 = { "%d. 'Victorious' Partisan Shocktroops" }
+		28 = { "%d. 'Champion' Partisan Shocktroops" }
+		29 = { "%d. 'Fair' Partisan Shocktroops" }
+		30 = { "%d. 'Merry' Partisan Shocktroops" }
+	}
+}

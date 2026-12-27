@@ -1,0 +1,44 @@
+characters = {
+	BAT_nevil_cygni = {
+		name = "Nevil Cygni"
+		corps_commander = {
+			traits = {  }
+			skill = 3
+			attack_skill = 3
+			defense_skill = 2
+			planning_skill = 3
+			logistics_skill = 3
+		}
+		country_leader = {
+			desc = "POLITICS_CYGNI_DESC"
+			ideology = liberation_movement
+			traits = { nightswan_leader }
+		}
+		portraits = {
+			civilian = {
+				large = "gfx/leaders/BAT/nightswan.png"
+				small = "gfx/interface/ideas/BAT/Minister_Nightswan.png"
+			}
+		}
+	}
+	BAT_B3PO = {
+		name = "B-3PO"
+		advisor = {
+			slot = political_advisor
+			idea_token = BAT_B3PO_advisor
+			ledger = civilian
+			cost = 150
+			allowed = {
+				original_tag = BAT
+			}
+			traits = {
+				droid_trait
+			}
+		}
+		portraits = {
+			civilian = {
+				small = "gfx/interface/ideas/Minister_3PO-4.png"
+			}
+		}
+	}
+}

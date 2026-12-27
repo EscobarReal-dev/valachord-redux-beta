@@ -1,0 +1,69 @@
+division_template = {
+	name = "Selkath Militia"
+	#division_names_group = MAA_INF_01
+
+	regiments = {
+		infantry = { x = 0 y = 0 }
+		infantry = { x = 0 y = 1 }
+		infantry = { x = 0 y = 2 }
+		infantry = { x = 1 y = 0 }
+		infantry = { x = 1 y = 1 }
+	}
+}
+
+units = {
+
+	division= {
+		name = "Ahto City Guard"
+		location = 1562 # Ahto
+		division_template = "Selkath Militia"
+		start_experience_factor = 0.5
+		start_equipment_factor = 0.8
+	}
+	
+	division= {
+		name = "Delwatl City Guard"
+		location = 1532 # Delwatl
+		division_template = "Selkath Militia"
+		start_experience_factor = 0.3
+		start_equipment_factor = 0.6
+	}
+	
+	division= {
+		name = "Rifter Infantry Group"
+		location = 1521 # Hrakeria
+		division_template = "Selkath Militia"
+		start_experience_factor = 0.3
+		start_equipment_factor = 0.6
+	}
+	
+	division= {
+		name = "Starport Response Group"
+		location = 1567 # Ahto Docks
+		division_template = "Selkath Militia"
+		start_experience_factor = 0.3
+		start_equipment_factor = 0.6
+	}
+	
+	division= {
+		name = "Tyyor City Watch"
+		location = 1559 # Tyyor
+		division_template = "Selkath Militia"
+		start_experience_factor = 0.3
+		start_equipment_factor = 0.6
+	}
+	
+}
+
+instant_effect = {
+
+	add_equipment_production = {
+		equipment = {
+			type = infantry_equipment_0
+			creator = "MAA"
+		}
+		requested_factories = 2
+		progress = 0.1
+		efficiency = 50
+	}
+}

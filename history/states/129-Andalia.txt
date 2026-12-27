@@ -1,0 +1,33 @@
+state={
+	id=129
+	name="STATE_129"
+	provinces={
+		285 473 607 829 1041 1259 1260 1269 1270 1280 1284 1290 1294 
+	}
+	resources = {
+		aluminium = 18
+		steel = 38
+	}
+	history = {
+		owner = HAP
+		add_core_of = HAP
+		buildings = {
+			infrastructure = 1
+			1259 = {
+				naval_base = 3
+				coastal_bunker = 2
+			}
+			1284 = {
+				naval_base = 3
+				coastal_bunker = 2
+			}
+			dockyard = 1
+			arms_factory = 1
+		}
+		victory_points = { 1259 5 }
+		victory_points = { 1284 10 }
+	}
+	manpower=126874
+	state_category=town
+	buildings_max_level_factor=1.000
+}

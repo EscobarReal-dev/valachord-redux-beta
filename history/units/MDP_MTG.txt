@@ -1,0 +1,106 @@
+units = {
+	fleet = {
+		name = "Mandalore Defense Fleet"
+		naval_base = 1140
+		task_force = {
+			name = "Mandalore Squadron"
+			location = 1140
+			
+			ship = {
+				name = "Emperor's Hand"
+				definition = battleship
+				pride_of_the_fleet = yes
+				equipment = {
+					ship_hull_heavy_2 = {
+						amount = 1
+						owner = EMP
+						version_name = "Imperial Class"
+					}
+				}
+			}
+			
+			ship = {
+				name = "Occupier"
+				definition = light_cruiser
+				equipment = {
+					ship_hull_cruiser_2 = {
+						amount = 1
+						owner = EMP
+						version_name = "Arquitens Class"
+					}
+				}
+			}
+			ship = {
+				name = "Pacify"
+				definition = light_cruiser
+				equipment = {
+					ship_hull_cruiser_2 = {
+						amount = 1
+						owner = EMP
+						version_name = "Arquitens Class"
+					}
+				}
+			}
+			ship = {
+				name = "Ubiquity"
+				definition = light_cruiser
+				equipment = {
+					ship_hull_cruiser_2 = {
+						amount = 1
+						owner = EMP
+						version_name = "Arquitens Class"
+					}
+				}
+			}
+		}
+		task_force = {
+			name = "Expeditionary Squadron"
+			location = 1026
+			ship = {
+				name = "Principal"
+				definition = light_cruiser
+				equipment = {
+					ship_hull_cruiser_2 = {
+						amount = 1
+						owner = EMP
+						version_name = "Arquitens Class"
+					}
+				}
+			}
+			ship = {
+				name = "Allegory"
+				definition = light_cruiser
+				equipment = {
+					ship_hull_cruiser_2 = {
+						amount = 1
+						owner = EMP
+						version_name = "Arquitens Class"
+					}
+				}
+			}
+			ship = {
+				name = "Indifference"
+				definition = light_cruiser
+				equipment = {
+					ship_hull_cruiser_2 = {
+						amount = 1
+						owner = EMP
+						version_name = "Arquitens Class"
+					}
+				}
+			}
+			ship = {
+				name = "Hourglass"
+				definition = light_cruiser
+				equipment = {
+					ship_hull_cruiser_2 = {
+						amount = 1
+						owner = EMP
+						version_name = "Arquitens Class"
+					}
+				}
+			}
+		}
+	}
+}
+

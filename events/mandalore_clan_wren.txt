@@ -1,0 +1,108 @@
+add_namespace = mandalore_clan_wren_closest_kin
+
+#Closest Kin - MDP event for Tristan Defecting to KWN
+country_event = {
+	id = mandalore_clan_wren_closest_kin.1
+	title = mandalore_clan_wren_closest_kin.1.t
+	desc = mandalore_clan_wren_closest_kin.1.d
+	#picture = 
+	
+	is_triggered_only = yes
+	
+	option = {
+		name = mandalore_clan_wren_closest_kin.1.a
+		ai_chance = {
+			factor = 0.5
+		}
+		KWN = {
+			country_event = { id = mandalore_clan_wren_closest_kin.2 hours = 6 }
+		}
+	}
+}
+
+country_event = {
+	id = mandalore_clan_wren_closest_kin.2
+	title = mandalore_clan_wren_closest_kin.2.t
+	desc = mandalore_clan_wren_closest_kin.2.d
+	#picture = 
+	
+	is_triggered_only = yes
+	
+	option = {
+		name = mandalore_clan_wren_closest_kin.2.a
+		ai_chance = {
+			factor = 0.5
+		}
+		MDP = {
+			#transfer tristan to KWN
+		}
+		add_ideas = KWN_stronger_together
+	}
+}
+
+add_namespace = mandalore_clan_wren_daughter_abroad
+
+#Daughter Abroad - Spectre Cell event to for KWN to get Sabine Wren
+country_event = {
+	id = mandalore_clan_wren_daughter_abroad.1
+	title = mandalore_clan_wren_daughter_abroad.1.t
+	desc = mandalore_clan_wren_daughter_abroad.1.d
+	#picture = 
+	
+	is_triggered_only = yes
+	
+	option = {
+		name = mandalore_clan_wren_daughter_abroad.1.a
+		ai_chance = {
+			factor = 0.5
+		}
+		KWN = {
+			country_event = { id = mandalore_clan_wren_daughter_abroad.2 hours = 6 }
+		}
+	}
+}
+
+country_event = {
+	id = mandalore_clan_wren_daughter_abroad.2
+	title = mandalore_clan_wren_daughter_abroad.2.t
+	desc = mandalore_clan_wren_daughter_abroad.2.d
+	#picture = 
+	
+	is_triggered_only = yes
+	
+	option = {
+		name = mandalore_clan_wren_closest_kin.2.a
+		ai_chance = {
+			factor = 0.5
+		}
+		SPE = {
+			SPE_sabine_wren = {
+				set_nationality = KWN
+			}
+		}
+		KWN = {
+			add_ideas = KWN_rebel_expertise
+		}
+	}
+}
+
+add_namespace = mandalore_clan_wren_liberation_of_alrich
+
+#Liberation of Alrich - KWN saves count Alrich Wren
+country_event = {
+	id = mandalore_clan_wren_liberation_of_alrich.1
+	title = mandalore_clan_wren_liberation_of_alrich.1.t
+	desc = mandalore_clan_wren_liberation_of_alrich.1.d
+	#picture = 
+	
+	is_triggered_only = yes
+	
+	option = {
+		name = mandalore_clan_wren_liberation_of_alrich.1.a
+		ai_chance = {
+			factor = 0.5
+		}
+		set_country_flag = KWN_alrich_rescued
+		remove_ideas = KWN_hostaged_count
+	}
+}

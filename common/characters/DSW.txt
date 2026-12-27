@@ -1,0 +1,155 @@
+characters = {
+	DSW_boose_luck = {
+		name = "Boose Luck"
+		navy_leader = {
+			traits = { aviation_enthusiast air_controller fleet_protector emp_captain }
+			skill = 3
+			attack_skill = 3
+			defense_skill = 2
+			maneuvering_skill = 2
+			coordination_skill = 5
+		}
+		portraits = {
+			navy = {
+				large = "gfx/leaders/DSW/BooseLuck5.png"
+				small = "gfx/interface/ideas/Bounty_Hunters/Minister_Boba.png"
+			}
+		}
+	}
+	DSW_kaiya_adrimentrum = {
+		navy_leader = {
+			traits = { aviation_enthusiast air_controller emp_commander }
+			skill = 2
+			attack_skill = 2
+			defense_skill = 1
+			maneuvering_skill = 2
+			coordination_skill = 4
+		}
+		name = "Kaiya Adrimentrum"
+		portraits = {
+			navy = {
+				large = "gfx/leaders/DSW/kaiya_adrimentrum.png"
+				small = "gfx/interface/ideas/DSW/Minister_Kaiya_Adrimentrum.png"
+			}
+		}
+	}
+	DSW_labansat = {
+		navy_leader = {
+			traits = { privateer }
+			skill = 3
+			attack_skill = 3
+			defense_skill = 3
+			maneuvering_skill = 2
+			coordination_skill = 2
+		}
+		name = "Labansat"
+		portraits = {
+			navy = {
+				large = "gfx/leaders/DSW/Labansat.png"
+				small = "gfx/interface/ideas/DSW/Minister_Labansat.png"
+			}
+		}
+	}
+	DSW_roget_jiriss = {
+		navy_leader = {
+			traits = { smuggler spotters emp_captain }
+			skill = 2
+			attack_skill = 1
+			defense_skill = 2
+			maneuvering_skill = 3
+			coordination_skill = 2
+		}
+		name = "Roget Jiriss"
+		portraits = {
+			navy = {
+				large = "gfx/leaders/DSW/roget_jiriss.png"
+				small = "gfx/interface/ideas/DSW/Minister_Roget_Jiriss.png"
+			}
+		}
+	}
+	DSW_Sarin_Vergilio = {
+		navy_leader = {
+			traits = { fly_swatter cruiser_captain emp_captain }
+			skill = 2
+			attack_skill = 2
+			defense_skill = 3
+			maneuvering_skill = 2
+			coordination_skill = 2
+		}
+		name = "Sarin Vergilio"
+		portraits = {
+			navy = {
+				large = "gfx/leaders/DSW/Sarin_Vergilio.png"
+				small = "gfx/interface/ideas/DSW/Minister_Sarin_Vergilio.png"
+			}
+		}
+	}
+	DSW_kado_oquone = {
+		navy_leader = {
+			traits = { bold blockade_runner }
+			skill = 2
+			attack_skill = 3
+			defense_skill = 2
+			maneuvering_skill = 3
+			coordination_skill = 2
+		}
+		name = "Kado Oquone"
+		portraits = {
+			navy = {
+				large = "gfx/leaders/DSW/Kado_Oquone.png"
+				small = "gfx/interface/ideas/CHA/Minister_Kado_Oquone.png"
+			}
+		}
+	}
+	DSW_ferens_avatsara = {
+		navy_leader = {
+			traits = { superior_tactician fleet_protector bold emp_captain }
+			skill = 3
+			attack_skill = 4
+			defense_skill = 2
+			maneuvering_skill = 3
+			coordination_skill = 4
+		}
+		name = "Ferens Avatsara"
+		portraits = {
+			navy ={
+				large = "gfx/leaders/DSW/ferens_avatsara.png"
+				small = "gfx/interface/ideas/Minister_Ferens_Avatsara.png"
+			}
+		}
+	}
+	DSW_uwlla_iillor = {
+		navy_leader = {
+			traits = { fleet_protector bold emp_captain }
+			skill = 3
+			attack_skill = 3
+			defense_skill = 2
+			maneuvering_skill = 5
+			coordination_skill = 2
+		}
+		name = "Uwlla Iillor"
+		portraits = {
+			navy = {
+				large = "gfx/leaders/DSW/Uwlla_Iillor.png"
+				small = "gfx/interface/ideas/Minister_Uwlla_Lillor.png"
+			}
+		}
+	}
+	DSW_deena_shan = {
+		navy_leader = {
+			traits = { ironside safety_first emp_commander }
+			skill = 3
+			attack_skill = 5
+			defense_skill = 2
+			maneuvering_skill = 3
+			coordination_skill = 2
+		}
+		name = "Deena Shan"
+		portraits = {
+			navy = {
+				large = "gfx/leaders/DSW/deena_shan.png"
+				small = "gfx/interface/ideas/DSW/Minister_Deena_Shan.png"
+			}
+		}
+	}
+}

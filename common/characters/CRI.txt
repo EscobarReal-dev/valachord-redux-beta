@@ -1,0 +1,219 @@
+characters = {
+	CRI_maul = {
+		name = "Maul"
+		country_leader = {
+			desc = "POLITICS_MAUL_DESC"
+			ideology = crime_syndicate
+			traits = { phantom_apprentice }
+		}
+		field_marshal = {
+			traits = { land_clonewars_veteran trait_reckless aggressive_assaulter sith darksaber }
+			skill = 3
+			attack_skill = 6
+			defense_skill = 2
+			planning_skill = 2
+			logistics_skill = 1
+		}
+		advisor = {
+			slot = army_chief
+			idea_token = CRI_maul_idea
+			ledger = army
+			cost = 250
+			allowed = {
+			}
+			traits = {
+				sith_lorde_advisor
+			}
+			ai_will_do = {
+				factor = 10.000
+			}
+		}
+		portraits = {
+			civilian = {
+				large = "gfx/leaders/CRI/Maul.png"
+				small = "gfx/interface/ideas/CRI/Minister_Maul.png"
+			}
+		}
+	}
+	CRI_qira = {
+		name = "Qi'Ra"
+		gender = female
+		#country_leader = {
+		#	desc = "POLITICS_QIRA_DESC"
+		#	ideology = crime_syndicate
+		#	traits = {  }
+		#}
+		field_marshal = {
+			traits = { infantry_officer trait_reckless }
+			skill = 3
+			attack_skill = 3
+			defense_skill = 2
+			planning_skill = 3
+			logistics_skill = 1
+		}
+		advisor = {
+			slot = political_advisor
+			idea_token = CRI_qira_idea
+			ledger = civilian
+			cost = 150
+			allowed = {
+			}
+			traits = {
+				princess_of_terror
+			}
+			ai_will_do = {
+				factor = 15.000
+			}
+		}
+		portraits = {
+			navy = {
+				large = "gfx/leaders/CRI/Qira.png"
+				small = "gfx/interface/ideas/CRI/Minister_Qira.png"
+			}
+		}
+	}
+	CRI_gallin_crae = {
+		name = "Gallin Crae"
+		corps_commander = {
+			traits = { infantry_officer old_guard }
+			skill = 2
+			attack_skill = 2
+			defense_skill = 1
+			planning_skill = 3
+			logistics_skill = 2
+		}
+		advisor = {
+			slot = high_command
+			idea_token = CRI_gallin_crae_idea
+			ledger = army
+			cost = 150
+			allowed = {
+			}
+			available = {
+				
+			}
+			traits = {
+				army_chief_drill_1
+			}
+			ai_will_do = {
+				factor = 8.000
+			}
+		}
+		portraits = {
+			army = {
+				large = "gfx/leaders/CRI/Gallin_Crae.png"
+				small = "gfx/interface/ideas/CRI/Minister_Gallin.png"
+			}
+		}
+	}
+	CRI_jarm_brock = {
+		name = "Jarm Brock"
+		corps_commander = {
+			traits = { trait_reckless }
+			skill = 1
+			attack_skill = 2
+			defense_skill = 1
+			planning_skill = 1
+			logistics_skill = 2
+		}
+		advisor = {
+			slot = high_command
+			idea_token = CRI_jarm_brock_idea
+			ledger = army
+			cost = 150
+			traits = {
+				army_infantry_1
+			}
+			ai_will_do = {
+				factor = 5.000
+			}
+		}
+		portraits = {
+			army = {
+				large = "gfx/leaders/CRI/Jarm_Brock.png"
+				small = "gfx/interface/ideas/CRI/Minister_Jarm.png"
+			}
+		}
+	}
+	CRI_cygnus_anton = {
+		name = "Cygnus Anton"
+		navy_leader = {
+			traits = { gentlemanly blockade_runner fly_swatter emp_captain }
+			skill = 3
+			attack_skill = 3
+			defense_skill = 2
+			maneuvering_skill = 4
+			coordination_skill = 2
+		}
+		advisor = {
+			slot = political_advisor
+			idea_token = CRI_cygnus_anton_idea
+			ledger = civilian
+			cost = 150
+			traits = {
+				dirty_auditor
+			}
+			ai_will_do = {
+				factor = 7.000
+			}
+		}
+		portraits = {
+			navy = {
+				large = "gfx/leaders/CRI/Cygnus_Anton.png"
+				small = "gfx/interface/ideas/CRI/Minister_Cygnus.png"
+			}
+		}
+	}
+	CRI_franto_colon = {
+		name = "Franto Colon"
+		navy_leader = {
+			traits = { blockade_runner emp_commander }
+			skill = 1
+			attack_skill = 1
+			defense_skill = 1
+			maneuvering_skill = 2
+			coordination_skill = 1
+		}
+		advisor = {
+			slot = air_chief
+			idea_token = CRI_franto_colon_idea
+			ledger = air
+			cost = 150
+			allowed = {
+				original_tag = CRI
+			}
+			traits = {
+				air_chief_safety_1
+			}
+			ai_will_do = {
+				factor = 1.000
+			}
+		}
+		portraits = {
+			navy = {
+				large = "gfx/leaders/CRI/Franto_Colon.png"
+				small = "gfx/interface/ideas/CRI/Minister_Franto.png"
+			}
+		}
+	}
+	CRI_M3PO = {
+		name = "M-3PO"
+		advisor = {
+			slot = political_advisor
+			idea_token = CRI_M3P0_advisor
+			ledger = civilian
+			cost = 150
+			allowed = {
+				original_tag = CRI
+			}
+			traits = {
+				droid_trait
+			}
+		}
+		portraits = {
+			civilian = {
+				small = "gfx/interface/ideas/Minister_3PO-6.png"
+			}
+		}
+	}
+}

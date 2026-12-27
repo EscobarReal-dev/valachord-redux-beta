@@ -1,0 +1,14 @@
+air_wings = {
+	252 = {
+		fighter_equipment_2 =  {
+			owner = "KLV" 
+			amount = 50
+		}
+		name = "Royal Squadron"
+		transport_plane_equipment_2 =  {
+			owner = "KLV" 
+			amount = 100
+		}
+		name = "Kalevala Squadron"
+	}
+}

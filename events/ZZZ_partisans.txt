@@ -1,0 +1,570 @@
+add_namespace = partisans
+#Raid on Jedha City
+country_event = {
+	id = partisans.1
+	title = partisans.1.t
+	desc = partisans.1.d
+	picture = GFX_report_event_martial_law_jedha
+	fire_only_once = no
+	is_triggered_only = yes
+	#Minor Contingent
+	option = {
+		name = partisans.1.a
+		add_political_power = 50
+		random_list = {
+			50 = {
+				PAR = {
+					country_event = {
+						id = partisans.2
+						days = 3
+					}
+				}
+			}
+			50 = {
+				PAR = {
+					country_event = {
+						id = partisans.3
+						days = 3
+					}
+				}
+			}
+		}
+		ai_chance = {
+			factor = 1
+		}
+	}
+	#Stop Them By All Means Necessarry
+	option = {
+		name = partisans.1.b
+		add_political_power = 150
+		random_list = {
+			5 = {
+				PAR = {
+					country_event = {
+						id = partisans.2
+						days = 3
+					}
+				}
+			}
+			25 = {
+				PAR = {
+					country_event = {
+						id = partisans.3
+						days = 3
+					}
+				}
+			}
+			70 = {
+				PAR = {
+					country_event = {
+						id = partisans.4
+						days = 3
+					}
+				}
+			}
+		}
+	}
+	#Do Nothing
+	option = {
+		name = partisans.1.c
+		random_list = {
+			10 = {
+				PAR = {
+					country_event = {
+						id = partisans.3
+						days = 3
+					}
+				}
+			}
+			90 = {
+				PAR = {
+					country_event = {
+						id = partisans.2
+						days = 3
+					}
+				}
+			}
+		}
+	}
+}
+
+#Raid is a major success
+country_event = {
+	id = partisans.2
+	title = partisans.2.t
+	desc = partisans.2.d
+	picture = GFX_news_event_005
+	fire_only_once = no
+	is_triggered_only = yes
+	option = {
+		name = partisans.2.a
+		add_equipment_to_stockpile = {
+			type = infantry_equipment_1
+			amount = 2500
+			producer = EMP
+		}
+		add_equipment_to_stockpile = {
+			type = infantry_equipment_2
+			amount = 350
+			producer = EMP
+		}
+		add_equipment_to_stockpile = {
+			type = support_equipment_1
+			amount = 500
+			producer = EMP
+		}
+	}
+}
+
+#Raid is a (minor) success
+country_event = {
+	id = partisans.3
+	title = partisans.3.t
+	desc = partisans.3.d
+	picture = GFX_news_event_005
+	fire_only_once = no
+	is_triggered_only = yes
+	option = {
+		name = partisans.3.a
+		add_equipment_to_stockpile = {
+			type = infantry_equipment_1
+			amount = 1000
+			producer = EMP
+		}
+		add_equipment_to_stockpile = {
+			type = support_equipment_1
+			amount = 200
+			producer = EMP
+		}
+	}
+}
+
+#Raid is a faliure
+country_event = {
+	id = partisans.4
+	title = partisans.4.t
+	desc = partisans.4.d
+	picture = GFX_news_event_005
+	fire_only_once = no
+	is_triggered_only = yes
+	option = {
+		name = partisans.4.a
+	}
+}
+
+#Killing Panaka
+country_event = {
+	id = partisans.5
+	title = partisans.5.t
+	desc = partisans.5.d
+	picture = GFX_news_event_005
+	fire_only_once = yes
+	is_triggered_only = yes
+	option = {
+		name = partisans.5.a
+		PAR = {
+			country_event = {
+				id = partisans.6
+				days = 3
+			}
+		}
+		EMP = {
+			country_event = {
+				id = empire.23
+				days = 1
+			}
+			NAB = {
+				kill_country_leader = yes
+			}
+		}
+	}
+}
+
+#Killing Panaka -- Partisans aftermath
+country_event = {
+	id = partisans.6
+	title = partisans.6.t
+	desc = partisans.6.d
+	picture = GFX_news_event_005
+	fire_only_once = no
+	is_triggered_only = yes
+	option = {
+		name = partisans.6.a
+		complete_national_focus = PAR_stuck_in_his_ways
+	}
+	option = {
+		name = partisans.6.b
+		complete_national_focus = PAR_remembering_steela
+	}
+}
+
+#Commandeer Corebound Ships
+country_event = {
+	id = partisans.7
+	title = partisans.7.t
+	desc = partisans.7.d
+	picture = GFX_event_valachord_event_15
+	fire_only_once = no
+	is_triggered_only = yes
+	option = {
+		name = partisans.7.a
+		hidden_effect = {
+			PAR = {
+				create_equipment_variant = {
+					name = "Hammerhead Corvette"
+					type = ship_hull_light_1
+					name_group = PAR_C_HISTORICAL
+					parent_version = 0
+					model="REB_destroyer_0_entity"
+					allow_without_tech = yes
+					modules = {
+						fixed_ship_battery_slot = ship_light_battery_1
+						fixed_ship_anti_air_slot = ship_anti_air_1
+						fixed_ship_fire_control_system_slot = ship_fire_control_system_0
+						fixed_ship_radar_slot = ship_sonar_1
+						fixed_ship_engine_slot = light_ship_engine_1
+						fixed_ship_torpedo_slot = ship_torpedo_1
+						mid_1_custom_slot = ship_torpedo_1
+						rear_1_custom_slot = ship_depth_charge_1
+					}
+				}
+			}
+		}
+		load_oob = PAR_nyncoop
+	}
+	option = {
+		name = partisans.7.b
+		hidden_effect = {
+			PAR = {
+				create_equipment_variant = {
+					name = "Hammerhead Corvette"
+					type = ship_hull_light_1
+					name_group = PAR_C_HISTORICAL
+					parent_version = 0
+					model="REB_destroyer_0_entity"
+					allow_without_tech = yes
+					modules = {
+						fixed_ship_battery_slot = ship_light_battery_1
+						fixed_ship_anti_air_slot = ship_anti_air_1
+						fixed_ship_fire_control_system_slot = ship_fire_control_system_0
+						fixed_ship_radar_slot = ship_sonar_1
+						fixed_ship_engine_slot = light_ship_engine_1
+						fixed_ship_torpedo_slot = ship_torpedo_1
+						mid_1_custom_slot = ship_torpedo_1
+						rear_1_custom_slot = ship_depth_charge_1
+					}
+				}
+				create_equipment_variant = {
+					name = "Guardian-class"
+					type = ship_hull_cruiser_1
+					name_group = ENG_CA_HISTORICAL
+					parent_version = 0
+					allow_without_tech = yes
+					modules = {
+						fixed_ship_battery_slot = ship_medium_battery_1
+						fixed_ship_anti_air_slot = ship_anti_air_1
+						fixed_ship_fire_control_system_slot = ship_fire_control_system_0
+						fixed_ship_radar_slot = ship_radar_1
+						fixed_ship_engine_slot = cruiser_ship_engine_1
+						fixed_ship_armor_slot = ship_armor_cruiser_1
+						fixed_ship_secondaries_slot = dp_ship_secondaries_1
+						mid_1_custom_slot = ship_medium_battery_1
+						mid_2_custom_slot = empty
+						rear_1_custom_slot = ship_airplane_launcher_1
+					}
+				}
+			}
+		}
+		load_oob = PAR_dawad
+	}
+}
+
+#O'reen
+country_event = {
+	id = partisans.8
+	title = partisans.8.t
+	desc = partisans.8.d
+	picture = GFX_news_event_005
+	fire_only_once = yes
+	is_triggered_only = yes
+	option = {
+		name = partisans.8.a
+	}
+}
+
+#Spectres
+country_event = {
+	id = partisans.9
+	title = partisans.9.t
+	desc = partisans.9.d
+	picture = GFX_news_event_005
+	fire_only_once = yes
+	is_triggered_only = yes
+	option = {
+		name = partisans.9.a
+		PAR = {
+			annex_country = {
+				target = SPE
+				transfer_troops = yes
+			}
+		}
+	}
+	option = {
+		name = partisans.9.b
+		set_politics = {
+			ruling_party = radical
+			elections_allowed = no
+			long_name = "Zealot Cell"
+			name = "Zealot Cell"
+		}
+		retire_ideology_leader = republican
+		add_country_leader_role = {
+			character = SPE_jun_sato
+			promote_leader = yes
+			country_leader = {
+				ideology = liberation_movement
+				expire = "1965.1.1.1"
+				traits = {
+					extremist
+				}
+			}
+		}
+		PAR = {
+			puppet = SPE
+		}
+		add_popularity = {
+			ideology = radical
+			popularity = 0.6
+		}
+		add_ideas = {
+			partisan_support
+		}
+		ai_chance = {
+			factor = 2
+		}
+	}
+	option = {
+		name = partisans.9.c
+		set_politics = {
+			ruling_party = radical
+			elections_allowed = no
+			long_name = "Zealot Cell"
+			name = "Zealot Cell"
+		}
+		retire_ideology_leader = republican
+		add_country_leader_role = {
+			character = SPE_jun_sato
+			promote_leader = yes
+			country_leader = {
+				ideology = liberation_movement
+				expire = "1965.1.1.1"
+				traits = {
+					extremist
+				}
+			}
+		}
+		add_ideas = {
+			partisan_support
+		}
+		add_popularity = {
+			ideology = radical
+			popularity = 0.35
+		}
+		PAR = {
+			create_faction = "Galactic Liberation Army"
+		}
+		PAR = {
+			add_to_faction = SPE
+		}
+	}
+	option = {
+		name = partisans.9.d
+		add_political_power = 20
+		ai_chance = {
+			factor = 20
+		}
+	}
+}
+
+#Emancipator
+country_event = {
+	id = partisans.10
+	title = partisans.10.t
+	desc = partisans.10.d
+	picture = GFX_news_event_005
+	fire_only_once = yes
+	is_triggered_only = yes
+	option = {
+		name = partisans.10.a
+		hidden_effect = {
+			PAR = {
+				create_equipment_variant = {
+					name = "Emancipator Class"
+					type = ship_hull_heavy_1
+					allow_without_tech = yes
+					name_group = PAR_C_HISTORICAL
+					parent_version = 0
+					modules = {
+						fixed_ship_battery_slot = ship_heavy_battery_1
+						fixed_ship_anti_air_slot = ship_anti_air_1
+						fixed_ship_fire_control_system_slot = empty
+						fixed_ship_radar_slot = empty
+						fixed_ship_engine_slot = heavy_ship_engine_1
+						fixed_ship_secondaries_slot = ship_secondaries_1
+						fixed_ship_armor_slot = ship_armor_bc_1
+						front_1_custom_slot = ship_heavy_battery_1
+						mid_1_custom_slot = ship_airplane_launcher_1
+						mid_2_custom_slot = ship_airplane_launcher_1
+						rear_1_custom_slot = empty
+					}
+					obsolete = yes
+				}
+			}
+		}
+		PAR = {
+			load_oob = PAR_emancipator
+		}
+		#transfer_ship = {
+		#    prefer_name = "Emancipator"
+		#    type = heavy_crusier
+		#    target = EMP
+		#    exclude_refitting = no
+		#}
+	}
+}
+
+#Partisans Incursion For Gerrera
+country_event = {
+	id = partisans.11
+	title = partisans.11.t
+	desc = partisans.11.d
+	picture = GFX_news_event_005
+	fire_only_once = yes
+	is_triggered_only = yes
+	option = {
+		name = partisans.11.a
+		add_manpower = 10000
+	}
+}
+
+#Jedha Mining Incident / Saw's Death
+country_event = {
+	id = partisans.12
+	title = partisans.12.t
+	desc = partisans.12.d
+	picture = GFX_news_event_005
+	fire_only_once = yes
+	is_triggered_only = yes
+	option = {
+		name = partisans.12.a
+		#complete_national_focus = PAR_in_case_of_my_demise
+		hidden_effect = {
+			retire_character = PAR_saw_gerrera
+			clr_country_flag = saw_alive
+			add_country_leader_role = {
+				character = PAR_partisans_without_leader
+				promote_leader = yes
+				country_leader = {
+					ideology = liberation_movement
+					expire = "1965.1.1.1"
+					traits = {
+						no_leader
+					}
+				}
+			}
+		}
+	}
+}
+
+#Post-Saw Death Evenjt
+country_event = {
+	id = partisans.13
+	title = partisans.13.t
+	desc = partisans.13.d
+	picture = GFX_news_event_005
+	fire_only_once = yes
+	is_triggered_only = yes
+	option = {
+		name = partisans.13.a
+		complete_national_focus = PAR_a_loyal_hatchling
+		ai_chance = {
+			factor = 1000
+		}
+	}
+	option = {
+		name = partisans.13.b
+		complete_national_focus = PAR_renegade_dreamer
+	}
+}
+
+#Enfys Nest
+country_event = {
+	id = partisans.14
+	title = partisans.14.t
+	desc = partisans.14.d
+	picture = GFX_news_event_005
+	fire_only_once = yes
+	is_triggered_only = yes
+	option = {
+		name = partisans.14.a
+		CLR = {
+			set_politics = {
+				ruling_party = radical
+				elections_allowed = no
+				long_name = "Cloud Cell"
+				name = "Cloud Cell"
+			}
+			add_country_leader_role = {
+				character = CLR_enfys_nest
+				promote_leader = yes
+				country_leader = {
+					ideology = liberation_movement
+					expire = "1965.1.1.1"
+					traits = {
+						extremist
+					}
+				}
+			}
+			PAR = {
+				puppet = CLR
+			}
+			add_popularity = {
+				ideology = radical
+				popularity = 0.35
+			}
+			add_ideas = {
+				partisan_support
+			}
+		}
+		ai_chance = {
+			factor = 10
+		}
+	}
+	option = {
+		name = partisans.14.b
+		annex_country = {
+			target = CLR
+			transfer_troops = yes
+		}
+	}
+}
+
+#Urban Terror Campaigns
+country_event = {
+	id = partisans.15
+	title = partisans.15.t
+	desc = partisans.15.d
+	picture = GFX_report_event_generic_fighting
+	fire_only_once = yes
+	is_triggered_only = yes
+	option = {
+		name = partisans.15.a
+
+		EMP = {
+		
+			add_ideas = { urban_terrorists }
+			add_threat = 20
+		
+		}
+	}
+}

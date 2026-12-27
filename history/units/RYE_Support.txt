@@ -1,0 +1,35 @@
+units = {
+	##### NAVAL UNITS #####
+	fleet = {
+		name = "Imperial Support Fleet"			
+		naval_base = 1599 # Clydebank
+		task_force = {
+			name = "Imperial Support Fleet"
+			location = 1599 # Clydebank
+			
+			ship = {
+				name = "Liberator"
+				definition = battle_cruiser
+				equipment = {
+					ship_hull_heavy_1 = {
+						amount = 1
+						owner = EMP
+						version_name = "Victory I Class"
+					}
+				}
+			}
+			ship = {
+				name = "Pandora"
+				definition = light_cruiser
+				equipment = {
+					ship_hull_cruiser_2 = {
+						amount = 1
+						owner = EMP
+						version_name = "Arquitens Class"
+					}
+				}
+			}
+			
+		}
+	}
+}

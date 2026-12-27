@@ -1,0 +1,112 @@
+units = {
+	fleet = {
+		name = "Fleet of Particular Justice"
+		naval_base = 12758 # Abaht
+		task_force = {
+			name = "Homeworld Squadron"
+			location = 12758
+			
+			ship = {
+				name = "King Haret"
+				definition = destroyer
+				equipment = {
+					ship_hull_light_1 = {
+						amount = 1
+						owner = DOR
+						version_name = "Braha'tok Class"
+					}
+				}
+			}
+			ship = {
+				name = "King Rorik"
+				definition = destroyer
+				equipment = {
+					ship_hull_light_1 = {
+						amount = 1
+						owner = DOR
+						version_name = "Braha'tok Class"
+					}
+				}
+			}
+			ship = {
+				name = "Queen Ar'dala"
+				definition = destroyer
+				equipment = {
+					ship_hull_light_1 = {
+						amount = 1
+						owner = DOR
+						version_name = "Braha'tok Class"
+					}
+				}
+			}
+			ship = {
+				name = "Unyielding Hierophant"
+				definition = destroyer
+				equipment = {
+					ship_hull_light_1 = {
+						amount = 1
+						owner = DOR
+						version_name = "Braha'tok Class"
+					}
+				}
+			}
+			ship = {
+				name = "Righteous Justiciar"
+				definition = destroyer
+				equipment = {
+					ship_hull_light_1 = {
+						amount = 1
+						owner = DOR
+						version_name = "Braha'tok Class"
+					}
+				}
+			}
+			ship = {
+				name = "Fatal Absolution"
+				definition = destroyer
+				equipment = {
+					ship_hull_light_1 = {
+						amount = 1
+						owner = DOR
+						version_name = "Braha'tok Class"
+					}
+				}
+			}
+			ship = {
+				name = "Graceful Interdiction"
+				definition = destroyer
+				equipment = {
+					ship_hull_light_1 = {
+						amount = 1
+						owner = DOR
+						version_name = "Braha'tok Class"
+					}
+				}
+			}
+			ship = {
+				name = "Thought of Respite"
+				definition = destroyer
+				equipment = {
+					ship_hull_light_1 = {
+						amount = 1
+						owner = DOR
+						version_name = "Braha'tok Class"
+					}
+				}
+			}
+			ship = {
+				name = "Indignity Without"
+				definition = destroyer
+				equipment = {
+					ship_hull_light_1 = {
+						amount = 1
+						owner = DOR
+						version_name = "Braha'tok Class"
+					}
+				}
+			}
+		}
+			
+	}	
+
+}

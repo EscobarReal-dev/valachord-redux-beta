@@ -1,0 +1,195 @@
+characters = {
+	PAN_Papanoida = {
+		name = "Notluwiski Papanoida"
+		portraits = {
+			civilian = {
+				large = "gfx/leaders/PAN/Notluwiski_Papanoida.png"
+			}
+		}
+		country_leader = {
+			desc = "POLITICS_PAPANOIDA_DESC"
+			ideology = centrism
+			traits = {  }
+		}
+	}
+	PAN_jan_nasadka = {
+		name = "Jan Nasadka"
+		corps_commander = {
+			traits = { trait_cautious land_clonewars_veteran career_officer }
+			skill = 2
+			attack_skill = 2
+			defense_skill = 2
+			planning_skill = 1
+			logistics_skill = 2
+		}
+		advisor = {
+			slot = army_chief
+			idea_token = PAN_jan_nasadka_advisor
+			ledger = army
+			cost = 150
+				allowed = {
+					original_tag = PAN
+				}
+				traits = {
+					army_chief_entrenchment_1
+				}
+				ai_will_do = {
+					factor = 1.000
+				}
+		}
+		portraits = {
+			army = {
+				large = "gfx/leaders/PAN/Jan_Nasadka.png"
+				small = "gfx/interface/ideas/PAN/Minister_Pantoran2.png"
+			}
+		}
+	}
+	PAN_pytr_zarlok = {
+		name = "Pytr Zarlok"
+		navy_leader = {
+			traits = { destroyer_leader silent_hunter emp_admiral }
+			skill = 2
+			attack_skill = 2
+			defense_skill = 1
+			maneuvering_skill = 3
+			coordination_skill = 2
+		}
+		advisor = {
+			slot = navy_chief
+			idea_token = PAN_pytr_zarlok_advisor
+			ledger = navy
+			cost = 150
+				allowed = {
+					original_tag = PAN
+				}
+				traits = {
+					navy_chief_maneuver_1
+				}
+				ai_will_do = {
+					factor = 1.000
+				}
+		}
+		portraits = {
+			navy = {
+				small = "gfx/interface/ideas/PAN/Minister_Pantoran1.png"
+				large = "gfx/leaders/PAN/Pytr_Zarlok.png"
+			}
+		}
+	}
+	PAN_chlapa_niewierny = {
+		name = "Chlapa Niewierny"
+		corps_commander = {
+			traits = { media_personality infantry_officer politically_connected }
+			skill = 2
+			attack_skill = 2
+			defense_skill = 2
+			planning_skill = 1
+			logistics_skill = 2
+		}
+		advisor = {
+			slot = high_command
+			idea_token = PAN_chlapa_niewierny_advisor
+			ledger = army
+			cost = 150
+				allowed = {
+					original_tag = PAN
+				}
+				traits = {
+					army_infantry_1
+				}
+				ai_will_do = {
+					factor = 5.000
+				}
+		}
+		portraits = {
+			army = {
+				large = "gfx/leaders/PAN/chlapa_niewierny.png"
+				small = "gfx/interface/ideas/PAN/Minister_Chlapa.png"
+			}
+		}
+	}
+	PAN_francuski_neapol = {
+		name = "Francuski Neapol"
+		corps_commander = {
+			traits = { 	brilliant_strategist bearer_of_artillery skilled_staffer organizer }
+			skill = 3
+			attack_skill = 4
+			defense_skill = 3
+			planning_skill = 3
+			logistics_skill = 3
+		}
+		advisor = {
+			slot = army_chief
+			idea_token = PAN_francuski_neapol_idea
+			ledger = army
+			cost = 150
+				allowed = {
+					
+				}
+				traits = {
+					army_artillery_3
+				}
+				ai_will_do = {
+					factor = 1.000
+				}
+		}
+		portraits = {
+			army = {
+				large = "gfx/leaders/PAN/Francuski_Neapol.png"
+				small = "gfx/interface/ideas/PAN/Minister_Francuski.png"
+			}
+		}
+	}
+	PAN_brudny_faszystowski = {
+		name = "Brudny Faszystowski"
+		corps_commander = {
+			traits = { cavalry_officer }
+			skill = 1
+			attack_skill = 1
+			defense_skill = 1
+			planning_skill = 1
+			logistics_skill = 1
+		}
+		advisor = {
+			slot = high_command
+			idea_token = PAN_brudny_faszystowski_idea
+			ledger = army
+			cost = 150
+				allowed = {
+					
+				}
+				traits = {
+					army_cavalry_1
+				}
+				ai_will_do = {
+					factor = 1.000
+				}
+		}
+		portraits = {
+			army = {
+				large = "gfx/leaders/PAN/Brudny_Faszystowski.png"
+				small = "gfx/interface/ideas/PAN/Minister_Faszynstowski.png"
+			}
+		}
+	}
+	PAN_P3PO = {
+		name = "P-3PO"
+		advisor = {
+			slot = political_advisor
+			idea_token = PAN_P3PO_advisor
+			ledger = civilian
+			cost = 150
+			allowed = {
+				original_tag = UMB
+			}
+			traits = {
+				droid_trait
+			}
+		}
+		portraits = {
+			civilian = {
+				small = "gfx/interface/ideas/Minister_3PO-3.png"
+			}
+		}
+	}
+}

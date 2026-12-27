@@ -1,0 +1,92 @@
+units = {
+	fleet = {
+		name = "Ryloth Command"
+		naval_base = 1599
+		task_force = {
+			name = "Ryloth Command"
+			location = 1599
+			
+			ship = {
+				name = "Lylek"
+				definition = battleship
+				pride_of_the_fleet = yes
+				equipment = {
+					ship_hull_heavy_1 = {
+						amount = 1
+						owner = RYE
+						version_name = "Victory I Class"
+					}
+				}
+			}			
+			ship = {
+				name = "Bibfort"
+				definition = light_cruiser
+				equipment = {
+					ship_hull_cruiser_2 = {
+						amount = 1
+						owner = RYE
+						version_name = "Arquitens Class"
+					}
+				}
+			}
+			ship = {
+				name = "Mazer"
+				definition = light_cruiser
+				equipment = {
+					ship_hull_cruiser_2 = {
+						amount = 1
+						owner = RYE
+						version_name = "Arquitens Class"
+					}
+				}
+			}
+			ship = {
+				name = "Doashim"
+				definition = destroyer
+				equipment = {
+					ship_hull_light_1 = {
+						amount = 1
+						owner = RYE
+						version_name = "Charger Corvette"
+					}
+				}
+			}
+			ship = {
+				name = "Gutkurr"
+				definition = destroyer
+				equipment = {
+					ship_hull_light_1 = {
+						amount = 1
+						owner = RYE
+						version_name = "Charger Corvette"
+					}
+				}
+			}
+			ship = {
+				name = "Rycrit"
+				definition = destroyer
+				equipment = {
+					ship_hull_light_1 = {
+						amount = 1
+						owner = RYE
+						version_name = "Charger Corvette"
+					}
+				}
+			}
+		}
+	}
+}
+
+instant_effect = {
+	add_equipment_production = {
+		equipment = {
+			type = ship_hull_cruiser_2
+			creator = "RYE" 
+			version_name = "Arquitens Class"
+		}
+		name = "Blurrg"
+		requested_factories = 1
+		progress = 0.43
+		amount = 3
+	}
+}

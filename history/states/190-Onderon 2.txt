@@ -1,0 +1,27 @@
+state={
+	id=190
+	name="STATE_190"
+	provinces={
+		12682 12683 12684 12687 12688 12692 12695 12696 12698 
+	}
+	history = {
+		owner = ORA
+		add_core_of = ORA
+		add_core_of = OND
+		buildings = {
+			infrastructure = 1
+			air_base = 2
+			arms_factory = 2
+			12682 = { naval_base = 1 }
+
+		}
+		victory_points = { 12717 3 }
+		
+	}
+	resources = {
+		rubber = 32
+	}
+	manpower=243998
+	state_category = rural
+	buildings_max_level_factor=1.000
+}

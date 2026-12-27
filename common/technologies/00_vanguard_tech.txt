@@ -1,0 +1,10 @@
+# marcador invisivel: libera a Vanguard Infantry para quem ja comeca com ela (Kota e Partisans)
+technologies = {
+	vanguard_infantry_tech = {
+		allow = {
+			always = no
+		}
+
+		enable_subunits = { vanguard_infantry }
+	}
+}

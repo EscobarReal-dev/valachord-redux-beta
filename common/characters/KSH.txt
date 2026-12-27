@@ -1,0 +1,14 @@
+characters = {	
+	KSH_ryan_kenshi = {
+		name = "Ryan Kenshi"
+		country_leader = {
+			ideology = neutrality
+			traits = { fierce_leader }
+		}
+		portraits = {
+			civilian = {
+				large = "gfx/leaders/KSH/RyanKenshi.png"
+			}
+		}
+	}
+}

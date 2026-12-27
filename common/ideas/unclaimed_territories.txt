@@ -1,0 +1,24 @@
+ideas = {
+
+	country = {
+		unclaimed_territories = {
+			name = unclaimed_territories
+			allowed = {
+				always = no
+			}
+			
+			allowed_civil_war = {
+				always = no
+			}
+			
+			removal_cost = -1
+			
+			picture = unclaimed_territories
+			rule = {
+				can_access_market = no
+			}
+		}
+		
+		
+	}
+}

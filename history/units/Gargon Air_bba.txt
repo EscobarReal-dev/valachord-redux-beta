@@ -1,0 +1,14 @@
+air_wings = {
+	253 = {
+		small_plane_airframe_1 =  {
+			owner = "GRG" version_name = "KSE Cloakshape" 
+			amount = 25
+		}
+		name = "Glitterstim Squadron"
+		transport_plane_equipment_1 =  {
+			owner = "GRG" 
+			amount = 8
+		}
+		name = "Spicehauler Squadron"
+	}
+}

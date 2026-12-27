@@ -1,0 +1,75 @@
+﻿HUTT_ARMY_01 = {
+	name = "Palace Guard"
+
+	for_countries = { HUT DKJ AKJ BKJ }
+
+	division_types = { "infantry" "mountaineers" "marine" "paratrooper" }
+
+	fallback_name = "%d. Palace Guard"
+	
+	ordered = {
+		1 = { "%d. Palace Guard" }
+		2 = { "%d. Palace Guard" }
+		3 = { "%d. Palace Guard" }
+		4 = { "%d. Palace Guard" }
+		5 = { "%d. Palace Guard" }
+		6 = { "%d. Palace Guard" }
+		7 = { "%d. Palace Guard" }
+		8 = { "%d. Palace Guard" }
+		10 = { "%d. Palace Guard" }
+		11 = { "%d. Palace Guard" }
+		12 = { "%d. Palace Guard" }
+		13 = { "%d. Palace Guard" }
+		14 = { "%d. Palace Guard" }
+	}
+}
+HUTT_ARMY_02 = {
+	name = "Cutthroat Band"
+
+	for_countries = { HUT DKJ AKJ BKJ }
+
+	division_types = { "infantry" "mountaineers" "marine" "paratrooper" }
+
+	fallback_name = "%d. Cutthroat Band"
+	
+	ordered = {
+		1 = { "%d. Cutthroat Band" }
+		2 = { "%d. Cutthroat Band" }
+		3 = { "%d. Cutthroat Band" }
+		4 = { "%d. Cutthroat Band" }
+		5 = { "%d. Cutthroat Band" }
+		6 = { "%d. Cutthroat Band" }
+		7 = { "%d. Cutthroat Band" }
+		8 = { "%d. Cutthroat Band" }
+		10 = { "%d. Cutthroat Band" }
+		11 = { "%d. Cutthroat Band" }
+		12 = { "%d. Cutthroat Band" }
+		13 = { "%d. Cutthroat Band" }
+		14 = { "%d. Cutthroat Band" }
+	}
+}
+HUTT_ARMY_03 = {
+	name = "Gamorrean Company"
+
+	for_countries = { HUT DKJ AKJ BKJ }
+
+	division_types = { "infantry" "mountaineers" "marine" "paratrooper" }
+
+	fallback_name = "%d. Gamorrean Company"
+	
+	ordered = {
+		1 = { "%d. Gamorrean Company" }
+		2 = { "%d. Gamorrean Company" }
+		3 = { "%d. Gamorrean Company" }
+		4 = { "%d. Gamorrean Company" }
+		5 = { "%d. Gamorrean Company" }
+		6 = { "%d. Gamorrean Company" }
+		7 = { "%d. Gamorrean Company" }
+		8 = { "%d. Gamorrean Company" }
+		10 = { "%d. Gamorrean Company" }
+		11 = { "%d. Gamorrean Company" }
+		12 = { "%d. Gamorrean Company" }
+		13 = { "%d. Gamorrean Company" }
+		14 = { "%d. Gamorrean Company" }
+	}
+}

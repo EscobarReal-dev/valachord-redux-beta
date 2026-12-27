@@ -1,0 +1,17 @@
+﻿units = {
+	##### NAVAL UNITS #####
+	fleet = {
+		name = "Axe Squadron"			
+		naval_base = 6395 # Clydebank
+		task_force = {
+			name = "Samaritan"
+			location = 1447 # Clydebank
+			ship = { name = "Samaritan" definition = heavy_cruiser equipment = { ship_hull_cruiser_3 = { amount = 1 owner = KOT version_name = "Samaritan" } }
+			}
+			ship = { name = "Quacta" definition = heavy_cruiser equipment = { ship_hull_cruiser_3 = { amount = 1 owner = KOT version_name = "Quacta/Stifling" } }
+			}
+			ship = { name = "Stifling" definition = heavy_cruiser equipment = { ship_hull_cruiser_3 = { amount = 1 owner = KOT version_name = "Quacta/Stifling" } }
+			}
+		}
+	}
+}

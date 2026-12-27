@@ -1,0 +1,2072 @@
+add_namespace = rebels
+
+#Galactic Wide Surveys: Intro
+country_event = {
+	id = rebels.1
+	title = rebels.1.t
+	desc = rebels.1.d
+	picture = GFX_event_valachord_event_17
+	
+	is_triggered_only = yes
+	
+	#Begin the chain
+	option = {
+		name = rebels.1.a
+		hidden_effect = {
+			ALD = {
+				country_event = {
+					id = rebels.2
+					days = 3
+					random_days = 14
+				}
+			}
+		}
+	}
+}
+
+#Ajan Kloss
+country_event = {
+	id = rebels.2
+	title = rebels.2.t
+	desc = rebels.2.d
+	picture = GFX_report_event_generic_planet_ajan_kloss
+	
+	is_triggered_only = yes
+	
+	#Choose this planet
+	option = {
+		name = rebels.2.a
+		105 = {
+			add_dynamic_modifier = {
+				modifier = damp_planet
+			}
+			add_building_construction = {
+				type = naval_base
+				level = 1
+				instant_build = yes
+				province = 221
+			}
+		}
+		#custom_effect_tooltip = guh
+		hidden_effect = {
+			set_global_flag = rebel_base_chosen
+			set_global_flag = rebel_base_ajan_kloss
+		}
+	}
+	#Find another planet
+	option = {
+		name = rebels.2.b
+		hidden_effect = {
+			ALD = {
+				country_event = {
+					id = rebels.4
+					days = 3
+					random_days = 14
+				}
+			}
+		}
+	}
+}
+
+#Shili
+country_event = {
+	id = rebels.3
+	title = rebels.3.t
+	desc = rebels.3.d
+	picture = GFX_report_event_generic_planet_shili
+	
+	is_triggered_only = yes
+	
+	#Choose this planet
+	option = {
+		name = rebels.2.a
+		107 = {
+			add_building_construction = {
+				type = bunker
+				level = 2
+				instant_build = yes
+				province = 581
+			}
+			add_building_construction = {
+				type = radar_station
+				level = 1
+				instant_build = yes
+			}
+		}
+		hidden_effect = {
+			set_global_flag = rebel_base_chosen
+			set_global_flag = rebel_base_shili
+		}
+	}
+	#Find another planet
+	option = {
+		name = rebels.2.b
+		hidden_effect = {
+			ALD = {
+				country_event = {
+					id = rebels.4
+					days = 3
+					random_days = 14
+				}
+			}
+		}
+	}
+}
+
+#Hoth
+country_event = {
+	id = rebels.4
+	title = rebels.4.t
+	desc = rebels.4.d
+	picture = GFX_report_event_generic_planet_hoth
+	
+	is_triggered_only = yes
+	
+	#Choose this planet
+	option = {
+		name = rebels.2.a
+		17 = {			
+			add_building_construction = {
+				type = bunker
+				level = 2
+				instant_build = yes
+				province = 593
+			}
+			add_building_construction = {
+				type = coastal_bunker
+				level = 3
+				instant_build = yes
+				province = 593
+			}
+		}
+		hidden_effect = {
+			set_global_flag = rebel_base_chosen
+			set_global_flag = rebel_base_hoth
+		}
+	}
+	#Find another planet
+	option = {
+		name = rebels.2.b
+		hidden_effect = {
+			ALD = {
+				country_event = {
+					id = rebels.6
+					days = 3
+					random_days = 14
+				}
+			}
+		}
+	}
+}
+
+#Rugosa
+country_event = {
+	id = rebels.5
+	title = rebels.5.t
+	desc = rebels.5.d
+	picture = GFX_report_event_generic_planet_rugosa
+	
+	is_triggered_only = yes
+	
+	#Choose this planet
+	option = {
+		name = rebels.2.a
+		40 = {
+			add_dynamic_modifier = {
+				modifier = coral_planet
+			}
+			
+			add_building_construction = {
+				type = bunker
+				level = 1
+				instant_build = yes
+				province = 496
+			}
+		}
+		hidden_effect = {
+			set_global_flag = rebel_base_chosen
+			set_global_flag = rebel_base_rugosa
+		}
+	}
+	#Find another planet
+	option = {
+		name = rebels.2.b
+		hidden_effect = {
+			ALD = {
+				country_event = {
+					id = rebels.6
+					days = 3
+					random_days = 14
+				}
+			}
+		}
+	}
+}
+
+#Nod Kartha
+country_event = {
+	id = rebels.6
+	title = rebels.6.t
+	desc = rebels.6.d
+	picture = GFX_report_event_generic_planet_dqar
+	
+	is_triggered_only = yes
+	
+	#Choose this planet
+	option = {
+		name = rebels.2.a
+		183 = {
+			add_building_construction = {
+				type = air_base
+				level = 3
+				instant_build = yes
+			}
+			add_building_construction = {
+				type = naval_base
+				level = 1
+				instant_build = yes
+				province = 12525
+			}
+		}
+		hidden_effect = {
+			set_global_flag = rebel_base_chosen
+			set_global_flag = rebel_base_dqar
+		}
+	}
+	#Find another planet
+	option = {
+		name = rebels.2.b
+		hidden_effect = {
+			ALD = {
+				country_event = {
+					id = rebels.8
+					days = 3
+					random_days = 14
+				}
+			}
+		}
+	}
+}
+
+#Ord Pardron
+country_event = {
+	id = rebels.7
+	title = rebels.7.t
+	desc = rebels.7.d
+	picture = GFX_report_event_generic_planet_ord_pardron
+	
+	is_triggered_only = yes
+	
+	#Choose this planet
+	option = {
+		name = rebels.2.a
+		187 = {
+			add_building_construction = {
+				type = anti_air_building
+				level = 1
+				instant_build = yes
+			}
+			add_building_construction = {
+				type = naval_base
+				level = 2
+				instant_build = yes
+				province = 12600
+			}
+		}
+		hidden_effect = {
+			set_global_flag = rebel_base_chosen
+			set_global_flag = rebel_base_ord_pardron
+		}
+	}
+	#Find another planet
+	option = {
+		name = rebels.2.b
+		hidden_effect = {
+			ALD = {
+				country_event = {
+					id = rebels.8
+					days = 3
+					random_days = 14
+				}
+			}
+		}
+	}
+}
+
+#Dagobah
+country_event = {
+	id = rebels.8
+	title = rebels.8.t
+	desc = rebels.8.d
+	picture = GFX_report_event_generic_planet_dagobah
+	
+	is_triggered_only = yes
+	
+	#Choose this planet
+	option = {
+		name = rebels.2.a
+		27 = {
+			add_dynamic_modifier = {
+				modifier = damp_planet
+			}
+		}
+		hidden_effect = {
+			set_global_flag = rebel_base_chosen
+			set_global_flag = rebel_base_dagobah
+		}
+	}
+	#Loop back to beginning
+	option = {
+		name = rebels.2.b
+		hidden_effect = {
+			ALD = {
+				country_event = {
+					id = rebels.2
+					days = 3
+					random_days = 14
+				}
+			}
+		}
+	}
+}
+
+#Luke Pick Thang
+country_event = {
+	id = rebels.9
+	title = rebels.9.t
+	desc = rebels.9.d
+	picture = GFX_report_event_yavin_gambit
+	
+	fire_only_once = yes
+	is_triggered_only = yes
+	
+	#General
+	option = {
+		name = rebels.9.a
+		add_corps_commander_role = {
+			Character = REB_luke_skywalker
+			traits = { jedi commando blue_lightsaber war_hero infantry_officer trickster }
+			skill = 4
+			attack_skill = 4
+			defense_skill = 3
+			planning_skill = 4
+			logistics_skill = 2
+		}
+		add_advisor_role = {
+			character = REB_luke_skywalker
+			advisor = {
+				slot = high_command
+				cost = 150
+				idea_token = REB_luke_skywalker_advisor
+				traits = {
+					jedi_knight_advisor
+				}
+			}
+		}
+	}
+	#Admiral
+	option = {
+		name = rebels.9.b
+		add_naval_commander_role = {
+			Character = REB_luke_skywalker
+			traits = { jedi air_controller bold fly_swatter }
+			skill = 4
+			attack_skill = 4
+			defense_skill = 1
+			planning_skill = 4
+			logistics_skill = 3
+		}
+		add_advisor_role = {
+			character = REB_luke_skywalker
+			advisor = {
+				slot = high_command
+				cost = 150
+				idea_token = REB_luke_skywalker_advisor
+				traits = {
+					jedi_knight_advisor
+				}
+			}
+		}
+	}
+}
+
+#Ham Pick Thang
+country_event = {
+	id = rebels.10
+	title = rebels.10.t
+	desc = rebels.10.d
+	picture = GFX_report_event_yavin_gambit
+	
+	fire_only_once = yes
+	is_triggered_only = yes
+	
+	#General
+	option = {
+		name = rebels.10.a
+		add_corps_commander_role = {
+			Character = REB_ham_solo
+			traits = { commando reckless media_personality infantry_officer organizer war_hero }
+			skill = 4
+			attack_skill = 3
+			defense_skill = 1
+			planning_skill = 4
+			logistics_skill = 4
+		}
+		add_advisor_role = {
+			character = REB_ham_solo
+			advisor = {
+				slot = high_command
+				cost = 150
+				idea_token = REB_ham_solo_advisor
+				traits = {
+					smuggler_advisor
+				}
+			}
+		}
+	}
+	#Admiral
+	option = {
+		name = rebels.10.b
+		add_naval_commander_role = {
+			Character = REB_ham_solo
+			traits = { smuggler bold navy_media_personality cuts_corners fly_swatter }
+			skill = 4
+			attack_skill = 3
+			defense_skill = 3
+			planning_skill = 4
+			logistics_skill = 3
+		}
+		add_advisor_role = {
+			character = REB_ham_solo
+			advisor = {
+				slot = high_command
+				cost = 150
+				idea_token = REB_ham_solo_advisor
+				traits = {
+					smuggler_advisor
+				}
+			}
+		}
+	}
+}
+
+#Recover Erso Alive
+country_event = {
+	id = rebels.14
+	title = rebels.14.t
+	desc = rebels.14.d
+	picture = GFX_report_event_galen_erso
+	
+	fire_only_once = yes
+	is_triggered_only = yes
+	
+	option = {
+		name = rebels.14.a
+		SCA = {
+			remove_ideas = {
+				galen_erso
+			}
+		}
+		EMP = {
+			set_country_flag = galen_captured_or_killed
+			EMP_galen_erso = {
+				set_nationality = ALD
+			}
+		}
+	}
+}
+
+#Authorize Operation Fracture
+country_event = {
+	id = rebels.15
+	title = rebels.15.t
+	desc = rebels.15.d
+	picture = GFX_report_event_galen_erso
+	
+	fire_only_once = yes
+	is_triggered_only = yes
+	
+	option = {
+		name = rebels.15.a
+		SCA = {
+			remove_ideas = {
+				galen_erso
+			}
+		}
+		EMP = {
+			set_country_flag = galen_captured_or_killed
+		}
+	}
+}
+
+#Declaration of Rebellion
+country_event = {
+	id = rebels.16
+	title = rebels.16.t
+	desc = rebels.16.d
+	picture = GFX_report_event_rebel_meeting
+	
+	fire_only_once = yes
+	is_triggered_only = yes
+	
+	option = {
+		name = rebels.16.a
+		every_country = {
+			limit = {
+				OR = {
+					has_idea = rebel_cell_ii
+					tag = KOT
+					original_tag = ALD
+				}
+			}
+			reverse_add_opinion_modifier = {
+				target = EMP
+				modifier = large_decrease
+			}
+			EMP = {
+				send_embargo = PREV
+			}
+		}
+	}
+}
+
+#Mission to Wecacoe
+country_event = {
+	id = rebels.17
+	title = rebels.17.t
+	desc = rebels.17.d
+	picture = GFX_event_valachord_event_17
+	
+	fire_only_once = yes
+	is_triggered_only = yes
+	
+	option = {
+		name = rebels.17.a
+		create_operative_leader = {
+			name = "Andor & K2SO"
+			GFX = "gfx/leaders/REB/Andor_K2SO.png"
+			bypass_recruitment = no
+			available_to_spy_master = yes
+			nationalities = { ALD EMP }
+		}
+	}
+}
+
+#Hutt Neutrality Deal (Historical Empire Thang)
+country_event = {
+	id = rebels.18
+	title = rebels.18.t
+	desc = rebels.18.d
+	picture = GFX_report_event_generic_planet_nal_hutta
+	
+	fire_only_once = yes
+	is_triggered_only = yes
+	
+	option = {
+		name = rebels.18.a
+		HUT = {
+			if = {
+				limit = { has_idea = HUT_cooperation_with_empire }
+				swap_ideas = {
+					remove_idea = HUT_cooperation_with_empire
+					add_idea = neutral_nation
+				}
+			}
+			else = {
+				add_ideas = neutral_nation
+			}
+			add_political_power = 100
+			hidden_effect = {
+				ALD = {
+					country_event = {
+						id = rebels.19
+						days = 2
+					}
+				}
+			}
+		}
+		ai_chance = {
+			factor = 3
+			
+		}
+	}
+	option = {
+		name = rebels.18.b
+		hidden_effect = {
+			ALD = {
+				country_event = {
+					id = rebels.20
+					days = 2
+				}
+			}
+		}
+		HUT = {
+			reverse_add_opinion_modifier = {
+				target = ALD
+				modifier = refused_help
+			}
+		}
+		ai_chance = {
+			factor = 4
+		}
+	}
+}
+
+#Hutt Neutrality Deal (Historical Empire Thang) -- YEDS
+country_event = {
+	id = rebels.19
+	title = rebels.19.t
+	desc = rebels.19.d
+	picture = GFX_report_event_hutt
+	
+	fire_only_once = yes
+	is_triggered_only = yes
+	
+	option = {
+		name = rebels.19.a
+	}
+}
+
+#Hutt Neutrality Deal (Historical Empire Thang) -- NO
+country_event = {
+	id = rebels.20
+	title = rebels.20.t
+	desc = rebels.20.d
+	picture = GFX_report_event_hutt
+	
+	fire_only_once = yes
+	is_triggered_only = yes
+	
+	option = {
+		name = rebels.20.a
+	}
+}
+
+#Establish Trade Networks
+country_event = {
+	id = rebels.21
+	title = rebels.21.t
+	desc = rebels.21.d
+	picture = GFX_report_event_generic_spaceport
+	
+	fire_only_once = yes
+	is_triggered_only = yes
+	
+	option = {
+		name = rebels.21.a
+		add_ideas = rebel_trade_network
+		
+		ai_chance = {
+			factor = 3
+			modifier = {
+				tag = PYK
+				factor = 1
+			}
+			modifier = {
+				tag = HUT
+				factor = 0
+				has_idea = HUT_cooperation_with_empire
+			}
+			modifier = {
+				tag = HUT
+				factor = 2
+				NOT = {
+					has_idea = HUT_cooperation_with_empire
+				}
+			}
+		}
+	}
+	option = {
+		name = rebels.21.b
+		ai_chance = {
+			factor = 2
+			modifier = {
+				OR = {
+					tag = KOT
+					tag = CRL
+				}
+				factor = 1
+			}
+		}
+	}
+}
+
+#Gyrica Thang
+country_event = {
+	id = rebels.22
+	title = rebels.22.t
+	desc = rebels.22.d
+	picture = GFX_report_event_generic_planet_dantooine
+	
+	fire_only_once = yes
+	is_triggered_only = yes
+	
+	#Side with Garm Bel
+	option = {
+		name = rebels.22.a
+		ai_chance = {
+			base = 40
+		}
+		complete_national_focus = REB_garm_bel
+	}
+	#Side with Borsk
+	option = {
+		name = rebels.22.b
+		ai_chance = {
+			base = 60
+		}
+		complete_national_focus = REB_bothan
+	}
+}
+
+#Operation Ringbreaker
+country_event = {
+	id = rebels.23
+	title = rebels.23.t
+	desc = rebels.23.d
+	picture = GFX_report_event_shipyard
+	
+	fire_only_once = yes
+	is_triggered_only = yes
+	
+	option = {
+		name = rebels.23.a
+		
+	}
+}
+
+add_namespace = rebels_ringbreaker_sullust
+
+country_event = {
+	id = rebels_ringbreaker_sullust.1
+	hidden = yes
+	
+	is_triggered_only = yes
+	
+	immediate = {
+		if = {
+			limit = {
+				check_variable = { var = imperial_awareness value = 40 compare = greater_than_or_equals }
+			}
+			random_list = {
+				90 = {
+					#Bad
+					country_event = {
+						id = rebels_ringbreaker_sullust.2
+					}
+				}
+				#Maybe a middle option
+				10 = {
+					#Good
+					country_event = {
+						id = rebels_ringbreaker_sullust.3
+					}
+				}
+			}
+		}
+		else_if = {
+			limit = {
+				check_variable = { var = imperial_awareness value = 30 compare = greater_than_or_equals }
+			}
+			random_list = {
+				75 = {
+					#Bad
+					country_event = {
+						id = rebels_ringbreaker_sullust.2
+					}
+				}
+				#Maybe a middle option
+				25 = {
+					#Good
+					country_event = {
+						id = rebels_ringbreaker_sullust.3
+					}
+				}
+			}
+		}
+		else_if = {
+			limit = {
+				check_variable = { var = imperial_awareness value = 20 compare = greater_than_or_equals }
+			}
+			random_list = {
+				50 = {
+					#Bad
+					country_event = {
+						id = rebels_ringbreaker_sullust.2
+					}
+				}
+				#Maybe a middle option
+				50 = {
+					#Good
+					country_event = {
+						id = rebels_ringbreaker_sullust.3
+					}
+				}
+			}
+		}
+		else_if = {
+			limit = {
+				check_variable = { var = imperial_awareness value = 10 compare = greater_than_or_equals }
+			}
+			random_list = {
+				25 = {
+					#Bad
+					country_event = {
+						id = rebels_ringbreaker_sullust.2
+					}
+				}
+				#Maybe a middle option
+				75 = {
+					#Good
+					country_event = {
+						id = rebels_ringbreaker_sullust.3
+					}
+				}
+			}
+		}
+		else_if = {
+			limit = {
+				check_variable = { var = imperial_awareness value = 0 compare = greater_than_or_equals }
+			}
+			random_list = {
+				10 = {
+					#Bad
+					country_event = {
+						id = rebels_ringbreaker_sullust.2
+					}
+				}
+				#Maybe a middle option
+				90 = {
+					#Good
+					country_event = {
+						id = rebels_ringbreaker_sullust.3
+					}
+				}
+			}
+		}
+	}
+	
+	option = {
+		name = alderaanrebels_ringbreaker_sullust.1.a
+		
+		#here for modding, never uncomment in this block
+		#add_to_variable = { var = twilightcr90s value = 1 }
+		#add_to_variable = { var = twilightbrahatoks value = 1 }
+		#add_to_variable = { var = twilightxwings value = 2 }
+		#add_to_variable = { var = twilightywings value = 0 }
+		#add_to_variable = { var = twilightpersonnel value = 400 }
+		#subtract_from_variable = { var = twilightcr90s value = 1 }
+	}
+}
+
+#Fiasco at Sullust - Canon
+country_event = {
+	id = rebels_ringbreaker_sullust.2
+	title = rebels_ringbreaker_sullust.2.t
+	desc = rebels_ringbreaker_sullust.2.d
+	picture = GFX_report_event_shipyard
+	
+	fire_only_once = yes
+	is_triggered_only = yes
+	
+	option = {
+		name = rebels_ringbreaker_sullust.2.a
+		
+		#custom_effect_tooltip = twilight_casualties
+		subtract_from_variable = { var = twilightcr90s value = 1 }
+		subtract_from_variable = { var = twilightpersonnel value = 120 }
+		
+		22 = {
+			add_dynamic_modifier = {
+				modifier = REB_sabotaged_resources
+				days = 180
+			}
+			damage_building = { type = arms_factory damage = 2 }
+			damage_building = { type = dockyard damage = 2 }
+			damage_building = { type = infrastructure damage = 4 }
+		}
+	}
+}
+
+#Success at Sullust
+country_event = {
+	id = rebels_ringbreaker_sullust.3
+	title = rebels_ringbreaker_sullust.3.t
+	desc = rebels_ringbreaker_sullust.3.d
+	picture = GFX_report_event_shipyard
+	
+	fire_only_once = yes
+	is_triggered_only = yes
+	
+	option = {
+		name = rebels_ringbreaker_sullust.3.a
+		#custom_effect_tooltip = twilight_minor_casualties
+		subtract_from_variable = { var = twilightpersonnel value = 20 }
+		
+		22 = {
+			add_dynamic_modifier = {
+				modifier = REB_sabotaged_resources
+				days = 180
+			}
+			damage_building = { type = arms_factory damage = 4 }
+			damage_building = { type = dockyard damage = 4 }
+		}
+	}
+}
+
+#Fail at Sullust
+country_event = {
+	id = rebels_ringbreaker_sullust.4
+	title = rebels_ringbreaker_sullust.4.t
+	desc = rebels_ringbreaker_sullust.4.d
+	picture = GFX_report_event_shipyard
+	
+	fire_only_once = yes
+	is_triggered_only = yes
+	
+	option = {
+		name = rebels_ringbreaker_sullust.4.a
+		
+		#custom_effect_tooltip = twilight_heavy_casualties
+		subtract_from_variable = { var = twilightcr90s value = 1 }
+		subtract_from_variable = { var = twilightbrahatoks value = 1 }
+		subtract_from_variable = { var = twilightpersonnel value = 200 }
+	}
+}
+
+add_namespace = rebels_ringbreaker_malastare
+
+country_event = {
+	id = rebels_ringbreaker_malastare.1
+	hidden = yes
+	
+	is_triggered_only = yes
+	
+	immediate = {
+		random_list = {
+			80 = {
+				country_event = {
+					id = rebels_ringbreaker_malastare.2
+				}
+			}
+			20 = {
+				country_event = {
+					id = rebels_ringbreaker_malastare.3
+				}
+			}
+		}
+	}
+	
+	option = {
+		name = rebels_ringbreaker_malastare.1.a
+		
+		
+	}
+}
+
+#Fiasco at Sullust
+country_event = {
+	id = rebels_ringbreaker_malastare.2
+	title = rebels_ringbreaker_malastare.2.t
+	desc = rebels_ringbreaker_malastare.2.d
+	picture = GFX_report_event_shipyard
+	
+	fire_only_once = yes
+	is_triggered_only = yes
+	
+	option = {
+		name = rebels_ringbreaker_malastare.2.a
+		
+	}
+}
+
+#Success at Sullust
+country_event = {
+	id = rebels_ringbreaker_malastare.3
+	title = rebels_ringbreaker_malastare.3.t
+	desc = rebels_ringbreaker_malastare.3.d
+	picture = GFX_report_event_shipyard
+	
+	fire_only_once = yes
+	is_triggered_only = yes
+	
+	option = {
+		name = rebels_ringbreaker_malastare.3.a
+		
+	}
+}
+
+#Extraction Team Bravo
+country_event = {
+	id = rebels.24
+	title = rebels.24.t
+	desc = rebels.24.d
+	picture = GFX_report_event_jyn_erso
+	
+	fire_only_once = yes
+	is_triggered_only = yes
+	
+	option = {
+		name = rebels.24.a
+		create_operative_leader = {
+			name = "Jyn Erso"
+			female = yes
+			GFX = "gfx/leaders/REB/Jyn_Operative.png"
+			bypass_recruitment = no
+			available_to_spy_master = yes
+			nationalities = { ALD EMP }
+		}
+	}
+}
+
+#Meet with the Guilds
+country_event = {
+	id = rebels.25
+	title = rebels.25.t
+	desc = rebels.25.d
+	picture = GFX_event_valachord_event_17
+	
+	fire_only_once = yes
+	is_triggered_only = yes
+	
+	option = {
+		name = rebels.25.a
+		
+		add_offsite_building = { type = industrial_complex level = 2 }
+	}
+}
+
+#Trust her with my life
+country_event = {
+	id = rebels.26
+	title = rebels.26.t
+	desc = rebels.26.d
+	picture = GFX_report_event_tantive_iv_departs
+	
+	fire_only_once = yes
+	is_triggered_only = yes
+	
+	option = {
+		name = rebels.26.a
+		
+		add_corps_commander_role = {
+			character = ALD_leia_organa
+			skill = 2
+			attack_skill = 1
+			defense_skill = 1
+			planning_skill = 1
+			logistics_skill = 2
+			traits = { media_personality commando organizer politically_connected }
+		}
+	}
+}
+
+#Declaration of Rebellion (Rogue One version)
+country_event = {
+	id = rebels.27
+	title = rebels.27.t
+	desc = rebels.27.d
+	picture = GFX_event_valachord_admiral_raddus_join
+	
+	fire_only_once = yes
+	is_triggered_only = yes
+	
+	immediate = {
+		hidden_effect = {
+			EMP = {
+				declare_war_on = {
+					target = ALD
+					type = annex_everything
+				}
+			}
+		}
+	}
+	
+	option = {
+		name = rebels.27.a
+	}
+}
+
+#Mission to Shu Torun
+country_event = {
+	id = rebels.28
+	title = rebels.28.t
+	desc = rebels.28.d
+	picture = GFX_report_event_generic_planet_shu_torun
+	
+	fire_only_once = yes
+	is_triggered_only = yes
+	
+	immediate = {
+		hidden_effect = {
+			kill_massassi_command_effect = yes
+			EMP = {
+				add_to_faction = SHU
+			}
+		}
+	}
+	
+	option = {
+		name = rebels.28.a
+		effect_tooltip = {
+			kill_massassi_command_effect = yes
+			EMP = {
+				add_to_faction = SHU
+			}
+		}
+	}
+}
+
+#Admiral Trenchussy
+country_event = {
+	id = rebels.29
+	title = rebels.29.t
+	desc = rebels.29.d
+	picture = GFX_report_event_trench
+	
+	fire_only_once = yes
+	is_triggered_only = yes
+	
+	immediate = {
+		
+	}
+	
+	option = {
+		name = rebels.29.a
+	}
+}
+
+#Aid Azzameen Station
+country_event = {
+	id = rebels.30
+	title = rebels.30.t
+	desc = rebels.30.desc
+	picture = GFX_report_event_generic_planet_azzameen_station
+	
+	fire_only_once = yes
+	is_triggered_only = yes
+	
+	immediate = {
+		
+	}
+	
+	#Yes - Annex
+	option = {
+		name = rebels.30.a
+		trigger = {
+			is_ai = yes
+		}
+		ai_chance = {
+			factor = 75
+		}
+		custom_effect_tooltip = GAME_OVER_TT
+		REB_ace_azZAMeen = {
+			set_nationality = ALD
+		}
+		every_state = {
+			limit = {
+				is_core_of = AZA
+			}
+			add_core_of = ALD
+		}
+		ALD = {
+			annex_country = {
+				target = AZA
+				transfer_troops = yes
+			}
+			country_event = rebels.31
+		}
+	}
+	
+	#Yes - Puppet
+	option = {
+		name = rebels.30.b
+		trigger = {
+			is_ai = yes
+		}
+		ai_chance = {
+			factor = 15
+		}
+		
+		REB_ace_azZAMeen = {
+			set_nationality = ALD
+		}
+		
+		#for debugging
+		if = {
+			limit = {
+				ALD = { is_faction_leader = no }
+				is_debug = yes
+			}
+			ALD = { create_faction = "The Alliance to Restore the Republic" }
+		}
+		ALD = {
+			puppet = AZA
+			country_event = rebels.31
+		}
+		
+		hidden_effect = {
+			set_politics = {
+				ruling_party = neutrality
+				last_election = "992.3.5"
+				election_frequency = 48
+				elections_allowed = no
+			}
+
+			set_popularities = {
+				neutrality = 50
+				imperial = 25
+				republican = 25
+			}
+		}
+	}
+	
+	#Yes - join Faction
+	option = {
+		name = rebels.30.c
+		trigger = {
+			is_ai = no
+		}
+		ai_chance = {
+			factor = 5
+		}
+		#for debugging
+		if = {
+			limit = {
+				ALD = { is_faction_leader = no }
+				is_debug = yes
+			}
+			ALD = { create_faction = "The Alliance to Restore the Republic" }
+		}
+		ALD = {
+			add_to_faction = AZA
+			country_event = rebels.31
+		}
+	}
+	
+	#No
+	option = {
+		name = rebels.30.d
+		ai_chance = {
+			factor = 5
+		}
+		ALD = {
+			country_event = rebels.32
+		}
+	}
+}
+
+#Azzameen Station joins
+country_event = {
+	id = rebels.31
+	title = rebels.31.t
+	desc = rebels.31.d
+	picture = GFX_event_valachord_event_17
+	
+	fire_only_once = yes
+	is_triggered_only = yes
+	
+	immediate = {
+		
+	}
+	
+	option = {
+		name = rebels.31.a
+	}
+}
+
+#Azzameen Station refuses
+country_event = {
+	id = rebels.32
+	title = rebels.32.t
+	desc = rebels.32.d
+	picture = GFX_event_valachord_event_17
+	
+	fire_only_once = yes
+	is_triggered_only = yes
+	
+	immediate = {
+		
+	}
+	
+	option = {
+		name = rebels.32.a
+	}
+}
+
+#Approach the Groundskeeper
+country_event = {
+	id = rebels.33
+	title = rebels.33.t
+	desc = rebels.33.d
+	picture = GFX_report_event_barkhi_tactical_screen
+	
+	fire_only_once = yes
+	is_triggered_only = yes
+	
+	immediate = {
+		
+	}
+	
+	#Yes - Annex
+	option = {
+		name = rebels.33.a
+		trigger = {
+			is_ai = yes
+		}
+		ai_chance = {
+			factor = 75
+		}
+		custom_effect_tooltip = GAME_OVER_TT
+		SHA_barkhi = {
+			set_nationality = ALD
+			add_advisor_role  = {
+				advisor  = {
+					slot = political_advisor
+					idea_token = REB_barkhi_advisor
+					cost = 150
+					traits = {
+						groundskeeper_advisor
+					}
+				}
+			}
+		}
+		#make the droid commander the leader since barkhi is gone
+		SHA_ball = {
+			add_country_leader_role = {
+				promote_leader = yes
+				country_leader = {
+					ideology = monarchy
+					traits = {  }
+				}
+			}
+		}
+		every_state = {
+			limit = {
+				is_core_of = SHA
+			}
+			add_core_of = ALD
+		}
+		ALD = {
+			annex_country = {
+				target = SHA
+				transfer_troops = yes
+			}
+			country_event = rebels.34
+		}
+	}
+	
+	#Yes - Puppet
+	option = {
+		name = rebels.33.b
+		trigger = {
+			is_ai = yes
+		}
+		ai_chance = {
+			factor = 15
+		}
+		
+		SHA_barkhi = {
+			set_nationality = ALD
+			add_advisor_role  = {
+				advisor  = {
+					slot = political_advisor
+					idea_token = REB_barkhi_advisor
+					cost = 150
+					traits = {
+						groundskeeper_advisor
+					}
+				}
+			}
+		}
+		#make the droid commander the leader since barkhi is gone
+		SHA_ball = {
+			add_country_leader_role = {
+				promote_leader = yes
+				country_leader = {
+					ideology = monarchy
+					traits = {  }
+				}
+			}
+		}
+		
+		#for debugging
+		if = {
+			limit = {
+				ALD = { is_faction_leader = no }
+				is_debug = yes
+			}
+			ALD = { create_faction = "The Alliance to Restore the Republic" }
+		}
+		ALD = {
+			puppet = SHA
+			country_event = rebels.34
+		}
+		
+		hidden_effect = {
+			set_politics = {
+				ruling_party = neutrality
+				last_election = "981.11.1"
+				election_frequency = 240
+				elections_allowed = yes
+			}
+
+			set_popularities = {
+				neutrality = 100
+			}
+		}
+	}
+	
+	#Yes - join Faction
+	option = {
+		name = rebels.33.c
+		trigger = {
+			is_ai = no
+		}
+		ai_chance = {
+			factor = 5
+		}
+		#for debugging
+		if = {
+			limit = {
+				ALD = { is_faction_leader = no }
+				is_debug = yes
+			}
+			ALD = { create_faction = "The Alliance to Restore the Republic" }
+		}
+		ALD = {
+			add_to_faction = SHA
+			country_event = rebels.34
+		}
+	}
+	
+	#No
+	option = {
+		name = rebels.33.d
+		ai_chance = {
+			factor = 5
+		}
+		ALD = {
+			country_event = rebels.35
+		}
+	}
+}
+
+#Free Merchant Guild joins
+country_event = {
+	id = rebels.34
+	title = rebels.34.t
+	desc = rebels.34.d
+	picture = GFX_event_valachord_event_17
+	
+	fire_only_once = yes
+	is_triggered_only = yes
+	
+	immediate = {
+		
+	}
+	
+	option = {
+		name = rebels.34.a
+	}
+}
+
+#Free Merchant Guild refuses
+country_event = {
+	id = rebels.35
+	title = rebels.35.t
+	desc = rebels.35.d
+	picture = GFX_event_valachord_event_17
+	
+	fire_only_once = yes
+	is_triggered_only = yes
+	
+	immediate = {
+		
+	}
+	
+	option = {
+		name = rebels.35.a
+	}
+}
+
+#Steal an ISD
+country_event = {
+	id = rebels.36
+	title = rebels.36.t
+	desc = rebels.36.d
+	picture = GFX_report_event_generic_isd
+	
+	fire_only_once = yes
+	is_triggered_only = yes
+	
+	immediate = {
+		
+	}
+	
+	option = {
+		name = rebels.36.a
+		
+		create_ship = {
+			type = ship_hull_heavy_2
+			equipment_variant = "Imperial Class"
+			creator = EMP
+			name = "Atonement"
+		}
+	}
+}
+
+country_event = {
+	id = rebels.800
+
+	hidden = yes
+	
+	fire_only_once = yes
+	
+	trigger = {
+		ALD = {
+			controls_state  = 203
+			has_country_flag = partisans_embraced
+		}
+	}
+	
+	mean_time_to_happen = {
+		days = 7
+	}
+	
+	immediate = {
+		ALD = {
+			country_event = { id = rebels.29 }
+		}
+	}
+}
+
+add_namespace = rebels_supreme_commander
+
+#Elect a Supreme Commander
+country_event = {
+	id = rebels_supreme_commander.1
+	title = rebels_supreme_commander.1.t
+	desc = rebels_supreme_commander.1.desc
+	picture = GFX_event_valachord_event_17
+	
+	fire_only_once = yes
+	is_triggered_only = yes
+	
+	immediate = {
+		
+	}
+	
+	#Dodanna
+	option = {
+		name = rebels_supreme_commander.1.a
+		trigger = {
+			has_character = MAS_jan_dodonna
+			MAS_jan_dodonna = {
+				is_navy_leader = yes
+			}
+		}
+		ai_chance = {
+			base = 25
+		}
+		add_advisor_role = {
+			character = MAS_jan_dodonna
+			advisor = {
+				slot = navy_chief
+				cost = 250
+				idea_token = MAS_jan_dodonna_supreme
+				traits = {
+					dodanna_supreme_advisor
+				}
+			}
+		}
+		if = {
+			limit = {
+				has_idea = MAS_jan_dodonna_advisor
+			}
+			activate_advisor = MAS_jan_dodonna_supreme
+		}
+		
+		set_country_flag = dodanna_supreme_advisor_flag
+	}
+	
+	#Garm Bel
+	option = {
+		name = rebels_supreme_commander.1.b
+		trigger = {
+			has_character = CRL_garm_bel_iblis
+			CRL_garm_bel_iblis = {
+				is_navy_leader = yes
+			}
+		}
+		ai_chance = {
+			base = 25
+		}
+		add_advisor_role = {
+			character = CRL_garm_bel_iblis
+			advisor = {
+				slot = navy_chief
+				cost = 250
+				idea_token = CRL_garm_bel_iblis_supreme
+				traits = {
+					garm_bel_supreme_advisor
+				}
+			}
+		}
+	}
+	
+	#Ackbar
+	option = {
+		name = rebels_supreme_commander.1.c
+		trigger = {
+			has_character = ALD_gial_ackbar
+			ALD_gial_ackbar = {
+				is_navy_leader = yes
+			}
+		}
+		ai_chance = {
+			base = 50
+		}
+		add_advisor_role = {
+			character = ALD_gial_ackbar
+			advisor = {
+				slot = navy_chief
+				cost = 250
+				idea_token = ALD_gial_ackbar_supreme
+				traits = {
+					ackbar_supreme_advisor
+				}
+			}
+		}
+	}
+}
+
+add_namespace = rebels_detailed_fleet_report
+
+#Detailed Fleet Report
+country_event = {
+	id = rebels_detailed_fleet_report.1
+	title = rebels_detailed_fleet_report.1.t
+	desc = rebels_detailed_fleet_report.1.desc
+	picture = GFX_event_valachord_admiral_raddus_join
+	
+	fire_only_once = yes
+	is_triggered_only = yes
+	
+	immediate = {
+		hidden_effect = {
+			add_ideas = REB_fleet_organization
+		}
+	}
+	
+	option = {
+		name = rebels_detailed_fleet_report.1.a
+		ai_chance = {
+			base = 50
+		}
+		effect_tooltip = {
+			add_ideas = REB_fleet_organization
+		}
+	}
+}
+
+add_namespace = rebels_mon_cala_fleet
+
+#Mon Cala Governor Kidnapping
+country_event = {
+	id = rebels_mon_cala_fleet.1
+	title = rebels_mon_cala_fleet.1.t
+	desc = rebels_mon_cala_fleet.1.d
+	picture = GFX_event_valachord_event_17
+	
+	fire_only_once = yes
+	is_triggered_only = yes
+	
+	immediate = {
+		hidden_effect = {
+			country_event = { id = rebels_mon_cala_fleet.2 hours = 12 }
+		}
+	}
+	
+	#Begin the chain
+	option = {
+		name = rebels_mon_cala_fleet.1.a #Time to save the king
+		ai_chance = {
+			base = 50
+		}
+	}
+}
+
+#The king we're trying to rescuse is on life support
+country_event = {
+	id = rebels_mon_cala_fleet.2
+	title = rebels_mon_cala_fleet.2.t
+	desc = rebels_mon_cala_fleet.2.d
+	picture = GFX_event_valachord_event_17
+	
+	fire_only_once = yes
+	is_triggered_only = yes
+	
+	immediate = {
+		hidden_effect = {
+			country_event = { id = rebels_mon_cala_fleet.3 hours = 12 }
+		}
+	}
+	
+	option = {
+		name = rebels_mon_cala_fleet.2.a #broadcast message of rebellion
+		ai_chance = {
+			base = 50
+		}
+	}
+}
+
+#Mercantile Fleet joins the rebels
+country_event = {
+	id = rebels_mon_cala_fleet.3
+	title = rebels_mon_cala_fleet.3.t
+	desc = rebels_mon_cala_fleet.3.d
+	picture = GFX_event_valachord_admiral_raddus_join
+	
+	fire_only_once = yes
+	is_triggered_only = yes
+	
+	immediate = {
+		
+	}
+	
+	option = {
+		name = rebels_mon_cala_fleet.3.a
+		ai_chance = {
+			base = 50
+		}
+		MON = {
+			remove_ideas = MON_regent_dors_urtya
+			#retire_character = 
+		}
+		effect_tooltip = {
+			create_ship = {
+				type = ship_hull_heavy_3
+				equipment_variant = "MC80b Star Cruiser"
+				creator = ALD
+				name = "Counterpunch"
+			}
+			create_ship = {
+				type = ship_hull_heavy_3
+				equipment_variant = "MC80b Star Cruiser"
+				creator = ALD
+				name = "Star of Adumar"
+			}
+			create_ship = {
+				type = ship_hull_heavy_3
+				equipment_variant = "MC80b Star Cruiser"
+				creator = ALD
+				name = "Liberty"
+			}
+			
+			create_ship = {
+				type = ship_hull_heavy_4
+				equipment_variant = "MC80 Home One"
+				creator = ALD
+				name = "Nautilian"
+			}
+			create_ship = {
+				type = ship_hull_heavy_4
+				equipment_variant = "MC80 Home One"
+				creator = ALD
+				name = "Independence"
+			}
+			
+			create_ship = {
+				type = ship_hull_light_4
+				equipment_variant = "MC40A Light Cruiser"
+				creator = ALD
+				name = "Condor"
+			}
+			create_ship = {
+				type = ship_hull_light_4
+				equipment_variant = "MC40A Light Cruiser"
+				creator = ALD
+				name = "Madron"
+			}
+			create_ship = {
+				type = ship_hull_light_4
+				equipment_variant = "MC40A Light Cruiser"
+				creator = ALD
+				name = "War Pig"
+			}
+			create_ship = {
+				type = ship_hull_light_4
+				equipment_variant = "MC40A Light Cruiser"
+				creator = ALD
+				name = "Valiant"
+			}
+		}
+		hidden_effect = {
+			if = {
+				limit = {
+					NOT = { has_tech = improved_ship_hull_heavy }
+				}
+				create_equipment_variant = {
+					name = "MC80b Star Cruiser"
+					type = ship_hull_heavy_3
+					allow_without_tech = yes
+					parent_version = 0
+					modules = {
+						fixed_ship_battery_slot = ship_heavy_battery_3
+						fixed_ship_anti_air_slot = ship_anti_air_3
+						fixed_ship_fire_control_system_slot = ship_fire_control_system_3
+						fixed_ship_radar_slot = ship_radar_3
+						fixed_ship_engine_slot = heavy_ship_engine_3
+						fixed_ship_secondaries_slot = dp_ship_secondaries_2
+						fixed_ship_armor_slot = ship_armor_bb_1
+						front_1_custom_slot = ship_anti_air_3
+						mid_1_custom_slot = ship_airplane_launcher_2
+						mid_2_custom_slot = ship_airplane_launcher_2
+						rear_1_custom_slot = ship_heavy_battery_3
+					}
+				}
+			}
+			create_ship = {
+				type = ship_hull_heavy_3
+				equipment_variant = "MC80b Star Cruiser"
+				creator = ALD
+				name = "Counterpunch"
+			}
+			create_ship = {
+				type = ship_hull_heavy_3
+				equipment_variant = "MC80b Star Cruiser"
+				creator = ALD
+				name = "Star of Adumar"
+			}
+			create_ship = {
+				type = ship_hull_heavy_3
+				equipment_variant = "MC80b Star Cruiser"
+				creator = ALD
+				name = "Liberty"
+			}
+			
+			if = {
+				limit = {
+					NOT = { has_tech = advanced_ship_hull_heavy }
+					NOT = { has_country_flag = mc80_home_one_template }
+				}
+				create_equipment_variant = {
+					name = "MC80 Home One"
+					type = ship_hull_heavy_4
+					allow_without_tech = yes
+					parent_version = 0
+					modules = {
+						fixed_ship_battery_slot = ship_heavy_battery_3
+						fixed_ship_anti_air_slot = ship_anti_air_2
+						fixed_ship_fire_control_system_slot = ship_fire_control_system_2
+						fixed_ship_radar_slot = ship_radar_2
+						fixed_ship_engine_slot = heavy_ship_engine_4
+						fixed_ship_secondaries_slot = dp_ship_secondaries_1
+						fixed_ship_armor_slot = ship_armor_bb_2
+						front_1_custom_slot = empty
+						mid_1_custom_slot = ship_airplane_launcher_1
+						mid_2_custom_slot = ship_airplane_launcher_1
+						rear_1_custom_slot = ship_heavy_battery_3
+					}
+				}
+				set_country_flag = mc80_home_one_template
+			}
+			create_ship = {
+				type = ship_hull_heavy_4
+				equipment_variant = "MC80 Home One"
+				creator = ALD
+				name = "Nautilian"
+			}
+			create_ship = {
+				type = ship_hull_heavy_4
+				equipment_variant = "MC80 Home One"
+				creator = ALD
+				name = "Independence"
+			}
+			
+			if = {
+				limit = {
+					NOT = { has_tech = advanced_ship_hull_light }
+				}
+				create_equipment_variant = {
+					name = "MC40A Light Cruiser"
+					type = ship_hull_light_4
+					allow_without_tech = yes
+					parent_version = 0
+					modules = {
+						fixed_ship_battery_slot = ship_light_battery_2
+						fixed_ship_anti_air_slot = ship_anti_air_1
+						fixed_ship_fire_control_system_slot = ship_fire_control_system_0
+						fixed_ship_radar_slot = ship_sonar_1
+						fixed_ship_engine_slot = light_ship_engine_2
+						fixed_ship_torpedo_slot = ship_torpedo_1
+						mid_1_custom_slot = ship_torpedo_1
+						rear_1_custom_slot = ship_depth_charge_1
+					}
+				}
+			}
+			create_ship = {
+				type = ship_hull_light_4
+				equipment_variant = "MC40A Light Cruiser"
+				creator = ALD
+				name = "Condor"
+			}
+			create_ship = {
+				type = ship_hull_light_4
+				equipment_variant = "MC40A Light Cruiser"
+				creator = ALD
+				name = "Madron"
+			}
+			create_ship = {
+				type = ship_hull_light_4
+				equipment_variant = "MC40A Light Cruiser"
+				creator = ALD
+				name = "War Pig"
+			}
+			create_ship = {
+				type = ship_hull_light_4
+				equipment_variant = "MC40A Light Cruiser"
+				creator = ALD
+				name = "Valiant"
+			}
+			
+			#if = {
+			#	limit = {
+			#		has_tech = advanced_ship_hull_heavy
+			#	}
+			#	load_oob = REB_mon_cala_fleet
+			#}
+			#else = {
+			#	ZZZ = {
+			#		load_oob = REB_mon_cala_fleet
+			#		
+			#		transfer_navy = {
+			#			target = ALD
+			#		}
+			#	}
+			#}
+		}
+	}
+}
+
+add_namespace = rebels_fleet_join
+
+#Rebels ask for fleet to join
+country_event = {
+	id = rebels_fleet_join.1
+	title = rebels_fleet_join.1.t
+	desc = rebels_fleet_join.1.d
+	picture = GFX_event_valachord_event_17
+	
+	fire_only_once = yes
+	is_triggered_only = yes
+	
+	option = {
+		name = rebels_fleet_join.1.a
+		ai_chance = {
+			factor = 50
+		}
+		if = {
+			limit = {
+				tag = DOR
+			}
+			DOR_etahn_abaht = {
+				set_nationality = FROM
+			}
+		}
+		transfer_navy = {
+			target = FROM
+		}
+		
+		FROM = {
+			country_event = rebels_fleet_join.2
+		}
+	}
+	
+	option = {
+		name = rebels_fleet_join.1.b
+		ai_chance = {
+			factor = 50
+		}
+		
+		FROM = {
+			country_event = rebels_fleet_join.3
+		}
+	}
+}
+
+#Rebels get yes answer
+country_event = {
+	id = rebels_fleet_join.2
+	title = rebels_fleet_join.2.t
+	desc = rebels_fleet_join.2.d
+	picture = GFX_event_valachord_event_17
+	
+	fire_only_once = yes
+	is_triggered_only = yes
+	
+	option = {
+		name = rebels_fleet_join.2.a
+		ai_chance = {
+			factor = 50
+		}
+		
+	}
+}
+
+#Rebels get no answer
+country_event = {
+	id = rebels_fleet_join.3
+	title = rebels_fleet_join.3.t
+	desc = rebels_fleet_join.3.d
+	picture = GFX_event_valachord_event_17
+	
+	fire_only_once = yes
+	is_triggered_only = yes
+	
+	option = {
+		name = rebels_fleet_join.3.a
+		ai_chance = {
+			factor = 10
+		}
+		
+	}
+}
+
+add_namespace = rebels_founding_chancellor
+
+#Found Chancellor
+country_event = {
+	id = rebels_founding_chancellor.1
+	title = rebels_founding_chancellor.1.t
+	desc = rebels_founding_chancellor.1.desc
+	picture = GFX_event_valachord_event_17
+	
+	fire_only_once = yes
+	is_triggered_only = yes
+	
+	option = {
+		name = rebels_founding_chancellor.1.a
+		ai_chance = {
+			base = 65
+		}
+		complete_national_focus = REB_mon_mothma_of_cha
+	}
+	
+	option = {
+		name = rebels_founding_chancellor.1.b
+		ai_chance = {
+			base = 35
+		}
+		if = {
+			limit = {
+				has_character = ALD_bail_organa
+			}
+			complete_national_focus = REB_bail_organa_of_ald
+		}
+		else = {
+			complete_national_focus = REB_leia_organa_of_ald
+		}
+	}
+}

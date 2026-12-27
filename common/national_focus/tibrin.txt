@@ -1,0 +1,1226 @@
+focus_tree = {
+	id = tibrin_tree
+	country = {
+		factor = 0
+		modifier = {
+			add = 50
+			tag = TIB
+		}
+	}
+	continuous_focus_position = {
+		x = 50
+		y = 2000
+	}
+
+	# REBEL TREE #
+
+	focus = {
+		id = TIB_power_to_admiralty
+		icon = GFX_goal_rebel_tibrin
+		x = 4
+		y = 0
+		cost = 8
+		search_filters = { FOCUS_FILTER_POLITICAL FOCUS_FILTER_NAVY_XP FOCUS_FILTER_AIR_XP FOCUS_FILTER_ARMY_XP }
+        mutually_exclusive = { focus = TIB_rule_of_mariods }
+
+
+		ai_will_do = {
+			factor = 1
+		}
+		
+		available = {
+			has_completed_focus = TIB_restrict_border_crossings
+			power_balance_value = {
+				id = TIB_power_balance
+				value > 0.1
+			}
+		}
+		
+		completion_reward = {
+			army_experience = 10
+			navy_experience = 10
+			air_experience = 10
+			add_power_balance_value = {
+				id = TIB_power_balance
+				value = 0.1
+				tooltip_side = TIB_officers_side
+			}
+			custom_effect_tooltip = generic_skip_one_line_tt
+			custom_effect_tooltip = available_military_high_command
+			show_ideas_tooltip = TIB_volk_aymeric_advisor
+			show_ideas_tooltip = TIB_elzian_advisor
+		}
+	}
+
+	focus = {
+		id = TIB_empty_holy_court
+		icon = GFX_goal_generic_joint_chiefs_table
+		x = 0
+		y = 1
+		cost = 8
+		search_filters = { FOCUS_FILTER_POLITICAL }
+		relative_position_id = TIB_power_to_admiralty
+
+        prerequisite = { focus = TIB_power_to_admiralty }
+		
+		available = {
+		}
+		
+		completion_reward = {
+			remove_ideas = altepeme_kalikeeda
+			add_political_power = 150
+			custom_effect_tooltip = available_political_advisor
+			show_ideas_tooltip = TIB_snibi_thout_advisor
+		}
+	}
+
+	focus = {
+		id = TIB_kalikeedan_no_more
+		icon = GFX_goal_kalikeedan_no_more
+		x = 0
+		y = 2
+		cost = 8
+		search_filters = { FOCUS_FILTER_POLITICAL }
+		relative_position_id = TIB_power_to_admiralty
+
+        prerequisite = { focus = TIB_empty_holy_court }
+		
+		available = {
+		}
+		
+		completion_reward = {
+			country_event = tibrin.1
+			remove_power_balance = {
+				id = TIB_power_balance
+			}
+		}
+	}
+
+	focus = {
+		id = TIB_admirals_plot
+		icon = GFX_goal_mais_plot
+		x = 0
+		y = 3
+		cost = 8
+		search_filters = { FOCUS_FILTER_POLITICAL }
+		relative_position_id = TIB_power_to_admiralty
+
+        prerequisite = { focus = TIB_kalikeedan_no_more }
+		
+		available = {
+		}
+		
+		completion_reward = {
+			country_event = tibrin.2
+		}
+	}
+
+	focus = {
+		id = TIB_maintain_military_regency
+		icon = GFX_goal_tib_armed_trooper
+		x = -2
+		y = 4
+		cost = 8
+		relative_position_id = TIB_power_to_admiralty
+
+        prerequisite = { focus = TIB_kalikeedan_no_more }
+		
+		available = {
+		}
+		
+		completion_reward = {
+			country_event = tibrin.3
+		}
+	}
+
+	focus = {
+		id = TIB_mobilize_suribrana
+		icon = GFX_goal_generic_tibrin_infantry
+		x = 0
+		y = 4
+		cost = 8
+		relative_position_id = TIB_power_to_admiralty
+
+        prerequisite = { focus = TIB_admirals_plot }
+		
+		available = {
+		}
+		
+		completion_reward = {
+			add_ideas = mobilize_checkpoints
+		}
+	}
+
+	focus = {
+		id = TIB_rally_mariod_levies
+		icon = GFX_goal_tib_mariod_levies
+		x = 2
+		y = 4
+		cost = 8
+		search_filters = { FOCUS_FILTER_MANPOWER }
+		relative_position_id = TIB_power_to_admiralty
+
+        prerequisite = { focus = TIB_kalikeedan_no_more }
+		
+		available = {
+		}
+		
+		completion_reward = {
+			hidden_effect = {
+				load_oob = "Tibrin_Mariod"
+			}
+			custom_effect_tooltip = TIB_mariod_rallying	
+		}
+	}
+
+	focus = {
+		id = TIB_prepare_for_reprisal
+		icon = GFX_goal_generic_bunkers
+		x = -3
+		y = 5
+		cost = 8
+		relative_position_id = TIB_power_to_admiralty
+
+        prerequisite = { focus = TIB_maintain_military_regency }
+		
+		available = {
+		}
+		
+		completion_reward = {
+			hidden_effect = {
+				229 = {
+					add_building_construction = {
+						type = bunker
+						level = 3
+						instant_build = yes
+						province = {
+							all_provinces = yes
+							limit_to_victory_point = yes
+						}
+					}
+				}
+			}
+			custom_effect_tooltip = TIB_forts
+		}
+	}
+
+	focus = {
+		id = TIB_keep_beating_drum
+		icon = GFX_goal_generic_drums
+		x = -1
+		y = 5
+		cost = 8
+		relative_position_id = TIB_power_to_admiralty
+
+        prerequisite = { focus = TIB_maintain_military_regency }
+		
+		available = {
+		}
+		
+		completion_reward = {
+			add_timed_idea = {
+				idea = beating_the_drum
+				years = 2
+			}
+			unlock_decision_category_tooltip = tibrin_summon_tibs_cat
+		}
+	}
+
+	focus = {
+		id = TIB_encourage_mandate_criminals
+		icon = GFX_goal_generic_golden_dice
+		x = 1
+		y = 5
+		cost = 8
+		search_filters = { FOCUS_FILTER_INDUSTRY }
+		relative_position_id = TIB_power_to_admiralty
+
+        prerequisite = { focus = TIB_rally_mariod_levies }
+		
+		available = {
+		}
+		
+		completion_reward = {
+			add_offsite_building = {
+				type = industrial_complex
+				level = 2
+			}
+			254 = {
+				damage_building = {
+					type = infrastructure
+					damage = 1
+				}
+			}
+		}
+	}
+
+	focus = {
+		id = TIB_covertly_extract_researchers
+		icon = GFX_goal_kyber_crystal_research
+		x = 3
+		y = 5
+		cost = 8
+		search_filters = { FOCUS_FILTER_RESEARCH }
+		relative_position_id = TIB_power_to_admiralty
+
+        prerequisite = { focus = TIB_rally_mariod_levies }
+		
+		available = {
+		}
+		
+		completion_reward = {
+			add_research_slot = 1
+		}
+	}
+
+	focus = {
+		id = TIB_blood_oath_reclamation
+		icon = GFX_goal_generic_blood_oath
+		x = -2
+		y = 6
+		cost = 8
+		relative_position_id = TIB_power_to_admiralty
+
+        prerequisite = { focus = TIB_prepare_for_reprisal }
+        prerequisite = { focus = TIB_keep_beating_drum }
+		
+		available = {
+		}
+		
+		completion_reward = {
+			add_timed_idea = {
+				idea = blood_oath_sworn
+				years = 2
+			}
+		}
+	}
+
+	focus = {
+		id = TIB_siegebreaking_railcrawler
+		icon = GFX_goal_generic_infrastructure_effort
+		x = 2
+		y = 6
+		cost = 8
+		relative_position_id = TIB_power_to_admiralty
+
+        prerequisite = { focus = TIB_encourage_mandate_criminals }
+        prerequisite = { focus = TIB_covertly_extract_researchers }
+		
+		available = {
+		}
+		
+		completion_reward = {
+			if = {
+				limit = {
+					has_dlc = "No Step Back"
+				}
+				set_technology = {
+					railway_gun = 1
+				}
+					
+				create_railway_gun = {
+					equipment = railway_gun_equipment_1
+					name = "Dooku's Blade"
+					location = 12950
+				}
+			}
+			every_state = {
+				limit = {
+					state = 229
+				}
+				BUILD_FACTORIES_INFRASTRUCTURE_1_STATE_DECMOD = yes
+			}
+		}
+	}
+
+	focus = {
+		id = TIB_liberation_of_suribrana
+		icon = GFX_goal_befriend_tibrin
+		x = 0
+		y = 7
+		cost = 4
+		search_filters = { FOCUS_FILTER_ANNEXATION }
+		relative_position_id = TIB_power_to_admiralty
+
+        prerequisite = { focus = TIB_blood_oath_reclamation }
+        prerequisite = { focus = TIB_mobilize_suribrana }
+        prerequisite = { focus = TIB_siegebreaking_railcrawler }
+		
+		available = {
+			has_army_manpower = {
+				size > 25000
+			}
+		}
+		
+		ai_will_do = {
+			base = -20
+			modifier = {
+				add = 15
+				date > 1000.1.1
+			}
+			modifier = {
+				add = 15
+				ALD = {
+					has_war_with = EMP
+				}
+			}
+			modifier = {
+				add = 5
+				has_army_manpower = {
+					size > 35000
+				}
+			}
+			modifier = {
+				add = 5
+				has_navy_size = {
+					size > 16
+					type = capital_ship
+				}
+			}
+			modifier = {
+				add = 10
+				EMP = {
+					has_idea = EMP_has_death_star
+				}
+			}
+		}
+		
+		completion_reward = {
+			declare_war_on = {
+				target = EMP
+				type = take_core_state
+				generator = { 254 }
+			}
+			add_war_support = 0.1
+			add_manpower = 10000
+			news_event = tibrin.4
+			remove_ideas = mandate_of_suribrana
+			custom_effect_tooltip = TIB_liberation_of_suribrana_tt
+		}
+	}
+
+	# IMPERIAL TREE #
+
+	focus = {
+		id = TIB_rule_of_mariods
+		icon = GFX_goal_empire_tibrin
+		x = 12
+		y = 0
+		cost = 8
+		search_filters = { FOCUS_FILTER_POLITICAL }
+        mutually_exclusive = { focus = TIB_power_to_admiralty }
+
+
+		ai_will_do = {
+			factor = 1
+		}
+		
+		available = {
+			has_completed_focus = TIB_invest_in_mandate
+			power_balance_value = {
+				id = TIB_power_balance
+				value < -0.1
+			}
+		}
+		
+		completion_reward = {
+			add_political_power = 30
+			add_power_balance_value = {
+				id = TIB_power_balance
+				value = -0.1
+				tooltip_side = TIB_aristocrats_side
+			}
+		}
+	}
+
+	focus = {
+		id = TIB_appoint_shipping_magnate
+		icon = GFX_goal_generic_investments
+		x = -2
+		y = 1
+		cost = 8
+		relative_position_id = TIB_rule_of_mariods
+
+        prerequisite = { focus = TIB_rule_of_mariods }
+		
+		available = {
+		}
+		
+		completion_reward = {
+			custom_effect_tooltip = available_political_advisor
+			show_ideas_tooltip = TIB_coruum_sadia_advisor
+			add_equipment_to_stockpile = {
+				type = convoy
+				amount = 30
+				producer = TIB
+			}
+		}
+	}
+
+	focus = {
+		id = TIB_appeasing_the_governors
+		icon = GFX_goal_generic_datapad
+		x = 0
+		y = 1
+		cost = 8
+		search_filters = { FOCUS_FILTER_POLITICAL FOCUS_FILTER_INDUSTRY }
+		relative_position_id = TIB_rule_of_mariods
+
+        prerequisite = { focus = TIB_rule_of_mariods }
+		
+		available = {
+		}
+		
+		completion_reward = {
+			BUILD_FACTORIES_CIVILIAN_2_DECMOD = yes
+			add_stability = 0.05
+			add_political_power = -25
+		}
+	}
+
+	focus = {
+		id = TIB_ease_border_inspections
+		icon = GFX_goal_ease_border_inspections
+		x = 2
+		y = 1
+		cost = 8
+		search_filters = { FOCUS_FILTER_POLITICAL }
+		relative_position_id = TIB_rule_of_mariods
+
+        prerequisite = { focus = TIB_rule_of_mariods }
+		
+		available = {
+		}
+		
+		completion_reward = {
+			add_political_power = 150
+			EMP = {
+				254 = {
+					add_compliance = 10
+				}
+			}
+		}
+	}
+
+	focus = {
+		id = TIB_empower_altepeme
+		icon = GFX_goal_empower_altepeme
+		x = 0
+		y = 2
+		cost = 8
+		search_filters = { FOCUS_FILTER_POLITICAL }
+		relative_position_id = TIB_rule_of_mariods
+
+        prerequisite = { focus = TIB_appoint_shipping_magnate }
+        prerequisite = { focus = TIB_appeasing_the_governors }
+        prerequisite = { focus = TIB_ease_border_inspections }
+		
+		available = {
+		}
+		
+		completion_reward = {
+			swap_ideas = {
+				remove_idea = altepeme_kalikeeda
+				add_idea = altepeme_kalikeeda_upgraded
+			}
+		}
+	}
+
+	focus = {
+		id = TIB_purge_officer_corps
+		icon = GFX_goal_fate_of_mai
+		x = 0
+		y = 3
+		cost = 8
+		search_filters = { FOCUS_FILTER_POLITICAL }
+		relative_position_id = TIB_rule_of_mariods
+
+        prerequisite = { focus = TIB_empower_altepeme }
+		
+		available = {
+		}
+		
+		completion_reward = {
+			country_event = tibrin.5
+			remove_power_balance = {
+				id = TIB_power_balance
+			}
+		}
+	}
+
+	focus = {
+		id = TIB_emperor_above_all
+		icon = GFX_goal_suspend_contemplanys_hermi
+		x = 0
+		y = 4
+		cost = 8
+		search_filters = { FOCUS_FILTER_POLITICAL }
+		relative_position_id = TIB_rule_of_mariods
+
+        prerequisite = { focus = TIB_purge_officer_corps }
+		
+		available = {
+		}
+		
+		completion_reward = {
+			add_popularity = {
+				ideology = imperial
+				popularity = 0.6
+			}
+			set_politics = {
+				ruling_party = imperial
+				elections_allowed = no
+			}
+			add_country_leader_trait = bootlicker
+		}
+	}
+
+	focus = {
+		id = TIB_imperial_security_patrols
+		icon = GFX_goal_generic_isd_1
+		x = -3
+		y = 5
+		cost = 8
+		search_filters = { FOCUS_FILTER_MANPOWER }
+		relative_position_id = TIB_rule_of_mariods
+
+        prerequisite = { focus = TIB_emperor_above_all }
+		
+		available = {
+		}
+		
+		completion_reward = {
+			hidden_effect = {
+				load_oob = Tibrin_Security_Patrols
+			}
+			custom_effect_tooltip = TIB_security_patrols
+		}
+	}
+
+	focus = {
+		id = TIB_probe_bothan_space
+		icon = GFX_goal_generic_bothan_cruiser_steal
+		x = -1
+		y = 5
+		cost = 8
+		relative_position_id = TIB_rule_of_mariods
+
+        prerequisite = { focus = TIB_emperor_above_all }
+		
+		available = {
+		}
+		
+		completion_reward = {
+			country_event = tibrin.8
+		}
+	}
+
+	focus = {
+		id = TIB_imperial_rhydonium_refineries
+		icon = GFX_goal_generic_refineries
+		x = 1
+		y = 5
+		cost = 8
+		relative_position_id = TIB_rule_of_mariods
+
+        prerequisite = { focus = TIB_emperor_above_all }
+		
+		available = {
+		}
+		
+		completion_reward = {
+			229 = {
+				add_resource = {
+					type = oil
+					amount = 36
+				}
+			}
+			EMP = {
+				create_import = {
+					resource = oil
+					amount = 20
+					exporter = TIB
+				}
+			}
+			custom_effect_tooltip = generic_skip_one_line_tt
+			add_tech_bonus = {
+				name = synth_resources
+				bonus = 2.0
+				uses = 1
+				category = synth_resources
+			}
+		}
+	}
+
+	focus = {
+		id = TIB_request_emperors_finest
+		icon = GFX_goal_generic_stormtrooper_finest
+		x = 3
+		y = 5
+		cost = 8
+		relative_position_id = TIB_rule_of_mariods
+
+        prerequisite = { focus = TIB_emperor_above_all }
+		
+		available = {
+		}
+		
+		completion_reward = {
+			show_unit_leaders_tooltip = TIB_hapley_kordos
+			set_country_flag = TIB_hapley_kordos_unlocked
+			#
+			custom_effect_tooltip = available_military_high_command
+			show_ideas_tooltip = TIB_hapley_kordos_advisor
+		}
+	}
+
+	focus = {
+		id = TIB_denounce_galactic_secessionists
+		icon = GFX_goal_tib_denounce_rebels
+		x = -2
+		y = 6
+		cost = 8
+		search_filters = { FOCUS_FILTER_INDUSTRY FOCUS_FILTER_POLITICAL }
+		relative_position_id = TIB_rule_of_mariods
+
+        prerequisite = { focus = TIB_probe_bothan_space }
+		
+		available = {
+		}
+		
+		completion_reward = {
+			hidden_effect = {
+				every_country = {
+					limit = {
+						OR = {
+							has_idea = resistance_cell
+							has_idea = rebel_cell
+							has_idea = rebel_cell_ii
+							tag = KOT
+							original_tag = ALD
+						}
+					}
+					TIB = {
+						send_embargo = PREV
+					}
+				}
+			}
+			custom_effect_tooltip = TIB_embargo
+			add_offsite_building = {
+				type = industrial_complex
+				level = 3
+			}
+		}
+	}
+
+	focus = {
+		id = TIB_storm_firecoral_academy
+		icon = GFX_goal_storm_firecorals
+		x = 2
+		y = 6
+		cost = 8
+		search_filters = { FOCUS_FILTER_POLITICAL }
+		relative_position_id = TIB_rule_of_mariods
+
+        prerequisite = { focus = TIB_imperial_rhydonium_refineries }
+		
+		available = {
+		}
+		
+		completion_reward = {
+			country_event = tibrin.11
+			add_research_slot = 1
+		}
+	}
+
+	focus = {
+		id = TIB_the_eternal_alliance
+		icon = GFX_goal_befriend_empire
+		x = 0
+		y = 7
+		cost = 8
+		search_filters = { FOCUS_FILTER_POLITICAL }
+		relative_position_id = TIB_rule_of_mariods
+
+        prerequisite = { focus = TIB_denounce_galactic_secessionists }
+        prerequisite = { focus = TIB_storm_firecoral_academy }
+		
+		available = {
+		}
+		
+		completion_reward = {
+			EMP = {
+				add_to_faction = TIB
+				add_state_core = 254
+			}
+			remove_ideas = mandate_of_suribrana
+			254 = {
+				remove_core_of = TIB
+			}
+		}
+	}
+
+	# NAVY TREE #
+
+	focus = {
+		id = TIB_proud_fleet
+		icon = GFX_goal_proud_fleet_of_tibrin
+		x = 21
+		y = 0
+		cost = 8
+		search_filters = { FOCUS_FILTER_NAVY_XP }
+
+		ai_will_do = {
+			factor = 100
+		}
+		
+		available = {
+		}
+		
+		completion_reward = {
+			navy_experience = 50
+		}
+	}
+
+	focus = {
+		id = TIB_acquire_castoff_corvettes
+		icon = GFX_goal_frigate_hegemony
+		x = -4
+		y = 1
+		cost = 8
+		relative_position_id = TIB_proud_fleet
+
+        prerequisite = { focus = TIB_proud_fleet }
+		
+		available = {
+		}
+		
+		completion_reward = {
+			hidden_effect = {
+				create_ship = {
+					type = ship_hull_light_1
+					equipment_variant = "Crusader Class"
+					creator = HUT
+					name = "Atecocolli"
+				}
+				create_ship = {
+					type = ship_hull_light_1
+					equipment_variant = "Crusader Class"
+					creator = HUT
+					name = "Huilaca Chipolli"
+				}
+			}
+		custom_effect_tooltip = TIB_gets_corvettes	
+		}
+	}
+
+	focus = {
+		id = TIB_invest_in_mandate
+		icon = GFX_goal_generic_credits
+		x = 0
+		y = 1
+		cost = 8
+		relative_position_id = TIB_proud_fleet
+
+		mutually_exclusive = { focus = TIB_restrict_border_crossings }
+
+        prerequisite = { focus = TIB_proud_fleet }
+		
+		available = {
+		}
+		
+		ai_will_do = {
+			base = 0
+			modifier = {
+				add = 20
+				has_game_rule = {
+					rule = TIB_ai_behavior
+					option = IMPERIAL
+				}
+			}
+		}
+		
+		completion_reward = {
+			every_state = {
+				limit = {
+					state = 254
+				}
+				BUILD_FACTORIES_DOCKYARD_2_STATE_DECMOD = yes
+				add_building_construction = {
+					type = naval_base
+					level = 2
+					instant_build = yes
+					province = 12951
+				}
+			}
+			custom_effect_tooltip = TIB_choose_empire
+		}
+	}
+
+	focus = {
+		id = TIB_restrict_border_crossings
+		icon = GFX_goal_generic_border_conflict
+		x = -2
+		y = 1
+		cost = 8
+		relative_position_id = TIB_proud_fleet
+
+		mutually_exclusive = { focus = TIB_invest_in_mandate }
+
+        prerequisite = { focus = TIB_proud_fleet }
+		
+		available = {
+		}
+		
+		ai_will_do = {
+			base = 0
+			modifier = {
+				add = 20
+				has_game_rule = {
+					rule = TIB_ai_behavior
+					option = DEFAULT
+				}
+			}
+		}
+		
+		completion_reward = {
+			254 = {
+				remove_dynamic_modifier = { modifier = imperial_mandate }
+				add_dynamic_modifier = { modifier = striking_imperial_mandate }
+			}
+			custom_effect_tooltip = TIB_choose_rebels
+			add_political_power = 150
+		}
+	}
+
+	focus = {
+		id = TIB_firecoral_naval_academy
+		icon = GFX_goal_firecoral_naval_academy
+		x = 2
+		y = 1
+		cost = 8
+		search_filters = { FOCUS_FILTER_POLITICAL }
+		relative_position_id = TIB_proud_fleet
+
+        prerequisite = { focus = TIB_proud_fleet }
+		
+		available = {
+		}
+		
+		completion_reward = {
+			add_ideas = firecoral_naval_academy
+			add_power_balance_value = {
+				id = TIB_power_balance
+				value = 0.1
+				tooltip_side = TIB_officers_side
+			}
+		}
+	}
+
+	focus = {
+		id = TIB_investigate_suribrana_turbobatteries
+		icon = GFX_goal_generic_bunker_giant_ass_gun
+		x = -1
+		y = 2
+		cost = 8
+		search_filters = { FOCUS_FILTER_RESEARCH }
+		relative_position_id = TIB_proud_fleet
+
+        prerequisite = { focus = TIB_invest_in_mandate focus = TIB_restrict_border_crossings }
+		
+		available = {
+		}
+		
+		completion_reward = {
+			add_tech_bonus = {
+				bonus = 0.75
+				uses = 2
+				category = ship_modules_tech
+			}
+		}
+	}
+
+	focus = {
+		id = TIB_embrace_veterncy
+		icon = GFX_goal_embrace_veternacy
+		x = 1
+		y = 2
+		cost = 8
+		relative_position_id = TIB_proud_fleet
+
+        prerequisite = { focus = TIB_firecoral_naval_academy }
+		
+		mutually_exclusive = { focus = TIB_bold_new_thinkers }
+
+		available = {
+			NOT = {
+				has_completed_focus = TIB_purge_officer_corps
+			}
+		}
+		
+		completion_reward = {
+			add_ideas = old_officers
+		}
+	}
+
+	focus = {
+		id = TIB_bold_new_thinkers
+		icon = GFX_goal_bold_new_thinkers
+		x = 3
+		y = 2
+		cost = 8
+		relative_position_id = TIB_proud_fleet
+
+        prerequisite = { focus = TIB_firecoral_naval_academy }
+		
+		mutually_exclusive = { focus = TIB_embrace_veterncy }
+
+		available = {
+		}
+		
+		completion_reward = {
+			add_ideas = new_officers
+		}
+	}
+
+	focus = {
+		id = TIB_finish_marsheem_fleet
+		icon = GFX_goal_the_marsheem_fleet
+		x = 2
+		y = 3
+		cost = 20
+		search_filters = { FOCUS_FILTER_POLITICAL }
+		relative_position_id = TIB_proud_fleet
+
+        prerequisite = { focus = TIB_embrace_veterncy focus = TIB_bold_new_thinkers }
+		
+		available = {
+		}
+		
+		completion_reward = {
+			hidden_effect = {
+				load_oob = Tibrin_Marsheem_Finished
+			}
+			remove_ideas = marsheem_production_burdens
+			swap_ideas = {
+				add_idea = civilian_economy
+				remove_idea = idea_tib_overburdened_fleetworks
+			}
+			custom_effect_tooltip = TIB_finished_the_fleet
+			unlock_decision_tooltip = TIB_order_marsheem
+		}
+	}
+
+	# ARMY TREE #
+
+	focus = {
+		id = TIB_army_of_governors
+		icon = GFX_goal_tib_army_of_governors
+		x = 27
+		y = 0
+		cost = 8
+		search_filters = { FOCUS_FILTER_ARMY_XP }
+		
+		available = {
+		}
+		
+		completion_reward = {
+			army_experience = 50
+			add_ideas = army_of_governors_i
+		}
+	}
+
+	focus = {
+		id = TIB_rearm_the_infantry
+		icon = GFX_goal_generic_blaster1
+		x = -1
+		y = 1
+		cost = 8
+		search_filters = { FOCUS_FILTER_RESEARCH }
+		relative_position_id = TIB_army_of_governors
+
+        prerequisite = { focus = TIB_army_of_governors }
+		
+		available = {
+		}
+		
+		completion_reward = {
+			add_equipment_to_stockpile = {
+				type = infantry_equipment
+				amount = 2000
+				producer = TIB
+			}
+			add_tech_bonus = {
+				bonus = 0.5
+				uses = 1
+				category = infantry_weapons
+				name = infantry_weapons
+			}
+		}
+	}
+
+	focus = {
+		id = TIB_centralize_field_command
+		icon = GFX_goal_generic_e11_crate
+		x = 1
+		y = 1
+		cost = 14
+		relative_position_id = TIB_army_of_governors
+
+        prerequisite = { focus = TIB_army_of_governors }
+		
+		mutually_exclusive = { focus = TIB_ancient_military_customs }
+
+		available = {
+			has_idea = army_of_governors_i
+		}
+		
+		completion_reward = {
+			swap_ideas = {
+				add_idea = army_of_governors_centralized
+				remove_idea = army_of_governors_i
+			}
+		}
+	}
+
+	focus = {
+		id = TIB_ancient_military_customs
+		icon = GFX_goal_generic_swords
+		x = 3
+		y = 1
+		cost = 9
+		relative_position_id = TIB_army_of_governors
+
+        prerequisite = { focus = TIB_army_of_governors }
+		
+		mutually_exclusive = { focus = TIB_centralize_field_command }
+
+		available = {
+			has_idea = army_of_governors_i
+		}
+		
+		completion_reward = {
+			swap_ideas = {
+				add_idea = army_of_governors_ancient
+				remove_idea = army_of_governors_i
+			}
+		}
+	}
+
+	focus = {
+		id = TIB_mobile_firepower
+		icon = GFX_goal_generic_cis_artillery
+		x = 0
+		y = 2
+		cost = 8
+		search_filters = { FOCUS_FILTER_RESEARCH }
+		relative_position_id = TIB_army_of_governors
+
+        prerequisite = { focus = TIB_rearm_the_infantry }
+		
+		available = {
+		}
+		
+		completion_reward = {
+			add_tech_bonus = {
+				bonus = 0.5
+				uses = 1
+				category = motorized_equipment
+				name = motorized_equipment
+			}
+			add_tech_bonus = {
+				bonus = 0.5
+				uses = 1
+				category = artillery
+				name = artillery
+			}
+		}
+	}
+
+	focus = {
+		id = TIB_extraplanetary_operations
+		icon = GFX_goal_generic_jetpack
+		x = 2
+		y = 2
+		cost = 8
+		search_filters = { FOCUS_FILTER_MANPOWER }
+		relative_position_id = TIB_army_of_governors
+
+        prerequisite = { focus = TIB_centralize_field_command focus = TIB_ancient_military_customs }
+		
+		available = {
+		}
+		
+		completion_reward = {
+			hidden_effect = {
+				load_oob = Tibrin_Marines
+			}
+			custom_effect_tooltip = tibrin_marines
+			custom_effect_tooltip = TIB_extraplanetary_operations_0_tt
+			effect_tooltip = {
+				set_technology = {
+					marines = 1
+				}
+			}
+			custom_effect_tooltip = TIB_extraplanetary_operations_1_tt
+			effect_tooltip = {
+				add_tech_bonus = {
+					bonus = 2
+					uses = 1
+					category = marine_tech
+					name = marine_tech
+				}
+			}
+			hidden_effect = {
+				if = {
+					limit = {
+						not = {
+							has_tech = marines
+						}
+					}
+					set_technology = {
+						marines = 1
+					}
+				}
+				else = {
+					add_tech_bonus = {
+						bonus = 2
+						uses = 1
+						category = marine_tech
+						name = marine_tech
+					}
+				}
+			}
+		}
+	}
+	
+
+	focus = {
+		id = TIB_tibrini_gunship_works
+		icon = GFX_goal_generic_af5_motorized
+		x = 2
+		y = 3
+		cost = 8
+		relative_position_id = TIB_army_of_governors
+
+        prerequisite = { focus = TIB_extraplanetary_operations }
+		
+		available = {
+		}
+		
+		completion_reward = {
+			show_unit_leaders_tooltip = TIB_lyiv_agar
+			set_country_flag = TIB_lyiv_agar_unlocked
+			#
+			custom_effect_tooltip = available_military_high_command
+			show_ideas_tooltip = TIB_lyiv_agar_advisor
+			custom_effect_tooltip = generic_skip_one_line_tt
+			add_tech_bonus = {
+				bonus = 0.5
+				uses = 1
+				category = armor
+				name = armor
+			}
+		}
+	}
+}

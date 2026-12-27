@@ -1,0 +1,35 @@
+characters = {
+	UMB_enodius = {
+		name = "Enodius Farr-Nees"
+		portraits = {
+			civilian = {
+				large = "gfx/leaders/UMB/Umbaran_Fuck.png"
+			}
+		}
+		country_leader = {
+			desc = "POLITICS_ENODIUS_DESC"
+			ideology = neutrality_subtype
+			traits = {  }
+		}
+	}
+	UMB_U3PO = {
+		name = "U-3PO"
+		advisor = {
+			slot = political_advisor
+			idea_token = UMB_U3PO_advisor
+			ledger = civilian
+			cost = 150
+			allowed = {
+				original_tag = UMB
+			}
+			traits = {
+				droid_trait
+			}
+		}
+		portraits = {
+			civilian = {
+				small = "gfx/interface/ideas/Minister_3PO-5.png"
+			}
+		}
+	}
+}

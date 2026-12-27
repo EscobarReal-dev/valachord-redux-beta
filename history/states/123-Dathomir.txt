@@ -1,0 +1,36 @@
+state={
+	id=123
+	name="STATE_123"
+	provinces={
+		28 313 606 722 757 771 1044 1100 1104 1109 
+	}
+	resources = {
+		steel = 20
+		aluminium = 3
+	}
+	history = {
+		owner = CRI
+		add_core_of = CRI
+                add_core_of = CRD
+		buildings = {
+			infrastructure = 1
+			arms_factory = 1
+			industrial_complex = 1
+			606 = {
+				coastal_bunker = 2
+				naval_base = 3
+			}
+			
+			771 = {
+				coastal_bunker = 2
+				naval_base = 3
+			}
+		}
+		victory_points = { 606 10 }
+		victory_points = { 757 5 }
+		victory_points = { 771 5 }
+	}
+	manpower=1468
+	state_category=rural
+	buildings_max_level_factor=1.000
+}

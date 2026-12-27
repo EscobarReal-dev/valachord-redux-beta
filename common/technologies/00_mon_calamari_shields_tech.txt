@@ -1,0 +1,12 @@
+# marcador invisivel: so libera o modulo, nao aparece na pesquisa
+technologies = {
+	mon_calamari_shields_tech = {
+		allow = {
+			always = no
+		}
+
+		enable_equipment_modules = {
+			ship_armor_mon_calamari_shields
+		}
+	}
+}

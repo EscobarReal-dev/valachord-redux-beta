@@ -1,0 +1,468 @@
+
+EMP_power_balance = {
+	initial_value = 0.2
+	left_side = EMP_imperial_senate_side	
+	right_side = EMP_emperor_side
+	decision_category = empire_balance_of_power_cat
+	
+	### Neutral status
+	range = {
+		id = EMP_balance_range
+		min = -0.10
+		max = 0.10
+		modifier = {
+		}
+		on_activate = {
+			set_global_flag = EMP_balanced_control
+		}
+		on_deactivate = {
+			clr_global_flag = EMP_balanced_control
+		}
+	}
+	
+	side = {
+		id = EMP_imperial_senate_side
+		icon = GFX_bop_valasenate
+		
+		range = {
+			id = EMP_imperial_senate_low_control
+			min = -0.3
+			max = -0.1
+			modifier = {
+				war_support_factor = -0.05
+				resistance_activity = -0.025
+				republican_drift = 0.01
+			}
+			on_activate = {
+				set_global_flag = EMP_senate_low_control
+			}
+			on_deactivate = {
+				clr_global_flag = EMP_senate_low_control
+			}
+		}
+
+		range = {
+			id = EMP_imperial_senate_medium_control
+			min = -0.6
+			max = -0.3
+			modifier = {
+				political_advisor_cost_factor = 0.1
+				war_support_factor = -0.1
+				republican_drift = 0.05
+				resistance_activity = -0.075
+			}
+			on_activate = {
+				set_global_flag = EMP_senate_medium_control
+			}
+			on_deactivate = {
+				clr_global_flag = EMP_senate_medium_control
+			}
+		}
+
+		range = {
+			id = EMP_imperial_senate_high_control
+			min = -0.9
+			max = -0.6
+			modifier = {
+				political_advisor_cost_factor = 0.2
+				war_support_factor = -0.15
+				republican_drift = 0.2
+				resistance_activity = -0.15
+			}
+			on_activate = {
+				set_country_flag = EMP_senate_high_control
+			}
+			on_deactivate = {
+				clr_country_flag = EMP_senate_high_control
+			}
+		}
+
+		range = {
+			id = EMP_imperial_senate_total_control
+			min = -1
+			max = -0.9
+			modifier = {
+				political_advisor_cost_factor = 0.25
+				war_support_factor = -0.2
+				resistance_activity = -0.30
+			}
+			on_activate = {
+				hidden_effect = {
+					4 = {
+						create_unit = { division = "name = \"Underworld Police\" division_template = \"Imperial Police\" start_equipment_factor = 0.8 start_experience_factor = 0.2"  owner = EMP prioritize_location = 820 }
+						create_unit = { division = "name = \"Underworld Police\" division_template = \"Imperial Police\" start_equipment_factor = 0.8 start_experience_factor = 0.2"  owner = EMP prioritize_location = 820 }
+						create_unit = { division = "name = \"Underworld Police\" division_template = \"Imperial Police\" start_equipment_factor = 0.8 start_experience_factor = 0.2"  owner = EMP prioritize_location = 820 }
+						create_unit = { division = "name = \"Underworld Police\" division_template = \"Imperial Police\" start_equipment_factor = 0.8 start_experience_factor = 0.2"  owner = EMP prioritize_location = 820 }
+					}
+					FIL = {
+						set_province_controller = 12556
+						set_province_controller = 12557
+						set_province_controller = 12559
+						set_province_controller = 12560
+						set_province_controller = 12564
+						set_province_controller = 12565
+						set_province_controller = 12573
+						set_province_controller = 12574
+						set_province_controller = 12575
+						set_province_controller = 12577
+						set_province_controller = 12578
+						set_province_controller = 12583
+						set_province_controller = 12562
+						set_province_controller = 12571
+						set_province_controller = 12589
+						set_province_controller = 12584
+						set_province_controller = 12549
+						
+						set_province_controller = 769
+						set_province_controller = 1373
+						set_province_controller = 862
+						set_province_controller = 1386
+						set_province_controller = 794
+						set_province_controller = 124
+						set_province_controller = 1390
+						set_province_controller = 896
+						set_province_controller = 1376
+						
+						transfer_state = 95
+						transfer_state = 75
+						transfer_state = 73
+						transfer_state = 76
+						transfer_state = 88
+						transfer_state = 89
+						
+						declare_war_on = {
+							target = EMP
+							type = annex_everything
+						}
+						
+						division_template = {
+							name = "Local Militia"
+							regiments = {
+								infantry = { x = 0 y = 0 }
+								infantry = { x = 0 y = 1 }
+								infantry = { x = 0 y = 2 }
+								infantry = { x = 1 y = 0 }
+							}
+							support = {
+								engineer = { x = 0 y = 0}
+							}
+						}
+					}
+					4 = {
+						transfer_state_to = FIL
+						add_core_of = FIL
+						create_unit = { division = "name = \"Local Militia\" division_template = \"Local Militia\" start_equipment_factor = 0.8 start_experience_factor = 0.2"  owner = FIL prioritize_location = 871 }
+						create_unit = { division = "name = \"Local Militia\" division_template = \"Local Militia\" start_equipment_factor = 0.8 start_experience_factor = 0.2"  owner = FIL prioritize_location = 871 }
+						create_unit = { division = "name = \"Local Militia\" division_template = \"Local Militia\" start_equipment_factor = 0.8 start_experience_factor = 0.2"  owner = FIL prioritize_location = 871 }
+						create_unit = { division = "name = \"Local Militia\" division_template = \"Local Militia\" start_equipment_factor = 0.8 start_experience_factor = 0.2"  owner = FIL prioritize_location = 95 }
+						create_unit = { division = "name = \"Local Militia\" division_template = \"Local Militia\" start_equipment_factor = 0.8 start_experience_factor = 0.2"  owner = FIL prioritize_location = 95 }
+						create_unit = { division = "name = \"Local Militia\" division_template = \"Local Militia\" start_equipment_factor = 0.8 start_experience_factor = 0.2"  owner = FIL prioritize_location = 95 }
+						create_unit = { division = "name = \"Local Militia\" division_template = \"Local Militia\" start_equipment_factor = 0.8 start_experience_factor = 0.2"  owner = FIL prioritize_location = 442 }
+						create_unit = { division = "name = \"Local Militia\" division_template = \"Local Militia\" start_equipment_factor = 0.8 start_experience_factor = 0.2"  owner = FIL prioritize_location = 442 }
+						create_unit = { division = "name = \"Local Militia\" division_template = \"Local Militia\" start_equipment_factor = 0.8 start_experience_factor = 0.2"  owner = FIL prioritize_location = 442 }
+						create_unit = { division = "name = \"Local Militia\" division_template = \"Local Militia\" start_equipment_factor = 0.8 start_experience_factor = 0.2"  owner = FIL prioritize_location = 442 }
+						create_unit = { division = "name = \"Local Militia\" division_template = \"Local Militia\" start_equipment_factor = 0.8 start_experience_factor = 0.2"  owner = FIL prioritize_location = 442 }
+					}
+					76 = {
+						create_unit = { division = "name = \"Local Militia\" division_template = \"Local Militia\" start_equipment_factor = 0.8 start_experience_factor = 0.2"  owner = FIL }
+						create_unit = { division = "name = \"Local Militia\" division_template = \"Local Militia\" start_equipment_factor = 0.8 start_experience_factor = 0.2"  owner = FIL }
+						create_unit = { division = "name = \"Local Militia\" division_template = \"Local Militia\" start_equipment_factor = 0.8 start_experience_factor = 0.2"  owner = FIL }
+						create_unit = { division = "name = \"Local Militia\" division_template = \"Local Militia\" start_equipment_factor = 0.8 start_experience_factor = 0.2"  owner = FIL }
+					}
+					79 = {
+						create_unit = { division = "name = \"Local Militia\" division_template = \"Local Militia\" start_equipment_factor = 0.6 start_experience_factor = 0.2"  owner = FIL }
+						create_unit = { division = "name = \"Local Militia\" division_template = \"Local Militia\" start_equipment_factor = 0.3 start_experience_factor = 0.2"  owner = FIL }
+					}
+					88 = {
+						create_unit = { division = "name = \"Local Militia\" division_template = \"Local Militia\" start_equipment_factor = 0.45 start_experience_factor = 0.2"  owner = FIL }
+						create_unit = { division = "name = \"Local Militia\" division_template = \"Local Militia\" start_equipment_factor = 0.26 start_experience_factor = 0.2"  owner = FIL }
+					}
+					89 = {
+						create_unit = { division = "name = \"Local Militia\" division_template = \"Local Militia\" start_equipment_factor = 0.58 start_experience_factor = 0.2"  owner = FIL }
+						create_unit = { division = "name = \"Local Militia\" division_template = \"Local Militia\" start_equipment_factor = 0.74 start_experience_factor = 0.2"  owner = FIL }
+						create_unit = { division = "name = \"Local Militia\" division_template = \"Local Militia\" start_equipment_factor = 0.63 start_experience_factor = 0.2"  owner = FIL }
+					}
+					95 = {
+						create_unit = { division = "name = \"Local Militia\" division_template = \"Local Militia\" start_equipment_factor = 0.68 start_experience_factor = 0.2"  owner = FIL }
+						create_unit = { division = "name = \"Local Militia\" division_template = \"Local Militia\" start_equipment_factor = 0.62 start_experience_factor = 0.2"  owner = FIL }
+					}
+					174 = {
+						create_unit = { division = "name = \"Local Militia\" division_template = \"Local Militia\" start_equipment_factor = 0.8 start_experience_factor = 0.2"  owner = FIL }
+						create_unit = { division = "name = \"Local Militia\" division_template = \"Local Militia\" start_equipment_factor = 0.8 start_experience_factor = 0.2"  owner = FIL }
+						create_unit = { division = "name = \"Local Militia\" division_template = \"Local Militia\" start_equipment_factor = 0.8 start_experience_factor = 0.2"  owner = FIL }
+						create_unit = { division = "name = \"Local Militia\" division_template = \"Local Militia\" start_equipment_factor = 0.8 start_experience_factor = 0.2"  owner = FIL }
+					}
+					CRL = {
+						transfer_state = 34
+					}
+					EMP = {
+						set_province_controller = 820
+						set_province_controller = 59
+						set_province_controller = 1301
+						set_province_controller = 1002
+						set_province_controller = 1225
+					}
+				}
+				set_global_flag = EMP_senate_total_control
+			}
+			on_deactivate = {
+				clr_global_flag = EMP_senate_total_control
+			}
+		}
+	}
+	
+	side = {
+		id = EMP_emperor_side
+		icon = GFX_bop_valapalpy
+		
+		range = {
+			id = EMP_emperor_low_control
+			min = 0.1
+			max = 0.3
+			modifier = {
+				war_support_factor = 0.05
+				republican_drift = -0.01
+				resistance_activity = 0.05
+			}
+			on_activate = {
+				set_global_flag = EMP_emperor_low_control
+			}
+			on_deactivate = {
+				clr_global_flag = EMP_emperor_low_control
+			}
+		}
+
+		range = {
+			id = EMP_emperor_medium_control
+			min = 0.3
+			max = 0.6
+			modifier = {
+				war_support_factor = 0.1
+				political_power_factor = 0.025
+				republican_drift = -0.05
+				resistance_activity = 0.15
+			}
+			on_activate = {
+				set_global_flag = EMP_emperor_medium_control
+			}
+			on_deactivate = {
+				clr_global_flag = EMP_emperor_medium_control
+			}
+		}
+
+		range = {
+			id = EMP_emperor_high_control
+			min = 0.6
+			max = 0.9
+			modifier = {
+				war_support_factor = 0.15
+				political_power_factor = 0.05
+				republican_drift = -0.2
+				resistance_activity = 0.3
+			}
+			on_activate = {
+				set_global_flag = EMP_emperor_high_control
+			}
+			on_deactivate = {
+				clr_global_flag = EMP_emperor_high_control
+			}
+		}
+
+		range = {
+			id = EMP_emperor_total_control
+			min = 0.9
+			max = 1
+			modifier = {
+				war_support_factor = 0.2
+				political_power_factor = 0.075
+			}
+			on_activate = {
+				set_global_flag = EMP_emperor_total_control
+				hidden_effect = {
+					if = {
+						limit = {
+							NOT = { has_completed_focus = EMP_galactic_wide_domination }
+						}
+						start_civil_war = {
+							ideology = republican
+							size = 0.2
+							#capital = 
+							keep_unit_leaders_trigger = {
+								NOT = {
+									has_trait = rebel_sympathizer
+								}
+							}
+							states_filter = {
+								NOT = {
+									OR = {
+										state = 2
+										state = 3
+										state = 4
+										state = 5
+										state = 6
+										state = 79
+										state = 96
+										state = 73
+										state = 74
+										state = 75
+										state = 15
+										state = 26
+									}
+								}
+							}
+						}
+						else = {
+							
+						}
+					}
+				}
+			}
+			on_deactivate = {
+				clr_global_flag = EMP_emperor_total_control
+			}
+		}
+	}
+	
+	
+	side = {
+		id = EMP_yularen_side
+		icon = GFX_bop_ITA_grand_council_side
+		
+		range = {
+			id = EMP_yularen_low_control
+			min = 0.1
+			max = 0.3
+			modifier = {
+				war_support_factor = 0.01
+				stability_factor = 0.01
+			}
+			on_activate = {
+				
+			}
+			on_deactivate = {
+				
+			}
+		}
+
+		range = {
+			id = EMP_yularen_medium_control
+			min = 0.3
+			max = 0.6
+			modifier = {
+				war_support_factor = 0.02
+				stability_factor = 0.02
+			}
+			on_activate = {
+				
+			}
+			on_deactivate = {
+				
+			}
+		}
+
+		range = {
+			id = EMP_yularen_high_control
+			min = 0.6
+			max = 0.9
+			modifier = {
+				war_support_factor = 0.03
+				stability_factor = 0.03
+			}
+			on_activate = {
+
+			}
+			on_deactivate = {
+				
+			}
+		}
+
+		range = {
+			id = EMP_yularen_total_control
+			min = 0.9
+			max = 1
+			modifier = {
+				war_support_factor = 0.05
+				stability_factor = 0.05
+			}
+			on_activate = {
+				
+			}
+			on_deactivate = {
+				
+			}
+		}
+	}
+	
+	side = {
+		id = EMP_tarkin_side
+		icon = GFX_bop_ITA_grand_council_side
+		
+		range = {
+			id = EMP_tarkin_side_low_control
+			min = -0.3
+			max = -0.1
+			modifier = {
+				political_advisor_cost_factor = 0.1
+			}
+			on_activate = {
+				
+			}
+			on_deactivate = {
+				
+			}
+		}
+
+		range = {
+			id = EMP_tarkin_side_medium_control
+			min = -0.6
+			max = -0.3
+			modifier = {
+				political_advisor_cost_factor = 0.15
+				offensive_war_stability_factor = -0.1
+				war_support_factor = -0.05
+			}
+			on_activate = {
+				
+			}
+			on_deactivate = {
+				
+			}
+		}
+
+		range = {
+			id = EMP_tarkin_side_high_control
+			min = -0.9
+			max = -0.6
+			modifier = {
+				political_advisor_cost_factor = 0.2
+				offensive_war_stability_factor = -0.15
+				war_support_factor = -0.1
+			}
+			on_activate = {
+
+			}
+			on_deactivate = {
+				
+			}
+		}
+
+		range = {
+			id = EMP_tarkin_side_total_control
+			min = -1
+			max = -0.9
+			modifier = {
+				political_advisor_cost_factor = 0.25
+				offensive_war_stability_factor = -0.2
+				war_support_factor = -0.15
+			}
+			on_activate = {
+				clr_country_flag = tarkin_arrested
+				clr_country_flag = tarkin_allegiance
+				set_country_flag = imperial_civil_war_trigger
+			}
+			on_deactivate = {
+				
+			}
+		}
+	}
+}

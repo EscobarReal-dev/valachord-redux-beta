@@ -1,0 +1,597 @@
+mon_cala_delegation = {
+	#ALD_unlock_shollan = {
+	#	fire_only_once = yes
+	#	
+	#	cost = 75
+	#	
+	#	allowed = {
+	#		tag = ALD
+	#	}
+	#	
+	#	visible = { always = yes }
+	#	
+	#	complete_effect = {
+	#		add_naval_commander_role = {
+	#			character = ALD_shollan
+	#			traits = { }
+	#			skill=3
+	#			attack_skill=2
+	#			defense_skill=2
+	#			maneuvering_skill=3
+	#			coordination_skill=3
+	#		}
+	#	}
+	#}
+	ALD_saleucami_secured = {
+		fire_only_once = yes
+		
+		allowed = {
+			tag = ALD
+		}
+		
+		available = {
+			ALD = {
+				controls_state = 162
+			}
+		}
+		
+		visible = { always = yes }
+		
+		complete_effect = {
+			hidden_effect = {
+				load_oob = ALD_mc75_1
+			}
+			custom_effect_tooltip = spawn_mc75_tt
+			
+			if = {
+				limit = { has_dlc = "La Resistance" }
+				create_operative_leader = {
+					name = "Ardo Barodai"
+					GFX = "gfx/leaders/REB/Ardo_Barodai_Operative.png"
+					traits = { operative_infiltrator operative_well_groomed }
+					bypass_recruitment = yes
+					available_to_spy_master = yes
+					nationalities = { MON EMP }
+				}
+			}
+		}
+	}
+	
+	ALD_uyter_secured = {
+		fire_only_once = yes
+		
+		allowed = {
+			tag = ALD
+		}
+		
+		available = {
+			ALD = {
+				controls_state = 215
+			}
+		}
+		
+		visible = { always = yes }
+		
+		complete_effect = {
+			hidden_effect = {
+				load_oob = ALD_mc75_2
+			}
+			custom_effect_tooltip = spawn_mc75_tt
+			
+			add_naval_commander_role = {
+				character = ALD_genkal
+				traits = { }
+				skill=3
+				attack_skill=3
+				defense_skill=3
+				maneuvering_skill=2
+				coordination_skill=2
+			}
+		}
+	}
+	
+	ALD_felucia_secured = {
+		fire_only_once = yes
+		
+		allowed = {
+			tag = ALD
+		}
+		
+		available = {
+			ALD = {
+				controls_state = 140
+			}
+		}
+		
+		visible = { always = yes }
+		
+		complete_effect = {
+			hidden_effect = {
+				load_oob = ALD_mc75_3
+			}
+			custom_effect_tooltip = spawn_mc75_tt
+		}
+	}
+	
+	ALD_kashyyyk_secured = {
+		fire_only_once = yes
+		
+		allowed = {
+			tag = ALD
+		}
+		
+		available = {
+			OR = {
+				ALD = {
+					controls_state = 145
+					controls_state = 144
+					controls_state = 143
+					controls_state = 142
+					controls_state = 141
+				}
+				KAR = {
+					controls_state = 145
+					controls_state = 144
+					controls_state = 143
+					controls_state = 142
+					controls_state = 141
+				}
+			}
+		}
+		
+		visible = { always = yes }
+		
+		complete_effect = {
+			hidden_effect = {
+				load_oob = ALD_mc75_4
+			}
+			custom_effect_tooltip = spawn_mc75_tt
+		}
+	}
+	
+	ALD_honoghr_secured = {
+		fire_only_once = yes
+		
+		allowed = {
+			tag = ALD
+		}
+		
+		available = {
+			ALD = {
+				controls_state = 198
+			}
+		}
+		
+		visible = { always = yes }
+		
+		complete_effect = {
+			hidden_effect = {
+				load_oob = ALD_mc75_5
+			}
+			custom_effect_tooltip = spawn_mc75_tt
+		}
+	}
+	
+	ALD_raxus_prime_secured = {
+		fire_only_once = yes
+		
+		allowed = {
+			tag = ALD
+		}
+		
+		available = {
+			ALD = {
+				controls_state = 230
+			}
+		}
+		
+		visible = { always = yes }
+		
+		complete_effect = {
+			hidden_effect = {
+				load_oob = ALD_mc75_6
+			}
+			custom_effect_tooltip = spawn_mc75_tt
+		}
+	}
+}
+
+inevitable_uprising = {
+
+	MON_uprising = {
+
+		priority = 10
+
+		icon = GFX_decision_thermal_det
+
+		available = {
+			hidden_trigger = { always = no }
+		}
+
+		days_mission_timeout = 365
+
+		fire_only_once = yes
+
+		activation = {
+			#has_country_flag = SPR_spanish_elections_flag
+			NOT = { has_global_flag = mon_cala_uprising }
+		}
+
+		visible = {
+			OR = {
+				tag = ALD
+				tag = EMP
+				tag = MON
+			}
+			NOT = { has_global_flag = mon_cala_uprising }
+		}
+
+		cancel_if_not_visible = yes
+
+		is_good = yes
+
+		timeout_effect = {
+			custom_effect_tooltip = mon_cala_uprising_start
+			# tres paises tem a mesma contagem: so a primeira que zera comeca a guerra
+			hidden_effect = {
+				if = {
+					limit = { NOT = { has_global_flag = mon_cala_uprising_fired } }
+					set_global_flag = mon_cala_uprising_fired
+					EMP = { country_event = moncal.1 }
+					ALD = { country_event = moncal.1 }
+					news_event = moncal.3
+				}
+			}
+		}
+	}
+	
+	MON_recruitment_effort = {
+
+		#Gives temporary manpower buff to Mon Cala
+		icon = GFX_decision_rebel_officer
+
+		allowed = {
+			tag = ALD
+		}
+
+		available = {
+			NOT = {
+				has_country_flag = ALD_inevitable_civil_war_in_progress_flag
+			}
+		}
+
+		cost = 125
+
+		fire_only_once = no
+
+		ai_will_do = {
+			base = 200
+		}
+
+		days_remove = 50
+
+		modifier = {
+			
+		}
+
+		visible = {
+			EMP = {
+				has_completed_focus = EMP_diplomats_to_dac
+			}
+			NOT = { has_global_flag = mon_cala_uprising }
+		}
+
+		complete_effect = {
+			set_country_flag = ALD_inevitable_civil_war_in_progress_flag
+		}
+
+		remove_effect = {
+			custom_effect_tooltip = MON_recruitment_effort_tt
+			hidden_effect = {
+				EMP = {
+					add_days_mission_timeout = {
+						mission = MON_uprising
+						days = -20
+					}
+				}
+				MON = {
+					add_days_mission_timeout = {
+						mission = MON_uprising
+						days = -20
+					}
+				}
+			}
+			add_days_mission_timeout = {
+				mission = MON_uprising
+				days = -20
+			}
+			add_to_variable = {
+				var = global.recruitment_effort
+				value = 1
+			}
+			clr_country_flag = ALD_inevitable_civil_war_in_progress_flag
+		}
+	}
+	
+	MON_raid_supply_depot = {
+
+		icon = GFX_decision_rebel_officer
+
+		allowed = {
+			tag = ALD
+		}
+
+		available = {
+			NOT = {
+				has_country_flag = ALD_inevitable_civil_war_in_progress_flag
+			}
+			
+			custom_trigger_tooltip = {
+				tooltip = check_number_of_raids
+				check_variable = {
+					var = global.supply_depot_raids
+					value = 5
+					compare = less_than
+				}
+			}
+		}
+
+		cost = 90
+
+		fire_only_once = no
+
+		ai_will_do = {
+			base = 200
+		}
+
+		days_remove = 20
+
+		modifier = {
+			
+		}
+
+		visible = {
+			EMP = {
+				has_completed_focus = EMP_diplomats_to_dac
+			}
+			NOT = { has_global_flag = mon_cala_uprising }
+		}
+
+		complete_effect = {
+			set_country_flag = ALD_inevitable_civil_war_in_progress_flag
+		}
+
+		remove_effect = {
+			custom_effect_tooltip = MON_raid_supply_depot_tt
+			hidden_effect = {
+				EMP = {
+					add_days_mission_timeout = {
+						mission = MON_uprising
+						days = -10
+					}
+				}
+				MON = {
+					add_days_mission_timeout = {
+						mission = MON_uprising
+						days = -10
+					}
+				}
+			}
+			add_days_mission_timeout = {
+				mission = MON_uprising
+				days = -10
+			}
+			clr_country_flag = ALD_inevitable_civil_war_in_progress_flag	
+			add_to_variable = {
+				var = global.supply_depot_raids
+				value = 1
+			}
+		}
+	}
+	
+	MON_assassinate_imperial_officer = {
+
+		icon = GFX_decision_category_officer
+
+		allowed = {
+			tag = ALD
+		}
+
+		available = {
+			NOT = {
+				has_country_flag = ALD_inevitable_civil_war_in_progress_flag
+			}
+		}
+
+		cost = 70
+
+		fire_only_once = no
+
+		ai_will_do = {
+			base = 200
+		}
+
+		days_remove = 30
+
+		modifier = {
+			
+		}
+
+		visible = {
+			EMP = {
+				has_completed_focus = EMP_diplomats_to_dac
+			}
+			NOT = { has_global_flag = mon_cala_uprising }
+		}
+
+		complete_effect = {
+			set_country_flag = ALD_inevitable_civil_war_in_progress_flag
+		}
+
+		remove_effect = {
+			army_experience = 5
+			MON = { add_stability = -0.02 }
+			hidden_effect = {
+				EMP = {
+					add_days_mission_timeout = {
+						mission = MON_uprising
+						days = -20
+					}
+				}
+				MON = {
+					add_days_mission_timeout = {
+						mission = MON_uprising
+						days = -20
+					}
+				}
+			}
+			add_days_mission_timeout = {
+				mission = MON_uprising
+				days = -20
+			}
+			clr_country_flag = ALD_inevitable_civil_war_in_progress_flag
+		}
+	}
+	
+	MON_meena_tills_speech = {
+
+		icon = GFX_decision_category_rebel
+
+		allowed = {
+			tag = ALD
+		}
+
+		available = {
+			NOT = {
+				has_global_flag = MON_meena_tills_imprisoned
+				has_country_flag = ALD_inevitable_civil_war_in_progress_flag
+			}
+		}
+
+		cost = 50
+
+		fire_only_once = no
+
+		ai_will_do = {
+			base = 200
+		}
+
+		days_remove = 30
+
+		modifier = {
+			
+		}
+
+		visible = {
+			EMP = {
+				has_completed_focus = EMP_diplomats_to_dac
+			}
+			NOT = { has_global_flag = mon_cala_uprising }
+		}
+
+		complete_effect = {
+			set_country_flag = ALD_inevitable_civil_war_in_progress_flag
+		}
+
+		remove_effect = {
+			MON = { add_war_support = -0.03 }
+			hidden_effect = {
+				EMP = {
+					add_days_mission_timeout = {
+						mission = MON_uprising
+						days = -35
+					}
+				}
+				MON = {
+					add_days_mission_timeout = {
+						mission = MON_uprising
+						days = -35
+					}
+				}
+			}
+			add_days_mission_timeout = {
+				mission = MON_uprising
+				days = -35
+			}
+			clr_country_flag = ALD_inevitable_civil_war_in_progress_flag
+			if = {
+				limit = {
+					NOT = { has_global_flag = MON_meena_tills_first_speech }
+				}
+				set_global_flag = MON_meena_tills_first_speech
+			}
+		}
+
+	}
+	
+	MON_tundra_dowmeia_speech = {
+
+		icon = GFX_decision_category_rebel
+
+		allowed = {
+			tag = ALD
+		}
+
+		available = {
+			NOT = {
+				has_global_flag = MON_tundra_dowmeia_imprisoned
+				has_country_flag = ALD_inevitable_civil_war_in_progress_flag
+			}
+		}
+
+		cost = 35
+
+		fire_only_once = no
+
+		ai_will_do = {
+			base = 200
+		}
+
+		days_remove = 20
+
+		modifier = {
+			
+		}
+
+		visible = {
+			EMP = {
+				has_completed_focus = EMP_diplomats_to_dac
+			}
+			NOT = { has_global_flag = mon_cala_uprising }
+		}
+
+		complete_effect = {
+			set_country_flag = ALD_inevitable_civil_war_in_progress_flag
+		}
+
+		remove_effect = {
+			MON = { add_stability = -0.02 }
+			hidden_effect = {
+				EMP = {
+					add_days_mission_timeout = {
+						mission = MON_uprising
+						days = -20
+					}
+				}
+				MON = {
+					add_days_mission_timeout = {
+						mission = MON_uprising
+						days = -20
+					}
+				}
+			}
+			add_days_mission_timeout = {
+				mission = MON_uprising
+				days = -20
+			}
+			clr_country_flag = ALD_inevitable_civil_war_in_progress_flag
+			if = {
+				limit = {
+					NOT = { has_global_flag = MON_tundra_dowmeia_first_speech }
+				}
+				set_global_flag = MON_tundra_dowmeia_first_speech
+			}
+		}
+
+	}
+}

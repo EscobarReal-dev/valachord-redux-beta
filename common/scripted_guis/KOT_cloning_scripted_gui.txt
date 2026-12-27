@@ -1,0 +1,123 @@
+scripted_gui = {
+
+	KOT_cloning_ui = {
+		context_type = decision_category
+		window_name = "KOT_cloning_decision_ui_window"
+
+		properties = {
+			KOT_cloning_progressbar = {
+				frame = KOT_clone_division_creation_progress_total
+			}
+			KOT_cloning_on_off_button = {
+				frame = KOT_cloning_on_off_button_status
+			}
+		}
+
+		effects = {
+			KOT_cloning_on_off_button_click = {
+				if = {
+					limit = {
+						has_country_flag = KOT_cloning_on_flag
+					}
+					clr_country_flag = KOT_cloning_on_flag
+					set_variable = { var = KOT_cloning_on_off_button_status value = 1 }
+				}
+				else = {
+					set_country_flag = KOT_cloning_on_flag
+					set_variable = { var = KOT_cloning_on_off_button_status value = 2 }
+				}
+				if = {
+					limit = {
+						has_country_leader_with_trait = KOT_opposed_to_cloning_0
+					}
+					swap_ruler_traits = {
+						remove = KOT_opposed_to_cloning_0
+						add = KOT_opposed_to_cloning_1
+					}
+				}
+				else = {
+					swap_ruler_traits = {
+						remove = KOT_opposed_to_cloning_1
+						add = KOT_opposed_to_cloning_0
+					}
+				}
+				if = {
+					limit = {
+						check_variable = {
+							KOT_cloning_labs_size = 0
+						}
+					}
+					if = {
+						limit = {
+							has_idea = KOT_limited_cloning_0
+						}
+						remove_ideas = KOT_limited_cloning_0
+					}
+					else = {
+						add_ideas = KOT_limited_cloning_0
+					}
+				}
+				else_if = {
+					limit = {
+						check_variable = {
+							KOT_cloning_labs_size = 1
+						}
+					}
+					if = {
+						limit = {
+							has_idea = KOT_limited_cloning_1
+						}
+						remove_ideas = KOT_limited_cloning_1
+					}
+					else = {
+						add_ideas = KOT_limited_cloning_1
+					}
+				}
+				else_if = {
+					limit = {
+						check_variable = {
+							KOT_cloning_labs_size = 2
+						}
+					}
+					if = {
+						limit = {
+							has_idea = KOT_limited_cloning_2
+						}
+						remove_ideas = KOT_limited_cloning_2
+					}
+					else = {
+						add_ideas = KOT_limited_cloning_2
+					}
+				}
+				else_if = {
+					limit = {
+						check_variable = {
+							KOT_cloning_labs_size = 3
+						}
+					}
+					if = {
+						limit = {
+							has_idea = KOT_limited_cloning_3
+						}
+						remove_ideas = KOT_limited_cloning_3
+					}
+					else = {
+						add_ideas = KOT_limited_cloning_3
+					}
+				}
+				else = {
+					if = {
+						limit = {
+							has_idea = KOT_limited_cloning_4
+						}
+						remove_ideas = KOT_limited_cloning_4
+					}
+					else = {
+						add_ideas = KOT_limited_cloning_4
+					}
+				}
+			}
+		}
+	}
+}
+

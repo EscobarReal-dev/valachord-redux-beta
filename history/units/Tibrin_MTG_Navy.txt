@@ -1,0 +1,79 @@
+units = {
+	fleet = {
+		name = "Marsheem Fleet"
+		naval_base = 13169 # Tu
+		task_force = {
+			name = "Tibrin Squadron"
+			location = 13169
+			
+			ship = {
+				name = "Nquilitztli Tibrin"
+				definition = heavy_cruiser
+				equipment = {
+					ship_hull_cruiser_2 = {
+						amount = 1
+						owner = TIB
+						version_name = "Marsheem Class"
+					}
+				}
+			}
+			ship = {
+				name = "Icoyoca Sulibran"
+				definition = heavy_cruiser
+				equipment = {
+					ship_hull_cruiser_2 = {
+						amount = 1
+						owner = TIB
+						version_name = "Marsheem Class"
+					}
+				}
+			}
+			ship = {
+				name = "Ixili Angeloyoh"
+				definition = heavy_cruiser
+				equipment = {
+					ship_hull_cruiser_2 = {
+						amount = 1
+						owner = TIB
+						version_name = "Marsheem Class"
+					}
+				}
+			}
+			ship = {
+				name = "Yollotlapa's Pilco"
+				definition = heavy_cruiser
+				equipment = {
+					ship_hull_cruiser_2 = {
+						amount = 1
+						owner = TIB
+						version_name = "Marsheem Class"
+					}
+				}
+			}
+			ship = {
+				name = "Malli Kalikeedan"
+				definition = heavy_cruiser
+				equipment = {
+					ship_hull_cruiser_2 = {
+						amount = 1
+						owner = TIB
+						version_name = "Marsheem Class"
+					}
+				}
+			}
+			ship = {
+				name = "Ishi Mitl"
+				definition = heavy_cruiser
+				equipment = {
+					ship_hull_cruiser_2 = {
+						amount = 1
+						owner = TIB
+						version_name = "Marsheem Class"
+					}
+				}
+			}
+		}
+			
+	}	
+
+}

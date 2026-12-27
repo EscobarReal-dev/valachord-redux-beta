@@ -1,0 +1,23 @@
+air_wings = {
+	"Shapeshifter" = {
+		small_plane_airframe_1 = { owner = "SCA" version_name = "TIE Fighter" amount = 100 }
+	}
+	"Intimidator" = {
+		small_plane_airframe_1 = { owner = "SCA" version_name = "TIE Fighter" amount = 100 }
+	}
+	"Persecutor" = {
+		small_plane_airframe_1 = { owner = "SCA" version_name = "TIE Fighter" amount = 100 }
+	}
+	167 = {
+		small_plane_airframe_1 = {
+			owner = "SCA" version_name = "TIE Fighter" 
+			amount = 68
+		}
+		name = "Shore Squadron"
+		small_plane_cas_airframe_1 = {
+			owner = "SCA" version_name = "TIE/sk Striker" 
+			amount = 100
+		}
+		name = "Omicron Squadron"
+	}
+}

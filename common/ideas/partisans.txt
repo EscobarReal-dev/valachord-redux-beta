@@ -1,0 +1,380 @@
+ideas = {
+
+	country = {
+		PAR_first_guerillas = {
+			name = PAR_first_guerillas
+			picture = first_guerillas
+			allowed = {
+				
+			}
+
+			allowed_civil_war = {
+				
+			}
+			
+			removal_cost = -1
+			
+			modifier = {
+				weekly_manpower = 250
+				army_core_attack_factor	 = 0.15
+				army_core_defence_factor = 0.15
+				army_morale_factor = 0.15
+				surrender_limit = 1
+				send_volunteers_tension = -1
+				send_volunteer_divisions_required = -1
+				send_volunteer_size = 10
+			}
+		}
+
+
+
+		PAR_gerreras_vendetta = {
+			name = PAR_gerreras_vendetta
+			picture = send_volunteers
+			allowed = {
+				
+			}
+
+			allowed_civil_war = {
+				
+			}
+			
+			removal_cost = -1
+			
+			rule = {
+				can_join_factions = no
+				can_access_market = no
+			}
+			
+			modifier = {
+				trade_opinion_factor = -5
+				improve_relations_maintain_cost_factor = 5
+				stability_factor = -0.5
+				war_support_factor = 0.5
+				army_fuel_consumption_factor = 0.05
+				air_fuel_consumption_factor = 0.05
+				navy_fuel_consumption_factor = 0.05
+				
+				research_speed_factor = -0.25
+				political_power_factor = -0.25
+			}
+		}
+
+		PAR_gerreras_revelation = {
+			name = PAR_gerreras_revelation
+			picture = send_volunteers
+			allowed = {
+				
+			}
+
+			allowed_civil_war = {
+				
+			}
+			
+			removal_cost = -1
+					
+			modifier = {
+				stability_factor = 0.1
+				war_support_factor = 0.25
+				research_speed_factor = 0.15
+				political_power_factor = 0.15
+				global_building_slots = 1
+			}
+		}
+
+		PAR_mended_fracture = {
+			name = PAR_mended_fracture
+			picture = mended_fracture
+			allowed = {
+				
+			}
+
+			allowed_civil_war = {
+				
+			}
+			
+			removal_cost = -1
+					
+			modifier = {
+				army_leader_start_level = 1
+				navy_leader_start_level = 1
+				grant_medal_cost_factor = -0.25
+				army_org_factor = 0.1
+				experience_gain_army_factor = 0.1
+			}
+		}
+
+		PAR_cavern_angels = {
+			name = PAR_cavern_angels
+			picture = cavern_angels
+			allowed = {
+				
+			}
+
+			allowed_civil_war = {
+				
+			}
+			
+			removal_cost = -1
+			
+			modifier = {
+				air_ace_generation_chance_factor = 0.2
+				ace_effectiveness_factor = 0.2
+				air_attack_factor = 0.15
+				air_defence_factor = 0.15
+				army_bonus_air_superiority_factor = 0.15
+
+			}
+		}
+
+		PAR_onderonian_roots = {
+			name = PAR_onderonian_roots
+			picture = onderonian_roots
+			allowed = {
+				
+			}
+
+			allowed_civil_war = {
+				
+			}
+			
+			removal_cost = -1
+			
+			modifier = {
+				equipment_capture_factor = 0.5
+				no_supply_grace = 48
+				supply_consumption_factor = -0.2
+				out_of_supply_factor = -0.2
+			}
+		}
+		
+		PAR_first_among_rebellion = {
+			name = PAR_first_among_rebellion
+			picture = first_among_rebellion
+			allowed = {
+				
+			}
+
+			allowed_civil_war = {
+				
+			}
+			
+			removal_cost = -1
+			
+			modifier = {
+				#random buffs
+				political_power_factor = 0.25
+				stability_factor = 0.15
+				war_support_factor = 0.15
+			}
+		}
+		
+		PAR_rebellion_summit = {
+			name = PAR_rebellion_summit
+			picture = rebel_military_good
+			allowed = {
+				
+			}
+
+			allowed_civil_war = {
+				
+			}
+			
+			removal_cost = -1
+			
+			modifier = {
+				lend_lease_tension = -1
+				guarantee_tension = -1
+			}
+
+			targeted_modifier = {
+				tag = EMP
+				attack_bonus_against = 0.1
+			}
+		}
+		
+		PAR_guardians_of_the_whills = {
+			name = PAR_guardians_of_the_whills
+			picture = guardians_of_the_whills
+			allowed = {
+				
+			}
+
+			allowed_civil_war = {
+				
+			}
+			
+			removal_cost = -1
+			
+			modifier = {
+				stability_factor = 0.15
+				political_power_factor = 0.1
+				army_morale_factor = 0.1
+				army_defence_factor = 0.1
+			}
+		}
+		
+		PAR_steelas_dream = {
+			name = PAR_steelas_dream
+			picture = steelas_dream
+			allowed = {
+				
+			}
+
+			allowed_civil_war = {
+				
+			}
+			
+			removal_cost = -1
+			
+			modifier = {
+				industrial_capacity_factory = 0.1
+				industrial_capacity_dockyard = 0.1
+				global_building_slots = 1
+			}
+			targeted_modifier = {
+				tag = EMP
+				attack_bonus_against_cores = 0.15
+				defense_bonus_against = 0.1
+			}
+		}
+		
+		PAR_partisan_soldiery = {
+			name = PAR_partisan_soldiery
+			picture = rebel_officer_salute
+			allowed = {
+				
+			}
+
+			allowed_civil_war = {
+				
+			}
+			
+			removal_cost = -1
+			
+			modifier = {
+				army_attack_factor = 0.1
+				army_defence_factor = 0.1
+				army_speed_factor = 0.1
+				army_strength_factor = 0.1
+			}
+		}
+		PAR_theed_agent = {
+			picture = luthen_spy_network
+			allowed = {
+				
+			}
+
+			allowed_civil_war = {
+				
+			}
+			
+			removal_cost = -1
+			
+			modifier = {
+				weekly_manpower = 300
+				industrial_capacity_factory = 0.15
+				research_speed_factor = 0.25
+				experience_gain_air = 0.05
+			}
+		}
+		PAR_rebellious_daydreams = {
+			picture = resistance_cell
+			allowed = {
+				
+			}
+
+			allowed_civil_war = {
+				
+			}
+			
+			removal_cost = -1
+			
+			modifier = {
+				extra_marine_supply_grace = 48
+				training_time_factor = -0.25
+				heat_attrition_factor = -0.15
+				winter_attrition_factor = -0.15
+			}
+		}
+		PAR_partisan_morals = {
+			picture = first_among_rebellion
+			allowed = {
+				
+			}
+
+			allowed_civil_war = {
+				
+			}
+			
+			removal_cost = -1
+			
+			modifier = {
+				air_superiority_bonus_in_combat = 0.25
+				army_fuel_consumption_factor = -0.15
+				air_fuel_consumption_factor = -0.15
+				experience_gain_air_factor = 0.15
+			}
+		}
+		PAR_gerreras_justice = {
+			picture = gerrera_forever
+			allowed = {
+				
+			}
+
+			allowed_civil_war = {
+				
+			}
+			
+			removal_cost = -1
+			
+			modifier = {
+				special_forces_cap = 0.5
+				terrain_penalty_reduction = 0.15
+				land_night_attack = 0.15
+				air_bombing_targetting = 0.15
+			}
+		}
+		GAR_scrambled_communications = {
+			picture = generic_comlink_broken
+			allowed = {
+				
+			}
+
+			allowed_civil_war = {
+				
+			}
+			
+			removal_cost = -1
+
+			rule = {
+				can_join_factions = no
+			}
+			
+			modifier = {
+				join_faction_tension = 2
+				ai_get_ally_desire_factor = -1000
+				ai_join_ally_desire_factor = -1000
+			}
+		}
+		GAR_neglected_troopers = {
+			picture = stormtrooper_helmet_bad
+			allowed = {
+				
+			}
+
+			allowed_civil_war = {
+				
+			}
+			
+			removal_cost = -1
+			
+			modifier = {
+				army_attack_factor = -0.25
+				army_defence_factor = -0.25
+				army_strength_factor = -0.1
+				attrition = 0.1
+			}
+		}
+	}
+}

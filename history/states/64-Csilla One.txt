@@ -1,0 +1,30 @@
+
+state={
+	id=64
+	name="STATE_64"
+	provinces={
+		73 223 273 404 594 1297 1303 1310 1318 
+	}
+	resources = {
+		steel = 12
+	}
+	history = {
+		owner = CHS
+		add_core_of = CHS
+		buildings = {
+			infrastructure = 5
+			industrial_complex = 3
+			dockyard = 2
+			air_base = 2
+			1297 = {
+				naval_base = 3
+				coastal_bunker = 2
+			}
+		}
+		victory_points = { 223 20 }
+		victory_points = { 1297 5 }
+	}
+	state_category = large_city
+	manpower=8146256
+	buildings_max_level_factor=1.000
+}

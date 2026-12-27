@@ -1,0 +1,223 @@
+﻿l_english:
+ radical:0 "Radical"
+ radical_noun:0 "Radicalism"
+ radical_desc:0 "Radical Regime"
+ republican:0 "Republican"
+ republican_noun:0 "Republicanism"
+ republican_desc:0 "Republican Regime"
+ imperial:0 "Imperial"
+ imperial_noun:0 "Imperialism"
+ imperial_desc:0 "Imperial Regime"
+ neutrality:0 "Neutral"
+ neutrality_noun:0 "Neutralism"
+ neutrality_desc:0 "Neutral Regime"
+ 
+ republican_subtype:0 "Republicanism"
+ republican_subtype_desc:0 "In a republic, people are governed by elected representatives and an elected leader rather than by a monarch."
+ populism:0 "Populism"
+ populism_desc:0 "Populism"
+ centrism:0 "Centrism"
+ centrism_desc:0 "Centrism"
+ jedi_order:0 "Jedi Order"
+ jedi_order_desc:0 "There is no emotion, there is peace.\nThere is no ignorance, there is knowledge.\nThere is no passion, there is serenity.\nThere is no chaos, there is harmony.\nThere is no death, there is the Force."
+ elective_monarchy:0 "Elective Monarchy"
+ elective_monarchy_desc:0 "An elective monarchy is a monarchy ruled by an elected monarch, in contrast to a hereditary monarchy in which the office is automatically passed down as a family inheritance. The manner of election, the nature of candidate qualifications, and the electors vary from case to case."
+ 
+ radical_subtype:0 "Radicalism"
+ radical_subtype_desc:0 "Radicalism"
+ liberation_movement:0 "Liberation Movement"
+ liberation_movement_desc:0 "A liberation movement is an organization or political movement leading a rebellion, or a non-violent social movement, against a colonial power or national government, often seeking independence based on a nationalist identity and an anti-imperialist outlook."
+ workers_guilds:0 "Workers' Guilds"
+ workers_guilds_desc:0 "Workers' Guilds represent the workers and craftsmen."
+ 
+ imperial_subtype:0 "Imperialism"
+ imperial_subtype_desc:0 "An empire is an intergalactic system of geopolitical organization in which various territories and aggregates were collectively constituted underneath a common, centralized executive authority."
+ tarkin_doctrine:0 "Tarkin Doctrine"
+ tarkin_doctrine_desc:0 "The Tarkin Doctrine is rooted in Tarkin's theory of "Rule by Fear"—the contention that overwhelming displays of force, rather than force itself, were the most effective means of maintaining internal security and the loyalty of vassal worlds."
+ stratocracy:0 "Stratocracy"
+ stratocracy_desc:0 "A stratocracy is a system of governance where the military exerts substantial control over aspects of society and the politics of a nation. Stratocracies are often emergency governments where the military is put in command to restore order, but it is also seen by a few as a guiding principle for those who believe in a strong nation and state."
+ corporatism:0 "Corporatism"
+ corporatism_desc:0 "Corporatism is a collectivist political ideology which advocates the organization of society by corporate groups, such as agricultural, labour, military, business, scientific, or guild associations, on the basis of their common interests."
+ technocracy:0 "Technocracy"
+ technocracy_desc:0 "Technocracy is a form of government in which the decision-maker or makers are selected on the basis of their expertise in a given area of responsibility, particularly with regard to scientific or technical knowledge."
+ aristocracy:0 "Aristocracy"
+ aristocracy_desc:0 "Aristocracy is the autocratic government of the Virgillia system in the Koradin sector of the Outer Rim Territories."
+
+ neutrality_subtype:0 "Neutralism"
+ neutrality_subtype_desc:0 "Neutralism"
+ monarchy:0 "Monarchy"
+ monarchy_desc:0 "Monarchy is a form of government in which supreme power is concentrated in the hands of one person, whose decisions are subject to neither external legal restraints nor regularized mechanisms of popular control."
+ despotism:0 "Despotic"
+ despotism_desc:0 "Despotism is a form of government in which a single person rules with absolute power."
+ oligarchy:0 "Oligarchic"
+ oligarchy_desc:0 "Oligarchy is a form of government in which a group of people rule with absolute power."
+ crime_syndicate:0 "Crime Syndicate"
+ crime_syndicate_desc:0 "Crime Syndicate"
+ trade_conglomerate:0 "Trade Conglomerate"
+ trade_conglomerate_desc:0 "Trade Conglomerate"
+ piracy:0 "Piracy"
+ piracy_desc:0 "Piracy"
+ jedi_order_neutral:0 "Jedi Order"
+ jedi_order_neutral_desc:0 "There is no emotion, there is peace.\nThere is no ignorance, there is knowledge.\nThere is no passion, there is serenity.\nThere is no chaos, there is harmony.\nThere is no death, there is the Force."
+ uninhabited:0 "Uninhabited"
+ uninhabited_desc:0 "Uninhabited"
+ 
+ EMP_imperial_party:0 "Office of the Emperor"
+ EMP_republican_party:0 "Imperial Senate"
+ 
+ ALD_republican_party:0 "Alderaanian Resistance"
+ ALD_neutrality_party:0 "House of Organa"
+ 
+ MAS_republican_party:0 "Massassi Group"
+ 
+ CHA_republican_party:0 "Chandrilan Resistance"
+ 
+ CLR_radical_party:0 "Cloud Riders"
+ CLR_neutrality_party:0 "Clan Das"
+ 
+ CHS_neutrality_party:0 "Chiss Syndicure"
+ 
+ BLS_neutrality_party:0 "Black Sun Ruling Council"
+ 
+ PAR_radical_party:0 "Onderonian Corps"
+ PAR_imperial_party:0 "Craven Camp-Dwellers"
+ PAR_neutrality_party:0 "Exiled Pragmatists"
+ PAR_republican_party:0 "Alliance Loyalists"
+ 
+ KOT_republican_party:0 "Kota Loyalists"
+ KOT_imperial_party:0 "Imperial Remnants"
+ KOT_neutrality_party:0 "Apathetic Locals"
+ KOT_radical_party:0 "Radical Elements"
+ 
+ BSP_neutrality_party:0 "Baron Administration"
+ BSP_radical_party:0 "Parliament of Guilds"
+ BSP_imperial_party:0 "Exex"
+ 
+ LOK_neutrality_party:0 "Lok Revenants"
+ 
+ CRI_neutrality_party:0 "Vermillion Clique"
+ CRI_radical_party:0 "Decraniated Mob"
+ CRI_imperial_party:0 "Hylobon Mutineers"
+ CRI_republican_party:0 "Witch Matriarchy"
+ 
+ SPE_republican_party:0 "Phoenix Command"
+ SPE_neutrality_party:0 "Iron Squadron"
+ SPE_imperial_party:0 "Double Agents"
+ SPE_radical_party:0 "Ghost Spectres"
+ 
+ HUT_neutrality_party:0 "Hutt Council"
+ 
+ MIM_radical_party:0 "Mimbanese Guerrillas"
+ 
+ CRL_radical_party:0 "Corellian Resistance"
+ CRL_republican_party:0 "Corellian Resistance"
+ 
+ RYL_radical_party:0 "Free Ryloth Movement"
+ RYL_republican_party:0 "Free Ryloth Movement"
+ 
+ HAP_neutrality_party:0 "Hapan Royal Court"
+ HAP_republican_party:0 "Hapan Council"
+ 
+ VIR_imperial_party:0 "Virgillian Aristocracy"
+ VIR_republican_party:0 "Virgillian Free Alignment"
+ 
+ VIE_imperial_party:0 "Virgillian Aristocracy"
+ VIE_republican_party:0 "Virgillian Free Alignment"
+ 
+ MND_neutrality_party:0 "Exodus Officers"
+ MND_republican_party:0 "Liberation Movement"
+ MND_radical_party:0 "Fang Marauders"
+ MND_imperial_party:0 "Moon Bureaucrats"
+ 
+ GRG_neutrality_party:0 "Band of Fifteen"
+ GRG_radical_party:0 "Spicehuffers"
+ GRG_republican_party:0 "Craven's Spawn"
+ GRG_imperial_party:0 "Takel Loyalists"
+ 
+ CRD_neutrality_party:0 "Aliit Kast"
+ CRD_maul_party_long:0 "Darjetii Prudii Manda"
+ CRD_maul_party:0 "Prudii Manda"
+ CRD_radical_party:0 "Table of the Horns"
+ CRD_republican_party:0 "Governor's Manse"
+ CRD_imperial_party:0 "Plastoid Militia"
+ 
+ MDP_imperial_party:0 "Aliit Saxon"
+ MDP_radical_party:0 "Midnight Beskarii"
+ MDP_republican_party:0 "Sons of the Duchess"
+ MDP_neutrality_party:0 "Old Guard"
+ 
+ PYK_neutrality_party:0 "Pyke Family"
+ 
+ KAM_republican_party:0 "Ruling Council"
+ KAM_neutrality_party:0 "Ruling Council"
+ 
+ FED_republican_party:0 "Trade Federation Council"
+ FED_neutrality_party:0 "Trade Federation Council"
+ 
+ MON_republican_party:0 "Calamari Council"
+ MON_republican_party_long:0 "Mon Calamari Government Council"
+ MON_neutrality_party:0 "Calamari Monarchy"
+ MON_neutrality_party_long:0 "Mon Calamari Monarchy"
+ 
+ MNR_republican_party:0 "Calamari Council"
+ MNR_republican_party_long:0 "Mon Calamari Government Council"
+ MNR_neutrality_party:0 "Calamari Monarchy"
+ MNR_neutrality_party_long:0 "Mon Calamari Monarchy"
+ 
+ KAR_radical_party:0 "Kashyyyk Resistance"
+ KAR_republican_party:0 "Kashyyyk Resistance"
+ 
+ MAL_imperial_party:0 "Imperial Collaborators"
+ MAL_radical_party:0 "Dug Council"
+ MAL_republican_party:0 "Gran Protectorate"
+ MAL_neutrality_party:0 "Gran Protectorate"
+ 
+ NAB_neutrality_party:0 "Royal House of Naboo"
+ NAB_republican_party:0 "Royal Advisory Council"
+ 
+ UTA_radical_party:0 "Utapaun Resistance"
+ UTA_republican_party:0 "Utapaun Committee"
+ UTA_neutrality_party:0 "Pau'an Warriors"
+
+ ORE_imperial_party:0 "Maximus Clique"
+ ORE_radical_party:0 "Epsilon Group"
+ ORE_republican_party:0 "Star Corps Group"
+ ORE_neutrality_party:0 "Magnus Group"
+
+ ZAK_radical_party:0 "Alliance Command"
+ ZAK_neutrality_party:0 "Eternal Clique"
+
+ ZON_radical_party:0 "Sekot"
+ ZON_neutrality_party:0 "Planetary Alliance"
+ ZON_republican_party:0 "Planetary Alliance"
+
+ TOY_neutrality_party:0 "House Tuunko"
+
+ DRO_republican_party:0 "Ruling Committee of Duro"
+ DRO_radical_party:0 "Duro People's Committee"
+
+ JED_radical_party:0 "Jedha Mining Guilds"
+ 
+ BKR_radical_party:0 "Bakuran Resistance"
+ BKR_republican_party:0 "Bakuran Senate"
+ BKR_neutrality_party:0 "Bakuran Senate"
+ 
+ KWN_neutrality_party:0 "Aliit Wren"
+ KWN_republican_party:0 "Owl's Council"
+ KWN_radical_party:0 "Wren Warowls"
+ KWN_imperial_party:0 "Saxon Loyalists"
+ 
+ KLV_neutrality_party:0 "Aliit Kryze"
+ KLV_republican_party:0 "Duchess's Men"
+ KLV_radical_party:0 "Kalevalan Journeymen"
+ KLV_imperial_party:0 "Imperial Appeasers"
+
+ ZZZ_imperial_party:0 "Unclaimed Territories"
+ ZZZ_republican_party:0 "Unclaimed Territories"
+ ZZZ_radical_party:0 "Skeld"
+ ZZZ_neutrality_party:0 "Unclaimed Territories"
+ 
+ YYY_imperial_party:0 ""
+ YYY_republican_party:0 ""
+ YYY_radical_party:0 ""
+ YYY_neutrality_party:0 ""

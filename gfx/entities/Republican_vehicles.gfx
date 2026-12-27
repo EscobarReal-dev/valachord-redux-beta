@@ -1,0 +1,13 @@
+objectTypes = {
+	pdxmesh = {
+		name = "ATAPRepublic_mesh"
+		file = "gfx/models/units/tanks/ATAPsnipertank.mesh"
+
+		animation = { id = "cavalry_idle"			type = "cavalry_camel_idle_animation" }
+		animation = { id = "cavalry_move"			type = "cavalry_camel_moving_animation" }
+		animation = { id = "cavalry_attack"			type = "cavalry_camel_charge_animation" }
+		animation = { id = "cavalry_attack_2"		type = "cavalry_camel_charge_2_animation" }
+		
+		scale = 0.45
+	}
+}

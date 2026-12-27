@@ -1,0 +1,21 @@
+state={
+	id=107
+	name="STATE_107"
+	provinces={
+		214 307 511 581 604 742 993 1056 1194 1196 1201 1207 
+	}
+	history = {
+		owner = ZZZ
+		buildings = {
+			infrastructure = 1
+			581 = {
+				naval_base = 2
+				coastal_bunker = 1
+			}
+		}
+		victory_points = { 581 1 }
+	}
+	manpower=5736
+	state_category=rural
+	buildings_max_level_factor=1.000
+}

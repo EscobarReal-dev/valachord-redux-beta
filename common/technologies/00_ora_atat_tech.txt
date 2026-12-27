@@ -1,0 +1,10 @@
+# marcador invisivel: desbloqueia so o casco do AT-AT para a Outer Rim
+technologies = {
+	ora_atat_chassis = {
+		allow = {
+			always = no
+		}
+
+		enable_equipments = { heavy_tank_chassis_1 }
+	}
+}

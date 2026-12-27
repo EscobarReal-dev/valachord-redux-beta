@@ -1,0 +1,149 @@
+unique_id = achievements_valachord
+
+there_will_be_coffee = {
+	possible = {
+		is_ironman = yes
+		game_rules_allow_achievements = yes
+		original_tag = KOT
+	}
+
+	happened = {
+         has_cosmetic_tag = KOT_republic_remnants
+         has_country_leader = {
+               character = KOT_shack
+        }	
+		has_full_control_of_state = 162
+	}
+}
+
+a_new_hope = {
+	possible = {
+		is_ironman = yes
+		game_rules_allow_achievements = yes
+		original_tag = ALD
+	}
+
+	happened = {
+		has_completed_focus = REB_yavin_gambit 
+	}
+}
+
+phantom_menace = {
+	possible = {
+		is_ironman = yes
+		game_rules_allow_achievements = yes
+		original_tag = CRD
+	}
+
+	happened = {
+         has_cosmetic_tag = CRD_maul_watch
+         has_country_flag = mandalore_formed
+         has_country_leader = {
+               character = CRI_maul
+        }	
+	}
+}
+
+no_disintegrations  = {
+	possible = {
+		is_ironman = yes
+		game_rules_allow_achievements = yes
+		original_tag = MND
+	}
+
+	happened = {
+         has_country_flag = mandalore_formed
+         has_country_leader = {
+               character = BHG_boba
+        }	
+	}
+}
+
+only_the_strongest = {
+	possible = {
+		is_ironman = yes
+		game_rules_allow_achievements = yes
+		OR = {
+			original_tag = MND
+			original_tag = KLV
+			original_tag = CRD
+			original_tag = GRG
+			original_tag = KWN
+		}
+	}
+
+	happened = {
+        has_country_flag = mandalore_formed
+	}
+}
+
+valachordin = {
+	possible = {
+		is_ironman = yes
+		game_rules_allow_achievements = yes
+	}
+
+	happened = {
+		GLE = {
+			is_puppet_of = PAR
+		}
+	}
+}
+
+pressing_the_attack = {
+	possible = {
+		is_ironman = yes
+		game_rules_allow_achievements = yes
+		original_tag = KOT	
+	}
+
+	happened = {
+		controls_state = 149
+		controls_state = 150
+		controls_state = 151
+		controls_state = 152
+		controls_state = 220
+		controls_state = 221
+		controls_state = 222
+	}
+}
+
+the_force_unleashed = {
+	possible = {
+		is_ironman = yes
+		game_rules_allow_achievements = yes
+		original_tag = KOT	
+	}
+
+	happened = {
+		has_country_flag = KOT_kota_kills_vader
+	}
+}
+
+trouble_on_tibrin = {
+	possible = {
+		is_ironman = yes
+		game_rules_allow_achievements = yes
+		original_tag = TIB	
+	}
+
+	happened = {
+		has_full_control_of_state = 254
+	}
+}
+
+honey_sweet_fleet = {
+	possible = {
+		is_ironman = yes
+		game_rules_allow_achievements = yes
+		original_tag = TIB	
+	}
+
+	happened = {
+		has_navy_size = {
+			size > 14
+			type = capital_ship
+			archetype = ship_hull_cruiser
+		}
+	}
+}

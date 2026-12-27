@@ -1,0 +1,152 @@
+EMP_set_kreegyr_trap = { ### 1/15
+	icon = GFX_operations_coup_government
+	map_icon = GFX_operations_coup_government_map
+	name = EMP_set_kreegyr_trap_name
+	desc = EMP_set_kreegyr_trap_desc
+	days = 7
+
+	allowed = {
+		original_tag = EMP
+	}
+	available = { 
+		EMP = {
+			has_completed_focus = EMP_find_axis
+		}
+	}
+	visible = {
+		FROM = {
+			tag = CHA
+		}
+		EMP = {
+			has_completed_focus = EMP_end_the_ox
+			has_country_flag = kreegyr_intel_gathered
+		}
+	}
+	operatives = 1
+
+	# Integer [0-100] - Every operation has a hard requirement of network strength in the target country
+	network_strength = 15
+
+	requirements = { #SCOPE_COUNTRY
+	}
+	
+	equipment = {
+		support_equipment = 500
+	}
+
+	on_start = {  # SCOPE_OPERATION
+		
+	}
+
+	outcome_modifiers = { operation_outcome }
+	cost_modifiers = { operation_cost }
+	risk_modifiers = { operation_risk }
+	outcome_potential = {
+		EMP = {
+			country_event = {
+				id = empire.27
+			}
+		}
+	}
+	risk_chance = 0
+	# outcome is an effect that runs when the operation has completed
+	outcome_execute = { # SCOPE_OPERATION
+		EMP = {
+			country_event = {
+				id = empire.27
+			}
+		}
+	}
+	
+	# This is where all the separate phases are defined
+	# Each phase for an operation may have a single actual phase assigned to it, which is determined here
+	phases = {
+		EMP_rescue_missing_pilot = { base = 33 }
+	}
+	phases = {
+		EMP_interrogate_pilot = { base = 33 }
+	}
+	phases = {
+		EMP_stage_accident = { base = 33 }
+		EMP_feign_interest = { base = 25 }
+	}
+}
+
+EMP_kill_kreegyr = { ### 1/25
+	icon = GFX_operations_coup_government
+	map_icon = GFX_operations_coup_government_map
+	name = EMP_kill_kreegyr_name
+	desc = EMP_kill_kreegyr_desc
+	days = 20
+
+	allowed = {
+		original_tag = EMP
+	}
+	available = { 
+		EMP = {
+			has_completed_focus = EMP_end_the_ox
+			has_country_flag = kreegyr_intel_gathered
+		}
+	}
+	visible = {
+		FROM = {
+			tag = CHA
+		}
+		EMP = {
+			has_completed_focus = EMP_end_the_ox
+			has_country_flag = kreegyr_intel_gathered
+		}
+	}
+	operatives = 1
+
+	# Integer [0-100] - Every operation has a hard requirement of network strength in the target country
+	network_strength = 30
+
+	requirements = { #SCOPE_COUNTRY
+		has_manpower > 1000
+	}
+	
+	equipment = {
+		infantry_equipment = 5000
+		support_equipment = 500		
+	}
+
+	on_start = {  # SCOPE_OPERATION
+		
+	}
+
+	outcome_modifiers = { operation_outcome }
+	cost_modifiers = { operation_cost }
+	risk_modifiers = { operation_risk }
+	outcome_potential = {
+		EMP = {
+			country_event = {
+				id = empire.28
+			}
+		}
+	}
+	risk_chance = 0
+	# outcome is an effect that runs when the operation has completed
+	outcome_execute = { # SCOPE_OPERATION
+		EMP = {
+			country_event = {
+				id = empire.28
+			}
+		}
+	}
+	
+	# This is where all the separate phases are defined
+	# Each phase for an operation may have a single actual phase assigned to it, which is determined here
+	phases = { #infiltration 
+		EMP_plan_a_trap = {
+			base = 33
+		}
+		EMP_inform_spellhaus = { base = 33 } 
+	}
+	phases = {
+		EMP_set_the_trap = { base = 33 }
+	}
+	phases = { 
+		EMP_wait_for_kreegyr = { base = 25 }
+	}
+}

@@ -1,0 +1,104 @@
+spriteTypes = {
+		frameAnimatedSpriteType = {
+			name = "GFX_MND_gauntlet_krownest_anim"
+			texturefile = "gfx/interface/decisions/scripted_ui_bgs/MND_gauntlet_krownest.dds"
+			noOfFrames = 11
+			animation_rate_fps = 24
+			looping = yes
+			play_on_show = yes
+			pause_on_loop = 3.0
+			alwaystransparent = yes
+		}
+		frameAnimatedSpriteType = {
+			name = "GFX_MND_gauntlet_gargon_anim"
+			texturefile = "gfx/interface/decisions/scripted_ui_bgs/MND_gauntlet_gargon.dds"
+			noOfFrames = 30
+			animation_rate_fps = 24
+			looping = yes
+			play_on_show = yes
+			pause_on_loop = 3.0
+			alwaystransparent = yes
+		}
+		frameAnimatedSpriteType = {
+			name = "GFX_MND_gauntlet_concordia_anim"
+			texturefile = "gfx/interface/decisions/scripted_ui_bgs/MND_gauntlet_concordia.dds"
+			noOfFrames = 24
+			animation_rate_fps = 24
+			looping = yes
+			play_on_show = yes
+			pause_on_loop = 3.0
+			alwaystransparent = yes
+		}
+		frameAnimatedSpriteType = {
+			name = "GFX_MND_gauntlet_kalevala_anim"
+			texturefile = "gfx/interface/decisions/scripted_ui_bgs/MND_gauntlet_kalevala.dds"
+			noOfFrames = 20
+			animation_rate_fps = 24
+			looping = yes
+			play_on_show = yes
+			pause_on_loop = 3.0
+			alwaystransparent = yes
+		}
+		frameAnimatedSpriteType = {
+			name = "GFX_MND_gauntlet_mandalore_anim"
+			texturefile = "gfx/interface/decisions/scripted_ui_bgs/MND_gauntlet_mandalore.dds"
+			noOfFrames = 16
+			animation_rate_fps = 24
+			looping = yes
+			play_on_show = yes
+			pause_on_loop = 3.0
+			alwaystransparent = yes
+		}
+		spriteType = {
+			name = "GFX_gui_mandalore_space_bg"
+			texturefile = "gfx/interface/decisions/scripted_ui_bgs/mandalore_space_bg.dds"
+		}
+		spriteType = {
+			name = "GFX_gui_concordia"
+			texturefile = "gfx/interface/decisions/scripted_ui_bgs/concordia.png"
+		}
+		spriteType = {
+			name = "GFX_gui_kalevala"
+			texturefile = "gfx/interface/decisions/scripted_ui_bgs/kalevala.png"
+		}
+		spriteType = {
+			name = "GFX_gui_krownest"
+			texturefile = "gfx/interface/decisions/scripted_ui_bgs/krownest.png"
+		}
+		spriteType = {
+			name = "GFX_gui_mandalore"
+			texturefile = "gfx/interface/decisions/scripted_ui_bgs/mandalore.png"
+		}
+		spriteType = {
+			name = "GFX_gui_concord_dawn"
+			texturefile = "gfx/interface/decisions/scripted_ui_bgs/concord_dawn.png"
+		}
+		spriteType = {
+			name = "GFX_gui_gargon"
+			texturefile = "gfx/interface/decisions/scripted_ui_bgs/gargon.png"
+		}
+		spriteType = {
+			name = "GFX_gui_concordia_highlighted"
+			texturefile = "gfx/interface/decisions/scripted_ui_bgs/concordia_highlighted.png"
+		}
+		spriteType = {
+			name = "GFX_gui_kalevala_highlighted"
+			texturefile = "gfx/interface/decisions/scripted_ui_bgs/kalevala_highlighted.png"
+		}
+		spriteType = {
+			name = "GFX_gui_krownest_highlighted"
+			texturefile = "gfx/interface/decisions/scripted_ui_bgs/krownest_highlighted.png"
+		}
+		spriteType = {
+			name = "GFX_gui_mandalore_highlighted"
+			texturefile = "gfx/interface/decisions/scripted_ui_bgs/mandalore_highlighted.png"
+		}
+		spriteType = {
+			name = "GFX_gui_concord_dawn_highlighted"
+			texturefile = "gfx/interface/decisions/scripted_ui_bgs/concord_dawn_highlighted.png"
+		}
+		spriteType = {
+			name = "GFX_gui_gargon_highlighted"
+			texturefile = "gfx/interface/decisions/scripted_ui_bgs/gargon_highlighted.png"
+		}
+}

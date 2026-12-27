@@ -1,0 +1,21 @@
+state = {
+	id = 246
+	name = "STATE_246"
+	provinces = {
+		13062 13063 13064 13065 13066 13067 13068
+	}
+	resources = {
+		
+	}
+	history = {
+		owner = HAP
+		add_core_of = HAP
+		buildings = {
+
+		}
+		victory_points = { 13068 1 }
+	}
+	manpower = 623471
+	state_category = rural
+	buildings_max_level_factor = 1.000
+}

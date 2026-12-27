@@ -1,0 +1,802 @@
+focus_tree = {
+	id = gargon
+	
+	country = {
+		factor = 0
+		modifier = {
+			add = 50
+			tag = GRG
+		}
+	}
+	continuous_focus_position = {
+		x = 80
+		y = 1800
+	}
+
+    ###   POLITICAL BRANCH   ###
+
+	focus = {
+		id = GRG_violescent_anarchy
+		icon = GFX_goal_violescent_anarchy
+		x = 4
+		y = 0
+		cost = 8
+		search_filters = { FOCUS_FILTER_POLITICAL }
+
+		ai_will_do = {
+			factor = 500
+		}
+		
+		completion_reward = {
+			add_political_power = 150
+		}
+	}
+
+	focus = {
+		id = GRG_disperse_phobium_gangs
+		icon = GFX_goal_valachord_generic_production
+		x = -1
+		y = 1
+		cost = 8
+		search_filters = { FOCUS_FILTER_INDUSTRY }
+		relative_position_id = GRG_violescent_anarchy
+
+        prerequisite = { focus = GRG_violescent_anarchy }
+
+		ai_will_do = {
+			factor = 500
+		}
+		
+		completion_reward = {
+			add_resource = {
+				type = steel
+				amount = 12
+				state = 253
+			}
+			add_stability = 0.1
+		}
+	}
+
+	focus = {
+		id = GRG_reopen_spice_vaults
+		icon = GFX_goal_generic_spice_crate
+		x = 1
+		y = 1
+		cost = 8
+		search_filters = {  }
+		relative_position_id = GRG_violescent_anarchy
+
+        prerequisite = { focus = GRG_violescent_anarchy }
+
+		ai_will_do = {
+			factor = 500
+		}
+		completion_reward = {
+			add_ideas = GRG_gorgon_spice_vaults
+		}
+	}
+
+	focus = {
+		id = GRG_saxons_overstep
+		icon = GFX_goal_flag_burning_empire
+		x = 0
+		y = 2
+		cost = 8
+		search_filters = { FOCUS_FILTER_POLITICAL }
+		relative_position_id = GRG_violescent_anarchy
+
+        prerequisite = { focus = GRG_violescent_anarchy }
+        prerequisite = { focus = GRG_disperse_phobium_gangs }
+        prerequisite = { focus = GRG_reopen_spice_vaults }
+
+		ai_will_do = {
+			factor = 500
+		}
+		
+		available = {
+			MDP = {
+				or = {
+					has_completed_focus = MDP_raid_on_concord_dawn
+					has_completed_focus = MDP_quarantine_the_protectors
+				}
+			}
+		}
+
+		# In case the event is supposed to fire when you select the focus rather than on its completion
+		# select_effect = {
+		# 	country_event = {
+		# 		id = gargon_focus_events.1
+		# 		days = 28
+		# 	}
+		# }
+		
+		completion_reward = {
+			country_event = {
+				id = gargon_focus_events.1
+				hours = 1
+			}
+			add_timed_idea = {
+				idea = GRG_gargon_free_system_fever
+				days = 730
+			}
+		}
+	}
+
+    ###   CHOPAA BRANCH   ###    
+
+	focus = {
+		id = GRG_one_eyed_kingpin
+		icon = GFX_goal_chopaa_notimo_bust
+		x = -2
+		y = 3
+		cost = 8
+		search_filters = { FOCUS_FILTER_POLITICAL }
+		relative_position_id = GRG_violescent_anarchy
+
+        prerequisite = { focus = GRG_saxons_overstep }
+
+        mutually_exclusive = { focus = GRG_mandalorians_of_old }
+
+		ai_will_do = {
+			base = 0
+			modifier = {
+				add = 500
+				has_game_rule = {
+					rule = GRG_ai_behavior
+					option = DEFAULT
+				}
+			}
+		}
+
+		completion_reward = {
+			set_cosmetic_tag = GRG_notimo_legion
+			promote_character = GRG_chopaa_notimo
+			show_unit_leaders_tooltip = GRG_kleef
+			show_unit_leaders_tooltip = GRG_drexl_roosh
+			set_country_flag = GRG_one_eyed_kingpin_heros_unlocked
+
+			custom_effect_tooltip = available_political_advisor
+			show_ideas_tooltip = GRG_kleef_advisor
+			show_ideas_tooltip = GRG_drexl_roosh_advisor
+			
+			set_country_flag = MANDO_GRG_chopaa_notimo_path
+		}
+	}
+
+	focus = {
+		id = GRG_haven_for_vagabonds
+		icon = GFX_goal_haven_for_vagabonds
+		x = -3
+		y = 4
+		cost = 8
+		search_filters = { FOCUS_FILTER_POLITICAL }
+		relative_position_id = GRG_violescent_anarchy
+
+        prerequisite = { focus = GRG_one_eyed_kingpin }
+
+		ai_will_do = {
+			factor = 500
+		}
+		
+		completion_reward = {
+			swap_ideas = {
+				remove_idea = GRG_violescent_anarchy_spirit
+				add_idea = GRG_wayfarer_stop
+			}
+		}
+	}
+
+	focus = {
+		id = GRG_shadow_of_crusaders
+		icon = GFX_goal_shadow_of_the_crusaders
+		x = -1
+		y = 4
+		cost = 8
+		search_filters = { FOCUS_FILTER_MANDALORIAN_LEGITIMACY }
+		relative_position_id = GRG_violescent_anarchy
+
+        prerequisite = { focus = GRG_one_eyed_kingpin }
+
+		ai_will_do = {
+			factor = 500
+		}
+		completion_reward = {
+			add_power_balance_value = {
+				id = GRG_LEGIT_power_balance
+				value = 0.05
+			}
+			MANDO_claim_all_mandalorian_worlds = yes
+			GRG_chopaa_notimo = {
+				add_country_leader_trait = criminal_crusader
+			}
+		}
+	}
+
+	focus = {
+		id = GRG_seize_rival_turf
+		icon = GFX_goal_valachord_generic_production
+		x = -4
+		y = 5
+		cost = 8
+		search_filters = { FOCUS_FILTER_INDUSTRY }
+		relative_position_id = GRG_violescent_anarchy
+
+        prerequisite = { focus = GRG_haven_for_vagabonds }
+
+		ai_will_do = {
+			factor = 500
+		}
+
+		completion_reward = {
+			253 = {
+				add_extra_state_shared_building_slots = 3
+				add_building_construction = {
+					type = arms_factory
+					level = 2
+				}
+				add_building_construction = {
+					type = industrial_complex
+					level = 1
+				}
+			}
+		}
+	}
+
+	focus = {
+		id = GRG_black_sun_connections
+		icon = GFX_goal_black_sun_connections
+		x = -2
+		y = 5
+		cost = 8
+		search_filters = { FOCUS_FILTER_POLITICAL }
+		relative_position_id = GRG_violescent_anarchy
+
+        prerequisite = { focus = GRG_haven_for_vagabonds }
+
+		ai_will_do = {
+			factor = 5
+		}
+
+		completion_reward = {
+			diplomatic_relation = {
+				country = BLS
+				relation = non_aggression_pact
+			}
+			diplomatic_relation = {
+				country = BLS
+				relation = military_access
+			}
+			add_timed_idea = {
+				idea = GRG_black_sun_dealings
+				years = 1
+			}
+		}
+	}
+
+	focus = {
+		id = GRG_establish_merc_network
+		icon = GFX_goal_establish_mercenary_network_grg
+		x = -3
+		y = 6
+		cost = 8
+		search_filters = { FOCUS_FILTER_MANPOWER }
+		relative_position_id = GRG_violescent_anarchy
+
+        prerequisite = { focus = GRG_seize_rival_turf }
+
+		ai_will_do = {
+			factor = 500
+		}
+		
+		available = {
+		}
+		
+		completion_reward = {
+			unlock_decision_category_tooltip = bounty_hunter_hiring
+			set_country_flag = GRG_unlocked_bounty_hunter_hiring
+			set_rule = {
+				can_send_volunteers = yes
+			}
+		}
+	}
+
+	focus = {
+		id = GRG_pirate_king_dealings
+		icon = GFX_goal_generic_yt-1300
+		x = -1
+		y = 6
+		cost = 8
+		search_filters = {  }
+		relative_position_id = GRG_violescent_anarchy
+
+        prerequisite = { focus = GRG_black_sun_connections }
+
+		ai_will_do = {
+			factor = 500
+		}
+
+		completion_reward = {
+			# i dont know how to do this im not gonna lie #
+			add_equipment_to_stockpile = {
+				type = convoy
+				amount = 15
+			}
+			custom_effect_tooltip = GRG_pirate_king_tt
+			hidden_effect = {
+				create_ship = {
+					type = ship_hull_cruiser_1
+					equipment_variant = "Ubrikkian Class"
+					creator = HUT
+					name = "Spicesong"
+				}
+				create_ship = {
+					type = ship_hull_cruiser_1
+					equipment_variant = "Ubrikkian Class"
+					creator = HUT
+					name = "Drunken Gungan"
+				}
+				create_ship = {
+					type = ship_hull_cruiser_1
+					equipment_variant = "Ubrikkian Class"
+					creator = HUT
+					name = "Shame of Gargon"
+				}
+				create_ship = {
+					type = ship_hull_light_1
+					equipment_variant = "Crusader Class"
+					creator = HUT
+					name = "Bando Gora"
+				}
+			}
+		}
+	}
+
+	focus = {
+		id = GRG_send_forth_the_legions
+		icon = GFX_goal_befriend_notimo
+		x = -1
+		y = 7
+		cost = 8
+		search_filters = { FOCUS_FILTER_MANPOWER }
+		relative_position_id = GRG_violescent_anarchy
+
+        prerequisite = { focus = GRG_pirate_king_dealings }
+
+		ai_will_do = {
+			factor = 500
+		}
+
+		completion_reward = {
+			custom_effect_tooltip = GRG_send_legions_tt
+			hidden_effect = {
+				division_template = {
+					name = "Notimo's Legionnaires"
+					division_names_group = GRG_LEGIONARY_01
+					
+					regiments = {
+						irregular_infantry = { x = 0 y = 0 }
+						irregular_infantry = { x = 0 y = 1 }
+						irregular_infantry = { x = 0 y = 2 }
+						
+						irregular_infantry = { x = 1 y = 0 }
+						irregular_infantry = { x = 1 y = 1 }
+					}
+				}
+				capital_scope = {
+					create_unit = {
+						division = "division_template = \"Notimo's Legionnaires\" start_experience_factor = 0.3 start_equipment_factor = 1"
+						owner = ROOT
+						#prioritize_location = province_id # optional
+						count = 8
+					}
+				}
+			}
+		}
+	}
+
+    ###   NAM BRANCH   ###
+
+	focus = {
+		id = GRG_mandalorians_of_old
+		icon = GFX_goal_nam_beroya_bust
+		x = 2
+		y = 3
+		cost = 8
+		search_filters = { FOCUS_FILTER_POLITICAL }
+		relative_position_id = GRG_violescent_anarchy
+
+        prerequisite = { focus = GRG_saxons_overstep }
+
+        mutually_exclusive = { focus = GRG_one_eyed_kingpin }
+		
+		ai_will_do = {
+			base = 0
+			modifier = {
+				add = 1000
+				has_game_rule = {
+					rule = GRG_ai_behavior
+					option = NEUTRAL_BEROYA
+				}
+			}
+		}
+		
+		completion_reward = {
+			set_cosmetic_tag = GRG_clan_beroya
+			add_country_leader_role = {
+				character = GRG_nam_beroya
+				promote_leader = yes
+				country_leader = {
+					ideology = neutrality_subtype
+					traits = { }
+				}
+			}
+			set_party_name = {
+				ideology = neutrality
+				long_name = "Aliit Beroya"
+				name = "Aliit Beroya"
+			}
+			show_unit_leaders_tooltip = GRG_vera_beroya
+			custom_effect_tooltip = available_political_advisor
+			show_ideas_tooltip = MND_vera_beroya_advisor
+			set_country_flag = GRG_vera_beroya_unlocked
+			hidden_effect = {
+				retire_character = GRG_chopaa_notimo
+				retire_character = GRG_mob_rule
+			}
+			set_country_flag = MANDO_GRG_nam_beroya_path
+		}
+	}
+
+	focus = {
+		id = GRG_memories_of_unifer
+		icon = GFX_goal_memories_of_the_uniter
+		x = 1
+		y = 4
+		cost = 8
+		search_filters = { FOCUS_FILTER_MANDALORIAN_LEGITIMACY }
+		relative_position_id = GRG_violescent_anarchy
+
+        prerequisite = { focus = GRG_mandalorians_of_old }
+
+		ai_will_do = {
+			factor = 500
+		}
+	
+		completion_reward = {
+			add_power_balance_value = {
+				id = GRG_LEGIT_power_balance
+				value = 0.05
+			}
+			MANDO_claim_all_mandalorian_worlds = yes
+			GRG_nam_beroya = {
+				add_country_leader_trait = agas_heir
+			}
+		}
+	}
+
+	focus = {
+		id = GRG_expel_criminal_elements
+		icon = GFX_goal_expel_criminal_elements
+		x = 3
+		y = 4
+		cost = 8
+		search_filters = { FOCUS_FILTER_POLITICAL }
+		relative_position_id = GRG_violescent_anarchy
+
+        prerequisite = { focus = GRG_mandalorians_of_old }
+
+		ai_will_do = {
+			factor = 500
+		}
+		
+		completion_reward = {
+			swap_ideas = {
+				remove_idea = GRG_violescent_anarchy_spirit
+				add_idea = GRG_lawman_society
+			}
+		}
+	}
+
+	focus = {
+		id = GRG_end_gargon_serfdom
+		icon = GFX_goal_end_grg_serfdom
+		x = 2
+		y = 5
+		cost = 8
+		search_filters = {  }
+		relative_position_id = GRG_violescent_anarchy
+
+        prerequisite = { focus = GRG_expel_criminal_elements }
+
+		ai_will_do = {
+			factor = 500
+		}
+
+		completion_reward = {
+			add_timed_idea = {
+				idea = GRG_spice_serfdom_ended
+				years = 1
+			}
+			add_manpower = 50000
+			custom_effect_tooltip = generic_skip_one_line_tt
+			swap_ideas = {
+				add_idea = civilian_economy
+				remove_idea = idea_grg_spice_monopoly
+			}
+			set_country_flag = GRG_hide_spice_monopoly
+		}
+	}
+
+	focus = {
+		id = GRG_convert_spice_refineries
+		icon = GFX_goal_imperial_refinery
+		x = 4
+		y = 5
+		cost = 8
+		search_filters = { FOCUS_FILTER_INDUSTRY }
+		relative_position_id = GRG_violescent_anarchy
+
+        prerequisite = { focus = GRG_expel_criminal_elements }
+
+		ai_will_do = {
+			factor = 500
+		}
+
+		completion_reward = {
+			every_state = {
+				limit = {
+					state = 253
+				}
+				BUILD_FACTORIES_CIVILIAN_3_STATE_DECMOD = yes
+			}
+		}
+	}
+
+	focus = {
+		id = GRG_assemble_the_liberators
+		icon = GFX_goal_generic_vcx_100
+		x = 1
+		y = 6
+		cost = 8
+		search_filters = {  }
+		relative_position_id = GRG_violescent_anarchy
+
+        prerequisite = { focus = GRG_end_gargon_serfdom }
+
+		ai_will_do = {
+			factor = 500
+		}
+
+		completion_reward = {
+			253 = {
+				add_extra_state_shared_building_slots = 2
+				add_building_construction = {
+					type = dockyard
+					level = 2
+				}
+			}
+			add_equipment_to_stockpile = {
+				type = floating_harbor_equipment
+				amount = 3
+			}
+			add_equipment_to_stockpile = {
+				type = convoy
+				amount = 20
+			}
+			custom_effect_tooltip = GRG_liberators_tt
+			hidden_effect = {
+				create_ship = {
+					type = ship_hull_submarine_1
+					equipment_variant = "YT-1300 Freighter"
+					creator = HUT
+					name = "Plunderer"
+				}
+				create_ship = {
+					type = ship_hull_submarine_1
+					equipment_variant = "YT-1300 Freighter"
+					creator = HUT
+					name = "Sweetspice"
+				}
+				create_ship = {
+					type = ship_hull_submarine_1
+					equipment_variant = "YT-1300 Freighter"
+					creator = HUT
+					name = "Fool's Beskar"
+				}
+				create_ship = {
+					type = ship_hull_submarine_1
+					equipment_variant = "YT-1300 Freighter"
+					creator = HUT
+					name = "Talon's Cards"
+				}
+			}
+		}
+	}
+
+	focus = {
+		id = GRG_warriors_for_hire
+		icon = GFX_goal_warriors_for_hire_grg
+		x = 3
+		y = 6
+		cost = 8
+		search_filters = { FOCUS_FILTER_MANPOWER }
+		relative_position_id = GRG_violescent_anarchy
+
+        prerequisite = { focus = GRG_convert_spice_refineries }
+
+		ai_will_do = {
+			factor = 500
+		}
+
+		completion_reward = {
+			unlock_decision_category_tooltip = GRG_mandalorian_services_cat
+			set_country_flag = GRG_unlocked_mandalorian_services_cat
+		}
+	}
+
+	focus = {
+		id = GRG_call_for_beroya_banners
+		icon = GFX_goal_befriend_beroya
+		x = 1
+		y = 7
+		cost = 8
+		search_filters = { FOCUS_FILTER_MANPOWER }
+		relative_position_id = GRG_violescent_anarchy
+
+        prerequisite = { focus = GRG_assemble_the_liberators }
+
+		ai_will_do = {
+			factor = 500
+		}
+
+		completion_reward = {
+			custom_effect_tooltip = GRG_call_banners_tt
+			hidden_effect = {
+				division_template = {
+					name = "Beroya Banneret"
+					division_names_group = GRG_BANNERS_03
+
+					regiments = {
+						beskar_commando = { x = 0 y = 0 }
+						beskar_commando = { x = 0 y = 1 }
+						beskar_commando = { x = 0 y = 2 }
+						
+						beskar_commando = { x = 1 y = 0 }
+						beskar_commando = { x = 1 y = 1 }
+						beskar_commando = { x = 1 y = 2 }
+					}
+					support = {
+						recon = { x = 0 y = 0 }
+					}
+				}
+				capital_scope = {
+					create_unit = {
+						division = "division_template = \"Beroya Banneret\" start_experience_factor = 0.5 start_equipment_factor = 1"
+						owner = ROOT
+						#prioritize_location = province_id # optional
+						count = 2
+					}
+				}
+				division_template = {
+					name = "Beroya Levy"
+					division_names_group = GRG_MIL_02
+
+					regiments = {
+						militia = { x = 0 y = 0 }
+						militia = { x = 0 y = 1 }
+						militia = { x = 0 y = 2 }
+						
+						militia = { x = 1 y = 0 }
+					}
+				}
+				capital_scope = {
+					create_unit = {
+						division = "division_template = \"Beroya Levy\" start_experience_factor = 0.1 start_equipment_factor = 1"
+						owner = ROOT
+						#prioritize_location = province_id # optional
+						count = 4
+					}
+				}
+			}
+		}
+	}
+
+    ###   SHARED FOCUSES   ###
+
+	focus = {
+		id = GRG_last_heroes_of_gargon
+		icon = GFX_goal_last_heroes_of_gargon
+		x = 0
+		y = 5
+		cost = 8
+		search_filters = { FOCUS_FILTER_MANDALORIAN_LEGITIMACY FOCUS_FILTER_ANNEXATION }
+		relative_position_id = GRG_violescent_anarchy
+
+        prerequisite = { focus = GRG_memories_of_unifer focus = GRG_shadow_of_crusaders }
+
+		ai_will_do = {
+			factor = 1000
+		}
+
+		available = {
+			has_army_manpower = {
+				size > 99999
+			}
+			has_political_power > 199
+			has_country_flag = can_civil_war
+			NOT = {
+				has_global_flag = mandalore_provoked
+			}
+		}
+
+		completion_reward = {
+			MDP = {
+				country_event = {
+					id = gargon_focus_events.2
+					days = 1
+				}
+			}
+			set_global_flag = mandalore_provoked
+			add_power_balance_value = {
+				id = GRG_LEGIT_power_balance
+				value = 0.15
+			}
+			add_political_power = -200
+			custom_effect_tooltip = MND_heirs_to_the_duchess_reward_tt
+			hidden_effect = {
+				division_template = {
+					name = "Gargon Instigators"
+
+					regiments = {
+						beskar_commando = { x = 0 y = 0 }
+						beskar_commando = { x = 0 y = 1 }
+						beskar_commando = { x = 0 y = 2 }
+						
+						beskar_commando = { x = 1 y = 0 }
+						beskar_commando = { x = 1 y = 1 }
+						beskar_commando = { x = 1 y = 2 }
+					}
+					support = {
+						recon = { x = 0 y = 0 }
+					}
+				}
+				capital_scope = {
+					create_unit = {
+						division = "division_template = \"Gargon Instigators\" start_experience_factor = 0.3 start_equipment_factor = 1"
+						owner = ROOT
+						#prioritize_location = province_id # optional
+						count = 3
+					}
+				}
+			}
+			add_ideas = vode_an
+		}
+	}
+
+	focus = {
+		id = GRG_noblest_shroud
+		icon = GFX_goal_noblest_shroud
+		x = 0
+		y = 8
+		cost = 8
+		search_filters = { FOCUS_FILTER_POLITICAL }
+		relative_position_id = GRG_violescent_anarchy
+
+        prerequisite = { focus = GRG_call_for_beroya_banners focus = GRG_send_forth_the_legions }
+
+		ai_will_do = {
+			factor = 1000
+		}
+		available = {
+			has_country_flag = mandalore_formed
+		}
+		completion_reward = {
+			add_ideas = GRG_longshot_victory
+			load_focus_tree = united_mandalore
+		}
+	}
+
+    ###   GENERIC ARMY BRANCH   ###	
+	shared_focus = mandalorian_generic_disciplining_the_marauders
+	shared_focus = mandalorian_generic_restore_the_ancient_fleet
+}

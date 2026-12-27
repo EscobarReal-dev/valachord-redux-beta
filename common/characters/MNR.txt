@@ -1,0 +1,132 @@
+# Ackbar como lider da Mon Cala unida (o ALD_gial_ackbar dos rebeldes continua separado)
+characters = {
+	MNR_gial_ackbar = {
+		name = "Gial Ackbar"
+		portraits = {
+			civilian = {
+				large = "gfx/leaders/REB/Gial_Ackbar.png"
+				small = "gfx/interface/ideas/ALD/Minister_Ackbar.png"
+			}
+		}
+	}
+	MNR_nossor_ri = {
+		name = "Nossor Ri"
+		portraits = {
+			civilian = {
+				large = "gfx/leaders/Generics/Generic_Quarren_Gray.png"
+				small = "gfx/interface/ideas/Minister_Generic_Quarren_1.png"
+			}
+		}
+	}
+	MNR_kelkaa_doru = {
+		name = "Kelkaa Doru"
+		portraits = {
+			army = {
+				large = "gfx/leaders/MON/Generic_Mon_Calamari_4.png"
+				small = "gfx/interface/ideas/Minister_Generic_Calamari_4.png"
+			}
+		}
+		field_marshal = {
+			traits = { land_clonewars_veteran organizer }
+			skill = 3
+			attack_skill = 2
+			defense_skill = 4
+			planning_skill = 3
+			logistics_skill = 2
+		}
+	}
+	MNR_vessik_tol = {
+		name = "Vessik Tol"
+		portraits = {
+			army = {
+				large = "gfx/leaders/Generics/Generic_Quarren_Blue.png"
+				small = "gfx/interface/ideas/Minister_Generic_Quarren_2.png"
+			}
+		}
+		corps_commander = {
+			traits = { commando naval_invader }
+			skill = 3
+			attack_skill = 3
+			defense_skill = 2
+			planning_skill = 2
+			logistics_skill = 3
+		}
+	}
+	MNR_orrun_desh = {
+		name = "Orrun Desh"
+		portraits = {
+			army = {
+				large = "gfx/leaders/Generics/Generic_Quarren_Red.png"
+				small = "gfx/interface/ideas/Minister_Generic_Quarren_1.png"
+			}
+		}
+		corps_commander = {
+			traits = { trait_reckless trickster }
+			skill = 2
+			attack_skill = 3
+			defense_skill = 1
+			planning_skill = 2
+			logistics_skill = 2
+		}
+	}
+	MNR_verrack = {
+		name = "Verrack"
+		portraits = {
+			navy = {
+				large = "gfx/leaders/MON/Generic_Mon_Calamari_1.png"
+				small = "gfx/interface/ideas/Minister_Generic_Calamari_1.png"
+			}
+		}
+		navy_leader = {
+			traits = { navy_clonewars_veteran superior_tactician }
+			skill = 4
+			attack_skill = 3
+			defense_skill = 4
+			maneuvering_skill = 3
+			coordination_skill = 3
+		}
+	}
+	MNR_perit = {
+		name = "Perit"
+		portraits = {
+			navy = {
+				large = "gfx/leaders/MON/Generic_Mon_Calamari_2.png"
+				small = "gfx/interface/ideas/Minister_Generic_Calamari_2.png"
+			}
+		}
+		navy_leader = {
+			traits = { ironside fleet_protector }
+			skill = 3
+			attack_skill = 2
+			defense_skill = 4
+			maneuvering_skill = 2
+			coordination_skill = 3
+		}
+	}
+	MNR_onoma = {
+		name = "Onoma"
+		portraits = {
+			navy = {
+				large = "gfx/leaders/MON/Generic_Mon_Calamari_3.png"
+				small = "gfx/interface/ideas/Minister_Generic_Calamari_3.png"
+			}
+		}
+		navy_leader = {
+			traits = { air_controller blockade_runner }
+			skill = 2
+			attack_skill = 3
+			defense_skill = 1
+			maneuvering_skill = 3
+			coordination_skill = 2
+		}
+	}
+	MNR_king_lee_char_ruler = {
+		name = "Lee-Char"
+		portraits = {
+			civilian = {
+				large = "gfx/leaders/MON/Generic_Mon_Calamari_3.png"
+				small = "gfx/interface/ideas/Minister_Generic_Calamari_3.png"
+			}
+		}
+	}
+}

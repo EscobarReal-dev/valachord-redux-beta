@@ -1,0 +1,174 @@
+ideas = {
+
+	country = {
+		
+		GRG_violescent_anarchy_spirit = {
+		
+			name = GRG_violescent_anarchy_spirit
+			
+			picture = violescent_anarch
+			
+			allowed = {
+				
+			}
+
+			allowed_civil_war = {
+				
+			}
+
+			removal_cost = -1
+			
+			modifier = {
+				political_power_factor = -0.25
+				stability_factor = -0.5
+				war_support_weekly_factor = -0.10
+				production_speed_buildings_factor = -0.25
+				training_time_army_factor = 0.5
+			}
+		}
+
+		GRG_gorgon_spice_vaults = {
+			allowed = {
+				always = no
+			}
+			picture = spice_monopoly
+			removal_cost = -1
+			modifier = {
+				army_morale_factor = 0.15
+				political_power_factor = 0.15
+				consumer_goods_factor = 0.05
+			}
+		}
+		GRG_gargon_free_system_fever = {
+			allowed = {
+				always = no
+			}
+			picture = mandalorian_hammers
+			removal_cost = -1
+			modifier = {
+				weekly_manpower = 800
+				experience_gain_army = 0.1
+				conscription = 0.02
+				industrial_capacity_factory = 0.2
+			}
+		}
+
+		GRG_wayfarer_stop = {
+			allowed = {
+				always = no
+			}
+			picture = wayfarer_stop
+			removal_cost = -1
+			modifier = {
+				conscription = 0.02
+				non_core_manpower = 0.3
+				supply_factor = 0.15
+			}
+		}
+		GRG_black_sun_dealings = {
+			allowed = {
+				always = no
+			}
+			picture = black_sun_dealings
+			removal_cost = -1
+			modifier = {
+				license_purchase_cost = -0.3
+				supply_consumption_factor = -0.2
+				production_speed_buildings_factor = 0.2
+				production_speed_arms_factory_factor = 0.15
+			}
+		}
+
+		GRG_lawman_society = {
+			allowed = {
+				always = no
+			}
+			picture = lawman_society
+			removal_cost = -1
+			modifier = {
+				resistance_activity = -0.2
+				stability_factor = 0.15
+				conscription = 0.025
+				conscription_factor = 0.1
+				local_resources_factor = 0.2
+			}
+		}
+		GRG_spice_serfdom_ended = {
+			allowed = {
+				always = no
+			}
+			picture = spice_serfdom_ended
+			removal_cost = -1
+			modifier = {
+				political_power_factor = 0.3
+				war_support_factor = 0.15
+				stability_factor = 0.15
+				weekly_manpower = 1000
+			}
+		}
+		GRG_longshot_victory = {
+			allowed = {
+				always = no
+			}
+			picture = longshot_victory
+			removal_cost = -1
+			modifier = {
+				army_morale_factor = 0.15
+				army_core_defence_factor = 0.2
+				political_power_factor = 0.15
+				command_power_gain_mult = 0.15
+				special_forces_cap = 0.5
+			}
+		}
+	}
+
+	economy = {
+		law = yes
+		use_list_view = yes
+
+		idea_grg_spice_monopoly = {
+			name = GRG_spice_monopoly
+			
+
+			allowed = {
+				original_tag = GRG
+			}
+			
+			available = {
+				not = {
+					has_completed_focus = GRG_end_gargon_serfdom
+				}
+			}
+			
+			visible = {
+				not = {
+					has_country_flag = GRG_hide_spice_monopoly
+				}
+			}
+			
+			picture = GRG_spice_monopoly_law
+			
+			removal_cost = -1
+
+			modifier = {
+				consumer_goods_expected_value = 0.3
+				production_speed_industrial_complex_factor = -0.25
+				production_speed_arms_factory_factor = -0.25
+				production_speed_dockyard_factor = -0.25
+				conversion_cost_civ_to_mil_factor= 0.4
+				conversion_cost_mil_to_civ_factor = 0.4
+				max_fuel_factor = 0.5
+				fuel_gain_factor = 0.25
+				conscription_factor = -0.1
+				production_speed_fuel_silo_factor = 0.1
+			}
+
+			allowed_to_remove = {
+				has_completed_focus = GRG_end_gargon_serfdom
+			}
+
+			cancel_if_invalid = no
+		}
+	}
+
+}

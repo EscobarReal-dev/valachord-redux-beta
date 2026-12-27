@@ -1,0 +1,107 @@
+defined_text = {
+	name = GetBailDead
+	text = {
+		trigger = {
+			ALD = {
+				has_country_flag = bail_organa_dieded
+				NOT = { has_completed_focus = REB_establish_provisional_council }
+			}
+		}
+		localization_key = ALD_leia_leader
+	}
+	text = {
+		trigger = {
+			ALD = {
+				has_country_flag = bail_organa_dieded
+				has_completed_focus = REB_establish_provisional_council
+			}
+		}
+		localization_key = ALD_bail_dead_event_desc
+	}
+	text = {
+		trigger = {
+			ALD = {
+				NOT = { has_country_flag = bail_organa_dieded }
+			}
+		}
+		localization_key = ALD_bail_alive_event_desc
+	}
+}
+
+defined_text = {
+	name = SecureNewHeadquarters
+	text = {
+		trigger = {
+			ALD = {
+				NOT = { has_completed_focus = REB_yavin_gambit }
+			}
+		}
+		localization_key = REB_mas_not_destroyed
+	}
+	text = {
+		trigger = {
+			ALD = {
+				has_completed_focus = REB_yavin_gambit
+			}
+		}
+		localization_key = REB_mas_destroyed
+	}
+}
+
+defined_text = {
+	name = ImperialSenatePowerBalance
+	text = {
+		trigger = {
+			has_global_flag = EMP_senate_low_control
+		}
+		localization_key = senate_low_control
+	}
+	text = {
+		trigger = {
+			has_global_flag = EMP_senate_medium_control
+		}
+		localization_key = senate_medium_control
+	}
+	text = {
+		trigger = {
+			has_global_flag = EMP_senate_high_control
+		}
+		localization_key = senate_high_control
+	}
+	text = {
+		trigger = {
+			has_global_flag = EMP_senate_total_control
+		}
+		localization_key = senate_total_control
+	}
+	text = {
+		trigger = {
+			has_global_flag = EMP_balanced_control
+		}
+		localization_key = balanced_control
+	}
+	text = {
+		trigger = {
+			has_global_flag = EMP_emperor_low_control
+		}
+		localization_key = emperor_low_control
+	}
+	text = {
+		trigger = {
+			has_global_flag = EMP_emperor_medium_control
+		}
+		localization_key = emperor_medium_control
+	}
+	text = {
+		trigger = {
+			has_global_flag = EMP_emperor_high_control
+		}
+		localization_key = emperor_high_control
+	}
+	text = {
+		trigger = {
+			has_global_flag = EMP_emperor_total_control
+		}
+		localization_key = emperor_total_control
+	}
+}

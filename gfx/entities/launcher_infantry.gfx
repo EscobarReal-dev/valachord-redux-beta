@@ -1,0 +1,36 @@
+objectTypes = {
+	pdxmesh = {
+		name = "Weapon_PLX1_Launcher_mesh"
+		file = "gfx/models/units/launcherinfantry/weapon_PLX1_smoothed.mesh"
+		
+		meshsettings = {	
+			texture_normal = "blanks_n.dds"
+			texture_specular = "blanks_s.dds"
+			shader = PdxMeshAdvanced
+		}		
+	}
+	pdxmesh = {
+		name = "Infantry_PLX1_Launcher_mesh"
+		file = "gfx/models/units/NewInfantry/MercLight.mesh"
+
+		animation = { id = "idle"			type = "launcher_idle_anim" }
+		animation = { id = "move"			type = "launcher_move_anim" }
+		animation = { id = "attack"			type = "launcher_attack_anim" }	
+	}	
+	pdxmesh = {
+		name = "Infantry_PLX1_Launcher_stormtrooper_mesh"
+		file = "gfx/models/units/NewInfantry/GenericStormtrooper3_infantry.mesh"
+
+		animation = { id = "idle"			type = "launcher_idle_anim" }
+		animation = { id = "move"			type = "launcher_move_anim" }
+		animation = { id = "attack"			type = "launcher_attack_anim" }	
+	}	
+	pdxmesh = {
+		name = "Infantry_PLX1_Launcher_rebelvanguard_mesh"
+		file = "gfx/models/units/NewInfantry/rebel_vanguard_infantry.mesh"
+
+		animation = { id = "idle"			type = "launcher_idle_anim" }
+		animation = { id = "move"			type = "launcher_move_anim" }
+		animation = { id = "attack"			type = "launcher_attack_anim" }	
+	}	
+}

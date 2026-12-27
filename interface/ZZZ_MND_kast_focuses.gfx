@@ -1,0 +1,145 @@
+spriteTypes = {
+	SpriteType = {
+		name = "GFX_goal_defeated_and_exiled"
+		texturefile = "gfx/interface/goals/The_Defeated_and_Exiled.png"
+	}
+	SpriteType = {
+		name = "GFX_goal_mend_broken_spirits"
+		texturefile = "gfx/interface/goals/Mend_Broken_Spirits.png"
+	}
+	SpriteType = {
+		name = "GFX_goal_the_darker_lord"
+		texturefile = "gfx/interface/goals/The_Darker_Lord.png"
+	}
+	SpriteType = {
+		name = "GFX_goal_the_new_overlord"
+		texturefile = "gfx/interface/goals/The_New_Overlord.png"
+	}
+	SpriteType = {
+		name = "GFX_goal_under_the_shrieking_hawk"
+		texturefile = "gfx/interface/goals/Under_the_Shrieking_Hawk.png"
+	}
+	SpriteType = {
+		name = "GFX_goal_fresh_blood"
+		texturefile = "gfx/interface/goals/Fresh_Blood.png"
+	}
+	SpriteType = {
+		name = "GFX_goal_horned_squadrons"
+		texturefile = "gfx/interface/goals/Horned_Squadrons.png"
+	}
+	SpriteType = {
+		name = "GFX_goal_galaar15_blaster"
+		texturefile = "gfx/interface/goals/Galaar15_Blaster.png"
+	}
+	SpriteType = {
+		name = "GFX_goal_lightsaber_maul"
+		texturefile = "gfx/interface/goals/Lightsaber_Maul.png"
+	}
+	SpriteType = {
+		name = "GFX_goal_challenger_among_rivals"
+		texturefile = "gfx/interface/goals/Challenger_Among_Rivals.png"
+	}
+	SpriteType = {
+		name = "GFX_goal_closing_old_wounds"
+		texturefile = "gfx/interface/goals/Closing_Old_Wounds.png"
+	}
+	SpriteType = {
+		name = "GFX_goal_mandalorian_vault"
+		texturefile = "gfx/interface/goals/Mandalorian_Vault.png"
+	}
+	SpriteType = {
+		name = "GFX_goal_throes_of_history"
+		texturefile = "gfx/interface/goals/Throes_of_History.png"
+	}
+	SpriteType = {
+		name = "GFX_goal_crimson_dawn_guards"
+		texturefile = "gfx/interface/goals/Wrangle_Crimson_Dawn.png"
+	}		
+	SpriteType = {
+		name = "GFX_goal_darth_maul_bust"
+		texturefile = "gfx/interface/goals/The_Bygone_Apprentice.png"
+	}
+	SpriteType = {
+		name = "GFX_goal_rook_kast_bust"
+		texturefile = "gfx/interface/goals/The_Kyrtsad_Reborn.png"
+	}		
+	SpriteType = {
+		name = "GFX_goal_rally_criminal_elements"
+		texturefile = "gfx/interface/goals/Rally_Criminal_Elements.png"
+	}		
+	SpriteType = {
+		name = "GFX_goal_mission_to_endor"
+		texturefile = "gfx/interface/goals/Mission_to_Endor.png"
+	}		
+	SpriteType = {
+		name = "GFX_goal_long_live_the_watch"
+		texturefile = "gfx/interface/goals/Long_Live_the_Watch.png"
+	}	
+	SpriteType = {
+		name = "GFX_goal_schemes_in_the_dark"
+		texturefile = "gfx/interface/goals/Schemes_in_the_Dark.png"
+	}	
+	SpriteType = {
+		name = "GFX_goal_crimson_dawn_ring"
+		texturefile = "gfx/interface/goals/Collective_Memories.png"
+	}	
+	SpriteType = {
+		name = "GFX_goal_the_bloodguard"
+		texturefile = "gfx/interface/goals/The_Bloodguard.png"
+	}	
+	SpriteType = {
+		name = "GFX_goal_the_dawn_fleet"
+		texturefile = "gfx/interface/goals/The_Dawn_Fleet.png"
+	}	
+
+	# spirits #
+
+	spriteType = {
+		name = "GFX_idea_horned_helmets"
+		texturefile = "gfx/interface/ideas/CRD/Horned_Helmets.png"
+	}
+	spriteType = {
+		name = "GFX_idea_unequivocally_defeated"
+		texturefile = "gfx/interface/ideas/CRD/Unequivocally_Defeated.png"
+	}
+	spriteType = {
+		name = "GFX_idea_bloodguard"
+		texturefile = "gfx/interface/ideas/CRD/Bloodguard.png"
+	}
+	spriteType = {
+		name = "GFX_idea_crimson_dawn_crippled"
+		texturefile = "gfx/interface/ideas/CRD/Crippled_Leadership.png"
+	}
+	spriteType = {
+		name = "GFX_idea_endor_cell"
+		texturefile = "gfx/interface/ideas/CRD/Endor_Cell.png"
+	}
+	spriteType = {
+		name = "GFX_idea_kyrtsad_reborn_spirit"
+		texturefile = "gfx/interface/ideas/CRD/Kyrtsad_Reborn.png"
+	}
+	spriteType = {
+		name = "GFX_idea_bygone_apprentice_spirit"
+		texturefile = "gfx/interface/ideas/CRD/Bygone_Apprentice.png"
+	}
+	spriteType = {
+		name = "GFX_idea_mauls_shadow"
+		texturefile = "gfx/interface/ideas/CRD/Mauls_Shadow.png"
+	}
+	spriteType = {
+		name = "GFX_idea_preying_assassins"
+		texturefile = "gfx/interface/ideas/CRD/Preying_Assassins.png"
+	}
+
+	# BOP
+
+	SpriteType = {
+		name = "GFX_bop_rook_unrecognized"
+		texturefile = "gfx/interface/bop/valabop_Rook_Low.png"
+	}
+	SpriteType = {
+		name = "GFX_bop_rook_recognized"
+		texturefile = "gfx/interface/bop/valabop_Rook_High.png"
+	}
+
+}

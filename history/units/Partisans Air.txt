@@ -1,0 +1,16 @@
+air_wings = {
+	261 = {
+		fighter_equipment_1 =  {
+			owner = "PAR" 
+			amount = 100
+		}
+		name = "D'Qar Cavern Angels"
+	}
+	260 = {
+		fighter_equipment_1 =  {
+			owner = "PAR" 
+			amount = 100
+		}
+		name = "Corlus Cavern Angels"
+	}
+}

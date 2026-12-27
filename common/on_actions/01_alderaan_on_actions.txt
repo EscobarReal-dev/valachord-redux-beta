@@ -1,0 +1,23 @@
+on_actions = {
+	on_subject_free = {
+		effect = {
+			if = {
+				limit = {
+					ROOT = {
+						original_tag = FED
+						has_war = no
+					}
+					ALD = {
+						has_country_flag = support_all_seppies
+					}
+				}
+				FED = {
+					country_event = {
+						id = rebels.13
+						days = 3
+					}
+				}
+			}
+		}
+	}
+}

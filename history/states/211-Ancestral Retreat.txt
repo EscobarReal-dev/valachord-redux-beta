@@ -1,0 +1,22 @@
+state={
+	id=211
+	name="STATE_211"
+	provinces={
+		12809 12810 12813 
+	}
+	history = {
+		owner = SHU
+		add_core_of = SHU
+		buildings = {
+			infrastructure = 5
+		}
+	    victory_points = { 12810 12 }
+
+		add_dynamic_modifier = { modifier = subterranean_cities }
+
+	}
+	manpower=74143
+	state_category = Large_town
+	buildings_max_level_factor=1.000
+
+}

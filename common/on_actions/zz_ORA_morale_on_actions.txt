@@ -1,0 +1,12 @@
+on_actions = {
+	on_daily_ORA = {
+		effect = {
+			ORA_update_imperial_morale = yes
+		}
+	}
+	on_daily_EMP = {
+		effect = {
+			EMP_update_exploitation = yes
+		}
+	}
+}

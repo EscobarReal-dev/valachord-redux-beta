@@ -1,0 +1,17 @@
+﻿l_english:
+ 
+ CRL_ship_hull_light_1:2 "Dornean-Class"
+ CRL_ship_hull_light_2:2 "DP20-Class"
+ CRL_ship_hull_light_3:2 "CR90-Class"
+ CRL_ship_hull_light_4:2 "Corona-Class"
+ 
+ CRL_ship_hull_cruiser_1:1 "Pelta-Class"
+ CRL_ship_hull_cruiser_2:1 "Dreadnought-Class"
+ CRL_ship_hull_cruiser_3:1 "Nebulon B-Class"
+ CRL_ship_hull_cruiser_4:1 "Proficient-Class"
+ 
+ CRL_ship_hull_heavy_1:1 "Venator-Class"
+ CRL_ship_hull_heavy_2:1 "MC75-Class"
+ CRL_ship_hull_heavy_3:1 "MC80 Liberty-Class"
+ CRL_ship_hull_heavy_4:1 "MC80 Home One-Class"
+ CRL_ship_hull_super_heavy_1:0 "Mediator-Class"

@@ -1,0 +1,999 @@
+add_namespace = mnd_legit
+
+#Flocking Warriors
+country_event = {
+	id = mnd_legit.1
+	title = mnd_legit.1.t
+	desc = mnd_legit.1.d
+	picture = GFX_report_event_mandalorian_warrior
+	
+	is_triggered_only = yes
+	
+	option = {
+		name = mnd_legit.1.a
+		set_technology = {
+			beskar_tech = 1
+		}
+	}
+}
+
+#Elusive Darksaber
+country_event = {
+	id = mnd_legit.2
+	title = mnd_legit.2.t
+	desc = mnd_legit.2.d
+	picture = GFX_report_event_generic_darksaber
+	
+	is_triggered_only = yes
+	
+	option = {
+		name = mnd_legit.2.a
+		set_country_flag = darksaber_hunter
+		custom_effect_tooltip = can_hunt_darksaber
+	}
+}
+#Boba Fett Ascension
+country_event = {
+	id = mnd_legit.3
+	title = mnd_legit.3.t
+	desc = mnd_legit.3.d
+	picture = GFX_report_event_generic_darksaber
+	
+	is_triggered_only = yes
+	
+	option = {
+		name = mnd_legit.3.a
+		retire_character = MND_fenn_shysa
+		BHG = {
+			BHG_boba = {
+				set_nationality = MND
+			}
+		}
+		add_country_leader_role = {
+			character = BHG_boba
+			promote_leader = yes
+			country_leader = {
+				ideology = neutrality_subtype
+				desc = "POLITICS_BOBA_DESC"
+				traits = { }
+			}
+		}
+		BHG_boba = {
+			add_unit_leader_trait = darksaber
+			remove_unit_leader_trait = bounty_hunter
+		}
+		if = {
+			limit = {
+				has_country_leader_ideology = republican_subtype
+			}
+			set_politics = {
+				ruling_party = neutrality
+				elections_allowed = no
+			}
+		}
+		set_global_flag = boba_leader
+		set_country_flag = darksaber_secured
+	}
+}
+#Mission Failed
+country_event = {
+	id = mnd_legit.4
+	title = mnd_legit.4.t
+	desc = mnd_legit.4.d
+	picture = GFX_report_event_generic_darksaber2
+	
+	is_triggered_only = yes
+	
+	option = {
+		name = mnd_legit.4.a
+	}
+}
+#Dathomir Mission Succeeds
+country_event = {
+	id = mnd_legit.5
+	title = mnd_legit.5.t
+	desc = mnd_legit.5.d
+	picture = GFX_report_event_generic_darksaber
+	
+	is_triggered_only = yes
+	
+	option = {
+		name = mnd_legit.5.a
+		CRI = {
+			CRI_maul = {
+				remove_unit_leader_trait = darksaber
+			}
+			country_event = mnd_legit.7
+		}
+		ROOT = {
+			every_unit_leader = {
+				limit = {
+					is_country_leader = yes
+				}
+				add_unit_leader_trait = darksaber
+			}
+			set_country_flag = darksaber_secured
+		}
+	}
+}
+#Concordia Mission Succeeds
+country_event = {
+	id = mnd_legit.6
+	title = mnd_legit.6.t
+	desc = mnd_legit.6.d
+	picture = GFX_report_event_generic_darksaber
+	
+	is_triggered_only = yes
+	
+	option = {
+		name = mnd_legit.6.a
+		CRD = {
+			every_unit_leader = {
+				limit = {
+					is_country_leader = yes
+				}
+				remove_unit_leader_trait = darksaber
+			}
+			clr_country_flag = darksaber_secured
+			country_event = mnd_legit.7
+		}
+		ROOT = {
+			every_unit_leader = {
+				limit = {
+					is_country_leader = yes
+				}
+				add_unit_leader_trait = darksaber
+			}
+			set_country_flag = darksaber_secured
+		}
+	}
+}
+
+#Darksaber Lost
+country_event = {
+	id = mnd_legit.7
+	title = mnd_legit.7.t
+	desc = mnd_legit.7.d
+	picture = GFX_report_event_generic_darksaber2
+	
+	is_triggered_only = yes
+	
+	option = {
+		name = mnd_legit.7.a
+		custom_effect_tooltip = "We have lost the Darksaber."
+	}
+}
+
+#Steal Protectors Darksaber
+country_event = {
+	id = mnd_legit.8
+	title = mnd_legit.8.t
+	desc = mnd_legit.8.d
+	picture = GFX_report_event_generic_darksaber
+	
+	fire_only_once = yes
+	
+	mean_time_to_happen = {
+		days = 1
+	}
+	
+	trigger = {
+		MND = {
+			has_country_flag = darksaber_secured
+		}
+		ROOT = {
+			OR = {
+				original_tag = KLV
+				original_tag = CRD
+				original_tag = GRG
+				original_tag = KWN
+			}
+			controls_province = 1205
+		}
+		MND = {
+			has_country_flag = darksaber_secured
+		}
+	}
+	
+	option = {
+		name = mnd_legit.8.a
+		MND = {
+			every_unit_leader = {
+				limit = {
+					has_trait = darksaber
+				}
+				remove_unit_leader_trait = darksaber
+			}
+			clr_country_flag = darksaber_secured
+			country_event = mnd_legit.7
+		}
+		ROOT = {
+			every_unit_leader = {
+				limit = {
+					is_country_leader = yes
+				}
+				add_unit_leader_trait = darksaber
+			}
+			set_country_flag = darksaber_secured
+		}
+	}
+}
+
+#Steal Wren Darksaber
+country_event = {
+	id = mnd_legit.9
+	title = mnd_legit.9.t
+	desc = mnd_legit.9.d
+	picture = GFX_report_event_generic_darksaber
+	
+	fire_only_once = yes
+	
+	mean_time_to_happen = {
+		days = 1
+	}
+	
+	trigger = {
+		KWN = {
+			has_country_flag = darksaber_secured
+		}
+		ROOT = {
+			OR = {
+				original_tag = KLV
+				original_tag = CRD
+				original_tag = GRG
+				original_tag = MND
+			}
+			controls_province = 13114
+		}
+		KWN = {
+			has_country_flag = darksaber_secured
+		}
+	}
+	
+	option = {
+		name = mnd_legit.9.a
+		KWN = {
+			every_unit_leader = {
+				limit = {
+					has_trait = darksaber
+				}
+				remove_unit_leader_trait = darksaber
+			}
+			clr_country_flag = darksaber_secured
+			country_event = mnd_legit.7
+		}
+		ROOT = {
+			every_unit_leader = {
+				limit = {
+					is_country_leader = yes
+				}
+				add_unit_leader_trait = darksaber
+			}
+			set_country_flag = darksaber_secured
+		}
+	}
+}
+
+#Steal Kryze Darksaber
+country_event = {
+	id = mnd_legit.10
+	title = mnd_legit.10.t
+	desc = mnd_legit.10.d
+	picture = GFX_report_event_generic_darksaber
+	
+	fire_only_once = yes
+	
+	mean_time_to_happen = {
+		days = 1
+	}
+	
+	trigger = {
+		KLV = {
+			has_country_flag = darksaber_secured
+		}
+		ROOT = {
+			OR = {
+				original_tag = KWN
+				original_tag = CRD
+				original_tag = GRG
+				original_tag = MND
+			}
+			controls_province = 13124
+		}
+		KLV = {
+			has_country_flag = darksaber_secured
+		}
+	}
+	
+	option = {
+		name = mnd_legit.10.a
+		KLV = {
+			every_unit_leader = {
+				limit = {
+					has_trait = darksaber
+				}
+				remove_unit_leader_trait = darksaber
+			}
+			clr_country_flag = darksaber_secured
+			country_event = mnd_legit.7
+		}
+		ROOT = {
+			every_unit_leader = {
+				limit = {
+					is_country_leader = yes
+				}
+				add_unit_leader_trait = darksaber
+			}
+			set_country_flag = darksaber_secured
+		}
+	}
+}
+
+#Steal Gargon Darksaber
+country_event = {
+	id = mnd_legit.11
+	title = mnd_legit.11.t
+	desc = mnd_legit.11.d
+	picture = GFX_report_event_generic_darksaber
+	
+	fire_only_once = yes
+	
+	mean_time_to_happen = {
+		days = 1
+	}
+	
+	trigger = {
+		GRG = {
+			has_country_flag = darksaber_secured
+		}
+		ROOT = {
+			OR = {
+				original_tag = KWN
+				original_tag = CRD
+				original_tag = KLV
+				original_tag = MND
+			}
+			controls_province = 13123
+		}
+		GRG = {
+			has_country_flag = darksaber_secured
+		}
+	}
+	
+	option = {
+		name = mnd_legit.11.a
+		GRG = {
+			every_unit_leader = {
+				limit = {
+					has_trait = darksaber
+				}
+				remove_unit_leader_trait = darksaber
+			}
+			clr_country_flag = darksaber_secured
+			country_event = mnd_legit.7
+		}
+		ROOT = {
+			every_unit_leader = {
+				limit = {
+					is_country_leader = yes
+				}
+				add_unit_leader_trait = darksaber
+			}
+			set_country_flag = darksaber_secured
+		}
+	}
+}
+
+#Black Sun Peace
+country_event = {
+	id = mnd_legit.12
+	title = mnd_legit.12.t
+	desc = mnd_legit.12.d
+	picture = GFX_report_event_generic_industry
+	
+	fire_only_once = yes
+	
+	mean_time_to_happen = {
+		days = 1
+	}
+	
+	trigger = {
+		ROOT = {
+			has_completed_focus = MANDO_black_sun_decapitation
+			has_war_with = BLS
+			controls_state = 163
+			controls_state = 139
+			controls_state = 137
+			controls_state = 138
+			controls_state = 140
+		}
+	}
+	
+	option = {
+		name = mnd_legit.12.a
+		ROOT = {
+			set_state_owner = 163
+			set_state_owner = 139
+			set_state_owner = 137
+			set_state_owner = 138
+			set_state_owner = 140
+			white_peace = BLS
+		}
+		BLS = {
+			country_event = mnd_legit.13
+		}
+	}
+}
+
+#Black Sun Defeat Notif
+country_event = {
+	id = mnd_legit.13
+	title = mnd_legit.13.t
+	desc = mnd_legit.13.d
+	picture = GFX_report_event_generic_industry
+	
+	is_triggered_only = yes
+	
+	option = {
+		name = mnd_legit.13.a
+		custom_effect_tooltip = "We have lost the Wheel and Floruum."
+	}
+}
+
+#First Planet Captured
+country_event = {
+	id = mnd_legit.14
+	title = mnd_legit.14.t
+	desc = mnd_legit.14.d
+	picture = GFX_report_event_mandalorian_helmet
+	
+	mean_time_to_happen = {
+		days = 1
+	}
+	
+	fire_only_once = yes
+	
+	trigger = {
+		has_idea = mandalorian_civil_war
+		MANDO_is_mandalorian_splinter_tag = yes
+		count_triggers = {
+			amount = 2
+			controls_state = 117 #concord dawn
+			controls_state = 252 #kalevala
+			controls_state = 251 #krownest
+			controls_state = 250 #concordia
+			controls_state = 253 #gargon
+		}
+	}
+	
+	option = {
+		name = mnd_legit.14.a
+		add_manpower = 15000
+		add_equipment_to_stockpile = {
+			type = infantry_equipment
+			amount = 3000
+			producer = ROOT
+		}
+	}
+}
+
+#Second Planet Captured
+country_event = {
+	id = mnd_legit.15
+	title = mnd_legit.15.t
+	desc = mnd_legit.15.d
+	picture = GFX_report_event_mandalorian_helmet
+	
+	mean_time_to_happen = {
+		days = 1
+	}
+	
+	fire_only_once = yes
+	
+	trigger = {
+		has_idea = mandalorian_civil_war
+		MANDO_is_mandalorian_splinter_tag = yes
+		count_triggers = {
+			amount = 3
+			controls_state = 117 #concord dawn
+			controls_state = 252 #kalevala
+			controls_state = 251 #krownest
+			controls_state = 250 #concordia
+			controls_state = 253 #gargon
+		}
+	}
+	
+	option = {
+		name = mnd_legit.15.a
+		add_manpower = 25000
+		if = {
+			limit = { has_dlc = "By Blood Alone" }
+			add_equipment_to_stockpile = {
+				type = small_plane_airframe_2
+				variant_name = "PF-1 Fang"
+				amount = 200
+				producer = ROOT
+			}
+		}
+		else = {
+			add_equipment_to_stockpile = {
+				type = fighter_equipment_2
+				amount = 200
+				producer = ROOT
+			}
+		}
+	}
+}
+
+#Third Planet Captured
+country_event = {
+	id = mnd_legit.16
+	title = mnd_legit.16.t
+	desc = mnd_legit.16.d
+	picture = GFX_report_event_mandalorian_helmet
+	
+	mean_time_to_happen = {
+		days = 1
+	}
+	
+	fire_only_once = yes
+	
+	trigger = {
+		has_idea = mandalorian_civil_war
+		MANDO_is_mandalorian_splinter_tag = yes
+		count_triggers = {
+			amount = 4
+			controls_state = 117 #concord dawn
+			controls_state = 252 #kalevala
+			controls_state = 251 #krownest
+			controls_state = 250 #concordia
+			controls_state = 253 #gargon
+		}
+	}
+	
+	option = {
+		name = mnd_legit.16.a
+		add_manpower = 50000
+		if = {
+			limit = { has_dlc = "By Blood Alone" }
+			add_equipment_to_stockpile = {
+				type = small_plane_airframe_2
+				variant_name = "PF-1 Fang"
+				amount = 400
+				producer = ROOT
+			}
+		}
+		else = {
+			add_equipment_to_stockpile = {
+				type = fighter_equipment_2
+				amount = 400
+				producer = ROOT
+			}
+		}
+		add_equipment_to_stockpile = {
+			type = transport_plane_equipment_2
+			amount = 200
+			producer = ROOT
+		}
+	}
+}
+
+#Fourth Planet Captured
+country_event = {
+	id = mnd_legit.17
+	title = mnd_legit.17.t
+	desc = mnd_legit.17.d
+	picture = GFX_report_event_mandalorian_warrior
+	
+	mean_time_to_happen = {
+		days = 1
+	}
+	fire_only_once = yes
+	
+	trigger = {
+		MDP = {
+			exists = yes
+			controls_state = 122
+		}
+		NOT = {
+			has_country_flag = mando_fourth_capture_flag
+		}
+		has_idea = mandalorian_civil_war
+		MANDO_is_mandalorian_splinter_tag = yes
+		
+		controls_state = 117 #concord dawn
+		controls_state = 252 #kalevala
+		controls_state = 251 #krownest
+		controls_state = 250 #concordia
+		controls_state = 253 #gargon
+	}
+	
+	option = {
+		name = mnd_legit.17.a
+		set_country_flag = mando_fourth_capture_flag
+		add_manpower = 50000
+		MDP = {
+			country_event = mnd_legit.18
+		}
+		effect_tooltip = {
+			MDP = {
+				add_ideas = reverse_blockade
+			}
+		}
+	}
+}
+
+#MDP Notice of Blockade and Clan Revolt
+country_event = {
+	id = mnd_legit.18
+	title = mnd_legit.18.t
+	desc = mnd_legit.18.d
+	picture = GFX_report_event_mandalorian_warrior
+	
+	is_triggered_only = yes
+	
+	option = {
+		name = mnd_legit.18.a
+		add_ideas = {
+			reverse_blockade
+		}
+		custom_effect_tooltip = clan_revolt_tt
+		hidden_effect = {
+			REV = {
+				add_state_core = 118
+				add_state_core = 119
+				add_state_core = 120
+				add_state_core = 121
+				add_state_core = 122
+				transfer_state = 122
+				add_manpower = 75000
+				add_equipment_to_stockpile = {
+					type = infantry_equipment
+					amount = 5000
+					producer = MND
+				}
+				declare_war_on = {
+					target = MDP
+					type = civil_war
+				}
+			}
+			if = {
+				limit = {
+					any_other_country = {
+						owns_state = 117
+						owns_state = 250
+						owns_state = 251
+						owns_state = 252
+						owns_state = 253
+					}
+				}
+				117 = {
+					owner = {
+						REV = {
+							declare_war_on = {
+								target = PREV
+								type = civil_war
+							}
+						}
+					}
+				}
+			}
+			REV = {
+				set_province_controller = 662
+				division_template = {
+					name = "Beskar Veterans"
+
+					regiments = {
+						beskar_commando = { x = 0 y = 0 }
+						beskar_commando = { x = 0 y = 1 }
+						beskar_commando = { x = 0 y = 2 }
+						beskar_commando = { x = 0 y = 3 }
+						
+						infantry = { x = 1 y = 0 }
+						infantry = { x = 1 y = 1 }
+					}
+				}
+				capital_scope = {
+					create_unit = {
+						division = "division_template = \"Beskar Veterans\" start_experience_factor = 0.2 start_equipment_factor = 0.7"
+						prioritize_location = 662
+						owner = REV
+						count = 4
+					}
+				}
+				division_template = {
+					name = "Revolt Levies"
+
+					regiments = {
+						militia = { x = 0 y = 0 }
+						militia = { x = 0 y = 1 }
+						militia = { x = 0 y = 2 }
+						
+						militia = { x = 1 y = 0 }
+						militia = { x = 1 y = 1 }
+						militia = { x = 1 y = 2 }
+					}
+				}
+				capital_scope = {
+					create_unit = {
+						division = "division_template = \"Revolt Levies\" start_experience_factor = 0.1 start_equipment_factor = 1.0"
+						prioritize_location = 662
+						owner = REV
+						count = 14
+					}
+				}
+			}
+		}
+	}
+}
+
+#Revolt Surrenders
+country_event = {
+	id = mnd_legit.19
+	title = mnd_legit.19.t
+	desc = mnd_legit.19.d
+	picture = GFX_report_event_mandalorian_helmet
+	
+	fire_only_once = yes
+	
+	trigger = {
+		REV = {
+			exists = yes
+		}
+		ROOT = {
+			has_idea = mandalorian_civil_war
+			controls_state = 117
+			controls_state = 250
+			controls_state = 251
+			controls_state = 252
+			controls_state = 253
+			OR = {
+				controls_province = 675
+				controls_province = 1026
+				controls_province = 1140
+			}
+		}
+	}
+	
+	option = {
+		name = mnd_legit.19.a
+		annex_country = {
+			target = REV
+			transfer_troops = yes
+		}
+		REV = {
+			REV_jango_eldar = {
+				set_nationality = ROOT
+			}
+		}
+	}
+}
+
+#chose capital
+country_event = {
+	id = mnd_legit.20
+	title = mnd_legit.20.t
+	desc = mnd_legit.20.d
+	picture = GFX_report_event_generic_planet_mandalore
+	
+	fire_only_once = yes
+	is_triggered_only = yes
+	
+	#Keldabe
+	option = {
+		name = mnd_legit.20.a
+		set_capital = {
+			state = 120
+			remember_old_capital = no
+		}
+		add_victory_points = {
+			province = 675
+			value = 10
+		}
+	}
+	
+	#Sundari
+	option = {
+		name = mnd_legit.20.b
+		set_capital = {
+			state = 118
+			remember_old_capital = no
+		}
+		add_victory_points = {
+			province = 1140
+			value = 10
+		}
+	}
+	
+	#stay
+	option = {
+		name = mnd_legit.20.c
+		add_stability = 0.05
+		if = {
+			limit = {
+				original_tag = MND
+			}
+			add_victory_points = {
+				province = 1205
+				value = 5
+			}
+		}
+		else_if = {
+			limit = {
+				original_tag = KLV
+			}
+			add_victory_points = {
+				province = 13124
+				value = 5
+			}
+		}
+		else_if = {
+			limit = {
+				original_tag = KWN
+			}
+			add_victory_points = {
+				province = 13114
+				value = 5
+			}
+		}
+		else_if = {
+			limit = {
+				original_tag = GRG
+			}
+			add_victory_points = {
+				province = 13123
+				value = 5
+			}
+		}
+		else_if = {
+			limit = {
+				original_tag = CRD
+			}
+			add_victory_points = {
+				province = 4058
+				value = 5
+			}
+		}
+	}
+}
+
+news_event = {
+	id = mnd_legit.21
+	title = mnd_legit.21.t
+	desc = mnd_legit.21.d
+	picture = GFX_event_mando_unification
+	
+	is_triggered_only = yes
+	
+	option = {
+		name = mnd_legit.21.a
+		trigger = {
+			NOT = {
+				OR = {
+					original_tag = EMP
+					is_puppet_of = EMP
+					has_country_flag = mandalore_formed
+				}
+			}
+		}
+	}
+	option = {
+		name = mnd_legit.21.b
+		trigger = { OR = { original_tag = EMP is_puppet_of = EMP }  }
+	}
+	
+	option = {
+		name = mnd_legit.21.c
+		trigger = { has_country_flag = mandalore_formed  }
+	}
+}
+
+
+#EMP Mandalorian Intervention
+country_event = {
+	id = mnd_legit.22
+	title = mnd_legit.22.t
+	desc = mnd_legit.22.d
+	picture = GFX_report_event_mandalorian_warrior
+	fire_only_once = yes
+	
+	trigger = {
+		original_tag = EMP
+		has_war_with = ALD
+		date > 1001.01.01
+		any_other_country = {
+			MANDO_is_mandalorian_splinter_tag = yes
+			has_idea = mandalorian_civil_war
+			has_government = republican
+		}
+		ALD = { has_cosmetic_tag = REB_alliance is_faction_leader = yes  }
+		MDP = { is_ai = yes }
+		MND = { is_ai = yes }
+		CRD = { is_ai = yes }
+		KWN = { is_ai = yes }
+		KLV = { is_ai = yes }
+		GRG = { is_ai = yes }
+	}
+	
+	immediate = {
+		hidden_effect = {
+			ALD = {
+				country_event = {
+					id = mnd_legit.23
+					random_days = 3
+				}
+			}
+		}
+	}
+	
+	option = {
+		name = mnd_legit.22.a
+		trigger = {
+			MDP = {
+				OR = {
+					has_completed_focus = MDP_brothers_ascent
+					has_completed_focus = MDP_the_emperors_appointee
+				}
+			}
+		}
+		add_to_faction = MDP
+		set_autonomy = {
+			target = MDP
+			autonomous_state = autonomy_protectorate
+			freedom_level = 0.35
+		}
+	}
+	option = {
+		name = mnd_legit.22.b
+	}
+}
+
+#ALD 
+country_event = {
+	id = mnd_legit.23
+	title = mnd_legit.23.t
+	desc = mnd_legit.23.d
+	picture = GFX_report_event_mandalorian_warrior
+	
+	is_triggered_only = yes
+	
+	option = {
+		name = mnd_legit.23.a
+		trigger = {
+			MND = {
+				has_government = republican
+			}
+		}
+		add_to_faction = MND
+	}
+	option = {
+		name = mnd_legit.23.b
+		trigger = {
+			KWN = {
+				has_government = republican
+			}
+		}
+		add_to_faction = KWN
+	}
+	option = {
+		name = mnd_legit.23.c
+		trigger = {
+			KLV = {
+				has_government = republican
+			}
+		}
+		add_to_faction = KLV
+	}
+	option = {
+		name = mnd_legit.23.f
+		trigger = {
+			GRG = {
+				has_government = republican
+			}
+		}
+		add_to_faction = GRG
+	}
+	option = {
+		name = mnd_legit.23.e
+	}
+}

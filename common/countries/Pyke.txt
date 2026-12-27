@@ -1,0 +1,3 @@
+
+graphical_culture = galactic_gfx
+graphical_culture_2d = pyke_2d

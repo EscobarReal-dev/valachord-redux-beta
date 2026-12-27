@@ -1,0 +1,22 @@
+state = {
+	id = 249
+	name = "STATE_249"
+	provinces = {
+		13097 13089 13088
+	}
+	resources = {
+		
+	}
+	history = {
+		owner = DKJ
+		add_core_of = DKJ
+		buildings = {
+			infrastructure = 2
+			arms_factory = 1
+		}
+		victory_points = { 13097 10 }
+	}
+	manpower = 25014
+	state_category=town
+	buildings_max_level_factor = 1.000
+}

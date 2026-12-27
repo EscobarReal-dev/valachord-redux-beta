@@ -1,0 +1,27 @@
+state={
+	id=34
+	name="STATE_34"
+	provinces={
+		272 296 804 873 892 1503 1515 13156 13157 13158 13159
+	}
+	history = {
+		owner = EMP
+		add_core_of = CRL
+		add_core_of = EMP
+		buildings = {
+			infrastructure = 2
+			dockyard = 3
+			1515 = {
+				naval_base = 2
+				coastal_bunker = 1
+			}
+		}
+		victory_points = { 1515 10 }
+	}
+	resources = {
+		steel = 9
+	}
+	manpower=9145687
+	state_category=large_city
+	buildings_max_level_factor=1.000
+}

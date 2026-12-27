@@ -1,0 +1,600 @@
+units = {
+	fleet = {
+		name = "Death Squadron"
+		naval_base = 1499
+		task_force = {
+			name = "Death Squadron"
+			location = 1499
+			
+			ship = {
+				name = "Devastator"
+				definition = battleship
+				pride_of_the_fleet = yes
+				equipment = {
+					ship_hull_heavy_2 = {
+						amount = 1
+						owner = EMP
+						version_name = "Imperial Class"
+					}
+				}
+			}
+			ship = {
+				name = "Tyrant"
+				definition = battleship
+				equipment = {
+					ship_hull_heavy_2 = {
+						amount = 1
+						owner = EMP
+						version_name = "Imperial Class"
+					}
+				}
+			}
+			ship = {
+				name = "Ultimatum"
+				definition = battleship
+				equipment = {
+					ship_hull_heavy_2 = {
+						amount = 1
+						owner = EMP
+						version_name = "Imperial Class"
+					}
+				}
+			}
+			
+			ship = {
+				name = "Tenacious"
+				definition = light_cruiser
+				equipment = {
+					ship_hull_cruiser_2 = {
+						amount = 1
+						owner = EMP
+						version_name = "Arquitens Class"
+					}
+				}
+			}
+			ship = {
+				name = "Skirmisher"
+				definition = light_cruiser
+				equipment = {
+					ship_hull_cruiser_2 = {
+						amount = 1
+						owner = EMP
+						version_name = "Arquitens Class"
+					}
+				}
+			}
+			ship = {
+				name = "Lancer"
+				definition = light_cruiser
+				equipment = {
+					ship_hull_cruiser_2 = {
+						amount = 1
+						owner = EMP
+						version_name = "Arquitens Class"
+					}
+				}
+			}
+			ship = {
+				name = "Subsistence"
+				definition = battle_cruiser
+				equipment = {
+					ship_hull_heavy_1 = {
+						amount = 1
+						owner = EMP
+						version_name = "Victory I Class"
+					}
+				}
+			}
+			ship = {
+				name = "Advocator"
+				definition = battle_cruiser
+				equipment = {
+					ship_hull_heavy_1 = {
+						amount = 1
+						owner = EMP
+						version_name = "Victory I Class"
+					}
+				}
+			}
+		}
+		task_force = {
+			name = "3rd Task Force"
+			location = 1499
+			ship = {
+				name = "Avenger"
+				definition = battle_cruiser
+				equipment = {
+					ship_hull_heavy_1 = {
+						amount = 1
+						owner = EMP
+						version_name = "Victory I Class"
+					}
+				}
+			}
+			
+			ship = {
+				name = "Conquest"
+				definition = battleship
+				equipment = {
+					ship_hull_heavy_2 = {
+						amount = 1
+						owner = EMP
+						version_name = "Imperial Class"
+					}
+				}
+			}
+			ship = {
+				name = "Stalker"
+				definition = battleship
+				equipment = {
+					ship_hull_heavy_2 = {
+						amount = 1
+						owner = EMP
+						version_name = "Imperial Class"
+					}
+				}
+			}
+			
+			ship = {
+				name = "Persistence"
+				definition = light_cruiser
+				equipment = {
+					ship_hull_cruiser_2 = {
+						amount = 1
+						owner = EMP
+						version_name = "Arquitens Class"
+					}
+				}
+			}
+			ship = {
+				name = "Stalwart"
+				definition = light_cruiser
+				equipment = {
+					ship_hull_cruiser_2 = {
+						amount = 1
+						owner = EMP
+						version_name = "Arquitens Class"
+					}
+				}
+			}
+			ship = {
+				name = "Resolute"
+				definition = battle_cruiser
+				equipment = {
+					ship_hull_heavy_1 = {
+						amount = 1
+						owner = EMP
+						version_name = "Victory I Class"
+					}
+				}
+			}
+		}
+	}
+	fleet = {
+		name = "First Fleet"
+		naval_base = 1232
+		task_force = {
+			name = "1st Task Force"
+			location = 1232
+			
+			ship = {
+				name = "Eleemosynary"
+				definition = battleship
+				equipment = {
+					ship_hull_heavy_2 = {
+						amount = 1
+						owner = EMP
+						version_name = "Imperial Class"
+					}
+				}
+			}
+			ship = {
+				name = "Pathfinder"
+				definition = battle_cruiser
+				equipment = {
+					ship_hull_heavy_1 = {
+						amount = 1
+						owner = EMP
+						version_name = "Victory I Class"
+					}
+				}
+			}
+			ship = {
+				name = "Wyvern"
+				definition = battle_cruiser
+				equipment = {
+					ship_hull_heavy_1 = {
+						amount = 1
+						owner = EMP
+						version_name = "Victory I Class"
+					}
+				}
+			}
+			ship = {
+				name = "Paramount"
+				definition = battleship
+				equipment = {
+					ship_hull_heavy_2 = {
+						amount = 1
+						owner = EMP
+						version_name = "Imperial Class"
+					}
+				}
+			}
+			ship = {
+				name = "Herald"
+				definition = battleship
+				equipment = {
+					ship_hull_heavy_2 = {
+						amount = 1
+						owner = EMP
+						version_name = "Imperial Class"
+					}
+				}
+			}
+			ship = {
+				name = "Fortitude"
+				definition = battleship
+				equipment = {
+					ship_hull_heavy_2 = {
+						amount = 1
+						owner = EMP
+						version_name = "Imperial Class"
+					}
+				}
+			}
+			ship = {
+				name = "Intruder"
+				definition = battleship
+				equipment = {
+					ship_hull_heavy_2 = {
+						amount = 1
+						owner = EMP
+						version_name = "Imperial Class"
+					}
+				}
+			}
+			
+			ship = {
+				name = "Dispatcher"
+				definition = light_cruiser
+				equipment = {
+					ship_hull_cruiser_2 = {
+						amount = 1
+						owner = EMP
+						version_name = "Arquitens Class"
+					}
+				}
+			}
+			ship = {
+				name = "Nightingale"
+				definition = light_cruiser
+				equipment = {
+					ship_hull_cruiser_2 = {
+						amount = 1
+						owner = EMP
+						version_name = "Arquitens Class"
+					}
+				}
+			}
+			ship = {
+				name = "Gremlin"
+				definition = light_cruiser
+				equipment = {
+					ship_hull_cruiser_2 = {
+						amount = 1
+						owner = EMP
+						version_name = "Arquitens Class"
+					}
+				}
+			}
+			ship = {
+				name = "Analyzer"
+				definition = light_cruiser
+				equipment = {
+					ship_hull_cruiser_2 = {
+						amount = 1
+						owner = EMP
+						version_name = "Arquitens Class"
+					}
+				}
+			}
+			ship = {
+				name = "Thunderbolt"
+				definition = light_cruiser
+				equipment = {
+					ship_hull_cruiser_2 = {
+						amount = 1
+						owner = EMP
+						version_name = "Arquitens Class"
+					}
+				}
+			}
+			ship = {
+				name = "Masquerade"
+				definition = light_cruiser
+				equipment = {
+					ship_hull_cruiser_2 = {
+						amount = 1
+						owner = EMP
+						version_name = "Arquitens Class"
+					}
+				}
+			}
+			ship = {
+				name = "Humility"
+				definition = battle_cruiser
+				equipment = {
+					ship_hull_heavy_1 = {
+						amount = 1
+						owner = EMP
+						version_name = "Victory I Class"
+					}
+				}
+			}
+			ship = {
+				name = "Ocelot"
+				definition = battle_cruiser
+				equipment = {
+					ship_hull_heavy_1 = {
+						amount = 1
+						owner = EMP
+						version_name = "Victory I Class"
+					}
+				}
+			}
+		}
+		task_force = {
+			name = "2nd Task Force"
+			location = 1232
+			ship = {
+				name = "Phalanx"
+				definition = battle_cruiser
+				equipment = {
+					ship_hull_heavy_1 = {
+						amount = 1
+						owner = EMP
+						version_name = "Victory I Class"
+					}
+				}
+			}
+			ship = {
+				name = "Aurora"
+				definition = battle_cruiser
+				equipment = {
+					ship_hull_heavy_1 = {
+						amount = 1
+						owner = EMP
+						version_name = "Victory I Class"
+					}
+				}
+			}
+			
+			ship = {
+				name = "Misery"
+				definition = battleship
+				equipment = {
+					ship_hull_heavy_2 = {
+						amount = 1
+						owner = EMP
+						version_name = "Imperial Class"
+					}
+				}
+			}
+			ship = {
+				name = "Triumph"
+				definition = battleship
+				equipment = {
+					ship_hull_heavy_2 = {
+						amount = 1
+						owner = EMP
+						version_name = "Imperial Class"
+					}
+				}
+			}
+			
+			ship = {
+				name = "Huntress"
+				definition = light_cruiser
+				equipment = {
+					ship_hull_cruiser_2 = {
+						amount = 1
+						owner = EMP
+						version_name = "Arquitens Class"
+					}
+				}
+			}
+			ship = {
+				name = "Solarbeam"
+				definition = light_cruiser
+				equipment = {
+					ship_hull_cruiser_2 = {
+						amount = 1
+						owner = EMP
+						version_name = "Arquitens Class"
+					}
+				}
+			}
+			ship = {
+				name = "Signature"
+				definition = light_cruiser
+				equipment = {
+					ship_hull_cruiser_2 = {
+						amount = 1
+						owner = EMP
+						version_name = "Arquitens Class"
+					}
+				}
+			}
+			ship = {
+				name = "Chainreactor"
+				definition = light_cruiser
+				equipment = {
+					ship_hull_cruiser_2 = {
+						amount = 1
+						owner = EMP
+						version_name = "Arquitens Class"
+					}
+				}
+			}
+			ship = {
+				name = "Requiem"
+				definition = battle_cruiser
+				equipment = {
+					ship_hull_heavy_1 = {
+						amount = 1
+						owner = EMP
+						version_name = "Victory I Class"
+					}
+				}
+			}
+		}
+	}
+	fleet = {
+		name = "Third Fleet"
+		naval_base = 1258
+		task_force = {
+			name = "27th Task Force"
+			location = 1258
+			ship = {
+				name = "Firedrake"
+				definition = battleship
+				equipment = {
+					ship_hull_heavy_2 = {
+						amount = 1
+						owner = EMP
+						version_name = "Imperial Class"
+					}
+				}
+			}
+			ship = {
+				name = "Harbinger"
+				definition = battleship
+				equipment = {
+					ship_hull_heavy_2 = {
+						amount = 1
+						owner = EMP
+						version_name = "Imperial Class"
+					}
+				}
+			}
+			ship = {
+				name = "Mazzi"
+				definition = battle_cruiser
+				equipment = {
+					ship_hull_heavy_1 = {
+						amount = 1
+						owner = EMP
+						version_name = "Victory I Class"
+					}
+				}
+			}
+			ship = {
+				name = "Despotic"
+				definition = light_cruiser
+				equipment = {
+					ship_hull_cruiser_2 = {
+						amount = 1
+						owner = EMP
+						version_name = "Arquitens Class"
+					}
+				}
+			}
+			ship = {
+				name = "Imperial"
+				definition = light_cruiser
+				equipment = {
+					ship_hull_cruiser_1 = {
+						amount = 1
+						owner = EMP
+						version_name = "Carrack-Class"
+					}
+				}
+			}
+		}
+		task_force = {
+			name = "32nd Task Force"
+			location = 1258
+			ship = {
+				name = "Misthunter"
+				definition = battleship
+				equipment = {
+					ship_hull_heavy_2 = {
+						amount = 1
+						owner = EMP
+						version_name = "Imperial Class"
+					}
+				}
+			}
+			ship = {
+				name = "Stormbird"
+				definition = battleship
+				equipment = {
+					ship_hull_heavy_2 = {
+						amount = 1
+						owner = EMP
+						version_name = "Imperial Class"
+					}
+				}
+			}
+			ship = {
+				name = "Ralsei"
+				definition = battle_cruiser
+				equipment = {
+					ship_hull_heavy_1 = {
+						amount = 1
+						owner = EMP
+						version_name = "Victory I Class"
+					}
+				}
+			}
+			ship = {
+				name = "Jevil"
+				definition = light_cruiser
+				equipment = {
+					ship_hull_cruiser_1 = {
+						amount = 1
+						owner = EMP
+						version_name = "Carrack-Class"
+					}
+				}
+			}
+		}
+	}
+}
+
+instant_effect = {
+	add_equipment_production = {
+		equipment = {
+			type = ship_hull_heavy_2
+			creator = "EMP" 
+			version_name = "Imperial Class"
+		}
+		name = "Ruiner"
+		requested_factories = 5
+		progress = 0.88
+		amount = 1
+	}
+	add_equipment_production = {
+		equipment = {
+			type = ship_hull_heavy_1
+			creator = "EMP" 
+			version_name = "Victory I Class"
+		}
+		name = "Gauntlet"
+		requested_factories = 5
+		progress = 0.57
+		amount = 2
+	}
+	add_equipment_production = {
+		equipment = {
+			type = ship_hull_cruiser_2
+			creator = "EMP" 
+			version_name = "Arquitens Class"
+		}
+		name = "Suppressor"
+		requested_factories = 5
+		progress = 0.43
+		amount = 3
+	}
+}

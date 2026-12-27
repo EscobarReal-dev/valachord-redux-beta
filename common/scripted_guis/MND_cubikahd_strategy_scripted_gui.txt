@@ -1,0 +1,159 @@
+scripted_gui = {
+
+	MND_cubikahd_strategy_scripted_decision_ui = {
+		context_type = decision_category
+		window_name = "MND_cubikahd_strategy_scripted_decision_ui_window"
+
+		effects = {
+			MND_mandalore_button_click = {
+				add_timed_idea = {
+					idea = MND_offensive_against_MDP
+					days = 90
+				}
+				add_command_power = -25
+				add_political_power = -25
+			}
+			MND_krownest_button_click = {
+				add_timed_idea = {
+					idea = MND_offensive_against_KWN
+					days = 90
+				}
+				add_command_power = -25
+				add_political_power = -25
+			}
+			MND_kalevala_button_click = {
+				add_timed_idea = {
+					idea = MND_offensive_against_KLV
+					days = 90
+				}
+				add_command_power = -25
+				add_political_power = -25
+			}
+			MND_concordia_button_click = {
+				add_timed_idea = {
+					idea = MND_offensive_against_CRD
+					days = 90
+				}
+				add_command_power = -25
+				add_political_power = -25
+			}
+			MND_gargon_button_click = {
+				add_timed_idea = {
+					idea = MND_offensive_against_GRG
+					days = 90
+				}
+				add_command_power = -25
+				add_political_power = -25
+			}
+		}
+		triggers = {
+			MND_mandalore_button_click_enabled = {
+				country_exists = MDP
+				MANDO_can_take_cubikahd_strategy = yes
+			}
+			MND_krownest_button_click_enabled = {
+				country_exists = KWN
+				MANDO_can_take_cubikahd_strategy = yes
+			}
+			MND_kalevala_button_click_enabled = {
+				country_exists = KLV
+				MANDO_can_take_cubikahd_strategy = yes
+			}
+			MND_concordia_button_click_enabled = {
+				country_exists = CRD
+				MANDO_can_take_cubikahd_strategy = yes
+			}
+			MND_gargon_button_click_enabled = {
+				country_exists = GRG
+				MANDO_can_take_cubikahd_strategy = yes
+			}
+			#
+			MND_gauntlet_krownest_anim_visible = {
+				has_idea = MND_offensive_against_KWN
+			}
+			MND_gauntlet_gargon_anim_visible = {
+				has_idea = MND_offensive_against_GRG
+			}
+			MND_gauntlet_concordia_anim_visible = {
+				has_idea = MND_offensive_against_CRD
+			}
+			MND_gauntlet_kalevala_anim_visible = {
+				has_idea = MND_offensive_against_KLV
+			}
+			MND_gauntlet_mandalore_anim_visible = {
+				has_idea = MND_offensive_against_MDP
+			}
+			#
+			MND_mandalore_button_visible = {
+				not = {
+					has_idea = MND_offensive_against_MDP
+				}
+			}
+			MND_krownest_button_visible = {
+				not = {
+					has_idea = MND_offensive_against_KWN
+				}
+			}
+			MND_kalevala_button_visible = {
+				not = {
+					has_idea = MND_offensive_against_KLV
+				}
+			}
+			MND_concordia_button_visible = {
+				not = {
+					has_idea = MND_offensive_against_CRD
+				}
+			}
+			MND_gargon_button_visible = {
+				not = {
+					has_idea = MND_offensive_against_GRG
+				}
+			}
+			MND_mandalore_highlighted_visible = {
+				has_idea = MND_offensive_against_MDP
+			}
+			MND_krownest_highlighted_visible = {
+				has_idea = MND_offensive_against_KWN
+			}
+			MND_kalevala_highlighted_visible = {
+				has_idea = MND_offensive_against_KLV
+			}
+			MND_concordia_highlighted_visible = {
+				has_idea = MND_offensive_against_CRD
+			}
+			MND_gargon_highlighted_visible = {
+				has_idea = MND_offensive_against_GRG
+			}
+		}
+
+		ai_weights = {
+			MND_mandalore_button_click = {
+				ai_will_do = {
+					factor = 1
+				}
+			}
+			MND_krownest_button_click = {
+				ai_will_do = {
+					factor = 1
+				}
+			}
+			MND_kalevala_button_click = {
+				ai_will_do = {
+					factor = 1
+				}
+			}
+			MND_concordia_button_click = {
+				ai_will_do = {
+					factor = 1
+				}
+			}
+			MND_gargon_button_click = {
+				ai_will_do = {
+					factor = 1
+				}
+			}
+		}
+	}
+	
+}
+

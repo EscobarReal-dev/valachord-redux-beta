@@ -1,0 +1,36 @@
+characters = {	
+	GLE_satalo_pol = {
+		name = "Satalo Pol"
+		country_leader = {
+			ideology = liberation_movement
+			traits = { }		
+			desc = POLITICS_SATALO_DESC
+		}
+		corps_commander = {
+			traits = { old_guard infantry_leader munitions_officer }
+			skill = 2
+			attack_skill = 2
+			defense_skill = 4
+			planning_skill = 2
+			logistics_skill = 3
+		}
+		advisor = {
+			slot = army_chief
+			idea_token = GLE_satalo_pol_advisor
+			ledger = army
+			cost = 150
+			traits = {
+				army_chief_defensive_2
+			}
+			ai_will_do = {
+				factor = 8.000
+			}
+		}
+		portraits = {
+			civilian = {
+				large = "gfx/leaders/GLE/Satalo_Pol.png"
+				small = "gfx/interface/ideas/GLE/Minister_Pol.png"
+			}
+		}
+	}
+}

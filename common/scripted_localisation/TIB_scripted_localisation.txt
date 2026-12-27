@@ -1,0 +1,65 @@
+defined_text = {
+	name = TIB_get_station_level
+	text = {
+		trigger = {
+			256 = {
+				has_state_category = tiny_space_station
+			}
+		}
+		localization_key = TIB_kalikeeda_level_0
+	}
+	text = {
+		trigger = {
+			256 = {
+				has_state_category = minor_space_station
+			}
+		}
+		localization_key = TIB_kalikeeda_level_1
+	}
+	text = {
+		trigger = {
+			256 = {
+				has_state_category = medium_space_station
+			}
+		}
+		localization_key = TIB_kalikeeda_level_2
+	}
+	text = {
+		trigger = {
+			256 = {
+				has_state_category = major_space_station
+			}
+		}
+		localization_key = TIB_kalikeeda_level_3
+	}
+	text = {
+		trigger = {
+			256 = {
+				has_state_category = huge_space_station
+			}
+		}
+		localization_key = TIB_kalikeeda_level_4
+	}
+}
+defined_text = {
+	name = TIB_get_research_labs_unlocked
+	text = {
+		trigger = {
+			not = {
+				has_country_flag = TIB_research_labs_flag
+			}
+		}
+		localization_key = TIB_research_labs_unlocked
+	}
+}
+defined_text = {
+	name = TIB_get_mining_drones_unlocked
+	text = {
+		trigger = {
+			not = {
+				has_country_flag = TIB_mining_drones_flag
+			}
+		}
+		localization_key = TIB_mining_drones_unlocked
+	}
+}

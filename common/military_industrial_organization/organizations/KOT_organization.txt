@@ -1,0 +1,80 @@
+#####################
+
+###  ##  #  # # #  ## 
+ #  #  # ## # # # #   
+ #  #### # ## ##   #  
+ #  #  # #  # # #   # 
+ #  #  # #  # # # ## 
+
+ ####################
+ 
+ 
+
+#####################
+
+ ## #  # ### ###   ## 
+#   #  #  #  #  # #   
+ #  ####  #  ###   #  
+  # #  #  #  #      # 
+##  #  # ### #    ##  
+ 
+#####################
+
+
+
+###########################
+
+###  #    ##  #  # ###  ## 
+#  # #   #  # ## # #   #   
+###  #   #### # ## ##   #  
+#    #   #  # #  # #     # 
+#    ### #  # #  # ### ##  
+
+###########################
+
+KOT_armco = {
+	name = armco
+	include = generic_multi_role_aircraft_organization
+	icon = GFX_idea_armco
+	
+	allowed = {
+		original_tag = KOT
+	}
+
+	available = {
+		FROM = {
+			has_completed_focus = kot_seek_out_armco
+		}	
+	}
+	
+	initial_trait = {
+		name = generic_mio_initial_trait_multi_role_aircraft_designer
+		limit_to_equipment_type = { mio_cat_eq_all_small_plane mio_cat_eq_all_medium_plane }
+		equipment_bonus = {
+			air_ground_attack = 0.02
+			naval_strike_attack = 0.02
+			air_attack = 0.02
+			air_defence = 0.02
+		}
+		
+		#unique
+		equipment_bonus = {
+			reliability = 0.2
+			air_agility = -0.1
+			maximum_speed = -0.1
+			air_range = 0.5
+			build_cost_ic = 0.33
+		}
+	}
+}
+
+################################### 
+
+#   #  ##  ### ### ###  ### ### #   
+## ## #  #  #  #   #  #  #  #   #   
+# # # ####  #  ##  ###   #  ##  #   
+#   # #  #  #  #   #  #  #  #   #   
+#   # #  #  #  ### #  # ### ### ### 
+
+
+###################################

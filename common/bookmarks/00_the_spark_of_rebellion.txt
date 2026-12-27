@@ -1,0 +1,217 @@
+bookmarks = {
+	bookmark = {
+		name = "SPARK_OF_REBELLION_NAME"
+		desc = "SPARK_OF_REBELLION_DESC"
+		date = 995.1.1.12
+		picture = "GFX_select_date_1936"
+		default_country = "EMP"
+		default = yes
+		
+		"EMP"={
+			ideology = imperial
+			ideas = {
+				capital_ship_dedication
+				overextended_administration
+				high_core_standards
+			}
+			focuses = {
+				EMP_rule_by_fear
+				EMP_you_may_fire_when_ready
+				EMP_naval_focus
+			}
+			history = "EMP_SPARK_OF_REBELLION_DESC"
+		}
+		"ALD"={
+			history = "ALD_SPARK_OF_REBELLION_DESC"
+			ideology = republican
+			ideas = {
+				alderaanean_monarchy
+				rebel_cell
+				steadfast_pacifism
+			}
+			focuses = {
+				ALD_stir_the_senate
+				ALD_form_alliance
+				ALD_elect_first_council
+			}
+		}
+		"KOT"={
+			history = "KOT_SPARK_OF_REBELLION_DESC"
+			ideology = republican
+			ideas = {
+				resistance_cell
+				understaffed_naval_production
+				underqualified_research_personnel
+			}
+			focuses = {
+				station_keeping
+				kot_rebuilding_rim
+				kot_second_battle_of_kamino
+			}
+		}
+		"PAR"={
+			history = "PAR_SPARK_OF_REBELLION_DESC"
+			ideology = radical
+			ideas = {
+				PAR_first_guerillas
+				PAR_cavern_angels
+				PAR_onderonian_roots
+			}
+			focuses = {
+				PAR_friction_in_the_air
+				PAR_the_fanatical_cause
+				PAR_seize_holy_city
+			}
+		}		
+		"MDP" = {
+			history = "MDP_SPARK_OF_REBELLION_DESC"
+			focuses = {
+				MDP_the_emperors_hand
+				MDP_showdown_on_krownest
+				MDP_duchess
+			}
+			ideas = {
+				mandalore_civil_war_scars
+				vode_an
+			}
+			history = "MDP_SPARK_OF_REBELLION_DESC"
+		}
+		"MND" = {
+			history = "MND_SPARK_OF_REBELLION_DESC"
+			ideology = neutrality
+			ideas = {
+				mandalore_civil_war_scars
+				MND_journeymann_protectors
+				MND_skull_squadron_veterans
+			}
+			focuses = {
+				MND_heirs_to_the_duchess
+				MND_kalbuir
+				MND_labor_camp_liberation
+			}
+		}	
+		"CRD"={
+			history = "CRD_SPARK_OF_REBELLION_DESC"
+			ideas = {
+				mandalore_civil_war_scars
+				CRD_horned_helmets
+				CRD_unequivocally_defeated
+			}
+			focuses = {
+				CRD_under_the_shrieking
+				CRD_fresh_blood
+				CRD_mend_broken_spirits
+			}
+		}		
+		
+		"---"={
+			history = "OTHER_SPARK_OF_REBELLION_DESC"
+		}
+		
+		
+		# MINOR NATIONS #
+		"RYL"={
+			minor = yes
+			history = "RYL_SPARK_OF_REBELLION_DESC"
+			ideology = radical
+			ideas = {
+				bluurgalry
+				RYL_fractured_clans
+				sienn_gida
+			}
+			focuses = {
+				ryl_gobis_smuggling_operations
+				ryl_nabat_freedom_fighters
+				ryl_chams_pecker
+			}
+		}
+		"ORA" = {
+			minor = yes
+			history = "ORA_SPARK_OF_REBELLION_DESC"
+			focuses = {
+				support_imperialization
+				isolation_from_empire
+				civil_construction_commission
+			}
+			ideas = {
+				alien_population
+				#oath_reaffirmed	# this idea doesnt exist - sprinkles
+				imperial_insignia_removed
+			}
+		}
+		"RYE" = {
+			minor = yes
+			history = "RYE_SPARK_OF_REBELLION_DESC"
+			focuses = {
+				RYE_lesbian_moff
+				RYE_galus_sector_protectorate
+				RYE_prioritize_home_defense
+			}
+			ideas = {
+				RYE_workers_unions_muzzled
+				RYE_hutt_corruption
+				RYE_cooperation_with_HUT
+			}
+		}
+		"TIB" = {
+			minor = yes
+			history = "TIB_SPARK_OF_REBELLION_DESC"
+			focuses = {
+				TIB_kalikeedan_no_more
+				TIB_storm_firecoral_academy
+				TIB_finish_marsheem_fleet
+			}
+			ideas = {
+				altepeme_kalikeeda
+				marsheem_production_burdens
+				mandate_of_suribrana
+
+			}
+		}
+		"KLV" = {
+			minor = yes
+			history = "KLV_SPARK_OF_REBELLION_DESC"
+			focuses = {
+				KLV_owls_in_the_night
+				KLV_seek_the_warriors_death
+				KLV_darksaber_reclamation
+			}
+			ideas = {
+				mandalore_civil_war_scars
+				KLV_nite_owl_warriors
+			}
+		}
+		"GRG" = {
+			minor = yes
+			history = "GRG_SPARK_OF_REBELLION_DESC"
+			focuses = {
+				GRG_last_heroes_of_gargon
+				GRG_reopen_spice_vaults
+				GRG_end_gargon_serfdom
+			}
+			ideas = {
+				mandalore_civil_war_scars
+				GRG_violescent_anarchy_spirit
+				idea_grg_spice_monopoly
+			}
+		}
+		"KWN" = {
+			minor = yes
+			history = "KWN_SPARK_OF_REBELLION_DESC"
+			focuses = {
+				KWN_the_krownest_plot
+				KWN_reap_what_remains
+				KWN_daughter_abroad
+			}
+			ideas = {
+				mandalore_civil_war_scars
+				KWN_hostaged_count
+			}
+		}
+		
+		effect = {
+			randomize_weather = 22345 # <- Obligatory in every bookmark !
+			#123 = { rain_light = yes }
+		}
+	}
+}

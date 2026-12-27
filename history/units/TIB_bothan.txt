@@ -1,0 +1,30 @@
+units = {
+	fleet = {
+		name = "Marsheem Reinforcements"
+		naval_base = 12950 # Tu
+		task_force = {
+			name = "Suribrana Squadron"
+			location = 12950
+			
+			ship = {
+				name = "Treasured Heart"
+				definition = battleship
+				equipment = {
+					ship_hull_heavy_4 = {
+						amount = 1
+						owner = BOT
+						version_name = "Bothan Assault Cruiser"
+					}
+				}
+			}
+		}
+			
+	}	
+
+}
+
+air_wings = {
+	"Treasured Heart" = {
+		small_plane_airframe_1 = { owner = "TIB" version_name = "A-wing" amount = 100 }
+	}
+}

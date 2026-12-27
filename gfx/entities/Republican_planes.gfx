@@ -1,0 +1,38 @@
+objectTypes = {
+	pdxmesh = {
+		name = "VIR_plane_light_0_mesh"
+		file = "gfx/models/units/NewStarfighters/Z96FStarhunter.mesh"
+		animation = { id = "idle" type = "fighter_default_idle_animation" }
+	}
+	pdxmesh = {
+		name = "VIR_plane_light_2_mesh"
+		file = "gfx/models/units/NewStarfighters/Z96FStarhunter.mesh"
+		animation = { id = "idle" type = "fighter_default_idle_animation" }
+	}
+	pdxmesh = {
+		name = "VIR_plane_light_mesh"
+		file = "gfx/models/units/NewStarfighters/Z96FStarhunter.mesh"
+		animation = { id = "idle" type = "fighter_default_idle_animation" }
+	}
+	pdxmesh = {
+		name = "VIR_plane_medium_mesh"
+		file = "gfx/models/units/NewStarfighters/Z96MRHullcracker.mesh"
+		animation = { id = "idle" type = "bomber_default_idle_animation" }
+	}
+	pdxmesh = {
+		name = "VIR_plane_heavy_mesh"
+		file = "gfx/models/units/NewStarfighters/BTL995Hulkbreaker.mesh"
+		animation = { id = "idle" type = "bomber_default_idle_animation" }
+	}
+	pdxmesh = {
+		name = "VIR_plane_heavy_2_mesh"
+		file = "gfx/models/units/planes/b_wing.mesh"
+		animation = { id = "idle" type = "bomber_default_idle_animation" }
+	}
+	
+	pdxmesh = {
+		name = "VIR_plane_jet_mesh"
+		file = "gfx/models/units/planes/a_wing.mesh"
+		animation = { id = "idle" type = "fighter_default_idle_animation" }
+	}
+}

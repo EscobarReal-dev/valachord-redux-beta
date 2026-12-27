@@ -1,0 +1,10 @@
+spriteTypes = {
+	SpriteType = {
+		name = "GFX_ship_hull_viscount_medium"
+		texturefile = "gfx/interface/technologies/Home_One.png"
+	}
+	SpriteType = {
+		name = "GFX_MNR_ship_hull_viscount_medium"
+		texturefile = "gfx/interface/technologies/Home_One.png"
+	}
+}

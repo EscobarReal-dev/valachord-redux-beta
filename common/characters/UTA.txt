@@ -1,0 +1,70 @@
+characters = {	
+	UTA_tion_medon = {
+		country_leader = {
+			desc = POLITICS_MEDON_DESC
+			ideology = republican_subtype
+			traits = { compassionate_gentleman }
+		}
+		country_leader = {
+			desc = "POLITICS_MEDON_DESC"
+			ideology = imperial_subtype
+			traits = { compassionate_gentleman }
+		}
+		name = "Tion Medon"
+		portraits = {
+			civilian = {
+				large = "gfx/leaders/UTA/Tion_Medon.png"
+				small = "gfx/interface/ideas/UTA/Minister_Tion_Medon.png"
+			}
+		}
+	}
+	UTA_senin_vant = {
+		name = "Senin Vant"
+		navy_leader = {
+			traits = {  }
+			skill = 1
+			attack_skill = 1
+			defense_skill = 1
+			maneuvering_skill = 1
+			coordination_skill = 1
+		}
+		advisor={
+			slot = navy_chief
+			idea_token = UTA_senin_vant_advisor
+			ledger = civilian
+			cost = 150
+			allowed = {
+				original_tag = UTA
+			}
+			traits = {
+				dive_bomber
+			}
+		}
+		portraits = {
+			civilian = {
+				large = "gfx/leaders/UTA/Senin_Vant.png"
+				small = "gfx/interface/ideas/UTA/Minister_Vant.png"
+			}
+		}
+	}
+	UTA_U3PO = {
+		name = "U-3PO"
+		advisor = {
+			slot = political_advisor
+			idea_token = VIR_U3P0_advisor
+			ledger = civilian
+			cost = 150
+			allowed = {
+				original_tag = VIR
+			}
+			traits = {
+				droid_trait
+			}
+		}
+		portraits = {
+			civilian = {
+				small = "gfx/interface/ideas/Minister_3PO-4.png"
+			}
+		}
+	}
+}

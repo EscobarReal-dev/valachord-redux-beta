@@ -1,0 +1,31 @@
+state={
+	id=148
+	name="STATE_148"
+	provinces={
+		538 792 878 938 1447 1457 13327
+	}
+	resources = {
+		tungsten = 1
+		steel = 13
+		aluminium = 8
+	}
+	history = {
+		owner = KOT
+		add_core_of = KOT
+		buildings = {
+			infrastructure = 1
+			air_base = 2
+			radar_station = 1
+			industrial_complex = 1
+			1447 = {
+				naval_base = 2
+				coastal_bunker = 1
+				supply_node = 1
+			}
+		}
+		victory_points = { 538 5 }
+	}
+	manpower=527
+	state_category=rural
+	buildings_max_level_factor=1.000
+}

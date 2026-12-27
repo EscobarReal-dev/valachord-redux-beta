@@ -1,0 +1,5606 @@
+focus_tree = {
+	id = rebel_tree
+	
+	country = {
+		factor = 0
+		
+		#modifier = {
+		#	add = 100
+		#	tag = ALD
+		#}
+	}
+	
+	continuous_focus_position = { x = 50 y = 2500 }
+	
+	focus = {
+		id = REB_founding_chancellor
+		icon = GFX_goal_elect_first_council
+		search_filters = { FOCUS_FILTER_POLITICAL }
+		x = 8
+		y = 0
+		cost = 10
+		
+		ai_will_do = {
+			factor = 3
+		}
+
+		available = {
+			has_completed_focus = REB_yavin_gambit
+			has_character = CHA_mon_mothma
+			OR = {
+				has_character = ALD_bail_organa
+				has_character = ALD_leia_organa
+				has_character = ALD_winter_celchu
+			}
+		}
+		
+		completion_reward = {
+			country_event = rebels_founding_chancellor.1
+		}
+	}
+	
+	focus = {
+		id = REB_mon_mothma_of_cha
+		icon = GFX_goal_mon_mothma_of_chandrila
+		relative_position_id = REB_founding_chancellor
+		x = -5
+		y = 1
+		cost = 3
+		search_filters = { FOCUS_FILTER_POLITICAL }
+		mutually_exclusive = { focus = REB_bail_organa_of_ald focus = REB_leia_organa_of_ald }		
+
+		prerequisite = { focus = REB_founding_chancellor }
+		
+		available = {
+		
+			always = no
+		
+		}
+		
+		completion_reward = {
+			promote_character = CHA_mon_mothma
+		}
+	}
+	
+	focus = {
+		id = REB_rebllion_from_within
+		icon = GFX_goal_seeds_of_rebellion
+		relative_position_id = REB_mon_mothma_of_cha
+		x = 0
+		y = 1
+		cost = 3
+		search_filters = { FOCUS_FILTER_POLITICAL }
+		prerequisite = { focus = REB_mon_mothma_of_cha }
+		
+		ai_will_do = {
+			factor = 1
+		}
+
+		available = {
+		
+		}
+		
+		completion_reward = {
+			add_ideas = REB_rebllion_from_within
+		}
+	}
+	
+	focus = {
+		id = REB_alliance_sabotuers
+		icon = GFX_goal_rally_the_expeditionaries
+		relative_position_id = REB_rebllion_from_within
+		x = -1
+		y = 1
+		cost = 3
+		search_filters = { FOCUS_FILTER_RESEARCH }
+		prerequisite = { focus = REB_rebllion_from_within }
+		
+		ai_will_do = {
+			factor = 2
+		}
+
+		available = {
+		
+		}
+		
+		completion_reward = {
+			add_ideas = REB_alliance_sabotuers
+			add_tech_bonus = {
+				name = special_forces_bonus
+				bonus = 1.0
+				uses = 1
+				technology = paratroopers
+				technology = paratroopers2
+				technology = marines
+				technology = marines2
+				technology = tech_mountaineers
+				technology = tech_mountaineers2
+			}
+		}
+	}
+	
+	focus = {
+		id = REB_information_warfare
+		icon = GFX_goal_information_warfare
+		relative_position_id = REB_alliance_sabotuers
+		x = -1
+		y = 1
+		cost = 3
+
+		prerequisite = { focus = REB_alliance_sabotuers }
+		
+		available = {
+		
+		}
+		
+		completion_reward = {
+			if = {
+				limit = {
+					has_dlc = "La Resistance"
+				}
+				swap_ideas = {
+					remove_idea = REB_alliance_sabotuers
+					add_idea = REB_alliance_sabotuers_ii_lar
+				}
+				add_decryption = {
+					target = EMP
+					amount = 100
+				}
+			}
+			else =  {
+				swap_ideas = {
+					remove_idea = REB_alliance_sabotuers
+					add_idea = REB_alliance_sabotuers_ii
+				}
+			}
+		}
+	}
+	
+	focus = {
+		id = REB_alliance_support_council
+		icon = GFX_goal_alliance_support_council
+		relative_position_id = REB_rebllion_from_within
+		x = 1
+		y = 1
+		cost = 3
+		search_filters = { FOCUS_FILTER_POLITICAL }
+		prerequisite = { focus = REB_rebllion_from_within }
+		
+		available = {
+		
+		}
+		
+		completion_reward = {
+			add_ideas = REB_alliance_support_council
+		}
+	}
+	
+	focus = {
+		id = REB_supply_chain_coordination
+		icon = GFX_goal_generic_e11_crate
+		relative_position_id = REB_alliance_support_council
+		x = 1
+		y = 1
+		cost = 3
+		
+		prerequisite = { focus = REB_alliance_support_council }
+		
+		available = {
+		
+		}
+		
+		completion_reward = {
+			swap_ideas = {
+				remove_idea = REB_alliance_support_council
+				add_idea = REB_alliance_support_council_ii
+			}
+		}
+	}
+	
+	focus = {
+		id = REB_cultivating_a_rebellion
+		icon = GFX_goal_cultivating_a_rebellion
+		relative_position_id = REB_rebllion_from_within
+		x = 0
+		y = 2
+		cost = 3
+		search_filters = { FOCUS_FILTER_POLITICAL FOCUS_FILTER_INDUSTRY }
+		prerequisite = { focus = REB_alliance_sabotuers focus = REB_alliance_support_council }
+		
+		available = {
+		
+		}
+		
+		completion_reward = {
+			swap_ideas = {
+				remove_idea = REB_rebllion_from_within
+				add_idea = REB_cultivating_a_rebellion
+			}
+			BUILD_FACTORIES_MILITARY_2_DECMOD = yes
+			BUILD_FACTORIES_CIVILIAN_2_DECMOD = yes
+		}
+	}
+	
+	focus = {
+		id = REB_the_military_council
+		icon = GFX_goal_cells_gathered_from_every_system
+		relative_position_id = REB_cultivating_a_rebellion
+		x = 0
+		y = 1
+		cost = 3
+		search_filters = { FOCUS_FILTER_POLITICAL }
+		prerequisite = { focus = REB_cultivating_a_rebellion }
+		prerequisite = { focus = REB_information_warfare focus = REB_supply_chain_coordination}
+		
+		available = {
+		
+		}
+		
+		completion_reward = {
+			add_doctrine_cost_reduction = {
+				name = REB_the_military_council
+				cost_reduction = 0.5
+				uses = 1
+				category = land_doctrine
+			}
+			add_doctrine_cost_reduction = {
+				name = REB_the_military_council
+				cost_reduction = 0.5
+				uses = 1
+				category = air_doctrine
+			}
+			add_doctrine_cost_reduction = {
+				name = REB_the_military_council
+				cost_reduction = 0.5
+				uses = 1
+				category = naval_doctrine
+			}
+		}
+	}
+	
+	focus = {
+		id = REB_solving_the_gyrica_problem
+		icon = GFX_goal_solving_gyrica_problem
+		relative_position_id = REB_the_military_council
+		x = 0
+		y = 1
+		cost = 5
+		search_filters = { FOCUS_FILTER_POLITICAL }
+		prerequisite = { focus = REB_the_military_council }
+		
+		available = {
+			
+		}
+		
+		completion_reward = {
+			country_event = {
+				id = rebels.22
+				days = 7
+			}
+		}
+	}
+	
+	focus = {
+		id = REB_garm_bel
+		icon = GFX_goal_garm_bel
+		relative_position_id = REB_solving_the_gyrica_problem
+		x = -1
+		y = 1
+		cost = 1
+		
+		prerequisite = { focus = REB_solving_the_gyrica_problem }
+		
+		mutually_exclusive = { focus = REB_bothan }
+		
+		available = {
+			always = no
+		}
+		
+		completion_reward = {
+			hidden_effect = {
+				#set_nationality = {
+				#	target_country = BOT
+				#	character = BOT_borsk_feylya
+				#}
+				retire_character = BOT_borsk_feylya
+			}
+			BOT = {
+				transfer_state = 126
+				transfer_state = 127
+				
+				#add_country_leader_role = {
+				#	character = BOT_borsk_feylya
+				#	promote_leader = yes
+				#	country_leader = {
+				#		ideology = republican_subtype
+				#		traits = {  }
+				#	}
+				#}
+			}
+			
+			hidden_effect = {
+				CRL = {
+					retire_country_leader = yes
+					CRL_garm_bel_iblis = {
+						set_nationality = ALD
+					}
+				}
+			}
+			custom_effect_tooltip = support_garm_bel
+			if = {
+				limit = {
+					CRL = {
+						exists = yes
+						is_ai = yes
+					}
+				}
+				annex_country = {
+					target = CRL
+					transfer_troops = yes
+				}
+				every_state = {
+					limit = {
+						OR = {
+							is_core_of = CRL
+						}
+					}
+					add_core_of = ALD
+				}
+			}
+		}
+	}
+	
+	focus = {
+		id = REB_every_soldier_a_hero
+		icon = GFX_goal_alderaan_infantry_guy
+		relative_position_id = REB_garm_bel
+		x = -1
+		y = 1
+		cost = 3
+		prerequisite = { focus = REB_garm_bel }
+		
+		available = {
+		
+		}
+		
+		completion_reward = {
+			hidden_effect = {
+				every_state = {
+					limit = {
+						is_core_of = CRL
+						has_resistance = yes
+						is_controlled_by = EMP
+					}
+					add_resistance = 25
+				}
+				
+				set_technology = { REB_garm_infantry = 1 }
+			}
+			custom_effect_tooltip = REB_garm_infantry_tt
+		}
+	}
+	
+	focus = {
+		id = REB_bothan
+		icon = GFX_goal_borsk
+		relative_position_id = REB_solving_the_gyrica_problem
+		x = 1
+		y = 1
+		cost = 1
+		
+		prerequisite = { focus = REB_solving_the_gyrica_problem }
+		
+		mutually_exclusive = { focus = REB_garm_bel }
+		
+		available = {
+			always = no
+		}
+		
+		completion_reward = {
+			#add_corps_commander_role = {
+			#	character = BOT_borsk_feylya
+			#	skill = 2
+			#	attack_skill = 2
+			#	defense_skill = 1
+			#	planning_skill = 3
+			#	logistics_skill = 2
+			#	traits = { trait_reckless politically_connected commando }
+			#}
+			show_unit_leaders_tooltip = BOT_borsk_feylya
+			add_state_core = 126
+			add_state_core = 127
+			
+			custom_effect_tooltip = reb_corellia_leaves
+			hidden_effect = {
+				every_owned_state = {
+					limit = {
+						is_core_of = CRL
+					}
+					set_state_owner_to = CRL
+				}
+				every_character = {
+					limit = {
+						has_character_flag = corellian
+					}
+					set_nationality = {
+						target_country = CRL
+					}
+				}
+				CRL = {
+					if = {
+						limit = {
+							is_in_faction_with = ALD
+						}
+						leave_faction = yes
+					}
+					else = {
+						promote_character = CRL_garm_bel_iblis
+					}
+					#load_oob = "Corellia"
+				}
+			}
+		}
+	}
+	
+	focus = {
+		id = REB_bothan_spies
+		icon = GFX_goal_generic_bothan_spy
+		relative_position_id = REB_bothan
+		x = 1
+		y = 1
+		cost = 3
+		prerequisite = { focus = REB_bothan }
+		
+		available = {
+		
+		}
+		
+		completion_reward = {
+			if = {
+				limit = {
+					has_dlc = "La Resistance"
+				}
+				add_ideas = REB_bothan_spies_lar
+			}
+			else = {
+				add_ideas = REB_bothan_spies
+			}
+		}
+	}
+	
+	focus = {
+		id = REB_crush_imperial_shipyards
+		icon = GFX_goal_crush_imperial_shipyards
+		relative_position_id = REB_solving_the_gyrica_problem
+		x = 0
+		y = 2
+		cost = 5
+		
+		prerequisite = { focus = REB_garm_bel focus = REB_bothan }
+		
+		available = {
+		
+		}
+		
+		completion_reward = {
+			add_ideas = crush_imperial_shipyards
+		}
+	}
+	
+	
+	focus = {
+		id = REB_the_mon_cala_mercantile_fleet
+		icon = GFX_goal_seek_out_cala_cruisers
+		relative_position_id = REB_the_military_council
+		x = -2
+		y = 1
+		cost = 3
+		search_filters = { FOCUS_FILTER_POLITICAL }
+		prerequisite = { focus = REB_the_military_council }
+		
+		ai_will_do = {
+			factor = 5
+		}
+
+		available = {
+			REB_luke_skywalker = {
+				OR = {
+					is_army_leader = yes
+					is_navy_leader = yes
+				}
+			}
+			REB_ham_solo = {
+				OR = {
+					is_army_leader = yes
+					is_navy_leader = yes
+				}
+			}
+			REB_chewcocka = {
+				OR = {
+					is_army_leader = yes
+					is_navy_leader = yes
+				}
+			}
+		}
+		
+		bypass = {
+			MNR = {
+				exists = yes
+				is_in_faction_with = ROOT
+			}
+		}
+		
+		completion_reward = {
+			#event chain
+			country_event = { id = rebels_mon_cala_fleet.1 days = 7 }
+		}
+	}
+	
+	focus = {
+		id = REB_liberation_of_mon_cala
+		icon = GFX_goal_liberation_mon_cala
+		relative_position_id = REB_the_mon_cala_mercantile_fleet
+		x = -1
+		y = 1
+		cost = 3
+		search_filters = { FOCUS_FILTER_POLITICAL FOCUS_FILTER_ANNEXATION }
+		prerequisite = { focus = REB_the_mon_cala_mercantile_fleet }
+		
+		ai_will_do = {
+			factor = 5
+		}
+
+		available = {
+		
+		}
+		
+		bypass = {
+			MNR = {
+				exists = yes
+				is_in_faction_with = ROOT
+			}
+		}
+		
+		completion_reward = {
+			unlock_decision_tooltip = REB_liberation_of_mon_cala
+		}
+	}
+	
+	focus = {
+		id = REB_aiding_the_sullustan_resistance
+		icon = GFX_goal_generic_rebel_sullustan
+		relative_position_id = REB_the_military_council
+		x = 2
+		y = 1
+		cost = 3
+		search_filters = { FOCUS_FILTER_POLITICAL }
+		prerequisite = { focus = REB_the_military_council }
+		
+		ai_will_do = {
+			factor = 5
+		}
+
+		available = {
+			has_global_flag = sul_operation_strike_fear
+		}
+		
+		completion_reward = {
+			unlock_decision_tooltip = REB_inspire_resistance_on_sullust
+			unlock_decision_tooltip = REB_rescue_sian_tevv
+		}
+	}
+	
+	focus = {
+		id = REB_liberation_of_sullust
+		icon = GFX_goal_liberation_sullust
+		relative_position_id = REB_aiding_the_sullustan_resistance
+		x = 1
+		y = 1
+		cost = 3
+		search_filters = { FOCUS_FILTER_POLITICAL FOCUS_FILTER_ANNEXATION }
+		prerequisite = { focus = REB_aiding_the_sullustan_resistance }
+		
+		ai_will_do = {
+			factor = 5
+		}
+
+		available = {
+		
+		}
+		
+		completion_reward = {
+			unlock_decision_tooltip = REB_liberation_of_sullust
+		}
+	}
+	
+	focus = {
+		id = REB_the_alliance_fleet
+		icon = GFX_goal_first_rebel_fleet
+		relative_position_id = REB_crush_imperial_shipyards
+		x = 0
+		y = 1
+		cost = 5
+		search_filters = { FOCUS_FILTER_AIR_XP FOCUS_FILTER_NAVY_XP }
+		prerequisite = { focus = REB_crush_imperial_shipyards }
+		
+		available = {
+		
+		}
+		
+		completion_reward = {
+			navy_experience = 25
+			air_experience = 15
+			add_ideas = REB_the_alliance_fleet
+			unlock_decision_tooltip = REB_remember_alderaan_decision
+		}
+	}
+	
+	focus = {
+		id = REB_charter_of_the_alliance
+		icon = GFX_goal_generic_datapad
+		relative_position_id = REB_crush_imperial_shipyards
+		x = -2
+		y = 1
+		cost = 5
+		search_filters = { FOCUS_FILTER_POLITICAL }
+		prerequisite = { focus = REB_crush_imperial_shipyards }
+		
+		available = {
+		
+		}
+		
+		completion_reward = {
+			add_trait = {
+				character = CHA_mon_mothma
+				ideology = republican_subtype
+				trait = mon_mothma_charter
+			}
+		}
+	}
+	
+	focus = {
+		id = REB_new_republic_provisional_council
+		icon = GFX_goal_generic_joint_chiefs_table
+		relative_position_id = REB_crush_imperial_shipyards
+		x = 2
+		y = 1
+		cost = 5
+		search_filters = { FOCUS_FILTER_POLITICAL }
+		prerequisite = { focus = REB_crush_imperial_shipyards }
+		
+		available = {
+			
+		}
+		
+		completion_reward = {
+			add_political_power = 150
+		}
+	}
+
+	
+	focus = {
+		id = REB_declaration_of_the_new_republic
+		icon = GFX_goal_declaration_of_new_republic
+		relative_position_id = REB_crush_imperial_shipyards
+		x = 0
+		y = 2
+		cost = 5
+		search_filters = { FOCUS_FILTER_MANPOWER FOCUS_FILTER_POLITICAL }
+		prerequisite = { focus = REB_charter_of_the_alliance }
+		prerequisite = { focus = REB_the_alliance_fleet }
+		prerequisite = { focus = REB_new_republic_provisional_council }
+		
+		ai_will_do = {
+			factor = 10
+		}
+
+		available = {
+			controls_state = 5
+		}
+		
+		completion_reward = {
+			set_cosmetic_tag = ALD_new_republic
+			add_state_core = 2
+			add_state_core = 3
+			add_state_core = 4
+			add_state_core = 5
+			add_state_core = 6
+			add_ideas = rebel_manpower_debuff
+		}
+	}
+	
+	focus = {
+		id = REB_bail_organa_of_ald
+		icon = GFX_goal_bail_organa_of_alderaan
+		relative_position_id = REB_founding_chancellor
+		x = 5
+		y = 1
+		cost = 3
+		search_filters = { FOCUS_FILTER_POLITICAL }
+		mutually_exclusive = { focus = REB_mon_mothma_of_cha }
+
+		prerequisite = { focus = REB_founding_chancellor }
+		
+		allow_branch = {
+			has_character = ALD_bail_organa
+		}
+		
+		available = {
+		
+			always = no
+		
+		}
+		
+		completion_reward = {
+			promote_character = ALD_bail_organa
+		}
+	}
+	
+	focus = {
+		id = REB_leia_organa_of_ald
+		icon = GFX_goal_trust_her_with_life
+		relative_position_id = REB_founding_chancellor
+		x = 5
+		y = 1
+		cost = 3
+		search_filters = { FOCUS_FILTER_POLITICAL }
+		mutually_exclusive = { focus = REB_mon_mothma_of_cha }		
+
+		prerequisite = { focus = REB_founding_chancellor }
+		
+		allow_branch = {
+			NOT = { has_character = ALD_bail_organa }
+		}
+		
+		available = {
+		
+			always = no
+			
+		}
+		
+		completion_reward = {
+			ALD_leia_organa = {
+				add_country_leader_role = {
+					country_leader = {
+						ideology = republican_subtype
+						traits = { inexperienced_monarch }
+					}
+				}
+			}
+			promote_character = ALD_leia_organa
+		}
+	}
+	
+	focus = {
+		id = REB_expanding_the_movement
+		icon = GFX_goal_impromptu_intel_agency
+		relative_position_id = REB_bail_organa_of_ald
+		x = 0
+		y = 1
+		cost = 3
+		search_filters = { FOCUS_FILTER_POLITICAL }
+		prerequisite = { focus = REB_bail_organa_of_ald focus = REB_leia_organa_of_ald }
+		
+		ai_will_do = {
+			factor = 1
+		}
+
+		available = {
+			
+		}
+		
+		completion_reward = {
+			add_ideas = REB_expanding_the_movement
+			unlock_decision_category_tooltip = REB_expanding_the_movement_decisions
+		}
+	}
+	
+	focus = {
+		id = REB_kerrithrarr_of_kashyyyk
+		icon = GFX_goal_kerritharr_kashyyyk
+		relative_position_id = REB_expanding_the_movement
+		x = 0
+		y = 1
+		cost = 3
+		search_filters = { FOCUS_FILTER_POLITICAL }
+		prerequisite = { focus = REB_expanding_the_movement }
+		
+		ai_will_do = {
+			factor = 4
+		}
+
+		available = {
+			
+		}
+		
+		completion_reward = {
+			unlock_decision_tooltip = REB_send_alliance_engineers_to_kashyyyk
+			unlock_decision_tooltip = REB_reinforce_kashyyyk_with_infiltrators
+			unlock_decision_tooltip = REB_integrate_the_wookie_rebellion
+		}
+	}
+	
+	focus = {
+		id = REB_wookie_marines
+		icon = GFX_goal_wookie_marines
+		relative_position_id = REB_kerrithrarr_of_kashyyyk
+		x = 0
+		y = 1
+		cost = 3
+		search_filters = { FOCUS_FILTER_MANPOWER FOCUS_FILTER_ARMY_XP }
+		prerequisite = { focus = REB_kerrithrarr_of_kashyyyk }
+		
+		available = {
+		
+		}
+		
+		completion_reward = {
+			army_experience = 15
+			hidden_effect = {
+				set_technology = { REB_wookie_marines = 1 }
+			}
+			custom_effect_tooltip = REB_wookie_marines_tt
+			if = {
+				limit = {
+					NOT = { has_tech = marines }
+				}
+				set_technology = { marines = 1 }
+			}
+			division_template = {
+				name = "Rebel Marines"
+				priority = 2
+				regiments = {
+					marine = { x = 0 y = 0 }
+					marine = { x = 0 y = 1 }
+					marine = { x = 0 y = 2 }
+		
+					marine = { x = 1 y = 0 }
+					marine = { x = 1 y = 1 }
+					marine = { x = 1 y = 2 }
+		
+					marine = { x = 2 y = 0 }
+					marine = { x = 2 y = 1 }
+					marine = { x = 2 y = 2 }
+				}
+				support = {
+					engineer = { x = 0 y = 0 }
+				}
+			}
+			random_owned_controlled_state = {
+				limit = { ROOT = { has_full_control_of_state = PREV } }
+				create_unit = {
+					division = "name = \"1st Wookie Marines\" division_template = \"Rebel Marines\" start_experience_factor = 1.0" 
+					owner = ALD
+				}
+				create_unit = {
+					division = "name = \"2nd Wookie Marines\" division_template = \"Rebel Marines\" start_experience_factor = 1.0" 
+					owner = ALD
+				}
+			}
+		}
+	}
+	
+	focus = {
+		id = REB_jenssar_sobilles_of_duro
+		icon = GFX_goal_sobilles_duros
+		relative_position_id = REB_expanding_the_movement
+		x = -2
+		y = 1
+		cost = 3
+		search_filters = { FOCUS_FILTER_POLITICAL }
+		prerequisite = { focus = REB_expanding_the_movement }
+		
+		ai_will_do = {
+			factor = 2
+		}
+
+		available = {
+			
+		}
+		
+		completion_reward = {
+			unlock_decision_tooltip = REB_uprising_on_duro
+			
+			custom_effect_tooltip = decision_effect
+			custom_effect_tooltip = duro_uprising #text like "Duro will rise up against their state owner"
+			unlock_decision_tooltip = REB_integrate_the_duro_rebellion
+		}
+	}
+	
+	focus = {
+		id = REB_duro_volunteers
+		icon = GFX_goal_underground_recruitment
+		relative_position_id = REB_jenssar_sobilles_of_duro
+		x = 0
+		y = 1
+		cost = 3
+		search_filters = { FOCUS_FILTER_MANPOWER FOCUS_FILTER_AIR_XP }
+		#mutually_exclusive = { focus = REB_the_golan_arms_connection }
+		prerequisite = { focus = REB_jenssar_sobilles_of_duro }
+		
+		available = {
+			
+		}
+		
+		completion_reward = {
+			air_experience = 15
+			add_manpower = 5000
+			add_ideas = REB_duro_volunteers
+		}
+	}
+	
+	focus = {
+		id = REB_sian_tevv_of_sullust
+		icon = GFX_goal_sian_tevv
+		relative_position_id = REB_expanding_the_movement
+		x = 2
+		y = 1
+		cost = 3
+		search_filters = { FOCUS_FILTER_NAVY_XP FOCUS_FILTER_POLITICAL }
+		prerequisite = { focus = REB_expanding_the_movement }
+		
+		ai_will_do = {
+			factor = 3
+		}
+
+		available = {
+			
+		}
+		
+		completion_reward = {
+			navy_experience = 10
+			SUL_sian_tevv = {
+				add_advisor_role  = {
+					advisor  = {
+						slot = political_advisor
+						idea_token = SUL_sian_tevv_advisor
+						cost = 150
+						traits = {
+							master_of_politics
+						}
+					}
+				}
+			}
+			
+			unlock_decision_tooltip = REB_negotiate_with_sorosuub
+			custom_effect_tooltip = decision_effect
+			custom_effect_tooltip = sullustan_resistance_uprising
+			custom_effect_tooltip = sian_tevv_temporarily_joins_the_sullustan_resistance
+			unlock_decision_tooltip = REB_integrate_the_sullustan_rebellion
+		}
+	}
+	
+	focus = {
+		id = REB_dauntless_heavy_cruisers
+		icon = GFX_goal_dauntless_class_cruiser
+		relative_position_id = REB_sian_tevv_of_sullust
+		x = 0
+		y = 1
+		cost = 3
+		search_filters = { FOCUS_FILTER_NAVY_XP }
+		prerequisite = { focus = REB_sian_tevv_of_sullust }
+		
+		available = {
+			#any_owned_state = {
+			#	is_core_of = SUL
+			#}
+		}
+		
+		completion_reward = {
+			navy_experience = 15
+			set_technology = {
+				REB_dauntless_tech = 1
+				popup = no
+			}
+			create_equipment_variant = {
+				name = "Dauntless-Class Heavy Cruiser"
+				type = ship_hull_heavy_3_2
+				name_group = REB_BB_HISTORICAL
+				parent_version = 0
+				modules = {
+					front_1_custom_slot = ship_heavy_battery_2
+					mid_1_custom_slot = ship_secondaries_1
+					mid_2_custom_slot = ship_heavy_battery_2
+					mid_3_custom_slot = ship_airplane_launcher_1
+					rear_1_custom_slot = ship_heavy_battery_2
+					
+					fixed_ship_battery_slot = ship_heavy_battery_2
+					fixed_ship_anti_air_slot = ship_anti_air_2
+					fixed_ship_fire_control_system_slot = ship_fire_control_system_2
+					fixed_ship_radar_slot = ship_radar_2
+					fixed_ship_engine_slot = heavy_ship_engine_3
+					fixed_ship_secondaries_slot = ship_secondaries_2
+					fixed_ship_armor_slot = ship_armor_bb_2
+				}
+			}
+			create_ship = {
+				type = ship_hull_heavy_3_2
+				equipment_variant = "Dauntless-Class Heavy Cruiser"
+				creator = ALD
+				name = "Dauntless"
+			}
+			create_ship = {
+				type = ship_hull_heavy_3_2
+				equipment_variant = "Dauntless-Class Heavy Cruiser"
+				creator = ALD
+				name = "Steadfast"
+			}
+			create_ship = {
+				type = ship_hull_heavy_3_2
+				equipment_variant = "Dauntless-Class Heavy Cruiser"
+				creator = ALD
+				name = "Fearless"
+			}
+		}
+	}
+	
+	focus = {
+		id = REB_political_organization
+		icon = GFX_goal_corellian_treaty
+		relative_position_id = REB_expanding_the_movement
+		x = 0
+		y = 3
+		cost = 3
+		search_filters = { FOCUS_FILTER_POLITICAL FOCUS_FILTER_STABILITY }
+		prerequisite = { focus = REB_wookie_marines }
+		prerequisite = { focus = REB_duro_volunteers }
+		prerequisite = { focus = REB_dauntless_heavy_cruisers }
+		
+		available = {
+		
+		}
+		
+		completion_reward = {
+			add_political_power = 100
+			add_stability = 0.05
+		}
+	}
+	
+	focus = {
+		id = REB_propaganda_and_recruitment_efforts
+		icon = GFX_goal_propaganda_and_recruitment_efforts
+		relative_position_id = REB_political_organization
+		x = -1
+		y = 1
+		cost = 3
+		search_filters = { FOCUS_FILTER_MANPOWER }
+		prerequisite = { focus = REB_political_organization }
+		
+		available = {
+		
+		}
+		
+		completion_reward = {
+			swap_ideas = {
+				remove_idea = REB_expanding_the_movement
+				add_idea = REB_propaganda_and_recruitment_efforts
+			}
+		}
+	}
+	
+	focus = {
+		id = REB_insurgent_networks
+		icon = GFX_goal_rebel_support
+		relative_position_id = REB_propaganda_and_recruitment_efforts
+		x = -1
+		y = 1
+		cost = 3
+		
+		prerequisite = { focus = REB_propaganda_and_recruitment_efforts }
+		
+		available = {
+		
+		}
+		
+		completion_reward = {
+			swap_ideas = {
+				remove_idea = REB_propaganda_and_recruitment_efforts
+				add_idea = REB_insurgent_networks
+			}
+		}
+	}
+
+	focus = {
+		id = REB_kashyyyk_oil_refinaries
+		icon = GFX_goal_generic_refineries
+		relative_position_id = REB_insurgent_networks
+		x = -1
+		y = 1
+		cost = 3
+		search_filters = { FOCUS_FILTER_INDUSTRY }
+		prerequisite = { focus = REB_insurgent_networks }
+
+		available = {
+			custom_trigger_tooltip = {
+				tooltip = reb_kashyyyk_under_rebel_control_tt
+				
+				141 = { is_controlled_by_ROOT_or_ally = yes }
+				142 = { is_controlled_by_ROOT_or_ally = yes }
+				143 = { is_controlled_by_ROOT_or_ally = yes }
+				144 = { is_controlled_by_ROOT_or_ally = yes }
+				145 = { is_controlled_by_ROOT_or_ally = yes }
+			}
+		}
+		
+		completion_reward = {
+			#add_offsite_building = {
+			#	type = fuel_silo
+			#	level = 1
+			#}
+			#add_offsite_building = {
+			#	type = synthetic_refinery
+			#	level = 1
+			#}
+			141 = {
+				add_extra_state_shared_building_slots = 4
+				add_building_construction = {
+					type = fuel_silo
+					level = 2
+					instant_build = yes
+				}
+				add_building_construction = {
+					type = synthetic_refinery
+					level = 2
+					instant_build = yes
+				}
+				add_resource = {
+					type = oil
+					amount = 26
+				}
+			}
+		}
+	}
+	
+	focus = {
+		id = REB_territory_liberation_operations
+		icon = GFX_goal_territory_liberation_operations
+		relative_position_id = REB_political_organization
+		x = 1
+		y = 1
+		cost = 3
+		search_filters = { FOCUS_FILTER_ANNEXATION }
+		prerequisite = { focus = REB_political_organization }
+		
+		available = {
+		
+		}
+		
+		completion_reward = {
+			unlock_decision_category_tooltip = REB_territory_liberation_operations
+		}
+	}
+	
+	focus = {
+		id = REB_materiel_aquisitions
+		icon = GFX_goal_generic_moisture_farming
+		relative_position_id = REB_territory_liberation_operations
+		x = 1
+		y = 1
+		cost = 3
+		
+		prerequisite = { focus = REB_territory_liberation_operations }
+		
+		available = {
+		
+		}
+		
+		completion_reward = {
+			add_ideas = REB_materiel_aquisitions
+		}
+	}
+
+	focus = {
+		id = REB_sullust_dockyards
+		icon = GFX_goal_generic_dockyard
+		relative_position_id = REB_materiel_aquisitions
+		x = 1
+		y = 1
+		cost = 3
+		search_filters = { FOCUS_FILTER_INDUSTRY }
+		prerequisite = { focus = REB_materiel_aquisitions }
+		
+		available = {
+			custom_trigger_tooltip = {
+				tooltip = reb_sullust_under_rebel_control_tt
+				
+				21 = { is_controlled_by_ROOT_or_ally = yes }
+				22 = { is_controlled_by_ROOT_or_ally = yes }
+				23 = { is_controlled_by_ROOT_or_ally = yes }
+				24 = { is_controlled_by_ROOT_or_ally = yes }
+				25 = { is_controlled_by_ROOT_or_ally = yes }
+			}
+		}
+		
+		completion_reward = {
+			#add_offsite_building = {
+			#	type = dockyard
+			#	level = 3
+			#}
+			21 = {
+				BUILD_FACTORIES_DOCKYARD_3_STATE_DECMOD = yes
+				add_resource = {
+					type = oil
+					amount = 12
+				}
+			}
+			22 = {
+				BUILD_FACTORIES_DOCKYARD_3_STATE_DECMOD = yes
+				add_resource = {
+					type = oil
+					amount = 12
+				}
+			}
+		}
+	}
+	
+	focus = {
+		id = REB_an_old_friend
+		icon = GFX_goal_an_old_friend
+		relative_position_id = REB_political_organization
+		x = 0
+		y = 2
+		cost = 3
+		
+		prerequisite = { focus = REB_propaganda_and_recruitment_efforts }
+		prerequisite = { focus = REB_territory_liberation_operations }
+		
+		available = {
+		
+		}
+		
+		completion_reward = {
+			add_corps_commander_role = {
+				character = REB_kenobi
+				traits = { master blue_lightsaber old_guard land_clonewars_veteran trickster }
+				skill = 5
+				attack_skill = 3
+				defense_skill = 5
+				planning_skill = 4
+				logistics_skill = 4
+			}
+			add_advisor_role = {
+				character = REB_kenobi
+				advisor = {
+					slot = army_chief
+					idea_token = REB_kenobi_idea
+					ledger = army
+					cost = 150
+					traits = {
+						army_chief_defensive_3
+					}
+					#ai_will_do = {
+					#	factor = 15.000
+					#}
+				}
+			}
+		}
+	}
+	
+	focus = {
+		id = REB_restore_the_jedi_generals
+		icon = GFX_goal_restore_the_jedi_generals
+		relative_position_id = REB_an_old_friend
+		x = -1
+		y = 1
+		cost = 3
+		
+		prerequisite = { focus = REB_an_old_friend }
+		
+		mutually_exclusive = { focus = REB_diplomats_of_peace }
+		
+		available = {
+		
+		}
+		
+		completion_reward = {
+			
+		}
+	}
+	
+	focus = {
+		id = REB_diplomats_of_peace
+		icon = GFX_goal_diplomats_of_peace
+		relative_position_id = REB_an_old_friend
+		x = 1
+		y = 1
+		cost = 3
+		
+		prerequisite = { focus = REB_an_old_friend }
+		
+		mutually_exclusive = { focus = REB_restore_the_jedi_generals }
+		
+		available = {
+		
+		}
+		
+		completion_reward = {
+			
+		}
+	}
+	
+	focus = {
+		id = REB_the_alliance_army
+		icon = GFX_goal_generic_rebel_bespin
+		relative_position_id = REB_an_old_friend
+		x = -2
+		y = 2
+		cost = 3
+		search_filters = { FOCUS_FILTER_AIR_XP FOCUS_FILTER_ARMY_XP }
+		prerequisite = { focus = REB_restore_the_jedi_generals focus = REB_diplomats_of_peace }
+		
+		available = {
+		
+		}
+		
+		completion_reward = {
+			army_experience = 25
+			air_experience = 15
+			add_ideas = REB_the_alliance_army
+		}
+	}
+	
+	focus = {
+		id = REB_yavin_jedi_academy
+		icon = GFX_goal_yavin_jedi_academy
+		relative_position_id = REB_an_old_friend
+		x = 0
+		y = 2
+		cost = 3
+		search_filters = { FOCUS_FILTER_POLITICAL }
+		prerequisite = { focus = REB_restore_the_jedi_generals focus = REB_diplomats_of_peace }
+		
+		available = {
+		
+		}
+		
+		completion_reward = {
+			#move effect to event 
+			
+			MAS = {
+				if = {
+					limit = {
+						NOT = { owns_state = 135 } 
+					}
+					transfer_state = 135
+				}
+				if = {
+					limit = {
+						NOT = { owns_state = 135 } 
+					}
+					transfer_state = 136
+				}
+			}
+			puppet = MAS
+			REB_luke_skywalker = {
+				set_nationality = MAS
+			}
+			MAS = {
+				add_country_leader_role = {
+					character = REB_luke_skywalker
+					promote_leader = yes
+					country_leader = {
+						ideology = jedi_order_neutral
+						traits = {  }
+					}
+				}
+				set_party_name = {
+					ideology = neutrality
+					long_name = "New Jedi Order"
+					name = "New Jedi Order"
+				}
+				set_politics = {
+					ruling_party = neutrality
+					elections_allowed = no
+				}
+				hidden_effect = {
+					set_popularities = {
+						neutrality = 70
+						republican = 30
+					}
+				}
+			}
+		}
+	}
+	
+	focus = {
+		id = REB_remember_alderaan
+		icon = GFX_goal_remember_alderaan
+		relative_position_id = REB_an_old_friend
+		x = 2
+		y = 2
+		cost = 3
+		search_filters = { FOCUS_FILTER_POLITICAL FOCUS_FILTER_STABILITY FOCUS_FILTER_WAR_SUPPORT }
+		prerequisite = { focus = REB_restore_the_jedi_generals focus = REB_diplomats_of_peace }
+		
+		available = {
+		
+		}
+		
+		completion_reward = {
+			add_stability = 0.1
+			add_war_support = 0.1
+			unlock_decision_tooltip = REB_remember_alderaan_decision
+		}
+	}
+	
+	focus = {
+		id = REB_reformation_of_the_republic
+		icon = GFX_goal_reformation_the_republic
+		relative_position_id = REB_an_old_friend
+		x = 0
+		y = 3
+		cost = 3
+		search_filters = { FOCUS_FILTER_MANPOWER FOCUS_FILTER_POLITICAL }
+		prerequisite = { focus = REB_yavin_jedi_academy }
+		prerequisite = { focus = REB_remember_alderaan }
+		prerequisite = { focus = REB_the_alliance_army }
+		
+		ai_will_do = {
+			factor = 10
+		}
+
+		available = {
+			controls_state = 5
+		}
+		
+		completion_reward = {
+			set_cosmetic_tag = ALD_republic
+			add_state_core = 2
+			add_state_core = 3
+			add_state_core = 4
+			add_state_core = 5
+			add_state_core = 6
+			add_ideas = rebel_manpower_debuff
+		}
+	}
+	
+	focus = {
+		id = REB_political_envoys
+		icon = GFX_goal_empire_senate_scale
+		relative_position_id = REB_founding_chancellor
+		x = 0
+		y = 2
+		cost = 3
+		search_filters = { FOCUS_FILTER_POLITICAL }
+		prerequisite = { focus = REB_mon_mothma_of_cha focus = REB_bail_organa_of_ald focus = REB_leia_organa_of_ald }
+		
+		available = {
+			
+		}
+		
+		completion_reward = {
+			add_political_power = 80
+		}
+	}
+	
+	focus = {
+		id = REB_meeting_with_the_queen
+		icon = GFX_deal_with_the_queen
+		relative_position_id = REB_political_envoys
+		x = 0
+		y = 1
+		cost = 3
+		search_filters = { FOCUS_FILTER_POLITICAL }
+		prerequisite = { focus = REB_political_envoys }
+		
+		ai_will_do = {
+			factor = 1
+		}
+
+		available = {
+			is_faction_leader = yes
+			NAB = {
+				exists = yes
+				OR = {
+					has_government = republican
+					has_government = neutrality
+				}
+			}
+		}
+		bypass = {
+			NAB = {
+				OR = {
+					exists = no
+					is_subject_of = EMP
+				}
+			}
+		}
+		
+		completion_reward = {
+			NAB = {
+				country_event = {
+					id = generic.5
+					days = 1
+				}
+			}
+		}
+	}
+	
+	focus = {
+		id = REB_ending_malastares_ambiguity
+		icon = GFX_goal_befriend_malastare
+		relative_position_id = REB_meeting_with_the_queen
+		x = -1
+		y = 1
+		cost = 3
+		search_filters = { FOCUS_FILTER_POLITICAL FOCUS_FILTER_ANNEXATION }
+		prerequisite = { focus = REB_meeting_with_the_queen }
+		
+		available = {
+			is_faction_leader = yes
+			MAL = {
+				exists = yes
+				OR = {
+					has_government = republican
+					has_government = neutrality
+				}
+			}
+		}
+		bypass = {
+			MAL = {
+				OR = {
+					exists = no
+					is_subject_of = EMP
+				}
+			}
+		}
+		
+		completion_reward = {
+			MAL = {
+				country_event = {
+					id = generic.5
+					days = 1
+				}
+			}
+		}
+	}
+	
+	focus = {
+		id = REB_utapaus_old_allegiances
+		icon = GFX_goal_befriend_utapau
+		relative_position_id = REB_meeting_with_the_queen
+		x = 1
+		y = 1
+		cost = 3
+		search_filters = { FOCUS_FILTER_POLITICAL FOCUS_FILTER_ANNEXATION }
+		prerequisite = { focus = REB_meeting_with_the_queen }
+		
+		available = {
+			is_faction_leader = yes
+			UTA = {
+				exists = yes
+				OR = {
+					has_government = republican
+					has_government = neutrality
+				}
+			}
+		}
+		bypass = {
+			NAB = {
+				OR = {
+					exists = no
+					is_subject_of = EMP
+				}
+			}
+		}
+		
+		completion_reward = {
+			UTA = {
+				country_event = {
+					id = generic.5
+					days = 1
+				}
+			}
+		}
+	}
+	
+	focus = {
+		id = REB_fuel_the_jabiimi_legacy
+		icon = GFX_goal_befriend_jabiim
+		relative_position_id = REB_meeting_with_the_queen
+		x = 0
+		y = 2
+		cost = 3
+		search_filters = { FOCUS_FILTER_POLITICAL FOCUS_FILTER_ANNEXATION }
+		prerequisite = { focus = REB_ending_malastares_ambiguity focus = REB_utapaus_old_allegiances }
+		
+		available = {
+			is_faction_leader = yes
+			JAB = {
+				exists = yes
+				OR = {
+					has_government = republican
+					has_government = neutrality
+				}
+			}
+		}
+		bypass = {
+			JAB = {
+				OR = {
+					exists = no
+					is_subject_of = EMP
+				}
+			}
+		}
+		
+		completion_reward = {
+			JAB = {
+				country_event = {
+					id = generic.5
+					days = 1
+				}
+			}
+		}
+	}
+	
+	focus = {
+		id = REB_establish_provisional_council
+		icon = GFX_goal_elect_first_council
+		x = 26
+		y = 0
+		cost = 2
+		ai_will_do = { factor = 10 }
+		
+		available = {
+		
+		}
+		
+		completion_reward = {
+			add_country_leader_role = {
+				character = ALD_provisional_council
+				promote_leader = yes
+				country_leader = {
+					ideology = republican_subtype
+					traits = {  }
+				}
+			}
+			add_ideas = low_legitimacy
+		}
+	}
+	
+	focus = {
+		id = REB_diplomatic_envoys
+		icon = GFX_goal_formalize_alliance
+		relative_position_id = REB_establish_provisional_council
+		x = -5
+		y = 1
+		cost = 2
+		search_filters = { FOCUS_FILTER_POLITICAL }
+		prerequisite = { focus = REB_establish_provisional_council }
+		
+		available = {
+		
+		}
+		
+		completion_reward = {
+			swap_ideas = {
+				add_idea = low_legitimacy_ii
+				remove_idea = low_legitimacy
+			}
+		}
+	}
+	focus = {
+		id = REB_establish_research_division
+		icon = GFX_goal_establish_research_division
+		relative_position_id = REB_establish_provisional_council
+		x = -7
+		y = 2
+		cost = 3
+		search_filters = { FOCUS_FILTER_RESEARCH }
+		prerequisite = { focus = REB_diplomatic_envoys }
+		
+		ai_will_do = {
+			factor = 1
+		}
+
+		available = {
+		
+		}
+		
+		
+		
+		completion_reward = {
+			if = {
+				limit = {
+					has_idea = low_legitimacy_ii
+				}
+				swap_ideas = {
+					add_idea = low_legitimacy_iii_i
+					remove_idea = low_legitimacy_ii
+				}
+			}
+			if = {
+				limit = {
+					has_idea = low_legitimacy_iv_i
+				}
+				swap_ideas = {
+					add_idea = low_legitimacy_iii_ii
+					remove_idea = low_legitimacy_iv_i
+				}
+			}
+			else = {
+				effect_tooltip = {
+					swap_ideas = {
+						add_idea = low_legitimacy_iii_i
+						remove_idea = low_legitimacy_ii
+					}
+				}
+			}
+		}
+	}
+	
+	focus = {
+		id = REB_declaration_of_rebellion
+		icon = GFX_goal_declaration_of_rebellion
+		relative_position_id = REB_establish_provisional_council
+		x = -5
+		y = 2
+		cost = 5
+		search_filters = { FOCUS_FILTER_POLITICAL }
+		prerequisite = { focus = REB_diplomatic_envoys }
+		
+		ai_will_do = {
+			factor = 10
+		}
+
+		available = {
+		
+		}
+		
+		completion_reward = {
+			EMP = {
+				country_event = {
+					id = rebels.16
+					days = 3
+				}
+			}
+			custom_effect_tooltip = empire_embargoes_rebels
+		}
+	}
+	
+	focus = {
+		id = REB_alliance_civil_government
+		icon = GFX_goal_alliance_civil_government
+		relative_position_id = REB_establish_provisional_council
+		x = -3
+		y = 2
+		cost = 3
+		search_filters = { FOCUS_FILTER_STABILITY }
+		prerequisite = { focus = REB_diplomatic_envoys }
+		
+		ai_will_do = {
+			factor = 1
+		}
+
+		available = {
+		
+		}
+		
+		completion_reward = {
+			if = {
+				limit = {
+					has_idea = low_legitimacy_ii
+				}
+				swap_ideas = {
+					add_idea = low_legitimacy_iv_i
+					remove_idea = low_legitimacy_ii
+				}
+			}
+			if = {
+				limit = {
+					has_idea = low_legitimacy_iii_i
+				}
+				swap_ideas = {
+					add_idea = low_legitimacy_iii_ii
+					remove_idea = low_legitimacy_iii_i
+				}
+			}
+			else = {
+				effect_tooltip = {
+					swap_ideas = {
+						add_idea = low_legitimacy_iv_i
+						remove_idea = low_legitimacy_ii
+					}
+				}
+			}
+		}
+	}
+	
+	focus = {
+		id = REB_establish_trade_networks
+		icon = GFX_goal_establish_trade_networks
+		relative_position_id = REB_establish_provisional_council
+		x = -6
+		y = 3
+		cost = 5
+		
+		prerequisite = { focus = REB_declaration_of_rebellion }
+		prerequisite = { focus = REB_establish_research_division }
+		
+		ai_will_do = {
+			factor = 1
+		}
+
+		available = {
+		
+		}
+		
+		completion_reward = {
+			hidden_effect = {
+				PYK = {
+					country_event = {
+						id = rebels.21
+					}
+				}
+				BLS = {
+					country_event = {
+						id = rebels.21
+					}
+				}
+				HUT = {
+					country_event = {
+						id = rebels.21
+					}
+				}
+				BSP = {
+					country_event = {
+						id = rebels.21
+					}
+				}
+				CLR = {
+					country_event = {
+						id = rebels.21
+					}
+				}
+				CRL = {
+					country_event = {
+						id = rebels.21
+					}
+				}
+				KOT = {
+					country_event = {
+						id = rebels.21
+					}
+				}
+			}
+			effect_tooltip = {
+				
+				every_country = {
+					limit = { OR = { tag = PYK tag = BLS tag = HUT tag = BSP tag = CLR tag = CRL tag = KOT } }
+					custom_effect_tooltip = establish_trade_networks_tt
+				}
+			}
+
+		}
+	}
+	
+	focus = {
+		id = REB_rebel_governors
+		icon = GFX_goal_rebel_governors
+		relative_position_id = REB_establish_provisional_council
+		x = -4
+		y = 3
+		cost = 5
+		search_filters = { FOCUS_FILTER_POLITICAL FOCUS_FILTER_STABILITY }
+		prerequisite = { focus = REB_declaration_of_rebellion }
+		prerequisite = { focus = REB_alliance_civil_government }
+		
+		ai_will_do = {
+			factor = 1
+		}
+
+		available = {
+		
+		}
+		
+		completion_reward = {
+			if = {
+				limit = {
+					has_idea = low_legitimacy_iii_ii
+				}
+				swap_ideas = {
+					remove_idea = low_legitimacy_iii_ii
+					add_idea = low_legitimacy_vi_i
+				}
+			}
+			if = {
+				limit = {
+					has_idea = low_legitimacy_v_i
+				}
+				swap_ideas = {
+					remove_idea = low_legitimacy_v_i
+					add_idea = low_legitimacy_v_ii
+				}
+			}
+			else = {
+				effect_tooltip = {
+					swap_ideas = {
+						add_idea = low_legitimacy_vi_i
+						remove_idea = low_legitimacy_iii_ii
+					}
+				}
+			}
+		}
+	}
+	
+	focus = {
+		id = REB_corellian_treaty
+		icon = GFX_goal_corellian_treaty
+		relative_position_id = REB_establish_provisional_council
+		x = -5
+		y = 4
+		cost = 10
+		search_filters = { FOCUS_FILTER_POLITICAL }
+		prerequisite = { focus = REB_establish_trade_networks }
+		prerequisite = { focus = REB_rebel_governors }
+		
+		ai_will_do = {
+			factor = 100
+		}
+
+		available = {
+		
+		}
+		
+		completion_reward = {
+			custom_effect_tooltip = rebellion_unite
+			hidden_effect = {
+				every_other_country = {
+					limit = {
+						OR = {
+							has_idea = resistance_cell
+							has_idea = rebel_cell
+							has_idea = rebel_cell_ii
+						}
+						NOT = { is_in_faction_with = ROOT }
+						NOT = {
+							tag = KOT
+						}
+					}
+					country_event = {
+						id = alderaan.1
+						days = 2
+					}
+				}
+				
+			}
+		}
+	}
+	
+	focus = {
+		id = REB_secure_hutt_neutrality
+		icon = GFX_goal_befriend_hutts
+		relative_position_id = REB_establish_provisional_council
+		x = -7
+		y = 5
+		cost = 6
+		
+		prerequisite = { focus = REB_establish_trade_networks }
+		prerequisite = { focus = REB_corellian_treaty }
+		
+		available = {
+		
+		}
+		
+		completion_reward = {
+			HUT = {
+				country_event = {
+					id = rebels.18
+					days = 3
+				}
+			}
+		}
+	}
+	
+	focus = {
+		id = REB_secure_new_headquarters
+		icon = GFX_goal_survey_galaxy
+		relative_position_id = REB_establish_provisional_council
+		x = -5
+		y = 5
+		cost = 5
+		search_filters = { FOCUS_FILTER_ANNEXATION FOCUS_FILTER_MANPOWER }
+		prerequisite = { focus = REB_corellian_treaty }
+		
+		ai_will_do = {
+			factor = 100
+		}
+
+		available = {
+		
+		}
+		
+		completion_reward = {
+			if = {
+				limit = {
+					has_global_flag = rebel_base_ajan_kloss
+					has_global_flag = rebel_base_chosen
+				}
+				transfer_state = 105
+				105 = {
+					set_state_flag = rebel_base
+				}
+			}
+			else_if = {
+				limit = {
+					has_global_flag = rebel_base_shili
+					has_global_flag = rebel_base_chosen
+				}
+				transfer_state = 107
+				107 = {
+					set_state_flag = rebel_base
+				}
+			}
+			else_if = {
+				limit = {
+					has_global_flag = rebel_base_hoth
+					has_global_flag = rebel_base_chosen
+				}
+				transfer_state = 17
+				transfer_state = 16
+				17 = {
+					set_state_flag = rebel_base
+				}
+			}
+			else_if = {
+				limit = {
+					has_global_flag = rebel_base_rugosa
+					has_global_flag = rebel_base_chosen
+				}
+				transfer_state = 40
+				40 = {
+					set_state_flag = rebel_base
+				}
+			}
+			else_if = {
+				limit = {
+					has_global_flag = rebel_base_dqar
+					has_global_flag = rebel_base_chosen
+				}
+				transfer_state = 183
+				183 = {
+					set_state_flag = rebel_base
+				}
+			}
+			else_if = {
+				limit = {
+					has_global_flag = rebel_base_ord_pardron
+					has_global_flag = rebel_base_chosen
+				}
+				transfer_state = 187
+				187 = {
+					set_state_flag = rebel_base
+				}
+			}
+			else_if = {
+				limit = {
+					has_global_flag = rebel_base_dagobah
+					has_global_flag = rebel_base_chosen
+				}
+				transfer_state = 27
+				27 = {
+					set_state_flag = rebel_base
+				}
+			}
+			else = {
+				transfer_state = 17
+				transfer_state = 16
+				17 = {
+					set_state_flag = rebel_base
+				}
+			}
+			custom_effect_tooltip = REB_spawn_irregulars_tt
+			hidden_effect = {
+				division_template = {
+					name = "Rebel Guerillas"
+					template_counter = 8
+					
+					regiments = {
+						irregular_infantry = { x = 0 y = 0 }
+						irregular_infantry = { x = 0 y = 1 }
+						irregular_infantry = { x = 0 y = 2 }
+						
+						irregular_infantry = { x = 1 y = 0 }
+						irregular_infantry = { x = 1 y = 1 }
+					}
+				}
+				every_owned_state = {
+					create_unit = {
+						division = "division_template = \"Rebel Guerillas\" start_experience_factor = 0.1 start_equipment_factor = 1"
+						owner = ROOT
+						#prioritize_location = province_id # optional
+						count = 2
+					}
+				}
+			}
+		}
+	}
+	
+	focus = {
+		id = REB_mon_cala_shipyards
+		icon = GFX_goal_befriend_mon_cala
+		relative_position_id = REB_establish_provisional_council
+		x = -3
+		y = 5
+		cost = 6
+		search_filters = { FOCUS_FILTER_INDUSTRY }
+		prerequisite = { focus = REB_corellian_treaty }
+		prerequisite = { focus = REB_rebel_governors }
+		prerequisite = { focus = REB_recruit_loyal_resistance_leaders }
+		
+		available = {
+		
+		}
+		
+		completion_reward = {
+			add_offsite_building = {
+				type = dockyard
+				level = 4
+			}
+		}
+	}
+	
+	focus = {
+		id = REB_new_base_construction_drive
+		icon = GFX_goal_valachord_generic_production
+		relative_position_id = REB_secure_new_headquarters
+		x = -1
+		y = 1
+		cost = 3
+		search_filters = { FOCUS_FILTER_INDUSTRY }
+		prerequisite = { focus = REB_secure_new_headquarters }
+		prerequisite = { focus = REB_mon_cala_shipyards }
+		
+		available = {
+		
+		}
+		
+		completion_reward = {
+			random_owned_controlled_state = {
+				limit = {
+					has_state_flag = rebel_base
+				}
+				add_extra_state_shared_building_slots = 2
+				add_building_construction = {
+					type = industrial_complex
+					level = 2
+					instant_build = yes
+				}
+			}
+		}
+	}
+	
+	focus = {
+		id = REB_weapon_manufacturing_facilities
+		icon = GFX_goal_generic_blaster1
+		relative_position_id = REB_secure_new_headquarters
+		x = 1
+		y = 1
+		cost = 3
+		search_filters = { FOCUS_FILTER_INDUSTRY }
+		prerequisite = { focus = REB_secure_new_headquarters }
+		prerequisite = { focus = REB_secure_hutt_neutrality }
+		
+		available = {
+		
+		}
+		
+		completion_reward = {
+			random_owned_controlled_state = {
+				limit = {
+					has_state_flag = rebel_base
+				}
+				add_extra_state_shared_building_slots = 2
+				add_building_construction = {
+					type = arms_factory
+					level = 2
+					instant_build = yes
+				}
+			}
+		}
+	}
+	
+	focus = {
+		id = REB_build_shield_generator
+		icon = GFX_goal_build_shield_gen
+		relative_position_id = REB_new_base_construction_drive
+		x = 1
+		y = 1
+		cost = 3
+		
+		prerequisite = { focus = REB_new_base_construction_drive }
+		prerequisite = { focus = REB_weapon_manufacturing_facilities }
+		
+		available = {
+		
+		}
+		
+		completion_reward = {
+			random_owned_controlled_state = {
+				limit = {
+					has_state_flag = rebel_base
+				}
+				add_building_construction = {
+					type = radar_station
+					level = 2
+					instant_build = yes
+				}
+				add_building_construction = {
+					type = air_base
+					level = 2
+					instant_build = yes
+				}
+				add_building_construction = {
+					type = coastal_bunker
+					level = 1
+					instant_build = yes
+					province = 593
+				}
+				add_building_construction = {
+					type = bunker
+					level = 1
+					instant_build = yes
+					province = 593
+				}
+			}
+		}
+	}
+	
+	focus = {
+		id = REB_end_partial_occupations
+		icon = GFX_goal_end_the_occupations
+		relative_position_id = REB_build_shield_generator
+		x = 0
+		y = 1
+		cost = 5
+		search_filters = { FOCUS_FILTER_STABILITY }
+		prerequisite = { focus = REB_build_shield_generator }
+		
+		available = {
+			has_completed_focus = REB_rebel_governors
+		}
+		
+		completion_reward = {
+			swap_ideas = {
+				remove_idea = low_legitimacy_v_ii
+				add_idea = low_legitimacy_vii
+			}
+		}
+	}
+	
+	focus = {
+		id = REB_establish_proper_chain_of_command
+		icon = GFX_goal_establish_proper_chain_of_command
+		relative_position_id = REB_establish_provisional_council
+		x = 0
+		y = 1
+		cost = 8
+		ai_will_do = { factor = 4 }
+		search_filters = { FOCUS_FILTER_AIR_XP FOCUS_FILTER_ARMY_XP FOCUS_FILTER_NAVY_XP }
+		prerequisite = { focus = REB_establish_provisional_council }
+		
+		available = {
+			#has_completed_focus = REB_corellian_treaty
+		}
+		
+		completion_reward = {
+			air_experience = 50
+			navy_experience = 50
+			army_experience = 50
+			add_command_power = 25
+			add_ideas = {
+				proper_chain_of_command
+			}
+		}
+	}
+	
+	focus = {
+		id = REB_recruit_gial_ackbar
+		icon = GFX_goal_appoint_supreme_commander
+		relative_position_id = REB_establish_provisional_council
+		x = -1
+		y = 2
+		cost = 5
+		
+		prerequisite = { focus = REB_establish_proper_chain_of_command }
+		
+		ai_will_do = {
+			factor = 3
+		}
+
+		available = {
+		
+		}
+		
+		completion_reward = {
+			hidden_effect = {
+				if = {
+					limit = {
+						NOT = { has_tech = advanced_ship_hull_heavy }
+						NOT = { has_country_flag = mc80_home_one_template }
+					}
+					create_equipment_variant = {
+						name = "MC80 Home One"
+						type = ship_hull_heavy_4
+						#icon = "GFX_ALD_advanced_ship_hull_heavy_medium"
+						#model = "REB_battleship_1_entity"
+						allow_without_tech = yes
+						parent_version = 0
+						modules = {
+							fixed_ship_battery_slot = ship_heavy_battery_3
+							fixed_ship_anti_air_slot = ship_anti_air_2
+							fixed_ship_fire_control_system_slot = ship_fire_control_system_2
+							fixed_ship_radar_slot = ship_radar_2
+							fixed_ship_engine_slot = heavy_ship_engine_4
+							fixed_ship_secondaries_slot = dp_ship_secondaries_1
+							fixed_ship_armor_slot = ship_armor_bb_2
+							front_1_custom_slot = empty
+							mid_1_custom_slot = ship_airplane_launcher_1
+							mid_2_custom_slot = ship_airplane_launcher_1
+							rear_1_custom_slot = ship_heavy_battery_3
+						}
+					}
+					set_country_flag = mc80_home_one_template
+				}
+				create_ship = {
+					type = ship_hull_heavy_4
+					equipment_variant = "MC80 Home One"
+					creator = ALD
+					name = "Home One"
+				}
+				
+				#if = {
+				#	limit = {
+				#		has_tech = advanced_ship_hull_heavy
+				#	}
+				#	load_oob = ALD_home_one
+				#}
+				#else = {
+				#	ZZZ = {
+				#		load_oob = ALD_home_one
+				#		
+				#		transfer_navy = {
+				#			target = ALD
+				#		}
+				#	}
+				#}
+				
+				add_naval_commander_role = {
+					character = ALD_gial_ackbar
+					traits = { navy_clonewars_veteran battleship_adherent ironside emp_admiral }
+					skill = 4
+					attack_skill = 3
+					defense_skill = 3
+					planning_skill = 2
+					logistics_skill = 5
+				}	
+				#add_advisor_role = {
+				#	character = ALD_gial_ackbar
+				#	advisor = {
+				#		slot = navy_chief
+				#		cost = 150
+				#		idea_token = ALD_gial_ackbar
+				#		traits = {
+				#			ackbar_advisor
+				#		}
+				#	}
+				#}
+			}
+			custom_effect_tooltip = unlock_ackbar_tt
+		}
+	}
+	
+	focus = {
+		id = REB_organize_our_fighter_force
+		icon = GFX_goal_organize_fighter_force
+		relative_position_id = REB_establish_provisional_council
+		x = 2
+		y = 2
+		cost = 3
+		ai_will_do = { factor = 2 }
+		search_filters = { FOCUS_FILTER_AIR_XP }
+		prerequisite = { focus = REB_establish_proper_chain_of_command }
+		
+		available = {
+		
+		}
+		
+		completion_reward = {
+			air_experience = 50
+			add_command_power = 25
+		}
+	}
+	
+	focus = {
+		id = REB_accept_defecting_incom_employees
+		icon = GFX_goal_deal_with_incom
+		relative_position_id = REB_establish_provisional_council
+		x = 2
+		y = 3
+		cost = 5
+		ai_will_do = { factor = 2 }
+		
+		prerequisite = { focus = REB_organize_our_fighter_force }
+		
+		available = {
+		
+		}
+		
+		completion_reward = {
+			custom_effect_tooltip = unlock_incom_tt
+		}
+	}
+	
+	focus = {
+		id = REB_military_diplo
+		icon = GFX_goal_military_diplomacy
+		relative_position_id = REB_establish_provisional_council
+		x = -2
+		y = 3
+		cost = 10
+		
+		prerequisite = { focus = REB_recruit_gial_ackbar }
+		prerequisite = { focus = REB_alliance_civil_government }
+		prerequisite = { focus = REB_establish_research_division }
+		
+		available = {
+		
+		}
+		
+		completion_reward = {
+			if = {
+				limit = {
+					has_idea = low_legitimacy_iii_ii
+				}
+				swap_ideas = {
+					remove_idea = low_legitimacy_iii_ii
+					add_idea = low_legitimacy_v_i
+				}
+			}
+			if = {
+				limit = {
+					has_idea = low_legitimacy_vi_i
+				}
+				swap_ideas = {
+					remove_idea = low_legitimacy_vi_i
+					add_idea = low_legitimacy_v_ii
+				}
+			}
+			else = {
+				effect_tooltip = {
+					swap_ideas = {
+						add_idea = low_legitimacy_v_i
+						remove_idea = low_legitimacy_iii_ii
+					}
+				}
+			}
+		}
+	}
+	
+	focus = {
+		id = REB_recruit_loyal_resistance_leaders
+		icon = GFX_goal_recruit_loyal_resistance_leaders
+		relative_position_id = REB_establish_provisional_council
+		x = -2
+		y = 4
+		cost = 4
+		
+		prerequisite = { focus = REB_military_diplo }
+		
+		available = {
+		}
+		
+		completion_reward = {
+			unlock_decision_category_tooltip = REB_recruit_loyal_resistance_leaders
+		}
+	}
+	
+	focus = {
+		id = REB_clemency_for_deserters
+		icon = GFX_goal_stormtrooper_surrender
+		relative_position_id = REB_establish_provisional_council
+		x = 0
+		y = 3
+		cost = 6
+		search_filters = { FOCUS_FILTER_MANPOWER }
+		prerequisite = { focus = REB_recruit_gial_ackbar }
+		
+		available = {
+		
+		}
+		
+		completion_reward = {
+			add_timed_idea = {
+				idea = clemency_for_deserters
+				days = 60
+			}
+		}
+	}
+	
+	focus = {
+		id = REB_call_for_defectors
+		icon = GFX_goal_call_for_defectors
+		relative_position_id = REB_establish_provisional_council
+		x = -1
+		y = 5
+		cost = 3
+		search_filters = { FOCUS_FILTER_MANPOWER FOCUS_FILTER_POLITICAL }
+		prerequisite = { focus = REB_clemency_for_deserters }
+		
+		available = {
+		
+		}
+		
+		completion_reward = {
+			custom_effect_tooltip = call_defectors_tt
+			hidden_effect = {
+				every_country = {
+					limit = {
+						OR = {
+							tag = EMP
+							is_subject_of = EMP
+						}
+					}
+					every_character = {
+						limit = {
+							has_trait = rebel_sympathizer
+							NOT = { is_character = LOT_alexsandr_kallus }
+							NOT = { is_character = EMP_pter_thanas }
+							NOT = { is_character = EMP_grell_panib }
+						}
+						PREV.PREV = {
+							set_nationality = {
+								target_country = ALD
+								character = PREV
+							}
+						}
+					}
+				}
+				if = {
+					limit = {
+						has_character = EMP_crix_madine
+					}
+					EMP_crix_madine = {
+						set_portraits = {
+							army = {
+								small ="gfx/interface/ideas/Minister_CrixREB.png"
+								large ="gfx/leaders/ALD/Crix_Madine.png"
+							}
+						}
+					}
+					add_advisor_role  = {
+						character = EMP_crix_madine
+						advisor  = {
+							slot = army_chief
+							idea_token = REB_crix_madine_advisor
+							cost = 150
+							traits = {
+								army_commando_3
+							}
+						}
+					}
+				}
+			}
+		}
+	}
+	
+	focus = {
+		id = REB_incorporate_local_forces
+		icon = GFX_goal_huoba_neva
+		relative_position_id = REB_establish_provisional_council
+		x = -2
+		y = 7
+		cost = 4
+		
+		prerequisite = { focus = REB_recruit_loyal_resistance_leaders }
+		prerequisite = { focus = REB_call_for_defectors }
+		
+		completion_reward = {
+			add_naval_commander_role = {
+				character = REB_huoba_neva
+				traits = { air_controller fly_swatter flight_deck_manager }
+				skill = 3
+				attack_skill = 2
+				defense_skill = 2
+				maneuvering_skill = 3
+				coordination_skill = 3
+			}
+			add_advisor_role = {
+				character = REB_huoba_neva
+				advisor = {
+					slot = high_command
+					cost = 150
+					idea_token = REB_huoba_neva_idea
+					traits = {
+						navy_carrier_3
+					}
+				}
+			}
+		}
+	}
+	
+	focus = {
+		id = REB_central_command
+		icon = GFX_goal_central_command
+		relative_position_id = REB_establish_provisional_council
+		x = 1
+		y = 4
+		cost = 10
+		
+		prerequisite = { focus = REB_clemency_for_deserters }
+		prerequisite = { focus = REB_accept_defecting_incom_employees }
+		
+		available = {
+		
+		}
+		
+		completion_reward = {
+			add_command_power = 50
+			add_ideas = central_command
+		}
+	}
+	
+	focus = {
+		id = REB_full_strategic_integration
+		icon = GFX_goal_full_strategic_integration
+		relative_position_id = REB_establish_provisional_council
+		x = 1
+		y = 6
+		cost = 3
+		
+		prerequisite = { focus = REB_central_command }
+		
+		available = {
+		
+		}
+		
+		completion_reward = {
+			add_command_power = 25
+			swap_ideas = {
+				remove_idea = central_command
+				add_idea = central_command_ii
+			}
+		}
+	}
+	
+	focus = {
+		id = REB_new_grand_army
+		icon = GFX_goal_rebel_officer_woman
+		relative_position_id = REB_establish_provisional_council
+		x = 0
+		y = 8
+		cost = 5
+		search_filters = { FOCUS_FILTER_MANPOWER }
+		prerequisite = { focus = REB_full_strategic_integration }
+		
+		available = {
+		
+		}
+		
+		completion_reward = {
+			hidden_effect = {
+				division_template = {
+					name = "Rebel Infantry Division"
+					regiments = {
+						infantry = { x = 0 y = 0 }
+						infantry = { x = 1 y = 0 }
+						infantry = { x = 2 y = 0 }
+						infantry = { x = 0 y = 1 }
+						infantry = { x = 0 y = 2 }
+						infantry = { x = 0 y = 3 }
+					}
+					support = {
+						engineer = { x = 0 y = 0 }
+					}
+				}
+			}
+			random_owned_state = {
+				create_unit = { division = "name = \"105th Infantry\" division_template = \"Rebel Infantry Division\" start_experience_factor = 0.5" owner = ALD }
+			}
+			random_owned_state = {
+				create_unit = { division = "name = \"63rd Infantry\" division_template = \"Rebel Infantry Division\" start_experience_factor = 0.5" owner = ALD }
+			}
+			random_owned_state = {
+				create_unit = { division = "name = \"29th Infantry\" division_template = \"Rebel Infantry Division\" start_experience_factor = 0.5" owner = ALD }
+			}
+			random_owned_state = {
+				create_unit = { division = "name = \"87th Infantry\" division_template = \"Rebel Infantry Division\" start_experience_factor = 0.5" owner = ALD }
+			}
+			add_timed_idea = {
+				idea = new_grand_army
+				days = 90
+			}
+		}
+	}
+	
+	focus = {
+		id = REB_impromptu_intel_agency
+		icon = GFX_goal_impromptu_intel_agency
+		relative_position_id = REB_establish_provisional_council
+		x = 6
+		y = 1
+		cost = 5
+		
+		prerequisite = { focus = REB_establish_provisional_council }
+		
+		ai_will_do = { factor = 4 }
+		
+		available = {
+		
+		}
+		
+		bypass = {
+			if = {
+				limit = {
+					has_dlc = "La Resistance"
+				}
+				has_intelligence_agency = yes
+			}
+		}
+		
+		completion_reward = {
+			if = {
+				limit = {
+					has_dlc = "La Resistance"
+				}
+				create_intelligence_agency = {
+					name = "Rebel Intelligence"
+					icon = GFX_intelligence_agency_logo_rebel
+				}
+			}
+			else = {
+				add_ideas = rebel_intelligence_BASE_GAME
+			}
+		}
+	}
+	
+	focus = {
+		id = REB_temple_intelligence
+		icon = GFX_goal_massassi_cell
+		relative_position_id = REB_establish_provisional_council
+		x = 4
+		y = 2
+		cost = 5
+		
+		prerequisite = { focus = REB_impromptu_intel_agency }
+		
+		ai_will_do = { factor = 4 }
+		
+		available = {
+		
+		}
+		
+		completion_reward = {
+			if = {
+				limit = {
+					has_dlc = "La Resistance"
+				}
+				add_ideas = REB_temple_intelligence_lar
+			}
+			else = {
+				add_ideas = REB_temple_intelligence
+			}
+			
+			#add_corps_commander_role = {
+			#	character = REB_kyle_katarn
+			#	skill = 4
+			#	attack_skill = 4
+			#	defense_skill = 4
+			#	planning_skill = 3
+			#	logistics_skill = 4
+			#	traits = { commando trickster charismatic engineer scavenger force_sensitive }
+			#}
+			#add_advisor_role = {
+			#	character = REB_kyle_katarn
+			#	advisor = {
+			#		slot = army_chief
+			#		cost = 250
+			#		idea_token = REB_kyle_katarn
+			#		traits = {
+			#			kyle_katarn_advisor
+			#		}
+			#	}
+			#}
+		}
+	}
+	
+	focus = {
+		id = REB_extraction_team_bravo
+		icon = GFX_goal_extraction_team_bravo
+		relative_position_id = REB_establish_provisional_council
+		x = 3
+		y = 4
+		cost = 2
+		search_filters = { FOCUS_FILTER_POLITICAL }
+		prerequisite = { focus = REB_accept_defecting_incom_employees }
+		prerequisite = { focus = REB_temple_intelligence }
+		
+		ai_will_do = {
+			factor = 10
+		}
+		
+		available = {
+		
+			EMP = { has_completed_focus = EMP_not_a_manifesto }
+		
+		}
+		
+		completion_reward = {
+			country_event = {
+				id = rebels.24
+			}
+			effect_tooltip = {
+				create_operative_leader = {
+					name = "Jyn Erso"
+					female = yes
+					GFX = "gfx/leaders/REB/Jyn_Operative.png"
+					bypass_recruitment = no
+					available_to_spy_master = yes
+					nationalities = { ALD EMP }
+				}
+			}
+		}
+	}
+	
+	focus = {
+		id = REB_authorize_operation_fracture
+		icon = GFX_goal_authorize_operation_fracture
+		relative_position_id = REB_establish_provisional_council
+		x = 2
+		y = 5
+		cost = 1
+		ai_will_do = { factor = 5 }
+		
+		prerequisite = { focus = REB_extraction_team_bravo }
+		
+		mutually_exclusive = { focus = REB_recover_erso_alive }
+		
+		available = {
+		
+		}
+		
+		completion_reward = {
+			country_event = {
+				id = rebels.15
+				days = 4
+			}
+		}
+	}
+	
+	focus = {
+		id = REB_recover_erso_alive
+		icon = GFX_goal_recover_erso_alive
+		relative_position_id = REB_establish_provisional_council
+		x = 4
+		y = 5
+		cost = 4
+		ai_will_do = { factor = 3 }
+		
+		prerequisite = { focus = REB_extraction_team_bravo }
+		
+		mutually_exclusive = { focus = REB_authorize_operation_fracture }
+		
+		available = {
+		
+		}
+		
+		completion_reward = {
+			country_event = {
+				id = rebels.14
+				days = 4
+			}
+		}
+	}
+	focus = {
+		id = REB_rogue_one
+		icon = GFX_goal_rogue_one
+		relative_position_id = REB_establish_provisional_council
+		x = 3
+		y = 6
+		cost = 1
+		search_filters = { FOCUS_FILTER_POLITICAL }
+		prerequisite = { focus = REB_recover_erso_alive focus = REB_authorize_operation_fracture }
+		
+		ai_will_do = {
+			factor = 1000
+		}
+
+		available = {
+			EMP = {
+				OR = {
+					has_completed_focus = EMP_a_day_long_remembered
+					AND = {
+						date > 999.01.01
+						EMP = { 
+							has_idea = EMP_has_death_star
+							has_completed_focus = EMP_crystal_caves_of_jedha
+						}
+					}
+				}
+			}
+		}
+		
+		completion_reward = {
+			custom_effect_tooltip = mission_to_scarif_tt
+			hidden_effect = {
+				#news_event = {
+				#	id = valachord.2
+				#}
+				ALD = {
+					country_event = {
+						id = rebels.27
+					}
+				}
+				#if = {
+				#	limit = {
+				#		has_character = ALD_raddus
+				#	}
+				#	ALD_raddus = {
+				#		remove_unit_leader_role = yes
+				#	}
+				#}
+				retire_character = ALD_raddus
+				retire_character = ALD_antoc_merrick
+				if = {
+					limit = {
+						EMP = { has_country_leader = { character = EMP_director_krennic } }
+					}
+					EMP = {
+						retire_character = EMP_director_krennic
+						promote_character = EMP_sheev_palpatine
+					}
+				}
+				else = {
+					retire_character = EMP_director_krennic
+				}
+				YYY = {
+					transfer_state = 167
+				}
+				if = {
+					limit = {
+						NOT = {
+							EMP = {
+								owns_state = 51
+							}
+						}
+					}
+					EMP = {
+						transfer_state = 51
+					}
+				}
+				launch_nuke = {
+					province = 33
+				}
+				167 = {
+					remove_core_of = SCA
+					every_state_division = {
+						destroy_unit = yes
+					}
+				}
+				51 = {
+					remove_core_of = SCA
+					every_state_division = {
+						destroy_unit = yes
+					}
+				}
+				ORA = {
+					annex_country = {
+						target = SCA
+						transfer_troops = yes
+					}
+				}
+			}
+		}
+	}
+	
+	focus = {
+		id = REB_trust_her_with_my_life
+		icon = GFX_goal_trust_her_with_life
+		relative_position_id = REB_establish_provisional_council
+		x = 3
+		y = 7
+		cost = 1
+		ai_will_do = { factor = 10 }
+		search_filters = { FOCUS_FILTER_POLITICAL }
+		prerequisite = { focus = REB_rogue_one }
+		
+		available = {
+		
+		}
+		
+		completion_reward = {
+			country_event = {
+				id = rebels.26
+				days = 3
+			}
+		}
+	}
+	focus = {
+		id = REB_yavin_gambit
+		icon = GFX_goal_yavin_gambit
+		relative_position_id = REB_establish_provisional_council
+		x = 3
+		y = 8
+		cost = 2
+		search_filters = { FOCUS_FILTER_POLITICAL }
+		prerequisite = { focus = REB_trust_her_with_my_life }
+		
+		available = {
+			date > 1000.01.01
+			EMP = { has_idea = EMP_has_death_star }
+		}
+
+		ai_will_do = {
+			factor = 25
+		}
+		
+		completion_reward = {
+			EMP = {
+				remove_ideas = {
+					EMP_has_death_star
+				}
+				add_equipment_to_stockpile = {
+					type = infantry_equipment
+					amount = -10000
+					producer = EMP
+				}
+			}
+			if = {
+				limit = {
+					has_character = MAS_jon_vander
+				}
+				retire_character = MAS_jon_vander
+			}
+			else_if = {
+				limit = {
+					MAS = {
+						is_in_faction_with = ROOT
+						has_character = MAS_jon_vander
+					}
+				}
+				MAS = {
+					retire_character = MAS_jon_vander
+				}
+			}
+			news_event = valachord.14
+		}
+	}
+	
+	focus = {
+		id = REB_demand_galactic_recognition
+		icon = GFX_goal_demand_galactic_recognition
+		relative_position_id = REB_establish_provisional_council
+		x = -2
+		y = 9
+		cost = 10
+		search_filters = { FOCUS_FILTER_POLITICAL FOCUS_FILTER_STABILITY }
+		prerequisite = { focus = REB_end_partial_occupations }
+		prerequisite = { focus = REB_incorporate_local_forces }
+		prerequisite = { focus = REB_new_grand_army }
+		
+		
+		
+		completion_reward = {
+			remove_ideas = {
+				low_legitimacy_vii
+			}
+		}
+	}
+	
+	focus = {
+		id = REB_new_generation_officers
+		icon = GFX_goal_new_generation_officers
+		relative_position_id = REB_establish_provisional_council
+		x = 1
+		y = 9
+		cost = 6
+		
+		prerequisite = { focus = REB_new_grand_army }
+		prerequisite = { focus = REB_yavin_gambit }
+		
+		ai_will_do = {
+			factor = 50
+		}
+
+		available = {
+		
+		}
+		
+		completion_reward = {
+			#Lukie
+			country_event = {
+				id = rebels.9
+				days = 3
+			}
+			
+			#Ham Solo
+			country_event = {
+				id = rebels.10
+				days = 3
+			}
+			
+			add_corps_commander_role = {
+				Character = REB_chewcocka
+				traits = { reckless war_hero commando }
+				skill=2
+				attack_skill=4
+				defense_skill=2
+				planning_skill=1
+				logistics_skill=1
+			}
+			
+			#custom_effect_tooltip = lando_join_rebels_tt
+			#hidden_effect = {
+			#	BSP = {
+			#		BSP_lando_calrissian = {
+			#			set_nationality = ALD
+			#		}
+			#	}
+			#}
+		}
+	}
+	
+	focus = {
+		id = REB_invasion_of_the_core
+		icon = GFX_goal_invasion_of_the_core
+		relative_position_id = REB_establish_provisional_council
+		x = 3
+		y = 10
+		cost = 10
+		search_filters = { FOCUS_FILTER_POLITICAL FOCUS_FILTER_ANNEXATION }
+		prerequisite = { focus = REB_new_generation_officers }
+		prerequisite = { focus = REB_demand_galactic_recognition }
+		prerequisite = { focus = REB_mission_to_shu_torun }
+		
+		ai_will_do = {
+			factor = 10
+		}
+
+		available = {
+		
+		}
+		
+		completion_reward = {
+			unlock_decision_category_tooltip = new_republic_formable
+		}
+	}
+	
+	focus = {
+		id = REB_meet_with_the_guilds
+		icon = GFX_goal_toast
+		relative_position_id = REB_establish_provisional_council
+		x = 5
+		y = 3
+		cost = 8
+		search_filters = { FOCUS_FILTER_INDUSTRY FOCUS_FILTER_POLITICAL }
+		prerequisite = { focus = REB_temple_intelligence }
+		
+		available = {
+		
+		}
+		
+		completion_reward = {
+			country_event = {
+				id = rebels.25
+				days = 3
+			}
+		}
+	}
+	
+	focus = {
+		id = REB_mission_to_wecacoe
+		icon = GFX_goal_mission_to_wecacoe
+		relative_position_id = REB_establish_provisional_council
+		x = 5
+		y = 4
+		cost = 8
+		search_filters = { FOCUS_FILTER_POLITICAL }
+		prerequisite = { focus = REB_meet_with_the_guilds }
+		
+		available = {
+		
+		}
+		
+		completion_reward = {
+			country_event = {
+				id = rebels.17
+			}
+			effect_tooltip = {
+				create_operative_leader = {
+					name = "Andor & K2SO"
+					GFX = "gfx/leaders/REB/Andor_K2SO.png"
+					bypass_recruitment = no
+					available_to_spy_master = yes
+					nationalities = { ALD EMP }
+				}
+			}
+		}
+	}
+	
+	focus = {
+		id = REB_visit_to_galactic_antiquities
+		icon = GFX_goal_luthen_spy_network
+		relative_position_id = REB_establish_provisional_council
+		x = 6
+		y = 2
+		cost = 5
+		
+		prerequisite = { focus = REB_impromptu_intel_agency }
+		
+		available = {
+		
+		}
+		
+		completion_reward = {
+			add_political_power = 150
+		}
+	}
+	
+	focus = {
+		id = REB_incorporate_organas_networks
+		icon = GFX_goal_organas_network
+		relative_position_id = REB_establish_provisional_council
+		x = 8
+		y = 2
+		cost = 6
+		
+		prerequisite = { focus = REB_impromptu_intel_agency }
+		
+		ai_will_do = {
+			factor = 1
+		}
+
+		available = {
+		
+		}
+		
+		completion_reward = {
+			add_corps_commander_role = {
+				character = REB_ahsoka_tano
+				skill = 4
+				attack_skill = 4
+				defense_skill = 2
+				planning_skill = 4
+				logistics_skill = 3
+				traits = { jedi_trait trickster organizer infantry_officer }
+			}
+			add_advisor_role = {
+				character = REB_ahsoka_tano
+				advisor = {
+					slot = army_chief
+					cost = 250
+					idea_token = REB_ahsoka_tano
+					traits = {
+						fulcrum
+					}
+				}
+			}
+		}
+	}
+	
+	focus = {
+		id = REB_condemned_by_empire
+		icon = GFX_goal_generic_crate_blaster
+		relative_position_id = REB_establish_provisional_council
+		x = 7
+		y = 3
+		cost = 8
+		search_filters = { FOCUS_FILTER_MANPOWER }
+		prerequisite = { focus = REB_visit_to_galactic_antiquities }
+		prerequisite = { focus = REB_incorporate_organas_networks }
+		
+		available = {
+		
+		}
+		
+		completion_reward = {
+			add_manpower = 15000
+		}
+	}
+	
+	focus = {
+		id = REB_support_local_resistance
+		icon = GFX_goal_voon_massa
+		relative_position_id = REB_establish_provisional_council
+		x = 7
+		y = 4
+		cost = 4
+		
+		prerequisite = { focus = REB_condemned_by_empire }
+		
+		available = {
+		
+		}
+		
+		completion_reward = {
+			add_naval_commander_role = {
+				character = REB_voon_massa
+				skill = 4
+				attack_skill = 4
+				defense_skill = 2
+				coordination_skill = 3
+				maneuvering_skill = 3
+				traits = { bold gunnery_expert fly_swatter ground_pounder ironside }
+			}
+			add_advisor_role = {
+				character = REB_voon_massa
+				advisor = {
+					slot = high_command
+					cost = 150
+					idea_token = REB_voon_massa
+					traits = {
+						navy_capital_ship_3
+					}
+				}
+			}
+			add_state_core = 181
+		}
+	}
+	
+	focus = {
+		id = REB_extraction_team_givin
+		icon = GFX_goal_generic_rebel_infantry
+		relative_position_id = REB_establish_provisional_council
+		x = 6
+		y = 5
+		cost = 8
+		search_filters = { FOCUS_FILTER_POLITICAL }
+		prerequisite = { focus = REB_mission_to_wecacoe }
+		prerequisite = { focus = REB_support_local_resistance }
+		
+		#mutually_exclusive = { focus = REB_authorize_operation_fracture }
+		
+		available = {
+		
+		}
+		
+		completion_reward = {
+			add_advisor_role = {
+				character = REB_drusil_bephorin
+				advisor = {
+					slot = political_advisor
+					cost = 150
+					idea_token = REB_drusil_bephorin_theorist
+					traits = {
+						crystallographer
+					}
+				}
+			}
+		}
+	}
+	
+	focus = {
+		id = REB_aid_azzameen_station
+		icon = GFX_goal_befriend_azzameen
+		relative_position_id = REB_extraction_team_givin
+		x = -1
+		y = 1
+		cost = 8
+		search_filters = { FOCUS_FILTER_POLITICAL FOCUS_FILTER_ANNEXATION }
+		prerequisite = { focus = REB_extraction_team_givin }
+		
+		ai_will_do = {
+			factor = 1
+		}
+
+		available = {
+		
+		}
+		
+		completion_reward = {
+			AZA = {
+				country_event = {
+					id = rebels.30
+					days = 1
+				}
+			}
+		}
+	}
+	
+	focus = {
+		id = REB_approach_the_groundskeepder
+		icon = GFX_goal_befriend_merchant_guild
+		relative_position_id = REB_extraction_team_givin
+		x = 1
+		y = 1
+		cost = 8
+		search_filters = { FOCUS_FILTER_POLITICAL FOCUS_FILTER_ANNEXATION }
+		prerequisite = { focus = REB_extraction_team_givin }
+		
+		ai_will_do = {
+			factor = 3
+		}
+
+		available = {
+		
+		}
+		
+		completion_reward = {
+			SHA = {
+				country_event = {
+					id = rebels.33
+					days = 3
+				}
+			}
+		}
+	}
+	
+	focus = {
+		id = REB_steal_an_isd
+		icon = GFX_goal_steal_an_isd
+		relative_position_id = REB_extraction_team_givin
+		x = 0
+		y = 2
+		cost = 8
+		
+		prerequisite = { focus = REB_aid_azzameen_station }
+		prerequisite = { focus = REB_approach_the_groundskeepder }
+		
+		available = {
+		
+		}
+		
+		completion_reward = {
+			country_event = {
+				id = rebels.36
+				days = 3
+			}
+		}
+	}
+	
+	focus = {
+		id = REB_mission_to_shu_torun
+		icon = GFX_goal_mission_to_shu_torun
+		relative_position_id = REB_steal_an_isd
+		x = 0
+		y = 1
+		cost = 8
+		search_filters = { FOCUS_FILTER_POLITICAL FOCUS_FILTER_ANNEXATION }
+		prerequisite = { focus = REB_steal_an_isd }
+		
+		ai_will_do = {
+			factor = 5
+		}
+
+		available = {
+		
+		}
+		
+		completion_reward = {
+			country_event = {
+				id = rebels.28
+				days = 3
+			}
+			custom_effect_tooltip = REB_mission_to_shu_torun_massassi_officers_death_tt
+			
+			effect_tooltip = {
+				kill_massassi_command_effect = yes
+			}
+		}
+	}
+	
+	focus = {
+		id = REB_escape_to_bespin
+		icon = GFX_goal_unknown
+		relative_position_id = REB_mission_to_shu_torun
+		x = -1
+		y = 1
+		cost = 8
+		
+		prerequisite = { focus = REB_mission_to_shu_torun }
+		
+		allow_branch = {
+			always = no #INCOMPLETE
+		}
+		
+		available = {
+			has_global_flag = empire_strikes_back
+			REB_luke_skywalker = {
+				OR = {
+					is_army_leader = yes
+					is_navy_leader = yes
+				}
+			}
+			REB_ham_solo = {
+				OR = {
+					is_army_leader = yes
+					is_navy_leader = yes
+				}
+			}
+			REB_chewcocka = {
+				OR = {
+					is_army_leader = yes
+					is_navy_leader = yes
+				}
+			}
+			ALD_leia_organa = {
+				OR = {
+					is_army_leader = yes
+					is_navy_leader = yes
+				}
+			}
+		}
+		
+		completion_reward = {
+			#idea: empire to have focus to puppet bespin, but if they dont do it, rebels puppet bespin
+			puppet = BSP
+			BSP = {
+				BSP_lando_calrissian = {
+					set_nationality = ROOT
+				}
+			}
+			BSP_lando_calrissian = {
+				set_portraits = {
+					army = {
+						small ="gfx/interface/ideas/Minister_Lando.png"
+						large ="gfx/leaders/REB/Lander_Generalissian.png"
+					}
+				}
+				add_corps_commander_role = {
+					skill = 2
+					attack_skill = 2
+					defense_skill = 3
+					planning_skill = 2
+					logistics_skill = 2
+					traits = { infantry_officer }
+				}
+			}
+			REB_luke_skywalker = {
+				add_timed_unit_leader_trait = {
+					trait = wounded
+					days = 90
+				}
+			}
+			REB_ham_solo = {
+				add_timed_unit_leader_trait = {
+					trait = wounded
+					days = 360
+				}
+			}
+		}
+	}
+	
+	
+	focus = {
+		id = REB_bribe_frontier_governors
+		icon = GFX_goal_bribe_frontier_governors
+		relative_position_id = REB_establish_provisional_council
+		x = 9
+		y = 3
+		cost = 5
+		
+		prerequisite = { focus = REB_incorporate_organas_networks }
+		
+		available = {
+		
+		}
+		
+		completion_reward = {
+			custom_effect_tooltip = available_political_advisor
+			show_ideas_tooltip = REB_everi_chalis_advisor
+		}
+	}
+	
+	focus = {
+		id = REB_rally_the_61st
+		icon = GFX_goal_61st_mobile_infantry
+		relative_position_id = REB_establish_provisional_council
+		x = 8
+		y = 5
+		cost = 5
+		search_filters = { FOCUS_FILTER_MANPOWER }
+		prerequisite = { focus = REB_bribe_frontier_governors }
+		prerequisite = { focus = REB_support_local_resistance }
+		
+		available = {
+		
+		}
+		
+		completion_reward = {
+			show_unit_leaders_tooltip = REB_hazram_namir
+			show_unit_leaders_tooltip = REB_micha_evon
+			
+			set_technology = { plextrooper_tech = 1 }
+		
+			hidden_effect = {
+				division_template = {
+					name = "Mobile Infantry"
+					
+					regiments = {
+						infantry = { x = 0 y = 0 }
+						infantry = { x = 0 y = 1 }
+						infantry = { x = 0 y = 2 }
+						infantry = { x = 0 y = 3 }
+						plextrooper = { x = 1 y = 0 }
+						plextrooper = { x = 1 y = 1 }
+						plextrooper = { x = 1 y = 2 }
+						plextrooper = { x = 1 y = 3 }
+						plextrooper = { x = 2 y = 0 }
+						plextrooper = { x = 2 y = 1 }
+					}
+					support = {
+						engineer = { x = 0 y = 0 }
+						recon = { x = 0 y = 1 }
+					}
+				}
+			}
+			random_owned_state = {
+				create_unit = { division = "name = \"61st Mobile Infantry\" division_template = \"Mobile Infantry\" start_experience_factor = 1.0" owner = ALD }
+			}
+		}
+	}
+	
+	focus = {
+		id = REB_operation_ringbreaker
+		icon = GFX_goal_operation_ringbreaker
+		relative_position_id = REB_rally_the_61st
+		x = 1
+		y = 1
+		cost = 8
+		search_filters = { FOCUS_FILTER_POLITICAL }
+		prerequisite = { focus = REB_rally_the_61st }
+		
+		ai_will_do = {
+			factor = 5
+		}
+
+		available = {
+			has_global_flag = empire_strikes_back
+		}
+		
+		completion_reward = {
+			country_event = {
+				id = rebels.23
+			}
+			
+			#unlock_decision_category_tooltip = operation_ringbreaker_categories
+			hidden_effect = {
+				add_war_support = 0.1
+			}
+			
+			#REB_everi_chalis = {
+			#	set_character_flag = unavailable
+			#}
+			#REB_hazram_namir = {
+			#	set_character_flag = unavailable
+			#}
+			#if = {
+			#	limit = {
+			#		has_character = REB_micha_evon
+			#	}
+			#	REB_micha_evon = {
+			#		set_character_flag = unavailable
+			#	}
+			#}
+			
+			#add_to_variable = { var = twilightcr90s value = 1 }
+			#add_to_variable = { var = twilightbrahatoks value = 1 }
+			#add_to_variable = { var = twilightxwings value = 2 }
+			#add_to_variable = { var = twilightywings value = 0 }
+			#add_to_variable = { var = twilightpersonnel value = 400 }
+			
+			#subtract_from_variable = { var = twilightcr90s value = 1 }
+		}
+	}
+	
+	focus = {
+		id = REB_besiege_sullust
+		icon = GFX_goal_operation_ringbreaker
+		relative_position_id = REB_operation_ringbreaker
+		x = -1
+		y = 1
+		cost = 5
+		
+		prerequisite = { focus = REB_operation_ringbreaker }
+		
+		allow_branch = {
+			always = no #MECHANICES INCOMPLETE
+		}
+		
+		available = {
+			NOT = { has_global_flag = ringbreaker_called_off }
+		}
+		
+		bypass = {
+			OR = {
+				SLR = {
+					is_subject_of = ROOT
+					is_in_faction_with = ROOT
+				}
+				has_global_flag = ringbreaker_called_off
+			}
+		}
+		
+		completion_reward = {
+			unlock_decision_tooltip = REB_besiege_sullust
+		}
+	}
+	
+	focus = {
+		id = REB_strike_malastare
+		icon = GFX_goal_operation_ringbreaker
+		relative_position_id = REB_operation_ringbreaker
+		x = 1
+		y = 1
+		cost = 5
+		
+		prerequisite = { focus = REB_operation_ringbreaker }
+		
+		allow_branch = {
+			always = no #MECHANICES INCOMPLETE
+		}
+		
+		available = {
+			NOT = { has_global_flag = ringbreaker_called_off }
+		}
+		
+		bypass = {
+			OR = {
+				MAL = {
+					is_subject_of = ROOT
+					is_in_faction_with = ROOT
+				}
+				has_global_flag = ringbreaker_called_off
+			}
+		}
+		
+		completion_reward = {
+			unlock_decision_tooltip = REB_strike_malastare
+		}
+	}
+	
+	focus = {
+		id = REB_assault_on_kuat
+		icon = GFX_goal_operation_ringbreaker
+		relative_position_id = REB_operation_ringbreaker
+		x = 0
+		y = 2
+		cost = 8
+		
+		prerequisite = { focus = REB_besiege_sullust }
+		prerequisite = { focus = REB_strike_malastare }
+		
+		available = {
+			NOT = { has_global_flag = ringbreaker_called_off }
+			
+			has_equipment = {
+				infantry_equipment > 199
+			}
+			has_equipment = {
+				support_equipment > 99
+			}
+		}
+		
+		bypass = {
+			has_global_flag = ringbreaker_called_off
+		}
+		
+		completion_reward = {
+			every_state = {
+				limit = {
+					OR = {
+						state = 240
+						state = 241
+					}
+				}
+				damage_building = { type = dockyard damage = 5 }
+			}
+		}
+	}
+	
+	focus = {
+		id = REB_expand_ringbreaker
+		icon = GFX_goal_operation_ringbreaker
+		relative_position_id = REB_assault_on_kuat
+		x = 0
+		y = 1
+		cost = 8
+		
+		prerequisite = { focus = REB_assault_on_kuat }
+		
+		available = {
+			NOT = { has_global_flag = ringbreaker_called_off }
+			
+		}
+		
+		bypass = {
+			has_global_flag = ringbreaker_called_off
+		}
+		
+		completion_reward = {
+			
+		}
+	}
+	
+	############
+	### NAVY ###
+	############
+	focus = {
+		id = REB_a_proper_fleet
+		icon = GFX_goal_first_rebel_fleet
+		relative_position_id = REB_establish_provisional_council
+		x = 16
+		y = 0
+		cost = 5
+		search_filters = { FOCUS_FILTER_RESEARCH FOCUS_FILTER_NAVY_XP }		
+
+		available = {
+		
+		}
+		
+		completion_reward = {
+			navy_experience = 25
+			if = {
+				limit = {
+					has_dlc = "Man the Guns"
+				}
+				add_tech_bonus = {
+					bonus = 1
+					uses = 2
+					category = ship_modules_tech
+				}
+			}
+		}
+	}
+
+	focus = {
+		id = REB_galactic_wide_salvage_effort
+		icon = GFX_goal_generic_crane_icon
+		relative_position_id = REB_a_proper_fleet
+		x = 0
+		y = 1
+		cost = 5
+		
+		prerequisite = { focus = REB_a_proper_fleet }
+		
+		ai_will_do = {
+			factor = 3
+		}
+
+		available = {
+		
+		}
+		
+		completion_reward = {
+			set_country_flag = deep_space_shipworks_unlocked
+			unlock_decision_category_tooltip = deep_space_shipworks
+		}
+	}
+
+	focus = {
+		id = REB_treatise_on_starfighter_tactics
+		icon = GFX_goal_starfighter_tactics
+		relative_position_id = REB_a_proper_fleet
+		x = -3
+		y = 1
+		cost = 6
+		search_filters = { FOCUS_FILTER_AIR_XP FOCUS_FILTER_RESEARCH }
+		prerequisite = { focus = REB_a_proper_fleet }
+		
+		available = {
+		
+		}
+		
+		completion_reward = {
+			air_experience = 50
+			add_research_slot = 1
+			add_naval_commander_role = {
+				character = REB_adar_tallon
+				skill = 4
+				attack_skill = 4
+				defense_skill = 3
+				maneuvering_skill = 4
+				coordination_skill = 2
+				traits = { aviation_enthusiast air_controller }
+			}
+		}
+	}
+	
+	focus = {
+		id = REB_backdoor_into_incom
+		icon = GFX_goal_deal_with_incom
+		relative_position_id = REB_treatise_on_starfighter_tactics
+		x = -1
+		y = 1
+		cost = 4
+		search_filters = { FOCUS_FILTER_AIR_XP }
+		prerequisite = { focus = REB_treatise_on_starfighter_tactics }
+		
+		available = {
+		
+		}
+		
+		completion_reward = {
+			add_political_power = 50
+			air_experience = 50
+			ALD = {
+				hidden_effect = {
+					create_equipment_variant = {
+						name = "T65B X-Wing"
+						type = small_plane_airframe_3
+						allow_without_tech = yes
+						obsolete = yes
+						modules = {
+							fixed_main_weapon_slot = heavy_mg_4x
+							fixed_auxiliary_weapon_slot_1 = bomb_locks
+							engine_type_slot = engine_3_1x
+							special_type_slot_1 = armor_plate_small
+						}
+					}
+				}
+					add_equipment_to_stockpile = {
+						variant_name = "T65B X-Wing"
+						type = small_plane_airframe_3
+						amount = 25
+					}
+			}
+			add_ace = {
+				name = "Tycho"
+				surname = "Celchu"
+				callsign = "Rogue Nine"
+				type = fighter_unique
+			}
+			add_naval_commander_role = {
+				character = REB_wedgie_antilles
+				traits = { aviation_enthusiast fly_swatter air_controller bold }
+				skill = 4
+				attack_skill = 4
+				defense_skill = 2
+				maneuvering_skill = 3
+				coordination_skill = 4
+			}
+			add_advisor_role = {
+				character = REB_wedgie_antilles
+				advisor = {
+					slot = air_chief
+					cost = 250
+					idea_token = REB_wedgie_antilles
+					traits = {
+						rogue_squadron_leader
+					}
+				}
+			}
+		}
+	}
+	
+	focus = {
+		id = REB_r22_spearhead
+		icon = GFX_goal_a_wing
+		relative_position_id = REB_backdoor_into_incom
+		x = 0
+		y = 1
+		cost = 8
+		search_filters = { FOCUS_FILTER_RESEARCH FOCUS_FILTER_AIR_XP }
+		prerequisite = { focus = REB_backdoor_into_incom }
+		
+		available = {
+		
+		}
+		
+		completion_reward = {
+			air_experience = 50
+			add_tech_bonus = {
+				bonus = 1
+				uses = 1
+				category = light_fighter
+			}
+			add_ace = {
+				name = "Arvel"
+				surname = "Crynyd"
+				callsign = "Green Leader"
+				type = fighter_unique
+			}
+		}
+	}
+	
+	focus = {
+		id = REB_further_interceptor_development
+		icon = GFX_goal_further_interceptor_development
+		relative_position_id = REB_r22_spearhead
+		x = -1
+		y = 1
+		cost = 10
+		search_filters = { FOCUS_FILTER_RESEARCH }
+		prerequisite = { focus = REB_r22_spearhead }
+		mutually_exclusive = { focus = REB_fund_gunship_manufacturing }
+		
+		available = {
+		
+		}
+		
+		completion_reward = {
+			add_doctrine_cost_reduction = {
+				cost_reduction = 0.75
+				uses = 2
+				category = air_doctrine
+			}
+			add_tech_bonus = {
+				bonus = 1
+				uses = 1
+				category = light_fighter
+			}
+		}
+	}
+	
+	focus = {
+		id = REB_fund_gunship_manufacturing
+		icon = GFX_goal_fund_gunship_manufacturing
+		relative_position_id = REB_r22_spearhead
+		x = 1
+		y = 1
+		cost = 10
+		search_filters = { FOCUS_FILTER_RESEARCH }
+		prerequisite = { focus = REB_r22_spearhead }
+		mutually_exclusive = { focus = REB_further_interceptor_development }
+		
+		available = {
+		
+		}
+		
+		completion_reward = {
+			add_doctrine_cost_reduction = {
+				cost_reduction = 0.75
+				uses = 2
+				category = air_doctrine
+			}
+			add_tech_bonus = {
+				bonus = 1
+				uses = 1
+				category = medium_air
+			}
+		}
+	}
+	
+	focus = {
+		id = REB_new_class_modernization_project
+		icon = GFX_goal_new_class_modernization_project
+		relative_position_id = REB_r22_spearhead
+		x = 0
+		y = 2
+		cost = 20
+		search_filters = { FOCUS_FILTER_RESEARCH }
+		prerequisite = { focus = REB_further_interceptor_development focus = REB_fund_gunship_manufacturing }
+		
+		available = {
+		
+		}
+		
+		completion_reward = {
+			hidden_effect = {
+				add_tech_bonus = {
+					bonus = 1
+					uses = 2
+					category = heavy_air
+				}
+				add_tech_bonus = {
+					bonus = 1
+					uses = 2
+					category = medium_air
+				}
+				add_tech_bonus = {
+					bonus = 1
+					uses = 2
+					category = light_air
+				}
+				add_tech_bonus = {
+					bonus = 1
+					uses = 2
+					category = dd_tech
+				}
+				add_tech_bonus = {
+					bonus = 1
+					uses = 2
+					category = bc_tech
+				}
+				add_tech_bonus = {
+					bonus = 1
+					uses = 2
+					category = bb_tech
+				}
+				add_tech_bonus = {
+					bonus = 1
+					uses = 2
+					category = bb_tech
+				}
+			}
+			custom_effect_tooltip = new_class_modernization_project_tt
+		}
+	}
+	
+	focus = {
+		id = REB_quarrie_of_mon_cala
+		icon = GFX_goal_quarrie_of_mon_cala
+		relative_position_id = REB_treatise_on_starfighter_tactics
+		x = 1
+		y = 1
+		cost = 4
+		
+		prerequisite = { focus = REB_treatise_on_starfighter_tactics }
+		
+		available = {
+		
+		}
+		
+		completion_reward = {
+			add_advisor_role = {
+				character = REB_quarrie
+				advisor = {
+					slot = political_advisor
+					cost = 150
+					idea_token = REB_quarrie_air_chief
+					traits = {
+						b_wing_engineer
+					}
+				}
+			}
+		}
+	}
+	focus = {
+		id = REB_test_blockade_buster
+		icon = GFX_goal_test_blockade_buster
+		relative_position_id = REB_quarrie_of_mon_cala
+		x = 0
+		y = 1
+		cost = 10
+		search_filters = { FOCUS_FILTER_RESEARCH }
+		prerequisite = { focus = REB_quarrie_of_mon_cala }
+		
+		available = {
+		
+		}
+		
+		completion_reward = {
+			if = {
+				limit = { NOT = { has_dlc = "By Blood Alone" } }
+				add_tech_bonus = {
+					bonus = 1
+					uses = 2
+					category = tactical_bomber
+				}
+				else = {
+					add_tech_bonus = {
+						bonus = 1
+						uses = 1
+						category = medium_air
+					}
+				}
+			}
+			
+			add_timed_idea = {
+				idea = b_wings
+				days = 90
+			}
+
+			add_ace = {
+				name = "Gina"
+				surname = "Moonsong"
+				callsign = "Blade Three"
+				type = bomber_unique
+			}
+		}
+	}
+	
+	
+	focus = {
+		id = REB_shantipole_project
+		icon = GFX_goal_shantipole_project
+		relative_position_id = REB_test_blockade_buster
+		x = 1
+		y = 1
+		cost = 7
+		search_filters = { FOCUS_FILTER_RESEARCH }
+		prerequisite = { focus = REB_test_blockade_buster }
+		
+		available = {
+		
+		}
+		
+		completion_reward = {
+			add_tech_bonus = {
+				bonus = 0.5
+				uses = 2
+				category = heavy_air
+			}
+		}
+	}
+	
+	focus = {
+		id = REB_elect_supreme_commander
+		icon = GFX_goal_elect_supreme_commander
+		relative_position_id = REB_a_proper_fleet
+		x = 2
+		y = 1
+		cost = 5
+
+		prerequisite = { focus = REB_a_proper_fleet }
+		
+		ai_will_do = {
+			factor = 6
+		}
+
+		available = {
+			OR = {
+				MAS_jan_dodonna = {
+					is_navy_leader = yes
+				}
+				CRL_garm_bel_iblis = {
+					is_navy_leader = yes
+				}
+				ALD_gial_ackbar = {
+					is_navy_leader = yes
+				}
+			}
+		}
+		
+		completion_reward = {
+			country_event = rebels_supreme_commander.1
+			
+			add_doctrine_cost_reduction = {
+				name = REB_elect_supreme_commander
+				cost_reduction = 0.5
+				uses = 1
+				category = naval_doctrine
+			}
+
+			#ALD_gial_ackbar = {
+			#	if = {
+			#		limit = {
+			#			has_trait = emp_admiral
+			#		}
+			#		remove_unit_leader_trait = emp_admiral
+			#	}
+			#	add_unit_leader_trait = emp_grand_admiral
+			#}
+		}
+	}
+
+	focus = {
+		id = REB_cargo_ship_conversion
+		icon = GFX_goal_generic_gr75
+		relative_position_id = REB_elect_supreme_commander
+		x = -2
+		y = 1
+		cost = 5
+		search_filters = { FOCUS_FILTER_RESEARCH }
+		prerequisite = { focus = REB_elect_supreme_commander }
+		
+		available = {
+		
+		}
+		
+		completion_reward = {
+			add_tech_bonus = {
+				bonus = 1
+				uses = 1
+				category = bb_tech
+			}
+			if = {
+				limit = {
+					has_dlc = "Man the Guns"
+				}
+				if = {
+					limit = {
+						NOT = { has_tech = light_carrier_conversion_tech }
+					}
+					set_technology = { light_carrier_conversion_tech = 1 }
+				}
+				#Equipment Variant
+				if = {
+					limit = { NOT = { original_tag = ALD } }
+					create_equipment_variant = {
+						name = "GR-75 Carrier"
+						type = ship_hull_light_carrier
+						model = "REB_carrier_entity"
+						name_group = ALD_CV_HISTORICAL
+						allow_without_tech = yes
+						parent_version = 0
+						modules = {
+							fixed_ship_battery_slot = ship_light_medium_battery_1
+							fixed_ship_anti_air_slot = ship_anti_air_2
+							fixed_ship_fire_control_system_slot = empty
+							fixed_ship_radar_slot = empty
+							fixed_ship_engine_slot = cruiser_ship_engine_1
+							fixed_ship_secondaries_slot = ship_secondaries_1
+							fixed_ship_armor_slot = ship_armor_cruiser_2
+							front_1_custom_slot = empty
+							mid_1_custom_slot = capital_ship_hangar
+							mid_2_custom_slot = capital_ship_hangar
+							rear_1_custom_slot = empty
+						}
+					}
+				}
+
+				#Line Production
+				add_equipment_production = {
+					equipment = {
+						type = ship_hull_light_carrier
+						creator = "ALD"
+						version_name = "GR-75 Carrier"
+					}
+					name = "Bright Hope"
+					requested_factories = 1
+					progress = 0.65
+					amount = 1
+				}
+				#Line Production
+				add_equipment_production = {
+					equipment = {
+						type = ship_hull_light_carrier
+						creator = "ALD"
+						version_name = "GR-75 Carrier"
+					}
+					name = "Bacta"
+					requested_factories = 1
+					progress = 0.65
+					amount = 1
+				}
+			}
+			if = {
+				limit = {
+					has_dlc = "Man the Guns"
+				}
+				if = {
+					limit = { NOT = { original_tag = ALD } }
+					create_equipment_variant = {
+						name = "Quasar Fire-Class"
+						type = ship_hull_light_carrier
+						name_group = ALD_CV_HISTORICAL
+						model = "REB_carrier_1_entity"
+						allow_without_tech = yes
+						parent_version = 0
+						modules = {
+							fixed_ship_battery_slot = ship_light_medium_battery_1
+							fixed_ship_anti_air_slot = ship_anti_air_2
+							fixed_ship_fire_control_system_slot = empty
+							fixed_ship_radar_slot = empty
+							fixed_ship_engine_slot = cruiser_ship_engine_1
+							fixed_ship_secondaries_slot = ship_secondaries_1
+							fixed_ship_armor_slot = ship_armor_cruiser_2
+							front_1_custom_slot = empty
+							mid_1_custom_slot = capital_ship_hangar
+							mid_2_custom_slot = capital_ship_hangar
+							rear_1_custom_slot = empty
+						}
+					}
+				}
+			}
+		}
+	}
+
+	focus = {
+		id = REB_grow_the_ragtag_fleet
+		icon = GFX_goal_generic_nebulon_b
+		relative_position_id = REB_elect_supreme_commander
+		x = 2
+		y = 1
+		cost = 5
+		search_filters = { FOCUS_FILTER_RESEARCH }
+		prerequisite = { focus = REB_elect_supreme_commander }
+		
+		available = {
+			if = {
+				limit = {
+					has_dlc = "Man the Guns"
+				}
+				#has_tech = improved_ship_hull_light
+				#has_tech = improved_ship_hull_cruiser
+				has_tech = sonar
+				#has_tech = improved_ship_torpedo_launcher #Granting it anyways
+				#has_tech = improved_depth_charges #Granting it anyways
+			}
+			else = {
+				#has_tech = improved_destroyer
+				#has_tech = improved_light_cruiser
+			}
+			has_tech = cavity_magnatron
+		}
+		
+		completion_reward = {
+			add_tech_bonus = {
+				bonus = 1
+				uses = 1
+				category = dd_tech
+			}
+			add_tech_bonus = {
+				bonus = 1
+				uses = 1
+				category = cl_tech
+				category = ca_tech
+			}
+			
+			#Nebulon-B
+			set_country_flag = has_nebulon_design
+			if = { #MTG 
+				limit = {
+					has_dlc = "Man the Guns"
+				}
+				#Equipment Variant
+				if = {
+					limit = {
+						NOT = { has_tech = improved_ship_hull_cruiser }
+					}
+					if = {
+						limit = {
+							has_tech = basic_dp_light_battery
+						}
+						create_equipment_variant = {
+							name = "Nebulon-B Light Cruiser"
+							type = ship_hull_cruiser_3
+							name_group = ALD_C_HISTORICAL
+							parent_version = 0
+							allow_without_tech = yes #Makes no difference since focus requires appropriate tech (above), but it improves tooltip
+							modules = {
+								front_1_custom_slot = ship_light_medium_battery_3
+								mid_1_custom_slot = ship_torpedo_2
+								mid_2_custom_slot = dp_ship_secondaries_2
+								rear_1_custom_slot = ship_anti_air_3
+								rear_2_custom_slot = ship_airplane_launcher_2
+								fixed_ship_battery_slot = ship_light_medium_battery_3
+								fixed_ship_anti_air_slot = ship_anti_air_3
+								fixed_ship_fire_control_system_slot = ship_fire_control_system_1
+								fixed_ship_radar_slot = ship_sonar_1
+								fixed_ship_engine_slot = cruiser_ship_engine_3
+								fixed_ship_secondaries_slot = dp_ship_secondaries_2
+								fixed_ship_armor_slot = ship_armor_cruiser_3
+							}
+						}
+					}
+					else = {
+						create_equipment_variant = {
+							name = "Nebulon-B Light Cruiser"
+							type = ship_hull_cruiser_3
+							name_group = ALD_C_HISTORICAL
+							parent_version = 0
+							allow_without_tech = yes #Makes no difference since focus requires appropriate tech (above), but it improves tooltip
+							modules = {
+								front_1_custom_slot = ship_light_medium_battery_3
+								mid_1_custom_slot = ship_torpedo_2
+								mid_2_custom_slot = dp_ship_secondaries_2
+								rear_1_custom_slot = ship_anti_air_3
+								rear_2_custom_slot = ship_airplane_launcher_2
+								fixed_ship_battery_slot = ship_light_medium_battery_3
+								fixed_ship_anti_air_slot = ship_anti_air_3
+								fixed_ship_fire_control_system_slot = ship_fire_control_system_1
+								fixed_ship_radar_slot = ship_sonar_1
+								fixed_ship_engine_slot = cruiser_ship_engine_3
+								fixed_ship_secondaries_slot = dp_ship_secondaries_2
+								fixed_ship_armor_slot = ship_armor_cruiser_3
+							}
+						}
+					}
+				}
+				else = {
+					if = {
+						limit = {
+							has_tech = basic_dp_light_battery
+						}
+						create_equipment_variant = {
+							name = "Nebulon-B Light Cruiser"
+							type = ship_hull_cruiser_3
+							name_group = ALD_C_HISTORICAL
+							parent_version = 0
+							modules = {
+								front_1_custom_slot = ship_light_medium_battery_3
+								mid_1_custom_slot = ship_torpedo_2
+								mid_2_custom_slot = dp_ship_secondaries_2
+								rear_1_custom_slot = ship_anti_air_3
+								rear_2_custom_slot = ship_airplane_launcher_2
+								fixed_ship_battery_slot = ship_light_medium_battery_3
+								fixed_ship_anti_air_slot = ship_anti_air_3
+								fixed_ship_fire_control_system_slot = ship_fire_control_system_1
+								fixed_ship_radar_slot = ship_sonar_1
+								fixed_ship_engine_slot = cruiser_ship_engine_3
+								fixed_ship_secondaries_slot = dp_ship_secondaries_2
+								fixed_ship_armor_slot = ship_armor_cruiser_3
+							}
+						}
+					}
+					else = {
+						create_equipment_variant = {
+							name = "Nebulon-B Light Cruiser"
+							type = ship_hull_cruiser_3
+							name_group = ALD_C_HISTORICAL
+							parent_version = 0
+							modules = {
+								front_1_custom_slot = ship_light_medium_battery_3
+								mid_1_custom_slot = ship_torpedo_2
+								mid_2_custom_slot = dp_ship_secondaries_2
+								rear_1_custom_slot = ship_anti_air_3
+								rear_2_custom_slot = ship_airplane_launcher_2
+								fixed_ship_battery_slot = ship_light_medium_battery_3
+								fixed_ship_anti_air_slot = ship_anti_air_3
+								fixed_ship_fire_control_system_slot = ship_fire_control_system_1
+								fixed_ship_radar_slot = ship_sonar_1
+								fixed_ship_engine_slot = cruiser_ship_engine_3
+								fixed_ship_secondaries_slot = dp_ship_secondaries_2
+								fixed_ship_armor_slot = ship_armor_cruiser_3
+							}
+						}
+					}
+				}
+				#Line Production
+				add_equipment_production = {
+					equipment = {
+						type = ship_hull_cruiser_3
+						creator = "ALD"
+						version_name = "Nebulon-B Light Cruiser"
+					}
+					name = "Jericho"
+					requested_factories = 2
+					progress = 0.75
+					amount = 3
+				}
+			
+				create_ship = {
+					type = ship_hull_cruiser_3
+					equipment_variant = "Nebulon-B Light Cruiser"
+					creator = ALD
+					name = "Free Lance"
+				}
+				create_ship = {
+					type = ship_hull_cruiser_3
+					equipment_variant = "Nebulon-B Light Cruiser"
+					creator = ALD
+					name = "Huntress"
+				}
+				create_ship = {
+					type = ship_hull_cruiser_3
+					equipment_variant = "Nebulon-B Light Cruiser"
+					creator = ALD
+					name = "Defector"
+				}
+				create_ship = {
+					type = ship_hull_cruiser_3
+					equipment_variant = "Nebulon-B Light Cruiser"
+					creator = ALD
+					name = "Lucky Star"
+				}
+			}
+			else = {
+				if = {
+					limit = {
+						NOT = { has_tech = improved_light_cruiser }
+					}
+					create_equipment_variant = {
+						name = "Nebulon-B Light Cruiser"
+						type = light_cruiser_3
+						allow_without_tech = yes #Makes no difference since focus requires appropriate tech (above), but it improves tooltip
+						upgrades = {
+							ship_reliability_upgrade = 2
+							ship_engine_upgrade = 3
+							ship_anti_air_upgrade = 3
+							ship_gun_upgrade = 3
+						}
+					}
+				}
+				else = {
+					create_equipment_variant = {
+						name = "Nebulon-B Light Cruiser"
+						type = light_cruiser_3
+						upgrades = {
+							ship_reliability_upgrade = 2
+							ship_engine_upgrade = 3
+							ship_anti_air_upgrade = 3
+							ship_gun_upgrade = 3
+						}
+					}
+				}
+				add_equipment_production = {
+					equipment = {
+						type = light_cruiser_3
+						creator = "ALD"
+						version_name = "Nebulon-B Light Cruiser"
+					}
+					requested_factories = 2
+					progress = 0.75
+					amount = 3
+				}
+				
+				create_ship = {
+					type = light_cruiser_3
+					equipment_variant = "Nebulon-B Light Cruiser"
+					creator = ALD
+					name = "Free Lance"
+				}
+				create_ship = {
+					type = light_cruiser_3
+					equipment_variant = "Nebulon-B Light Cruiser"
+					creator = ALD
+					name = "Huntress"
+				}
+				create_ship = {
+					type = light_cruiser_3
+					equipment_variant = "Nebulon-B Light Cruiser"
+					creator = ALD
+					name = "Defector"
+				}
+				create_ship = {
+					type = light_cruiser_3
+					equipment_variant = "Nebulon-B Light Cruiser"
+					creator = ALD
+					name = "Lucky Star"
+				}
+			}
+		
+			#CR90
+			set_country_flag = has_cr90_design
+			if = { #MTG 
+				limit = {
+					has_dlc = "Man the Guns"
+				}
+				#Equipment Variant
+				if = {
+					limit = {
+						NOT = { has_tech = improved_ship_hull_light }
+					}
+					create_equipment_variant = {
+						name = "CR90"
+						type = ship_hull_light_3
+						name_group = ALD_DD_HISTORICAL
+						allow_without_tech = yes
+						parent_version = 0
+						modules = {
+							fixed_ship_battery_slot = ship_light_battery_3
+							fixed_ship_anti_air_slot = ship_anti_air_2
+							fixed_ship_fire_control_system_slot = ship_fire_control_system_0
+							fixed_ship_radar_slot = ship_sonar_2
+							fixed_ship_engine_slot = light_ship_engine_3
+							fixed_ship_torpedo_slot = ship_torpedo_3
+							mid_1_custom_slot = ship_torpedo_2
+							rear_1_custom_slot = ship_depth_charge_2
+						}
+					}
+				}
+				else = {
+					create_equipment_variant = {
+						name = "CR90"
+						type = ship_hull_light_3
+						name_group = ALD_DD_HISTORICAL
+						parent_version = 0
+						modules = {
+							fixed_ship_battery_slot = ship_light_battery_3
+							fixed_ship_anti_air_slot = ship_anti_air_2
+							fixed_ship_fire_control_system_slot = ship_fire_control_system_0
+							fixed_ship_radar_slot = ship_sonar_2
+							fixed_ship_engine_slot = light_ship_engine_3
+							fixed_ship_torpedo_slot = ship_torpedo_3
+							mid_1_custom_slot = ship_torpedo_2
+							rear_1_custom_slot = ship_depth_charge_2
+						}
+					}
+				}
+				#Line Production
+				add_equipment_production = {
+					equipment = {
+						type = ship_hull_light_3
+						creator = "ALD"
+						version_name = "CR90"
+					}
+					name = "Arrow"
+					requested_factories = 2
+					progress = 0.75
+					amount = 3
+				}
+			
+				create_ship = {
+					type = ship_hull_light_3
+					equipment_variant = "CR90"
+					creator = ALD
+					name = "Sonnel"
+				}
+				create_ship = {
+					type = ship_hull_light_3
+					equipment_variant = "CR90"
+					creator = ALD
+					name = "Glaser"
+				}
+				create_ship = {
+					type = ship_hull_light_3
+					equipment_variant = "CR90"
+					creator = ALD
+					name = "Ranolfo"
+				}
+				create_ship = {
+					type = ship_hull_light_3
+					equipment_variant = "CR90"
+					creator = ALD
+					name = "Nimble"
+				}
+				create_ship = {
+					type = ship_hull_light_3
+					equipment_variant = "CR90"
+					creator = ALD
+					name = "Thunderstrike"
+				}
+				create_ship = {
+					type = ship_hull_light_3
+					equipment_variant = "CR90"
+					creator = ALD
+					name = "Intrepid"
+				}
+				create_ship = {
+					type = ship_hull_light_3
+					equipment_variant = "CR90"
+					creator = ALD
+					name = "Raze"
+				}
+				create_ship = {
+					type = ship_hull_light_3
+					equipment_variant = "CR90"
+					creator = ALD
+					name = "Spiral"
+				}
+			}
+			else = {
+				if = {
+					limit = {
+						NOT = { has_tech = improved_destroyer }
+					}
+					create_equipment_variant = {
+						name = "CR90"
+						type = destroyer_3
+						allow_without_tech = yes #Makes no difference since focus requires appropriate tech (above), but it improves tooltip
+						upgrades = {
+							ship_torpedo_upgrade = 2
+							destroyer_engine_upgrade = 2
+							ship_ASW_upgrade = 2
+							ship_anti_air_upgrade = 2
+						}
+					}
+				}
+				else = {
+					create_equipment_variant = {
+						name = "CR90"
+						type = destroyer_3
+						upgrades = {
+							ship_torpedo_upgrade = 2
+							destroyer_engine_upgrade = 2
+							ship_ASW_upgrade = 2
+							ship_anti_air_upgrade = 2
+						}
+					}
+				}
+				add_equipment_production = {
+					equipment = {
+						type = destroyer_3
+						creator = "ALD"
+						version_name = "CR90"
+					}
+					requested_factories = 2
+					progress = 0.75
+					amount = 3
+				}
+				
+				create_ship = {
+					type = destroyer_3
+					equipment_variant = "CR90"
+					creator = ALD
+					name = "Sonnel"
+				}
+				create_ship = {
+					type = destroyer_3
+					equipment_variant = "CR90"
+					creator = ALD
+					name = "Glaser"
+				}
+				create_ship = {
+					type = destroyer_3
+					equipment_variant = "CR90"
+					creator = ALD
+					name = "Ranolfo"
+				}
+				create_ship = {
+					type = destroyer_3
+					equipment_variant = "CR90"
+					creator = ALD
+					name = "Nimble"
+				}
+				create_ship = {
+					type = destroyer_3
+					equipment_variant = "CR90"
+					creator = ALD
+					name = "Thunderstrike"
+				}
+				create_ship = {
+					type = destroyer_3
+					equipment_variant = "CR90"
+					creator = ALD
+					name = "Intrepid"
+				}
+				create_ship = {
+					type = destroyer_3
+					equipment_variant = "CR90"
+					creator = ALD
+					name = "Raze"
+				}
+				create_ship = {
+					type = destroyer_3
+					equipment_variant = "CR90"
+					creator = ALD
+					name = "Spiral"
+				}
+			}
+		}
+	}
+
+	focus = {
+		id = REB_detailed_fleet_report
+		icon = GFX_goal_generic_datapad
+		relative_position_id = REB_elect_supreme_commander
+		x = 0
+		y = 1
+		cost = 2
+
+		prerequisite = { focus = REB_elect_supreme_commander }
+		
+		available = {
+		
+		}
+		
+		completion_reward = {
+			country_event = rebels_detailed_fleet_report.1
+		}
+	}
+
+	focus = {
+		id = REB_complete_fleet_training
+		icon = GFX_goal_generic_vcx_100
+		relative_position_id = REB_detailed_fleet_report
+		x = -1
+		y = 1
+		cost = 4
+
+		prerequisite = { focus = REB_detailed_fleet_report }
+		
+		available = {
+		
+		}
+		
+		completion_reward = {
+			effect_tooltip = {
+				swap_ideas = {
+					remove_idea = REB_fleet_organization
+					add_idea = REB_fleet_organization1
+				}
+			}
+			hidden_effect = {
+				if = {
+					limit = {
+						has_idea = REB_fleet_organization
+					}
+					swap_ideas = {
+						remove_idea = REB_fleet_organization
+						add_idea = REB_fleet_organization1
+					}
+				}
+				if = {
+					limit = {
+						has_idea = REB_fleet_organization2
+					}
+					swap_ideas = {
+						remove_idea = REB_fleet_organization2
+						add_idea = REB_fleet_organization3
+					}
+				}
+			}
+			add_doctrine_cost_reduction = {
+				name = REB_complete_fleet_training
+				cost_reduction = 0.5
+				uses = 1
+				category = naval_doctrine
+			}
+
+			every_navy_leader = { gain_xp = 500 }
+		}
+	}
+
+	focus = {
+		id = REB_fleet_reorganization
+		icon = GFX_goal_generic_yt-1300
+		relative_position_id = REB_detailed_fleet_report
+		x = 1
+		y = 1
+		cost = 5
+
+		prerequisite = { focus = REB_detailed_fleet_report }
+		
+		available = {
+		
+		}
+		
+		completion_reward = {
+			effect_tooltip = {
+				swap_ideas = {
+					remove_idea = REB_fleet_organization
+					add_idea = REB_fleet_organization2
+				}
+			}
+			hidden_effect = {
+				if = {
+					limit = {
+						has_idea = REB_fleet_organization
+					}
+					swap_ideas = {
+						remove_idea = REB_fleet_organization
+						add_idea = REB_fleet_organization2
+					}
+				}
+				if = {
+					limit = {
+						has_idea = REB_fleet_organization1
+					}
+					swap_ideas = {
+						remove_idea = REB_fleet_organization1
+						add_idea = REB_fleet_organization3
+					}
+				}
+			}
+			add_doctrine_cost_reduction = {
+				name = REB_fleet_reorganization
+				cost_reduction = 0.5
+				uses = 1
+				category = naval_doctrine
+			}
+		}
+	}
+
+	focus = {
+		id = REB_raiding_forces_program
+		icon = GFX_goal_rebel_raiding_force_program
+		relative_position_id = REB_detailed_fleet_report
+		x = 0
+		y = 2
+		cost = 5
+		search_filters = { FOCUS_FILTER_RESEARCH }
+		prerequisite = { focus = REB_complete_fleet_training }
+		prerequisite = { focus = REB_fleet_reorganization }
+		
+		available = {
+		
+		}
+		
+		completion_reward = {
+			add_tech_bonus = {
+				bonus = 1
+				uses = 1
+			    category = ss_tech
+			}
+			add_doctrine_cost_reduction = {
+				name = REB_fleet_reorganization
+				cost_reduction = 0.5
+				uses = 2
+				category = submarine_doctrine
+			}
+			add_ace = {
+				name = "Voort"
+				surname = "saBinring"
+				callsign = "Piggy"
+				type = fighter_good
+			}	
+			add_ace = {
+				name = "Hohass"
+				surname = "Ekwesh"
+				callsign = "Runt"
+				type = fighter_good
+			}	
+		}
+	}
+
+	focus = {
+		id = REB_tibrin_fleet_acquisition
+		icon = GFX_goal_tibrin_fleet
+		relative_position_id = REB_raiding_forces_program
+		x = -2
+		y = 1
+		cost = 5
+
+		prerequisite = { focus = REB_raiding_forces_program }
+
+		#should be hidden until you actually interact with Tibrin in the generic Political Tree.
+		#said interaction is a WIP and will be further developed later.
+		allow_branch = {
+			#Bothawui
+			#126 = { is_controlled_by_ROOT_or_ally = yes }
+			#127 = { is_controlled_by_ROOT_or_ally = yes }
+			
+			#Tanaab
+			#116 = { is_controlled_by_ROOT_or_ally = yes }
+		}
+		
+		available = {
+			#Bothawui
+			126 = { is_controlled_by_ROOT_or_ally = yes }
+			127 = { is_controlled_by_ROOT_or_ally = yes }
+			
+			#Tanaab
+			116 = { is_controlled_by_ROOT_or_ally = yes }
+			
+			TIB = {
+				has_war_with = EMP
+				has_capitulated = no
+			}
+		}
+		
+		ai_will_do = {
+			base = 0
+			modifier = {
+				add = 50
+				TIB = {
+					has_war_with = EMP
+				}
+			}
+		}
+		
+		completion_reward = {
+			add_to_faction = TIB
+			create_ship = {
+				type = ship_hull_cruiser_2
+				equipment_variant = "Marsheem Class"
+				creator = TIB
+				name = "Branch of Peace"
+			}
+		}
+	}
+
+	focus = {
+		id = REB_dornean_fleet_joins
+		icon = GFX_goal_dornean_fleet
+		relative_position_id = REB_raiding_forces_program
+		x = 2
+		y = 1
+		cost = 5
+
+		prerequisite = { focus = REB_raiding_forces_program }
+		
+		ai_will_do = {
+			factor = 7
+		}
+
+		#should be hidden until you actually interact with Tibrin in the generic Political Tree.
+		#this focus should only appear once you have control over ALL of Lothal, Mon Cala. Proving you can properly fight the Empire.
+		allow_branch = {
+			#Lothal
+			#1 = { is_controlled_by_ROOT_or_ally = yes }
+			#168 = { is_controlled_by_ROOT_or_ally = yes }
+			
+			#Mon Cala
+			#7 = { is_controlled_by_ROOT_or_ally = yes }
+			#8 = { is_controlled_by_ROOT_or_ally = yes }
+			#9 = { is_controlled_by_ROOT_or_ally = yes }
+			#10 = { is_controlled_by_ROOT_or_ally = yes }
+			#11 = { is_controlled_by_ROOT_or_ally = yes }
+		}
+		
+		available = {
+			#Lothal
+			1 = { is_controlled_by_ROOT_or_ally = yes }
+			168 = { is_controlled_by_ROOT_or_ally = yes }
+			
+			#Mon Cala
+			7 = { is_controlled_by_ROOT_or_ally = yes }
+			8 = { is_controlled_by_ROOT_or_ally = yes }
+			9 = { is_controlled_by_ROOT_or_ally = yes }
+			10 = { is_controlled_by_ROOT_or_ally = yes }
+			11 = { is_controlled_by_ROOT_or_ally = yes }
+		}
+		
+		completion_reward = {
+			add_to_faction = DOR
+			create_ship = {
+				type = ship_hull_light_1
+				equipment_variant = "Braha'tok Class"
+				creator = DOR
+				name = "King's Envoy"
+			}
+			create_ship = {
+				type = ship_hull_light_1
+				equipment_variant = "Braha'tok Class"
+				creator = DOR
+				name = "Royal Pardon"
+			}
+		}
+	}
+	
+	focus = {
+		id = REB_acquire_nadiri_dockyards
+		icon = GFX_goal_industry_rebel_logo
+		relative_position_id = REB_raiding_forces_program
+		x = 0
+		y = 1
+		cost = 5
+		search_filters = { FOCUS_FILTER_INDUSTRY }
+		prerequisite = { focus = REB_raiding_forces_program }
+		
+		available = {
+			#OR = {
+			#	has_completed_focus = REB_declaration_of_the_new_republic
+			#	has_completed_focus = REB_reformation_of_the_republic
+			#}
+		}
+		
+		completion_reward = {
+			add_offsite_building = {
+				type = dockyard
+				level = 5
+			}
+		}
+	}
+	
+	focus = {
+		id = REB_approve_starhawk
+		icon = GFX_goal_approve_starhawk
+		relative_position_id = REB_acquire_nadiri_dockyards
+		x = 0
+		y = 1
+		cost = 20
+		search_filters = { FOCUS_FILTER_RESEARCH }
+		prerequisite = { focus = REB_acquire_nadiri_dockyards }
+		
+		available = {
+			
+		}
+		
+		completion_reward = {
+			set_technology = {
+				REB_stawhawk_tech = 1
+				popup = no
+			}
+			create_equipment_variant = {
+				name = "Starhawk-class"
+				type = ship_hull_super_heavy_1_2
+				name_group = starhawk_name_group
+				icon = GFX_starhawk_icon
+				allow_without_tech = yes #improves tooltip
+				modules = {
+					fixed_ship_engine_slot = heavy_ship_engine_4
+					fixed_ship_battery_slot = ship_super_heavy_battery_1
+					fixed_ship_anti_air_slot = ship_anti_air_1
+					fixed_ship_radar_slot = empty
+					fixed_ship_fire_control_system_slot = ship_fire_control_system_2
+					fixed_ship_secondaries_slot = ship_secondaries_2
+					front_1_custom_slot = ship_super_heavy_battery_1
+					front_2_custom_slot = ship_anti_air_1
+					mid_1_custom_slot = ship_secondaries_1
+					mid_2_custom_slot = ship_secondaries_1
+					mid_3_custom_slot = ship_secondaries_1
+					rear_1_custom_slot = ship_anti_air_1
+					rear_2_custom_slot = ship_super_heavy_battery_1
+				}
+			}
+			create_ship = {
+				type = ship_hull_super_heavy_1_2
+				equipment_variant = "Starhawk-class"
+				creator = ALD
+				name = "Concord"
+			}
+		}
+	}
+	
+	focus = {
+		id = REB_starhawk_2
+		icon = GFX_goal_starhawk_ii
+		relative_position_id = REB_approve_starhawk
+		x = -1
+		y = 1
+		cost = 20
+		
+		prerequisite = { focus = REB_approve_starhawk }
+		
+		available = {
+		
+		}
+		
+		completion_reward = {
+			create_ship = {
+				type = ship_hull_heavy_4
+				equipment_variant = "Starhawk-class"
+				creator = ALD
+				name = "Unity"
+			}
+		}
+	}
+	
+	focus = {
+		id = REB_starhawk_3
+		icon = GFX_goal_starhawk_iii
+		relative_position_id = REB_approve_starhawk
+		x = 1
+		y = 1
+		cost = 20
+		
+		prerequisite = { focus = REB_approve_starhawk }
+		
+		available = {
+		
+		}
+		
+		completion_reward = {
+			create_ship = {
+				type = ship_hull_heavy_4
+				equipment_variant = "Starhawk-class"
+				creator = ALD
+				name = "Amity"
+			}
+		}
+	}
+	
+	focus = {
+		id = REB_structure_the_army
+		icon = GFX_goal_central_command
+		relative_position_id = REB_establish_provisional_council
+		x = 26
+		y = 0
+		cost = 5
+		search_filters = { FOCUS_FILTER_RESEARCH FOCUS_FILTER_ARMY_XP }
+		
+		available = {
+			#has_completed_focus = REB_corellian_treaty
+		}
+		
+		completion_reward = {
+			army_experience = 25
+			add_tech_bonus = {
+				bonus = 1
+				uses = 1
+			    category = infantry_weapons
+			}
+			add_tech_bonus = {
+				bonus = 1
+				uses = 2
+			    category = support_tech
+			}
+		}
+	}
+	
+	focus = {
+		id = REB_the_alliance_infiltrators
+		icon = GFX_goal_rebel_infiltrators
+		relative_position_id = REB_structure_the_army
+		x = -2
+		y = 1
+		cost = 5
+		search_filters = { FOCUS_FILTER_MANPOWER }
+		prerequisite = { focus = REB_structure_the_army }
+		
+		available = {
+			has_tech = tech_engineers
+			has_tech = tech_recon
+		}
+		
+		completion_reward = {
+			#Unlocking the tech means player can make add infiltrator battalion
+			#set_technology = {
+			#	infiltrator_tech = 1
+			#	popup = no
+			#}
+			custom_effect_tooltip = REB_infiltrator_template_tt
+			division_template = {
+				name = "Infiltrators"
+				is_locked = yes
+				
+				force_allow_recruiting = yes
+				division_cap = 12
+
+				regiments = { 
+					infiltrator = { x = 0 y = 0 } 
+					infiltrator = { x = 0 y = 1 }
+					infiltrator = { x = 0 y = 2 }
+					
+					infiltrator = { x = 1 y = 0 } 
+					infiltrator = { x = 1 y = 1 }
+					infiltrator = { x = 1 y = 2 }
+				}
+				support = {
+					engineer = { x = 0 y = 0 }
+					recon = { x = 0 y = 1 }
+				}
+
+				priority = 2
+			}
+			capital_scope = {
+				create_unit = {
+					division = "division_template = \"Infiltrators\" start_experience_factor = 0.5" 
+					owner = ROOT
+					count = 1
+				}
+				create_unit = {
+					division = "division_template = \"Infiltrators\" start_experience_factor = 0.5" 
+					owner = ROOT
+					count = 1
+				}
+			}
+		}
+	}
+
+	focus = {
+		id = REB_standard_issue_bincoculars
+		icon = GFX_goal_generic_electrobinoculars
+		relative_position_id = REB_the_alliance_infiltrators
+		x = -1
+		y = 1
+		cost = 3
+		search_filters = { FOCUS_FILTER_RESEARCH }
+		prerequisite = { focus = REB_the_alliance_infiltrators }
+		
+		available = {
+		
+		}
+		
+		completion_reward = {
+			#night vision research buff lmfao
+			add_tech_bonus = {
+				ahead_reduction = 2
+				bonus = 3
+				uses = 1
+				category = night_vision
+			}
+		}
+	}
+
+	focus = {
+		id = REB_specialization_training
+		icon = GFX_goal_generic_af5_motorized
+		relative_position_id = REB_the_alliance_infiltrators
+		x = 1
+		y = 1
+		cost = 5
+		search_filters = { FOCUS_FILTER_RESEARCH }
+		prerequisite = { focus = REB_the_alliance_infiltrators }
+		
+		available = {
+			
+		}
+		
+		completion_reward = {
+			set_technology = {
+				REB_specialization_training = 1
+			}
+		}
+	}
+	
+	focus = {
+		id = REB_madines_rules_of_war
+		icon = GFX_goal_call_for_defectors
+		relative_position_id = REB_structure_the_army
+		x = 1
+		y = 1
+		cost = 5
+		search_filters = { FOCUS_FILTER_ARMY_XP }
+		prerequisite = { focus = REB_structure_the_army }
+		
+		ai_will_do = {
+			factor = 1
+		}
+
+		available = {
+			has_character = EMP_crix_madine
+		}
+		
+		completion_reward = {
+			army_experience = 25
+			add_doctrine_cost_reduction = {
+				name = REB_the_military_council
+				cost_reduction = 0.5
+				uses = 2
+				category = land_doctrine
+			}
+			add_ideas = REB_madines_rules_of_war
+		}
+	}
+
+	focus = {
+		id = REB_quick_and_decisive
+		icon = GFX_goal_generic_rebel_infantry
+		relative_position_id = REB_madines_rules_of_war
+		x = 0
+		y = 1
+		cost = 5
+		
+		prerequisite = { focus = REB_madines_rules_of_war }
+		
+		available = {
+		
+		}
+		
+		#light tank research buff
+		#modify "madines rules of war" to add a speed buff
+		
+		completion_reward = {
+			swap_ideas = {
+				remove_idea = REB_madines_rules_of_war
+				add_idea = REB_madines_rules_of_war1
+			}
+		}
+	}
+
+	focus = {
+		id = REB_pyschological_warfare
+		icon = GFX_goal_generic_rebel_endor
+		relative_position_id = REB_quick_and_decisive
+		x = -1
+		y = 1
+		cost = 4
+		
+		prerequisite = { focus = REB_quick_and_decisive }
+		
+		available = {
+		
+		}
+
+		completion_reward = {
+			effect_tooltip = {
+				swap_ideas = {
+					remove_idea = REB_madines_rules_of_war1
+					add_idea = REB_madines_rules_of_war2
+				}
+			}
+			hidden_effect = {
+				if = {
+					limit = {
+						has_idea = REB_madines_rules_of_war1
+					}
+					swap_ideas = {
+						remove_idea = REB_madines_rules_of_war1
+						add_idea = REB_madines_rules_of_war2
+					}
+				}
+				if = {
+					limit = {
+						has_idea = REB_madines_rules_of_war3
+					}
+					swap_ideas = {
+						remove_idea = REB_madines_rules_of_war3
+						add_idea = REB_madines_rules_of_war4
+					}
+				}
+			}
+		}
+	}
+
+	focus = {
+		id = REB_intelligent_risks
+		icon = GFX_goal_intelligent_risks
+		relative_position_id = REB_quick_and_decisive
+		x = 1
+		y = 1
+		cost = 4
+		
+		prerequisite = { focus = REB_quick_and_decisive }
+		
+		available = {
+		
+		}
+
+		completion_reward = {
+			effect_tooltip = {
+				swap_ideas = {
+					remove_idea = REB_madines_rules_of_war1
+					add_idea = REB_madines_rules_of_war3
+				}
+			}
+			hidden_effect = {
+				if = {
+					limit = {
+						has_idea = REB_madines_rules_of_war1
+					}
+					swap_ideas = {
+						remove_idea = REB_madines_rules_of_war1
+						add_idea = REB_madines_rules_of_war3
+					}
+				}
+				if = {
+					limit = {
+						has_idea = REB_madines_rules_of_war2
+					}
+					swap_ideas = {
+						remove_idea = REB_madines_rules_of_war2
+						add_idea = REB_madines_rules_of_war4
+					}
+				}
+			}
+		}
+	}
+	
+	focus = {
+		id = REB_mobile_defense
+		icon = GFX_goal_generic_squad_shield
+		relative_position_id = REB_structure_the_army
+		x = 5
+		y = 1
+		cost = 5
+		search_filters = { FOCUS_FILTER_RESEARCH FOCUS_FILTER_ARMY_XP }
+		prerequisite = { focus = REB_structure_the_army }
+		
+		available = {
+			
+		}
+		
+		completion_reward = {
+			army_experience = 15
+			add_doctrine_cost_reduction = {
+				name = REB_mobile_defense
+				cost_reduction = 0.5
+				uses = 1
+				category = land_doctrine
+			}
+			add_tech_bonus = {
+				bonus = 1
+				uses = 2
+				category = motorized_equipment
+			}
+		}
+	}
+	
+	focus = {
+		id = REB_artillery_cover
+		icon = GFX_goal_generic_artillery_rebel
+		relative_position_id = REB_structure_the_army
+		x = 3
+		y = 1
+		cost = 5
+		search_filters = { FOCUS_FILTER_RESEARCH }
+		prerequisite = { focus = REB_structure_the_army }
+		
+		available = {
+			
+		}
+		
+		completion_reward = {
+			add_tech_bonus = {
+				bonus = 1
+				uses = 2
+				category = artillery
+			}
+		}
+	}
+	
+	focus = {
+		id = REB_t4b
+		icon = GFX_goal_an_armored_rebel
+		relative_position_id = REB_structure_the_army
+		x = 4
+		y = 2
+		cost = 10
+		search_filters = { FOCUS_FILTER_RESEARCH }
+		prerequisite = { focus = REB_mobile_defense }
+		prerequisite = { focus = REB_artillery_cover }
+		
+		available = {
+			
+		}
+		
+		completion_reward = {
+			add_tech_bonus = {
+				bonus = 3
+				uses = 1
+				category = cat_medium_armor
+				category = cat_heavy_armor
+			}
+			if = {
+				limit = {
+					has_dlc = "No Step Back"
+				}
+				create_equipment_variant = {
+					name = "T4-B Heavy Tank"
+					type = modern_tank_chassis_1
+					parent_version = 0
+					modules = {
+						main_armament_slot = tank_heavy_cannon_3
+						turret_type_slot = tank_modern_tank_turret
+						suspension_type_slot = tank_torsion_bar_suspension
+						armor_type_slot = tank_cast_armor
+						engine_type_slot = tank_gasoline_engine
+						special_type_slot_1 = tank_radio_1
+						special_type_slot_2 = wet_ammo_storage
+						special_type_slot_3 = easy_maintenance
+						special_type_slot_4 = sloped_armor
+					}
+					upgrades = {
+						tank_nsb_engine_upgrade = 8
+						tank_nsb_armor_upgrade = 13
+					}
+				}
+			}
+		}
+	}
+}

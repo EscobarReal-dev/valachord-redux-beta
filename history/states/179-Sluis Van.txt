@@ -1,0 +1,24 @@
+state={
+	id=179
+	name="STATE_179"
+	provinces={
+		12463 12464 12465 12466 12467 12468 12469 12470 12471 12472 12473 
+	}
+	history = {
+		owner = ORA
+		add_core_of = ORA
+		buildings = {
+			infrastructure = 2
+			dockyard = 4
+			air_base = 1
+			12473 = {
+				naval_base = 4
+			}
+		}
+		victory_points = { 12473 5 }
+		add_dynamic_modifier = { modifier = dockyard_planet }
+	}
+	manpower=456832
+	state_category = city
+	buildings_max_level_factor=1.000
+}

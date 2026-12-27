@@ -1,0 +1,112 @@
+units = {
+	##### NAVAL UNITS #####
+	fleet = {
+		name = "Mon Cala Mercantile Fleet"			
+		naval_base = 371
+		task_force = {
+			name = "Mon Cala Mercantile Fleet"
+			location = 371
+			ship = {
+				name = "Nautilian"
+				definition = battleship
+				equipment = {
+					ship_hull_heavy_4 = {
+						amount = 1
+						owner = ZZZ
+						version_name = "MC80 Home One"
+					}
+				}
+			}
+			ship = {
+				name = "Independence"
+				definition = battleship
+				equipment = {
+					ship_hull_heavy_4 = {
+						amount = 1
+						owner = ZZZ
+						version_name = "MC80 Home One"
+					}
+				}
+			}
+			
+			ship = {
+				name = "Counterpunch"
+				definition = battleship
+				equipment = {
+					ship_hull_heavy_3 = {
+						amount = 1
+						owner = ZZZ
+						version_name = "MC80b Star Cruiser"
+					}
+				}
+			}
+			ship = {
+				name = "Star of Adumar"
+				definition = battleship
+				equipment = {
+					ship_hull_heavy_3 = {
+						amount = 1
+						owner = ZZZ
+						version_name = "MC80b Star Cruiser"
+					}
+				}
+			}
+			ship = {
+				name = "Liberty"
+				definition = battleship
+				equipment = {
+					ship_hull_heavy_3 = {
+						amount = 1
+						owner = ZZZ
+						version_name = "MC80b Star Cruiser"
+					}
+				}
+			}
+			
+			ship = {
+				name = "Madron"
+				definition = destroyer
+				equipment = {
+					ship_hull_light_4 = {
+						amount = 1
+						owner = ZZZ
+						version_name = "MC40A Light Cruiser"
+					}
+				}
+			}
+			ship = {
+				name = "Condor"
+				definition = destroyer
+				equipment = {
+					ship_hull_light_4 = {
+						amount = 1
+						owner = ZZZ
+						version_name = "MC40A Light Cruiser"
+					}
+				}
+			}
+			ship = {
+				name = "War Pig"
+				definition = destroyer
+				equipment = {
+					ship_hull_light_4 = {
+						amount = 1
+						owner = ZZZ
+						version_name = "MC40A Light Cruiser"
+					}
+				}
+			}
+			ship = {
+				name = "Valiant"
+				definition = destroyer
+				equipment = {
+					ship_hull_light_4 = {
+						amount = 1
+						owner = ZZZ
+						version_name = "MC40A Light Cruiser"
+					}
+				}
+			}
+		}
+	}
+}

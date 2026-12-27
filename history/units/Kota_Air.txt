@@ -1,0 +1,19 @@
+air_wings = {
+	148 = {
+		fighter_equipment_1 =  {
+			owner = "KOT" 
+			amount = 100
+		}
+		name = "Temple Squadron"
+		fighter_equipment_1 =  {
+			owner = "KOT" 
+			amount = 100
+		}
+		name = "Snowflake Squadron"
+		transport_plane_equipment_1 =  {
+			owner = "KOT" 
+			amount = 100
+		}
+		name = "Bypass Squadron"
+	}
+}

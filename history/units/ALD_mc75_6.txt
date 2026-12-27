@@ -1,0 +1,18 @@
+units = {
+	##### NAVAL UNITS #####
+	fleet = {
+		name = "Mon Cala Support Fleet"			
+		naval_base = 1391 # Clydebank
+		task_force = {
+			name = "Mon Cala Support Ships"
+			location = 1391 # Clydebank
+			ship = { name = "Fortitude" definition = battle_cruiser equipment = { ship_hull_heavy_2 = { amount = 1 owner = ALD version_name = "MC75 Star Cruiser" } } }
+		}
+	}
+}
+
+air_wings = {
+	"Fortitude" = {
+		small_plane_airframe_2 = { owner = "ALD" version_name = "T-65B X-WING" amount = 100 }
+	}
+}

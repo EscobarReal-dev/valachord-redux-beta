@@ -1,0 +1,2611 @@
+focus_tree = {
+	id = imp_mandalore
+	country = {
+		factor = 0
+		modifier = {
+			add = 50
+			tag = MDP
+		}
+	}
+	continuous_focus_position = {
+		x = 80
+		y = 1100
+	}
+
+	##	GAR SAXON TREE	##
+
+	focus = {
+		id = MDP_the_emperors_hand
+		icon = GFX_goal_emperors_hand
+		x = 4
+		y = 0
+		cost = 8
+		search_filters = { FOCUS_FILTER_POLITICAL }
+
+		ai_will_do = {
+			factor = 500
+		}
+		
+		available = {
+		}
+		
+		completion_reward = {
+			add_political_power = 150
+		}
+	}
+
+	focus = {
+		id = MDP_close_living_mines
+		icon = GFX_goal_industry_empire_logo
+		x = 0
+		y = 1
+		cost = 8
+		search_filters = { FOCUS_FILTER_POLITICAL }
+		relative_position_id = MDP_the_emperors_hand
+
+        prerequisite = { focus = MDP_the_emperors_hand }
+
+		ai_will_do = {
+			factor = 500
+		}
+		
+		available = {
+		}
+		
+		completion_reward = {
+			country_event = impmandalore.1
+		}
+	}
+
+	focus = {
+		id = MDP_raid_on_concord_dawn
+		icon = GFX_goal_crisis_on_concord_dawn
+		x = -1
+		y = 2
+		cost = 8
+		search_filters = { FOCUS_FILTER_POLITICAL }
+		relative_position_id = MDP_the_emperors_hand
+
+        prerequisite = { focus = MDP_close_living_mines }
+
+        mutually_exclusive = { focus = MDP_quarantine_the_protectors }
+
+		ai_will_do = {
+			factor = 500
+		}
+		
+		available = {
+			MND = {
+				has_completed_focus = MND_beskar_heist
+			}
+		}
+		
+		completion_reward = {
+			country_event = impmandalore.2
+		}
+	}
+
+	focus = {
+		id = MDP_quarantine_the_protectors
+		icon = GFX_goal_quarantine_concord_dawn
+		x = 1
+		y = 2
+		cost = 8
+		search_filters = { FOCUS_FILTER_POLITICAL }
+		relative_position_id = MDP_the_emperors_hand
+
+        prerequisite = { focus = MDP_close_living_mines }
+
+        mutually_exclusive = { focus = MDP_raid_on_concord_dawn }
+		
+
+		ai_will_do = {
+			factor = 500
+		}
+		
+		available = {
+			NOT = {
+				MND = {
+					has_completed_focus = MND_beskar_heist
+				}
+			}
+		}
+		
+		completion_reward = {
+			MND = {
+				add_ideas = imperial_quarantine
+			}
+		}
+	}
+
+	focus = {
+		id = MDP_repress_public_dissent
+		icon = GFX_goal_generic_datapad
+		x = -2
+		y = 3
+		cost = 8
+		search_filters = {  }
+		relative_position_id = MDP_the_emperors_hand
+
+        prerequisite = { focus = MDP_raid_on_concord_dawn }
+
+		ai_will_do = {
+			factor = 500
+		}
+		
+		available = {
+		}
+		
+		completion_reward = {
+			add_ideas = holonet_censoring
+		}
+	}
+
+	focus = {
+		id = MDP_the_viceroys_decree
+		icon = GFX_goal_viceroys_decree
+		x = 0
+		y = 3
+		cost = 8
+		search_filters = { FOCUS_FILTER_INDUSTRY FOCUS_FILTER_MANPOWER }
+		relative_position_id = MDP_the_emperors_hand
+
+        prerequisite = { focus = MDP_raid_on_concord_dawn focus = MDP_quarantine_the_protectors }
+
+		ai_will_do = {
+			factor = 500
+		}
+		
+		available = {
+		}
+		
+		completion_reward = {
+			news_event = impmandalore.5
+			add_offsite_building = {
+				type = arms_factory
+				level = 2
+			}
+			add_manpower = 25000
+		}
+	}
+
+	focus = {
+		id = MDP_request_blockade_ships
+		icon = GFX_goal_generic_isd_1
+		x = 2
+		y = 3
+		cost = 8
+		search_filters = {  }
+		relative_position_id = MDP_the_emperors_hand
+
+        prerequisite = { focus = MDP_quarantine_the_protectors }
+
+		ai_will_do = {
+			factor = 500
+		}
+		
+		available = {
+		}
+		
+		completion_reward = {
+			custom_effect_tooltip = MDP_blockaders
+			hidden_effect = {
+				load_oob = MDP_blockade
+			}
+		}
+	}
+
+	focus = {
+		id = MDP_compliance_of_the_countess
+		icon = GFX_goal_compliance_of_countess
+		x = -1
+		y = 4
+		cost = 8
+		search_filters = {  }
+		relative_position_id = MDP_the_emperors_hand
+
+        prerequisite = { focus = MDP_the_viceroys_decree }
+
+		ai_will_do = {
+			factor = 500
+		}
+		
+		available = {
+		}
+		
+		completion_reward = {
+			country_event = impmandalore.6
+		}
+	}
+
+	focus = {
+		id = MDP_commence_planetary_mobilzation
+		icon = GFX_goal_planetary_mobilization
+		x = 1
+		y = 4
+		cost = 16
+		search_filters = { FOCUS_FILTER_MANPOWER }
+		relative_position_id = MDP_the_emperors_hand
+
+        prerequisite = { focus = MDP_the_viceroys_decree }
+
+		ai_will_do = {
+			factor = 500
+		}
+		
+		available = {
+		}
+		
+		completion_reward = {
+			hidden_effect = {
+				load_oob = MDP_mobilize
+			}
+			custom_effect_tooltip = MDP_mobilized
+			add_manpower = 75000
+			add_equipment_to_stockpile = {
+				type = infantry_equipment
+				amount = 3000
+				producer = MDP
+			}
+			add_equipment_to_stockpile = {
+				type = support_equipment
+				amount = 500
+				producer = MDP
+			}
+		}
+	}
+
+	focus = {
+		id = MDP_showdown_on_krownest
+		icon = GFX_goal_showdown_on_krownest
+		x = 0
+		y = 5
+		cost = 8
+		search_filters = { FOCUS_FILTER_POLITICAL }
+		relative_position_id = MDP_the_emperors_hand
+
+        prerequisite = { focus = MDP_compliance_of_the_countess }
+        prerequisite = { focus = MDP_commence_planetary_mobilzation }
+
+		ai_will_do = {
+			factor = 1000
+		}
+		
+		available = {
+			OR = {
+				has_global_flag = mandalore_provoked
+				date > 999.6.1
+			}
+		}
+		
+		completion_reward = {
+			if = {
+				limit = {
+					NOT = {
+						has_global_flag = mandalore_provoked
+					}
+				}
+				add_manpower = 15000
+			}
+			country_event = impmandalore.10
+		}
+	}
+
+	##	TIBER SAXON	##
+
+	focus = {
+		id = MDP_brothers_ascent
+		icon = GFX_goal_tiber_saxon_bust
+		x = 11
+		y = 0
+		cost = 8
+		search_filters = { FOCUS_FILTER_POLITICAL }
+
+		mutually_exclusive = { focus = MDP_the_emperors_appointee focus = MDP_veterans_dictat }
+
+		ai_will_do = {
+			base = 0
+			modifier = {
+				add = 20
+				has_game_rule = {
+					rule = MDP_ai_behavior
+					option = DEFAULT
+				}
+			}
+		}
+		
+		available = {
+			has_completed_focus = MDP_showdown_on_krownest
+		}
+		
+		completion_reward = {
+			hidden_effect = {
+				load_oob = MDP_tibersdudes
+			}
+			custom_effect_tooltip = MDP_tiber_soldiers
+			add_country_leader_role = {
+				character = MDP_tiber_saxon
+				promote_leader = yes
+				country_leader = {
+					ideology = imperial_subtype
+					desc = POLITICS_TIBER_DESC
+					traits = { imperial_viceroy }
+				}
+			}
+		}
+	}
+
+	focus = {
+		id = MDP_reaffirm_imperial_oaths
+		icon = GFX_goal_first_gen_troopers
+		x = 0
+		y = 1
+		cost = 8
+		search_filters = {  }
+		relative_position_id = MDP_brothers_ascent
+
+        prerequisite = { focus = MDP_brothers_ascent }
+
+		ai_will_do = {
+			factor = 1
+		}
+		
+		available = {
+		}
+		
+		completion_reward = {
+			EMP = {
+				country_event = impmandalore.12
+			}
+			add_political_power = 150
+		}
+	}
+
+	focus = {
+		id = MDP_promote_old_comrades
+		icon = GFX_goal_promote_old_comrades
+		x = -1
+		y = 2
+		cost = 8
+		search_filters = {  }
+		relative_position_id = MDP_brothers_ascent
+
+        prerequisite = { focus = MDP_reaffirm_imperial_oaths }
+
+		ai_will_do = {
+			factor = 1
+		}
+		
+		available = {
+		}
+		
+		completion_reward = {
+			every_unit_leader = {
+				gain_xp = 300
+			}
+		}
+	}
+
+	focus = {
+		id = MDP_break_the_feudal_clans
+		icon = GFX_goal_mando_feudal_clans
+		x = 1
+		y = 2
+		cost = 8
+		search_filters = {  }
+		relative_position_id = MDP_brothers_ascent
+
+        prerequisite = { focus = MDP_reaffirm_imperial_oaths }
+
+		ai_will_do = {
+			factor = 1
+		}
+		
+		available = {
+		}
+		
+		completion_reward = {
+			add_ideas = clanship_abolished
+		}
+	}
+
+	focus = {
+		id = MDP_thrawns_guidance
+		icon = GFX_goal_thrawns_chair
+		x = -2
+		y = 3
+		cost = 8
+		search_filters = {  }
+		relative_position_id = MDP_brothers_ascent
+
+        prerequisite = { focus = MDP_promote_old_comrades }
+
+		ai_will_do = {
+			factor = 1
+		}
+		
+		available = {
+		}
+		
+		completion_reward = {
+			add_ideas = thrawns_guidance
+		}
+	}
+
+	focus = {
+		id = MDP_leverage_count_alrich
+		icon = GFX_goal_leverage_count_wren
+		x = 0
+		y = 3
+		cost = 8
+		search_filters = { FOCUS_FILTER_POLITICAL }
+		relative_position_id = MDP_brothers_ascent
+
+        prerequisite = { focus = MDP_promote_old_comrades }
+		prerequisite = { focus = MDP_break_the_feudal_clans }  
+
+		ai_will_do = {
+			factor = 1
+		}
+		
+		available = {
+			KWN = {
+				has_capitulated = no
+				NOT = {
+					has_country_flag = KWN_alrich_rescued
+				}
+			}
+		}
+		
+		completion_reward = {
+			country_event = impmandalore.13
+		}
+	}
+
+	focus = {
+		id = MDP_beskar_rationing
+		icon = GFX_goal_generic_beskar
+		x = 2
+		y = 3
+		cost = 8
+		search_filters = { FOCUS_FILTER_INDUSTRY }
+		relative_position_id = MDP_brothers_ascent
+
+        prerequisite = { focus = MDP_break_the_feudal_clans }
+
+		ai_will_do = {
+			factor = 1
+		}
+		
+		available = {
+		}
+		
+		completion_reward = {
+			give_resource_rights = {
+				receiver = EMP
+				state = 120
+				resources = { steel }
+			}
+			add_offsite_building = {
+				type = arms_factory
+				level = 2
+			}
+			add_offsite_building = {
+				type = industrial_complex
+				level = 2
+			}
+		}
+	}
+
+	focus = {
+		id = MDP_anti_beskar_battalions
+		icon = GFX_goal_duchess
+		x = -3
+		y = 4
+		cost = 8
+		search_filters = {  }
+		relative_position_id = MDP_brothers_ascent
+
+        prerequisite = { focus = MDP_thrawns_guidance }
+
+		ai_will_do = {
+			factor = 1
+		}
+		
+		available = {
+			has_completed_focus = MDP_duchess
+		}
+		
+		completion_reward = {
+			custom_effect_tooltip = MDP_extra_duchess
+		}
+	}
+
+	focus = {
+		id = MDP_ambush_the_doomed_rescue
+		icon = GFX_goal_wren_war
+		x = -1
+		y = 4
+		cost = 8
+		search_filters = { FOCUS_FILTER_ANNEXATION }
+		relative_position_id = MDP_brothers_ascent
+
+        prerequisite = { focus = MDP_leverage_count_alrich }
+
+		mutually_exclusive = { focus = MDP_negotiate_with_wren }
+
+		ai_will_do = {
+			factor = 1
+		}
+		
+		available = {
+			has_country_flag = wren_ambush
+			country_exists = KWN
+			KWN = {
+				has_capitulated = no
+				NOT = {
+					has_country_flag = KWN_alrich_rescued
+				}
+			}
+		}
+		
+		completion_reward = {
+			KWN = {
+				country_event = impmandalore.14
+			}
+		}
+	}
+
+	focus = {
+		id = MDP_negotiate_with_wren
+		icon = GFX_goal_wren_peace
+		x = 1
+		y = 4
+		cost = 8
+		search_filters = { FOCUS_FILTER_ANNEXATION }
+		relative_position_id = MDP_brothers_ascent
+
+        prerequisite = { focus = MDP_leverage_count_alrich }
+
+		mutually_exclusive = { focus = MDP_ambush_the_doomed_rescue }
+
+		ai_will_do = {
+			factor = 1
+		}
+		
+		available = {
+			has_country_flag = wren_negotiate
+			country_exists = KWN
+			KWN = {
+				has_capitulated = no
+				NOT = {
+					has_country_flag = KWN_alrich_rescued
+				}
+			}
+		}
+		
+		completion_reward = {
+			KWN = {
+				country_event = impmandalore.19
+			}
+		}
+	}
+
+	focus = {
+		id = MDP_accelerate_supercommando_training
+		icon = GFX_goal_supercommando_training
+		x = 3
+		y = 4
+		cost = 8
+		search_filters = { FOCUS_FILTER_RESEARCH FOCUS_FILTER_MANPOWER }
+		relative_position_id = MDP_brothers_ascent
+
+        prerequisite = { focus = MDP_beskar_rationing }
+
+		ai_will_do = {
+			factor = 1
+		}
+		
+		available = {
+		}
+		
+		completion_reward = {
+			custom_effect_tooltip = MDP_fast_training
+			hidden_effect = {
+				load_oob = MDP_training
+			}
+			add_ideas = accelerated_training
+		}
+	}
+
+	focus = {
+		id = MDP_fear_and_strength
+		icon = GFX_goal_fear_and_strength
+		x = -2
+		y = 5
+		cost = 8
+		search_filters = {  }
+		relative_position_id = MDP_brothers_ascent
+
+        prerequisite = { focus = MDP_thrawns_guidance }
+
+		ai_will_do = {
+			factor = 1
+		}
+		
+		available = {
+		}
+		
+		completion_reward = {
+			add_ideas = brutal_suppression
+		}
+	}
+
+	focus = {
+		id = MDP_plastoid_troopers
+		icon = GFX_goal_combat_analysis_division
+		x = 2
+		y = 5
+		cost = 8
+		search_filters = { FOCUS_FILTER_RESEARCH }
+		relative_position_id = MDP_brothers_ascent
+
+        prerequisite = { focus = MDP_beskar_rationing }
+
+		ai_will_do = {
+			factor = 1
+		}
+		
+		available = {
+		}
+		
+		completion_reward = {
+			set_technology = {
+				stormtrooper_tech = 1
+			}
+			set_division_template_lock = {
+				division_template = "Stormtrooper Legion"
+				is_locked = no
+			}
+		}
+	}
+
+	focus = {
+		id = MDP_punish_the_turncloak
+		icon = GFX_goal_punish_turncloak_protector
+		x = -1
+		y = 6
+		cost = 8
+		search_filters = {  }
+		relative_position_id = MDP_brothers_ascent
+
+        prerequisite = { focus = MDP_fear_and_strength }
+
+		ai_will_do = {
+			factor = 1
+		}
+		
+		bypass = {
+			MND = {
+				exists = no
+			}
+		}
+		
+		available = {
+		}
+		
+		completion_reward = {
+			country_event = impmandalore.22
+		}
+	}
+
+	focus = {
+		id = MDP_test_the_governors_men
+		icon = GFX_goal_test_governors_men
+		x = 1
+		y = 6
+		cost = 8
+		search_filters = {  }
+		relative_position_id = MDP_brothers_ascent
+
+        prerequisite = { focus = MDP_plastoid_troopers }
+
+		ai_will_do = {
+			factor = 1
+		}
+		
+		available = {
+		}
+		
+		completion_reward = {
+			set_technology = {
+				mtg_landing_craft = 1
+			}
+			add_equipment_production = {
+				equipment = {
+					type = floating_harbor_equipment_1
+				}
+				requested_factories = 1
+				progress = 0.95
+				amount = 3
+			}
+			add_timed_idea = { 
+				idea = push_for_kalevala
+				months = 18
+			}
+		}
+	}
+
+	focus = {
+		id = MDP_bestowal_of_viceroyalty
+		icon = GFX_goal_bestowal_of_viceroyalty
+		x = 0
+		y = 7
+		cost = 8
+		search_filters = { FOCUS_FILTER_POLITICAL FOCUS_FILTER_ANNEXATION }
+		relative_position_id = MDP_brothers_ascent
+
+        prerequisite = { focus = MDP_punish_the_turncloak }
+        prerequisite = { focus = MDP_test_the_governors_men }
+
+		ai_will_do = {
+			factor = 1
+		}
+		
+		available = {
+			has_civil_war = no
+		}
+		
+		completion_reward = {
+			EMP = {
+				add_to_faction = MDP
+			}
+			MANDO_remove_mando_cw = yes
+			set_cosmetic_tag = MDP_viceroyal
+			add_state_core = 251
+			add_state_core = 117
+			add_state_core = 252
+			add_state_core = 253
+		}
+	}
+
+	##	MILTIN TAKEL TREE	##
+
+	focus = {
+		id = MDP_the_emperors_appointee
+		icon = GFX_goal_emperors_appointee
+		x = 19
+		y = 0
+		cost = 8
+		search_filters = { FOCUS_FILTER_POLITICAL FOCUS_FILTER_MANPOWER }
+
+		mutually_exclusive = { focus = MDP_brothers_ascent focus = MDP_veterans_dictat }
+
+		ai_will_do = {
+			base = 0
+			modifier = {
+				add = 20
+				has_game_rule = {
+					rule = MDP_ai_behavior
+					option = IMPERIAL_TAKEL
+				}
+			}
+		}
+		
+		available = {
+			has_completed_focus = MDP_showdown_on_krownest
+		}
+		
+		completion_reward = {
+			custom_effect_tooltip = MDP_miltin_deploys
+			custom_effect_tooltip = MDP_miltin_transfer
+			hidden_effect = {
+				ORA = {
+					random_character = {
+						limit = {
+							is_character = ORA_miltin_takel
+						}
+						set_nationality = MDP
+					}
+				}
+				add_country_leader_role = {
+					character = ORA_miltin_takel
+					promote_leader = yes
+					country_leader = {
+						ideology = imperial_subtype
+						desc = POLITICS_MILTIN_DESC
+						traits = {  }
+					}
+				}
+				load_oob = MDP_miltin_fleet
+				load_oob = MDP_sector_army
+			}
+		}
+	}
+
+	focus = {
+		id = MDP_gargons_surrender
+		icon = GFX_goal_gargon_peace
+		x = -1
+		y = 1
+		cost = 8
+		search_filters = { FOCUS_FILTER_ANNEXATION }
+		relative_position_id = MDP_the_emperors_appointee
+
+        prerequisite = { focus = MDP_the_emperors_appointee }
+
+		mutually_exclusive = { focus = MDP_end_gargon_anarchy }
+
+		ai_will_do = {
+			factor = 1
+		}
+		
+		available = {
+			GRG = {
+				is_ai = yes
+			}
+		}
+		
+		completion_reward = {
+			custom_effect_tooltip = MDP_miltin_annex
+			hidden_effect = {
+				annex_country = {
+					target = GRG
+					transfer_troops = no
+				}
+			}
+			GRG = {
+				every_army_leader = {
+					limit = {
+						has_trait = mercenary
+						NOT = {
+							has_trait = electrostaff_wielder
+						}
+					}
+					set_nationality = MDP
+				}
+			}
+		}
+	}
+
+	focus = {
+		id = MDP_end_gargon_anarchy
+		icon = GFX_goal_gargon_war
+		x = 1
+		y = 1
+		cost = 8
+		search_filters = { FOCUS_FILTER_ANNEXATION }
+		relative_position_id = MDP_the_emperors_appointee
+
+        prerequisite = { focus = MDP_the_emperors_appointee }
+
+		mutually_exclusive = { focus = MDP_gargons_surrender }
+
+		ai_will_do = {
+			factor = 1
+		}
+		
+		available = {
+			GRG = {
+				is_ai = no
+			}
+		}
+		
+		completion_reward = {
+			add_ideas = takel_homesickness
+		}
+	}
+
+	focus = {
+		id = MDP_clear_spice_fields
+		icon = GFX_goal_clear_spice_fields
+		x = 0
+		y = 2
+		cost = 8
+		search_filters = {  }
+		relative_position_id = MDP_the_emperors_appointee
+
+        prerequisite = { focus = MDP_gargons_surrender focus = MDP_end_gargon_anarchy }
+
+
+		ai_will_do = {
+			factor = 1
+		}
+		
+		available = {
+			controls_state = 253
+		}
+		
+		completion_reward = {
+			add_state_core = 253
+			253 = {
+				BUILD_FACTORIES_CIVILIAN_3_STATE_DECMOD = yes
+			}
+			hidden_effect = {
+				if = {
+					limit = {
+						has_idea = takel_homesickness
+					}
+					swap_ideas = {
+						remove_idea = takel_homesickness
+						add_idea = homesickness_abated
+					}
+				}
+			}
+		}
+	}
+
+	focus = {
+		id = MDP_takels_grand_offensive
+		icon = GFX_goal_generic_datapad
+		x = 0
+		y = 3
+		cost = 8
+		search_filters = { FOCUS_FILTER_ARMY_XP FOCUS_FILTER_NAVY_XP }
+		relative_position_id = MDP_the_emperors_appointee
+
+        prerequisite = { focus = MDP_clear_spice_fields }
+
+
+		ai_will_do = {
+			factor = 1
+		}
+		
+		available = {
+		}
+		
+		completion_reward = {
+			add_timed_idea = {
+				idea = takels_grand_offensive
+				years = 2
+			}
+			army_experience = 25
+			navy_experience = 25
+		}
+	}
+
+	focus = {
+		id = MDP_establish_new_spice_routes
+		icon = GFX_goal_generic_space_mine
+		x = -2
+		y = 4
+		cost = 8
+		search_filters = {  }
+		relative_position_id = MDP_the_emperors_appointee
+
+        prerequisite = { focus = MDP_takels_grand_offensive }
+
+
+		ai_will_do = {
+			factor = 1
+		}
+		
+		available = {
+		}
+		
+		completion_reward = {
+			add_ideas = charting_spice_routes
+		}
+	}
+
+	focus = {
+		id = MDP_integrate_mandalorian_forces
+		icon = GFX_goal_integrate_mandalorian_forces
+		x = 0
+		y = 4
+		cost = 8
+		search_filters = { FOCUS_FILTER_MANPOWER }
+		relative_position_id = MDP_the_emperors_appointee
+
+        prerequisite = { focus = MDP_takels_grand_offensive }
+
+
+		ai_will_do = {
+			factor = 1
+		}
+		
+		available = {
+		}
+		
+		completion_reward = {
+			custom_effect_tooltip = MDP_integrate_forces
+			hidden_effect = {
+				load_oob = MDP_integrate
+			}
+		}
+	}
+
+	focus = {
+		id = MDP_seize_the_traitors_moon
+		icon = GFX_goal_seize_concordia
+		x = 2
+		y = 4
+		cost = 8
+		search_filters = { FOCUS_FILTER_ANNEXATION }
+		relative_position_id = MDP_the_emperors_appointee
+
+        prerequisite = { focus = MDP_takels_grand_offensive }
+
+
+		ai_will_do = {
+			factor = 1
+		}
+		
+		available = {
+		}
+		
+		completion_reward = {
+			add_timed_idea = {
+				idea = push_for_concordia
+				years = 1
+			}
+		}
+	}
+
+	focus = {
+		id = MDP_commander_civilian_freighters
+		icon = GFX_goal_generic_vcx_100
+		x = -3
+		y = 5
+		cost = 8
+		search_filters = { FOCUS_FILTER_MANPOWER }
+		relative_position_id = MDP_the_emperors_appointee
+
+        prerequisite = { focus = MDP_establish_new_spice_routes }
+
+
+		ai_will_do = {
+			factor = 1
+		}
+		
+		available = {
+		}
+		
+		completion_reward = {
+			custom_effect_tooltip = MDP_smugglers
+			hidden_effect = {
+				load_oob = MDP_commandeer
+			}
+			add_equipment_to_stockpile = {
+				type = convoy
+				amount = 50
+				producer = MDP
+			}
+		}
+	}
+
+	focus = {
+		id = MDP_rebel_spice_miners
+		icon = GFX_goal_kessel_miner
+		x = -1
+		y = 5
+		cost = 8
+		search_filters = {  }
+		relative_position_id = MDP_the_emperors_appointee
+
+        prerequisite = { focus = MDP_establish_new_spice_routes }
+
+
+		ai_will_do = {
+			factor = 1
+		}
+		
+		available = {
+		}
+		
+		completion_reward = {
+			add_offsite_building = {
+				type = industrial_complex
+				level = 2
+			}
+			set_occupation_law_where_available = forced_labor_occupation
+			every_controlled_state = {
+				limit = {
+					not = {
+						is_core_of = MDP
+					}
+				}
+				add_resistance = -20
+			}
+		}
+	}
+
+	focus = {
+		id = MDP_bombardment_of_concord_dawn
+		icon = GFX_goal_bombard_concord_dawn
+		x = 1
+		y = 5
+		cost = 12
+		search_filters = {  }
+		relative_position_id = MDP_the_emperors_appointee
+
+        prerequisite = { focus = MDP_seize_the_traitors_moon }
+
+
+		ai_will_do = {
+			factor = 1
+		}
+		
+		available = {
+			ships_in_area = {
+				area = 244
+				size > 24
+			}
+		}
+		
+		completion_reward = {
+			country_event = impmandalore.25
+		}
+	}
+
+	focus = {
+		id = MDP_imperial_settlers_on_concordia
+		icon = GFX_goal_generic_stormtrooper_finest
+		x = 3
+		y = 5
+		cost = 8
+		search_filters = {  }
+		relative_position_id = MDP_the_emperors_appointee
+
+        prerequisite = { focus = MDP_seize_the_traitors_moon }
+
+
+		ai_will_do = {
+			factor = 1
+		}
+		
+		available = {
+			controls_state = 250
+		}
+		
+		completion_reward = {
+			add_state_core = 250
+			250 = {
+				BUILD_FACTORIES_INFRASTRUCTURE_2_STATE_DECMOD = yes
+			}
+		}
+	}
+
+	focus = {
+		id = MDP_monopolize_glitterstim
+		icon = GFX_goal_spice_jars
+		x = -2
+		y = 6
+		cost = 8
+		search_filters = {  }
+		relative_position_id = MDP_the_emperors_appointee
+
+        prerequisite = { focus = MDP_commander_civilian_freighters }
+        prerequisite = { focus = MDP_rebel_spice_miners }
+
+		ai_will_do = {
+			factor = 1
+		}
+		
+		available = {
+		}
+		
+		completion_reward = {
+			swap_ideas = {
+				remove_idea = charting_spice_routes
+				add_idea = new_spice_routes
+			}
+		}
+	}
+
+	focus = {
+		id = MDP_disband_supercommandos
+		icon = GFX_goal_disband_supercommandos
+		x = 0
+		y = 6
+		cost = 8
+		search_filters = { FOCUS_FILTER_MANPOWER }
+		relative_position_id = MDP_the_emperors_appointee
+
+        prerequisite = { focus = MDP_integrate_mandalorian_forces }
+
+		ai_will_do = {
+			factor = 1
+		}
+		
+		available = {
+		}
+		
+		completion_reward = {
+			add_manpower = 100000
+		}
+	}
+
+	focus = {
+		id = MDP_demand_unilateral_surrender
+		icon = GFX_goal_mando_feudal_clans
+		x = 2
+		y = 6
+		cost = 8
+		search_filters = {  }
+		relative_position_id = MDP_the_emperors_appointee
+
+        prerequisite = { focus = MDP_bombardment_of_concord_dawn }
+        prerequisite = { focus = MDP_imperial_settlers_on_concordia }
+
+		ai_will_do = {
+			factor = 1
+		}
+		
+		available = {
+		}
+		
+		completion_reward = {
+			add_state_core = 251
+			add_state_core = 117
+			add_state_core = 252
+		}
+	}
+
+	focus = {
+		id = MDP_melt_holy_beskar
+		icon = GFX_goal_melting_beskar
+		x = 0
+		y = 7
+		cost = 8
+		search_filters = { FOCUS_FILTER_POLITICAL }
+		relative_position_id = MDP_the_emperors_appointee
+
+        prerequisite = { focus = MDP_monopolize_glitterstim }
+        prerequisite = { focus = MDP_disband_supercommandos }
+        prerequisite = { focus = MDP_demand_unilateral_surrender }
+
+		ai_will_do = {
+			factor = 1
+		}
+		
+		available = {
+			has_civil_war = no
+		}
+		
+		completion_reward = {
+			country_event = impmandalore.27
+			add_ideas = mandalore_subservient
+			MANDO_remove_mando_cw = yes
+		}
+	}
+
+	##	SCREED TREE	##
+
+	focus = {
+		id = MDP_veterans_dictat
+		icon = GFX_goal_screed_bust
+		x = 28
+		y = 0
+		cost = 8
+		search_filters = { FOCUS_FILTER_POLITICAL }
+
+		mutually_exclusive = { focus = MDP_brothers_ascent focus = MDP_the_emperors_appointee }
+
+		ai_will_do = {
+			base = 0
+			modifier = {
+				add = 20
+				has_game_rule = {
+					rule = MDP_ai_behavior
+					option = IMPERIAL_SCREED
+				}
+			}
+		}
+		
+		available = {
+			has_completed_focus = MDP_showdown_on_krownest
+		}
+		
+		completion_reward = {
+			hidden_effect = {
+				load_oob = MDP_screed_fleet
+				load_oob = MDP_screedholes
+			}
+			custom_effect_tooltip = MDP_screedtroops
+			add_country_leader_role = {
+				character = MDP_terrinald_screed
+				promote_leader = yes
+				country_leader = {
+					ideology = imperial_subtype
+					desc = POLITICS_SCREED_DESC
+					traits = { indomitable_perseverance }
+				}
+			}
+			add_stability = -0.2
+		}
+	}
+
+	focus = {
+		id = MDP_evacuation_from_sundari
+		icon = GFX_goal_evacuation_from_sundari
+		x = 0
+		y = 1
+		cost = 8
+		search_filters = {  }
+		relative_position_id = MDP_veterans_dictat
+
+        prerequisite = { focus = MDP_veterans_dictat }
+
+		ai_will_do = {
+			factor = 1
+		}
+		
+		available = {
+		}
+		
+		completion_reward = {
+			set_capital = { state = 122 }
+			add_victory_points = {
+				province = 1140
+				value = -5
+			}
+			add_victory_points = {
+				province = 662
+				value = 5
+			}
+			122 = {
+				add_building_construction = {
+					type = bunker
+					level = 5
+					instant_build = yes
+					province = {
+						limit_to_victory_point > 5
+					}
+				}
+				BUILD_FACTORIES_AA_3_STATE_DECMOD = yes
+			}
+		}
+	}
+
+	focus = {
+		id = MDP_tax_beskar_mines
+		icon = GFX_goal_generic_beskar
+		x = -2
+		y = 2
+		cost = 8
+		search_filters = { FOCUS_FILTER_INDUSTRY }
+		relative_position_id = MDP_veterans_dictat
+
+        prerequisite = { focus = MDP_evacuation_from_sundari }
+
+		ai_will_do = {
+			factor = 1
+		}
+		
+		available = {
+		}
+		
+		completion_reward = {
+			add_timed_idea = {
+				idea = beskar_tax
+				years = 2
+			}
+			add_offsite_building = {
+				type = industrial_complex
+				level = 2
+			}
+			every_owned_state = {
+				add_resource = {
+					type = steel
+					amount = 8
+				}
+			}
+		}
+	}
+
+	focus = {
+		id = MDP_deploy_loyle_officers
+		icon = GFX_goal_stalk_the_maverick
+		x = 0
+		y = 2
+		cost = 8
+		search_filters = { FOCUS_FILTER_POLITICAL }
+		relative_position_id = MDP_veterans_dictat
+
+        prerequisite = { focus = MDP_evacuation_from_sundari }
+
+		ai_will_do = {
+			factor = 1
+		}
+		
+		available = {
+		}
+		
+		completion_reward = {
+			add_naval_commander_role = {
+				Character = MDP_anaximand_holt
+				traits = { cuts_corners career_officer fleet_protector politically_connected tarkinist_officer emp_commander }
+				skill = 2
+				attack_skill = 3
+				defense_skill = 2
+				planning_skill = 2
+				logistics_skill = 1
+			}
+			add_corps_commander_role = {
+				character = MDP_baliar_syne
+				traits = { harsh_leader ranger politically_connected stormtrooper_officer }
+				skill = 3
+				attack_skill = 2
+				defense_skill = 3
+				planning_skill = 2
+				logistics_skill = 3
+			}
+			add_corps_commander_role = {
+				character = MDP_DTF16
+				traits = { commando death_trooper }
+				skill = 3
+				attack_skill = 3
+				defense_skill = 2
+				planning_skill = 3
+				logistics_skill = 1
+			}
+			if = {
+				limit = { has_dlc = "La Resistance" }
+				create_intelligence_agency = {
+					name = "I.S.B. Mandalore"
+					icon = agency_logo_emp
+				}
+			}
+		}
+	}
+
+	focus = {
+		id = MDP_defeat_details
+		icon = GFX_goal_generic_galdiator
+		x = 2
+		y = 2
+		cost = 8
+		search_filters = {  }
+		relative_position_id = MDP_veterans_dictat
+
+        prerequisite = { focus = MDP_evacuation_from_sundari }
+
+		ai_will_do = {
+			factor = 1
+		}
+		
+		available = {
+		}
+		
+		completion_reward = {
+			add_ideas = defeat_in_detail
+		}
+	}
+
+	focus = {
+		id = MDP_mine_the_approaches
+		icon = GFX_goal_generic_seismic_charge
+		x = 0
+		y = 3
+		cost = 8
+		search_filters = { FOCUS_FILTER_RESEARCH }
+		relative_position_id = MDP_veterans_dictat
+
+        prerequisite = { focus = MDP_tax_beskar_mines }
+        prerequisite = { focus = MDP_deploy_loyle_officers }
+        prerequisite = { focus = MDP_defeat_details }
+
+		ai_will_do = {
+			factor = 1
+		}
+		
+		available = {
+		}
+		
+		completion_reward = {
+			add_mines = {
+				region = 181
+				amount = 200
+			}
+			add_research_slot = 1
+		}
+	}
+
+	focus = {
+		id = MDP_screeds_war_council
+		icon = GFX_goal_generic_joint_chiefs_table
+		x = 0
+		y = 4
+		cost = 8
+		search_filters = { FOCUS_FILTER_ARMY_XP }
+		relative_position_id = MDP_veterans_dictat
+
+        prerequisite = { focus = MDP_mine_the_approaches }
+
+		ai_will_do = {
+			factor = 1
+		}
+		
+		available = {
+		}
+		
+		completion_reward = {
+			every_army_leader = {
+				add_logistics = 1
+				add_planning = 1
+				add_defense = 1
+				add_attack = 1
+			}
+			every_navy_leader = {
+				add_attack = 1
+				add_defense = 1
+				add_coordination = 1
+				add_maneuver = 1
+			}
+			army_experience = 50
+		}
+	}
+
+	focus = {
+		id = MDP_bombing_raids_concordia
+		icon = GFX_goal_tie_bombers
+		x = -3
+		y = 5
+		cost = 8
+		search_filters = { FOCUS_FILTER_INDUSTRY }
+		relative_position_id = MDP_veterans_dictat
+
+        prerequisite = { focus = MDP_screeds_war_council }
+
+		ai_will_do = {
+			factor = 1
+		}
+		
+		available = {
+			ships_in_area = {
+				area = 372
+				size > 9
+			}
+		}
+		
+		completion_reward = {
+			250 = {
+				damage_building = {
+					type = industrial_complex
+					damage = 1
+				}
+				damage_building = {
+					type = infrastructure
+					damage = 1
+				}
+			}
+			damage_units = {
+				state = 250
+				damage = 0.5
+				army = yes
+				navy = no
+			}
+		}
+	}
+
+	focus = {
+		id = MDP_aid_from_coruscant
+		icon = GFX_goal_generic_stormtroopers1
+		x = -1
+		y = 5
+		cost = 8
+		search_filters = { FOCUS_FILTER_POLITICAL }
+		relative_position_id = MDP_veterans_dictat
+
+        prerequisite = { focus = MDP_screeds_war_council }
+
+		mutually_exclusive = { focus = MDP_rally_loyle_mandalorians }
+
+		ai_will_do = {
+			factor = 1
+		}
+		
+		available = {
+		}
+		
+		completion_reward = {
+			add_ideas = tyranny_imposed
+			hidden_effect = {
+				load_oob = MDP_palpysgiftbag
+			}
+			custom_effect_tooltip = MDP_giftbag
+		}
+	}
+
+	focus = {
+		id = MDP_rally_loyle_mandalorians
+		icon = GFX_goal_generic_mandalorians
+		x = 1
+		y = 5
+		cost = 8
+		search_filters = { FOCUS_FILTER_POLITICAL }
+		relative_position_id = MDP_veterans_dictat
+
+        prerequisite = { focus = MDP_screeds_war_council }
+
+		mutually_exclusive = { focus = MDP_aid_from_coruscant }
+
+		ai_will_do = {
+			factor = 1
+		}
+		
+		available = {
+		}
+		
+		completion_reward = {
+			add_ideas = mandalorian_legion
+			custom_effect_tooltip = MDP_legion
+			hidden_effect = {
+				load_oob = MDP_mando_legion
+				EMP = {
+					create_wargoal = {
+						target = MDP
+						type = puppet_wargoal_focus
+					}
+				}
+			}
+			set_major = yes
+			send_embargo = EMP
+			custom_effect_tooltip = MDP_angry_palpy
+		}
+	}
+
+	focus = {
+		id = MDP_hack_gargons_holonet
+		icon = GFX_goal_generic_datapad
+		x = 3
+		y = 5
+		cost = 8
+		search_filters = { FOCUS_FILTER_ARMY_XP }
+		relative_position_id = MDP_veterans_dictat
+
+        prerequisite = { focus = MDP_screeds_war_council }
+
+		ai_will_do = {
+			factor = 1
+		}
+		
+		available = {
+		}
+		
+		completion_reward = {
+			GRG = {
+				add_timed_idea = {
+					idea = holonet_scrambled
+					days = 120
+				}
+			}
+			add_equipment_to_stockpile = {
+				type = support_equipment
+				amount = 150
+				producer = MDP
+			}
+			army_experience = 30
+		}
+	}
+
+	focus = {
+		id = MDP_desperate_offensives
+		icon = GFX_goal_imperial_offense
+		x = -2
+		y = 6
+		cost = 8
+		search_filters = {  }
+		relative_position_id = MDP_veterans_dictat
+
+        prerequisite = { focus = MDP_aid_from_coruscant }
+
+		ai_will_do = {
+			factor = 1
+		}
+		
+		available = {
+		}
+		
+		completion_reward = {
+			add_ideas = desperate_offensives
+		}
+	}
+
+	focus = {
+		id = MDP_death_before_surrender
+		icon = GFX_goal_generic_mythosaur
+		x = 0
+		y = 6
+		cost = 8
+		search_filters = { FOCUS_FILTER_RESEARCH }
+		relative_position_id = MDP_veterans_dictat
+
+        prerequisite = { focus = MDP_aid_from_coruscant focus = MDP_rally_loyle_mandalorians }
+
+		ai_will_do = {
+			factor = 1
+		}
+		
+		available = {
+		}
+		
+		completion_reward = {
+			add_ideas = death_before_surrender
+			add_research_slot = 1
+		}
+	}
+
+	focus = {
+		id = MDP_weathering_the_siege
+		icon = GFX_goal_generic_turbolaser_tower
+		x = 2
+		y = 6
+		cost = 8
+		search_filters = {  }
+		relative_position_id = MDP_veterans_dictat
+
+        prerequisite = { focus = MDP_rally_loyle_mandalorians }
+
+		ai_will_do = {
+			factor = 1
+		}
+		
+		available = {
+		}
+		
+		completion_reward = {
+			every_controlled_state = {
+				add_building_construction = {
+					type = bunker
+					level = 3
+					instant_build = yes
+					province = {
+						all_provinces = yes
+						limit_to_naval_base = yes
+						limit_to_victory_point > 1
+					}
+				}
+			}
+			every_controlled_state = {
+				add_building_construction = {
+					type = coastal_bunker
+					level = 1
+					instant_build = yes
+					province = {
+						all_provinces = yes
+						limit_to_naval_base = yes
+						limit_to_coastal = yes
+					}
+				}
+			}
+		}
+	}
+
+	focus = {
+		id = MDP_kalevala_gambit
+		icon = GFX_goal_kalevala_gambit
+		x = -1
+		y = 7
+		cost = 8
+		search_filters = {  }
+		relative_position_id = MDP_veterans_dictat
+
+        prerequisite = { focus = MDP_desperate_offensives }
+
+		ai_will_do = {
+			factor = 1
+		}
+		
+		available = {
+		}
+		
+		completion_reward = {
+			remove_ideas = desperate_offensives
+			add_timed_idea = {
+				idea = desperate_offensives_two
+				years = 2
+			}
+		}
+	}
+
+	focus = {
+		id = MDP_orbital_wall
+		icon = GFX_goal_mandalore_orbital_wall
+		x = 1
+		y = 7
+		cost = 8
+		search_filters = { FOCUS_FILTER_INDUSTRY }
+		relative_position_id = MDP_veterans_dictat
+
+        prerequisite = { focus = MDP_weathering_the_siege }
+
+		ai_will_do = {
+			factor = 1
+		}
+		
+		available = {
+		}
+		
+		completion_reward = {
+			add_offsite_building = {
+				type = dockyard
+				level = 5
+			}
+			add_ideas = building_the_wall
+		}
+	}
+
+	focus = {
+		id = MDP_night_of_a_thousand_tears
+		icon = GFX_goal_night_of_thousand_tears
+		x = 0
+		y = 8
+		cost = 1
+		search_filters = { FOCUS_FILTER_POLITICAL }
+		relative_position_id = MDP_veterans_dictat
+
+        prerequisite = { focus = MDP_death_before_surrender }
+
+		ai_will_do = {
+			factor = 1
+		}
+		
+		allow_branch = {
+			surrender_progress > 0.5
+		}
+		
+		available = {
+			hidden_trigger = {
+				is_ai = no
+			}
+			ships_in_area = {
+				area = 181
+				size > 9
+			}
+		}
+		
+		completion_reward = {
+			news_event = impmandalore.28
+			custom_effect_tooltip = MDP_exploder
+			MANDO_remove_mando_cw = yes
+			hidden_effect= {
+				YYY = {
+					transfer_state = 122 
+					transfer_state = 118
+					transfer_state = 119
+					transfer_state = 120
+					transfer_state = 121
+				}
+				damage_units = {
+					region = 181
+					damage = 1
+					army = yes
+					navy = no
+				}
+				launch_nuke = {
+					state = 122
+				}
+				launch_nuke = {
+					state = 119
+				}
+				launch_nuke = {
+					state = 121
+				}
+				every_core_state = {
+					add_manpower = -10000000
+				}
+			}
+		}
+	}
+
+	##	ARMY TREE	##
+
+	focus = {
+		id = MDP_sundari_imperial_academy
+		icon = GFX_goal_generic_base2
+		x = 37
+		y = 0
+		cost = 8
+		search_filters = { FOCUS_FILTER_ARMY_XP }
+
+		ai_will_do = {
+			factor = 1
+		}
+		completion_reward = {
+			army_experience = 25
+		}
+	}
+
+	focus = {
+		id = MDP_fund_weapon_innovations
+		icon = GFX_goal_fund_weapon_innovations
+		x = -3
+		y = 1
+		cost = 8
+		search_filters = { FOCUS_FILTER_RESEARCH }
+		relative_position_id = MDP_sundari_imperial_academy
+
+        prerequisite = { focus = MDP_sundari_imperial_academy }
+
+		ai_will_do = {
+			factor = 1
+		}
+		
+		completion_reward = {
+			add_tech_bonus = {
+				name = infantry_weapons_bonus
+				bonus = 1
+				uses = 1
+				category = infantry_weapons
+			}
+		}
+	}
+
+	focus = {
+		id = MDP_open_imperial_bases
+		icon = GFX_goal_imperial_base
+		x = -1
+		y = 1
+		cost = 8
+		search_filters = { FOCUS_FILTER_MANPOWER }
+		relative_position_id = MDP_sundari_imperial_academy
+
+        prerequisite = { focus = MDP_sundari_imperial_academy }
+
+		ai_will_do = {
+			factor = 1
+		}
+		
+		completion_reward = {
+			capital_scope = {
+				create_unit = {
+					division = "division_template = \"Stormtrooper Legion\" start_experience_factor = 0.5 start_equipment_factor = 1"
+					owner = ROOT
+					count = 1
+				}
+				create_unit = {
+					division = "division_template = \"Security Brigade\" start_experience_factor = 0.3 start_equipment_factor = 1"
+					owner = ROOT
+					count = 3
+				}
+			}
+		}
+	}
+
+	focus = {
+		id = MDP_open_sienar_branches
+		icon = GFX_goal_sienar_deal
+		x = 1
+		y = 1
+		cost = 8
+		search_filters = { FOCUS_FILTER_RESEARCH }
+		relative_position_id = MDP_sundari_imperial_academy
+
+        prerequisite = { focus = MDP_sundari_imperial_academy }
+
+		ai_will_do = {
+			factor = 1
+		}
+		
+		available = {
+		}
+		
+		completion_reward = {
+			add_ideas = sienar_deal
+			add_tech_bonus = {
+				name = air_bonus
+				bonus = 1
+				uses = 1
+				category = air_equipment
+			}
+		}
+	}
+
+	focus = {
+		id = MDP_sanction_antibeskar_program
+		icon = GFX_goal_generic_project
+		x = 4
+		y = 1
+		cost = 14.3
+		search_filters = { FOCUS_FILTER_RESEARCH }
+		relative_position_id = MDP_sundari_imperial_academy
+
+        prerequisite = { focus = MDP_sundari_imperial_academy }
+
+		ai_will_do = {
+			factor = 1
+		}
+		
+		available = {
+			not = {
+				has_country_flag = KWN_duchess_sabotaged
+			}
+		}
+
+		completion_reward = {
+			add_research_slot = -1
+			add_ideas = duchess_development
+			add_to_variable = {
+				mdp_variable_duchess_progress = 0.2
+			}
+		}
+	}
+
+	focus = {
+		id = MDP_invite_combat_specialists
+		icon = GFX_goal_generic_imperial_battle_officer
+		x = -4
+		y = 2
+		cost = 8
+		search_filters = {  }
+		relative_position_id = MDP_sundari_imperial_academy
+
+        prerequisite = { focus = MDP_fund_weapon_innovations }
+
+		ai_will_do = {
+			factor = 1
+		}
+
+		completion_reward = {
+			add_ideas = combat_analysis_division
+		}
+	}
+
+	focus = {
+		id = MDP_fighter_combat_training
+		icon = GFX_goal_generic_tie_bomber_prceision_bombing
+		x = -2
+		y = 2
+		cost = 8
+		search_filters = { FOCUS_FILTER_AIR_XP }
+		relative_position_id = MDP_sundari_imperial_academy
+
+        prerequisite = { focus = MDP_fund_weapon_innovations }
+		prerequisite = { focus = MDP_open_imperial_bases }
+
+		ai_will_do = {
+			factor = 1
+		}
+
+		completion_reward = {
+			add_doctrine_cost_reduction = {
+				cost_reduction = 1
+				uses = 1
+				category = air_doctrine
+				name = air_doc_bonus
+			}
+			air_experience = 25
+		}
+	}
+
+	focus = {
+		id = MDP_hangar_architecture
+		icon = GFX_goal_hangar_architecture
+		x = 1
+		y = 2
+		cost = 8
+		search_filters = { FOCUS_FILTER_AIR_XP }
+		relative_position_id = MDP_sundari_imperial_academy
+
+        prerequisite = { focus = MDP_open_sienar_branches }
+
+		ai_will_do = {
+			factor = 1
+		}
+		
+		completion_reward = {
+			air_experience = 25
+			random_controlled_state = {
+				limit = {
+					air_base > 1
+				}
+				add_building_construction = {
+					type = air_base
+					level = 2
+					instant_build = yes
+				}
+			}
+			random_controlled_state = {
+				limit = {
+					air_base > 0
+				}
+				add_building_construction = {
+					type = air_base
+					level = 1
+					instant_build = yes
+				}
+			}
+		}
+	}
+
+	focus = {
+		id = MDP_communications_array
+		icon = GFX_goal_establishing_communications
+		x = 1 
+		y = 3
+		cost = 8
+		relative_position_id = MDP_sundari_imperial_academy
+		search_filters = { FOCUS_FILTER_AIR_XP }
+		prerequisite = {
+			focus = MDP_hangar_architecture
+		}
+		completion_reward = {
+			air_experience = 50
+			118 = {
+				add_building_construction = {
+					type = radar_station
+					level = 1
+					instant_build = yes
+				}
+			}
+			120 = {
+				add_building_construction = {
+					type = radar_station
+					level = 1
+					instant_build = yes
+				}
+			}
+			119 = {
+				add_building_construction = {
+					type = radar_station
+					level = 1
+					instant_build = yes
+				}
+			}
+		}
+	}
+
+	focus = {
+		id = MDP_arc_generator_testing
+		icon = GFX_goal_arc_generator
+		x = 4
+		y = 2
+		cost = 8
+		search_filters = {  }
+		relative_position_id = MDP_sundari_imperial_academy
+
+        prerequisite = { focus = MDP_sanction_antibeskar_program }
+
+		ai_will_do = {
+			factor = 1
+		}
+		
+		available = {
+			not = {
+				has_country_flag = KWN_duchess_sabotaged
+			}
+		}
+		completion_reward = {
+			swap_ideas = {
+				remove_idea = duchess_development
+				add_idea = duchess_development_1
+			}
+			add_to_variable = {
+				mdp_variable_duchess_progress = 0.2
+			}
+		}
+	}
+
+	focus = {
+		id = MDP_rapid_reponse_forces
+		icon = GFX_goal_generic_itt
+		x = -3
+		y = 3
+		cost = 8
+		search_filters = { FOCUS_FILTER_RESEARCH }
+		relative_position_id = MDP_sundari_imperial_academy
+
+        prerequisite = { focus = MDP_invite_combat_specialists }
+
+		ai_will_do = {
+			factor = 1
+		}
+		completion_reward = {
+			add_tech_bonus = {
+				name = motorized_bonus
+				bonus = 1
+				uses = 1
+				category = motorized_equipment
+			}
+		}
+	}
+
+	focus = {
+		id = MDP_weapon_storehouses
+		icon = GFX_goal_generic_e11_crate
+		x = -1
+		y = 3
+		cost = 8
+		search_filters = {  }
+		relative_position_id = MDP_sundari_imperial_academy
+
+        prerequisite = { focus = MDP_fighter_combat_training }
+
+		ai_will_do = {
+			factor = 1
+		}
+		completion_reward = {
+			add_equipment_to_stockpile = {
+				type = infantry_equipment
+				amount = 3000
+				producer = MDP
+			}
+			add_equipment_to_stockpile = {
+				type = support_equipment
+				amount = 200
+				producer = MDP
+			}
+		}
+	}
+
+	focus = {
+		id = MDP_stormtrooper_armor_trails
+		icon = GFX_goal_stormtrooper_armor
+		x = 3
+		y = 3
+		cost = 8
+		search_filters = { FOCUS_FILTER_ARMY_XP }
+		relative_position_id = MDP_sundari_imperial_academy
+
+        prerequisite = { focus = MDP_arc_generator_testing }
+
+		ai_will_do = {
+			factor = 1
+		}
+		
+		available = {
+			not = {
+				has_country_flag = KWN_duchess_sabotaged
+			}
+		}
+
+		completion_reward = {
+			army_experience = 25
+			add_equipment_to_stockpile = {
+				type = infantry_equipment
+				amount = -500
+			}
+			if = {
+				limit = {
+					has_idea = duchess_development_1
+				}
+				swap_ideas = {
+					remove_idea = duchess_development_1
+					add_idea = duchess_development_2
+				}
+			}
+			else_if = {
+				limit = { 
+					has_idea = duchess_development_3
+				}
+				swap_ideas = {
+					remove_idea = duchess_development_3
+					add_idea = duchess_development_4
+				}
+			}
+			else_if = {
+				limit = { 
+					NOT = {
+						has_idea = duchess_development
+						has_idea = duchess_development_1
+					}
+				}
+				custom_effect_tooltip = MDP_duchess_development_tt
+			}
+			add_to_variable = {
+				mdp_variable_duchess_progress = 0.2
+			}
+		}
+	}
+
+	focus = {
+		id = MDP_beskar_experimentation
+		icon = GFX_goal_generic_beskar
+		x = 5
+		y = 3
+		cost = 8
+		search_filters = {  }
+		relative_position_id = MDP_sundari_imperial_academy
+
+        prerequisite = { focus = MDP_arc_generator_testing }
+
+		ai_will_do = {
+			factor = 1
+		}
+		
+		available = {
+			not = {
+				has_country_flag = KWN_duchess_sabotaged
+			}
+		}
+		
+		completion_reward = {
+			if = {
+				limit = {
+					has_idea = duchess_development_1		
+				}
+				swap_ideas = {
+					remove_idea = duchess_development_1
+					add_idea = duchess_development_3
+				}
+			}
+			else_if = {
+				limit = {
+					has_idea = duchess_development_2
+				}
+				swap_ideas = {
+					remove_idea = duchess_development_2
+					add_idea = duchess_development_4
+				}
+			}
+			else_if = {
+				limit = { 
+					NOT = {
+						has_idea = duchess_development
+						has_idea = duchess_development_1
+					}
+				}
+				custom_effect_tooltip = MDP_duchess_development_tt
+			}
+			add_to_variable = {
+				mdp_variable_duchess_progress = 0.2
+			}
+		}
+	}
+
+	focus = {
+		id = MDP_hovertank_force
+		icon = GFX_goal_generic_tx_occupier_tank
+		x = -2
+		y = 4
+		cost = 8
+		search_filters = { FOCUS_FILTER_RESEARCH }
+		relative_position_id = MDP_sundari_imperial_academy
+
+        prerequisite = { focus = MDP_rapid_reponse_forces }
+		prerequisite = { focus = MDP_weapon_storehouses }
+
+		ai_will_do = {
+			factor = 1
+		}
+		
+		completion_reward = {
+			add_tech_bonus = {
+				name = armor_bonus
+				bonus = 1
+				uses = 1
+				category = cat_light_armor
+				category = cat_medium_armor
+				category = cat_heavy_armor
+			}
+		}
+	}
+
+	focus = {
+		id = MDP_duchess
+		icon = GFX_goal_duchess
+		x = 4
+		y = 4
+		cost = 8
+		search_filters = { FOCUS_FILTER_RESEARCH }
+		relative_position_id = MDP_sundari_imperial_academy
+
+        prerequisite = { focus = MDP_stormtrooper_armor_trails }
+		prerequisite = { focus = MDP_beskar_experimentation }
+
+		ai_will_do = {
+			factor = 15
+		}
+		
+		available = {
+			not = {
+				has_country_flag = KWN_duchess_sabotaged
+			}
+		}
+		completion_reward = {
+			MANDO_grant_duchess = yes
+			add_equipment_to_stockpile = {
+				type = arc_generator_machine
+				amount = 50
+				producer = MDP
+			}
+			custom_effect_tooltip = generic_skip_one_line_tt
+			swap_ideas = {
+				remove_idea = duchess_development_4
+				add_idea = duchess_deployed
+			}
+			add_research_slot = 1
+			add_to_variable = {
+				mdp_variable_duchess_progress = 0.2
+			}
+		}
+	}
+
+	##	NAVY TREE	##
+
+	focus = {
+		id = MDP_fleet_from_nothing
+		icon = GFX_goal_fleet_from_nothing
+		x = 47
+		y = 0
+		cost = 8
+		search_filters = { FOCUS_FILTER_NAVY_XP }
+
+		ai_will_do = {
+			factor = 1
+		}
+		
+		completion_reward = {
+			navy_experience = 50
+		}
+	}
+
+	focus = {
+		id = MDP_cruiser_deployments
+		icon = GFX_goal_yularen_doctrine
+		x = -3
+		y = 1
+		cost = 8
+		search_filters = { FOCUS_FILTER_RESEARCH }
+		relative_position_id = MDP_fleet_from_nothing
+
+        prerequisite = { focus = MDP_fleet_from_nothing }
+
+		ai_will_do = {
+			factor = 1
+		}
+		completion_reward = {
+			add_tech_bonus = {
+				name = cr_bonus
+				bonus = 1.0
+				uses = 1
+				category = ca_tech
+				category = cl_tech
+			}
+		}
+	}
+
+	focus = {
+		id = MDP_imperial_droid_analysts
+		icon = GFX_goal_k2_droid
+		x = -1
+		y = 1
+		cost = 8
+		search_filters = {  }
+		relative_position_id = MDP_fleet_from_nothing
+
+        prerequisite = { focus = MDP_fleet_from_nothing }
+
+		completion_reward = {
+			#recruit_character = MDP_K3M4
+			custom_effect_tooltip = available_chief_of_navy
+			show_ideas_tooltip = MDP_K3M4_advisor
+			show_unit_leaders_tooltip = MDP_K3M4
+		}
+	}
+
+	focus = {
+		id = MDP_corvette_production
+		icon = GFX_goal_ipv_icon
+		x = 1
+		y = 1
+		cost = 8
+		search_filters = { FOCUS_FILTER_RESEARCH }
+		relative_position_id = MDP_fleet_from_nothing
+
+        prerequisite = { focus = MDP_fleet_from_nothing }
+
+		ai_will_do = {
+			factor = 1
+		}
+
+		completion_reward = {
+			add_tech_bonus = {
+				name = dd_bonus
+				bonus = 1.0
+				uses = 1
+				category = dd_tech
+			}
+		}
+	}
+
+	focus = {
+		id = MDP_modified_freighters
+		icon = GFX_goal_generic_decimator
+		x = 3
+		y = 1
+		cost = 8
+		search_filters = { FOCUS_FILTER_RESEARCH }
+		relative_position_id = MDP_fleet_from_nothing
+
+        prerequisite = { focus = MDP_fleet_from_nothing }
+
+		ai_will_do = {
+			factor = 1
+		}
+		
+		completion_reward = {
+			add_tech_bonus = {
+				name = ss_bonus
+				bonus = 1.0
+				uses = 1
+				category = ss_tech
+			}
+		}
+	}
+
+	focus = {
+		id = MDP_mandalorian_star_destroyers
+		icon = GFX_goal_generic_ISD2
+		x = -2
+		y = 2
+		cost = 8
+		search_filters = { FOCUS_FILTER_RESEARCH }
+		relative_position_id = MDP_fleet_from_nothing
+
+        prerequisite = { focus = MDP_cruiser_deployments }
+
+		ai_will_do = {
+			factor = 1
+		}
+
+		completion_reward = {
+			add_tech_bonus = {
+				name = bb_bonus
+				bonus = 1.0
+				uses = 1
+				category = bb_tech
+			}
+		}
+	}
+
+	focus = {
+		id = MDP_admirals_conference
+		icon = GFX_goal_generic_joint_chiefs_table
+		x = 0
+		y = 2
+		cost = 8
+		search_filters = {  }
+		relative_position_id = MDP_fleet_from_nothing
+
+        prerequisite = { focus = MDP_fleet_from_nothing }
+
+		ai_will_do = {
+			factor = 1
+		}
+		
+		completion_reward = {
+			add_doctrine_cost_reduction = {
+				cost_reduction = 1
+				uses = 1
+				category = naval_doctrine
+			}
+		}
+	}
+
+	focus = {
+		id = MDP_summon_imperial_raiders
+		icon = GFX_goal_summon_imperial_raiders
+		x = -1
+		y = 3
+		cost = 8
+		search_filters = {  }
+		relative_position_id = MDP_fleet_from_nothing
+
+        prerequisite = { focus = MDP_imperial_droid_analysts }
+
+		ai_will_do = {
+			factor = 1
+		}
+	
+		completion_reward = {
+			create_ship = {
+				type = ship_hull_submarine_1
+				equipment_variant = "Gozanti-Class"
+				creator = EMP
+			}
+			create_ship = {
+				type = ship_hull_submarine_1
+				equipment_variant = "Gozanti-Class"
+				creator = EMP
+			}
+			create_ship = {
+				type = ship_hull_submarine_1
+				equipment_variant = "Gozanti-Class"
+				creator = EMP
+			}
+		}
+	}
+}

@@ -1,0 +1,46 @@
+MNR_balance_of_power_cat = {
+	MNR_favor_the_quarren = {
+		icon = generic_political_discourse
+		cost = 50
+		days_re_enable = 30
+		ai_will_do = {
+			base = 0
+			modifier = {
+				add = 100
+				power_balance_value = {
+					id = MNR_power_balance
+					value > 0.2
+				}
+			}
+		}
+		complete_effect = {
+			add_power_balance_value = {
+				id = MNR_power_balance
+				value = -0.1
+				tooltip_side = MNR_quarren_side
+			}
+		}
+	}
+	MNR_favor_the_mon_calamari = {
+		icon = generic_political_discourse
+		cost = 50
+		days_re_enable = 30
+		ai_will_do = {
+			base = 0
+			modifier = {
+				add = 100
+				power_balance_value = {
+					id = MNR_power_balance
+					value < -0.2
+				}
+			}
+		}
+		complete_effect = {
+			add_power_balance_value = {
+				id = MNR_power_balance
+				value = 0.1
+				tooltip_side = MNR_mon_calamari_side
+			}
+		}
+	}
+}

@@ -1,0 +1,21 @@
+@HOL_BUTTONS_MAIN_Y = 150
+@RIFLEMEN_TEXT_X = 10
+@RIFLEMEN_TEXT_Y = 0
+guiTypes = {
+
+	containerWindowType = {
+		name = "micro_states_scripted_state_ui"
+		position = { x = 390 y = 560 }
+		size = { width = 100% height= 230 }
+		
+		iconType = {
+			name ="micro_nations_indicator"
+			spriteType = "GFX_micro_nations_indicator"
+			position = { x=-2 y=2 }
+			#pdx_tooltip = micro_nations_indicator_tt
+			pdx_tooltip  = micro_nations_indicator_2_tt
+		}
+		
+	}
+
+}

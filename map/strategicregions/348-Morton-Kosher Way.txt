@@ -1,0 +1,24 @@
+
+strategic_region={
+	id=348
+	name="STRATEGICREGION_348"
+	provinces={
+		101 117 459 739 754 790 1004 1596 1598 1601 1607 1614 1616  1835 1884 1908 1920 1923 1929 1947 1961 1962 2415 2452 2629 2631 2716 3248 3351 3628 4226 4367 4489 5143 5145 5146 5677 6231 6363 6923 7043 7109 7345 7350 7573 7628 7794 7833 7847 8219 8337 8665 8905 9032 9041 9050 9070 9399 9425 9676 9826 10133 10360 10591 10622 12449 
+	}
+	naval_terrain=water_deep_ocean
+	weather = {
+		period={
+			between={ 0.0 30.11 }
+			temperature={ -10.0 35.0 }
+			no_phenomenon=1.500
+			rain_light=0.250
+			rain_heavy=0.100
+			snow=0.000
+			blizzard=0.000
+			arctic_water=0.000
+			mud=0.000
+			sandstorm=0.000
+			min_snow_level=0.000
+		}
+	}
+}

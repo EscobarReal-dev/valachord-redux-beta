@@ -1,0 +1,23 @@
+state={
+	id=58
+	name="STATE_58"
+	provinces={
+		131 140 163 241 335 347 401 504 522 623 721 983 1013 1401 1403 1405 1408 1409 1413 1415 1419 1420 1421 
+	}
+	history = {
+		owner = WIL
+		add_core_of = ZON
+		buildings = {
+			infrastructure = 3
+			synthetic_refinery = 2
+			983 = {
+				naval_base = 2
+				coastal_bunker = 1
+			}
+		}
+		victory_points = { 983 5 }
+	}
+	manpower=623841
+	state_category=large_town
+	buildings_max_level_factor=1.000
+}

@@ -1,0 +1,35 @@
+state={
+	id=78
+	name="STATE_78"
+	provinces={
+		161 233 455 563 796 827 940 1032 1444 1472 1480 1481 
+	}
+	history = {
+		owner = EMP
+		add_core_of = EMP
+		buildings = {
+			infrastructure = 3
+			industrial_complex = 2
+			radar_station = 1
+			air_base = 4
+			anti_air_building = 1
+			1480 = {
+				naval_base = 4
+				coastal_bunker = 3
+			}
+			455 = {
+				naval_base = 3
+				coastal_bunker = 1
+			}
+		}
+		victory_points = { 1480 5 }
+		victory_points = { 827 1 }
+		victory_points = { 455 3 }
+	}
+	resources = {
+		steel = 3
+	}
+	manpower=6364781
+	state_category = city
+	buildings_max_level_factor=1.000
+}

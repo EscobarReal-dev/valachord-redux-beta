@@ -1,0 +1,28 @@
+state_categories={
+	orbital_ring = {
+		local_building_slots = 25
+		color = { 91 17 42 }
+	}
+	
+	tiny_space_station = {
+		local_building_slots = 5
+		color = { 35 60 120 }
+	}
+	minor_space_station = {
+		local_building_slots = 10
+		color = { 35 60 120 }
+	}
+	medium_space_station = {
+		local_building_slots = 15
+		color = { 35 60 120 }
+	}
+	major_space_station = {
+		local_building_slots = 20
+		color = { 35 60 120 }
+	}
+	huge_space_station = {
+		local_building_slots = 25
+		color = { 35 60 120 }
+		state_production_speed_dockyard_factor = 0.1
+	}
+}

@@ -1,0 +1,16 @@
+units = {
+	division= {
+		name = "1358th Stormtrooper Legion"
+		location = 662
+		division_template = "Stormtrooper Legion"
+		start_experience_factor = 1.0
+		start_equipment_factor = 1.0
+	}
+	division= {
+		name = "960th Stormtrooper Legion"
+		location = 662
+		division_template = "Stormtrooper Legion"
+		start_experience_factor = 1.0
+		start_equipment_factor = 1.0
+	}
+}

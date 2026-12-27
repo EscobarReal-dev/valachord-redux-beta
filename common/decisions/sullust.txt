@@ -1,0 +1,121 @@
+political_actions = {
+
+	SUL_execute_operation_strike_fear = {
+	
+		allowed = {
+			tag = SUL
+		}
+		
+		available = {
+			ALD = { has_completed_focus = ALD_form_alliance }
+			threat > 0.49
+		}
+
+		visible = {
+			
+		}
+		
+		fire_only_once = yes
+
+		modifier = {
+			
+		}
+
+		days_remove = 730
+
+		cost = 50
+		
+		modifier = {
+			resistance_damage_to_garrison = -0.2
+			resistance_growth = -0.2
+		}
+		complete_effect = {
+			custom_effect_tooltip = SUL_execute_operation_strike_fear_tt
+			set_global_flag = sul_operation_strike_fear
+			
+			#Notification for Alderaan for Operation Strike Fear
+			hidden_effect = {
+				ALD = {
+					country_event = { id = sullust_strike_fear.1 days = 1 }
+				}
+			}
+		}
+		remove_effect = {
+			custom_effect_tooltip = SUL_execute_operation_strike_fear_end_tt
+			clr_global_flag = sul_operation_strike_fear
+		}
+
+		ai_will_do = {
+			base = 90
+		}
+	}
+	
+	SUL_kidnapp_sian_tevv = {
+	
+		allowed = {
+			tag = SUL
+		}
+		
+		available = {
+			has_global_flag = sul_operation_strike_fear
+			NOT = {
+				custom_trigger_tooltip = {
+					tooltip = "Siann Tevv has not been recruited by the Rebels"
+					SUL_sian_tevv = {
+						is_navy_leader = yes
+					}
+				}
+			}
+		}
+
+		visible = {
+			#has_global_flag = sul_operation_strike_fear
+			NOT = {
+				custom_trigger_tooltip = {
+					tooltip = "Siann Tevv has not been recruited by the Rebels"
+					ALD = {
+						SUL_sian_tevv = {
+							is_advisor = yes
+						}
+					}
+				}
+			}
+		}
+		
+		cancel_trigger = {
+            NOT = { has_global_flag = sul_sian_tevv_kidnapped }
+        }
+		
+		fire_only_once = yes
+
+		modifier = {
+			
+		}
+
+		days_remove = 30
+
+		cost = 50
+		
+		complete_effect = {
+			custom_effect_tooltip = sul_sian_tevv_kidnapped_tt
+			set_global_flag = sul_sian_tevv_kidnapped
+			
+			#Notification for Alderaan for Sian Tevv Kidnapping
+			hidden_effect = {
+				ALD = {
+					country_event = { id = sullust_strike_fear.2 days = 1 }
+				}
+			}
+		}
+		remove_effect = {
+			clr_global_flag = sul_sian_tevv_kidnapped
+			
+			custom_effect_tooltip = sul_sian_tevv_imprisoned_tt
+			set_global_flag = sul_sian_tevv_imprisoned
+		}
+
+		ai_will_do = {
+			base = 90
+		}
+	}
+}

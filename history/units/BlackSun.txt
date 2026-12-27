@@ -1,0 +1,130 @@
+# DIVISION TEMPLATES
+
+division_template = {
+	name = "Vigo's Guard"
+
+	regiments = {
+		infantry = { x = 0 y = 0 }
+		infantry = { x = 0 y = 1 }
+		infantry = { x = 1 y = 0 }
+		infantry = { x = 1 y = 1 }
+		infantry = { x = 2 y = 0 }
+		infantry = { x = 2 y = 1 }
+	}
+}
+
+
+division_template = {
+	name = "Cutthroat Band"
+
+	regiments = {
+		infantry = { x = 0 y = 0 }
+		infantry = { x = 0 y = 1 }
+		infantry = { x = 0 y = 2 }
+	}
+}
+
+division_template = {
+	name = "Zygerrian Company"
+
+	regiments = {
+		infantry = { x = 0 y = 0 }
+		infantry = { x = 0 y = 1 }
+		infantry = { x = 1 y = 0 }
+		infantry = { x = 1 y = 1 }
+		infantry = { x = 2 y = 0 }
+	}
+}
+
+
+# DIVISION SPAWNING
+
+units = {
+	division= {
+		name = "Princely Squadron"
+		location = 1172 # Ord Mantell City
+		division_template = "Vigo's Guard"
+		start_experience_factor = 0.5
+		start_equipment_factor = 1.0
+	}
+
+	division= {
+		name = "Xizor's Taxmen"
+		location = 389 # The Wheel
+		division_template = "Vigo's Guard"
+		start_experience_factor = 0.5
+		start_equipment_factor = 1.0
+	}
+
+	division= {
+		name = "Rabble Clearers"
+		location = 1147 # Felucia
+		division_template = "Cutthroat Band"
+		start_experience_factor = 0.1
+		start_equipment_factor = 0.8
+	}
+
+	division= {
+		name = "Jungle Cutters"
+		location = 773 # Felucia
+		division_template = "Cutthroat Band"
+		start_experience_factor = 0.1
+		start_equipment_factor = 0.8
+	}
+	
+	division= {
+		name = "Hondo's Band"
+		location = 1127 # Floruum
+		division_template = "Cutthroat Band"
+		start_experience_factor = 0.1
+		start_equipment_factor = 0.8
+	}
+
+	division= {
+		name = "Zygerrian Queen's Guard"
+		location = 303 # Zygerria
+		division_template = "Zygerrian Company"
+		start_experience_factor = 0.3
+		start_equipment_factor = 1.0
+	}
+	
+	division= {
+		name = "Royal Caravan Guard"
+		location = 1083 # Zygerria
+		division_template = "Zygerrian Company"
+		start_experience_factor = 0.3
+		start_equipment_factor = 1.0
+	}
+
+	division= {
+		name = "Podracing Track Guard"
+		location = 760 # Zygerria
+		division_template = "Zygerrian Company"
+		start_experience_factor = 0.3
+		start_equipment_factor = 1.0
+	}
+	
+	division= {
+		name = "Royal Embezzling Guard"
+		location = 760 # Zygerria
+		division_template = "Zygerrian Company"
+		start_experience_factor = 0.3
+		start_equipment_factor = 1.0
+	}
+
+}
+
+
+instant_effect = {
+
+	add_equipment_production = {
+		equipment = {
+			type = infantry_equipment_0
+			creator = "BLS"
+		}
+		requested_factories = 3
+		progress = 0.1
+		efficiency = 50
+	}
+
+}

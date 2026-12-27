@@ -1,0 +1,22 @@
+objectTypes = {
+	pdxmesh = {
+		name = "BOT_plane_light_2_mesh"
+		file = "gfx/models/units/NewStarfighters/BOTAWing.mesh"
+		animation = { id = "idle" type = "fighter_default_idle_animation" }
+	}
+	pdxmesh = {
+		name = "BOT_plane_light_mesh"
+		file = "gfx/models/units/NewStarfighters/BOTxwang.mesh"
+		animation = { id = "idle" type = "fighter_default_idle_animation" }
+	}
+	pdxmesh = {
+		name = "BOT_plane_medium_mesh"
+		file = "gfx/models/units/NewStarfighters/BOTxwangMedium.mesh"
+		animation = { id = "idle" type = "bomber_default_idle_animation" }
+	}
+	pdxmesh = {
+		name = "BOT_plane_heavy_mesh"
+		file = "gfx/models/units/NewStarfighters/BOTywang.mesh"
+		animation = { id = "idle" type = "bomber_default_idle_animation" }
+	}
+}

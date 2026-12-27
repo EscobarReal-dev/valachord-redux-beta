@@ -1,0 +1,196 @@
+units = {
+	fleet = {
+		name = "1st Mon Cala Rebel Fleet"
+		naval_base = 418
+		task_force = {
+			name = "1st Mon Cala Rebel Fleet"
+			location = 418
+			
+			ship = {
+				name = "Liberty"
+				definition = battleship
+				pride_of_the_fleet = yes
+				equipment = {
+					ship_hull_heavy_2 = {
+						amount = 1
+						owner = MNR
+						version_name = "MC75 Star Cruiser"
+					}
+				}
+			}
+			ship = {
+				name = "Longshot"
+				definition = heavy_cruiser
+				equipment = {
+					ship_hull_cruiser_coastal_defense_ship = {
+						amount = 1
+						owner = MNR
+						version_name = "PDF Dreadnought-Class Cruiser"
+					}
+				}
+			}
+			ship = {
+				name = "Resilience"
+				definition = heavy_cruiser
+				equipment = {
+					ship_hull_cruiser_coastal_defense_ship = {
+						amount = 1
+						owner = MNR
+						version_name = "PDF Dreadnought-Class Cruiser"
+					}
+				}
+			}
+			ship = {
+				name = "Resurrection"
+				definition = heavy_cruiser
+				equipment = {
+					ship_hull_cruiser_coastal_defense_ship = {
+						amount = 1
+						owner = MNR
+						version_name = "PDF Dreadnought-Class Cruiser"
+					}
+				}
+			}
+			ship = {
+				name = "Pathfinder"
+				definition = light_cruiser
+				equipment = {
+					ship_hull_light_1 = {
+						amount = 1
+						owner = MNR
+						version_name = "Dornean Class"
+					}
+				}
+			}
+			ship = {
+				name = "Braveheart"
+				definition = light_cruiser
+				equipment = {
+					ship_hull_light_1 = {
+						amount = 1
+						owner = MNR
+						version_name = "Dornean Class"
+					}
+				}
+			}
+			ship = {
+				name = "Vigilance"
+				definition = light_cruiser
+				equipment = {
+					ship_hull_light_1 = {
+						amount = 1
+						owner = MNR
+						version_name = "Dornean Class"
+					}
+				}
+			}
+			ship = {
+				name = "Starward Vision"
+				definition = light_cruiser
+				equipment = {
+					ship_hull_light_1 = {
+						amount = 1
+						owner = MNR
+						version_name = "Dornean Class"
+					}
+				}
+			}
+		}
+	}
+	fleet = {
+		name = "2nd Mon Cala Rebel Fleet"
+		naval_base = 514
+		task_force = {
+			name = "2nd Mon Cala Rebel Fleet"
+			location = 514
+			
+			ship = {
+				name = "Duskfire"
+				definition = heavy_cruiser
+				equipment = {
+					ship_hull_cruiser_coastal_defense_ship = {
+						amount = 1
+						owner = MNR
+						version_name = "PDF Dreadnought-Class Cruiser"
+					}
+				}
+			}
+			ship = {
+				name = "Zephyr"
+				definition = heavy_cruiser
+				equipment = {
+					ship_hull_cruiser_coastal_defense_ship = {
+						amount = 1
+						owner = MNR
+						version_name = "PDF Dreadnought-Class Cruiser"
+					}
+				}
+			}
+			ship = {
+				name = "Starstrider"
+				definition = heavy_cruiser
+				equipment = {
+					ship_hull_cruiser_coastal_defense_ship = {
+						amount = 1
+						owner = MNR
+						version_name = "PDF Dreadnought-Class Cruiser"
+					}
+				}
+			}
+			ship = {
+				name = "Silver Arrow"
+				definition = light_cruiser
+				equipment = {
+					ship_hull_light_2 = {
+						amount = 1
+						owner = MNR
+						version_name = "Hammerhead Class"
+					}
+				}
+			}
+			ship = {
+				name = "Luminous Dawn"
+				definition = light_cruiser
+				equipment = {
+					ship_hull_light_2 = {
+						amount = 1
+						owner = MNR
+						version_name = "Hammerhead Class"
+					}
+				}
+			}
+			ship = {
+				name = "Aurora Wing"
+				definition = light_cruiser
+				equipment = {
+					ship_hull_light_2 = {
+						amount = 1
+						owner = MNR
+						version_name = "Hammerhead Class"
+					}
+				}
+			}
+			ship = {
+				name = "Phoenix Blaze"
+				definition = light_cruiser
+				equipment = {
+					ship_hull_light_2 = {
+						amount = 1
+						owner = MNR
+						version_name = "Hammerhead Class"
+					}
+				}
+			}
+		}
+	}
+}
+
+instant_effect = {
+	
+}
+
+air_wings = {
+	"Liberty" = {
+		small_plane_airframe_1 = { owner = "MNR" version_name = "A-wing" amount = 100 }
+	}
+}

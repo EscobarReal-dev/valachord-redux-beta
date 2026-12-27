@@ -1,0 +1,27 @@
+state={
+	id=30
+	name="STATE_30"
+	provinces={
+		36 210 732 759 834 1624 1636 
+	}
+	history = {
+		owner = UTA
+		add_core_of = UTA
+		buildings = {
+			infrastructure = 3
+			industrial_complex = 1
+			air_base = 2
+			834 = {
+				naval_base = 2
+				coastal_bunker = 1
+			}
+		}
+		victory_points = { 834 5 }
+	}
+	resources = {
+		chromium = 18
+	}
+	manpower=1247987
+	state_category = city
+	buildings_max_level_factor=1.000
+}

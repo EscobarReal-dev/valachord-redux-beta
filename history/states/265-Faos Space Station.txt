@@ -1,0 +1,26 @@
+state = {
+	id = 265
+	name = "STATE_265"
+	provinces = {
+		13314
+	}
+	resources = {
+		
+	}
+	history = {
+		owner = WIL
+		buildings = {
+			radar_station = 1
+			13314 = {
+				naval_base = 3
+				bunker = 1
+			}
+			infrastructure = 2
+			dockyard = 1
+		}
+		victory_points = { 13314 10 }
+	}
+	manpower = 12459
+	state_category=tiny_space_station
+	buildings_max_level_factor = 1.000
+}

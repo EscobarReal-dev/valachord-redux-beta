@@ -1,0 +1,11 @@
+MNR_balance_of_power_cat = {
+	icon = GFX_Decision_Category_Icon_Senate
+	allowed = {
+		original_tag = MNR
+	}
+	visible = {
+		has_power_balance = {
+			id = MNR_power_balance
+		}
+	}
+}

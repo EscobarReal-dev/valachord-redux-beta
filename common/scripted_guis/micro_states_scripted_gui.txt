@@ -1,0 +1,18 @@
+scripted_gui = {
+
+	micro_states_scripted_state_ui = {
+		context_type = selected_state_context
+		window_name = "micro_states_scripted_state_ui"
+		parent_window_token = selected_state_view
+
+		visible = {
+			or = {
+				DRO_exist_as_micro_nation = yes
+				ROD_exist_as_micro_nation = yes
+				state = 245
+			}
+		}
+	}
+	
+}
+

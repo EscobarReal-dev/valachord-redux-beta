@@ -1,0 +1,36 @@
+
+state={
+	id=223
+	name="STATE_223"
+
+	history={
+		owner = MAA
+		add_core_of = MAA
+		buildings = {
+			infrastructure = 3
+			arms_factory = 1
+			industrial_complex = 3
+			air_base = 3
+			1562 = {
+				supply_node = 1
+
+			}
+
+		}
+		victory_points = {
+			1562 15 
+		}
+		victory_points = {
+			12639 3 
+		}
+
+	}
+
+	provinces={
+		394 1006 1533 1562 1568 12625 12639 
+	}
+	manpower=3240120
+	buildings_max_level_factor=1.000
+	state_category=city
+	local_supplies=0.000
+}

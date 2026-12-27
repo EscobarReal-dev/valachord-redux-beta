@@ -1,0 +1,12 @@
+objectTypes = {
+	pdxmesh = {
+		name = "MND_plane_light_mesh"
+		file = "gfx/models/units/planes/MND_fang_fighter.mesh"
+		animation = { id = "idle" type = "fighter_default_idle_animation" }
+	}
+	pdxmesh = {
+		name = "MND_plane_medium_mesh"
+		file = "gfx/models/units/planes/firespray.mesh"
+		animation = { id = "idle" type = "bomber_default_idle_animation" }
+	}
+}

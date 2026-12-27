@@ -1,0 +1,643 @@
+ideas = {
+
+	country = {
+		imperial_quarantine = {
+			
+			available = {
+				or = {
+					country_exists = MDP
+					MDP = {
+						has_navy_size = {
+							size > 9
+						}
+					}
+				}
+			}
+			
+			picture = send_volunteers
+			
+			removal_cost = -1
+			
+			modifier = {
+				political_power_factor = -0.1
+				attrition = 0.1
+				supply_factor = -0.1
+			}
+		}
+		reverse_blockade = {
+			allowed = {
+				always = no
+			}
+			
+			allowed_civil_war = {
+				always = no
+			}
+			
+			picture = blockaded_mandalore
+			
+			removal_cost = -1
+			
+			modifier = {
+				weekly_manpower = -250
+				attrition = 0.25
+				supply_factor = -0.25
+				army_core_attack_factor = -0.2
+				army_core_defence_factor = -0.2
+				army_morale_factor = -0.2
+				war_support_factor = -0.3
+			}
+		}
+		holonet_censoring = {
+			allowed = {
+				always = no
+			}
+			
+			allowed_civil_war = {
+				always = no
+			}
+			
+			picture = generic_holonet_censorship
+			
+			removal_cost = -1
+			
+			modifier = {
+				drift_defence_factor = 0.2
+				stability_weekly_factor = 0.1
+			}
+		}
+		offworld_viceroy = {
+			allowed = {
+				always = no
+			}
+			
+			allowed_civil_war = {
+				always = no
+			}
+			
+			picture = send_volunteers
+			
+			removal_cost = -1
+			
+			modifier = {
+				political_power_factor = -0.05
+				stability_weekly_factor = -0.05
+				war_support_weekly_factor = -0.05
+				production_speed_buildings_factor = -0.05
+			}
+		}
+		clanship_abolished = {
+			allowed = {
+				always = no
+			}
+			
+			allowed_civil_war = {
+				always = no
+			}
+			
+			picture = clanship_abolished
+			
+			removal_cost = -1
+			
+			modifier = {
+				political_power_factor = 0.25
+				production_speed_bunker_factor = 0.25
+				attrition = -0.25
+				stability_weekly_factor = -0.15
+				war_support_weekly_factor = -0.15
+				army_morale_factor = -0.15
+			}
+		}
+		thrawns_guidance = {
+			allowed = {
+				always = no
+			}
+			
+			allowed_civil_war = {
+				always = no
+			}
+			
+			picture = thrawn_chair
+			
+			removal_cost = -1
+			
+			modifier = {
+				max_planning_factor = 0.25
+				planning_speed = 0.25
+				invasion_preparation = -0.1
+				naval_invasion_penalty = -0.1
+			}
+		}
+		kin_abandonment = {
+			allowed = {
+				always = no
+			}
+			
+			allowed_civil_war = {
+				always = no
+			}
+			
+			picture = kin_abandonment
+			
+			removal_cost = -1
+			
+			modifier = {
+				stability_factor = -0.5
+				war_support_factor = -0.5
+			}
+		}
+		blood_feud = {
+			allowed = {
+				always = no
+			}
+			
+			allowed_civil_war = {
+				always = no
+			}
+			
+			picture = send_volunteers
+			
+			removal_cost = -1
+			
+			modifier = {
+			}
+			targeted_modifier = {
+				tag = MDP
+				attack_bonus_against = 0.3
+				attack_bonus_against_cores = 0.3
+			}
+		}
+		accelerated_training = {
+			allowed = {
+				always = no
+			}
+			
+			allowed_civil_war = {
+				always = no
+			}
+			
+			picture = mandalore_supercommando_training
+			
+			removal_cost = -1
+			
+			modifier = {
+				training_time_army_factor = -0.2
+				production_factory_max_efficiency_factor = 0.2
+			}
+		}
+		brutal_suppression = {
+			allowed = {
+				always = no
+			}
+			
+			allowed_civil_war = {
+				always = no
+			}
+			
+			picture = generic_planetary_submission
+			
+			removal_cost = -1
+			
+			modifier = {
+				resistance_activity = -0.25
+				resistance_target = -0.25
+				required_garrison_factor = -0.15
+			}
+		}
+		push_for_kalevala = {
+			allowed = {
+				always = no
+			}
+			
+			allowed_civil_war = {
+				always = no
+			}
+			
+			picture = planet_kalevala
+			
+			removal_cost = -1
+			
+			modifier = {
+			}
+			targeted_modifier = {
+				tag = KLV
+				attack_bonus_against_cores = 0.25
+			}
+		}
+		takel_homesickness = {
+			allowed = {
+				always = no
+			}
+			
+			allowed_civil_war = {
+				always = no
+			}
+			
+			picture = planet_gargon_red
+			
+			removal_cost = -1
+			
+			modifier = {
+				stability_factor = -0.3
+				naval_invasion_capacity = 5
+				amphibious_invasion = 0.5
+			}
+			targeted_modifier = {
+				tag = GRG
+				attack_bonus_against_cores = 0.5
+			}
+		}
+		homesickness_abated = {
+			allowed = {
+				always = no
+			}
+			
+			allowed_civil_war = {
+				always = no
+			}
+			
+			picture = planet_gargon
+			
+			removal_cost = -1
+			
+			modifier = {
+				stability_weekly_factor = 0.15
+				war_support_weekly_factor = 0.15
+				naval_speed_factor = 0.25
+			}
+		}
+		takels_grand_offensive = {
+			allowed = {
+				always = no
+			}
+			
+			allowed_civil_war = {
+				always = no
+			}
+			
+			picture = takels_grandd_offensive
+			
+			removal_cost = -1
+			
+			modifier = {
+				planning_speed = 0.15
+				pocket_penalty = -0.15
+				naval_invasion_penalty = -0.25
+				amphibious_invasion = 0.25
+			}
+		}
+		charting_spice_routes = {
+			allowed = {
+				always = no
+			}
+			
+			allowed_civil_war = {
+				always = no
+			}
+			
+			picture = spice_hyperspace_lanes
+			
+			removal_cost = -1
+			
+			modifier = {
+				civilian_factory_use = 2
+				political_power_gain = -0.25
+				convoy_escort_efficiency = 0.5
+				naval_coordination = 0.25
+			}
+		}
+		push_for_concordia = {
+			allowed = {
+				always = no
+			}
+			
+			allowed_civil_war = {
+				always = no
+			}
+			
+			picture = planet_concordia
+			
+			removal_cost = -1
+			
+			modifier = {
+			}
+			targeted_modifier = {
+				tag = CRD
+				attack_bonus_against_cores = 0.25
+			}
+		}
+		new_spice_routes = {
+			allowed = {
+				always = no
+			}
+			
+			allowed_civil_war = {
+				always = no
+			}
+			
+			picture = spice_hyperspace_lanes
+			
+			removal_cost = -1
+			
+			modifier = {
+				consumer_goods_factor = -0.3
+				production_speed_buildings_factor = 0.3
+			}
+		}
+		mandalore_subservient = {
+			allowed = {
+				always = no
+			}
+			
+			allowed_civil_war = {
+				always = no
+			}
+			
+			picture = mandalore_subservient
+			
+			removal_cost = -1
+			
+			modifier = {
+				political_power_factor = 0.25
+				stability_weekly_factor = 0.25
+				war_support_weekly_factor = 0.25
+				army_core_attack_factor = 0.2
+				army_core_defence_factor = 0.2
+			}
+		}
+		beskar_tax = {
+			allowed = {
+				always = no
+			}
+			
+			allowed_civil_war = {
+				always = no
+			}
+			
+			picture = beskar_tax
+			
+			removal_cost = -1
+			
+			modifier = {
+				consumer_goods_factor = -0.2
+				production_speed_buildings_factor = 0.15
+			}
+		}
+		defeat_in_detail = {
+			allowed = {
+				always = no
+			}
+			
+			allowed_civil_war = {
+				always = no
+			}
+			
+			picture = isd_bow
+			
+			removal_cost = -1
+			
+			modifier = {
+				naval_speed_factor = 0.25
+				navy_org_factor = 0.25
+				naval_damage_factor = 0.15
+				naval_hit_chance = 0.15
+			}
+		}
+		tyranny_imposed = {
+			allowed = {
+				always = no
+			}
+			
+			allowed_civil_war = {
+				always = no
+			}
+			
+			picture = tyranny_imposed
+			
+			removal_cost = -1
+			
+			modifier = {
+				resistance_activity = 0.5
+				stability_weekly_factor = -0.5
+				war_support_weekly_factor = -0.5
+			}
+		}
+		mandalorian_legion = {
+			allowed = {
+				always = no
+			}
+			
+			allowed_civil_war = {
+				always = no
+			}
+			
+			picture = mandalorian_warriors
+			
+			removal_cost = -1
+			
+			modifier = {
+				army_core_defence_factor = 0.15
+				pocket_penalty = 0.15
+				stability_weekly_factor = 0.5
+				war_support_weekly_factor = 0.5
+			}
+		}
+		holonet_scrambled = {
+			allowed = {
+				always = no
+			}
+			
+			allowed_civil_war = {
+				always = no
+			}
+			
+			picture = generic_holonet_speech
+			
+			removal_cost = -1
+			
+			modifier = {
+				army_morale_factor = -0.3
+				supply_factor = -0.15
+				army_defence_factor = -0.05
+			}
+		}
+		desperate_offensives = {
+			allowed = {
+				always = no
+			}
+			
+			allowed_civil_war = {
+				always = no
+			}
+			
+			picture = send_volunteers
+			
+			removal_cost = -1
+			
+			modifier = {
+				planning_speed = 0.5
+				max_planning_factor = 1.5
+			}
+		}
+		death_before_surrender = {
+			allowed = {
+				always = no
+			}
+			
+			allowed_civil_war = {
+				always = no
+			}
+			
+			picture = flag_imperial_burning
+			
+			removal_cost = -1
+			
+			modifier = {
+				surrender_limit = 1
+				army_core_defence_factor = 0.15
+				army_morale_factor = 0.1
+			}
+		}
+		desperate_offensives_two = {
+			allowed = {
+				always = no
+			}
+			
+			allowed_civil_war = {
+				always = no
+			}
+			
+			picture = send_volunteers
+			
+			removal_cost = -1
+			
+			modifier = {
+				army_defence_factor = -0.75
+				shore_bombardment_bonus = 0.5
+				amphibious_invasion = 0.5
+				naval_invasion_penalty = -0.25
+			}
+			targeted_modifier = {
+				tag = KLV
+				attack_bonus_against_cores = 0.25
+			}
+			targeted_modifier = {
+				tag = MND
+				attack_bonus_against_cores = 0.25
+			}
+		}
+		building_the_wall = {
+			allowed = {
+				always = no
+			}
+			
+			allowed_civil_war = {
+				always = no
+			}
+			
+			picture = generic_construction
+			
+			removal_cost = -1
+			
+			modifier = {
+				industrial_capacity_dockyard = 0.5
+				naval_defense_factor = 0.25
+				ships_at_battle_start = 0.25
+				navy_max_range_factor = -0.25
+			}
+		}
+
+		duchess_development = {
+			allowed = {
+				always = no
+			}
+			picture = duchess_deployed
+			removal_cost = -1
+			modifier = {
+				stability_factor = -0.1
+				war_support_factor = -0.1
+				research_speed_factor = -0.3
+			}
+		}
+		duchess_development_1 = {
+			allowed = {
+				always = no
+			}
+			picture = duchess_deployed1
+			name = duchess_development
+			removal_cost = -1
+			modifier = {
+				stability_factor = -0.1
+				war_support_factor = -0.1
+				research_speed_factor = -0.3
+				army_armor_attack_factor = 0.05
+				army_armor_defence_factor = 0.05
+			}
+		}
+		duchess_development_2 = {
+			allowed = {
+				always = no
+			}
+			picture = duchess_deployed2
+			name = duchess_development
+			removal_cost = -1
+			modifier = {
+				stability_factor = -0.1
+				war_support_factor = -0.1
+				research_speed_factor = -0.3
+				army_armor_attack_factor = 0.05
+				army_armor_defence_factor = 0.05
+				breakthrough_factor = 0.05
+			}
+		}
+		duchess_development_3 = {
+			allowed = {
+				always = no
+			}
+			picture = duchess_deployed3
+			name = duchess_development
+			removal_cost = -1
+			modifier = {
+				stability_factor = -0.1
+				war_support_factor = -0.1
+				research_speed_factor = -0.3
+				army_armor_attack_factor = 0.05
+				army_armor_defence_factor = 0.05
+				army_core_attack_factor = 0.05
+				army_core_defence_factor = 0.05
+			}
+		}
+		duchess_development_4 = {
+			allowed = {
+				always = no
+			}
+			picture = duchess_deployed4
+			name = duchess_development
+			removal_cost = -1
+			modifier = {
+				stability_factor = -0.1
+				war_support_factor = -0.1
+				research_speed_factor = -0.3
+				army_armor_attack_factor = 0.05
+				army_armor_defence_factor = 0.05
+				breakthrough_factor = 0.05
+				army_core_attack_factor = 0.05
+				army_core_defence_factor = 0.05
+			}
+		}
+		duchess_deployed = {
+			allowed = {
+				always = no
+			}
+			picture = duchess_deployed
+			removal_cost = -1
+			modifier = {
+				army_armor_attack_factor = 0.1
+				army_armor_defence_factor = 0.1
+				breakthrough_factor = 0.1
+				army_core_attack_factor = 0.1
+				army_core_defence_factor = 0.1
+			}
+		}
+	}
+
+}

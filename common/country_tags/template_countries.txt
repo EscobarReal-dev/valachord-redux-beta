@@ -1,0 +1,132 @@
+TST = "countries/Galactic.txt"
+GER = "countries/Galactic.txt"
+ITA = "countries/Galactic.txt"
+SOV = "countries/Galactic.txt"
+FRA = "countries/Galactic.txt"
+ENG = "countries/Galactic.txt"
+USA = "countries/Galactic.txt"
+JAP = "countries/Galactic.txt"
+MEN = "countries/Galactic.txt"
+MAN = "countries/Galactic.txt"
+CHI = "countries/Galactic.txt"
+PRC = "countries/Galactic.txt"
+
+CLR = "countries/Galactic.txt"
+CHS = "countries/Galactic.txt"
+BLS = "countries/Galactic.txt"
+PAR = "countries/Galactic.txt"
+PER = "countries/Galactic.txt"
+BSP = "countries/Galactic.txt"
+ZZZ = "countries/Galactic.txt"
+LOK = "countries/Galactic.txt"
+CRI = "countries/Galactic.txt"
+RYL = "countries/Galactic.txt"
+VIR = "countries/Galactic.txt"
+VIE = "countries/Galactic.txt"
+YIN = "countries/Galactic.txt"
+
+HUT = "countries/Galactic.txt"
+DKJ = "countries/Galactic.txt"
+AKJ = "countries/Galactic.txt"
+BKJ = "countries/Galactic.txt"
+HAP = "countries/Galactic.txt"
+TOY = "countries/Galactic.txt"
+
+ROD = "countries/Galactic.txt"
+
+PRE = "countries/Galactic.txt"
+UMB = "countries/Galactic.txt"
+BAT = "countries/Galactic.txt"
+MAA = "countries/Galactic.txt"
+SER = "countries/Galactic.txt"
+PAN = "countries/Galactic.txt"
+SHU = "countries/Galactic.txt"
+CSA = "countries/Galactic.txt"
+ZAK = "countries/Galactic.txt"
+DOR = "countries/Galactic.txt"
+TIB = "countries/Galactic.txt"
+AZA = "countries/Galactic.txt"
+BRO = "countries/Rebel.txt"
+
+FIL = "countries/Galactic.txt"
+SHA = "countries/Galactic.txt"
+
+# Rebel Culture #
+ALD = "countries/Rebel.txt"
+CHA = "countries/Rebel.txt"
+KOT = "countries/Rebel.txt"
+MAS = "countries/Rebel.txt"
+SPE = "countries/Rebel.txt"
+CRL = "countries/Rebel.txt"
+BOT = "countries/Rebel.txt"
+SLR = "countries/Rebel.txt"
+OND = "countries/Rebel.txt"
+
+# Imperial Culture #
+EMP = "countries/Imperial.txt"
+SUL = "countries/Imperial.txt"
+ORA = "countries/Imperial.txt"
+KAE = "countries/Imperial.txt"
+RYE = "countries/Imperial.txt"
+LOT = "countries/Imperial.txt"
+SCA = "countries/Imperial.txt"
+MUN = "countries/Imperial.txt"
+KAM = "countries/Imperial.txt"
+FED = "countries/Imperial.txt"
+THG = "countries/Imperial.txt"
+WIL = "countries/Imperial.txt"
+MDP = "countries/Imperial.txt"
+GAR = "countries/Imperial.txt"
+
+# Pyke Culture #
+PYK = "countries/Pyke.txt"
+
+# Mon Calmari #
+MON = "countries/Mon Calamari.txt"
+MNR = "countries/Mon Calamari.txt"
+
+# Wookiee Culture #
+KAR = "countries/Wookiee.txt"
+
+# Gran Culture #
+MAL = "countries/Gran.txt"
+
+# Mandalorian Culture #
+MND = "countries/Mandalorian.txt"
+GRG = "countries/Mandalorian.txt"
+KLV = "countries/Mandalorian.txt"
+KWN = "countries/Mandalorian.txt"
+CRD = "countries/Mandalorian.txt"
+REV = "countries/Mandalorian.txt"
+
+# Mimbanese Culture #
+MIM = "countries/Mimbanese.txt"
+
+# Imperial Garrison Countries #
+JAB = "countries/Galactic.txt"
+FEL = "countries/Galactic.txt"
+SAL = "countries/Galactic.txt"
+TET = "countries/Galactic.txt"
+ROT = "countries/Galactic.txt"
+VJU = "countries/Galactic.txt"
+TAN = "countries/Galactic.txt"
+VAN = "countries/Galactic.txt"
+NAB = "countries/Human.txt"
+ERI = "countries/Galactic.txt"
+UTA = "countries/Galactic.txt"
+GLE = "countries/Galactic.txt"
+ORE = "countries/Galactic.txt"
+ZON = "countries/Galactic.txt"
+DRO = "countries/Galactic.txt"
+JED = "countries/Galactic.txt"
+BIX = "countries/Galactic.txt"
+BKR = "countries/Human.txt"
+
+YYY = "countries/Galactic.txt"
+
+#Shadow Nations
+BHG = "countries/Galactic.txt"
+DSW = "countries/Galactic.txt"
+
+#random shit
+KSH = "countries/randomshit.txt"

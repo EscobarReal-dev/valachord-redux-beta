@@ -1,0 +1,32 @@
+state={
+	id=79
+	name="STATE_79"
+	provinces={
+		40 50 124 291 299 328 420 445 448 769 794 862 896 916 963 989 1058 1357 1373 1376 1386 1390 1393 
+	}
+	resources = {
+		steel = 26
+		chromium = 37
+	}
+	history = {
+		owner = EMP
+		add_core_of = EMP
+		buildings = {
+			infrastructure = 2
+			air_base = 1
+			industrial_complex = 5
+			291 = {
+				naval_base = 3
+				coastal_bunker = 2
+			}
+			124 = {
+				naval_base = 2
+			}
+		}
+		victory_points = { 291 5 }
+		victory_points = { 769 1 }
+	}
+	manpower=986126
+	state_category=large_city
+	buildings_max_level_factor=1.000
+}

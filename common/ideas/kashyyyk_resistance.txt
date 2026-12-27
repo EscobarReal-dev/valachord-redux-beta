@@ -1,0 +1,549 @@
+ideas = {
+	country = {
+	###GAMESTART
+		kar_kashyyyk_in_chains = {
+			picture = kashyyyk_in_chains
+			
+			allowed = {
+			
+			}
+			
+			available = {}
+			
+			cancel = {}
+			
+			allowed_civil_war = {
+				always = yes
+			}
+			
+			removal_cost = -1
+			
+			modifier = {
+				custom_modifier_tooltip = hidden_base_tt
+				imperial_drift = 0.05
+			}
+			rule = {
+				can_access_market = no
+			}
+		}
+		kar_wookiee_toughness = {
+			picture = wookiee_toughness
+			
+			allowed = {
+			
+			}
+			
+			available = {}
+			
+			cancel = {}
+			
+			allowed_civil_war = {
+				always = yes
+			}
+			
+			removal_cost = -1
+			
+			modifier = {
+				army_strength_factor = 0.15
+			}
+		}
+	###LAND
+		kar_exhausted_militia = {
+			picture = exhausted_militia
+			
+			allowed = {
+			
+			}
+			
+			available = {}
+			
+			cancel = {}
+			
+			allowed_civil_war = {
+				always = yes
+			}
+			
+			removal_cost = -1
+			
+			modifier = {
+				army_org_factor = -0.1
+				max_dig_in_factor = -0.15
+				supply_consumption_factor = 0.1
+				land_doctrine_cost_factor = 0.2
+			}
+		}
+		kar_exhausted_militia_2 = {
+			picture = exhausted_militia
+			
+			allowed = {
+			
+			}
+			
+			available = {}
+			
+			cancel = {}
+			
+			allowed_civil_war = {
+				always = yes
+			}
+			
+			removal_cost = -1
+			
+			modifier = {
+				army_org_factor = -0.1
+				max_dig_in_factor = -0.15
+				supply_consumption_factor = 0.1
+				land_doctrine_cost_factor = 0.2
+			}
+		}
+	###NAVY
+	
+	###AIR
+		kar_shadowed_airforce = {
+			picture = shadowed_airforce
+			
+			allowed = {
+			
+			}
+			
+			available = {}
+			
+			cancel = {}
+			
+			allowed_civil_war = {
+				always = yes
+			}
+			
+			removal_cost = -1
+			
+			modifier = {
+				air_ace_generation_chance_factor = -0.1
+				air_superiority_bonus_in_combat = -0.2
+				air_doctrine_cost_factor = 0.15
+				air_nav_efficiency = -0.1
+				air_night_penalty = -0.25
+				air_weather_penalty = 0.1
+				air_accidents_factor = 0.1
+			}
+		}
+		kar_shadowed_airforce_2 = {
+			picture = shadowed_airforce
+			
+			allowed = {
+			
+			}
+			
+			available = {}
+			
+			cancel = {}
+			
+			allowed_civil_war = {
+				always = yes
+			}
+			
+			removal_cost = -1
+			
+			modifier = {
+				air_ace_generation_chance_factor = -0.05
+				air_superiority_bonus_in_combat = -0.1
+				air_doctrine_cost_factor = 0.1
+				air_night_penalty = -0.25
+				air_weather_penalty = 0.05
+				air_accidents_factor = 0.05
+			}
+		}
+	###INDUSTRY
+		kar_hidden_industry = {
+			picture = hidden_industry
+			
+			allowed = {
+			
+			}
+			
+			available = {}
+			
+			cancel = {}
+			
+			allowed_civil_war = {
+				always = yes
+			}
+			
+			removal_cost = -1
+			
+			modifier = {
+				production_speed_buildings_factor = -0.3
+				industry_air_damage_factor = 0.25
+				production_factory_efficiency_gain_factor = -0.15
+				production_factory_max_efficiency_factor = -0.1
+				production_lack_of_resource_penalty_factor = 0.1
+			}
+		}
+		
+	###POLITICAL
+		kar_life_day = {
+			picture = life_day
+		
+			allowed = {}
+			available = {}
+			cancel = {}
+		
+			allowed_civil_war = {
+				always = yes
+			}
+		
+			removal_cost = -1
+		
+			modifier = {
+				political_power_gain = 0.15
+				stability_weekly = 0.02
+			}
+		}
+		kar_question_of_leadership = {
+			picture = question_of_leadership
+			
+			allowed = {
+			
+			}
+			
+			available = {}
+			
+			cancel = {}
+			
+			allowed_civil_war = {
+				always = yes
+			}
+			
+			removal_cost = -1
+			
+			modifier = {
+				defensive_war_stability_factor = -0.25
+				political_power_cost = 0.6
+				stability_weekly = -0.01
+				surrender_limit = -0.25
+			}
+		}
+		kar_uniting_the_tribes = {
+			picture = uniting_the_tribes
+			
+			allowed = {
+			
+			}
+			
+			available = {}
+			
+			cancel = {}
+			
+			allowed_civil_war = {
+				always = yes
+			}
+			
+			removal_cost = -1
+			
+			modifier = {
+				defensive_war_stability_factor = -0.10
+				political_power_cost = 0.4
+				stability_weekly = -0.005
+				surrender_limit = -0.15
+			}
+		}
+		kar_government_of_liberation = {
+			picture = government_of_liberation
+		
+			allowed = {}
+			available = {}
+			cancel = {
+				NOT = {
+					has_government = radical
+				}
+			}
+		
+			allowed_civil_war = {
+				always = yes
+			}
+		
+			removal_cost = -1
+		
+			modifier = {
+				conscription_factor = 0.15
+				stability_weekly_factor = -0.01
+				weekly_casualties_war_support = 0.005
+				weekly_bombing_war_support = 0.005
+				defensive_war_stability_factor = 0.5
+				offensive_war_stability_factor = 0.5
+				experience_gain_army = 0.05
+				army_advisor_cost_factor = -0.15
+				experience_loss_factor = -0.30
+				radical_drift = 0.15
+				org_loss_at_low_org_factor = -0.15
+			}
+		}
+		kar_irregular_government = {
+			picture = irregular_government
+		
+			allowed = {}
+			available = {}
+			cancel = {
+				NOT = {
+					has_government = radical
+				}
+			}
+		
+			allowed_civil_war = {
+				always = yes
+			}
+		
+			removal_cost = -1
+		
+			modifier = {
+				army_advisor_cost_factor = -0.1
+				experience_loss_factor = -0.15
+			}
+		}
+		kar_radicalized_clans = {
+			picture = irregular_government
+		
+			allowed = {}
+			available = {}
+			cancel = {
+				NOT = {
+					has_government = radical
+				}
+			}
+		
+			allowed_civil_war = {
+				always = yes
+			}
+		
+			removal_cost = -1
+		
+			modifier = {
+				army_advisor_cost_factor = -0.15
+				experience_loss_factor = -0.30
+			}
+		}
+		kar_counter_imperials = {
+			picture = counter_imperials
+		
+			allowed = {}
+			available = {}
+			cancel = {
+				NOT = {
+					has_government = radical
+				}
+			}
+		
+			allowed_civil_war = {
+				always = yes
+			}
+		
+			removal_cost = -1
+		
+			modifier = {
+				conscription_factor = 0.10
+				org_loss_at_low_org_factor = -0.05
+				radical_drift = 0.1
+			}
+		}
+		kar_end_the_exiles = {
+			picture = return_of_the_exiles
+		
+			allowed = {}
+			available = {}
+			cancel = {
+				NOT = {
+					has_government = radical
+				}
+			}
+		
+			allowed_civil_war = {
+				always = yes
+			}
+		
+			removal_cost = -1
+		
+			modifier = {
+				conscription_factor = 0.15
+				org_loss_at_low_org_factor = -0.1
+				radical_drift = 0.15
+			}
+		}
+		kar_drafting_a_constitution = {
+			picture = drafting_a_constitution
+		
+			allowed = {}
+			available = {}
+			cancel = {
+				NOT = {
+					has_government = republican
+				}
+			}
+		
+			allowed_civil_war = {
+				always = no
+			}
+		
+			removal_cost = -1
+		
+			modifier = {
+				political_power_gain = 0.05
+				stability_weekly = 0.01
+				republican_drift = 0.1
+			}
+		}
+		kar_infant_republic = {
+			picture = infant_republic
+		
+			allowed = {}
+			available = {}
+			cancel = {
+				NOT = {
+					has_government = republican
+				}
+			}
+		
+			allowed_civil_war = {
+				always = no
+			}
+		
+			removal_cost = -1
+		
+			modifier = {
+				political_power_gain = 0.1
+				stability_weekly = 0.02
+				republican_drift = 0.15
+			}
+		}
+		kar_wookiee_republic = {
+			picture = wookie_republic
+		
+			allowed = {}
+			available = {}
+			cancel = {
+				NOT = {
+					has_government = republican
+				}
+			}
+		
+			allowed_civil_war = {
+				always = no
+			}
+		
+			removal_cost = -1
+		
+			modifier = {
+				political_power_gain = 0.15
+				stability_weekly = 0.03
+				republican_drift = 0.20
+				party_popularity_stability_factor = 0.2
+			}
+		}
+		kar_radical_remnants = {
+			picture = radical_remnants
+		
+			allowed = {}
+			available = {}
+			cancel = {
+				NOT = {
+					has_government = republican
+				}
+			}
+		
+			allowed_civil_war = {
+				always = no
+			}
+		
+			removal_cost = -1
+		
+			modifier = {
+				stability_factor = -0.15
+				radical_drift = 0.1
+			}
+		}
+		kar_necessary_government = {
+			picture = necessary_government
+		
+			allowed = {}
+			available = {}
+			cancel = {
+				NOT = {
+					has_government = republican
+				}
+			}
+		
+			allowed_civil_war = {
+				always = no
+			}
+		
+			removal_cost = -1
+		
+			modifier = {
+				stability_factor = 0.05
+				imperial_drift = -0.05
+				political_power_factor = 0.1
+			}
+		}
+		kar_reconcile_with_humanity = {
+			picture = reconcile_with_humanity
+		
+			allowed = {}
+			available = {}
+			cancel = {
+				NOT = {
+					has_government = republican
+				}
+			}
+		
+			allowed_civil_war = {
+				always = no
+			}
+		
+			removal_cost = -1
+		
+			modifier = {
+				stability_factor = 0.1
+				imperial_drift = -0.1
+				political_power_factor = 0.2
+			}
+		}
+		kar_kashyyyk_above_ideology = {
+			picture = kashyyyk_above_ideology
+		
+			allowed = {}
+			available = {}
+			cancel = {
+				NOT = {
+					has_government = republican
+				}
+			}
+		
+			allowed_civil_war = {
+				always = no
+			}
+		
+			removal_cost = -1
+		
+			modifier = {
+				stability_factor = 0.2
+				imperial_drift = -0.15
+				political_power_factor = 0.3
+				command_power_gain = 0.4
+			}
+		}
+		kar_research_boost = {
+			picture = kar_research_bonus
+		
+			allowed = {}
+			available = {}
+		
+			allowed_civil_war = {
+				always = no
+			}
+		
+			removal_cost = -1
+		
+			modifier = {
+				research_speed_factor = 0.2
+			}
+		}
+	}
+}

@@ -1,0 +1,86 @@
+units = {
+	division= {
+		name = "Aurek Gathered Militia"
+		location = 662
+		division_template = "Police Group"
+		start_experience_factor = 0.1
+		start_equipment_factor = 1.0
+	}
+	division= {
+		name = "Besh Gathered Militia"
+		location = 662
+		division_template = "Police Group"
+		start_experience_factor = 0.1
+		start_equipment_factor = 1.0
+	}
+	division= {
+		name = "Cresh Gathered Militia"
+		location = 662
+		division_template = "Police Group"
+		start_experience_factor = 0.1
+		start_equipment_factor = 1.0
+	}
+	division= {
+		name = "Dorn Gathered Militia"
+		location = 662
+		division_template = "Police Group"
+		start_experience_factor = 0.1
+		start_equipment_factor = 1.0
+	}
+	division= {
+		name = "Esk Gathered Militia"
+		location = 662
+		division_template = "Police Group"
+		start_experience_factor = 0.1
+		start_equipment_factor = 1.0
+	}
+	division= {
+		name = "Forn Gathered Militia"
+		location = 662
+		division_template = "Police Group"
+		start_experience_factor = 0.1
+		start_equipment_factor = 1.0
+	}
+	division= {
+		name = "Grek Gathered Militia"
+		location = 662
+		division_template = "Police Group"
+		start_experience_factor = 0.1
+		start_equipment_factor = 1.0
+	}
+	division= {
+		name = "Herf Gathered Militia"
+		location = 662
+		division_template = "Police Group"
+		start_experience_factor = 0.1
+		start_equipment_factor = 1.0
+	}
+	division= {
+		name = "Isk Gathered Militia"
+		location = 662
+		division_template = "Police Group"
+		start_experience_factor = 0.1
+		start_equipment_factor = 1.0
+	}
+	division= {
+		name = "Jenth Gathered Militia"
+		location = 662
+		division_template = "Police Group"
+		start_experience_factor = 0.1
+		start_equipment_factor = 1.0
+	}
+	division= {
+		name = "Krill Gathered Militia"
+		location = 662
+		division_template = "Police Group"
+		start_experience_factor = 0.1
+		start_equipment_factor = 1.0
+	}
+	division= {
+		name = "Leth Gathered Militia"
+		location = 662
+		division_template = "Police Group"
+		start_experience_factor = 0.1
+		start_equipment_factor = 1.0
+	}
+}

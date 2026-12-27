@@ -1,0 +1,175 @@
+units = {
+	fleet = {
+		name = "Nal Hutta Domadyst"
+		naval_base = 572 # Bilbousa
+		task_force = {
+			name = "Bo See'pankpas"
+			location = 572
+			
+			ship = {
+				name = "Mahana Pawa"
+				definition = light_cruiser
+				equipment = {
+					ship_hull_cruiser_1 = {
+						amount = 1
+						owner = HUT
+						version_name = "Ubrikkian Class"
+					}
+				}
+			}
+			
+			ship = {
+				name = "Qunaalac'ybark"
+				definition = light_cruiser
+				equipment = {
+					ship_hull_cruiser_1 = {
+						amount = 1
+						owner = HUT
+						version_name = "Ubrikkian Class"
+					}
+				}
+			}
+
+			ship = {
+				name = "Nudcha"
+				definition = destroyer
+				equipment = {
+					ship_hull_light_1 = {
+						amount = 1
+						owner = HUT
+						version_name = "Crusader Class"
+					}
+				}
+			}			
+			
+			ship = {
+				name = "Gratoog"
+				definition = destroyer
+				equipment = {
+					ship_hull_light_1 = {
+						amount = 1
+						owner = HUT
+						version_name = "Crusader Class"
+					}
+				}
+			}
+
+			ship = {
+				name = "Paakajidik"
+				definition = destroyer
+				equipment = {
+					ship_hull_light_1 = {
+						amount = 1
+						owner = HUT
+						version_name = "Crusader Class"
+					}
+				}
+			}
+
+			ship = {
+				name = "Oonkee Chesko"
+				definition = destroyer
+				equipment = {
+					ship_hull_light_1 = {
+						amount = 1
+						owner = HUT
+						version_name = "Crusader Class"
+					}
+				}
+			}			
+			
+			
+			
+						
+		}
+		
+		task_force = {
+			name = "Bo Ulwan See'dyst"
+			location = 540
+			
+			ship = {
+				name = "Golden Fleece"
+				definition = submarine
+				equipment = {
+					ship_hull_submarine_1 = {
+						amount = 1
+						owner = HUT
+						version_name = "YT-1300 Freighter"
+					}
+				}
+			}
+			
+			ship = {
+				name = "Favor of Fire"
+				definition = submarine
+				equipment = {
+					ship_hull_submarine_1 = {
+						amount = 1
+						owner = HUT
+						version_name = "YT-1300 Freighter"
+					}
+				}
+			}
+
+			ship = {
+				name = "Red Rust"
+				definition = submarine
+				equipment = {
+					ship_hull_submarine_1 = {
+						amount = 1
+						owner = HUT
+						version_name = "YT-1300 Freighter"
+					}
+				}
+			}
+
+			ship = {
+				name = "Pucker-Up Rancor"
+				definition = submarine
+				equipment = {
+					ship_hull_submarine_1 = {
+						amount = 1
+						owner = HUT
+						version_name = "YT-1300 Freighter"
+					}
+				}
+			}			
+		}
+			
+		}	
+
+
+fleet = {
+		name = "Gamorr Ulwandyst"
+		naval_base = 12620 # Gamorr
+		task_force = {
+			name = "Dopa Ulwan See'dyst"
+			location = 12620
+			
+			ship = {
+				name = "Nebuloso"
+				definition = submarine
+				equipment = {
+					ship_hull_submarine_1 = {
+						amount = 1
+						owner = HUT
+						version_name = "YT-1300 Freighter"
+					}
+				}
+			}
+			
+			ship = {
+				name = "Star Fredo"
+				definition = submarine
+				equipment = {
+					ship_hull_submarine_1 = {
+						amount = 1
+						owner = HUT
+						version_name = "YT-1300 Freighter"
+					}
+				}
+			}			
+		}
+			
+		}
+	}

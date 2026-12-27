@@ -1,0 +1,585 @@
+spriteTypes = {
+	
+	
+	#Please note that this file exists solely because culture IDs don't work for this.
+	#It's literally just this.
+	#I don't fucking know why.
+	#I'd make a bug report, but they never responded to my one about air wings
+	#so I'm not gonna waste my damn time.
+	
+	
+	
+	
+	########
+	#Empire#
+	########
+	
+	SpriteType = {
+		name = "GFX_EMP_ship_hull_cruiser_4_medium"
+		texturefile = "gfx/interface/technologies/Vindicator.png"
+	}
+	SpriteType = {
+		name = "GFX_EMP_ship_hull_cruiser_3_medium"
+		texturefile = "gfx/interface/technologies/Gladiator.png"
+	}
+	SpriteType = {
+		name = "GFX_EMP_ship_hull_cruiser_2_medium"
+		texturefile = "gfx/interface/technologies/Arquitens.png"
+	}
+	SpriteType = {
+		name = "GFX_EMP_ship_hull_cruiser_1_medium"
+		texturefile = "gfx/interface/technologies/Carrack.png"
+	}
+
+	SpriteType = {
+		name = "GFX_EMP_ship_hull_cruiser_4_capital_medium"
+		texturefile = "gfx/interface/technologies/Vindicator.png"
+	}
+	SpriteType = {
+		name = "GFX_EMP_ship_hull_cruiser_3_capital_medium"
+		texturefile = "gfx/interface/technologies/Gladiator.png"
+	}
+	SpriteType = {
+		name = "GFX_EMP_ship_hull_cruiser_2_capital_medium"
+		texturefile = "gfx/interface/technologies/Arquitens.png"
+	}
+	SpriteType = {
+		name = "GFX_EMP_ship_hull_cruiser_1_capital_medium"
+		texturefile = "gfx/interface/technologies/Carrack.png"
+	}
+	
+	#Guess what time it is...Imperial puppets time!
+	#Wooooooo!!!!
+	
+	#####################
+	#Outer Rim Authority#
+	#####################
+	
+	SpriteType = {
+		name = "GFX_ORA_ship_hull_cruiser_4_medium"
+		texturefile = "gfx/interface/technologies/Vindicator.png"
+	}
+	SpriteType = {
+		name = "GFX_ORA_ship_hull_cruiser_3_medium"
+		texturefile = "gfx/interface/technologies/Nebulon-EC_Henry.png"
+	}
+	SpriteType = {
+		name = "GFX_ORA_ship_hull_cruiser_2_medium"
+		texturefile = "gfx/interface/technologies/Arquitens.png"
+	}
+	SpriteType = {
+		name = "GFX_ORA_ship_hull_cruiser_1_medium"
+		texturefile = "gfx/interface/technologies/Carrack.png"
+	}
+
+	SpriteType = {
+		name = "GFX_ORA_ship_hull_cruiser_4_capital_medium"
+		texturefile = "gfx/interface/technologies/Vindicator.png"
+	}
+	SpriteType = {
+		name = "GFX_ORA_ship_hull_cruiser_3_capital_medium"
+		texturefile = "gfx/interface/technologies/Nebulon-EC_Henry.png"
+	}
+	SpriteType = {
+		name = "GFX_ORA_ship_hull_cruiser_2_capital_medium"
+		texturefile = "gfx/interface/technologies/Arquitens.png"
+	}
+	SpriteType = {
+		name = "GFX_ORA_ship_hull_cruiser_1_capital_medium"
+		texturefile = "gfx/interface/technologies/Carrack.png"
+	}
+	
+	######
+	#Kota#
+	######
+	
+	SpriteType = {
+		name = "GFX_KOT_ship_hull_cruiser_1_medium"
+		texturefile = "gfx/interface/technologies/Pelta_Frigate.png"
+	}
+	SpriteType = {
+		name = "GFX_KOT_ship_hull_cruiser_2_medium"
+		texturefile = "gfx/interface/technologies/Dreadnought_Cruiser.png"
+	}
+	SpriteType = {
+		name = "GFX_KOT_ship_hull_cruiser_3_medium"
+		texturefile = "gfx/interface/technologies/Nebulon_B.png"
+	}
+	SpriteType = {
+		name = "GFX_KOT_ship_hull_cruiser_4_medium"
+		texturefile = "gfx/interface/technologies/Dreadnought_Frigate.png"
+	}
+	
+	SpriteType = {
+		name = "GFX_KOT_ship_hull_cruiser_1_capital_medium"
+		texturefile = "gfx/interface/technologies/Pelta_Frigate.png"
+	}
+	SpriteType = {
+		name = "GFX_KOT_ship_hull_cruiser_2_capital_medium"
+		texturefile = "gfx/interface/technologies/Dreadnought_Cruiser.png"
+	}
+	SpriteType = {
+		name = "GFX_KOT_ship_hull_cruiser_3_capital_medium"
+		texturefile = "gfx/interface/technologies/Nebulon_B.png"
+	}
+	SpriteType = {
+		name = "GFX_KOT_ship_hull_cruiser_4_capital_medium"
+		texturefile = "gfx/interface/technologies/Dreadnought_Frigate.png"
+	}
+	
+	##########
+	#Alderaan#
+	##########
+	
+	SpriteType = {
+		name = "GFX_ALD_ship_hull_cruiser_1_medium"
+		texturefile = "gfx/interface/technologies/Pelta_Frigate.png"
+	}
+	SpriteType = {
+		name = "GFX_ALD_ship_hull_cruiser_2_medium"
+		texturefile = "gfx/interface/technologies/Dreadnought_Cruiser.png"
+	}
+	SpriteType = {
+		name = "GFX_ALD_ship_hull_cruiser_3_medium"
+		texturefile = "gfx/interface/technologies/Nebulon_B.png"
+	}
+	SpriteType = {
+		name = "GFX_ALD_ship_hull_cruiser_4_medium"
+		texturefile = "gfx/interface/technologies/Dreadnought_Frigate.png"
+	}
+	
+	SpriteType = {
+		name = "GFX_ALD_ship_hull_cruiser_1_capital_medium"
+		texturefile = "gfx/interface/technologies/Pelta_Frigate.png"
+	}
+	SpriteType = {
+		name = "GFX_ALD_ship_hull_cruiser_2_capital_medium"
+		texturefile = "gfx/interface/technologies/Dreadnought_Cruiser.png"
+	}
+	SpriteType = {
+		name = "GFX_ALD_ship_hull_cruiser_3_capital_medium"
+		texturefile = "gfx/interface/technologies/Nebulon_B.png"
+	}
+	SpriteType = {
+		name = "GFX_ALD_ship_hull_cruiser_4_capital_medium"
+		texturefile = "gfx/interface/technologies/Dreadnought_Frigate.png"
+	}
+	
+	##########
+	#Corellia#
+	##########
+	
+	SpriteType = {
+		name = "GFX_COR_ship_hull_cruiser_1_medium"
+		texturefile = "gfx/interface/technologies/Pelta_Frigate.png"
+	}
+	SpriteType = {
+		name = "GFX_COR_ship_hull_cruiser_2_medium"
+		texturefile = "gfx/interface/technologies/Dreadnought_Cruiser.png"
+	}
+	SpriteType = {
+		name = "GFX_COR_ship_hull_cruiser_3_medium"
+		texturefile = "gfx/interface/technologies/Nebulon_B.png"
+	}
+	SpriteType = {
+		name = "GFX_COR_ship_hull_cruiser_4_medium"
+		texturefile = "gfx/interface/technologies/Dreadnought_Frigate.png"
+	}
+	
+	SpriteType = {
+		name = "GFX_COR_ship_hull_cruiser_1_capital_medium"
+		texturefile = "gfx/interface/technologies/Pelta_Frigate.png"
+	}
+	SpriteType = {
+		name = "GFX_COR_ship_hull_cruiser_2_capital_medium"
+		texturefile = "gfx/interface/technologies/Dreadnought_Cruiser.png"
+	}
+	SpriteType = {
+		name = "GFX_COR_ship_hull_cruiser_3_capital_medium"
+		texturefile = "gfx/interface/technologies/Nebulon_B.png"
+	}
+	SpriteType = {
+		name = "GFX_COR_ship_hull_cruiser_4_capital_medium"
+		texturefile = "gfx/interface/technologies/Dreadnought_Frigate.png"
+	}
+	
+	##############
+	#Spectre Cell#
+	##############
+	
+	SpriteType = {
+		name = "GFX_SPE_ship_hull_cruiser_1_medium"
+		texturefile = "gfx/interface/technologies/Pelta_Frigate.png"
+	}
+	SpriteType = {
+		name = "GFX_SPE_ship_hull_cruiser_2_medium"
+		texturefile = "gfx/interface/technologies/Dreadnought_Cruiser.png"
+	}
+	SpriteType = {
+		name = "GFX_SPE_ship_hull_cruiser_3_medium"
+		texturefile = "gfx/interface/technologies/Nebulon_B.png"
+	}
+	SpriteType = {
+		name = "GFX_SPE_ship_hull_cruiser_4_medium"
+		texturefile = "gfx/interface/technologies/Dreadnought_Frigate.png"
+	}
+	
+	SpriteType = {
+		name = "GFX_SPE_ship_hull_cruiser_1_capital_medium"
+		texturefile = "gfx/interface/technologies/Pelta_Frigate.png"
+	}
+	SpriteType = {
+		name = "GFX_SPE_ship_hull_cruiser_2_capital_medium"
+		texturefile = "gfx/interface/technologies/Dreadnought_Cruiser.png"
+	}
+	SpriteType = {
+		name = "GFX_SPE_ship_hull_cruiser_3_capital_medium"
+		texturefile = "gfx/interface/technologies/Nebulon_B.png"
+	}
+	SpriteType = {
+		name = "GFX_SPE_ship_hull_cruiser_4_capital_medium"
+		texturefile = "gfx/interface/technologies/Dreadnought_Frigate.png"
+	}
+	
+	#########
+	#Sullust#
+	#########
+	
+	SpriteType = {
+		name = "GFX_SUL_ship_hull_cruiser_4_medium"
+		texturefile = "gfx/interface/technologies/Vindicator.png"
+	}
+	SpriteType = {
+		name = "GFX_SUL_ship_hull_cruiser_3_medium"
+		texturefile = "gfx/interface/technologies/Gladiator.png"
+	}
+	SpriteType = {
+		name = "GFX_SUL_ship_hull_cruiser_2_medium"
+		texturefile = "gfx/interface/technologies/Arquitens.png"
+	}
+	SpriteType = {
+		name = "GFX_SUL_ship_hull_cruiser_1_medium"
+		texturefile = "gfx/interface/technologies/Carrack.png"
+	}
+
+	SpriteType = {
+		name = "GFX_SUL_ship_hull_cruiser_4_capital_medium"
+		texturefile = "gfx/interface/technologies/Vindicator.png"
+	}
+	SpriteType = {
+		name = "GFX_SUL_ship_hull_cruiser_3_capital_medium"
+		texturefile = "gfx/interface/technologies/Gladiator.png"
+	}
+	SpriteType = {
+		name = "GFX_SUL_ship_hull_cruiser_2_capital_medium"
+		texturefile = "gfx/interface/technologies/Arquitens.png"
+	}
+	SpriteType = {
+		name = "GFX_SUL_ship_hull_cruiser_1_capital_medium"
+		texturefile = "gfx/interface/technologies/Carrack.png"
+	}
+	
+	########
+	#Kamino#
+	########
+	
+	SpriteType = {
+		name = "GFX_KAM_ship_hull_cruiser_4_medium"
+		texturefile = "gfx/interface/technologies/Vindicator.png"
+	}
+	SpriteType = {
+		name = "GFX_KAM_ship_hull_cruiser_3_medium"
+		texturefile = "gfx/interface/technologies/Gladiator.png"
+	}
+	SpriteType = {
+		name = "GFX_KAM_ship_hull_cruiser_2_medium"
+		texturefile = "gfx/interface/technologies/Arquitens.png"
+	}
+	SpriteType = {
+		name = "GFX_KAM_ship_hull_cruiser_1_medium"
+		texturefile = "gfx/interface/technologies/Carrack.png"
+	}
+
+	SpriteType = {
+		name = "GFX_KAM_ship_hull_cruiser_4_capital_medium"
+		texturefile = "gfx/interface/technologies/Vindicator.png"
+	}
+	SpriteType = {
+		name = "GFX_KAM_ship_hull_cruiser_3_capital_medium"
+		texturefile = "gfx/interface/technologies/Gladiator.png"
+	}
+	SpriteType = {
+		name = "GFX_KAM_ship_hull_cruiser_2_capital_medium"
+		texturefile = "gfx/interface/technologies/Arquitens.png"
+	}
+	SpriteType = {
+		name = "GFX_KAM_ship_hull_cruiser_1_capital_medium"
+		texturefile = "gfx/interface/technologies/Carrack.png"
+	}
+	
+	##########
+	#Kashyyyk#
+	##########
+	
+	SpriteType = {
+		name = "GFX_KAE_ship_hull_cruiser_4_medium"
+		texturefile = "gfx/interface/technologies/Vindicator.png"
+	}
+	SpriteType = {
+		name = "GFX_KAE_ship_hull_cruiser_3_medium"
+		texturefile = "gfx/interface/technologies/Gladiator.png"
+	}
+	SpriteType = {
+		name = "GFX_KAE_ship_hull_cruiser_2_medium"
+		texturefile = "gfx/interface/technologies/Arquitens.png"
+	}
+	SpriteType = {
+		name = "GFX_KAE_ship_hull_cruiser_1_medium"
+		texturefile = "gfx/interface/technologies/Carrack.png"
+	}
+
+	SpriteType = {
+		name = "GFX_KAE_ship_hull_cruiser_4_capital_medium"
+		texturefile = "gfx/interface/technologies/Vindicator.png"
+	}
+	SpriteType = {
+		name = "GFX_KAE_ship_hull_cruiser_3_capital_medium"
+		texturefile = "gfx/interface/technologies/Gladiator.png"
+	}
+	SpriteType = {
+		name = "GFX_KAE_ship_hull_cruiser_2_capital_medium"
+		texturefile = "gfx/interface/technologies/Arquitens.png"
+	}
+	SpriteType = {
+		name = "GFX_KAE_ship_hull_cruiser_1_capital_medium"
+		texturefile = "gfx/interface/technologies/Carrack.png"
+	}
+	
+	#########
+	#Ryloth#
+	#########
+	
+	SpriteType = {
+		name = "GFX_RYE_ship_hull_cruiser_4_medium"
+		texturefile = "gfx/interface/technologies/Vindicator.png"
+	}
+	SpriteType = {
+		name = "GFX_RYE_ship_hull_cruiser_3_medium"
+		texturefile = "gfx/interface/technologies/Gladiator.png"
+	}
+	SpriteType = {
+		name = "GFX_RYE_ship_hull_cruiser_2_medium"
+		texturefile = "gfx/interface/technologies/Arquitens.png"
+	}
+	SpriteType = {
+		name = "GFX_RYE_ship_hull_cruiser_1_medium"
+		texturefile = "gfx/interface/technologies/Carrack.png"
+	}
+
+	SpriteType = {
+		name = "GFX_RYE_ship_hull_cruiser_4_capital_medium"
+		texturefile = "gfx/interface/technologies/Vindicator.png"
+	}
+	SpriteType = {
+		name = "GFX_RYE_ship_hull_cruiser_3_capital_medium"
+		texturefile = "gfx/interface/technologies/Gladiator.png"
+	}
+	SpriteType = {
+		name = "GFX_RYE_ship_hull_cruiser_2_capital_medium"
+		texturefile = "gfx/interface/technologies/Arquitens.png"
+	}
+	SpriteType = {
+		name = "GFX_RYE_ship_hull_cruiser_1_capital_medium"
+		texturefile = "gfx/interface/technologies/Carrack.png"
+	}
+	
+	#########
+	#Lothal#
+	#########
+	
+	SpriteType = {
+		name = "GFX_LOT_ship_hull_cruiser_4_medium"
+		texturefile = "gfx/interface/technologies/Vindicator.png"
+	}
+	SpriteType = {
+		name = "GFX_LOT_ship_hull_cruiser_3_medium"
+		texturefile = "gfx/interface/technologies/Gladiator.png"
+	}
+	SpriteType = {
+		name = "GFX_LOT_ship_hull_cruiser_2_medium"
+		texturefile = "gfx/interface/technologies/Arquitens.png"
+	}
+	SpriteType = {
+		name = "GFX_LOT_ship_hull_cruiser_1_medium"
+		texturefile = "gfx/interface/technologies/Carrack.png"
+	}
+
+	SpriteType = {
+		name = "GFX_LOT_ship_hull_cruiser_4_capital_medium"
+		texturefile = "gfx/interface/technologies/Vindicator.png"
+	}
+	SpriteType = {
+		name = "GFX_LOT_ship_hull_cruiser_3_capital_medium"
+		texturefile = "gfx/interface/technologies/Gladiator.png"
+	}
+	SpriteType = {
+		name = "GFX_LOT_ship_hull_cruiser_2_capital_medium"
+		texturefile = "gfx/interface/technologies/Arquitens.png"
+	}
+	SpriteType = {
+		name = "GFX_LOT_ship_hull_cruiser_1_capital_medium"
+		texturefile = "gfx/interface/technologies/Carrack.png"
+	}
+	
+	########
+	#Scarif#
+	########
+	
+	SpriteType = {
+		name = "GFX_SCA_ship_hull_cruiser_4_medium"
+		texturefile = "gfx/interface/technologies/Vindicator.png"
+	}
+	SpriteType = {
+		name = "GFX_SCA_ship_hull_cruiser_3_medium"
+		texturefile = "gfx/interface/technologies/Gladiator.png"
+	}
+	SpriteType = {
+		name = "GFX_SCA_ship_hull_cruiser_2_medium"
+		texturefile = "gfx/interface/technologies/Arquitens.png"
+	}
+	SpriteType = {
+		name = "GFX_SCA_ship_hull_cruiser_1_medium"
+		texturefile = "gfx/interface/technologies/Carrack.png"
+	}
+
+	SpriteType = {
+		name = "GFX_SCA_ship_hull_cruiser_4_capital_medium"
+		texturefile = "gfx/interface/technologies/Vindicator.png"
+	}
+	SpriteType = {
+		name = "GFX_SCA_ship_hull_cruiser_3_capital_medium"
+		texturefile = "gfx/interface/technologies/Gladiator.png"
+	}
+	SpriteType = {
+		name = "GFX_SCA_ship_hull_cruiser_2_capital_medium"
+		texturefile = "gfx/interface/technologies/Arquitens.png"
+	}
+	SpriteType = {
+		name = "GFX_SCA_ship_hull_cruiser_1_capital_medium"
+		texturefile = "gfx/interface/technologies/Carrack.png"
+	}
+	
+	########
+	#Cato Neimoidia#
+	########
+	
+	SpriteType = {
+		name = "GFX_FED_ship_hull_cruiser_4_medium"
+		texturefile = "gfx/interface/technologies/Vindicator.png"
+	}
+	SpriteType = {
+		name = "GFX_FED_ship_hull_cruiser_3_medium"
+		texturefile = "gfx/interface/technologies/Gladiator.png"
+	}
+	SpriteType = {
+		name = "GFX_FED_ship_hull_cruiser_2_medium"
+		texturefile = "gfx/interface/technologies/Arquitens.png"
+	}
+	SpriteType = {
+		name = "GFX_FED_ship_hull_cruiser_1_medium"
+		texturefile = "gfx/interface/technologies/Carrack.png"
+	}
+
+	SpriteType = {
+		name = "GFX_FED_ship_hull_cruiser_4_capital_medium"
+		texturefile = "gfx/interface/technologies/Vindicator.png"
+	}
+	SpriteType = {
+		name = "GFX_FED_ship_hull_cruiser_3_capital_medium"
+		texturefile = "gfx/interface/technologies/Gladiator.png"
+	}
+	SpriteType = {
+		name = "GFX_FED_ship_hull_cruiser_2_capital_medium"
+		texturefile = "gfx/interface/technologies/Arquitens.png"
+	}
+	SpriteType = {
+		name = "GFX_FED_ship_hull_cruiser_1_capital_medium"
+		texturefile = "gfx/interface/technologies/Carrack.png"
+	}
+	
+	########
+	#Mandalore#
+	########
+	
+	SpriteType = {
+		name = "GFX_MDP_ship_hull_cruiser_4_medium"
+		texturefile = "gfx/interface/technologies/Vindicator.png"
+	}
+	SpriteType = {
+		name = "GFX_MDP_ship_hull_cruiser_3_medium"
+		texturefile = "gfx/interface/technologies/Gladiator.png"
+	}
+	SpriteType = {
+		name = "GFX_MDP_ship_hull_cruiser_2_medium"
+		texturefile = "gfx/interface/technologies/Arquitens.png"
+	}
+	SpriteType = {
+		name = "GFX_MDP_ship_hull_cruiser_1_medium"
+		texturefile = "gfx/interface/technologies/Carrack.png"
+	}
+
+	SpriteType = {
+		name = "GFX_MDP_ship_hull_cruiser_4_capital_medium"
+		texturefile = "gfx/interface/technologies/Vindicator.png"
+	}
+	SpriteType = {
+		name = "GFX_MDP_ship_hull_cruiser_3_capital_medium"
+		texturefile = "gfx/interface/technologies/Gladiator.png"
+	}
+	SpriteType = {
+		name = "GFX_MDP_ship_hull_cruiser_2_capital_medium"
+		texturefile = "gfx/interface/technologies/Arquitens.png"
+	}
+	SpriteType = {
+		name = "GFX_MDP_ship_hull_cruiser_1_capital_medium"
+		texturefile = "gfx/interface/technologies/Carrack.png"
+	}
+	
+	#####
+	#DSW#
+	#####
+	
+	SpriteType = {
+		name = "GFX_ZZZ_ship_hull_cruiser_4_medium"
+		texturefile = "gfx/interface/technologies/Quark_Star.png"
+	}
+	SpriteType = {
+		name = "GFX_ZZZ_ship_hull_cruiser_3_medium"
+		texturefile = "gfx/interface/technologies/Bellicose.png"
+	}
+	SpriteType = {
+		name = "GFX_ZZZ_ship_hull_cruiser_2_medium"
+		texturefile = "gfx/interface/technologies/Arquitens.png"
+	}
+	SpriteType = {
+		name = "GFX_ZZZ_ship_hull_cruiser_1_medium"
+		texturefile = "gfx/interface/technologies/Carrack.png"
+	}
+
+	SpriteType = {
+		name = "GFX_ZZZ_ship_hull_cruiser_4_capital_medium"
+		texturefile = "gfx/interface/technologies/Quark_Star.png"
+	}
+	SpriteType = {
+		name = "GFX_ZZZ_ship_hull_cruiser_3_capital_medium"
+		texturefile = "gfx/interface/technologies/Bellicose.png"
+	}
+	SpriteType = {
+		name = "GFX_ZZZ_ship_hull_cruiser_2_capital_medium"
+		texturefile = "gfx/interface/technologies/Arquitens.png"
+	}
+	SpriteType = {
+		name = "GFX_ZZZ_ship_hull_cruiser_1_capital_medium"
+		texturefile = "gfx/interface/technologies/Carrack.png"
+	}
+}

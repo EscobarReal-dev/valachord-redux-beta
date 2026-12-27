@@ -1,0 +1,124 @@
+
+# is_diplomatic_action_valid_TOKEN can be used for diplo action validity checks. if not valid it won't appear
+# scope is target country
+# from is action initatior country
+
+# in some cases this trigger is checked for only initatior country, in that case both from & this is same
+
+VALA_isnt_unclaimed_territories = {
+	custom_trigger_tooltip = {
+		tooltip = VALA_isnt_unclaimed_territories_tt
+		NOT = {
+			has_country_flag = unclaimed_territories	
+			FROM = { has_country_flag = unclaimed_territories}
+		}
+	}
+}
+
+is_diplomatic_action_valid_stage_coup = {
+	NOT = { 
+		has_dlc = "La Resistance" # we have operation for it
+		has_country_flag = unclaimed_territories	
+		FROM = { has_country_flag = unclaimed_territories}
+	} 
+}
+
+is_diplomatic_action_valid_boost_party_popularity = {
+	NOT = {
+		has_dlc = "La Resistance" # we have operation for it
+		has_country_flag = unclaimed_territories	
+		FROM = { has_country_flag = unclaimed_territories}
+	} 
+}
+is_diplomatic_action_valid_declare_war = {
+	VALA_isnt_unclaimed_territories = yes
+}
+is_diplomatic_action_valid_embargo = {
+	VALA_isnt_unclaimed_territories = yes
+}
+is_diplomatic_action_valid_docking_rights = {
+	VALA_isnt_unclaimed_territories = yes
+}
+is_diplomatic_action_valid_generate_wargoal = {
+	VALA_isnt_unclaimed_territories = yes
+}
+#is_diplomatic_action_valid_revoke_guarantee = { #error log demands that this does not exist
+#	VALA_isnt_unclaimed_territories = yes
+#}
+#is_diplomatic_action_valid_milacc = {
+#	VALA_isnt_unclaimed_territories = yes
+#}
+#is_diplomatic_action_valid_offer_milacc = {
+#	VALA_isnt_unclaimed_territories = yes
+#}
+is_diplomatic_action_valid_non_aggression_pact = {
+	VALA_isnt_unclaimed_territories = yes
+}
+is_diplomatic_action_valid_improve_relation = {
+	VALA_isnt_unclaimed_territories = yes
+}
+is_diplomatic_action_valid_offer_docking_rights = {
+	VALA_isnt_unclaimed_territories = yes
+}
+is_diplomatic_action_valid_lend_lease = {
+	VALA_isnt_unclaimed_territories = yes
+}
+
+is_diplomatic_action_valid_guarantee = {
+	VALA_isnt_unclaimed_territories = yes
+}
+is_diplomatic_action_valid_incoming_lend_lease = {
+	VALA_isnt_unclaimed_territories = yes
+}
+is_diplomatic_action_valid_request_licensed_production = {
+	VALA_isnt_unclaimed_territories = yes
+}
+is_diplomatic_action_valid_leave_faction = {
+	VALA_isnt_unclaimed_territories = yes
+}
+is_diplomatic_action_valid_assume_faction_leadership = {
+	VALA_isnt_unclaimed_territories = yes
+}
+is_diplomatic_action_valid_kick_from_faction = {
+	VALA_isnt_unclaimed_territories = yes
+}
+is_diplomatic_action_valid_send_attache = {
+	VALA_isnt_unclaimed_territories = yes
+}
+is_diplomatic_action_valid_join_faction = {
+	VALA_isnt_unclaimed_territories = yes
+}
+is_diplomatic_action_valid_create_faction = {
+	VALA_isnt_unclaimed_territories = yes
+}
+is_diplomatic_action_valid_offer_join_faction = {
+	VALA_isnt_unclaimed_territories = yes
+}
+is_diplomatic_action_valid_request_access_to_licence_production = {
+	VALA_isnt_unclaimed_territories = yes
+}
+
+is_diplomatic_action_valid_request_foreign_manpower = {
+	VALA_isnt_unclaimed_territories = yes
+}
+#is_diplomatic_action_valid_request_forces = {
+#	VALA_isnt_unclaimed_territories = yes
+#}
+#is_diplomatic_action_valid_expeditionary_force = {
+#	VALA_isnt_unclaimed_territories = yes
+#}
+is_diplomatic_action_valid_call_allies = {
+	VALA_isnt_unclaimed_territories = yes
+}
+is_diplomatic_action_valid_join_allies = {
+	VALA_isnt_unclaimed_territories = yes
+}
+#is_diplomatic_action_valid_request_expeditionary_force = {
+#	VALA_isnt_unclaimed_territories = yes
+#}
+is_diplomatic_action_valid_send_expeditionary_force = {
+	VALA_isnt_unclaimed_territories = yes
+}
+#is_diplomatic_action_valid_return_expeditionary_force = {
+#	VALA_isnt_unclaimed_territories = yes
+#}

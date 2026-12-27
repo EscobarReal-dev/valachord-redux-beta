@@ -1,0 +1,285 @@
+MANDO_win_civil_war = {
+	allowed = {
+		OR = {
+			original_tag = MDP
+			original_tag = MND
+			original_tag = GRG
+			original_tag = KLV
+			original_tag = KWN
+			original_tag = CRD
+		}
+	}
+	
+	enable = {
+		has_idea = mandalorian_civil_war
+	}
+	abort_when_not_enabled = yes
+	
+	ai_strategy = {
+		type = naval_invasion_focus
+		value = 200
+	}
+	ai_strategy = {
+		type = invasion_unit_request
+		area = mandalore_sector
+		value = 200
+	}
+	ai_strategy = {
+		type = ignore_army_incompetence
+		value = 200
+	}
+}
+
+MANDO_gather_armies = {
+	allowed = {
+		OR = {
+			original_tag = MND
+			original_tag = GRG
+			original_tag = KLV
+			original_tag = KWN
+			original_tag = CRD
+		}
+	}
+	
+	enable = {
+		has_idea = mandalore_civil_war_scars
+		has_army_manpower = {
+			size < 100000
+		}
+	}
+	abort_when_not_enabled = yes
+	
+	ai_strategy = {
+		type = force_build_armies
+		value = 15
+	}
+	ai_strategy = {
+		type = build_army
+		id = infantry_generic
+		value = 200
+	}
+}
+
+MANDO_do_bop = {
+	allowed = {
+		OR = {
+			original_tag = MND
+			original_tag = GRG
+			original_tag = KLV
+			original_tag = KWN
+			original_tag = CRD
+		}
+	}
+	
+	enable = {
+		has_any_power_balance = yes
+	}
+	abort_when_not_enabled = yes
+	
+	ai_strategy = {
+		type = pp_spend_priority
+		id = decision
+		value = 100
+	}
+}
+
+MANDO_paratrooper_research = {
+	allowed = {
+		OR = {
+			original_tag = MND
+			original_tag = GRG
+			original_tag = KLV
+			original_tag = KWN
+			original_tag = CRD
+		}
+	}
+	
+	enable = {
+		NOT = {
+			has_tech = paratroopers
+			OR = { has_tech = improved_transport_plane has_tech = bba_improved_transport_plane }
+		}
+	}
+	abort_when_not_enabled = yes
+	
+	ai_strategy = {
+		type = research_weight_factor
+		id = paratroopers
+		value = 200
+	}
+	
+	ai_strategy = {
+		type = research_weight_factor
+		id = improved_transport_plane
+		value = 200
+	}
+}
+
+MND_beskar_training = {
+	allowed = {
+		original_tag = MND
+	}
+	
+	enable = {
+		has_tech = beskar_tech
+	}
+	abort = {
+		num_battalions_in_states = {
+			count > 15
+			types = { beskar_commando }
+		}
+	}
+	ai_strategy = {
+		type = build_army
+		id = MND_beskar_template
+		value = 50
+	}
+}
+
+CRD_beskar_training = {
+	allowed = {
+		original_tag = CRD
+	}
+	
+	enable = {
+		has_tech = beskar_tech
+	}
+	abort = {
+		num_battalions_in_states = {
+			count > 15
+			types = { beskar_commando }
+		}
+	}
+	
+	ai_strategy = {
+		type = build_army
+		id = CRD_beskar_template
+		value = 50
+	}
+}
+
+GRG_beskar_training = {
+	allowed = {
+		original_tag = GRG
+	}
+	
+	enable = {
+		has_tech = beskar_tech
+	}
+	abort = {
+		num_battalions_in_states = {
+			count > 15
+			types = { beskar_commando }
+		}
+	}
+	
+	ai_strategy = {
+		type = build_army
+		id = GRG_beskar_template
+		value = 50
+	}
+}
+
+KWN_beskar_training = {
+	allowed = {
+		original_tag = KWN
+	}
+	
+	enable = {
+		has_tech = beskar_tech
+	}
+	abort = {
+		num_battalions_in_states = {
+			count > 15
+			types = { beskar_commando }
+		}
+	}
+	
+	ai_strategy = {
+		type = build_army
+		id = KWN_beskar_template
+		value = 50
+	}
+}
+
+KLV_beskar_training = {
+	allowed = {
+		original_tag = KLV
+	}
+	
+	enable = {
+		has_tech = beskar_tech
+	}
+	abort = {
+		num_battalions_in_states = {
+			count > 15
+			types = { beskar_commando }
+		}
+	}
+	
+	ai_strategy = {
+		type = build_army
+		id = KLV_beskar_template
+		value = 50
+	}
+}
+
+MANDO_gunship_production = {
+	allowed = {
+		OR = {
+			original_tag = MND
+			original_tag = GRG
+			original_tag = KLV
+			original_tag = KWN
+			original_tag = CRD
+		}
+	}
+	
+	enable = {
+		OR = { has_tech = early_transport_plane has_tech = bba_early_transport_plane }
+	}
+	abort = {
+		has_equipment = {
+			transport_plane_equipment > 200
+		}
+	}
+	
+	ai_strategy = {
+		type = equipment_variant_production_factor
+		id = transport_plane_equipment
+		value = 200
+	}
+}
+
+CRD_maul_crimson_dawn_invasion = {
+	allowed = { original_tag = CRD }
+	
+	enable = {
+		CRI = { 
+			exists = yes
+		}
+		CRD = {
+			has_completed_focus = CRD_the_darker_lord
+		}
+	}
+	
+	abort = {
+		NOT = { country_exists = CRI }
+	}
+	
+	ai_strategy = {
+		type = contain
+		id = CRI
+		value = 100
+	}
+	ai_strategy = {
+		type = invasion_unit_request
+		tag = CRI
+		value = 100
+	}
+	ai_strategy = {
+		type = invade
+		id = CRI
+		value = 100
+	}
+}

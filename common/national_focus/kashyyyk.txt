@@ -1,0 +1,2030 @@
+#########TO-DO#########
+# prerequisites, available, costs, png - to - dds
+# 
+
+focus_tree = {
+	id = kashyyyk_focus
+	
+	country = {
+		factor = 0
+		modifier = {
+			add = 10
+			tag = KAR
+		}
+	}
+	continuous_focus_position = {
+		x = 80
+		y = 1800
+	}
+	
+	default = no
+###POLITICS TREE
+	focus = {
+		id = kar_life_day
+		icon = GFX_goal_life_day
+		x = 18
+		y = 0
+		#relative_position_id = 
+		 
+		
+		available = {
+			ALWAYS = yes
+		}
+		
+		bypass = {
+		}
+		
+		cost = 1
+		#prerequisite = { }
+
+		cancel_if_invalid = yes
+		continue_if_invalid = no
+		available_if_capitulated = no
+		
+		 
+		select_effect = {
+			add_timed_idea = {
+				idea = kar_life_day
+				days = 35
+			}
+		}
+		completion_reward = {
+			add_political_power = 25
+		}
+	}
+	focus = {
+		id = kar_unite_the_clans
+		icon = GFX_goal_clan_unification
+		x = -1
+		y = 1
+		relative_position_id = kar_life_day
+		 
+		
+		available = {
+			ALWAYS = yes
+		}
+		
+		bypass = {
+		}
+		
+		cost = 5
+		prerequisite = { focus = kar_life_day }
+
+		cancel_if_invalid = yes
+		continue_if_invalid = no
+		available_if_capitulated = no
+		
+		 
+		
+		completion_reward = {
+			remove_ideas = kar_question_of_leadership
+			add_ideas = kar_uniting_the_tribes
+			add_stability = 0.05
+		}
+	}
+	focus = {
+		id = kar_tend_to_the_families
+		icon = GFX_goal_tend_to_the_families
+		x = 1
+		y = 1
+		relative_position_id = kar_life_day
+		 
+		
+		available = {
+			ALWAYS = yes
+		}
+		
+		bypass = {
+		}
+		
+		cost = 5
+		prerequisite = { focus = kar_life_day }
+
+		cancel_if_invalid = yes
+		continue_if_invalid = no
+		available_if_capitulated = no
+		
+		 
+		
+		completion_reward = {
+			add_war_support = 0.05
+			add_stability = 0.10
+		}
+	}
+	focus = {
+		id = kar_assess_the_industry
+		icon = GFX_goal_assess_industry
+		x = 0
+		y = 1
+		relative_position_id = kar_unite_the_clans
+		 
+		
+		available = {
+			ALWAYS = yes
+		}
+		
+		bypass = {
+		}
+		
+		cost = 5
+		prerequisite = { focus = kar_unite_the_clans }
+
+		cancel_if_invalid = yes
+		continue_if_invalid = no
+		available_if_capitulated = no
+		
+		 
+		
+		completion_reward = {
+			hidden_effect = {
+				add_to_variable = {
+					KAR_construction_speed_modifier = 0.05
+				}
+				add_to_variable = {
+					KAR_factory_bomb_damage_modifier = 0.05
+				}
+				add_to_variable = {	
+					KAR_efficiency_gain_modifier = 0.025
+				}
+				add_to_variable = {
+					KAR_efficiency_max_modifier = 0.05
+				}
+				add_to_variable = {
+					KAR_resource_penalty_modifier = -0.025
+				}
+			}
+			custom_effect_tooltip = kar_assess_the_industry_tt
+		}
+	}
+	focus = {
+		id = kar_bolster_the_militia
+		icon = GFX_goal_bolster_militia
+		x = 0
+		y = 1
+		relative_position_id = kar_tend_to_the_families
+		 
+		
+		available = {
+			ALWAYS = yes
+		}
+		
+		bypass = {
+		}
+		
+		cost = 5
+		prerequisite = { focus = kar_tend_to_the_families }
+
+		cancel_if_invalid = yes
+		continue_if_invalid = no
+		available_if_capitulated = no
+		
+		 
+		
+		completion_reward = {
+			remove_dynamic_modifier = { modifier = KAR_exhausted_militia_dynamic_modifier }
+			add_dynamic_modifier = { modifier = KAR_exhausted_militia_dynamic_modifier_2 }
+			add_to_variable = {
+					KAR_war_support_modifier = 0.10
+				}
+			add_to_variable = {
+					KAR_recruiment_speed_modifier = 0.25
+				}
+		}
+	}
+	focus = {
+		id = kar_future_of_the_resistance
+		icon = GFX_goal_future_of_the_resistance
+		x = -1
+		y = 1
+		relative_position_id = kar_bolster_the_militia
+		 
+		
+		available = {
+			ALWAYS = yes
+		}
+		
+		bypass = {
+		}
+		
+		cost = 5
+		prerequisite = { focus = kar_assess_the_industry }
+		prerequisite = { focus = kar_bolster_the_militia }
+
+		cancel_if_invalid = yes
+		continue_if_invalid = no
+		available_if_capitulated = no
+		
+		 
+		
+		completion_reward = {
+			country_event = {
+				id =  kashyyyk.1
+			}
+		}
+	}
+	focus = {
+		id = kar_kashyyyks_place_in_the_galaxy
+		icon = GFX_goal_kashyyyk_galaxy
+		x = 0
+		y = 1
+		relative_position_id = kar_kashyyyk_above_ideology
+		 
+		
+		available = {
+			ALWAYS = yes
+		}
+		
+		bypass = {
+		}
+		
+		cost = 5
+		prerequisite = { focus = kar_kashyyyk_above_ideology focus = kar_government_of_liberation focus = kar_wookiee_republic }
+
+		cancel_if_invalid = yes
+		continue_if_invalid = no
+		available_if_capitulated = no
+		
+		 
+		
+		completion_reward = {
+			add_research_slot = 1
+			add_political_power = 200
+			remove_ideas = kar_kashyyyk_in_chains
+			}
+		}
+	focus = {
+		id = kar_compromise
+		icon = GFX_goal_compromise
+		x = 0
+		y = 2
+		relative_position_id = kar_future_of_the_resistance
+		 
+		
+		available = {
+			ALWAYS = yes
+		}
+		
+		bypass = {
+		}
+		mutually_exclusive = { focus = kar_kerrithrarrs_republic }
+		mutually_exclusive = { focus = kar_tarffuls_radicalism }
+		cost = 0
+		prerequisite = { focus = kar_future_of_the_resistance }
+
+		cancel_if_invalid = yes
+		continue_if_invalid = no
+		available_if_capitulated = no
+		
+		 
+		
+		completion_reward = {
+			add_stability = 0.05
+		}
+	}
+	focus = {
+		id = kar_kerrithrarrs_republic
+		icon = GFX_goal_kerrithrarr
+		x = -4
+		y = 2
+		relative_position_id = kar_future_of_the_resistance
+		 
+		
+		available = {
+			ALWAYS = yes
+		}
+		
+		bypass = {
+		}
+		mutually_exclusive = { focus = kar_compromise }
+		mutually_exclusive = { focus = kar_tarffuls_radicalism }
+		cost = 0
+		prerequisite = { focus = kar_future_of_the_resistance }
+
+		cancel_if_invalid = yes
+		continue_if_invalid = no
+		available_if_capitulated = no
+		
+		 
+		
+		completion_reward = {
+			#retire_character = KAR_tarfful
+			add_ideas = kar_radical_remnants
+			set_politics = {
+				ruling_party = republican
+				elections_allowed = yes
+				last_election = "994.1.1"
+				election_frequency = 48
+				long_name = "The Wroshyr Council"
+				name = "The Wroshyr Council"
+			}
+		}
+	}
+	focus = {
+		id = kar_tarffuls_radicalism
+		icon = GFX_goal_tarfful
+		x = 4
+		y = 2
+		relative_position_id = kar_future_of_the_resistance
+		 
+		
+		available = {
+			ALWAYS = yes
+		}
+		
+		bypass = {
+		}
+		mutually_exclusive = { focus = kar_kerrithrarrs_republic }
+		mutually_exclusive = { focus = kar_compromise }
+		cost = 0
+		prerequisite = { focus = kar_future_of_the_resistance }
+
+		cancel_if_invalid = yes
+		continue_if_invalid = no
+		available_if_capitulated = no
+		
+		 
+		
+		completion_reward = {
+			retire_ideology_leader = republican
+			set_politics = {
+				ruling_party = radical
+				elections_allowed = no
+				last_election = "994.1.1"
+				election_frequency = 48
+				long_name = "Tarfful's Faction"
+				name = "Tarfful's Faction"
+			}
+		}
+	}
+###KERRITHRARRS PATH
+	focus = {
+		id = kar_draft_the_constitution
+		icon = GFX_goal_draft_the_constitution
+		x = 0
+		y = 1
+		relative_position_id = kar_kerrithrarrs_republic
+		 
+		
+		available = {
+			ALWAYS = yes
+		}
+		
+		bypass = {
+		}
+		
+		cost = 5
+		prerequisite = { focus = kar_kerrithrarrs_republic  }
+
+		cancel_if_invalid = yes
+		continue_if_invalid = no
+		available_if_capitulated = no
+		
+		 
+		
+		completion_reward = {
+			add_ideas = kar_drafting_a_constitution
+		}
+	}
+	focus = {
+		id = kar_house_arrest
+		icon = GFX_goal_house_arrest
+		x = -2
+		y = 2
+		relative_position_id = kar_kerrithrarrs_republic
+		 
+		
+		available = {
+			ALWAYS = yes
+		}
+		
+		bypass = {
+		}
+		mutually_exclusive = { focus = kar_pardon_tarfful }
+		cost = 5
+		prerequisite = { focus = kar_kerrithrarrs_republic  }
+
+		cancel_if_invalid = yes
+		continue_if_invalid = no
+		available_if_capitulated = no
+		
+		 
+		
+		completion_reward = {
+			remove_ideas = kar_radical_remnants
+			retire_character = KAR_tarfful
+		}
+	}
+	focus = {
+		id = kar_pardon_tarfful
+		icon = GFX_goal_pardon_tarfful
+		x = -4
+		y = 2
+		relative_position_id = kar_kerrithrarrs_republic
+		 
+		
+		available = {
+			ALWAYS = yes
+		}
+		
+		bypass = {
+		}
+		mutually_exclusive = { focus = kar_house_arrest }
+		cost = 5
+		prerequisite = { focus = kar_kerrithrarrs_republic }
+
+		cancel_if_invalid = yes
+		continue_if_invalid = no
+		available_if_capitulated = no
+		
+		 
+		
+		completion_reward = {
+			remove_ideas = kar_radical_remnants
+			add_stability = -0.10
+		}
+	}
+	focus = {
+		id = kar_a_wookiee_jedi
+		icon = GFX_goal_a_wookiee_jedi
+		x = 1
+		y = 1
+		relative_position_id = kar_pardon_tarfful
+		 
+		
+		available = {
+			ALWAYS = yes
+		}
+		
+		bypass = {
+		}
+		cost = 5
+		prerequisite = { focus = kar_pardon_tarfful focus = kar_house_arrest }
+
+		cancel_if_invalid = yes
+		continue_if_invalid = no
+		available_if_capitulated = no
+		
+		 
+		
+		completion_reward = {
+			country_event = {
+				id =  kashyyyk.2
+			}
+		}
+	}
+	focus = {
+		id = kar_join_the_rebellion
+		icon = GFX_goal_join_the_rebellion
+		x = 2
+		y = 2
+		relative_position_id = kar_kerrithrarrs_republic
+		 
+		
+		available = {
+			ALWAYS = yes
+		}
+		
+		bypass = {
+		}
+		
+		cost = 1
+		prerequisite = { focus = kar_kerrithrarrs_republic focus = kar_compromise }
+
+		cancel_if_invalid = yes
+		continue_if_invalid = no
+		available_if_capitulated = no
+		
+		 
+		
+		completion_reward = {
+			ALD = { add_to_faction = KAR }
+			REB = { add_to_faction = KAR }
+		}
+	}
+	focus = {
+		id = kar_establish_the_republic
+		icon = GFX_goal_establish_the_republic
+		x = 0
+		y = 2
+		relative_position_id = kar_draft_the_constitution
+		 
+		
+		available = {
+			ALWAYS = yes
+		}
+		
+		bypass = {
+		}
+		
+		cost = 5
+		prerequisite = { focus = kar_draft_the_constitution  }
+
+		cancel_if_invalid = yes
+		continue_if_invalid = no
+		available_if_capitulated = no
+		
+		 
+		
+		completion_reward = {
+			remove_ideas = kar_drafting_a_constitution
+			add_ideas = kar_infant_republic
+		}
+	}
+	focus = {
+		id = kar_request_a_fighting_force
+		icon = GFX_goal_request_a_fighting_force
+		x = 0
+		y = 1
+		relative_position_id = kar_join_the_rebellion
+		 
+		
+		available = {
+			ALWAYS = yes
+		}
+		
+		bypass = {
+		}
+		
+		cost = 5
+		prerequisite = { focus = kar_join_the_rebellion  }
+
+		cancel_if_invalid = yes
+		continue_if_invalid = no
+		available_if_capitulated = no
+		
+		 
+		
+		completion_reward = {
+			#ALD_airen_cracken = {
+			#	set_nationality = KAR
+			#}
+			KAR = {
+				add_manpower = 10000
+				add_equipment_to_stockpile = {
+					type = infantry_equipment
+					amount = 5000
+					producer = ALD
+				}
+				add_equipment_to_stockpile = {
+					type = support_equipment
+					amount = 1000
+					producer = ALD
+				}
+			}
+		}
+	}
+	focus = {
+		id = kar_wookiee_republic
+		icon = GFX_goal_a_wookiee_republic
+		x = 0
+		y = 1
+		relative_position_id = kar_establish_the_republic
+		 
+		
+		available = {
+			ALWAYS = yes
+		}
+		
+		bypass = {
+		}
+		
+		cost = 5
+		prerequisite = { focus = kar_request_a_fighting_force }
+		prerequisite = { focus = kar_establish_the_republic }
+		prerequisite = { focus = kar_a_wookiee_jedi }
+		cancel_if_invalid = yes
+		continue_if_invalid = no
+		available_if_capitulated = no
+		
+		 
+		
+		completion_reward = {
+			remove_ideas = kar_infant_republic
+			add_ideas = kar_wookiee_republic
+		}
+	}
+###COMPROMISE PATH
+	focus = {
+		id = kar_neccesary_government
+		icon = GFX_goal_neccesary_government
+		x = 0
+		y = 1
+		relative_position_id = kar_compromise
+		 
+		
+		available = {
+			ALWAYS = yes
+		}
+		
+		bypass = {
+		}
+		cost = 5
+		prerequisite = { focus = kar_compromise  }
+
+		cancel_if_invalid = yes
+		continue_if_invalid = no
+		available_if_capitulated = no
+		
+		 
+		
+		completion_reward = {
+			add_ideas = kar_necessary_government
+		}
+	}
+	focus = {
+		id = kar_reconcile_with_humanity
+		icon = GFX_goal_reconcile_with_humanity
+		x = 0
+		y = 2
+		relative_position_id = kar_neccesary_government
+		 
+		
+		available = {
+			ALWAYS = yes
+		}
+		
+		bypass = {
+		}
+		cost = 5
+		prerequisite = { focus = kar_neccesary_government  }
+
+		cancel_if_invalid = yes
+		continue_if_invalid = no
+		available_if_capitulated = no
+		
+		 
+		
+		completion_reward = {
+			remove_ideas = kar_necessary_government
+			add_ideas = kar_reconcile_with_humanity
+		}
+	}
+	focus = {
+		id = kar_kashyyyk_above_ideology
+		icon = GFX_goal_kashyyyk_above_ideology
+		x = 0
+		y = 1
+		relative_position_id = kar_reconcile_with_humanity
+		 
+		
+		available = {
+			ALWAYS = yes
+		}
+		
+		bypass = {
+		}
+		cost = 5
+		prerequisite = { focus = kar_reconcile_with_humanity  }
+		prerequisite = { focus = kar_sound_the_drum  }
+		prerequisite = { focus = kar_request_a_fighting_force }
+		cancel_if_invalid = yes
+		continue_if_invalid = no
+		available_if_capitulated = no
+		
+		 
+		
+		completion_reward = {
+			remove_ideas = kar_reconcile_with_humanity
+			add_ideas = kar_kashyyyk_above_ideology
+		}
+	}
+###TARFFUL PATH
+	focus = {
+		id = kar_venerate_heroes
+		icon = GFX_goal_venerate_heroes
+		x = -2
+		y = 2
+		relative_position_id = kar_tarffuls_radicalism
+		 
+		
+		available = {
+			ALWAYS = yes
+		}
+		
+		bypass = {
+		}
+		cost = 5
+		prerequisite = { focus = kar_tarffuls_radicalism focus = kar_compromise  }
+
+		cancel_if_invalid = yes
+		continue_if_invalid = no
+		available_if_capitulated = no
+		
+		 
+		
+		completion_reward = {
+			army_experience = 50
+			navy_experience = 50
+			air_experience = 50
+		}
+	}
+	focus = {
+		id = kar_counter_imperials
+		icon = GFX_goal_counter_imperials
+		x = 2
+		y = 2
+		relative_position_id = kar_tarffuls_radicalism
+		 
+		
+		available = {
+			ALWAYS = yes
+		}
+		
+		bypass = {
+		}
+		cost = 5
+		prerequisite = { focus = kar_tarffuls_radicalism }
+
+		cancel_if_invalid = yes
+		continue_if_invalid = no
+		available_if_capitulated = no
+		
+		 
+		
+		completion_reward = {
+			add_ideas = kar_counter_imperials
+			}
+		}
+	focus = {
+		id = kar_irregular_government
+		icon = GFX_goal_irregular_government
+		x = 0
+		y = 1
+		relative_position_id = kar_tarffuls_radicalism
+		 
+		
+		available = {
+			ALWAYS = yes
+		}
+		
+		bypass = {
+		}
+		cost = 5
+		prerequisite = { focus = kar_tarffuls_radicalism }
+
+		cancel_if_invalid = yes
+		continue_if_invalid = no
+		available_if_capitulated = no
+		
+		 
+		
+		completion_reward = {
+			add_ideas = kar_irregular_government
+			add_war_support = 0.1
+			}
+		}
+	focus = {
+		id = kar_sound_the_drum
+		icon = GFX_goal_sound_the_drum
+		x = 0
+		y = 1
+		relative_position_id = kar_venerate_heroes
+		 
+		
+		available = {
+			ALWAYS = yes
+		}
+		
+		bypass = {
+		}
+		cost = 5
+		prerequisite = { focus = kar_venerate_heroes }
+
+		cancel_if_invalid = yes
+		continue_if_invalid = no
+		available_if_capitulated = no
+		
+		 
+		
+		completion_reward = {
+			add_ideas = tot_economic_mobilisation
+			add_ideas = closed_economy
+			add_war_support = 0.2
+			}
+		}
+	focus = {
+		id = kar_an_understanding_with_the_clans
+		icon = GFX_goal_an_understanding_with_the_clans
+		x = 0
+		y = 2
+		relative_position_id = kar_irregular_government
+		 
+		
+		available = {
+			ALWAYS = yes
+		}
+		
+		bypass = {
+		}
+		cost = 5
+		prerequisite = { focus = kar_irregular_government }
+
+		cancel_if_invalid = yes
+		continue_if_invalid = no
+		available_if_capitulated = no
+		
+		 
+		
+		completion_reward = {
+			remove_ideas = kar_irregular_government
+			add_ideas = kar_radicalized_clans
+			add_war_support = 0.1
+			}
+		}
+	focus = {
+		id = kar_end_the_exiles
+		icon = GFX_goal_end_the_exiles
+		x = 0
+		y = 1
+		relative_position_id = kar_counter_imperials
+		 
+		
+		available = {
+			ALWAYS = yes
+		}
+		
+		bypass = {
+		}
+		cost = 5
+		prerequisite = { focus = kar_counter_imperials }
+
+		cancel_if_invalid = yes
+		continue_if_invalid = no
+		available_if_capitulated = no
+		
+		 
+		
+		completion_reward = {
+			remove_ideas = kar_counter_imperials
+			add_ideas = kar_end_the_exiles
+			country_event = { id = kashyyyk.3 }
+		}
+	}
+	focus = {
+		id = kar_government_of_liberation
+		icon = GFX_goal_government_of_liberation
+		x = 0
+		y = 1
+		relative_position_id = kar_an_understanding_with_the_clans
+		 
+		
+		available = {
+			ALWAYS = yes
+		}
+		
+		bypass = {
+		}
+		cost = 5
+		prerequisite = { focus = kar_an_understanding_with_the_clans }
+		prerequisite = { focus = kar_sound_the_drum }
+		prerequisite = { focus = kar_end_the_exiles}
+		cancel_if_invalid = yes
+		continue_if_invalid = no
+		available_if_capitulated = no
+		
+		 
+		
+		completion_reward = {
+			remove_ideas = kar_end_the_exiles
+			remove_ideas = kar_radicalized_clans
+			add_ideas = kar_government_of_liberation
+		}
+	}
+###AIR TREE
+	focus = {
+		id = kar_restore_airforce
+		icon = GFX_goal_wookiee_catamaran
+		x = 10
+		y = 0
+		
+		 
+		
+		available = {
+			ALWAYS = yes
+		}
+		
+		bypass = {}
+		cost = 8
+		#prerequisite = { }
+
+		cancel_if_invalid = yes
+		continue_if_invalid = no
+		available_if_capitulated = no
+		
+		 
+		
+		completion_reward = {
+			hidden_effect = {
+				add_to_variable = {
+					KAR_air_accidents_factor_modifier = -0.05
+				}
+				add_to_variable = { 
+					KAR_air_doctrine_cost_factor_modifier = -0.05
+				}
+			}
+			air_experience = 25
+			custom_effect_tooltip = kar_restore_airforce_tt
+		}
+	}	
+	focus = {
+		id = kar_anti_air_development
+		icon = GFX_kar_anti_air
+		x = -3
+		y = 2
+		relative_position_id = kar_restore_airforce
+		 
+		
+		available = {
+			ALWAYS = yes
+		}
+		
+		bypass = {
+		}
+		
+		cost = 8
+		prerequisite = { focus = kar_restore_airforce }
+		prerequisite = { focus = kar_equipment_modernization }
+		cancel_if_invalid = yes
+		continue_if_invalid = no
+		available_if_capitulated = no
+		
+		 
+		
+		completion_reward = {
+			every_owned_state = {
+				add_building_construction = {
+				type = anti_air_building
+				level = 2
+				instant_build = yes
+				}
+			}
+			add_to_variable = {
+				KAR_anti_air_modifier = 0.2
+			}
+			add_to_variable = {
+				KAR_cas_damage_reduction_modifier = 0.1
+			}
+			add_tech_bonus = {
+				bonus = 1
+				uses = 2
+				category = cat_anti_air
+			}
+			custom_effect_tooltip = kar_anti_air_development_tt
+		}
+	}
+	focus = {
+		id = kar_build_landing_pads
+		icon = GFX_kar_landing_pads
+		x = 0
+		y = 1
+		relative_position_id = kar_restore_airforce
+		 
+		
+		available = {
+			ALWAYS = yes
+		}
+		
+		bypass = {
+		}
+		
+		cost = 8
+		prerequisite = { focus = kar_restore_airforce }
+
+		cancel_if_invalid = yes
+		continue_if_invalid = no
+		available_if_capitulated = no
+		
+		 
+		
+		completion_reward = {
+			add_to_variable = {
+				KAR_air_accidents_factor_modifier = -0.05
+			}
+			add_to_variable = {
+				KAR_air_mission_efficiency_modifier = 0.05
+			}
+			custom_effect_tooltip = kar_build_landing_pads_tt
+		}
+	}
+	focus = {
+		id = kar_starfighter_research
+		icon = GFX_kar_starfighter
+		x = -1
+		y = 1
+		relative_position_id = kar_build_landing_pads
+		 
+		
+		available = {
+			ALWAYS = yes
+		}
+		
+		bypass = {
+		}
+		mutually_exclusive = { focus = kar_gunship_research }
+		cost = 8
+		prerequisite = { focus = kar_build_landing_pads }
+
+		cancel_if_invalid = yes
+		continue_if_invalid = no
+		available_if_capitulated = no
+		
+		 
+		
+		completion_reward = {
+			add_tech_bonus = {
+				bonus = 1
+				uses = 2
+				category = light_air
+			}
+			add_to_variable = {
+				 KAR_air_superiority_bonus_in_combat_modifier = 0.1
+			}
+			add_to_variable = {
+				KAR_air_doctrine_cost_factor_modifier = -0.1
+			}
+			custom_effect_tooltip = kar_starfighter_research_tt
+		}
+	}
+	focus = {
+		id = kar_gunship_research
+		icon = GFX_kar_gunship
+		x = 1
+		y = 1
+		relative_position_id = kar_build_landing_pads
+		 
+		
+		available = {
+			ALWAYS = yes
+		}
+		
+		bypass = {
+		}
+		mutually_exclusive = { focus = kar_starfighter_research }
+		cost = 8
+		prerequisite = { focus = kar_build_landing_pads }
+
+		cancel_if_invalid = yes
+		continue_if_invalid = no
+		available_if_capitulated = no
+		
+		 
+		
+		completion_reward = {
+			add_tech_bonus = {
+				bonus = 1
+				uses = 2
+				category = medium_air
+			}
+			add_to_variable = {
+				 KAR_air_superiority_bonus_in_combat_modifier = 0.1
+			}
+			add_to_variable = {
+				KAR_air_doctrine_cost_factor_modifier = -0.1
+			}
+			custom_effect_tooltip = kar_gunship_research_tt
+		}
+	}
+	focus = {
+		id = kar_improve_mission_efficiency
+		icon = GFX_kar_air_spotting
+		x = 0
+		y = 1
+		relative_position_id = kar_gunship_research
+		 
+		
+		available = {
+			ALWAYS = yes
+		}
+		
+		bypass = {
+		}
+		cost = 8
+		prerequisite = { focus = kar_gunship_research focus = kar_starfighter_research }
+		cancel_if_invalid = yes
+		continue_if_invalid = no
+		available_if_capitulated = no
+		
+		 
+		
+		completion_reward = {
+			add_to_variable = {
+				KAR_air_superiority_bonus_in_combat_modifier = 0.1
+			}
+			add_to_variable = {
+				KAR_air_doctrine_cost_factor_modifier = -0.05
+			}
+			add_to_variable = {
+				KAR_air_mission_efficiency_modifier = 0.05
+			}
+			custom_effect_tooltip = kar_improve_mission_efficiency_tt
+		}
+	}
+	focus = {
+		id = kar_wookiee_aces
+		icon = GFX_kar_wookiee_aces
+		x = -2
+		y = 1
+		relative_position_id = kar_gunship_research
+		 
+		
+		available = {
+			ALWAYS = yes
+		}
+		
+		bypass = {
+		}
+		cost = 8
+		prerequisite = { focus = kar_gunship_research focus = kar_starfighter_research }
+		cancel_if_invalid = yes
+		continue_if_invalid = no
+		available_if_capitulated = no
+		
+		 
+		
+		completion_reward = {
+			add_to_variable = {
+				KAR_air_ace_generation_chance_factor_modifier = 0.2
+			}
+			custom_effect_tooltip = kar_wookiee_aces_tt
+		}
+	}
+
+###INDUSTRY
+	focus = {
+		id = kar_begin_industrial_rebuilding
+		icon = GFX_goal_industrial_rebuilding
+		x = 23
+		y = 0
+		#relative_position_id = kar_smuggle_and_scavenge_arms
+		 
+		
+		available = {
+			ALWAYS = yes
+		}
+		
+		bypass = {
+		}
+		
+		cost = 8
+		# prerequisite = { focus = kar_smuggle_and_scavenge_arms }
+
+		cancel_if_invalid = yes
+		continue_if_invalid = no
+		available_if_capitulated = no
+		
+		 
+		completion_reward = {
+			hidden_effect = {
+				add_to_variable = {
+					KAR_construction_speed_modifier = 0.05
+				}
+			}
+			custom_effect_tooltip = kar_begin_industrial_rebuilding_tt
+			145 = {
+				add_extra_state_shared_building_slots = 1
+				add_building_construction = {
+				type = infrastructure
+				level = 1
+				instant_build = yes
+				}
+			}
+		}
+	}
+	focus = {
+		id = kar_local_workshops
+		icon = GFX_goal_kar_local_workshops
+		x = 27
+		y = 0
+		#relative_position_id = kar_smuggle_and_scavenge_arms
+		 
+		
+		available = {
+			ALWAYS = yes
+		}
+		
+		bypass = {
+		}
+		
+		cost = 8
+		# prerequisite = { focus = kar_smuggle_and_scavenge_arms }
+
+		cancel_if_invalid = yes
+		continue_if_invalid = no
+		available_if_capitulated = no
+		
+		 
+		completion_reward = {
+			hidden_effect = {
+				add_to_variable = {
+					KAR_industrial_output = 0.025
+				}
+				add_to_variable = {
+					KAR_efficiency_gain_modifier = 0.025
+				}
+				add_to_variable = {
+					KAR_efficiency_max_modifier = 0.025
+				}
+				add_to_variable = {
+					KAR_military_factory_modifier = 0.05
+				}
+				add_to_variable = {
+					KAR_civilian_factory_modifier = 0.05
+				}
+			}
+			custom_effect_tooltip = kar_local_workshops_tt
+			145 = {
+				add_building_construction = {
+				type = industrial_complex
+				level = 1
+				instant_build = yes
+				}
+			}
+		}
+	}
+	focus = {
+		id = kar_hidden_expansion
+		icon = GFX_goal_wookiee_mechanic
+		x = -1
+		y = 1
+		relative_position_id = kar_local_workshops
+		 
+		
+		available = {
+			ALWAYS = yes
+		}
+		
+		bypass = {
+		}
+		
+		cost = 8
+		prerequisite = { focus = kar_local_workshops focus = kar_begin_industrial_rebuilding }
+
+		cancel_if_invalid = yes
+		continue_if_invalid = no
+		available_if_capitulated = no
+		
+		 
+		completion_reward = {
+			hidden_effect = {
+				add_to_variable = {
+					KAR_industrial_output = 0.025
+				}
+				add_to_variable = {
+					KAR_efficiency_gain_modifier = 0.025
+				}
+				add_to_variable = {
+					KAR_efficiency_max_modifier = 0.025
+				}
+				add_to_variable = {
+					KAR_military_factory_modifier = 0.05
+				}
+				add_to_variable = {
+					KAR_civilian_factory_modifier = 0.05
+				}
+				
+			}
+			custom_effect_tooltip = kar_hidden_expansion_tt
+		}
+	}
+	focus = {
+		id = kar_research_new_industrial_methods
+		icon = GFX_goal_wookiee_engineer
+		x = -3
+		y = 1
+		relative_position_id = kar_local_workshops
+		 
+		
+		available = {
+			ALWAYS = yes
+		}
+		
+		bypass = {
+		}
+		
+		cost = 8
+		prerequisite = { focus = kar_local_workshops focus = kar_begin_industrial_rebuilding }
+
+		cancel_if_invalid = yes
+		continue_if_invalid = no
+		available_if_capitulated = no
+		
+		 
+		completion_reward = {
+			add_tech_bonus = {
+				bonus = 1
+				uses = 2
+				category = industry
+			}
+			custom_effect_tooltip = kar_research_new_industrial_methods_tt
+			add_to_variable = {
+					KAR_construction_speed_modifier = 0.1
+				}
+		}
+	}
+	focus = {
+		id = kar_diversify_wroshyr_tree_usage
+		icon = GFX_goal_wroshyr_extraction
+		x = 0
+		y = 1
+		relative_position_id = kar_hidden_expansion
+		 
+		
+		available = {
+			ALWAYS = yes
+		}
+		
+		bypass = {
+		}
+		
+		cost = 8
+		prerequisite = { focus = kar_hidden_expansion }
+
+		cancel_if_invalid = yes
+		continue_if_invalid = no
+		available_if_capitulated = no
+		
+		 
+		completion_reward = {
+			add_political_power = 35
+			custom_effect_tooltip = kar_diversify_wroshyr_tree_usage_tt
+			}
+	}
+	focus = {
+		id = kar_catch_up_on_research
+		icon = GFX_goal_expand_research
+		x = 0
+		y = 1
+		relative_position_id = kar_research_new_industrial_methods
+		 
+		
+		available = {
+			ALWAYS = yes
+		}
+		
+		bypass = {
+		}
+		
+		cost = 8
+		prerequisite = { focus = kar_research_new_industrial_methods }
+		cancel_if_invalid = yes
+		continue_if_invalid = no
+		available_if_capitulated = no
+		
+		 
+		completion_reward = {
+			custom_effect_tooltip = kar_catch_up_on_research_tt
+			add_timed_idea = {
+				idea = kar_research_boost
+				days = 365
+			}
+			add_to_variable = {
+				KAR_resource_penalty_modifier = 0.075
+			}
+		}
+	}
+	focus = {
+		id = kar_tailor_economic_needs
+		icon = GFX_goal_kar_extraction
+		x = 1
+		y = 1
+		relative_position_id = kar_catch_up_on_research
+		 
+		
+		available = {
+			OR = {
+				has_country_flag = republican_kashyyyk 
+				has_country_flag = kar_compromise 
+				has_country_flag = kar_tarffuls_radicalism
+			}
+		}
+		
+		bypass = {
+		}
+		
+		cost = 8
+		prerequisite = { focus = kar_diversify_wroshyr_tree_usage }
+		prerequisite = { focus = kar_catch_up_on_research }
+		cancel_if_invalid = yes
+		continue_if_invalid = no
+		available_if_capitulated = no
+		
+		 
+		completion_reward = {
+			country_event = { id = kashyyyk.5 }
+			add_research_slot = 1
+		}
+	}
+###ARMY/SLAVE
+	focus = {
+		id = kar_radical_tactics
+		icon = GFX_kar_extremism
+		x = 2
+		y = 0
+		#relative_position_id = 
+		 
+		
+		available = {
+			OR= {
+				has_country_flag = radical_kashyyyk
+				has_country_flag = compromise_kashyyyk
+			}
+		}
+		
+		bypass = {
+		}
+		mutually_exclusive = { focus = kar_rebel_tactics }
+		cost = 5
+		#prerequisite = { }
+
+		cancel_if_invalid = yes
+		continue_if_invalid = no
+		available_if_capitulated = no
+		
+		 
+		
+		completion_reward = {
+			add_ideas = extremist_tactics
+			army_experience = 25
+		}
+	}
+	
+	focus = {
+		id = kar_rebel_tactics
+		icon = GFX_kar_rebel_tactics
+		x = 4
+		y = 0
+		#relative_position_id = 
+		 
+		
+		available = {
+			OR = { 
+				has_country_flag = republican_kashyyyk 
+				has_country_flag = compromise_kashyyyk
+			}
+		}
+		
+		bypass = {
+		}
+		mutually_exclusive = {focus = kar_radical_tactics }
+		cost = 8
+		#prerequisite = { }
+
+		cancel_if_invalid = yes
+		continue_if_invalid = no
+		available_if_capitulated = no
+		
+		 
+		
+		completion_reward = {
+			add_ideas = resistance_cell
+			army_experience = 25
+		}
+	}
+	focus = {
+		id = kar_introduce_scavenging_methods
+		icon = GFX_kar_wookiee_scavenger
+		x = -1
+		y = 1
+		relative_position_id = kar_radical_tactics
+		 
+		
+		available = {
+			ALWAYS = yes
+		}
+		
+		bypass = {
+		}
+		# mutually_exclusive = { }
+		cost = 5
+		prerequisite = { focus = kar_radical_tactics focus = kar_rebel_tactics }
+
+		cancel_if_invalid = yes
+		continue_if_invalid = no
+		available_if_capitulated = no
+		
+		 
+		
+		completion_reward = {
+			add_tech_bonus = {
+				bonus = 1
+				uses = 2
+				category = maintenance_company_tech
+			}
+			custom_effect_tooltip = kar_introduce_scavenging_methods_tt
+			every_unit_leader = {
+				add_trait = { trait = scavenger }
+			}
+			add_to_variable = {
+				KAR_salvage_modifier = 0.4
+			}
+		}
+	}
+	focus = {
+		id = kar_expand_smuggling_capacities
+		icon = GFX_kar_smuggling
+		x = 0
+		y = 1
+		relative_position_id = kar_introduce_scavenging_methods
+		 
+		
+		available = {
+			ALWAYS = yes
+		}
+		
+		bypass = {
+		}
+		
+		cost = 8
+		prerequisite = { focus = kar_introduce_scavenging_methods }
+
+		cancel_if_invalid = yes
+		continue_if_invalid = no
+		available_if_capitulated = no
+		
+		 
+		completion_reward = {
+			add_equipment_to_stockpile = {
+				type = infantry_equipment
+				amount = 2000
+				producer = CRL
+				}
+		}
+	}
+	focus = {
+		id = kar_terrain_expertise
+		icon = GFX_kar_terrain_expertise
+		x = 0
+		y = 1
+		relative_position_id = kar_expand_smuggling_capacities
+		 
+		
+		available = {
+			ALWAYS = yes
+		}
+		
+		bypass = {
+		}
+		
+		cost = 8
+		prerequisite = { focus = kar_expand_smuggling_capacities }
+
+		cancel_if_invalid = yes
+		continue_if_invalid = no
+		available_if_capitulated = no
+		
+		 
+		completion_reward = {
+			every_unit_leader = {
+				add_trait = { trait = ranger }
+			}
+			army_experience = 25
+		}
+	}
+	focus = {
+		id = kar_bring_the_fight_to_the_slavers
+		icon = GFX_kar_planning
+		x = 0
+		y = 1
+		relative_position_id = kar_terrain_expertise
+		 
+		
+		available = {
+			ALWAYS = yes
+		}
+		
+		bypass = {
+		}
+		
+		cost = 8
+		prerequisite = { focus = kar_terrain_expertise }
+		prerequisite = { focus = kar_begin_liberating_slaves }
+
+		cancel_if_invalid = yes
+		continue_if_invalid = no
+		available_if_capitulated = no
+		
+		 
+		completion_reward = {
+			add_command_power = 30
+			141 = { 
+			remove_core_of = KAE
+			start_resistance = yes
+			set_resistance = 40
+			}
+		}
+	}
+		
+	focus = {
+		id = kar_equipment_modernization
+		icon = GFX_kar_bowcaster
+		x = 3
+		y = 1
+		relative_position_id = kar_radical_tactics
+		 
+		
+		available = {
+			ALWAYS = yes
+		}
+		
+		bypass = {
+		}
+		# mutually_exclusive = { }
+		cost = 5
+		prerequisite = { focus = kar_radical_tactics focus = kar_rebel_tactics }
+
+		cancel_if_invalid = yes
+		continue_if_invalid = no
+		available_if_capitulated = no
+		
+		 
+		
+		completion_reward = {
+			add_tech_bonus = {
+				bonus = 1
+				uses = 2
+				category = infantry_weapons
+			}
+			army_experience = 20
+			add_to_variable = {
+				KAR_army_org_modifier = 0.1
+			}
+			add_to_variable = {
+				KAR_entrenchment_modifier = 0.1
+			}
+			custom_effect_tooltip = kar_equipment_modernization_tt
+		}
+	}
+	focus = {
+		id = kar_rites_of_passage
+		icon = GFX_kar_rite_of_passage
+		x = 0
+		y = 1
+		relative_position_id = kar_equipment_modernization
+		 
+		
+		available = {
+			ALWAYS = yes
+		}
+		
+		bypass = {
+		}
+		# mutually_exclusive = { }
+		cost = 5
+		prerequisite = { focus = kar_equipment_modernization }
+
+		cancel_if_invalid = yes
+		continue_if_invalid = no
+		available_if_capitulated = no
+		
+		 
+		
+		completion_reward = {
+			add_doctrine_cost_reduction = {
+				cost_reduction = 0.5
+				uses = 2
+				category = land_doctrine
+			}
+			add_to_variable = {
+				KAR_land_doctrine_cost_modifier = -0.1
+			}
+			add_to_variable = {
+				KAR_max_planning_modifier = 0.05
+			}
+			add_to_variable = {
+				KAR_planning_speed_modifier = 0.05
+			}
+			add_to_variable = {
+				KAR_supply_modifier = -0.1
+			}
+			custom_effect_tooltip = kar_rites_of_passage_tt
+		}
+	}
+	focus = {
+		id = kar_wookiee_warriors
+		icon = GFX_kar_army_focus
+		x = 0
+		y = 1
+		relative_position_id = kar_rites_of_passage
+		 
+		
+		available = {
+			ALWAYS = yes
+		}
+		
+		bypass = {
+		}
+		# mutually_exclusive = { }
+		cost = 5
+		prerequisite = { focus = kar_rites_of_passage }
+
+		cancel_if_invalid = yes
+		continue_if_invalid = no
+		available_if_capitulated = no
+		
+		 
+		
+		completion_reward = {
+			145 = {
+					create_unit = { division = "name = \"Wookiee Warriors\" division_template = \"Wookie Warrior Clan\" start_experience_factor = 1"  owner = KAR }
+					create_unit = { division = "name = \"Wookiee Warriors\" division_template = \"Wookie Warrior Clan\" start_experience_factor = 1"  owner = KAR }
+				}
+			add_to_variable = { KAR_army_org_modifier = 0.15 }
+			add_mastery_bonus = {
+				name = special_forces
+				bonus = 0.5
+				days = 180
+				folder = special_forces
+			}
+			custom_effect_tooltip = kar_wookiee_warriors_tt
+		}
+	}
+	focus = {
+		id = kar_the_returning_elders
+		icon = GFX_kar_returning_elders
+		x = 0
+		y = 1
+		relative_position_id = kar_wookiee_warriors
+		 
+		
+		available = {
+			ALWAYS = yes
+		}
+		
+		bypass = {
+		}
+		# mutually_exclusive = { }
+		cost = 5
+		prerequisite = { focus = kar_wookiee_warriors }
+		prerequisite = { focus = kar_begin_liberating_slaves }
+		cancel_if_invalid = yes
+		continue_if_invalid = no
+		available_if_capitulated = no
+		
+		 
+		
+		completion_reward = {
+			add_to_variable = { 
+				KAR_war_support_modifier = 0.1 
+			}
+			add_to_variable = {
+				KAR_land_doctrine_cost_modifier = -0.1
+			}
+			add_to_variable = {
+				KAR_max_planning_modifier = 0.1
+			}
+			add_to_variable = {
+				KAR_planning_speed_modifier = 0.1
+			}
+			custom_effect_tooltip = kar_the_returning_elders_tt
+			country_event = { id = kashyyyk.6 }
+		}
+	}
+	focus = {
+		id = kar_rally_the_homefront
+		icon = GFX_kar_rally_the_homefront
+		x = -1
+		y = 1
+		relative_position_id = kar_the_returning_elders
+		 
+		
+		available = {
+			ALWAYS = yes
+		}
+		
+		bypass = {
+		}
+		# mutually_exclusive = { }
+		cost = 5
+		prerequisite = { focus = kar_the_returning_elders }
+		prerequisite = { focus = kar_bring_the_fight_to_the_slavers }
+		cancel_if_invalid = yes
+		continue_if_invalid = no
+		available_if_capitulated = no
+		
+		 
+		
+		completion_reward = {
+			add_to_variable = { 
+				KAR_war_support_modifier = 0.1
+			}
+			add_to_variable = {
+				KAR_supply_modifier = -0.2
+			}
+			add_to_variable = {
+				KAR_recruiment_speed_modifier = 0.25
+			}
+			custom_effect_tooltip = kar_rally_the_homefront_tt
+		}
+	}
+	focus = {
+		id = kar_liberation_or_death
+		icon = GFX_kar_victory_or_death
+		x = -3
+		y = 1
+		relative_position_id = kar_the_returning_elders
+		 
+		
+		available = {
+			ALWAYS = yes
+		}
+		
+		bypass = {
+		}
+		# mutually_exclusive = { }
+		cost = 5
+		prerequisite = { focus = kar_the_returning_elders }
+		prerequisite = { focus = kar_bring_the_fight_to_the_slavers }
+		cancel_if_invalid = yes
+		continue_if_invalid = no
+		available_if_capitulated = no
+		
+		 
+		
+		completion_reward = {
+			add_to_variable = {
+				KAR_army_org_modifier = 0.05
+			}
+			add_to_variable = {
+				KAR_entrenchment_modifier = 0.05
+			}
+			add_to_variable = {
+				KAR_surrender_limit_modifier = 0.2
+			}
+			custom_effect_tooltip = kar_liberation_or_death_tt
+		}
+	}
+	focus = {
+		id = kar_slaves_no_longer
+		icon = GFX_kar_slaves_no_longer
+		x = -1
+		y = 1
+		relative_position_id = kar_rally_the_homefront
+		 
+		
+		available = {
+			ALWAYS = yes
+		}
+		
+		bypass = {
+		}
+		# mutually_exclusive = { }
+		cost = 5
+		prerequisite = { focus = kar_rally_the_homefront }
+		prerequisite = { focus = kar_liberation_or_death }
+		cancel_if_invalid = yes
+		continue_if_invalid = no
+		available_if_capitulated = no 
+		
+		completion_reward = {
+			add_to_variable = {
+				KAR_attack_modifier  = 0.1
+			}
+			add_to_variable = {
+				KAR_defense_modifier = 0.1
+			}
+			custom_effect_tooltip = kar_slaves_no_longer_tt
+			create_wargoal = {
+				type = take_core_state
+				target = KAE
+			}
+		}
+	}
+	###SLAVE
+	focus = {
+		id = kar_increase_camoflauge
+		icon = GFX_kar_camo
+		x = -1
+		y = 1
+		relative_position_id = kar_rebel_tactics
+		 
+		
+		available = {
+			ALWAYS = yes
+		}
+		
+		bypass = {
+		}
+		
+		cost = 8
+		prerequisite = { focus = kar_radical_tactics focus = kar_rebel_tactics }
+
+		cancel_if_invalid = yes
+		continue_if_invalid = no
+		available_if_capitulated = no
+		
+		 
+		
+		completion_reward = {
+			every_unit_leader = {
+					add_trait = { trait = camouflage_expert
+				}
+			}
+			hidden_effect = {
+				add_to_variable = {
+					KAR_cas_damage_reduction_modifier = 0.2
+				}
+			}			
+		}
+	}
+	focus = {
+		id = kar_bolster_slave_resistance
+		icon = GFX_goal_wookiee_rage
+		x = 0
+		y = 1
+		relative_position_id = kar_increase_camoflauge
+		 
+		
+		available = {
+			ALWAYS = yes
+		}
+		
+		bypass = {
+		}
+		
+		cost = 8
+		prerequisite = { focus = kar_increase_camoflauge}
+
+		cancel_if_invalid = yes
+		continue_if_invalid = no
+		available_if_capitulated = no
+		
+		 
+		
+		completion_reward = {
+				add_war_support = 0.05
+				every_state = {
+							limit = {
+									is_core_of = ROOT
+									not = { is_controlled_by = ROOT }
+									infrastructure < 3
+				}
+				add_resistance_target = {
+					amount = 20
+				}
+			}
+		}
+	}
+	focus = {
+		id = kar_begin_liberating_slaves
+		icon = GFX_kar_liberate_the_slaves
+		x = 0
+		y = 1
+		relative_position_id = kar_bolster_slave_resistance
+		 
+		
+		available = {
+			ALWAYS = yes
+		}
+		
+		bypass = {
+		}
+		
+		cost = 8
+		prerequisite = { focus = kar_bolster_slave_resistance }
+
+		cancel_if_invalid = yes
+		continue_if_invalid = no
+		available_if_capitulated = no
+		
+		 
+		
+		completion_reward = {
+			add_command_power = 10
+			add_political_power = 20
+			custom_effect_tooltip = kar_begin_liberating_slaves_tt
+		}
+	}
+	focus = {
+		id = kar_emergency_equipment_acquisition
+		icon = GFX_arm_liberators
+		x = 0
+		y = 1
+		relative_position_id = kar_begin_liberating_slaves
+		 
+		
+		available = {
+			ALWAYS = yes
+		}
+		
+		bypass = {
+		}
+		
+		cost = 3
+		prerequisite = { focus = kar_begin_liberating_slaves }
+
+		cancel_if_invalid = yes
+		continue_if_invalid = no
+		available_if_capitulated = no
+		
+		 
+		completion_reward = {
+			add_command_power = 20
+			add_equipment_to_stockpile = {
+				type = infantry_equipment
+				amount = 2000
+				producer = KAR
+			}
+		}
+	}
+	
+}

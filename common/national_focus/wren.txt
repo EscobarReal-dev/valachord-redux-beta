@@ -1,0 +1,1069 @@
+focus_tree = {
+	id = wren
+	
+	country = {
+		factor = 0
+		modifier = {
+			add = 50
+			tag = KWN
+		}
+	}
+	continuous_focus_position = {
+		x = 80
+		y = 1800
+	}
+
+    ###   POLITICAL BRANCH   ###
+
+	focus = {
+		id = KWN_countess_in_the_snow
+		icon = GFX_goal_ursa_wren_bust
+		x = 4
+		y = 0
+		cost = 8
+		search_filters = { FOCUS_FILTER_POLITICAL }
+
+		ai_will_do = {
+			factor = 500
+		}
+		
+		available = {
+		}
+		
+		completion_reward = {
+			add_political_power = 150
+		}
+	}
+
+	focus = {
+		id = KWN_establish_mountain_routes
+		icon = GFX_goal_generic_dockyard
+		x = -2
+		y = 1
+		cost = 8
+		search_filters = {  }
+		relative_position_id = KWN_countess_in_the_snow
+
+        prerequisite = { focus = KWN_countess_in_the_snow }
+
+		ai_will_do = {
+			factor = 500
+		}
+		
+		available = {
+			has_full_control_of_state = 251
+		}
+		
+		completion_reward = {
+			251 = {
+				BUILD_FACTORIES_INFRASTRUCTURE_1_STATE_DECMOD = yes
+				add_building_construction = {
+					type = naval_base
+					level = 1
+					instant_build = yes
+					province = 13103
+				}
+				add_building_construction = {
+					type = naval_base
+					level = 1
+					instant_build = yes
+					province = 13106
+				}
+				build_railway = {
+					path = {
+						13103
+						13110
+						13114
+						13112
+						13106
+					}
+				}
+			}
+		}
+	}
+
+	focus = {
+		id = KWN_reinforce_the_stronghold
+		icon = GFX_goal_fortress_krownest
+		x = 0
+		y = 1
+		cost = 8
+		search_filters = {  }
+		relative_position_id = KWN_countess_in_the_snow
+
+        prerequisite = { focus = KWN_countess_in_the_snow }
+
+		ai_will_do = {
+			factor = 500
+		}
+		
+		available = {
+			has_full_control_of_state = 251
+		}
+		
+		completion_reward = {
+			251 = {
+				add_building_construction = {
+					type = bunker
+					province = {
+						all_provinces = yes
+						limit_to_victory_point = yes
+					}
+					level = 2
+					instant_build = yes
+				}
+				add_building_construction = {
+					type = bunker
+					province = {
+						all_provinces = yes
+						limit_to_supply_node = yes
+					}
+					level = 1
+					instant_build = yes
+				}
+				
+				add_building_construction = {
+					type = coastal_bunker
+					province = {
+						all_provinces = yes
+						limit_to_naval_base = yes
+					}
+					level = 1
+					instant_build = yes
+				}
+				add_building_construction = {
+					type = coastal_bunker
+					province = {
+						all_provinces = yes
+						limit_to_supply_node = yes
+						limit_to_naval_base = yes
+					}
+					level = 1
+					instant_build = yes
+				}
+			}
+		}
+	}
+
+	focus = {
+		id = KWN_repurpose_old_cannons
+		icon = GFX_goal_generic_bunker_giant_ass_gun
+		x = 2
+		y = 1
+		cost = 8
+		search_filters = {  }
+		relative_position_id = KWN_countess_in_the_snow
+
+        prerequisite = { focus = KWN_countess_in_the_snow }
+
+		ai_will_do = {
+			factor = 500
+		}
+		
+		available = {
+			
+		}
+		
+		completion_reward = {
+			add_equipment_to_stockpile = {
+				type = artillery_equipment
+				amount = 150
+			}
+			BUILD_FACTORIES_AA_2_DECMOD = yes
+		}
+	}
+
+	focus = {
+		id = KWN_reap_what_remains
+		icon = GFX_goal_leverage_count_wren
+		x = 0
+		y = 2
+		cost = 8
+		search_filters = { FOCUS_FILTER_MANDALORIAN_LEGITIMACY }
+		relative_position_id = KWN_countess_in_the_snow
+
+        prerequisite = { focus = KWN_establish_mountain_routes }
+        prerequisite = { focus = KWN_reinforce_the_stronghold }
+        prerequisite = { focus = KWN_repurpose_old_cannons }
+
+		ai_will_do = {
+			factor = 500
+		}
+		
+		available = {
+		}
+		
+		completion_reward = {
+			add_power_balance_value = {
+				id = KWN_LEGIT_power_balance
+				value = 0.05
+			}
+		}
+	}
+
+	focus = {
+		id = KWN_condemn_in_silence
+		icon = GFX_goal_generic_datapad
+		x = -1
+		y = 3
+		cost = 8
+		search_filters = {  }
+		relative_position_id = KWN_countess_in_the_snow
+
+        prerequisite = { focus = KWN_reap_what_remains }
+
+		ai_will_do = {
+			factor = 500
+		}
+		
+		available = {
+		}
+		
+		completion_reward = {
+			MANDO_remove_imperial_dependency = yes
+		}
+	}
+
+	focus = {
+		id = KWN_crisis_in_looming
+		icon = GFX_goal_valachord_generic_production
+		x = 1
+		y = 3
+		cost = 8
+		search_filters = {  }
+		relative_position_id = KWN_countess_in_the_snow
+
+        prerequisite = { focus = KWN_reap_what_remains }
+
+		ai_will_do = {
+			factor = 500
+		}
+		
+		available = {
+		}
+		
+		completion_reward = {
+			add_timed_idea = {
+				idea = KWN_crisis_in_looming
+				days = 730
+			}
+		}
+	}
+
+	focus = {
+		id = KWN_rally_local_artisans
+		icon = GFX_goal_forging_hammers
+		x = -2
+		y = 4
+		cost = 8
+		search_filters = {  }
+		relative_position_id = KWN_countess_in_the_snow
+
+        prerequisite = { focus = KWN_condemn_in_silence }
+
+		ai_will_do = {
+			factor = 500
+		}
+		
+		available = {
+		}
+		
+		completion_reward = {
+			random_owned_controlled_state = {
+				prioritize = { 251 }
+				limit = {
+					free_building_slots = {
+						building = industrial_complex
+						size > 2
+						include_locked = yes
+					}
+				}
+				add_extra_state_shared_building_slots = 3
+				add_building_construction = {
+					type = industrial_complex
+					level = 2
+					instant_build = yes
+				}
+				add_building_construction = {
+					type = arms_factory
+					level = 1
+					instant_build = yes
+				}
+			}
+		}
+	}
+
+	focus = {
+		id = KWN_the_krownest_plot
+		icon = GFX_goal_krownest_plot
+		x = 0
+		y = 4
+		cost = 8
+		search_filters = { FOCUS_FILTER_ANNEXATION FOCUS_FILTER_MANDALORIAN_LEGITIMACY }
+		relative_position_id = KWN_countess_in_the_snow
+
+        prerequisite = { focus = KWN_condemn_in_silence }
+        prerequisite = { focus = KWN_crisis_in_looming }
+
+		ai_will_do = {
+			factor = 500
+		}
+		
+		available = {
+			has_army_manpower = {
+				size > 99999
+			}
+			has_political_power > 199
+			has_country_flag = can_civil_war
+			NOT = {
+				has_global_flag = mandalore_provoked
+			}
+		}
+		
+		completion_reward = {
+			set_global_flag = mandalore_provoked
+			add_power_balance_value = {
+				id = KWN_LEGIT_power_balance
+				value = 0.15
+			}
+			add_political_power = -200
+			add_ideas = vode_an
+		}
+	}
+
+	focus = {
+		id = KWN_clone_wars_stockpiles
+		icon = GFX_goal_generic_e11_crate
+		x = 2
+		y = 4
+		cost = 8
+		search_filters = { FOCUS_FILTER_MANPOWER }
+		relative_position_id = KWN_countess_in_the_snow
+
+        prerequisite = { focus = KWN_crisis_in_looming }
+
+		ai_will_do = {
+			factor = 500
+		}
+		
+		available = {
+		}
+		
+		completion_reward = {
+			add_equipment_to_stockpile = {
+				type = infantry_equipment
+				amount = 2000
+				producer = ROOT
+			}
+			custom_effect_tooltip = KWN_clone_wars_stockpiles_units_reward_tooltip
+			hidden_effect = {
+				division_template = {
+					name = "Clone Wars Veterans"
+					division_names_group = KWN_MIL_01
+
+					regiments = {
+						militia = { x = 0 y = 0 }
+						militia = { x = 0 y = 1 }
+						militia = { x = 0 y = 2 }
+						militia = { x = 0 y = 3 }
+						
+						militia = { x = 1 y = 0 }
+						militia = { x = 1 y = 1 }
+						militia = { x = 1 y = 2 }
+						militia = { x = 1 y = 3 }
+					}
+				}
+				capital_scope = {
+					create_unit = {
+						division = "division_template = \"Clone Wars Veterans\" start_experience_factor = 0.5 start_equipment_factor = 1"
+						owner = ROOT
+						#prioritize_location = province_id # optional
+						count = 4
+					}
+				}
+			}
+		}
+	}
+
+	focus = {
+		id = KWN_closest_kin
+		icon = GFX_goal_tristan_wren_bust
+		x = -1
+		y = 5
+		cost = 8
+		search_filters = { FOCUS_FILTER_POLITICAL }
+		relative_position_id = KWN_countess_in_the_snow
+
+        prerequisite = { focus = KWN_rally_local_artisans }
+        prerequisite = { focus = KWN_clone_wars_stockpiles }
+
+        mutually_exclusive =  { focus = KWN_daughter_abroad }
+
+		ai_will_do = {
+			base = 0
+			modifier = {
+				add = 20
+				has_game_rule = {
+					rule = KWN_ai_behavior
+					option = DEFAULT
+				}
+			}
+		}
+		
+		available = {
+		}
+		
+		completion_reward = {
+			MDP = {
+				country_event = { id = mandalore_clan_wren_closest_kin.1 hours = 6 }
+			}
+			effect_tooltip = {
+				#tristan set nationality
+				MDP = {
+					MDP_tristan_wren = {
+						set_nationality = KWN
+					}
+				}
+				add_ideas = KWN_stronger_together
+			}
+			set_country_flag = MANDO_KWN_neutral_path
+		}
+	}
+
+	focus = {
+		id = KWN_daughter_abroad
+		icon = GFX_goal_sabine_wren_bust
+		x = 1
+		y = 5
+		cost = 8
+		search_filters = { FOCUS_FILTER_POLITICAL }
+		relative_position_id = KWN_countess_in_the_snow
+
+        prerequisite = { focus = KWN_rally_local_artisans }
+        prerequisite = { focus = KWN_clone_wars_stockpiles }
+
+        mutually_exclusive =  { focus = KWN_closest_kin }
+
+		ai_will_do = {
+			base = 0
+			modifier = {
+				add = 20
+				has_game_rule = {
+					rule = KWN_ai_behavior
+					option = REPUBLICAN
+				}
+			}
+		}
+		
+		available = {
+		}
+		
+		completion_reward = {
+			SPE = {
+				country_event = { id = mandalore_clan_wren_daughter_abroad.1 hours = 6 }
+			}
+			effect_tooltip = {
+				SPE = {
+					SPE_sabine_wren = {
+						set_nationality = KWN
+					}
+				}
+				add_ideas = KWN_rebel_expertise
+			}
+			set_politics = {
+				ruling_party = republican
+				elections_allowed = no
+			}
+			set_country_leader_ideology = republican_subtype
+			add_popularity = {
+				ideology = republican
+				popularity = 0.4
+			}
+			add_country_leader_role = {
+				character = KWN_ursa_wren
+				country_leader = {
+					ideology = republican_subtype
+					traits = {  }
+					desc = POLITICS_URSA_DESC
+				} 
+				promote_leader = yes
+			}
+			set_country_flag = MANDO_KWN_republican_path
+		}
+	}
+
+	focus = {
+		id = KWN_liberation_of_alrich
+		icon = GFX_goal_imprision_mandalorians
+		x = -1
+		y = 6
+		cost = 8
+		search_filters = {  }
+		relative_position_id = KWN_countess_in_the_snow
+
+        prerequisite = { focus = KWN_closest_kin }
+
+
+		ai_will_do = {
+			factor = 500
+		}
+		
+		bypass_if_unavailable = yes
+		
+		available = {
+			NOT = { has_country_flag = KWN_alrich_rescued }
+		}
+		
+		completion_reward = {
+			if = {
+				limit = {
+					MDP = {
+						OR = {
+							has_completed_focus = MDP_the_emperors_appointee
+							has_completed_focus = MDP_veterans_dictat
+						}
+					}
+				}
+				country_event = { id = mandalore_clan_wren_liberation_of_alrich.1 hours = 6 }
+			}
+			else_if = {
+				limit = {
+					MDP = {
+						has_completed_focus = MDP_brothers_ascent
+					}
+				}
+				
+			}
+			else = {
+				country_event = { id = mandalore_clan_wren_liberation_of_alrich.1 hours = 6 }
+			}
+		}
+	}
+
+	focus = {
+		id = KWN_assistance_from_lothal
+		icon = GFX_goal_assistance_from_lothal
+		x = 1
+		y = 6
+		cost = 8
+		search_filters = { FOCUS_FILTER_MANPOWER FOCUS_FILTER_POLITICAL }
+		relative_position_id = KWN_countess_in_the_snow
+
+        prerequisite = { focus = KWN_daughter_abroad }
+
+
+		ai_will_do = {
+			factor = 500
+		}
+		
+		available = {
+			NOT = { has_war_with = SPE }
+		}
+		
+		completion_reward = {
+			custom_effect_tooltip = KWN_assistance_from_lothal_ground_units_reward_tooltip
+			hidden_effect = {
+				division_template = {
+					name = "Rebel Sympathizers"
+					division_names_group = KWN_MIL_01
+
+					regiments = {
+						militia = { x = 0 y = 0 }
+						militia = { x = 0 y = 1 }
+						militia = { x = 0 y = 2 }
+						
+						militia = { x = 1 y = 0 }
+						militia = { x = 1 y = 1 }
+						militia = { x = 1 y = 2 }
+						
+						militia = { x = 2 y = 0 }
+						anti_tank_brigade = { x = 2 y = 1 }
+						anti_tank_brigade = { x = 2 y = 2 }
+					}
+					
+					support = {
+						anti_tank = { x = 0 y = 0 }
+					}
+				}
+				capital_scope = {
+					create_unit = {
+						division = "division_template = \"Rebel Sympathizers\" start_experience_factor = 0.3 start_equipment_factor = 1"
+						owner = ROOT
+						#prioritize_location = province_id # optional
+						count = 4
+					}
+				}
+			}
+			
+			if = {
+				limit = {
+					has_dlc = "Man the Guns"
+				}
+				create_ship = {
+					type = ship_hull_light_2
+					equipment_variant = "Hammerhead Corvette"
+					creator = SPE
+					#name = "Name" #optional
+				}
+				create_ship = {
+					type = ship_hull_light_2
+					equipment_variant = "Hammerhead Corvette"
+					creator = SPE
+					#name = "Name" #optional
+				}
+				create_ship = {
+					type = ship_hull_light_2
+					equipment_variant = "Hammerhead Corvette"
+					creator = SPE
+					#name = "Name" #optional
+				}
+				
+				create_ship = {
+					type = ship_hull_light_carrier
+					equipment_variant = "Quasar Fire-Class"
+					creator = SPE
+					#name = "Name" #optional
+				}
+			}
+		}
+	}
+
+	focus = {
+		id = KWN_throne_of_the_countess
+		icon = GFX_goal_mandalorian_throne
+		x = 0
+		y = 7
+		cost = 8
+		search_filters = { FOCUS_FILTER_POLITICAL }
+		relative_position_id = KWN_countess_in_the_snow
+
+        prerequisite = { focus = KWN_assistance_from_lothal focus = KWN_liberation_of_alrich }
+
+
+		ai_will_do = {
+			factor = 1000
+		}
+		
+		available = {
+			has_country_flag = mandalore_formed
+		}
+		
+		completion_reward = {
+			add_ideas = KWN_from_duchess_to_count
+			load_focus_tree = united_mandalore
+		}
+	}
+
+    ################################################
+    ###   PASTE IN GENERIC BRANCHES WHEN CODED   ###
+    ################################################
+	
+	shared_focus = mandalorian_generic_disciplining_the_marauders
+	shared_focus = mandalorian_generic_restore_the_ancient_fleet
+}
+
+# GENERIC BRANCH 1
+shared_focus = {
+	id = mandalorian_generic_disciplining_the_marauders
+	icon = GFX_goal_integrate_mandalorian_forces
+	x = 11
+	y = 0
+	cost = 8
+	search_filters = { FOCUS_FILTER_AIR_XP }
+
+	ai_will_do = {
+		factor = 1
+	}
+	
+	completion_reward = {
+		army_experience = 50
+		add_tech_bonus = {
+			bonus = 1
+			uses = 1
+			category = support_tech
+		}
+		add_doctrine_cost_reduction = {
+			cost_reduction = 0.5
+			uses = 1
+			category = land_doctrine
+		}
+	}
+}
+
+shared_focus = {
+	id = mandalorian_generic_establish_supply_units
+	icon = GFX_goal_generic_dockyard
+	x = -3
+	y = 1
+	cost = 8
+	search_filters = { FOCUS_FILTER_RESEARCH }
+	relative_position_id = mandalorian_generic_disciplining_the_marauders
+
+	prerequisite = { focus = mandalorian_generic_disciplining_the_marauders }
+
+	ai_will_do = {
+		factor = 1
+	}
+	
+	completion_reward = {
+		add_tech_bonus = {
+			bonus = 1
+			uses = 1
+			category = motorized_equipment
+		}
+		custom_effect_tooltip = mandalorian_generic_establish_supply_units_tt
+		effect_tooltip = {
+			add_equipment_to_stockpile = {
+				type = motorized_equipment
+				amount = 250
+				producer = ROOT
+			}
+		}
+		hidden_effect = {
+			if = {
+				limit = {
+					has_tech = tech_trucks
+				}
+				add_equipment_to_stockpile = {
+					type = motorized_equipment
+					amount = 250
+					producer = ROOT
+				}
+			}
+		}
+	}
+}
+
+shared_focus = {
+	id = mandalorian_generic_proton_artillery
+	icon = GFX_goal_generic_cis_artillery
+	x = -1
+	y = 1
+	cost = 8
+	search_filters = { FOCUS_FILTER_RESEARCH }
+	relative_position_id = mandalorian_generic_disciplining_the_marauders
+
+	prerequisite = { focus = mandalorian_generic_disciplining_the_marauders }
+
+	ai_will_do = {
+		factor = 1
+	}
+	
+	completion_reward = {
+		add_tech_bonus = {
+			bonus = 1
+			uses = 1
+			category = artillery
+		}
+		add_equipment_to_stockpile = {
+			type = artillery_equipment
+			amount = 150
+			producer = ROOT
+		}
+	}
+}
+
+shared_focus = {
+	id = mandalorian_generic_seize_primitive_arms
+	icon = GFX_goal_jawa_gun
+	x = 1
+	y = 1
+	cost = 8
+	search_filters = { FOCUS_FILTER_RESEARCH }
+	relative_position_id = mandalorian_generic_disciplining_the_marauders
+
+	prerequisite = { focus = mandalorian_generic_disciplining_the_marauders }
+
+	ai_will_do = {
+		factor = 1
+	}
+	
+	completion_reward = {
+		add_tech_bonus = {
+			bonus = 1
+			uses = 1
+			category = infantry_weapons
+		}
+		add_equipment_to_stockpile = {
+			type = infantry_equipment_0
+			amount = 5000
+		}
+	}
+}
+
+shared_focus = {
+	id = mandalorian_generic_levies
+	icon = GFX_goal_generic_mandalorians
+	x = 3
+	y = 1
+	cost = 8
+	search_filters = {  }
+	relative_position_id = mandalorian_generic_disciplining_the_marauders
+
+	prerequisite = { focus = mandalorian_generic_disciplining_the_marauders }
+
+	ai_will_do = {
+		factor = 1
+	}
+	
+	completion_reward = {
+		custom_effect_tooltip = MND_concord_dawn_levies_reward_tt
+		hidden_effect = {
+			division_template = {
+				name = "Mandalorian Levies"
+
+				regiments = {
+					militia = { x = 0 y = 0 }
+					militia = { x = 0 y = 1 }
+					militia = { x = 0 y = 2 }
+					
+					militia = { x = 1 y = 0 }
+					militia = { x = 1 y = 1 }
+					militia = { x = 1 y = 2 }
+				}
+				support = {
+					recon = { x = 0 y = 0 }
+				}
+			}
+			capital_scope = {
+				create_unit = {
+					division = "division_template = \"Mandalorian Levies\" start_experience_factor = 0.2 start_equipment_factor = 0.7"
+					owner = ROOT
+					#prioritize_location = province_id # optional
+					count = 3
+				}
+			}
+		}
+	}
+}
+
+shared_focus = {
+	id = mandalorian_generic_starfighter_doctrine
+	icon = GFX_goal_fang_fighter
+	x = -1
+	y = 1
+	cost = 8
+	search_filters = { FOCUS_FILTER_RESEARCH }
+	relative_position_id = mandalorian_generic_proton_artillery
+
+	prerequisite = { focus = mandalorian_generic_proton_artillery }
+
+	mutually_exclusive =  { focus = mandalorian_generic_develop_hovertanks }
+
+	ai_will_do = {
+		factor = 1
+	}
+	
+	completion_reward = {
+		add_tech_bonus = {
+			bonus = 1
+			uses = 1
+			category = air_equipment
+		}
+	}
+}
+
+shared_focus = {
+	id = mandalorian_generic_develop_hovertanks
+	icon = GFX_goal_repulsor_lift_deployments
+	x = 1
+	y = 1
+	cost = 8
+	search_filters = { FOCUS_FILTER_RESEARCH }
+	relative_position_id = mandalorian_generic_proton_artillery
+
+	prerequisite = { focus = mandalorian_generic_proton_artillery }
+
+	mutually_exclusive =  { focus = mandalorian_generic_starfighter_doctrine }
+
+	ai_will_do = {
+		factor = 1
+	}
+	
+	completion_reward = {
+		add_tech_bonus = {
+			bonus = 1
+			uses = 1
+			category = armor
+		}
+	}
+}
+
+# GENERIC BRANCH 2
+shared_focus = {
+	id = mandalorian_generic_restore_the_ancient_fleet
+	icon = GFX_goal_restore_ancient_fleet
+	x = 17
+	y = 0
+	cost = 8
+	search_filters = { FOCUS_FILTER_NAVY_XP FOCUS_FILTER_RESEARCH }
+
+	ai_will_do = {
+		factor = 1
+	}
+	
+	completion_reward = {
+		navy_experience = 50
+		add_doctrine_cost_reduction = {
+			cost_reduction = 0.5
+			uses = 1
+			category = naval_doctrine
+		}
+		add_tech_bonus = {
+			bonus = 0.5
+			uses = 2
+			category = ship_modules_tech
+		}
+	}
+}
+
+shared_focus = {
+	id = mandalorian_generic_mobile_hangars
+	icon = GFX_goal_mobile_hangers
+	x = -1
+	y = 1
+	cost = 8
+	search_filters = { FOCUS_FILTER_RESEARCH }
+	relative_position_id = mandalorian_generic_restore_the_ancient_fleet
+
+	prerequisite = { focus = mandalorian_generic_restore_the_ancient_fleet }
+
+	ai_will_do = {
+		factor = 1
+	}
+	
+	completion_reward = {
+		add_tech_bonus = {
+			bonus = 1
+			uses = 2
+			category = bb_tech
+		}
+	}
+}
+
+shared_focus = {
+	id = mandalorian_generic_corvette_analysis
+	icon = GFX_goal_generic_datapad
+	x = 1
+	y = 1
+	cost = 8
+	search_filters = { FOCUS_FILTER_RESEARCH }
+	relative_position_id = mandalorian_generic_restore_the_ancient_fleet
+
+	prerequisite = { focus = mandalorian_generic_restore_the_ancient_fleet }
+
+	ai_will_do = {
+		factor = 1
+	}
+	
+	completion_reward = {
+		add_tech_bonus = {
+			bonus = 1
+			uses = 2
+			category = dd_tech
+		}
+	}
+}
+
+shared_focus = {
+	id = mandalorian_generic_hire_privateers
+	icon = GFX_goal_generic_credits
+	x = 3
+	y = 1
+	cost = 8
+	search_filters = {  }
+	relative_position_id = mandalorian_generic_restore_the_ancient_fleet
+
+	prerequisite = { focus = mandalorian_generic_restore_the_ancient_fleet }
+
+	ai_will_do = {
+		factor = 5
+	}
+	
+	completion_reward = {
+		unlock_decision_category_tooltip = mandalore_ships_for_hire_cat
+		set_country_flag = privateer_hirer
+	}
+}
+
+shared_focus = {
+	id = mandalorian_generic_frigate_squadrons
+	icon = GFX_goal_generic_vcx_100
+	x = -1
+	y = 1
+	cost = 8
+	search_filters = { FOCUS_FILTER_RESEARCH }
+	relative_position_id = mandalorian_generic_corvette_analysis
+
+	prerequisite = { focus = mandalorian_generic_corvette_analysis }
+
+	mutually_exclusive =  { focus = mandalorian_generic_retrofitted_freighters }
+
+	ai_will_do = {
+		factor = 1
+	}
+	
+	completion_reward = {
+		add_tech_bonus = {
+			bonus = 1
+			uses = 2
+			category = cl_tech
+			category = ca_tech
+			category = bc_tech
+		}
+	}
+}
+
+shared_focus = {
+	id = mandalorian_generic_retrofitted_freighters
+	icon = GFX_goal_generic_yt-1300
+	x = 1
+	y = 1
+	cost = 8
+	search_filters = { FOCUS_FILTER_RESEARCH }
+	relative_position_id = mandalorian_generic_corvette_analysis
+
+	prerequisite = { focus = mandalorian_generic_corvette_analysis }
+
+	mutually_exclusive =  { focus = mandalorian_generic_frigate_squadrons }
+
+	ai_will_do = {
+		factor = 1
+	}
+	
+	completion_reward = {
+		add_tech_bonus = {
+			bonus = 1
+			uses = 2
+			category = ss_tech
+		}
+	}
+}
+
+shared_focus = {
+	id = mandalorian_generic_keldabe_restoration
+	icon = GFX_goal_generic_dockyard
+	x = 1
+	y = 1
+	cost = 8
+	search_filters = { FOCUS_FILTER_RESEARCH }
+	relative_position_id = mandalorian_generic_frigate_squadrons
+
+	prerequisite = { focus = mandalorian_generic_retrofitted_freighters focus = mandalorian_generic_frigate_squadrons }
+
+	ai_will_do = {
+		factor = 1
+	}
+	
+	available = {
+		has_manpower > 3999
+	}
+	
+	completion_reward = {
+		add_manpower = -4000
+		navy_experience = 25
+		set_country_flag = keldabe_restorer
+		unlock_decision_category_tooltip = mandalore_keldabe_cat
+		BUILD_FACTORIES_DOCKYARD_1_DECMOD = yes
+	}
+}

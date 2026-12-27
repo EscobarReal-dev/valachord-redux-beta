@@ -1,0 +1,29 @@
+state={
+	id=102
+	name="STATE_102"
+	provinces={
+		54 246 259 376 393 682 975 1074 1075 1076 
+	}
+	resources = {
+		steel = 32
+		chromium = 8
+	}
+	
+	history = {
+		owner = MUN
+		add_core_of = MUN
+		buildings = {
+			infrastructure = 2
+			industrial_complex = 3
+			54 = {
+				coastal_bunker = 3
+				naval_base = 4
+			}
+		}
+		victory_points = { 54 15 }
+		victory_points = { 1075 5 }
+	}
+	manpower=3457126
+	state_category = large_city
+	buildings_max_level_factor=1.000
+}

@@ -1,0 +1,46 @@
+characters = {	
+	BRO_der_bingle = {
+		name = "Der Bingle"
+		portraits = {
+			civilian = {
+				large = "gfx/leaders/BRO/Der_Bingle.png"
+			}
+		}
+		country_leader = {
+			desc = "POLITICS_BINGLE_DESC"
+			ideology = populism
+			traits = { steely_eyed_pacifist }
+		}
+	}
+	BRO_mel_beep = {
+		name = "Mel Beep"
+		corps_commander = {
+			traits = { land_clonewars_veteran }
+			skill = 1
+			attack_skill = 1
+			defense_skill = 2
+			planning_skill = 1
+			logistics_skill = 1
+		}
+		advisor = {
+			slot = army_chief
+			idea_token = BRO_mel_beep_advisor
+			ledger = army
+				allowed = {
+					original_tag = BRO
+				}
+				traits = {
+					army_chief_entrenchment_1
+				}
+				ai_will_do = {
+					factor = 8.000
+				}
+		}
+		portraits = {
+			civilian = {
+				large = "gfx/leaders/BRO/Mel_Beep.png"
+				small = "gfx/interface/ideas/BRO/Minister_Mel_Beep.png"
+			}
+		}
+	}
+}

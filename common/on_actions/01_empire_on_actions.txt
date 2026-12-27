@@ -1,0 +1,202 @@
+on_actions = {
+	on_daily_EMP = {
+		effect = {
+			if = {
+				limit = {
+					EMP = {
+						check_variable = {
+							var = emp_tarkinists
+							value = -50
+							compare = equals
+						}
+					}
+				}
+				EMP = {
+					country_event = {
+						id = empire.500
+						days = 16
+						random_days = 20
+					}
+				}
+			}
+			if = {
+				limit = {
+					EMP = {
+						check_variable = {
+							var = EMP_worlds_developed
+							value = 2
+							compare = equals
+						}
+						has_idea = underdeveloped_worlds_3
+					}
+				}
+				EMP = {
+					swap_ideas = {
+						remove_idea = underdeveloped_worlds_3
+						add_idea = underdeveloped_worlds_2
+					}
+				}
+			}
+			if = {
+				limit = {
+					EMP = {
+						check_variable = {
+							var = EMP_worlds_developed
+							value = 4
+							compare = equals
+						}
+						has_idea = underdeveloped_worlds_2
+					}
+				}
+				EMP = {
+					swap_ideas = {
+						remove_idea = underdeveloped_worlds_2
+						add_idea = underdeveloped_worlds_1
+					}
+				}
+			}
+			if = {
+				limit = {
+					EMP = {
+						check_variable = {
+							var = EMP_worlds_developed
+							value = 6
+							compare = equals
+						}
+						has_idea = underdeveloped_worlds_1
+					}
+				}
+				EMP = {
+					remove_ideas = underdeveloped_worlds_1
+				}
+			}
+			# if = {
+			# 	limit = {
+					
+			# 	}
+			# 	set_variable = {
+			# 		EMP.power_balance_value
+			# 	}
+			# }
+		}
+	}
+	on_civil_war_end = {
+		effect = {
+			if = {
+				limit = {
+					FROM = { is_subject_of = EMP exists = yes has_idea = collapse_of_command }
+				}
+				EMP = {
+					annex_country = {
+						target = MON
+						transfer_troops = yes
+					}
+				}
+			}
+		}
+	}
+	on_weekly_EMP = {
+		effect = {
+			if = {
+				limit = {
+					has_country_flag = senate_high_control
+					has_completed_focus = EMP_project_stardust
+				}
+				EMP = {
+					country_event = {
+						id = empire.16
+						days = 30
+					}
+				}
+				every_country = {
+					news_event = {
+						id = valachord.12
+						days = 31
+					}
+				}
+			}
+		}	
+	}
+	on_subject_autonomy_level_change = {
+		effect = {
+			if = {
+				limit = {
+					ROOT = {
+						has_autonomy_state = autonomy_oversector
+					}
+				}
+				if = {
+					limit = {
+						ROOT = {
+							has_idea = imperial_subject_2
+						}
+					}
+					swap_ideas = {
+						remove_idea = imperial_subject_2
+						add_idea = imperial_subject_3
+					}
+				}
+			}
+			if = {
+				limit = {
+					ROOT = {
+						has_autonomy_state = autonomy_authority
+					}
+				}
+				if = {
+					limit = {
+						ROOT = {
+							has_idea = imperial_subject_1
+						}
+					}
+					swap_ideas = {
+						remove_idea = imperial_subject_1
+						add_idea = imperial_subject_2
+					}
+				}
+				
+				if = {
+					limit = {
+						ROOT = {
+							has_idea = imperial_subject_3
+						}
+					}
+					swap_ideas = {
+						remove_idea = imperial_subject_3
+						add_idea = imperial_subject_2
+					}
+				}
+			}
+			if = {
+				limit = {
+					ROOT = {
+						has_autonomy_state = autonomy_protectorate
+					}
+				}
+				if = {
+					limit = {
+						ROOT = {
+							has_idea = imperial_subject_2
+						}
+					}
+					swap_ideas = {
+						remove_idea = imperial_subject_2
+						add_idea = imperial_subject_1
+					}
+				}
+			}
+		}
+	}
+	on_subject_free = {
+		effect = {
+			if = {
+				limit = {
+					ROOT = {
+						has_idea = imperial_subject_1
+					}
+				}
+				remove_ideas = imperial_subject_1
+			}
+		}
+	}
+}

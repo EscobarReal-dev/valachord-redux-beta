@@ -1,0 +1,565 @@
+characters = {	
+	CRD_rook_kast = {
+		country_leader = {
+			ideology = neutrality_subtype
+			traits = {  }			
+			desc = "POLITICS_ROOK_DESC"
+		}
+		name = "Rook Kast"
+		gender = female
+		field_marshal = {
+			traits = { infantry_officer land_clonewars_veteran trait_reckless jetpack_specialist bloodguard }
+			skill = 2
+			attack_skill = 2
+			defense_skill = 1
+			planning_skill = 1
+			logistics_skill = 2
+		}
+		advisor = {
+			slot = army_chief
+			idea_token = CRD_rook_kast_idea
+			ledger = army
+			cost = 50
+			allowed = {
+				original_tag = CRD
+			}
+			traits = {
+				army_chief_morale_1
+			}
+			ai_will_do = {
+				factor = 10.000
+			}
+		}
+		portraits = {
+			civilian = {
+				large = "gfx/leaders/CRD/rook_kast.png"
+				small = "gfx/interface/ideas/CRD/Minister_Rook.png"
+			}
+		}
+	}
+	CRD_klin_nif = {
+		name = "Klin Nif"
+		corps_commander = {
+			traits = { engineer_officer trait_cautious }
+			skill = 1
+			attack_skill = 1
+			defense_skill = 2
+			planning_skill = 1
+			logistics_skill = 2
+		}
+		advisor = {
+			slot = political_advisor
+			idea_token = CRD_klin_nif_idea
+			ledger = civilian
+			cost = 150
+				allowed = {
+					original_tag = CRD
+				}
+				traits = {
+					fortification_engineer
+				}
+				ai_will_do = {
+					factor = 2.000
+				}
+		}
+		portraits = {
+			civilian = {
+				large = "gfx/leaders/CRD/Klin_Nif.png"
+				small = "gfx/interface/ideas/CRD/Minister_Klin.png"
+			}
+		}
+	}
+	CRD_lorka_gedyc = {
+		name = "Lorka Gedyc"
+		corps_commander = {
+			traits = { harsh_leader war_hero desert_fox land_clonewars_veteran beskar_officer }
+			skill = 3
+			attack_skill = 3
+			defense_skill = 3
+			planning_skill = 2
+			logistics_skill = 1
+		}
+		advisor = {
+			slot = high_command
+			idea_token = CRD_lorka_gedyc_idea
+			ledger = army
+			cost = 100
+				allowed = {
+					original_tag = CRD
+				}
+				traits = {
+					army_infantry_2
+				}
+				ai_will_do = {
+					factor = 5.000
+				}
+		}
+		portraits = {
+			civilian = {
+				large = "gfx/leaders/CRD/Lorka_Gedyc.png"
+				small = "gfx/interface/ideas/CRD/Minister_Lorka.png"
+			}
+		}
+	}
+	CRD_ikito_elfwannabe = {
+		name = "Ikito Elfwannabe"
+		navy_leader = {
+			traits = { bold cuts_corners air_controller emp_commander }
+			skill = 2
+			attack_skill = 3
+			defense_skill = 2
+			maneuvering_skill = 1
+			coordination_skill = 3
+		}
+		advisor = {
+			slot = air_chief
+			idea_token = CRD_ikito_elfwannabe_idea
+			ledger = air
+			cost = 100
+				allowed = {
+					original_tag = CRD
+				}
+				traits = {
+					air_chief_ground_support_2
+				}
+				ai_will_do = {
+					factor = 5.000
+				}
+		}	
+		portraits = {
+			army = {
+				large = "gfx/leaders/CRD/Ikito_Elfwannabe.png"
+				small = "gfx/interface/ideas/CRD/Minister_Ikito.png"
+			}
+		}
+	}
+	CRD_hudu_shiv = {
+		name = "Hudu Shiv"
+		corps_commander = {
+			traits = { trait_cautious commando cavalry_leader combined_arms_expert land_clonewars_veteran }
+			skill = 2
+			attack_skill = 2
+			defense_skill = 2
+			planning_skill = 2
+			logistics_skill = 1
+		}
+		advisor = {
+			slot = high_command
+			idea_token = CRD_hudu_shiv_idea
+			ledger = army
+			cost = 100
+				allowed = {
+					original_tag = CRD
+				}
+				traits = {
+					army_CombinedArms_2
+				}
+				ai_will_do = {
+					factor = 3.000
+				}
+		}
+		portraits = {
+			civilian = {
+				large = "gfx/leaders/CRD/Hudu_Shiv.png"
+				small = "gfx/interface/ideas/CRD/Minister_Hudu.png"
+			}
+		}
+	}
+	CRD_fenri_dalso = {
+		name = "Fenri Dalso"
+		corps_commander = {
+			traits = { trait_cautious fortress_buster trait_engineer }
+			skill = 2
+			attack_skill = 1
+			defense_skill = 2
+			planning_skill = 2
+			logistics_skill = 1
+		}
+		advisor = {
+			slot = high_command
+			idea_token = CRD_fenri_dalso_idea
+			ledger = army
+			cost = 50
+				allowed = {
+					original_tag = CRD
+				}
+				traits = {
+					army_artillery_1
+				}
+				ai_will_do = {
+					factor = 5.000
+				}
+		}
+		portraits = {
+			civilian = {
+				large = "gfx/leaders/CRD/Fenri_Dalso.png"
+				small = "gfx/interface/ideas/CRD/Minister_Fenri.png"
+			}
+		}
+	}
+	CRD_aop_igi = {
+		name = "A-Op Igi"
+		corps_commander = {
+			traits = { trait_reckless commando paratrooper jetpack_specialist munitions_officer }
+			skill = 2
+			attack_skill = 3
+			defense_skill = 1
+			planning_skill = 2
+			logistics_skill = 1
+		}
+		advisor = {
+			slot = political_advisor
+			idea_token = CRD_aop_igi_idea
+			ledger = civilian
+			cost = 150
+				allowed = {
+					original_tag = CRD
+				}
+				traits = {
+					MANDO_isolationist
+				}
+				ai_will_do = {
+					factor = 5.000
+				}
+		}
+		portraits = {
+			civilian = {
+				large = "gfx/leaders/CRD/Aop_Igi.png"
+				small = "gfx/interface/ideas/CRD/Minister_Aop.png"
+			}
+		}
+	}
+	CRD_sarau_grome = {
+		name = "Sarau Grome"
+		corps_commander = {
+			traits = { trait_cautious }
+			skill = 1
+			attack_skill = 2
+			defense_skill = 1
+			planning_skill = 2
+			logistics_skill = 2
+		}
+		advisor = {
+			slot = political_advisor
+			idea_token = CRD_sarau_grome_idea
+			ledger = civilian
+			cost = 150
+				allowed = {
+					original_tag = CRD
+				}
+				traits = {
+					prince_of_terror
+				}
+				ai_will_do = {
+					factor = 5.000
+				}
+		}
+		portraits = {
+			civilian = {
+				large = "gfx/leaders/CRD/Sarau_Grome.png"
+				small = "gfx/interface/ideas/CRD/Minister_Sarau.png"
+			}
+		}
+	}
+	CRD_epo_areur = {
+		name = "Epo Areur"
+		corps_commander = {
+			traits = { land_clonewars_veteran old_guard war_hero ranger bloodguard }
+			skill = 3
+			attack_skill = 3
+			defense_skill = 3
+			planning_skill = 2
+			logistics_skill = 4
+			visible = {
+				has_country_flag = CRD_closing_old_wounds_heros_unlocked
+			}
+		}
+		advisor = {
+			slot = political_advisor
+			idea_token = CRD_epo_areur_advisor
+			ledger = army
+			cost = 150
+			allowed = {
+				original_tag = CRD
+			}
+			available = {
+				has_country_flag = CRD_closing_old_wounds_heros_unlocked
+			}
+			traits = {
+				mandalorian_of_old
+			}
+			ai_will_do = {
+				factor = 8.000
+			}
+		}
+		portraits = {
+			civilian = {
+				large = "gfx/leaders/CRD/Epo_Areur.png"
+				small = "gfx/interface/ideas/CRD/Minister_Epo.png"
+			}
+		}
+	}
+	CRD_teti_viba = {
+		name = "Teti Viba"
+		corps_commander = {
+			traits = { ranger trait_cautious trait_engineer engineer_officer bloodguard }
+			skill = 3
+			attack_skill = 2
+			defense_skill = 4
+			planning_skill = 2
+			logistics_skill = 3
+			visible = {
+				has_country_flag = CRD_closing_old_wounds_heros_unlocked
+			}
+		}
+		advisor = {
+			slot = high_command
+			idea_token = CRD_teti_viba_idea
+			ledger = army
+			cost = 50
+				allowed = {
+					original_tag = CRD
+				}
+				available = {
+					has_country_flag = CRD_closing_old_wounds_heros_unlocked
+				}
+				traits = {
+					army_entrenchment_1
+				}
+				ai_will_do = {
+					factor = 8.000
+				}
+		}
+		portraits = {
+			civilian = {
+				large = "gfx/leaders/CRD/Teti_Viba.png"
+				small = "gfx/interface/ideas/CRD/Minister_Teti.png"
+			}
+		}
+	}
+	CRD_esti_mostigo = {
+		name = "Esti Mostigo"
+		corps_commander = {
+			traits = { ranger trait_reckless bloodguard }
+			skill = 1
+			attack_skill = 2
+			defense_skill = 1
+			planning_skill = 1
+			logistics_skill = 2
+			visible = {
+				has_country_flag = CRD_closing_old_wounds_heros_unlocked
+			}
+		}
+		advisor = {
+			slot = political_advisor
+			idea_token = CRD_esti_mostigo_idea
+			ledger = civilian
+			cost = 150
+				allowed = {
+					original_tag = CRD
+				}
+				available = {
+					has_country_flag = CRD_closing_old_wounds_heros_unlocked
+				}
+				traits = {
+					silent_workhorse
+				}
+				ai_will_do = {
+					factor = 5.000
+				}
+		}
+		portraits = {
+			civilian = {
+				large = "gfx/leaders/CRD/Esti_Motigo.png"
+				small = "gfx/interface/ideas/CRD/Minister_Esti.png"
+			}
+		}
+	}
+	CRD_vikar_davran = {
+		name = "Vikar Davran" #marcille came up with this one to fill the gaps
+		advisor = {
+			slot = theorist
+			idea_token = CRD_vikar_davran_idea
+			ledger = army
+			cost = 100
+			allowed = {
+				original_tag = CRD
+			}
+			traits = {
+				military_theorist
+			}
+			ai_will_do = {
+				factor = 10.000
+			}
+		}
+		portraits = {
+			civilian = {
+				small = "gfx/interface/ideas//GENERICS/Minister_MandalorianCRD2.png"
+			}
+		}
+	}
+	CRD_nari_bralor = {
+		name = "Nari Bralor" #marcille came up with this one to fill the gaps
+		gender = female
+		advisor = {
+			slot = theorist
+			idea_token = CRD_nari_bralor_idea
+			ledger = navy
+			cost = 100
+			allowed = {
+				original_tag = CRD
+			}
+			traits = {
+				naval_theorist
+			}
+			ai_will_do = {
+				factor = 10.000
+			}
+		}
+		portraits = {
+			civilian = {
+				small = "gfx/interface/ideas//GENERICS/Minister_MandalorianCRD1.png"
+			}
+		}
+	}
+	CRD_valsi_kris = {
+		name = "Valsi Kris" #marcille came up with this one to fill the gaps
+		gender = female
+		advisor = {
+			slot = theorist
+			idea_token = CRD_valsi_kris_idea
+			ledger = air
+			cost = 100
+			allowed = {
+				original_tag = CRD
+			}
+			traits = {
+				air_warfare_theorist
+			}
+			ai_will_do = {
+				factor = 10.000
+			}
+		}
+		portraits = {
+			civilian = {
+				small = "gfx/interface/ideas//GENERICS/Minister_MandalorianCRD3.png"
+			}
+		}
+	}
+	CRD_denaar_kusp = {
+		name = "Denaar Kusp" #marcille came up with this one to fill the gaps
+		advisor = {
+			slot = army_chief
+			idea_token = CRD_denaar_kusp_idea
+			ledger = army
+			cost = 50
+			allowed = {
+				original_tag = CRD
+			}
+			traits = {
+				army_chief_offensive_1
+			}
+			ai_will_do = {
+				factor = 10.000
+			}
+		}
+		portraits = {
+			civilian = {
+				small = "gfx/interface/ideas//GENERICS/Minister_MandalorianCRD1.png"
+			}
+		}
+	}
+	CRD_mar_kol = {
+		name = "Mar Kol" #marcille came up with this one to fill the gaps
+		advisor = {
+			slot = navy_chief
+			idea_token = CRD_mar_kol_idea
+			ledger = navy
+			cost = 100
+			allowed = {
+				original_tag = CRD
+			}
+			traits = {
+				navy_chief_decisive_battle_2
+			}
+			ai_will_do = {
+				factor = 10.000
+			}
+		}
+		portraits = {
+			civilian = {
+				small = "gfx/interface/ideas//GENERICS/Minister_MandalorianCRD2.png"
+			}
+		}
+	}
+	CRD_atin_kyne = {
+		name = "Atin Kyne" #marcille came up with this one to fill the gaps
+		advisor = {
+			slot = navy_chief
+			idea_token = CRD_atin_kyne_idea
+			ledger = navy
+			cost = 50
+			allowed = {
+				original_tag = CRD
+			}
+			traits = {
+				navy_chief_commerce_raiding_1
+			}
+			ai_will_do = {
+				factor = 10.000
+			}
+		}
+		portraits = {
+			civilian = {
+				small = "gfx/interface/ideas//GENERICS/Minister_MandalorianCRD4.png"
+			}
+		}
+	}
+	CRD_parjai_gorr = {
+		name = "Parjai Gorr" #marcille came up with this one to fill the gaps
+		advisor = {
+			slot = air_chief
+			idea_token = CRD_parjai_gorr_idea
+			ledger = air
+			cost = 50
+			allowed = {
+				original_tag = CRD
+			}
+			traits = {
+				air_chief_reform_1
+			}
+			ai_will_do = {
+				factor = 10.000
+			}
+		}
+		portraits = {
+			civilian = {
+				small = "gfx/interface/ideas//GENERICS/Minister_MandalorianCRD3.png"
+			}
+		}
+	}
+	CRD_sarad_lor_kor = {
+		name = "Sarad Lor'kor" #marcille came up with this one to fill the gaps
+		gender = female
+		advisor = {
+			slot = political_advisor
+			idea_token = CRD_sarad_lor_kor_idea
+			ledger = civilian
+			cost = 150
+			allowed = {
+				original_tag = CRD
+			}
+			traits = {
+				MANDO_weapons_smith
+			}
+			ai_will_do = {
+				factor = 10.000
+			}
+		}
+		portraits = {
+			civilian = {
+				small = "gfx/interface/ideas//GENERICS/Minister_MandalorianCRD3.png"
+			}
+		}
+	}
+}

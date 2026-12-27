@@ -1,0 +1,25 @@
+state={
+	id=184
+	name="STATE_184"
+	provinces={
+		12480 12481 12482 12483 12484 12485 12486 12489 12492 12493 12495 
+	}
+	history = {
+		owner = PAN
+		add_core_of = PAN
+		buildings = {
+			infrastructure = 1
+			12480 = {
+				naval_base = 1
+			}
+		}
+	}
+	resources = {
+		aluminium = 7
+		steel = 12
+		oil = 17
+	}
+	manpower=789
+	state_category = pastoral
+	buildings_max_level_factor=1.000
+}

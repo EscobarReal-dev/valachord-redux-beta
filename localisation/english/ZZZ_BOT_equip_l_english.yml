@@ -1,0 +1,17 @@
+﻿l_english:
+ 
+ BOT_ship_hull_light_1:2 "Dornean-Class"
+ BOT_ship_hull_light_2:2 "DP20-Class"
+ BOT_ship_hull_light_3:2 "CR90-Class"
+ BOT_ship_hull_light_4:2 "MC40A-Class"
+ 
+ BOT_ship_hull_cruiser_1:1 "Pelta-Class"
+ BOT_ship_hull_cruiser_2:1 "Dreadnought-Class"
+ BOT_ship_hull_cruiser_3:1 "Nebulon B-Class"
+ BOT_ship_hull_cruiser_4:1 "Dreadnought-Class"
+ 
+ BOT_ship_hull_heavy_1:1 "Venator-Class"
+ BOT_ship_hull_heavy_2:1 "MC75-Class"
+ BOT_ship_hull_heavy_3:1 "MC80 Liberty-Class"
+ BOT_ship_hull_heavy_4:1 "Bothawui-Class"
+ BOT_ship_hull_super_heavy_1:0 "Mediator-Class"

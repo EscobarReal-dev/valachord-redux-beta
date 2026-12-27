@@ -1,0 +1,42 @@
+defined_text = {
+	name = GetMicroNationName
+	text = {
+		trigger = {
+			state = 181
+		}
+		localization_key = DRO_micro_nation_name
+	}
+	text = {
+		trigger = {
+			state = 245
+		}
+		localization_key = MOG_micro_nation_name
+	}
+	text = {
+		trigger = {
+			state = 41
+		}
+		localization_key = ROD_micro_nation_name
+	}
+}
+defined_text = {
+	name = GetMicroNationDesc
+	text = {
+		trigger = {
+			state = 181
+		}
+		localization_key = DRO_micro_nation_desc
+	}
+	text = {
+		trigger = {
+			state = 245
+		}
+		localization_key = MOG_micro_nation_desc
+	}
+	text = {
+		trigger = {
+			state = 41
+		}
+		localization_key = ROD_micro_nation_desc
+	}
+}

@@ -1,0 +1,31 @@
+state={
+	id=120
+	name="STATE_120"
+	provinces={
+		77 177 190 317 421 675 875 917 936 1152 
+	}
+	resources = {
+		tungsten = 6
+		steel = 14
+		aluminium = 4
+	}
+	history = {
+		owner = MDP
+		add_core_of = MDP
+		buildings = {
+			infrastructure = 2
+			industrial_complex = 1
+			dockyard = 1
+			air_base = 2
+			675 = {
+				naval_base = 4
+				coastal_bunker = 3
+			}
+		}
+		victory_points = { 675 10 }
+		victory_points = { 190 3 }
+	}
+	manpower=2511269
+	state_category=city
+	buildings_max_level_factor=1.000
+}

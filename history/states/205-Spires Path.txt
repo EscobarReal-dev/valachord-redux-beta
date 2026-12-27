@@ -1,0 +1,27 @@
+state={
+	id=205
+	name="STATE_205"
+	provinces={
+		12816 12818 12819 12824 
+	}
+	history = {
+		owner = SHU
+		add_core_of = SHU
+		buildings = {
+			infrastructure = 5
+			industrial_complex = 4
+			12824 = {
+				naval_base = 4
+				coastal_bunker = 3
+			}
+		}
+		add_dynamic_modifier = { modifier = subterranean_cities }
+	}
+	resources = {
+		tungsten = 52
+		steel = 6
+	}
+	manpower=74143
+	state_category = large_town
+	buildings_max_level_factor=1.000
+}

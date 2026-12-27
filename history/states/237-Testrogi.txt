@@ -1,0 +1,23 @@
+state={
+	id=237
+	name="STATE_237"
+
+	state_category = rural
+
+	history={
+		owner = YIN
+		buildings = {
+			infrastructure = 1
+	}
+		victory_points = {
+			13000 1
+		}
+
+	}
+	provinces={
+		12996 12997 12998 13000
+	}
+	manpower=210498
+	buildings_max_level_factor=1.000
+	local_supplies=0.000
+}

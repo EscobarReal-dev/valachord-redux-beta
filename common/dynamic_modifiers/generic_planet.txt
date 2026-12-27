@@ -1,0 +1,64 @@
+
+mining_planet_commenor_n1 = {
+	enable = { always = yes }
+	
+	icon = GFX_industrial_sector
+	
+	state_resources_factor = 0.5
+	recruitable_population_factor = -0.5
+}
+
+mining_planet_commenor_0 = {
+	enable = { always = yes }
+	
+	icon = GFX_industrial_sector
+	
+	state_resources_factor = 0.3
+	recruitable_population_factor = -0.3
+}
+
+mining_planet_commenor_1 = {
+	enable = { always = yes }
+	
+	icon = GFX_industrial_sector
+	
+	state_resources_factor = 0.1
+	recruitable_population_factor = -0.1
+}
+
+mining_planet_eriadu = {
+	enable = { always = yes }
+	
+	icon = GFX_industrial_sector
+	
+	state_resources_factor = 0.15
+	monthly_population = -0.05
+}
+
+developed_trade_world_christophsis = {
+	enable = { always = yes }
+	
+	icon = GFX_industrial_sector
+	
+	local_building_slots_factor = 0.15
+	state_production_speed_buildings_factor = 0.1
+	recruitable_population_factor = 0.1
+}
+
+imperial_loyalty_vardos = {
+	enable = { always = yes }
+	
+	icon = GFX_bustling_ecumenopolis
+	
+	recruitable_population_factor = 0.20
+}
+
+tibanna_deposits_bespin = {
+	enable = { always = yes }
+	
+	icon = GFX_industrial_sector
+	
+	fuel_gain_factor = 0.25
+	state_production_speed_buildings_factor = -0.1
+	local_building_slots_factor = -0.1
+}

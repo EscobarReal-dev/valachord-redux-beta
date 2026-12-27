@@ -1,0 +1,23 @@
+characters = {
+	TOY_tuhto = {
+		name = "Rok Tuhto"
+		country_leader = {
+			desc = "POLITICS_TUHTO_DESC"
+			ideology = monarchy
+		}
+		corps_commander = {
+			traits = {  }
+			skill = 1
+			attack_skill= 1
+			defense_skill = 1
+			planning_skill = 1
+			logistics_skill = 1
+		}
+		portraits = {
+			civilian = {
+				large = "gfx/leaders/TOY/King_Tuhto.png"
+				small = "gfx/interface/ideas/TOY/Minister_Tuhto.png"
+			}
+		}
+	}
+}

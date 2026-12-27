@@ -1,0 +1,32 @@
+state={
+	id=195
+	name="STATE_195"
+	provinces={
+		12607 12608 12609 12613 12617 12619 
+	}
+	resources = {
+		steel = 36
+		aluminium = 21
+		tungsten = 1
+		oil = 1
+	}
+	history = {
+		owner = KOT
+		add_core_of = KOT
+		buildings = {
+			infrastructure = 1
+			industrial_complex = 1
+			arms_factory = 1
+			dockyard = 1
+			air_base = 1
+			12607  = {
+			    naval_base = 2
+				coastal_bunker = 1
+			}
+		}
+	    victory_points = { 12607 5 }
+	}
+	manpower=113556
+	state_category = town
+	buildings_max_level_factor=1.000
+}

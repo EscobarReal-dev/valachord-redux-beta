@@ -1,0 +1,7 @@
+spriteTypes = {
+	spriteType = {
+		name = "GFX_EMI_hyperdrive"
+		textureFile = "gfx/interface/equipmentdesigner/planes/modules/airplane_hyperdrive_icon.dds"
+		legacy_lazy_load = no
+	}
+}

@@ -1,0 +1,30 @@
+air_wings = {
+	250 = {
+		fighter_equipment_2 =  {
+			owner = "CRD" 
+			amount = 100
+		}
+		name = "Horn Squadron"
+		transport_plane_equipment_1 =  {
+			owner = "CRD" 
+			amount = 100
+		}
+		name = "Hawk Squadron"
+		transport_plane_equipment_2 =  {
+			owner = "CRD" 
+			amount = 10
+		}
+		name = "Watch Squadron"
+	}
+}
+instant_effect = {
+	add_equipment_production = {
+		equipment = {
+			type = transport_plane_equipment_2
+			creator = "CRD"
+		}
+		requested_factories = 1
+		progress = 0.1
+		efficiency = 50
+	}
+}

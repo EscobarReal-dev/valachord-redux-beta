@@ -1,0 +1,23 @@
+state={
+	id=181
+	name="STATE_181"
+	provinces={
+		12535 12536 12537 12538 12539 12540 
+	}
+	history = {
+		owner = ORA
+		add_core_of = DRO
+		buildings = {
+			infrastructure = 2
+			industrial_complex = 2
+			12540 = {
+				naval_base = 3
+			}
+		}
+		victory_points = { 12540 6 }
+		victory_points = { 12536 5 }
+	}
+	manpower=813984
+	state_category = large_town
+	buildings_max_level_factor=1.000
+}

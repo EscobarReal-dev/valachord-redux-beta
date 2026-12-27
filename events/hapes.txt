@@ -1,0 +1,205 @@
+add_namespace = hapes
+
+country_event = {
+	id = hapes.1
+	title = hapes.1.t
+	desc = hapes.1.d
+	picture = GFX_news_event_005
+	
+	fire_only_once = no
+	is_triggered_only = yes
+	
+	option = {
+		name = hapes.1.a
+		
+		add_to_variable = { var = hap_requud_favour value = 5 }
+		subtract_from_variable = { var = hap_algray_favour value = 5 }
+		subtract_from_variable = { var = hap_galney_favour value = 5 }
+
+		custom_effect_tooltip = approve_andalia_investment_tt
+		
+	}
+	option = {
+		name = hapes.1.b
+		
+		subtract_from_variable = { var = hap_requud_favour value = 5 }
+		add_to_variable = { var = hap_algray_favour value = 5 }
+		add_to_variable = { var = hap_galney_favour value = 5 }
+
+		custom_effect_tooltip = deny_andalia_investment_tt
+		
+		ai_chance = {
+			factor = 1000
+		}
+	}
+}
+
+country_event = {
+	id = hapes.2
+	title = hapes.2.t
+	desc = hapes.2.d
+	picture = GFX_news_event_005
+	
+	fire_only_once = yes
+	is_triggered_only = yes
+	
+	option = {
+		name = hapes.2.a
+		
+		add_to_variable = { var = hap_requud_favour value = 10 }
+		subtract_from_variable = { var = hap_algray_favour value = 10 }
+		subtract_from_variable = { var = hap_galney_favour value = 10 }
+
+		custom_effect_tooltip = appoint_requud_tt
+		
+	}
+	option = {
+		name = hapes.2.b
+		
+		subtract_from_variable = { var = hap_requud_favour value = 10 }
+		add_to_variable = { var = hap_algray_favour value = 10 }
+		add_to_variable = { var = hap_galney_favour value = 10 }
+
+		custom_effect_tooltip = deny_requud_appointment_tt
+		
+		ai_chance = {
+			factor = 1000
+		}
+	}
+}
+
+country_event = {
+	id = hapes.3
+	title = hapes.3.t
+	desc = hapes.3.d
+	picture = GFX_news_event_005
+	
+	fire_only_once = no
+	is_triggered_only = yes
+	
+	option = {
+		name = hapes.3.a
+		
+		add_to_variable = { var = hap_galney_favour value = 5 }
+		subtract_from_variable = { var = hap_requud_favour value = 5 }
+		subtract_from_variable = { var = hap_algray_favour value = 5 }
+
+		custom_effect_tooltip = appoint_requud_tt
+		
+	}
+	option = {
+		name = hapes.3.b
+		
+		subtract_from_variable = { var = hap_galney_favour value = 5 }
+		add_to_variable = { var = hap_requud_favour value = 5 }
+		add_to_variable = { var = hap_algray_favour value = 5 }
+
+		custom_effect_tooltip = deny_requud_appointment_tt
+		
+		ai_chance = {
+			factor = 1000
+		}
+	}
+}
+
+country_event = {
+	id = hapes.4
+	title = hapes.4.t
+	desc = hapes.4.d
+	picture = GFX_news_event_005
+	
+	fire_only_once = yes
+	is_triggered_only = yes
+	
+	option = {
+		name = hapes.4.a
+		
+		add_to_variable = { var = hap_galney_favour value = 10 }
+		subtract_from_variable = { var = hap_requud_favour value = 10 }
+		subtract_from_variable = { var = hap_algray_favour value = 10 }
+
+		custom_effect_tooltip = appoint_requud_tt
+		
+	}
+	option = {
+		name = hapes.4.b
+		
+		subtract_from_variable = { var = hap_galney_favour value = 10 }
+		add_to_variable = { var = hap_requud_favour value = 10 }
+		add_to_variable = { var = hap_algray_favour value = 10 }
+
+		custom_effect_tooltip = deny_requud_appointment_tt
+		
+		ai_chance = {
+			factor = 1000
+		}
+	}
+}
+
+country_event = {
+	id = hapes.5
+	title = hapes.5.t
+	desc = hapes.5.d
+	picture = GFX_news_event_005
+	
+	fire_only_once = no
+	is_triggered_only = yes
+	
+	option = {
+		name = hapes.5.a
+		
+		add_to_variable = { var = hap_galney_favour value = 15 }
+		subtract_from_variable = { var = hap_requud_favour value = 15 }
+		subtract_from_variable = { var = hap_algray_favour value = 15 }
+
+		custom_effect_tooltip = appoint_requud_tt
+		
+	}
+	option = {
+		name = hapes.5.b
+		
+		subtract_from_variable = { var = hap_galney_favour value = 15 }
+		add_to_variable = { var = hap_requud_favour value = 15 }
+		add_to_variable = { var = hap_algray_favour value = 15 }
+
+		custom_effect_tooltip = deny_requud_appointment_tt
+		
+		ai_chance = {
+			factor = 1000
+		}
+	}
+}
+
+country_event = {
+	id = hapes.6
+	title = hapes.6.t
+	desc = hapes.6.d
+	picture = GFX_news_event_005
+	
+	fire_only_once = no
+	is_triggered_only = yes
+	
+	option = {
+		name = hapes.6.a
+		
+		add_to_variable = { var = hap_algray_favour value = 5 }
+		subtract_from_variable = { var = hap_requud_favour value = 5 }
+		subtract_from_variable = { var = hap_galney_favour value = 5 }
+
+		custom_effect_tooltip = appoint_requud_tt
+		
+	}
+	option = {
+		name = hapes.6.b
+		
+		subtract_from_variable = { var = hap_algray_favour value = 5 }
+		add_to_variable = { var = hap_requud_favour value = 5 }
+		add_to_variable = { var = hap_galney_favour value = 5 }
+
+		custom_effect_tooltip = deny_requud_appointment_tt
+		
+		ai_chance = {
+			factor = 1000
+		}
+	}
+}

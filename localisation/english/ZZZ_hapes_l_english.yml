@@ -1,0 +1,14 @@
+﻿l_english:
+ #Focuses
+ #Decisions and Categories
+ the_great_houses:0 "The Great Houses"
+ the_great_houses_desc:0 "The Great Houses of the Consortium serve as the strongest political forces in the entire cluster. When kept in check, they will allow us to bring all of our strength to bear as needed. Unfortunately, the houses still remain ambitious, and will turn against us if they feel we are not working to their favor. \n\nHouse Requud Favour: [?hap_requud_favour]\nHouse Algray Favour: [?hap_algray_favour]\nHouse Galney Favour: [?hap_galney_favour]"
+ HAP_invest_in_andalia:1 "Invest in Shipyards on Andalia"
+ HAP_appoint_a_requud:0 "Appoint a Requud as Lady-Inspector of the Navy"
+ HAP_prioritize_galney_fleet:0 "Prioritize the Galney Fleet"
+ HAP_appoint_a_galney:0 "Appoint a Galney as Chamberlain of the Palace"
+ HAP_raise_terephon_education:0 "Raise Education Budget on Terephon"
+ HAP_sponsor_vergill_infrastructure:0 "Sponsor Infrastructure Plans on Vergill"
+ #Custom Effect/Trigger Tooltips
+ great_houses_not_selected_tt:0 "§YThe Great Houses§! decision not already selected"
+ 

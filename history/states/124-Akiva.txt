@@ -1,0 +1,25 @@
+state={
+	id=124
+	name="STATE_124"
+	provinces={
+		139 256 265 284 633 1022 1131 1133 1134 1138 1149 1151 
+	}
+	resources = {
+		steel = 10
+	}
+	history = {
+		owner = ORA
+		#add_core_of = AKI
+		buildings = {
+			infrastructure = 1
+			industrial_complex = 1
+			1138 = {
+				naval_base = 1
+			}
+		}
+		victory_points = { 1138 1 }
+	}
+	manpower=56784
+	state_category=town
+	buildings_max_level_factor=1.000
+}

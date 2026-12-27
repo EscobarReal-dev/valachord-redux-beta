@@ -1,0 +1,10 @@
+﻿l_english:
+ EFFECT_CHARACTER_LIST_LAND_UNIT_LEADERS:0 "§HGround & Major Heroes§!:"
+ EFFECT_CHARACTER_LIST_ADMIRALS:0 "§Fleet Heroes§! :"
+ EFFECT_REMOVE_FM_LEADER:0 "$NAME|H$ stops being a Major Hero.\n"
+ EFFECT_REMOVE_CC_LEADER:0 "$NAME|H$ stops being a Ground Hero.\n"
+ EFFECT_CREATE_FM_LEADER:0 "$NAME|H$ becomes a Major Hero.\n"
+ EFFECT_CREATE_CC_LEADER:0 "$NAME|H$ becomes a Ground Hero.\n"
+ EFFECT_PROMOTE_LEADER:0 "Gets promoted to §HMajor Hero§!"
+ EFFECT_DEMOTE_LEADER:0 "Gets demoted to §HGround Hero§!"
+ 

@@ -1,0 +1,74 @@
+capital = 102
+
+set_politics = {
+	ruling_party = imperial
+	election_frequency = 48
+	elections_allowed = no
+}
+
+set_popularities = {
+	republican = 36
+	imperial = 64
+}
+
+set_research_slots = 3
+
+set_convoys = 22
+
+set_stability = 0.75
+set_war_support = 0.26
+
+set_technology = {
+	infantry_weapons = 1
+	gw_artillery = 1
+	interwar_antiair = 1
+	tech_recon = 1
+	tech_support = 1		
+	tech_engineers = 1
+	basic_naval_mines = 1
+	submarine_mine_laying = 1
+	early_ship_hull_light = 1
+	basic_ship_hull_light = 1
+	early_ship_hull_submarine = 1
+	basic_ship_hull_submarine = 1
+	early_ship_hull_cruiser = 1
+	basic_battery = 1
+	basic_dp_light_battery = 1
+	basic_cruiser_armor_scheme = 1
+	basic_torpedo = 1
+	basic_depth_charges = 1
+	coastal_defense_ships = 1
+	mtg_transport = 1
+	basic_train = 1
+}
+
+
+add_ideas = {
+	limited_conscription
+	imperial_dependency
+}
+
+recruit_character = MUN_hieronymus_scruff
+
+# avioes com designer
+if = {
+	limit = { has_dlc = "By Blood Alone" }
+	set_technology = {
+		aa_lmg = 1
+		engines_1 = 1
+		engines_2 = 1
+		iw_small_airframe = 1
+		basic_small_airframe = 1
+	}
+	create_equipment_variant = {
+		name = "TIE Fighter"
+		type = small_plane_airframe_1
+		allow_without_tech = yes
+		modules = {
+			fixed_main_weapon_slot = light_mg_2x
+			engine_type_slot = engine_2_1x
+			special_type_slot_1 = empty
+		}
+		icon = "GFX_EMP_fighter_equipment_1_medium"
+	}
+}

@@ -1,0 +1,57 @@
+spriteTypes = {
+	spriteType = {
+		name = "GFX_unit_swamptrooper_icon_small"
+		texturefile = "gfx/texticons/unit_swamptrooper_icon_small.png"
+		legacy_lazy_load = no
+		noOfFrames = 2		
+	}
+
+	spriteType = {
+		name = "GFX_unit_trandoshan_hunter_icon_small"
+		texturefile = "gfx/texticons/unit_swamptrooper_icon_small.png"
+		legacy_lazy_load = no
+		noOfFrames = 2		
+	}
+	
+	spriteType = {
+		name = "GFX_unit_specforce_icon_small"
+		texturefile = "gfx/texticons/unit_specfroce_icon_small.png"
+		legacy_lazy_load = no
+		noOfFrames = 2		
+	}
+	spriteType = {
+		name = "GFX_nato_unit_specforce_icon_small"
+		texturefile = "gfx/texticons/nato_unit_infantry_icon_small.dds"
+		legacy_lazy_load = no
+	}
+	spriteType = {
+		name = "GFX_valatext_icon_support_equipment"
+		texturefile = "gfx/texticons/valatext_icon_support_equipment.dds"
+		legacy_lazy_load = no
+	}
+	spriteType = {
+		name = "GFX_valatext_icon_cyber_crystal"
+		texturefile = "gfx/texticons/valatext_icon_cyber_crystal.dds"
+		legacy_lazy_load = no
+	}
+	spriteType = {
+		name = "GFX_valatext_icon_cog"
+		texturefile = "gfx/texticons/valatext_icon_cog.dds"
+		legacy_lazy_load = no
+	}
+	spriteType = {
+		name = "GFX_valatext_icon_lightsaber_duel"
+		texturefile = "gfx/texticons/valatext_icon_lightsaber_duel.dds"
+		legacy_lazy_load = no
+	}
+	spriteType = {
+		name = "GFX_valatext_icon_rebel_helm"
+		texturefile = "gfx/texticons/valatext_icon_rebel_helm.dds"
+		legacy_lazy_load = no
+	}
+	spriteType = {
+		name = "GFX_valatext_icon_clonetrooper"
+		texturefile = "gfx/texticons/valatext_icon_clonetrooper.dds"
+		legacy_lazy_load = no
+	}
+}

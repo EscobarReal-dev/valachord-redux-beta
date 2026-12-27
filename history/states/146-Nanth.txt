@@ -1,0 +1,28 @@
+state={
+	id=146
+	name="STATE_146"
+	provinces={
+		49 631 1367 1375 1378 
+	}
+	resources = {
+		chromium = 4
+	}
+	history = {
+		owner = ORA
+		add_core_of = MIM
+		buildings = {
+			infrastructure = 3
+			arms_factory = 1
+			industrial_complex = 1
+			air_base = 2
+			631 = {
+				naval_base = 3
+				coastal_bunker = 2
+			}
+		}
+		victory_points = { 631 15 }
+	}
+	manpower=748651
+	state_category=city
+	buildings_max_level_factor=1.000
+}

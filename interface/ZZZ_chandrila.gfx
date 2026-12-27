@@ -1,0 +1,16 @@
+spriteTypes = {
+
+	SpriteType = {
+		name = "GFX_goal_declaration_of_rebellion"
+		texturefile = "gfx/interface/goals/Declaration_of_Rebellion.png"
+	}
+
+	### SPIRITS ### 
+
+	#SpriteType = {
+	#	name = "GFX_idea_chandrila_spirit"
+	#	texturefile = "gfx/interface/ideas/CHA/Tibanna_Rich_World.png"
+	#}
+
+	### BOP ###	
+}

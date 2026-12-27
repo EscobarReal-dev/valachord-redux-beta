@@ -1,0 +1,35 @@
+ideas = {
+
+	country = {
+		CRI_syndicate_recruits = {
+			allowed = {
+				always = no
+			}
+			allowed_civil_war = {
+				always = no
+			}
+			picture = syndicate_recruits
+			removal_cost = -1
+			modifier = {
+				weekly_manpower = 750
+				conscription_factor = 0.25
+				max_dig_in_factor = 0.1
+			}
+		}
+		
+		CRI_mist_shrouded_witches = {
+			allowed = {
+				always = no
+			}
+			allowed_civil_war = {
+				always = no
+			}
+			picture = mist_shrouded_witches
+			removal_cost = -1
+			modifier = {
+				army_core_defence_factor = -0.25
+				land_night_attack = -0.5
+			}
+		}
+	}
+}

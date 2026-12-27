@@ -1,0 +1,36 @@
+characters = {	
+	GAR_tk_312 = {
+		name = "TK-312"
+		country_leader = {
+			ideology = imperial_subtype
+			traits = { }		
+			desc = POLITICS_312_DESC
+		}
+		corps_commander = {
+			traits = { old_guard infantry_leader stormtrooper_officer tarkinist_officer }
+			skill = 2
+			attack_skill = 2
+			defense_skill = 4
+			planning_skill = 2
+			logistics_skill = 3
+		}
+		advisor = {
+			slot = army_chief
+			idea_token = GAR_tk_312_advisor
+			ledger = army
+			cost = 150
+			traits = {
+				army_chief_defensive_2
+			}
+			ai_will_do = {
+				factor = 8.000
+			}
+		}
+		portraits = {
+			civilian = {
+				large = "gfx/leaders/EMP/TK312.png"
+				small = "gfx/interface/ideas/EMP/Minister_TK312.png"
+			}
+		}
+	}
+}

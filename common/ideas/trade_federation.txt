@@ -1,0 +1,72 @@
+ideas = {
+
+	country = {
+		
+	}
+	
+	naval_manufacturer = {
+	
+		designer = yes
+		
+		
+	}
+	
+	aircraft_manufacturer = {
+		
+		designer = yes
+		
+	}
+	
+	materiel_manufacturer = {
+		designer = yes
+		
+		
+	}
+	
+	industrial_concern = {
+		
+		trade_federation = {
+			allowed = {
+				tag = FED
+			}
+			
+			visible = {
+				#add has_completed_focus for them (when tree is developed)
+			}
+			
+			research_bonus = {
+				synth_resources = 0.10
+			}
+			
+			traits = { mining_guild }
+		}
+	}
+	
+	tank_manufacturer = {
+		
+	}
+	
+	army_chief = {
+		
+		
+	}
+	
+	navy_chief = {		
+
+		
+	}
+	
+	air_chief = {
+		
+		
+	}
+	
+	high_command = {
+		
+	}
+	
+	political_advisor = {
+	
+		
+	}
+}

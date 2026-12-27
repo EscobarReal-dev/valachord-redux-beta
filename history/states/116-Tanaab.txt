@@ -1,0 +1,28 @@
+state={
+	id=116
+	name="STATE_116"
+	provinces={
+		105 182 258 396 640 842 1266 1273 1281 1298 1300 
+	}
+	history = {
+		owner = ORA
+		add_core_of = TAN
+		buildings = {
+			infrastructure = 2
+			industrial_complex = 2
+			1266 = {
+				naval_base = 3
+				coastal_bunker = 2
+			}
+			396 = {
+				naval_base = 2
+				coastal_bunker = 1
+			}
+			air_base = 1
+		}
+		victory_points = { 1266 5 }
+	}
+	manpower=8745635
+	state_category=large_city
+	buildings_max_level_factor=1.000
+}

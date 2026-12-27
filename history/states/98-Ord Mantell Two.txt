@@ -1,0 +1,31 @@
+state={
+	id=98
+	name="STATE_98"
+	provinces={
+		175 202 218 648 670 843 872 1027 1150 1156 1160 1164 1172 
+	}
+	resources = {
+		steel = 36
+		aluminium = 20
+		tungsten = 1
+	}
+	history = {
+		owner = BLS
+		add_core_of = BLS
+		buildings = {
+			infrastructure = 2
+			industrial_complex = 2
+			dockyard = 2
+			1172 = {
+				naval_base = 4
+				coastal_bunker = 3
+			}
+		}
+		victory_points = { 1172 10 }
+		victory_points = { 954 5 }
+		victory_points = { 954 3 }
+	}
+	manpower=28742677
+	state_category=metropolis
+	buildings_max_level_factor=1.000
+}

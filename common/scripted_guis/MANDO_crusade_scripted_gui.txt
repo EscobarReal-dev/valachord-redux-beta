@@ -1,0 +1,175 @@
+scripted_gui = {
+
+	MANDO_crusade_scripted_state_ui = {
+		context_type = selected_state_context
+		window_name = "MANDO_crusade_ui_window"
+		parent_window_token = selected_state_view
+
+		visible = {
+			ROOT = {
+				MANDO_is_mandalorian_tag = yes
+				or = {
+					has_completed_focus = MANDO_deploy_recruitment_teams
+					has_completed_focus = MANDO_securing_the_frontier
+					has_completed_focus = MANDO_stoke_civil_wars
+				}
+			}
+			impassable = no
+			or = {
+				and = {
+					controller = {
+						has_war_with = ROOT
+					}
+					has_resistance = yes
+				}
+				is_controlled_by = ROOT
+			}
+		}
+
+		effects = {
+			MANDO_recruitment_teams_button_click = {
+				set_state_flag = {
+					flag = MANDO_recent_recruitment_teams
+					days = 730
+					value = 1
+				}
+				set_temp_variable = { MANDO_crusader_variable_manpower = state_population }
+				if = {
+					limit = {
+						is_core_of = ROOT
+					}
+					multiply_temp_variable = {
+						var = MANDO_crusader_variable_manpower
+						value = 0.025
+					}
+				}
+				else = {
+					multiply_temp_variable = {
+						var = MANDO_crusader_variable_manpower
+						value = 0.0125
+					}
+				}
+				ROOT = {
+					add_manpower = MANDO_crusader_variable_manpower
+					add_political_power = -150
+				}
+			}
+			MANDO_send_infiltrators_button_click = {
+				set_state_flag = {
+					flag = MANDO_recent_infiltrators
+					days = 100
+					value = 1
+				}
+				add_dynamic_modifier = {
+					modifier = MANDO_mandalorian_infiltrators
+					days = 70
+				}
+				add_resistance = 10
+				add_compliance = -10
+				ROOT = {
+					add_equipment_to_stockpile = {
+						type = infantry_equipment
+						amount = -1500
+					}
+				}
+			}
+			MANDO_stoke_uprising_button_click = {
+				ROOT = {
+					if = {
+						limit = {
+							NOT = { has_template = "Mandalorian Insurgents" }
+						}
+						division_template = {
+							name = "Mandalorian Insurgents"
+
+							regiments = {
+								militia = { x = 0 y = 0 }
+								militia = { x = 0 y = 1 }
+								#
+								militia = { x = 1 y = 0 }
+								militia = { x = 1 y = 1 }
+								#
+								militia = { x = 2 y = 0 }
+								militia = { x = 2 y = 1 }
+							}
+						}
+					}
+					add_command_power = -100
+				}
+				create_unit = {
+					division = "name = \"Mandalorian Insurgents \" division_template = \"Mandalorian Insurgents\" start_experience_factor = 0.3" 
+					owner = ROOT
+					count = 6
+					allow_spawning_on_enemy_provs = yes
+				}
+				set_state_flag = {
+					flag = MANDO_recent_uprising
+					days = 365
+					value = 1
+				}
+			}
+		}
+		triggers = {
+			MANDO_recruitment_teams_button_click_enabled = {
+				is_controlled_by = ROOT
+				not = {
+					has_state_flag = MANDO_recent_recruitment_teams
+				}
+				ROOT = {
+					has_political_power > 149.9
+					has_completed_focus = MANDO_deploy_recruitment_teams
+				}
+			}
+			MANDO_send_infiltrators_button_click_enabled = {
+				not = {
+					has_state_flag = MANDO_recent_infiltrators
+				}
+				controller = {
+					has_war_with = ROOT
+				}
+				ROOT = {
+					has_equipment = {
+						infantry_equipment > 1499
+					}
+					has_completed_focus = MANDO_securing_the_frontier
+				}
+			}
+			MANDO_stoke_uprising_button_click_enabled = {
+				not = {
+					has_state_flag = MANDO_recent_uprising
+				}
+				controller = {
+					has_war_with = ROOT
+				}
+				resistance > 50
+				ROOT = {
+					command_power > 99.99
+					or = {
+						has_completed_focus = MANDO_securing_the_frontier
+						has_completed_focus = MANDO_stoke_civil_wars
+					}
+				}
+			}
+		}
+
+		ai_weights = {
+			MANDO_recruitment_teams_button_click = {
+				ai_will_do = {
+					factor = 1
+				}
+			}
+			MANDO_send_infiltrators_button_click = {
+				ai_will_do = {
+					factor = 1
+				}
+			}
+			MANDO_stoke_uprising_button_click = {
+				ai_will_do = {
+					factor = 1
+				}
+			}
+		}
+	}
+	
+}
+

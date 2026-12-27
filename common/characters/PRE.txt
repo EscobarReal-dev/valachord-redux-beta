@@ -1,0 +1,210 @@
+characters = {
+	PRE_polity_board = {
+		name = "Polity Board"
+		portraits = {
+			civilian = {
+				large = "gfx/leaders/PRE/Polity_Board.png"
+			}
+		}
+		country_leader = {
+			desc = "POLITICS_POLITY_DESC"
+			ideology = trade_conglomerate
+			traits = {  }
+		}
+	}
+	PRE_blevin = {
+		name = "Blevin"
+		country_leader = {
+			desc = "POLITICS_BLEVIN_DESC"
+			ideology = imperial_subtype
+			traits = {  }
+		}
+		advisor = {
+			slot = political_advisor
+			idea_token = PRE_blevin_advisor
+			ledger = civilian
+			cost = 150
+				allowed = {
+					original_tag = PRE
+				}
+				available = {
+					NOT = {
+						has_country_leader = {
+							character = PRE_blevin
+						}
+					}
+				}
+				traits = {
+					eager_collaborator
+				}
+				ai_will_do = {
+					factor = 5.000
+				}
+		}
+		portraits = {
+			navy = {
+				large = "gfx/leaders/PRE/Blevin.png"
+				small = "gfx/interface/ideas/PRE/Minister_Blevin.png"
+			}
+		}
+	}
+	
+	PRE_dedra_meero = {
+		name = "Dedra Meero"
+		country_leader = {
+			desc = "POLITICS_DEDRA_DESC"
+			ideology = imperial_subtype
+			traits = {  }
+		}
+		advisor = {
+			slot = political_advisor
+			idea_token = PRE_blevin_advisor
+			ledger = civilian
+			cost = 150
+				allowed = {
+					original_tag = PRE
+				}
+				available = {
+					has_country_leader = {
+							character = PRE_blevin
+					}
+					NOT = {
+						has_country_leader = {
+							character = PRE_dedra_meero
+						}
+					}
+				}
+				traits = {
+					isb_agent
+				}
+				ai_will_do = {
+					factor = 5.000
+				}
+		}
+		portraits = {
+			navy = {
+				large = "gfx/leaders/PRE/Dedra_Meero.png"
+				small = "gfx/interface/ideas/PRE/Minister_Meero.png"
+			}
+		}
+	}
+	PRE_syril_karn = {
+		name = "Syril Karn"
+		corps_commander = {
+			traits = { politically_connected career_officer }
+			skill = 1
+			attack_skill = 1
+			defense_skill = 1
+			planning_skill = 1
+			logistics_skill = 2
+		}
+		advisor = {
+			slot = political_advisor
+			idea_token = PRE_syril_karn_advisor
+			ledger = army
+			cost = 150
+				allowed = {
+					original_tag = PRE
+				}
+				traits = {
+					war_industrialist
+				}
+				ai_will_do = {
+					factor = 8.000
+				}
+		}
+		portraits = {
+			army = {
+				large = "gfx/leaders/PRE/Syril_Karn.png"
+				small = "gfx/interface/ideas/PRE/Minister_Karn.png"
+			}
+		}
+	}
+	PRE_hyne = {
+		name = "Hyne"
+		corps_commander = {
+			traits = { old_guard trait_cautious }
+			skill = 1
+			attack_skill = 1
+			defense_skill = 1
+			planning_skill = 2
+			logistics_skill = 1
+		}
+		advisor={
+			slot = army_chief
+			idea_token = PRE_hyne_advisor
+			ledger = army
+			cost = 150
+				allowed = {
+					original_tag = PRE
+				}
+				traits = {
+					army_chief_old_guard
+				}
+				ai_will_do = {
+					factor = 5.000
+				}
+		}
+		portraits = {
+			army = {
+				large = "gfx/leaders/PRE/Hyne.png"
+				small = "gfx/interface/ideas/PRE/Minister_Hyne.png"
+			}
+		}
+	}
+	PRE_linus_mosk = {
+		name = "Linus Mosk"
+		corps_commander = {
+			traits = { infantry_officer trait_reckless }
+			skill = 1
+			attack_skill = 3
+			defense_skill = 2
+			planning_skill = 2
+			logistics_skill = 1
+		}
+		advisor={
+			slot = high_command
+			idea_token = PRE_linus_mosk_advisor
+			ledger = army
+			cost = 150
+				allowed = {
+					original_tag = PRE
+				}
+				traits = {
+					army_infantry_2
+				}
+				ai_will_do = {
+					factor = 5.000
+				}
+		}
+		portraits = {
+			army = {
+				large = "gfx/leaders/PRE/Linus_Mosk.png"
+				small = "gfx/interface/ideas/PRE/Minister_Mosk.png"
+			}
+		}
+	}
+	PRE_O3PO = {
+		name = "O-3PO"
+		advisor = {
+			slot = political_advisor
+			idea_token = PRE_O3PO_advisor
+			ledger = civilian
+			cost = 150
+				allowed = {
+					original_tag = PRE
+				}
+				traits = {
+					droid_trait
+				}
+				ai_will_do = {
+					factor = 2.000
+				}
+		}
+		portraits = {
+			civilian = {
+				small = "gfx/interface/ideas/Minister_3PO-5.png"
+			}
+		}
+	}
+}

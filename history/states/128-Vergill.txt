@@ -1,0 +1,34 @@
+state={
+	id=128
+	name="STATE_128"
+	provinces={
+		116 301 752 766 785 860 922 977 1203 1206 1218 
+	}
+	resources = {
+		chromium = 8
+		tungsten = 4
+		steel = 62
+	}
+	history = {
+		owner = HAP
+		add_core_of = HAP
+		buildings = {
+			infrastructure = 1
+			1206 = {
+				naval_base = 2
+				coastal_bunker = 1
+			}
+			industrial_complex = 1
+			dockyard = 1
+			1203 = {
+				naval_base = 2
+				coastal_bunker = 2
+			}
+		}
+		victory_points = { 1206 10 }
+		victory_points = { 1203 5 }
+	}
+	manpower=324874
+	state_category=town
+	buildings_max_level_factor=1.000
+}

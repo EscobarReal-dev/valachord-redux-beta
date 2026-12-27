@@ -1,0 +1,125 @@
+units = {
+	fleet = {
+		name = "Sixth Fleet"
+		naval_base = 1026
+		task_force = {
+			name = "Battlegroup One"
+			location = 1026
+			
+			ship = {
+				name = "Magic Dragon"
+				definition = battleship
+				equipment = {
+					ship_hull_heavy_2 = {
+						amount = 1
+						owner = EMP
+						version_name = "Imperial Class"
+					}
+				}
+			}
+			ship = {
+				name = "Psychedele"
+				definition = battleship
+				equipment = {
+					ship_hull_heavy_2 = {
+						amount = 1
+						owner = EMP
+						version_name = "Imperial Class"
+					}
+				}
+			}
+			ship = {
+				name = "Glitterstim"
+				definition = battleship
+				equipment = {
+					ship_hull_heavy_2 = {
+						amount = 1
+						owner = EMP
+						version_name = "Imperial Class"
+					}
+				}
+			}
+			ship = {
+				name = "Millaflower"
+				definition = battleship
+				equipment = {
+					ship_hull_heavy_2 = {
+						amount = 1
+						owner = EMP
+						version_name = "Imperial Class"
+					}
+				}
+			}
+			ship = {
+				name = "Muon Gold"
+				definition = light_cruiser
+				equipment = {
+					ship_hull_cruiser_2 = {
+						amount = 1
+						owner = EMP
+						version_name = "Arquitens Class"
+					}
+				}
+			}
+			ship = {
+				name = "Sansanna"
+				definition = light_cruiser
+				equipment = {
+					ship_hull_cruiser_2 = {
+						amount = 1
+						owner = EMP
+						version_name = "Arquitens Class"
+					}
+				}
+			}
+			ship = {
+				name = "Giggledust"
+				definition = light_cruiser
+				equipment = {
+					ship_hull_cruiser_2 = {
+						amount = 1
+						owner = EMP
+						version_name = "Arquitens Class"
+					}
+				}
+			}
+			ship = {
+				name = "Gunjack"
+				definition = light_cruiser
+				equipment = {
+					ship_hull_cruiser_2 = {
+						amount = 1
+						owner = EMP
+						version_name = "Arquitens Class"
+					}
+				}
+			}
+			ship = {
+				name = "Booster Blue"
+				definition = light_cruiser
+				equipment = {
+					ship_hull_cruiser_2 = {
+						amount = 1
+						owner = EMP
+						version_name = "Arquitens Class"
+					}
+				}
+			}
+		}
+	}
+}
+
+air_wings = {
+	"Magic Dragon" = {
+		small_plane_airframe_1 = { owner = "MDP" version_name = "TIE Fighter" amount = 100 }
+	}
+	"Psychedele" = {
+		small_plane_airframe_1 = { owner = "MDP" version_name = "TIE Fighter" amount = 100 }
+	}
+	"Glitterstim" = {
+		small_plane_airframe_1 = { owner = "MDP" version_name = "TIE Fighter" amount = 100 }
+	}
+	"Millaflower" = {
+		small_plane_airframe_1 = { owner = "MDP" version_name = "TIE Fighter" amount = 100 }
+	}
+}

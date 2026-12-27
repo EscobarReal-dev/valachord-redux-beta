@@ -1,0 +1,30 @@
+state={
+	id=97
+	name="STATE_97"
+	provinces={
+		135 195 222 601 869 954 1005 1177 
+	}
+	resources = {
+		steel = 24
+		aluminium = 16
+		tungsten = 2
+	}
+	history = {
+		owner = BLS
+		add_core_of = BLS
+		buildings = {
+			infrastructure = 2
+			industrial_complex = 2
+			dockyard = 3
+			1177 = {
+				naval_base = 4
+				coastal_bunker = 3
+			}
+		}
+		victory_points = { 1177 15 }
+		victory_points = { 1156 5 }
+	}
+	manpower=17487314
+	state_category = large_town
+	buildings_max_level_factor=1.000
+}

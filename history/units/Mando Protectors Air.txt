@@ -1,0 +1,45 @@
+air_wings = {
+	117 = {
+		fighter_equipment_2 =  {
+			owner = "MND" 
+			amount = 100
+		}
+		name = "Skull Squadron"
+		fighter_equipment_2 =  {
+			owner = "MND" 
+			amount = 100
+		}
+		name = "Resurrector Squadron"
+		transport_plane_equipment_2 =  {
+			owner = "MND" 
+			amount = 100
+		}
+		name = "Jaw Squadron"
+		heavy_fighter_equipment_2 =  {
+			owner = "MND" 
+			amount = 100
+		}
+		name = "Journeymen Squadron"
+	}
+}
+
+instant_effect = {
+	add_equipment_production = {
+		equipment = {
+			type = fighter_equipment_2
+			creator = "MND"
+		}
+		requested_factories = 1
+		progress = 0.1
+		efficiency = 50
+	}
+	add_equipment_production = {
+		equipment = {
+			type = transport_plane_equipment_2
+			creator = "MND"
+		}
+		requested_factories = 1
+		progress = 0.1
+		efficiency = 50
+	}
+}

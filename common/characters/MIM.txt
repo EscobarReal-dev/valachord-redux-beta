@@ -1,0 +1,106 @@
+characters = {	
+	MIM_iasento = {
+		name = "Iasento"
+		country_leader = {
+			ideology = liberation_movement
+			traits = { }
+			
+			desc = POLITICS_IASENTO_DESC
+		}
+		field_marshal = {
+			traits = { land_clonewars_veteran land_clonewars_veteran infantry_officer }
+			skill = 2
+			attack_skill = 3
+			defense_skill = 2
+			planning_skill = 3
+			logistics_skill = 4
+		}
+		advisor = {
+			slot = army_chief
+			idea_token = MIM_iasento_idea
+			ledger = army
+			cost = 100
+				allowed = {
+					original_tag = MIM
+				}
+				traits = {
+					army_chief_defensive_2
+				}
+				ai_will_do = {
+					factor = 15.000
+				}
+		}
+		portraits = {
+			civilian = {
+				large = "gfx/leaders/MIM/Iasento.png"
+				small = "gfx/interface/ideas/MIM/Minister_Iasento.png"
+			}
+		}
+	}
+	MIM_melirano = {
+		name = "Melirano"
+		corps_commander = {
+			traits = { trait_reckless }
+			skill = 2
+			attack_skill = 2
+			defense_skill = 1
+			planning_skill = 1
+			logistics_skill = 2
+		}
+		advisor = {
+			slot = high_command
+			idea_token = MIM_melirano_idea
+			ledger = army
+			cost = 150
+				allowed = {
+					original_tag = MIM
+				}
+				traits = {
+					army_concealment_2
+				}
+				ai_will_do = {
+					factor = 5.000
+				}
+		}
+		portraits = {
+			civilian = {
+				large = "gfx/leaders/MIM/Generic_Mimban_2.png"
+				small = "gfx/interface/ideas/Minister_Generic_Mimiban_2.png"
+			}
+		}
+	}
+	mim_bin_essada = {
+		name = "Bin Essada"
+		country_leader = {
+			ideology = imperial_subtype
+			traits = {  }
+			
+			desc = POLITICS_BIN_ESSADA_DESC
+		}
+		portraits = {
+			civilian = {
+				large = "gfx/leaders/MIM/Bin_Essada.png"
+			}
+		}
+	}
+	MIM_F3PO = {
+		name = "F-3PO"
+		advisor = {
+			slot = political_advisor
+			idea_token = MIM_F3P0_advisor
+			ledger = civilian
+			cost = 150
+			allowed = {
+				original_tag = MIM
+			}
+			traits = {
+				droid_trait
+			}
+		}
+		portraits = {
+			civilian = {
+				small = "gfx/interface/ideas/Minister_3PO-7.png"
+			}
+		}
+	}
+}

@@ -1,0 +1,1605 @@
+focus_tree = {
+	id = imperial_ryloth 
+	
+	country = {
+		factor = 0
+		modifier = {
+			add = 200
+			tag = RYE
+		}
+	}
+
+	continuous_focus_position = { x = 50 y = 2500 }
+
+	focus = {
+		id = RYE_lesbian_moff
+		icon = GFX_goal_delian_mors_bust
+		x = 4
+		y = 0
+		cost = 8
+
+		ai_will_do = {
+			factor = 1
+		}
+		
+		available = {	
+		}
+		
+		completion_reward = {
+		
+			add_political_power = 100
+		
+		}
+	}
+
+	focus = {
+		id = RYE_cooperation_with_the_hutts
+		icon = GFX_goal_befriend_hutts
+		relative_position_id = RYE_lesbian_moff
+		x = -2
+		y = 1
+		cost = 8
+
+		prerequisite = { focus = RYE_lesbian_moff }
+
+		ai_will_do = {
+			factor = 1
+		}
+		
+		available = {	
+		}
+		
+		completion_reward = {
+		
+			add_equipment_to_stockpile = {
+				type = infantry_equipment
+				amount = 500
+				producer = HUT
+			}
+			add_equipment_to_stockpile = {
+				type = support_equipment
+				amount = 250
+				producer = HUT
+			}
+			
+			add_ideas = RYE_cooperation_with_HUT
+		
+		}
+	}
+	
+	focus = {
+		id = RYE_doonium_mine_investments
+		icon = GFX_goal_industry_empire_logo
+		relative_position_id = RYE_lesbian_moff
+		x = 0
+		y = 1
+		cost = 8
+
+		prerequisite = { focus = RYE_lesbian_moff }
+
+		ai_will_do = {
+			factor = 1
+		}
+		
+		available = {	
+		}
+		
+		completion_reward = {	
+			add_political_power = -50
+			add_resource = {
+				type = steel
+				amount = 14
+				state = 47
+			}
+			add_resource = {
+				type = steel
+				amount = 6
+				state = 48
+			}
+		}
+	}
+	focus = {
+		id = RYE_appeal_to_grand_moff
+		icon = GFX_goal_befriend_empire
+		relative_position_id = RYE_lesbian_moff
+		x = 2
+		y = 1
+		cost = 8
+
+		prerequisite = { focus = RYE_lesbian_moff }
+
+		ai_will_do = {
+			factor = 1
+		}
+		
+		available = {	
+		}
+		
+		completion_reward = {	
+			add_timed_idea = {
+				idea = RYE_gaulus_sector_reinforced
+				days = 180
+			}
+			add_equipment_to_stockpile = {
+				type = infantry_equipment
+				amount = 1000
+				producer = EMP
+			}
+			add_equipment_to_stockpile = {
+				type = support_equipment
+				amount = 500
+				producer = EMP
+			}
+		}
+	}
+	focus = {
+		id = RYE_equatorial_communications_hub
+		icon = GFX_goal_establishing_communications
+		relative_position_id = RYE_lesbian_moff
+		x = 0
+		y = 2
+		cost = 8
+
+		prerequisite = { focus = RYE_cooperation_with_the_hutts }
+		prerequisite = { focus = RYE_doonium_mine_investments }
+		prerequisite = { focus = RYE_appeal_to_grand_moff }
+		
+		available = {	
+		}
+		
+		cancel_if_invalid = yes
+		continue_if_invalid = no
+		available_if_capitulated = yes
+		search_filters = { FOCUS_FILTER_RESEARCH }
+
+		completion_reward = {
+			add_tech_bonus = {
+				name = RYE_equatorial_communications_hub
+				bonus = 1.0
+				uses = 1
+				category = electronics
+			}
+			add_tech_bonus = {
+				name = RYE_equatorial_communications_hub
+				bonus = 1.0
+				uses = 1
+				technology = tech_signal_company
+				technology = tech_signal_company2
+				technology = tech_signal_company3
+				technology = tech_signal_company4
+			}
+			if = {
+			
+				limit = {
+				
+					RYL = { has_completed_focus = ryl_dangerous_gambit }
+				
+				}
+				
+				add_power_balance_value = {
+					id = RYL_power_balance
+					value = -0.20
+					tooltip_side = RYL_cham_side
+				}
+				
+			}
+		}
+	}
+	focus = {
+		id = RYE_preserving_the_peace
+		icon = GFX_goal_generic_datapad
+		relative_position_id = RYE_lesbian_moff
+		x = 0
+		y = 3
+		cost = 8
+
+		prerequisite = { focus = RYE_equatorial_communications_hub }
+
+		search_filters = { FOCUS_FILTER_INDUSTRY }
+
+		ai_will_do = {
+			factor = 1
+		}
+		
+		available = {	
+		}
+		 
+		completion_reward = {	
+			244 = {
+				if = {
+					limit = {
+						is_controlled_by = ROOT
+					}
+					add_building_construction = {
+						type = infrastructure
+						level = 1
+						instant_build = yes
+					}	
+				}						
+			}
+			245 = {
+				if = {
+					limit = {
+						is_controlled_by = ROOT
+					}
+					add_building_construction = {
+						type = infrastructure
+						level = 2
+						instant_build = yes
+					}	
+				}						
+			}
+			if = {
+			
+				limit = {
+				
+					RYL = { has_completed_focus = ryl_dangerous_gambit }
+				
+				}
+				
+				add_power_balance_value = {
+					id = RYL_power_balance
+					value = -0.10
+					tooltip_side = RYL_cham_side
+				}
+				
+			}
+		}
+	}
+	focus = {
+		id = RYE_crack_down_on_workers
+		icon = GFX_goal_generic_golden_dice
+		relative_position_id = RYE_lesbian_moff
+		x = -1
+		y = 4
+		cost = 8
+
+		prerequisite = { focus = RYE_preserving_the_peace }
+		
+		search_filters = { FOCUS_FILTER_POLITICAL }
+
+		available = {
+		
+		}
+		
+		completion_reward = {
+		
+			add_stability = -0.05
+			
+			add_ideas = RYE_workers_unions_muzzled
+			
+			if = {
+			
+				limit = {
+				
+					RYL = { has_completed_focus = ryl_dangerous_gambit }
+				
+				}
+				
+				add_power_balance_value = {
+					id = RYL_power_balance
+					value = -0.25
+					tooltip_side = RYL_cham_side
+				}
+				
+			}
+			
+			47 = {
+				add_extra_state_shared_building_slots = 2
+				add_building_construction = {
+					type = arms_factory
+					level = 1
+					instant_build = yes
+				}
+			}
+		
+		}
+	}
+	focus = {
+		id = RYE_christophsis_mining_investors
+		icon = GFX_goal_imperial_refinery
+		relative_position_id = RYE_lesbian_moff
+		x = 1
+		y = 4
+		cost = 8
+
+		prerequisite = { focus = RYE_preserving_the_peace }
+		
+		available = {	
+		}
+		
+		completion_reward = {	
+			48 = {
+				add_extra_state_shared_building_slots = 2
+				add_building_construction = {
+					type = industrial_complex
+					level = 1
+					instant_build = yes
+				}
+			}
+			add_resource = {
+				type = steel
+				amount = 4
+				state = 48
+			}
+			add_resource = {
+				type = steel
+				amount = 11
+				state = 244
+			}
+			add_resource = {
+				type = steel
+				amount = 19
+				state = 245
+			}
+		}
+	}
+	focus = {
+		id = RYE_idm_research_grant
+		icon = GFX_goal_idm_research_logo
+		relative_position_id = RYE_lesbian_moff
+		x = 0
+		y = 5
+		cost = 8
+
+		prerequisite = { focus = RYE_preserving_the_peace }
+
+		available_if_capitulated = no
+		search_filters = { FOCUS_FILTER_RESEARCH }
+
+		ai_will_do = {
+			factor = 1
+		}
+		
+		available = {	
+
+		}
+		
+		completion_reward = {	
+			add_research_slot = 1
+			
+			custom_effect_tooltip = idm_researcher_support
+		}
+	}
+
+	focus = {
+		id = RYE_satisfy_the_sultan_of_moog
+		icon = GFX_goal_nabat_freedom_fighters
+		relative_position_id = RYE_lesbian_moff
+		x = -2
+		y = 5
+		cost = 8
+
+		prerequisite = { focus = RYE_crack_down_on_workers }
+
+		search_filters = { FOCUS_FILTER_MANPOWER FOCUS_FILTER_POLITICAL }
+
+		available = {	
+			owns_state = 245
+		}
+		
+		completion_reward = {
+			245 = { add_core_of = RYE }
+			add_advisor_role = {
+				character = RYE_moogai_khan
+				advisor = {
+					slot = political_advisor
+					cost = 150
+					idea_token = RYE_moogai_khan_advisor
+					traits = { 
+						theocratic_diplomat
+					}
+				}
+			}
+			custom_effect_tooltip = satisfy_the_sultan_of_moog
+		}
+	}
+
+	focus = {
+		id = RYE_smuggler_crackdown
+		icon = GFX_goal_gobi_smuggler_crackdown
+		relative_position_id = RYE_lesbian_moff
+		x = 2
+		y = 5
+		cost = 8
+
+		prerequisite = { focus = RYE_christophsis_mining_investors }
+
+		search_filters = { FOCUS_FILTER_WAR_SUPPORT }
+
+		available = {	
+
+		}
+		
+		completion_reward = {	
+
+			add_war_support = 0.1
+			
+			custom_effect_tooltip = smuggler_crackdown
+			
+			if = {
+			
+				limit = {
+				
+					RYL = { has_completed_focus = ryl_dangerous_gambit }
+				
+				}
+				
+				add_power_balance_value = {
+					id = RYL_power_balance
+					value = -0.20
+					tooltip_side = RYL_cham_side
+				}
+				
+			}
+		}
+	}
+
+	focus = {
+		id = RYE_pay_off_traders
+		icon = GFX_goal_imperial_credits_handshake
+		relative_position_id = RYE_lesbian_moff
+		x = -1
+		y = 6
+		cost = 8
+
+		prerequisite = { focus = RYE_satisfy_the_sultan_of_moog }
+
+		search_filters = {  }
+
+		available = {	
+
+		}
+		
+		completion_reward = {	
+			
+			add_equipment_to_stockpile = {
+				type = infantry_equipment
+				amount = 1000
+				producer = PRE
+			}
+			add_equipment_to_stockpile = {
+				type = support_equipment
+				amount = 500
+				producer = PRE
+			}
+			add_equipment_to_stockpile = {
+				type = infantry_equipment
+				amount = 1000
+				producer = DKJ
+			}
+			add_equipment_to_stockpile = {
+				type = support_equipment
+				amount = 500
+				producer = DKJ
+			}
+			
+			if = {
+			
+				limit = {
+				
+					RYL = { has_completed_focus = ryl_dangerous_gambit }
+				
+				}
+				
+				add_power_balance_value = {
+					id = RYL_power_balance
+					value = -0.10
+					tooltip_side = RYL_cham_side
+				}
+				
+			}
+			
+			hidden_effect = {
+			
+			RYL = {
+			
+				add_equipment_to_stockpile = {
+					type = infantry_equipment
+					amount = 250
+					producer = PRE
+				}
+				add_equipment_to_stockpile = {
+					type = support_equipment
+					amount = 100
+					producer = PRE
+				}
+				add_equipment_to_stockpile = {
+					type = infantry_equipment
+					amount = 250
+					producer = DKJ
+				}
+				add_equipment_to_stockpile = {
+					type = support_equipment
+					amount = 100
+					producer = DKJ
+				}
+			
+			}
+			
+			}
+			
+		}
+	}
+
+	focus = {
+		id = RYE_lessu_stormtrooper_batallions
+		icon = GFX_goal_anti_insurgents_stormtrooper
+		relative_position_id = RYE_lesbian_moff
+		x = 1
+		y = 6
+		cost = 8
+
+		prerequisite = { focus = RYE_smuggler_crackdown }
+
+		search_filters = { FOCUS_FILTER_ARMY_XP FOCUS_FILTER_MANPOWER }
+
+		available = {	
+
+		}
+		
+		completion_reward = {
+			random_owned_controlled_state = {
+				limit = {
+				}
+				create_unit = { division = "name = \"Lessu Stormtrooper Batallion\" division_template = \"Stormtrooper Legion\" start_experience_factor = 0.8" owner = ROOT }
+				create_unit = { division = "name = \"Ryloth Stormtrooper Auxiliary\" division_template = \"Stormtrooper Legion\" start_experience_factor = 0.25" owner = ROOT }
+			}
+			army_experience = 10
+			
+			RYL = {
+			
+				add_war_support = -0.05
+			
+			}
+			
+			if = {
+			
+				limit = {
+				
+					RYL = { has_completed_focus = ryl_dangerous_gambit }
+				
+				}
+				
+				add_power_balance_value = {
+					id = RYL_power_balance
+					value = -0.15
+					tooltip_side = RYL_cham_side
+				}
+				
+			}
+				
+		}
+	}
+
+	focus = {
+		id = RYE_selling_doonium_mines_output
+		icon = GFX_goal_industry_factory1
+		relative_position_id = RYE_lesbian_moff
+		x = 0
+		y = 7
+		cost = 7
+
+		prerequisite = { focus = RYE_pay_off_traders }
+		prerequisite = { focus = RYE_idm_research_grant }
+		prerequisite = { focus = RYE_lessu_stormtrooper_batallions }
+
+		search_filters = { FOCUS_FILTER_STABILITY FOCUS_FILTER_MANPOWER FOCUS_FILTER_INDUSTRY }
+
+		available = {
+			has_political_power > 49
+		}
+		
+		completion_reward = {
+		
+			add_offsite_building = { type = arms_factory level = 2 }
+			
+			EMP = {
+				add_resource = {
+					type = steel
+					amount = 8
+					state = 5
+				}
+			}
+			
+			add_stability = 0.05
+			
+			add_manpower = 15000
+			
+			swap_ideas = {
+				remove_idea = RYE_doonium_mine_quotas
+				add_idea = RYE_doonium_mine_quotas_ii
+			}
+			
+			#add_power_balance_value = {
+			#	id = RYL_power_balance
+			#	value = -0.5
+			#	tooltip_side = RYL_cham_side
+			#}
+			
+		}
+	}
+
+	focus = {
+		id = RYE_prioritize_home_defense
+		icon = GFX_goal_rye_prioritize_home_defense
+		relative_position_id = RYE_lesbian_moff
+		x = -2
+		y = 8
+		cost = 8
+
+		prerequisite = { focus = RYE_selling_doonium_mines_output }
+
+		mutually_exclusive = { focus = RYE_galus_sector_protectorate }
+
+		search_filters = { FOCUS_FILTER_WAR_SUPPORT }
+
+		available = {	
+
+		}
+		
+		completion_reward = {
+			
+			add_war_support = 0.1
+
+			every_unit_leader = {
+				gain_xp = 350
+			}
+			
+			create_ship = {
+				type = ship_hull_heavy_2
+				equipment_variant = "Imperial Class"
+				creator = EMP
+			}
+			
+			add_equipment_to_stockpile = {
+				type = infantry_equipment
+				amount = 1000
+				producer = EMP
+			}
+			
+			add_power_balance_value = {
+				id = RYL_power_balance
+				value = -0.20
+				tooltip_side = RYL_cham_side
+			}
+		
+		}
+	}
+	
+	focus = {
+		id = RYE_reappoint_mors
+		icon = GFX_goal_generic_joint_chiefs_table
+		relative_position_id = RYE_lesbian_moff
+		x = -3
+		y = 9
+		cost = 8
+
+		prerequisite = { focus = RYE_prioritize_home_defense }
+
+		search_filters = { FOCUS_FILTER_STABILITY FOCUS_FILTER_POLITICAL }
+
+		available = {	
+
+		}
+		
+		completion_reward = {
+			
+			add_stability = 0.05
+
+			add_country_leader_role = {
+				character = RYE_delian_mors
+				promote_leader = yes
+				country_leader = {
+					ideology = imperial_subtype
+					desc = POLITICS_DELIAN_MORS_DESC
+					traits = { strict_austerity_adherent }
+				}
+			}
+
+			remove_country_leader_trait = strict_austerity_adherent
+			
+			add_country_leader_trait = nationalist_symbol
+
+		}
+	}
+	
+	focus = {
+		id = RYE_bolster_the_stormtrooper_battalions
+		icon = GFX_goal_generic_e11_crate
+		relative_position_id = RYE_lesbian_moff
+		x = -1
+		y = 9
+		cost = 8
+
+		prerequisite = { focus = RYE_prioritize_home_defense }
+
+		search_filters = {  }
+
+		available = {	
+
+		}
+		
+		completion_reward = {
+			
+			add_ideas = imperial_legion
+
+			#swap_ideas = {
+			#	remove_idea = RYE_non_native_population
+			#	add_idea = RYE_non_native_population_ii
+			#}
+
+		}
+	}
+
+	focus = {
+		id = RYE_rylothian_starfighter_modifications
+		icon = GFX_goal_tie_advanced_x1
+		relative_position_id = RYE_lesbian_moff
+		x = -2
+		y = 10
+		cost = 8
+
+		prerequisite = { focus = RYE_bolster_the_stormtrooper_battalions }
+		
+		prerequisite = { focus = RYE_reappoint_mors }
+
+		search_filters = { FOCUS_FILTER_RESEARCH }
+
+		available = {	
+
+		}
+		
+		completion_reward = {
+
+			add_research_slot = 1
+			
+			custom_effect_tooltip = rye_rylothian_starfighters
+			
+			hidden_effect = {
+				if = {
+					limit = { has_dlc = "By Blood Alone" }
+					
+					create_equipment_variant = {
+						name = "Rylothian TIE"
+						type = small_plane_airframe_2
+						allow_without_tech = yes
+						obsolete = no
+						modules = {
+							fixed_main_weapon_slot = aircraft_cannon_1_1x
+							fixed_auxiliary_weapon_slot_1 = small_bomb_bay
+							engine_type_slot = engine_4_1x
+						}
+					}
+					
+					add_equipment_to_stockpile = {
+						variant_name = "Rylothian TIE"
+						type = small_plane_airframe_2
+						amount = 100
+					}
+					else = {
+						add_equipment_to_stockpile = {
+							type = fighter_equipment_2
+							amount = 100
+						}
+					}
+				}
+			}
+
+		}
+	}
+
+	focus = {
+		id = RYE_galus_sector_protectorate
+		icon = GFX_goal_galus_sector_protectorate
+		relative_position_id = RYE_lesbian_moff
+		x = 2
+		y = 8
+		cost = 8
+
+		prerequisite = { focus = RYE_selling_doonium_mines_output }
+
+		mutually_exclusive = { focus = RYE_prioritize_home_defense }
+
+		search_filters = { FOCUS_FILTER_POLITICAL FOCUS_FILTER_STABILITY }
+
+		available = {	
+
+		}
+		
+		completion_reward = {
+
+			reverse_add_opinion_modifier = {
+				target = EMP
+				modifier = loyalty_is_service
+			}
+			
+			swap_ideas = {
+				remove_idea = RYE_non_native_population
+				add_idea = RYE_non_native_population_ii
+			}
+			
+			add_country_leader_trait = indomitable_perseverance
+			
+			add_stability = 0.10
+
+		}
+	}
+	
+	focus = {
+		id = RYE_securing_ferrix
+		icon = GFX_goal_generic_datapad
+		relative_position_id = RYE_lesbian_moff
+		x = 1
+		y = 9
+		cost = 8
+
+		prerequisite = { focus = RYE_galus_sector_protectorate }
+
+		search_filters = { FOCUS_FILTER_POLITICAL }
+
+		available = {	
+
+		}
+		
+		completion_reward = {
+		
+			EMP = {
+				country_event = {
+					id = ryloth.16
+					days = 5
+				}
+			}
+
+		}
+	}
+	
+	focus = {
+		id = RYE_securing_preox_morlana
+		icon = GFX_goal_preox_morlana_hq
+		relative_position_id = RYE_lesbian_moff
+		x = 2
+		y = 10
+		cost = 8
+
+		prerequisite = { focus = RYE_securing_ferrix }
+		prerequisite = { focus = RYE_crush_the_empires_foes }
+
+		search_filters = { FOCUS_FILTER_POLITICAL }
+
+		available = {	
+
+		}
+		
+		completion_reward = {
+		
+			EMP = {
+				country_event = {
+					id = ryloth.17
+					days = 5
+				}
+			}
+		
+		}
+	}
+	
+	focus = {
+		id = RYE_crush_the_empires_foes
+		icon = GFX_goal_generic_border_conflict
+		relative_position_id = RYE_lesbian_moff
+		x = 3
+		y = 9
+		cost = 8
+
+		prerequisite = { focus = RYE_galus_sector_protectorate }
+
+		search_filters = {  }
+
+		available = {	
+
+		}
+		
+		completion_reward = {
+		
+			# add_ideas = imperial_legion
+			
+			every_unit_leader = {
+				gain_xp = 750
+			}			
+			
+			add_timed_idea = {
+				idea = RYE_indiscriminate_warfare
+				days = 365
+			}
+
+		}
+	}
+	
+
+	#############################
+	######### ARMY TREE #########
+	#############################
+
+	focus = {
+		id = RYE_lessu_stormtrooper_academy
+		icon = GFX_goal_generic_base1
+		x = 9
+		y = 0
+		cost = 8
+
+		search_filters = { FOCUS_FILTER_MANPOWER }
+
+		ai_will_do = {
+			factor = 1
+		}
+		
+		available = {	
+
+		}
+		
+		completion_reward = {	
+			add_political_power = -50
+			add_manpower = 11750
+		}
+	}
+	focus = {
+		id = RYE_education_imperial_warfare
+		icon = GFX_goal_first_gen_troopers
+		relative_position_id = RYE_lessu_stormtrooper_academy
+		x = -1
+		y = 1
+		cost = 8
+
+		prerequisite = { focus = RYE_lessu_stormtrooper_academy }
+
+		search_filters = { FOCUS_FILTER_POLITICAL FOCUS_FILTER_ARMY_XP }
+
+		ai_will_do = {
+			factor = 1
+		}
+
+		available = {
+
+		}
+		
+		completion_reward = {	
+			army_experience = 10
+			add_doctrine_cost_reduction = {
+				name = SAF_special_service_battalion
+				cost_reduction = 0.75
+				uses = 2
+				category = land_doctrine
+			}
+		}
+	}
+	focus = {
+		id = RYE_itt_deployment_strategies
+		icon = GFX_goal_generic_itt
+		relative_position_id = RYE_lessu_stormtrooper_academy
+		x = 1
+		y = 1
+		cost = 8
+
+		prerequisite = { focus = RYE_lessu_stormtrooper_academy }
+
+		search_filters = { FOCUS_FILTER_ARMY_XP }
+
+		ai_will_do = {
+			factor = 1
+		}
+		
+		available = {	
+
+		}
+		
+		completion_reward = {
+			army_experience = 10
+			add_tech_bonus = {
+				name = RYE_itt_deployment_strategies
+				bonus = 1.0
+				uses = 1
+				category = motorized_equipment
+				technology = tech_field_hospital
+				technology = tech_field_hospital2
+				technology = tech_field_hospital3
+				technology = tech_field_hospital4
+				technology = tech_logistics_company
+				technology = tech_logistics_company2
+				technology = tech_logistics_company3
+				technology = tech_logistics_company4
+				technology = tech_signal_company
+				technology = tech_signal_company2
+				technology = tech_signal_company3
+				technology = tech_signal_company4
+			}
+		}
+	}
+	focus = {
+		id = RYE_support_divisions
+		icon = GFX_goal_combat_analysis_division
+		relative_position_id = RYE_lessu_stormtrooper_academy
+		search_filters = { FOCUS_FILTER_ARMY_XP }
+
+		x = 3
+		y = 1
+		cost = 8
+
+		prerequisite = { focus = RYE_lessu_stormtrooper_academy }
+
+		search_filters = {  }
+
+		ai_will_do = {
+			factor = 1
+		}
+		
+		available = {
+
+		}
+
+		completion_reward = {
+			army_experience = 25
+			add_tech_bonus = {
+				bonus = 1
+				uses = 2
+				category = infantry_tech
+				category = support_tech
+				category = armor
+				category = artillery
+			}
+		}
+	}
+	focus = {
+		id = RYE_youth_training_program
+		icon = GFX_goal_stormtrooper_training_programs
+		relative_position_id = RYE_lessu_stormtrooper_academy
+		x = 0
+		y = 2
+		cost = 8
+
+		prerequisite = { focus = RYE_education_imperial_warfare }
+		prerequisite = { focus = RYE_itt_deployment_strategies }
+
+		search_filters = { FOCUS_FILTER_ARMY_XP FOCUS_FILTER_MANPOWER }
+
+		ai_will_do = {
+			factor = 1
+		}
+		
+		available = {	
+			has_political_power > 99
+		}
+		
+		completion_reward = {	
+			add_political_power = -100
+			add_manpower = 6500
+			army_experience = 25
+			add_timed_idea = {
+				idea = RYE_stormtrooper_cadet_influx
+				days = 180
+			}
+		}
+	}
+	focus = {
+		id = RYE_artillery_focused_support
+		icon = GFX_goal_generic_artillery_at_dt
+		relative_position_id = RYE_lessu_stormtrooper_academy
+		x = 2
+		y = 2
+		cost = 8
+
+		prerequisite = { focus = RYE_support_divisions }
+
+		mutually_exclusive = { focus = RYE_all_terrain_walker_support }
+
+		search_filters = { FOCUS_FILTER_RESEARCH }
+
+		ai_will_do = {
+			factor = 1
+		}
+		
+		available = {
+
+		}
+
+		cancel_if_invalid = yes
+		continue_if_invalid = no
+		available_if_capitulated = yes
+		search_filters = { FOCUS_FILTER_RESEARCH }
+
+		completion_reward = {
+			add_tech_bonus = {
+				name = RYE_artillery_focused_support
+				bonus = 1.0
+				uses = 1
+				category = artillery
+			}
+		}
+	}
+	focus = {
+		id = RYE_troop_weapon_shipments
+		icon = GFX_goal_generic_crate_blaster
+		relative_position_id = RYE_lessu_stormtrooper_academy
+		x = 1
+		y = 3
+		cost = 8
+
+		search_filters = {  }
+
+		prerequisite = { focus = RYE_artillery_focused_support }
+
+		search_filters = {  }
+
+		ai_will_do = {
+			factor = 1
+		}
+		
+		available = {
+
+		}
+
+		completion_reward = {
+			
+			add_equipment_to_stockpile = {
+				type = infantry_equipment
+				amount = 800
+				producer = EMP
+			}
+			
+			add_equipment_to_stockpile = {
+				type = support_equipment
+				amount = 350
+				producer = EMP
+			}
+			
+		}
+	}
+	focus = {
+		id = RYE_all_terrain_walker_support
+		icon = GFX_goal_generic_at_st
+		relative_position_id = RYE_lessu_stormtrooper_academy
+		x = 4
+		y = 2
+		cost = 8
+
+		prerequisite = { focus = RYE_support_divisions }
+
+		mutually_exclusive = { focus = RYE_artillery_focused_support }
+
+		search_filters = {  }
+
+		ai_will_do = {
+			factor = 1
+		}
+		
+		available = {	
+
+		}
+		
+		completion_reward = {
+		
+			add_tech_bonus = {
+				name = RYE_all_terrain_walker_focused_support
+				bonus = 1.0
+				uses = 1
+				category = cat_heavy_armor
+			}
+		
+		}
+	}
+	
+	focus = {
+		id = RYE_domestic_military_complex
+		icon = GFX_goal_industry_factory1
+		relative_position_id = RYE_lessu_stormtrooper_academy
+		x = 3
+		y = 3
+		cost = 8
+
+		prerequisite = { focus = RYE_artillery_focused_support focus = RYE_all_terrain_walker_support }
+
+
+		search_filters = { FOCUS_FILTER_INDUSTRY }
+
+		ai_will_do = {
+			factor = 1
+		}
+		
+		available = {	
+
+		}
+		
+		completion_reward = {	
+			random_owned_controlled_state = {
+				limit = {
+					free_building_slots = {
+						building = arms_factory
+						size > 0
+						include_locked = yes
+					}
+				}
+				add_extra_state_shared_building_slots = 2
+				add_building_construction = {
+					type = arms_factory
+					level = 1
+					instant_build = yes
+				}
+			}
+		}
+	}
+
+	#############################
+	###### NAVY / AIR TREE ######
+	#############################
+
+	focus = {
+		id = RYE_galus_sector_defense_fleet
+		icon = GFX_goal_phase_out_venators
+		x = 19
+		y = 0
+		cost = 8
+
+		search_filters = { FOCUS_FILTER_NAVY_XP }
+
+		ai_will_do = {
+			factor = 1
+		}
+
+		available = {
+
+		}
+		
+		completion_reward = {	
+			navy_experience = 25
+			add_doctrine_cost_reduction = {
+				name = SAF_special_service_battalion
+				cost_reduction = 0.25
+				uses = 2
+				category = naval_doctrine
+			}
+		}
+	}
+	focus = {
+		id = RYE_repair_local_dockyard
+		icon = GFX_goal_generic_dockyard
+		relative_position_id = RYE_galus_sector_defense_fleet
+		x = -3
+		y = 1
+		cost = 8
+
+		prerequisite = { focus = RYE_galus_sector_defense_fleet }
+
+		search_filters = { FOCUS_FILTER_INDUSTRY }
+
+		ai_will_do = {
+			factor = 1
+		}
+
+		available = {
+
+		}
+		
+		completion_reward = {	
+			random_owned_controlled_state = {
+				limit = {
+					is_coastal = yes
+					free_building_slots = {
+						building = dockyard
+						size > 1
+						include_locked = yes
+					}
+				}
+				add_extra_state_shared_building_slots = 1
+				add_building_construction = {
+					type = dockyard
+					level = 1
+					instant_build = yes
+				}
+			}
+		}
+	}
+	focus = {
+		id = RYE_cruiser_effort
+		icon = GFX_goal_imperial_officer
+		relative_position_id = RYE_galus_sector_defense_fleet
+		x = -1
+		y = 1
+		cost = 8
+
+		prerequisite = { focus = RYE_galus_sector_defense_fleet }
+
+		search_filters = { FOCUS_FILTER_NAVY_XP }
+		
+		available = {
+
+		}
+
+		completion_reward = {	
+			navy_experience = 15
+			if = {
+				limit = {
+					has_dlc = "Man the Guns"
+				}
+				add_tech_bonus = {
+					bonus = 0.5
+					uses = 2
+					category = cl_tech
+				}
+			}
+		}
+	}
+	focus = {
+		id = RYE_lessons_of_trade_interdiciton
+		icon = GFX_goal_pursue_joint_chiefs
+		relative_position_id = RYE_galus_sector_defense_fleet
+		x = 1
+		y = 1
+		cost = 8
+
+		prerequisite = { focus = RYE_galus_sector_defense_fleet }
+
+		search_filters = {  }
+
+		available = {
+
+		}
+
+		completion_reward = {	
+			add_doctrine_cost_reduction = {
+				name = SAF_special_service_battalion
+				cost_reduction = 0.75
+				uses = 1
+				category = cat_trade_interdiction
+			}
+			add_doctrine_cost_reduction = {
+				name = SAF_special_service_battalion
+				cost_reduction = 0.50
+				uses = 2
+				category = cat_trade_interdiction
+			}
+		}
+	}
+	focus = {
+		id = RYE_the_liberator
+		icon = GFX_goal_mobile_hangers
+		relative_position_id = RYE_galus_sector_defense_fleet
+		x = 3
+		y = 1
+		cost = 4
+
+		prerequisite = { focus = RYE_galus_sector_defense_fleet }
+
+		search_filters = { FOCUS_FILTER_POLITICAL }
+
+		ai_will_do = {
+			factor = 4
+		}
+		
+		available = {	
+			owns_state = 47
+		}
+		
+		completion_reward = {
+			if = {
+				limit = { has_dlc = "Man the Guns" }
+				hidden_effect = {
+					if = {
+						limit = { has_dlc = "By Blood Alone" }
+						
+						create_equipment_variant = {
+							name = "TIE/gt" 
+							type = small_plane_cas_airframe_1
+							allow_without_tech = yes
+							modules = {
+								fixed_main_weapon_slot = bomb_locks
+								fixed_auxiliary_weapon_slot_1 = aircraft_cannon_1_1x
+								engine_type_slot = engine_1_1x
+								special_type_slot_1 = empty
+							}
+						}
+						
+						add_equipment_to_stockpile = {
+							variant_name = "TIE/gt"
+							type = small_plane_airframe_1
+							amount = 100
+						}
+					
+					}
+					if = {
+						limit = { NOT = { has_dlc = "By Blood Alone" } }
+						
+						add_equipment_to_stockpile = {
+							type = fighter_equipment_1
+							amount = 100
+							producer = RYE
+						}
+					
+					}
+					
+				}
+				create_ship = {
+					type = ship_hull_heavy_1
+					equipment_variant = "Victory I Class"
+					creator = ROOT
+					name = "The Liberator"
+				}
+			}
+		}
+	}
+	focus = {
+		id = RYE_arquiten_class_reinforcements
+		icon = GFX_goal_yularen_doctrine
+		relative_position_id = RYE_galus_sector_defense_fleet
+		x = -3
+		y = 2
+		cost = 8
+
+		prerequisite = { focus = RYE_repair_local_dockyard }
+
+		search_filters = {  }
+
+		ai_will_do = {
+			factor = 6
+		}
+
+		available = {
+
+		}
+		
+		completion_reward = {	
+			if = {
+				limit = { has_dlc = "Man the Guns" }
+				hidden_effect = {
+					create_equipment_variant = {
+						name = "Ryloth Arquitens Class"
+						type = ship_hull_cruiser_2
+						name_group = EMP_C_HISTORICAL
+						parent_version = 0
+						modules = {
+							fixed_ship_battery_slot = ship_light_medium_battery_1
+							fixed_ship_anti_air_slot = ship_anti_air_1
+							fixed_ship_fire_control_system_slot = ship_fire_control_system_0
+							fixed_ship_radar_slot = empty
+							fixed_ship_engine_slot = cruiser_ship_engine_2
+							fixed_ship_armor_slot = ship_armor_cruiser_2
+							mid_1_custom_slot = ship_medium_battery_1
+							mid_2_custom_slot = empty
+							rear_1_custom_slot = empty
+						}
+					}
+				}
+				create_ship = {
+					type = ship_hull_cruiser_2
+					equipment_variant = "Ryloth Arquitens Class"
+					creator = RYE
+				}
+				create_ship = {
+					type = ship_hull_cruiser_2
+					equipment_variant = "Ryloth Arquitens Class"
+					creator = RYE
+				}
+			}	
+		}
+	}
+	focus = {
+		id = RYE_light_fighter_defense
+		icon = GFX_goal_fund_tie_defences
+		relative_position_id = RYE_galus_sector_defense_fleet
+		x = 0
+		y = 2
+		cost = 8
+
+		prerequisite = { focus = RYE_lessons_of_trade_interdiciton }
+		mutually_exclusive = { focus = RYE_orbital_patrol_fleet }
+
+		search_filters = { FOCUS_FILTER_AIR_XP FOCUS_FILTER_RESEARCH FOCUS_FILTER_NAVY_XP }
+
+		ai_will_do = {
+			factor = 1
+		}
+		
+		available = {	
+
+		}
+		
+		completion_reward = {
+		
+			navy_experience = 10
+			
+			air_experience = 10
+		
+			add_tech_bonus = {
+				bonus = 0.25
+				uses = 2
+				category = light_air
+				category = medium_air
+				category = heavy_air
+			}
+		
+			if = {
+				limit = {
+					has_dlc = "Man the Guns"
+				}
+				add_tech_bonus = {
+					bonus = 0.35
+					uses = 2
+					category = bb_tech
+				}
+			}
+		}
+	}
+	focus = {
+		id = RYE_orbital_patrol_fleet
+		icon = GFX_goal_generic_cruiser2
+		relative_position_id = RYE_galus_sector_defense_fleet
+		x = 2
+		y = 2
+		cost = 8
+
+		prerequisite = { focus = RYE_lessons_of_trade_interdiciton }
+		mutually_exclusive = { focus = RYE_light_fighter_defense }
+
+		search_filters = { FOCUS_FILTER_RESEARCH FOCUS_FILTER_NAVY_XP }
+
+		available = {
+
+		}
+
+		completion_reward = {
+		
+			navy_experience = 20
+		
+			if = {
+				limit = {
+					has_dlc = "Man the Guns"
+				}
+				add_tech_bonus = {
+					bonus = 0.35
+					uses = 2
+					category = dd_tech
+				}
+				add_tech_bonus = {
+					bonus = 0.25
+					uses = 2
+					category = ship_modules_tech
+				}
+			}
+		}
+	}
+	focus = {
+		id = RYE_follow_tarkin_doctorine
+		icon = GFX_goal_expand_tarkin_doctrine
+		relative_position_id = RYE_galus_sector_defense_fleet
+		x = -2
+		y = 3
+		cost = 8
+
+		prerequisite = { focus = RYE_arquiten_class_reinforcements }
+		prerequisite = { focus = RYE_cruiser_effort }
+
+		search_filters = { FOCUS_FILTER_NAVY_XP }
+
+		ai_will_do = {
+			factor = 1
+		}
+
+		available = {
+
+		}
+		
+		completion_reward = {	
+			navy_experience = 25
+			add_doctrine_cost_reduction = {
+				name = RYE_follow_tarkin_doctorine
+				cost_reduction = 1
+				uses = 1
+				category = naval_doctrine
+			}
+			add_doctrine_cost_reduction = {
+				name = RYE_follow_tarkin_doctorine
+				cost_reduction = 0.35
+				uses = 2
+				category = naval_doctrine
+			}
+		}
+	}
+}

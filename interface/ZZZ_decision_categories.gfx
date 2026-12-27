@@ -1,0 +1,356 @@
+spriteTypes = {
+
+	################################
+	####	DECISIONS ICONS		####
+	################################
+
+	SpriteType = {
+		name = "GFX_decision_generic_train"
+		texturefile = "gfx/interface/decisions/decision_train.dds"
+	}
+	SpriteType = {
+		name = "GFX_decision_camtono"
+		texturefile = "gfx/interface/decisions/decision_camtono.dds"
+	}
+	SpriteType = {
+		name = "GFX_decision_tracking_fob"
+		texturefile = "gfx/interface/decisions/decision_tracking_fob.png"
+	}
+	SpriteType = {
+		name = "GFX_decision_tracking_fob_red"
+		texturefile = "gfx/interface/decisions/decision_tracking_fob_red.png"
+	}
+	SpriteType = {
+		name = "GFX_decision_tracking_fob_purple"
+		texturefile = "gfx/interface/decisions/decision_tracking_fob_purple.png"
+	}
+	SpriteType = {
+		name = "GFX_decision_tracking_fob_orange"
+		texturefile = "gfx/interface/decisions/decision_tracking_fob_orange.png"
+	}
+	SpriteType = {
+		name = "GFX_decision_tracking_fob_green"
+		texturefile = "gfx/interface/decisions/decision_tracking_fob_green.png"
+	}
+	SpriteType = {	
+		name = "GFX_decision_category_deathstar"
+		texturefile = "gfx/interface/decisions/decision_deathstar.dds"
+	}
+	SpriteType = {	
+		name = "GFX_decision_generic_jedi"
+		texturefile = "gfx/interface/decisions/decision_jedi.dds"
+	}
+	SpriteType = {	
+		name = "GFX_decision_category_space"
+		texturefile = "gfx/interface/decisions/decison_space.dds"
+	}
+	SpriteType = {	
+		name = "GFX_decision_category_mon_cala"
+		texturefile = "gfx/interface/decisions/decision_mon_cala.dds"
+	}
+	SpriteType = {	
+		name = "GFX_decision_newrepublic"
+		texturefile = "gfx/interface/decisions/decision_category_newrepublic.png"
+	}
+	SpriteType = {	
+		name = "GFX_decision_outer_rim_commonwealth"
+		texturefile = "gfx/interface/decisions/decision_category_outerrimcommonwealth.png"
+	}
+	SpriteType = {	
+		name = "GFX_decision_generic_thermal_detonator"
+		texturefile = "gfx/interface/decisions/decision_generic_thermal_detonator.dds"
+	}
+	SpriteType = {	
+		name = "GFX_decision_generic_project"
+		texturefile = "gfx/interface/decisions/decision_generic_project.dds"
+	}
+	SpriteType = {	
+		name = "GFX_decision_generic_credits"
+		texturefile = "gfx/interface/decisions/decision_generic_credits.dds"
+	}
+	SpriteType = {	
+		name = "GFX_decision_generic_datacard"
+		texturefile = "gfx/interface/decisions/decision_generic_datacard.dds"
+	}
+	SpriteType = {	
+		name = "GFX_decision_generic_dockyard"
+		texturefile = "gfx/interface/decisions/decision_generic_dockyard.dds"
+	}
+	SpriteType = {	
+		name = "GFX_decision_generic_empire"
+		texturefile = "gfx/interface/decisions/decision_generic_empire.dds"
+	}
+	SpriteType = {	
+		name = "GFX_decision_generic_empire_hat"
+		texturefile = "gfx/interface/decisions/decision_generic_empire_hat.dds"
+	}
+	SpriteType = {	
+		name = "GFX_decision_generic_empire_helm"
+		texturefile = "gfx/interface/decisions/decision_generic_empire_helm.dds"
+	}
+	SpriteType = {	
+		name = "GFX_decision_generic_people"
+		texturefile = "gfx/interface/decisions/decision_generic_people.dds"
+	}
+	SpriteType = {	
+		name = "GFX_decision_generic_rebel"
+		texturefile = "gfx/interface/decisions/decision_generic_rebel.dds"
+	}
+	SpriteType = {	
+		name = "GFX_decision_generic_rebel_helm"
+		texturefile = "gfx/interface/decisions/decision_generic_rebel_helm.dds"
+	}
+	SpriteType = {	
+		name = "GFX_decision_generic_naval_mine"
+		texturefile = "gfx/interface/decisions/decision_generic_naval_mine.dds"
+	}
+	SpriteType = {	
+		name = "GFX_decision_generic_turbolazer"
+		texturefile = "gfx/interface/decisions/decision_generic_turbolazer.dds"
+	}
+	SpriteType = {	
+		name = "GFX_decision_generic_mining_droid"
+		texturefile = "gfx/interface/decisions/decision_generic_mining_droid.dds"
+	}
+	SpriteType = {	
+		name = "GFX_decision_generic_anakin_lightsaber"
+		texturefile = "gfx/interface/decisions/decision_anakin_lightsaber.dds"
+	}
+	SpriteType = {	
+		name = "GFX_decision_generic_probe_droid"
+		texturefile = "gfx/interface/decisions/decision_generic_probe_droid.dds"
+	}
+	SpriteType = {	
+		name = "GFX_decision_generic_luke_lightsaber"
+		texturefile = "gfx/interface/decisions/decision_luke_lightsaber.dds"
+	}
+	SpriteType = {	
+		name = "GFX_decision_generic_vader_helm_destroyed"
+		texturefile = "gfx/interface/decisions/decision_vader_helm_destroyed.dds"
+	}
+
+	### TIBRIN DECISION ICONS ####
+
+	SpriteType = {	
+		name = "GFX_decision_tib_marsheem"
+		texturefile = "gfx/interface/decisions/decision_tib_marsheem.dds"
+	}
+	SpriteType = {	
+		name = "GFX_decision_tib_symbol_blue"
+		texturefile = "gfx/interface/decisions/decision_tib_symbol_blue.dds"
+	}
+	SpriteType = {	
+		name = "GFX_decision_tib_symbol_gold"
+		texturefile = "gfx/interface/decisions/decision_tib_symbol_gold.dds"
+	}	
+
+	### MANDALORIAN DECSION ICONS ###
+
+	SpriteType = {	
+		name = "GFX_decision_mandalorian_fangs"
+		texturefile = "gfx/interface/decisions/decision_mandalorian_fangs.dds"
+	}
+	SpriteType = {	
+		name = "GFX_decision_generic_darksaber"
+		texturefile = "gfx/interface/decisions/decision_generic_darksaber.dds"
+	}
+	SpriteType = {	
+		name = "GFX_decision_generic_mandalorian_helm"
+		texturefile = "gfx/interface/decisions/decision_generic_mandalorian_helm.dds"
+	}
+	
+	
+	################################
+	####	DECISION IMAGES		####
+	################################
+	
+	SpriteType = {	
+		name = "GFX_decision_category_kamino_strategy"
+		texturefile = "gfx/interface/decisions/pictures/decision_cat_kamino_strat.dds"
+	}
+	SpriteType = {	
+		name = "GFX_decision_category_inevitable_uprising_picture"
+		texturefile = "gfx/interface/decisions/pictures/decision_mon_cala_uprising.dds"
+	}
+	SpriteType = {	
+		name = "GFX_decision_category_mc75_picture"
+		texturefile = "gfx/interface/decisions/pictures/decision_mc75.dds"
+	}
+	SpriteType = {	
+		name = "GFX_decision_category_sus_mode_picture"
+		texturefile = "gfx/interface/decisions/pictures/decision_cat_sus_mode.dds"
+	}
+	SpriteType = {	
+		name = "GFX_decision_category_deathstar_picture"
+		texturefile = "gfx/interface/decisions/pictures/decision_project_stardust.dds"
+	}
+	SpriteType = {	
+		name = "GFX_decision_category_bounty_hunter_picture"
+		texturefile = "gfx/interface/decisions/pictures/decision_bounty_hunter_market.dds"
+	}
+	SpriteType = {	
+		name = "GFX_decision_category_dark_trooper_picture"
+		texturefile = "gfx/interface/decisions/pictures/decision_dark_trooper_program.dds"
+	}
+	SpriteType = {	
+		name = "GFX_decision_category_imperial_ferrix_picture"
+		texturefile = "gfx/interface/decisions/pictures/decision_imperials_on_ferrix.dds"
+	}
+	SpriteType = {	
+		name = "GFX_decision_category_interdictor_program_picture"
+		texturefile = "gfx/interface/decisions/pictures/decision_interdictor_program.dds"
+	}
+	SpriteType = {	
+		name = "GFX_decision_category_onager_program_picture"
+		texturefile = "gfx/interface/decisions/pictures/decision_onager_program.dds"
+	}
+	SpriteType = {	
+		name = "GFX_decision_category_shadow_trooper_picture"
+		texturefile = "gfx/interface/decisions/pictures/decision_shadow_trooper_program.dds"
+	}
+	SpriteType = {	
+		name = "GFX_decision_category_ship_salvage_picture"
+		texturefile = "gfx/interface/decisions/pictures/decision_ship_salavaging.dds"
+	}
+	SpriteType = {	
+		name = "GFX_decision_category_duchess_walker"
+		texturefile = "gfx/interface/decisions/pictures/decision_cat_duchess_walker.dds"
+	}
+	SpriteType = {	
+		name = "GFX_decision_category_senate_pod"
+		texturefile = "gfx/interface/decisions/pictures/decision_cat_senate_pod.dds"
+	}
+	SpriteType = {	
+		name = "GFX_decision_category_space_mines"
+		texturefile = "gfx/interface/decisions/pictures/decision_cat_space_mines.dds"
+	}
+	SpriteType = {	
+		name = "GFX_decision_category_turbolaser_tower"
+		texturefile = "gfx/interface/decisions/pictures/decision_cat_turbolaser_tower.dds"
+	}
+	SpriteType = {	
+		name = "GFX_decision_category_mythosaur"
+		texturefile = "gfx/interface/decisions/pictures/decision_cat_mythosaur.dds"
+	}
+	SpriteType = {
+		name = "GFX_decision_category_temple"
+		texturefile = "gfx/interface/decisions/pictures/decision_cat_temple.dds"
+	}
+	SpriteType = {
+		name = "GFX_decision_category_imperial_starpath_unit"
+		texturefile = "gfx/interface/decisions/pictures/decision_imperial_starpath_unit.dds"
+	}
+	SpriteType = {
+		name = "GFX_decision_category_clone_trooper_helmet"
+		texturefile = "gfx/interface/decisions/pictures/decision_clone_trooper_helmet.dds"
+	}
+	SpriteType = {
+		name = "GFX_decision_category_marsheem_class"
+		texturefile = "gfx/interface/decisions/pictures/decision_marsheem.dds"
+	}
+
+	################################
+	####	DECISION CATEGORY	####
+	################################
+
+	SpriteType = {	
+		name = "GFX_Decision_Category_Icon_Stormtrooper"
+		texturefile = "gfx/interface/decisions/category_icons/Decision_Category_Icon_Stormtrooper.png"
+	}
+	SpriteType = {	
+		name = "GFX_Decision_Category_Icon_Senate"
+		texturefile = "gfx/interface/decisions/category_icons/Decision_Category_Icon_Senate.png"
+	}
+	SpriteType = {	
+		name = "GFX_Decision_Category_Icon_Rebel"
+		texturefile = "gfx/interface/decisions/category_icons/Decision_Category_Icon_Rebel.png"
+	}
+	SpriteType = {	
+		name = "GFX_Decision_Category_Icon_People"
+		texturefile = "gfx/interface/decisions/category_icons/Decision_Category_Icon_People.png"
+	}
+	SpriteType = {	
+		name = "GFX_Decision_Category_Icon_MandolorianHelm"
+		texturefile = "gfx/interface/decisions/category_icons/Decision_Category_Icon_MandolorianHelm.png"
+	}
+	SpriteType = {	
+		name = "GFX_Decision_Category_Icon_Kyber"
+		texturefile = "gfx/interface/decisions/category_icons/Decision_Category_Icon_Kyber.png"
+	}
+	SpriteType = {	
+		name = "GFX_Decision_Category_Icon_ISD"
+		texturefile = "gfx/interface/decisions/category_icons/Decision_Category_Icon_ISD.png"
+	}
+	SpriteType = {	
+		name = "GFX_Decision_Category_Icon_Handcuffs"
+		texturefile = "gfx/interface/decisions/category_icons/Decision_Category_Icon_Handcuffs.png"
+	}
+	SpriteType = {	
+		name = "GFX_Decision_Category_Icon_Hammers"
+		texturefile = "gfx/interface/decisions/category_icons/Decision_Category_Icon_Hammers.png"
+	}
+	SpriteType = {	
+		name = "GFX_Decision_Category_Icon_Fleetrooper"
+		texturefile = "gfx/interface/decisions/category_icons/Decision_Category_Icon_Fleetrooper.png"
+	}
+	SpriteType = {	
+		name = "GFX_Decision_Category_Icon_Factories"
+		texturefile = "gfx/interface/decisions/category_icons/Decision_Category_Icon_Factories.png"
+	}
+	SpriteType = {	
+		name = "GFX_Decision_Category_Icon_Empire"
+		texturefile = "gfx/interface/decisions/category_icons/Decision_Category_Icon_Empire.png"
+	}
+	SpriteType = {	
+		name = "GFX_Decision_Category_Icon_Dockyard"
+		texturefile = "gfx/interface/decisions/category_icons/Decision_Category_Icon_Dockyard.png"
+	}
+	SpriteType = {	
+		name = "GFX_Decision_Category_Icon_DeathstarPlans"
+		texturefile = "gfx/interface/decisions/category_icons/Decision_Category_Icon_DeathstarPlans.png"
+	}
+	SpriteType = {	
+		name = "GFX_Decision_Category_Icon_Datapad"
+		texturefile = "gfx/interface/decisions/category_icons/Decision_Category_Icon_Datapad.png"
+	}
+	SpriteType = {	
+		name = "GFX_Decision_Category_Icon_Datacard"
+		texturefile = "gfx/interface/decisions/category_icons/Decision_Category_Icon_Datacard.png"
+	}
+	SpriteType = {	
+		name = "GFX_Decision_Category_Icon_Credits"
+		texturefile = "gfx/interface/decisions/category_icons/Decision_Category_Icon_Credits.png"
+	}
+	SpriteType = {	
+		name = "GFX_Decision_Category_Icon_Blaster"
+		texturefile = "gfx/interface/decisions/category_icons/Decision_Category_Icon_Blaster.png"
+	}
+	SpriteType = {	
+		name = "GFX_Decision_Category_Icon_Darksaber"
+		texturefile = "gfx/interface/decisions/category_icons/Decision_Category_Icon_Darksaber.png"
+	}
+	SpriteType = {	
+		name = "GFX_Decision_Category_Icon_Probe_Droid"
+		texturefile = "gfx/interface/decisions/category_icons/Decision_Category_Icon_Probe_Droid.png"
+	}
+	SpriteType = {	
+		name = "GFX_Decision_Category_Icon_Luke_Lightsaber"
+		texturefile = "gfx/interface/decisions/category_icons/Decision_Category_Icon_Luke_Lightsaber.png"
+	}
+	SpriteType = {	
+		name = "GFX_Decision_Category_Icon_Anakin_Lightsaber" #reys lightsaber? #morgan freeman true
+		texturefile = "gfx/interface/decisions/category_icons/Decision_Category_Icon_Anakin_Lightsaber.png"
+	}
+	SpriteType = {	
+		name = "GFX_Decision_Category_Icon_Blaster_Crate"
+		texturefile = "gfx/interface/decisions/category_icons/Decision_Category_Icon_Blaster_Crate.png"
+	}
+	SpriteType = {	
+		name = "GFX_Decision_Category_Icon_Cloning_Tube" 
+		texturefile = "gfx/interface/decisions/category_icons/Decision_Category_Icon_Cloning_Tube.png"
+	}
+	SpriteType = {	
+		name = "GFX_Decision_Category_Icon_Marsheem"
+		texturefile = "gfx/interface/decisions/category_icons/Decision_Category_Icon_Marsheem.png"
+	}
+}

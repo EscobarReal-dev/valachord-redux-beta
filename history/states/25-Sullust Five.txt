@@ -1,0 +1,28 @@
+state={
+	id=25
+	name="STATE_25"
+	provinces={
+		179 261 737 937 1569 1575 1577 1578 1582 
+	}
+	resources = {
+		chromium = 8
+		steel = 10
+		tungsten = 2
+	}
+	history = {
+		owner = SUL
+		add_core_of = SUL
+		add_core_of = SLR
+		buildings = {
+			infrastructure = 4
+			industrial_complex = 2
+			arms_factory = 2
+			synthetic_refinery = 2
+		}
+		victory_points = { 261 5 }
+		victory_points = { 1575 3 }
+	}
+	manpower=32143254
+	state_category = city
+	buildings_max_level_factor=1.000
+}

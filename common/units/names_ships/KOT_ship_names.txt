@@ -1,0 +1,116 @@
+KOT_DD_HISTORICAL = {
+	name = "Kota's Corvettes"
+	
+	for_countries = { KOT }
+	
+	type = ship
+	ship_types = { ship_hull_light destroyer }
+	
+	fallback_name = "Corvette %s"
+	
+	unique = {
+		"Alliance" "Champion" "Confederacy" "Congress" "Diligent" "Enterprise" "Hornet" "Independence"
+		"Galley" "Archer" "Avalanche" "Azure" "Banshee" "Bunker" "Dream" "Tempest" "Heart" "Intrepid"
+		"Jotunn" "Knight" "Songbird" "Magnetar" "Ability" "Absolution" "Accelerator" "Ace" "Achievement"
+		"Adamant" "Adept" "Admirable" "Adventure" "Ambition" "Anchorage" "Barehanded" "Barrage"
+		"Benevolent" "Merchant" "Chaperon" "Charger" "Charity" "Chariot" "Decisive" "Dedication" "Tranquility"
+		"Example" "Excellence" "Exactitude" "Express" "Falchion" "Farewell" "Fear Not" "Fiend" "Guidance"
+		"Halberd" "Hawk" "Heritage" "Heroic" "Resolve" "Pompadour" "Portcullis" "Powerful" "Powerhouse"
+		"Precautionary" "Precision" "Preeminence" "Premier" "Primrose" "Proton" "Proud" "Prudent"
+		"Puncher" "Pursuer" "Pursuit" "Quaker" "Quartz" "Radiance" "Raider" "Recovery" "Renown"
+	}
+}
+KOT_C_HISTORICAL = {
+	name = "Kota's Frigates"
+	
+	for_countries = { KOT }
+	
+	type = ship
+	ship_types = { ship_hull_cruiser light_cruiser heavy_cruiser }
+	
+	fallback_name = "Frigate %s"
+	
+	unique = {
+		"Salvation" "Aspirant" "Attentive" "Battler" "Encounter" "Executioner" "Fantome" "Formidable"
+		"Impeccable" "Inveterate" "Highlander" "Horizon" "Hyperactive" "Jamboree" "Laborious" "Ladybird"
+		"Landfall" "Lavender" "Laurel" "Longshot" "Machinist" "Maelstrom" "Oathkeeper" "Oblivion"
+		"Observant" "Only Duty" "Onslaught" "Opponent" "Opportune" "Trailblazer" "Prevention"
+		"Majesty" "Perseverance" "Philosopher" "Pillar" "Pioneer" "Point Blank"
+	}
+}
+
+KOT_BB_HISTORICAL = {
+	name = "Kota's Star Cruisers"
+	
+	for_countries = { KOT }
+	
+	type = ship
+	ship_types = { ship_hull_heavy battleship battle_cruiser }
+	
+	fallback_name = "Star Cruiser %s"
+	
+	unique = {
+		"Deliverance" "Sentinel" "Bombard" "Formidable" "Indomitable" "Implacable" "Illustrious"
+		"Audacious" "Courageous" "Bulwark" "Merrymaker" "Moonlight" "Mutual Regard" "Mutual Benefit"
+		"Mysterious" "Mystic" "Navigator" "Trident" "Necessity" 
+	}
+}
+
+KOT_CV_HISTORICAL = {
+	name = "Kota's Carriers"
+	
+	for_countries = { KOT }
+	
+	type = ship
+	ship_types = { ship_hull_carrier carrier }
+	
+	fallback_name = "Carrier %s"
+	
+	unique = {
+		"General Kota" "Republic" "Chancellor" "Commonwealth" "Eclipse" "Freedom" "Liberty" "Democracy"
+		"Emancipator" "Determination" "Unshackled" "Shield of Democracy" "Star of Kamino"
+	}
+}
+
+KOT_SS_HISTORICAL = {
+	name = "Kota's Freighters"
+	
+	for_countries = { KOT }
+	
+	type = ship
+	ship_types = { ship_hull_submarine submarine }
+	
+	fallback_name = "Freighter %s"
+	
+	unique = {
+		"Ammuud Swooper" "Blacktooth" "Crimson Sword" "Fiery Dawn" "Junker" "Lambarian Crab"
+		"Mighty Oak Apocalypse" "Nightflyer" "Outrider" "Predator's Beak" "Rampaging Ranat"
+		"Rotten Core" "Scarlet Star" "Silver Cratsch" "Silver Howl" "Slipknot"
+		"Star Lady" "Star Runner" "Stellar Crawler" "Tryan Kajme" "Sunburst" "Vondel"
+		"Ragged Claw" "Redshifter" "Aeon Ranger" "Alakandor" "Arbitrage" "Arcadia"
+		"Arion Star" "Ashtan Tor" "Atom Edge" "Bantha Clan" "Bold Dove" "Bravado"
+		"Doghouse" "Doomsayer" "Double Echo" "Dromedar" "Dusty Duck" "Empty Boot"
+		"Escape" "Eravana" "Fool's Paradise" "Freebird" "Fury" "Gamble" "Good Tidings"
+		"Grubstake" "Happer's Way" "Happy Failure" "Hardly Worth Stealing" "Hinthra"
+		"Hoopster's Prank" "Hyperspace Roamer" "Jedi Explorer" "Jolly Man" "Just Cause"
+		"Larkrer" "Lassen" "Laughing Dancer" "Legacy Run" "Lessu Dancer" "Nemphas"
+		"Outrunner" "Red Nebula" "Red Silk Chances"
+	}
+}
+
+KOT_ALL_JEDI = {
+	name = "Kota's Memories"
+	
+	for_countries = { KOT }
+	
+	type = ship
+	ship_types = { ship_hull_submarine submarine ship_hull_carrier carrier ship_hull_heavy battleship battle_cruiser ship_hull_cruiser light_cruiser heavy_cruiser ship_hull_light destroyer }
+	
+	fallback_name = "Legacy %s"
+	
+	unique = {
+		"General Kenobi" "General Skywalker" "General Plo" "General Fisto" "General Windu"
+		"General Yoda" "General Secura" "General Allie" "General Gallia" "General Vos" "General Ti" "General Tiin"
+		"General Koth"
+	}
+}

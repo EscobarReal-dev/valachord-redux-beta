@@ -1,0 +1,170 @@
+﻿
+Mandalore_DD_HISTORICAL = {
+	name = "Mandalorian Corvettes"
+
+	for_countries = { KLV KWN MND CRD GRG }
+
+	can_use = {
+		always = yes
+	}
+
+	type = ship
+	ship_types = { ship_hull_light destroyer }			
+
+	fallback_name = "%d. Crusader"					
+
+	unique = {
+		"Blood Duelist"
+		"Kalevala"
+		"Disintegrator"
+		"Ka'ra"
+		"Danar's Revenge"
+		"Night Fang"
+		"Werda"
+		"Beskad"
+		"Crusader"
+		"Sickled Sword"
+		"Vhe'viin"
+		"Blazing Claw"
+		"Stathas"
+		"Bevii'ragir"
+		"Warrior Spirit"
+		"Togorian Strength"
+	}
+}
+
+Mandalore_CL_HISTORICAL = {
+	name = "Mandalorian Frigates"
+
+	for_countries = { KLV KWN MND CRD GRG }
+
+	can_use = {
+		always = yes
+	}
+
+	type = ship
+	ship_types = { ship_hull_cruiser light_cruiser }			
+
+	fallback_name = "%d. Interceptor"					
+
+	unique = {
+		"Arson"
+		"Recidivist"
+		"Despoiler"
+		"Larcenist"
+		"Picaroon"
+		"Ransacker"
+		"Pillager"
+		"Transgressor"
+		"Miscreant"
+		"Desecrator"
+		"Cutthroat"
+		"Wastrel"
+		"Vagabond"
+	}
+}
+
+Mandalore_SS_HISTORICAL = {
+	name = "Mandalorian Blockade Runner"
+
+	for_countries = { KLV KWN MND CRD GRG }
+
+	can_use = {
+		always = yes
+	}
+
+	type = ship
+	ship_types = { ship_hull_submarine submarine }			
+
+	fallback_name = "%d. Blockade Runner"					
+
+	unique = {
+		"Beskar Talon"
+		"Frontier Hawk"
+		"Cimigo"
+		"Lanigiro"
+		"Geddawai"
+		"Knight Errant"
+		"Rancor Fang"
+		"Goldhawk"
+		"Arasuum’s Bane"
+		"Makhlouf"
+		"Ravager's Crest"
+		"One Liner"
+		"Nahosos"
+		"Resol'nare"
+		"Neenoc"
+		"Opos"
+		"Meandering Star"
+		"Kaar"
+		"Doobage"
+	}
+}
+
+Mandalore_ANIMALS = {
+	name = "Animals"
+
+	for_countries = { KLV KWN MND CRD GRG }
+
+	can_use = {
+		always = yes
+	}
+
+	type = ship		
+
+	fallback_name = "%d. Ship"					
+
+	unique = {
+		"Mythosaur"
+		"Shatual"
+		"Fanned rawl"
+		"Pterosaur"
+		"Galaar"
+		"Nuzzle shrew"
+		"Shriek-hawk"
+		"Strill"
+		"Trinitaur"
+		"Vhe'viin"
+	}
+}
+
+Mandalore_CITIES = {
+	name = "Cities & Planets"
+
+	for_countries = { KLV KWN MND CRD GRG }
+
+	can_use = {
+		always = yes
+	}
+
+	type = ship		
+
+	fallback_name = "%d. Ship"		
+
+	unique = {
+		"Mandalore"
+		"Sundari"
+		"Keldabe"
+		"Bralsin"
+		"Norg Bral"
+		"Ronion"
+		"Enceri"
+		"Shuror"
+		"Gargon"
+		"Concordia"
+		"Concord City"
+		"Concord Dawn"
+		"Kalevala"
+		"Werlaara"
+		"Krownest"
+		"Breshig"
+		"Cheravh"
+		"Draboon"
+		"Harswee"
+		"Hrthging"
+		"Jakelia"
+		"Ordo"
+		"Vorpa'ya"
+		"Zanbar"
+	}
+}

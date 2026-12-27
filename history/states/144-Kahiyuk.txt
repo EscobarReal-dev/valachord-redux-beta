@@ -1,0 +1,29 @@
+state={
+	id=144
+	name="STATE_144"
+	provinces={
+		209 269 447 844 847 1014 1227 1234 1240 1249 1252 
+	}
+	resources = {
+		rubber = 1
+		aluminium = 38
+		chromium = 1
+	}
+	history = {
+		owner = KAE
+		add_core_of = KAR
+		buildings = {
+			infrastructure = 1
+			industrial_complex = 1
+			arms_factory = 1
+			1252 = {
+				naval_base = 2
+				coastal_bunker = 1
+			}
+		}
+		victory_points = { 1252 5 }
+	}
+	manpower=876358
+	state_category=large_town
+	buildings_max_level_factor=1.000
+}

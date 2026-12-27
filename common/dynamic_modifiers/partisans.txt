@@ -1,0 +1,4 @@
+
+PAR_dockyard_overclocking_dynamic_modifier = {
+	industrial_capacity_dockyard = par_var_dockyard_overclocking
+}

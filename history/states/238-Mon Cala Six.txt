@@ -1,0 +1,26 @@
+
+state={
+	id=238
+	name="STATE_238"
+	provinces={
+		13003 13002 13001 711 13004 13005 1118
+	}
+	history = {
+		owner = MON
+		add_core_of = MON
+		add_core_of = MNR
+		buildings = {
+			infrastructure = 3
+			arms_factory = 1
+		}
+		add_dynamic_modifier = {
+			modifier = rebel_haven
+			scope = MON
+		}
+		victory_points = { 13005 1 }
+		victory_points = { 1118 5 }
+	}
+	manpower=620179
+	state_category=large_city
+	buildings_max_level_factor=1.000
+}

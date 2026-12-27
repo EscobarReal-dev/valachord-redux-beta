@@ -1,0 +1,665 @@
+characters = {	
+	GRG_chopaa_notimo = {
+		country_leader = {
+			ideology = neutrality_subtype
+			traits = {  }			
+			desc = "POLITICS_CHOPAA_DESC"
+		}
+		name = "Chop'aa Notimo"
+		field_marshal = {
+			traits = { infantry_officer trait_reckless mercenary electrostaff_wielder }
+			skill = 3
+			attack_skill = 3
+			defense_skill = 2
+			planning_skill = 3
+			logistics_skill = 1
+		}
+		advisor = {
+			slot = army_chief
+			idea_token = GRG_chopaa_notimo_idea
+			ledger = army
+			cost = 50
+				allowed = {
+					original_tag = GRG
+				}
+				traits = {
+					army_chief_morale_1
+				}
+				available = {
+					has_country_leader = {
+						character = GRG_chopaa_notimo
+					}
+				}
+				ai_will_do = {
+					factor = 15.000
+				}
+		}
+		portraits = {
+			civilian = {
+				large = "gfx/leaders/GRG/Chopaa_Notimo.png"
+				small = "gfx/interface/ideas/GRG/Minister_Chopaa.png"
+			}
+		}
+	}
+	GRG_mob_rule = {
+		name = "Mob Rule"
+		country_leader = {
+			desc = "POLITICS_MOB_RULE_DESC"
+			ideology = neutrality_subtype
+			traits = {  }
+		}
+		portraits = {
+			civilian = {
+				large = "gfx/leaders/GRG/Mob_Rule.png"
+			}
+		}
+	}
+	GRG_vhonte_tervho = {
+		name = "Vhonte Tervho"
+		gender = female
+		corps_commander = {
+			traits = { infantry_officer desert_fox commando ranger }
+			skill = 3
+			attack_skill = 4
+			defense_skill = 2
+			planning_skill = 3
+			logistics_skill = 2
+		}
+		advisor = {
+			slot = high_command
+			idea_token = GRG_vhonte_tervho_idea
+			ledger = army
+			cost = 50
+				allowed = {
+					original_tag = GRG
+				}
+				traits = {
+					army_infantry_1
+				}
+				ai_will_do = {
+					factor = 3.000
+				}
+		}
+		portraits = {
+			civilian = {
+				large = "gfx/leaders/GRG/Vhonte_Tervho.png"
+				small = "gfx/interface/ideas/GRG/Minister_Vhonte.png"
+			}
+		}
+	}
+	GRG_nam_beroya = {
+		name = "Nam Beroya"
+		country_leader = {
+			ideology = neutrality_subtype
+			traits = {  }			
+			desc = "POLITICS_NAM_DESC"
+		}
+		corps_commander = {
+			traits = { infantry_officer war_hero harsh_leader beskar_officer princes_sword }
+			skill = 3
+			attack_skill = 4
+			defense_skill = 2
+			planning_skill = 2
+			logistics_skill = 3
+		}
+		advisor = {
+			slot = army_chief
+			idea_token = GRG_nam_beroya_idea
+			ledger = army
+			cost = 100
+			allowed = {
+				original_tag = GRG
+			}
+			traits = {
+				army_chief_organizational_2
+			}
+			available = {
+				
+			}
+			ai_will_do = {
+				factor = 15.000
+			}
+		}
+		portraits = {
+			civilian = {
+				large = "gfx/leaders/GRG/Nam_Beroya.png"
+				small = "gfx/interface/ideas/GRG/Minister_Nam.png"
+			}
+		}
+	}
+	GRG_drave_grogl = {
+		name = "Drave Gro'gl"
+		corps_commander = {
+			traits = { infantry_officer media_personality }
+			skill = 2
+			attack_skill = 2
+			defense_skill = 1
+			planning_skill = 3
+			logistics_skill = 2
+		}
+		advisor = {
+			slot = high_command
+			idea_token = GRG_drave_grogl_idea
+			ledger = army
+			cost = 100
+				allowed = {
+					original_tag = GRG
+				}
+				traits = {
+					wade_fifer
+				}
+				ai_will_do = {
+					factor = 2.000
+				}
+		}
+		portraits = {
+			civilian = {
+				large = "gfx/leaders/GRG/Drave_Grogl.png"
+				small = "gfx/interface/ideas/GRG/Minister_Drave.png"
+			}
+		}
+	}
+	GRG_rav_bralor = {
+		name = "Rav Bralor"
+		gender = female
+		corps_commander = {
+			traits = { land_clonewars_veteran harsh_leader mercenary commando cuyvaldar_sergeant }
+			skill = 2
+			attack_skill = 2
+			defense_skill = 3
+			planning_skill = 2
+			logistics_skill = 1
+		}
+		advisor = {
+			slot = high_command
+			idea_token = GRG_rav_bralor_idea
+			ledger = army
+			cost = 100
+				allowed = {
+					original_tag = GRG
+				}
+				traits = {
+					army_commando_2
+				}
+				ai_will_do = {
+					factor = 3.000
+				}
+		}
+		portraits = {
+			civilian = {
+				large = "gfx/leaders/GRG/Rav_Bralor.png"
+				small = "gfx/interface/ideas/GRG/Minister_Rav.png"
+			}
+		}
+	}
+	GRG_hal_razor = {
+		name = "Hal Razor"
+		corps_commander = {
+			traits = { trait_reckless trait_mountaineer harsh_leader }
+			skill = 1
+			attack_skill = 2
+			defense_skill = 1
+			planning_skill = 2
+			logistics_skill = 1
+		}
+		advisor = {
+			slot = political_advisor
+			idea_token = GRG_hal_razor_idea
+			ledger = civilian
+			cost = 150
+				allowed = {
+					original_tag = GRG
+				}
+				traits = {
+					MANDO_bounty_hunter
+				}
+				ai_will_do = {
+					factor = 2.000
+				}
+		}
+		portraits = {
+			civilian = {
+				large = "gfx/leaders/GRG/Hal_Razor.png"
+				small = "gfx/interface/ideas/GRG/Minister_Razor.png"
+			}
+		}
+	}
+	GRG_relgon_starkill = {
+		name = "Relgon Starkill"
+		corps_commander = {
+			traits = { harsh_leader }
+			skill = 1
+			attack_skill = 1
+			defense_skill = 1
+			planning_skill = 1
+			logistics_skill = 1
+		}
+		advisor = {
+			slot = high_command
+			idea_token = GRG_relgon_starkill_idea
+			ledger = civilian
+			cost = 50
+				allowed = {
+					original_tag = GRG
+				}
+				traits = {
+					army_concealment_1
+				}
+				ai_will_do = {
+					factor = 2.000
+				}
+		}
+		portraits = {
+			civilian = {
+				large = "gfx/leaders/GRG/Relgon_Starkill.png"
+				small = "gfx/interface/ideas/GRG/Minister_Starkill.png"
+			}
+		}
+	}
+	GRG_barin_apma = {
+		name = "B'arin Apma"
+		corps_commander = {
+			traits = { beskar_officer commando mercenary land_clonewars_veteran cuyvaldar_sergeant }
+			skill = 3
+			attack_skill = 3
+			defense_skill = 3
+			planning_skill = 2
+			logistics_skill = 2
+		}
+		advisor = {
+			slot = political_advisor
+			idea_token = GRG_barin_apma_idea
+			ledger = army
+			cost = 150
+				allowed = {
+					original_tag = GRG
+				}
+				traits = {
+					mandalorian_of_old
+				}
+				ai_will_do = {
+					factor = 7.000
+				}
+		}
+		portraits = {
+			civilian = {
+				large = "gfx/leaders/GRG/BarinApma.png"
+				small = "gfx/interface/ideas/GRG/Minister_Apma.png"
+			}
+		}
+	}
+	GRG_rarckokoo_athaichoso = {
+		name = "Rarckokoo Athaichoso"
+		corps_commander = {
+			traits = { harsh_leader mercenary land_clonewars_veteran }
+			skill = 2
+			attack_skill = 2
+			defense_skill = 2
+			planning_skill = 1
+			logistics_skill = 1
+		}
+		advisor = {
+			slot = political_advisor
+			idea_token = GRG_rarckokoo_athaichoso_idea
+			ledger = civilian
+			cost = 150
+				allowed = {
+					original_tag = GRG
+				}
+				traits = {
+					MANDO_isolationist
+				}
+				ai_will_do = {
+					factor = 4.000
+				}
+		}
+		portraits = {
+			civilian = {
+				large = "gfx/leaders/GRG/Rarckokoo_Athaichoso.png"
+				small = "gfx/interface/ideas/GRG/Minister_Rarckokoo.png"
+			}
+		}
+	}
+	GRG_oorkes_vilaz = {
+		name = "Oorkes Vilaz"
+		navy_leader = {
+			traits = { cuts_corners blockade_runner emp_commander }
+			skill = 2
+			attack_skill = 2
+			defense_skill = 1
+			maneuvering_skill = 2
+			coordination_skill = 2
+		}
+		advisor = {
+			slot = navy_chief
+			idea_token = GRG_oorkes_vilaz_idea
+			ledger = navy
+			cost = 50
+				allowed = {
+					original_tag = GRG
+				}
+				traits = {
+					navy_chief_maneuver_1
+				}
+				ai_will_do = {
+					factor = 5.000
+				}
+		}
+		portraits = {
+			civilian = {
+				large = "gfx/leaders/GRG/Oorkes_Vilaz.png"
+				small = "gfx/interface/ideas/GRG/Minister_Oorkes.png"
+			}
+		}
+	}
+	GRG_patzi_paraz = {
+		name = "Patzi Paraz"
+		corps_commander = {
+			traits = { trait_reckless naval_invader mercenary harsh_leader }
+			skill = 1
+			attack_skill = 2
+			defense_skill = 1
+			planning_skill = 1
+			logistics_skill = 1
+		}
+		advisor = {
+			slot = political_advisor
+			idea_token = GRG_patzi_paraz_idea
+			ledger = civilian
+			cost = 150
+				allowed = {
+					original_tag = GRG
+				}
+				traits = {
+					MANDO_corrupt_official
+				}
+				ai_will_do = {
+					factor = 4.000
+				}
+		}
+		portraits = {
+			civilian = {
+				large = "gfx/leaders/GRG/patzi_paraz.png"
+				small = "gfx/interface/ideas/GRG/Minister_Patzi.png"
+			}
+		}
+	}
+	GRG_drexl_roosh = {
+		name = "Drexl Roosh"
+		corps_commander = {
+			skill = 2
+			attack_skill = 2
+			defense_skill = 1
+			planning_skill = 2
+			logistics_skill = 3
+			traits = { trait_cautious mercenary harsh_leader trait_engineer scavenger }
+			visible = {
+				has_country_flag = GRG_one_eyed_kingpin_heros_unlocked
+			}
+		}
+		advisor = {
+			slot = political_advisor
+			idea_token = GRG_drexl_roosh_advisor
+			ledger = civilian
+			cost = 150
+				allowed = {
+					original_tag = GRG
+				}
+				available = {
+					has_country_flag = GRG_one_eyed_kingpin_heros_unlocked
+				}
+				traits = {
+					GRG_drexl_roosh_scavenger
+				}
+				ai_will_do = {
+					factor = 10.000
+				}
+		}
+		portraits = {
+			civilian = {
+				large = "gfx/leaders/GRG/Drexl_Roosh.png"
+				small = "gfx/interface/ideas/GRG/Minister_Drexl.png"
+			}
+		}
+	}
+	GRG_vera_beroya = {
+		name = "Vera Beroya"
+		gender = female
+		corps_commander = {
+			traits = { infantry_officer naval_invader commando paratrooper jetpack_specialist }
+			skill = 3
+			attack_skill = 3
+			defense_skill = 2
+			planning_skill = 4
+			logistics_skill = 2
+			visible = {
+				has_country_flag = GRG_vera_beroya_unlocked
+			}
+		}
+		advisor = {
+			slot = high_command
+			idea_token = MND_vera_beroya_advisor
+			ledger = army
+			cost = 100
+			allowed = {
+				original_tag = GRG
+			}
+			available = {
+				has_country_flag = GRG_vera_beroya_unlocked
+			}
+			traits = {
+				mandalorian_legionary
+			}
+			ai_will_do = {
+				factor = 8.000
+			}
+		}
+		portraits = {
+			civilian = {
+				large = "gfx/leaders/GRG/Vera_Beroya.png"
+				small = "gfx/interface/ideas/GRG/Minister_Vera.png"
+			}
+		}
+	}
+	GRG_kleef = {
+		name = "Kleef"
+		corps_commander = {
+			skill = 2
+			attack_skill = 2
+			defense_skill = 3
+			planning_skill = 3
+			logistics_skill = 1
+			traits = { trickster mercenary guerilla_fighter swamp_fox career_officer land_clonewars_veteran bounty_hunter }
+			visible = {
+				has_country_flag = GRG_one_eyed_kingpin_heros_unlocked
+			}
+		}
+		advisor = {
+			slot = political_advisor
+			idea_token = GRG_kleef_advisor
+			ledger = civilian
+			cost = 150
+				allowed = {
+					original_tag = GRG
+				}
+				available = {
+					has_country_flag = GRG_one_eyed_kingpin_heros_unlocked
+				}
+				traits = {
+					GRG_kleef_right_hand_man
+				}
+				ai_will_do = {
+					factor = 8.000
+				}
+		}
+		portraits = {
+			civilian = {
+				large = "gfx/leaders/GRG/Kleef.png"
+				small = "gfx/interface/ideas/GRG/Minister_Kleef.png"
+			}
+		}
+	}
+	GRG_narser_davran = {
+		name = "Narser Davran" #marcille came up with this one to fill the gaps
+		advisor = {
+			slot = theorist
+			idea_token = GRG_narser_davran_idea
+			ledger = army
+			cost = 100
+			allowed = {
+				original_tag = GRG
+			}
+			traits = {
+				military_theorist
+			}
+			ai_will_do = {
+				factor = 10.000
+			}
+		}
+		portraits = {
+			civilian = {
+				small = "gfx/interface/ideas//GENERICS/Minister_MandalorianGRG1.png"
+			}
+		}
+	}
+	GRG_kal_carid = {
+		name = "Kal Carid" #marcille came up with this one to fill the gaps
+		advisor = {
+			slot = theorist
+			idea_token = GRG_kal_carid_idea
+			ledger = navy
+			cost = 100
+			allowed = {
+				original_tag = GRG
+			}
+			traits = {
+				naval_theorist
+			}
+			ai_will_do = {
+				factor = 10.000
+			}
+		}
+		portraits = {
+			civilian = {
+				small = "gfx/interface/ideas//GENERICS/Minister_MandalorianGRG2.png"
+			}
+		}
+	}
+	GRG_senaara_gorr = {
+		name = "Senaara Gorr" #marcille came up with this one to fill the gaps
+		advisor = {
+			slot = theorist
+			idea_token = GRG_senaara_gorr_idea
+			ledger = air
+			cost = 100
+			allowed = {
+				original_tag = GRG
+			}
+			traits = {
+				air_warfare_theorist
+			}
+			ai_will_do = {
+				factor = 10.000
+			}
+		}
+		portraits = {
+			civilian = {
+				small = "gfx/interface/ideas//GENERICS/Minister_MandalorianGRG2.png"
+			}
+		}
+	}
+	GRG_gra_tia_chorn = {
+		name = "Gra'tia Chorn" #marcille came up with this one to fill the gaps
+		gender = female
+		advisor = {
+			slot = army_chief
+			idea_token = GRG_gra_tia_chorn_idea
+			ledger = army
+			cost = 50
+			allowed = {
+				original_tag = GRG
+			}
+			traits = {
+				army_chief_drill_1
+			}
+			ai_will_do = {
+				factor = 10.000
+			}
+		}
+		portraits = {
+			civilian = {
+				small = "gfx/interface/ideas//GENERICS/Minister_MandalorianGRG1.png"
+			}
+		}
+	}
+	GRG_nam_davran = {
+		name = "Nam Davran" #marcille came up with this one to fill the gaps
+		advisor = {
+			slot = navy_chief
+			idea_token = GRG_nam_davran_idea
+			ledger = navy
+			cost = 50
+			allowed = {
+				original_tag = GRG
+			}
+			traits = {
+				navy_chief_commerce_raiding_1
+			}
+			ai_will_do = {
+				factor = 10.000
+			}
+		}
+		portraits = {
+			civilian = {
+				small = "gfx/interface/ideas//GENERICS/Minister_MandalorianGRG2.png"
+			}
+		}
+	}
+	GRG_sara_ferro = {
+		name = "Sarad Ferro" #marcille came up with this one to fill the gaps
+		gender = female
+		advisor = {
+			slot = air_chief
+			idea_token = GRG_sara_ferro_idea
+			ledger = air
+			cost = 50
+			allowed = {
+				original_tag = GRG
+			}
+			traits = {
+				air_chief_ground_support_1
+			}
+			ai_will_do = {
+				factor = 10.000
+			}
+		}
+		portraits = {
+			civilian = {
+				small = "gfx/interface/ideas//GENERICS/Minister_MandalorianGRG1.png"
+			}
+		}
+	}
+	GRG_cabur_ullodin = {
+		name = "Cabur Ullodin" #marcille came up with this one to fill the gaps
+		advisor = {
+			slot = air_chief
+			idea_token = GRG_cabur_ullodin_idea
+			ledger = air
+			cost = 50
+			allowed = {
+				original_tag = GRG
+			}
+			traits = {
+				air_chief_reform_1
+			}
+			ai_will_do = {
+				factor = 10.000
+			}
+		}
+		portraits = {
+			civilian = {
+				small = "gfx/interface/ideas//GENERICS/Minister_MandalorianGRG2.png"
+			}
+		}
+	}
+}

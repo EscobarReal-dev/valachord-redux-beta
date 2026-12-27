@@ -1,0 +1,25 @@
+state={
+	id=172
+	name="STATE_172"
+	provinces={
+		2878 8374 10637 12455 12460 12461 12462 
+	}
+	history = {
+		owner = FED
+		add_core_of = FED
+		buildings = {
+			infrastructure = 1
+			dockyard = 3
+			12462 = {
+				naval_base = 3
+				coastal_bunker = 2
+			}
+			air_base = 1
+		}
+		victory_points = { 12455 15 }
+		victory_points = { 12462 10 }
+	}
+	manpower=234872
+	state_category=large_town
+	buildings_max_level_factor=1.000
+}

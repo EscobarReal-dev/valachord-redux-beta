@@ -1,0 +1,73 @@
+TIB_historical_strategy_plan = {
+	name = "Tibrin Historical Rebellion Route"
+	desc = "Incentivizes the AI to go down Mersil Mai's path"
+	
+	allowed = {
+		original_tag = TIB
+	}
+	
+	enable = {
+		OR = {
+			is_historical_focus_on = yes
+			has_game_rule = {
+				rule = TIB_ai_behavior
+				option = DEFAULT
+			}
+		}
+	}
+	abort = {
+	}
+	
+	ai_national_focuses = {
+		TIB_restrict_border_crossings
+		TIB_power_to_admiralty
+		TIB_kalikeedan_no_more
+		TIB_embrace_veterncy
+		TIB_finish_marsheem_fleet
+		TIB_liberation_of_suribrana
+	}
+	
+	weight = {
+		factor = 1.0
+		modifier = {
+			factor = 1.0
+		}
+	}
+}
+
+TIB_alternate_strategy_plan = {
+	name = "Tibrin Imperial Route"
+	desc = "Incentivizes the AI to go down Imperial Kalikeedan's path"
+	
+	allowed = {
+		original_tag = TIB
+	}
+	
+	enable = {
+		OR = {
+			is_historical_focus_on = no
+			has_game_rule = {
+				rule = TIB_ai_behavior
+				option = IMPERIAL
+			}
+		}
+	}
+	abort = {
+	}
+	
+	ai_national_focuses = {
+		TIB_invest_in_mandate
+		TIB_rule_of_mariods
+		TIB_empower_altepeme
+		TIB_bold_new_thinkers
+		TIB_finish_marsheem_fleet
+		TIB_the_eternal_alliance
+	}
+	
+	weight = {
+		factor = 1.0
+		modifier = {
+			factor = 1.0
+		}
+	}
+}

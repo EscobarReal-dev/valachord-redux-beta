@@ -1,0 +1,60 @@
+ideas = {
+
+	country = {
+		shield_gate = {
+			name = shield_gate
+			allowed = {
+				always = no
+			}
+			
+			allowed_civil_war = {
+				always = no
+			}
+			
+			removal_cost = -1
+			
+			picture = shield_gate
+			
+			modifier = {
+				amphibious_invasion_defence = 0.2
+			}
+		}
+		
+		galen_erso = {
+			allowed = {
+				always = no
+			}
+			
+			allowed_civil_war = {
+				always = no
+			}
+			
+			removal_cost = -1
+			
+			picture = galen_erso
+			
+			modifier = {
+				research_speed_factor = 0.03
+			}
+		}
+		
+		the_citadel = {
+			name = the_citadel
+			allowed = {
+				always = no
+			}
+			
+			allowed_civil_war = {
+				always = no
+			}
+			
+			removal_cost = -1
+			
+			picture = the_citadel
+			
+			modifier = {
+				research_speed_factor = 0.15
+			}
+		}
+	}
+}

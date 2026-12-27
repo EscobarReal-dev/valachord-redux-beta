@@ -1,0 +1,36 @@
+on_actions = {
+	on_daily_RYL = {
+		effect = {
+			if = {
+				limit = {
+					RYL = {
+						controls_state = 47
+						controls_state = 48
+						controls_state = 49
+						NOT = { has_country_flag = countdown_began }
+					}
+				}
+				RYL = {
+					set_country_flag = countdown_began
+				}
+			}
+			if = {
+				limit = {
+					RYL = {
+						OR = {
+							NOT = { controls_state = 47 }
+							NOT = { controls_state = 48 }
+							NOT = { controls_state = 49 }
+						}
+						has_country_flag = countdown_began
+					}
+				}
+				clr_country_flag = countdown_began
+				remove_mission = RYL_emp_withdraw
+				EMP = {
+					remove_mission = RYL_emp_withdraw
+				}
+			}
+		}
+	}
+}

@@ -1,0 +1,9 @@
+﻿l_english:
+ COMMANDER_ROSTER_ARMY_BUTTON:0 "Ground Heroes"
+ COMMANDER_ROSTER_NAVY_BUTTON:0 "Fleet Heroes"
+ COMMANDER_ROSTER_ARMY_TOOLTIP:0 "§HGround Heroes§!"
+ COMMANDER_ROSTER_ARMY_TOOLTIP_DELAYED:0 "Ground and Major Heroes with a skill level of 4 or higher, and the correct trait, can be given an advisor role and put into your Officer Corps as Military High Command or Chief of the Army."
+ COMMANDER_ROSTER_NAVY_TOOLTIP:0 "§HFleet Heroes§!"
+ COMMANDER_ROSTER_NAVY_TOOLTIP_DELAYED:0 "Fleet Heroes with a skill level of 4 or higher, and the correct trait, can be given an advisor role and put into your Officer Corps as Military High Command or Chief of the Navy."
+ ARMY_LEADER_PREFERRED_TACTIC_DESC:2 "The character's preferred tactic has an extra $ARMY_GENERAL_CHANCE|H$ chance to be selected during combat for ground heroes and $FIELD_MARSHAL_CHANCE|H$ chance for major heroes."
+ 

@@ -1,0 +1,71 @@
+CRD_historical_strategy_plan = {
+	name = "Concordia Kast Path"
+	desc = "Incentivizes the AI to go down Rook Kast's leadership path"
+	
+	allowed = {
+		original_tag = CRD
+	}
+	
+	enable = {
+		OR = {
+			is_historical_focus_on = yes
+			has_game_rule = {
+				rule = CRD_ai_behavior
+				option = DEFAULT
+			}
+		}
+	}
+	abort = {
+	}
+	
+	ai_national_focuses = {
+		CRD_throes_of_history
+		CRD_closing_old_wounds
+		CRD_long_live_the_watch
+		CRD_the_bloodguard
+		CRD_the_krytsad_reborn
+	}
+	
+	weight = {
+		factor = 1.0
+		modifier = {
+			factor = 1.0
+		}
+	}
+}
+
+CRD_alternate_strategy_plan = {
+	name = "Concordia Maul Path"
+	desc = "Incentivizes the AI to go down the Dath Maul Leadership path"
+	
+	allowed = {
+		original_tag = CRD
+	}
+	
+	enable = {
+		OR = {
+			is_historical_focus_on = no
+			has_game_rule = {
+				rule = CRD_ai_behavior
+				option = NEUTRAL_MAUL
+			}
+		}
+	}
+	abort = {
+	}
+	
+	ai_national_focuses = {
+		CRD_throes_of_history
+		CRD_wrangle_crimson_dawn
+		CRD_rally_criminal_elements
+		CRD_challenger_among_rivals
+		CRD_the_bygone_apprentice
+	}
+	
+	weight = {
+		factor = 1.0
+		modifier = {
+			factor = 1.0
+		}
+	}
+}

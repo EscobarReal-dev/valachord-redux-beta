@@ -1,0 +1,372 @@
+spriteTypes = {
+	SpriteType = {
+		name = "GFX_goal_station_keeping"
+		texturefile = "gfx/interface/goals/Alone_at_Station_Keeping.png"
+	}
+	SpriteType = {
+		name = "GFX_goal_cornered_on_rishi"
+		texturefile = "gfx/interface/goals/Cornered_on_Rishi.png"
+	}
+	SpriteType = {
+		name = "GFX_goal_generals_army"
+		texturefile = "gfx/interface/goals/The_Generals_Army.png"
+	}
+	SpriteType = {
+		name = "GFX_goal_secure_organa_support"
+		texturefile = "gfx/interface/goals/Generic_Bail.png"
+	}
+	SpriteType = {
+		name = "GFX_goal_kota_first_fleet"
+		texturefile = "gfx/interface/goals/Kota_First_Fleet.png"
+	}
+	SpriteType = {
+		name = "GFX_goal_mobile_hangers"
+		texturefile = "gfx/interface/goals/Mobile_Hangars.png"
+	}
+	SpriteType = {
+		name = "GFX_goal_salvage_old_turbolasers"
+		texturefile = "gfx/interface/goals/Salvage_Old_Turbolasers.png"
+	}
+	SpriteType = {
+		name = "GFX_goal_second_battle_of_kamino"
+		texturefile = "gfx/interface/goals/The_Second_Battle_of_Kamino.png"
+	}
+	SpriteType = {
+		name = "GFX_goal_rebel_support"
+		texturefile = "gfx/interface/goals/Generic_Rebel_Support.png"
+	}
+	SpriteType = {
+		name = "GFX_goal_generic_blaster1"
+		texturefile = "gfx/interface/goals/Standard_Issue_DH-17.png"
+	}
+	SpriteType = {
+		name = "GFX_goal_councils_lone_jedi"
+		texturefile = "gfx/interface/goals/The_Councils_Lone_Jedi.png"
+	}
+	SpriteType = {
+		name = "GFX_goal_fast_carriers"
+		texturefile = "gfx/interface/goals/Fast_Carriers.png"
+	}
+	SpriteType = {
+		name = "GFX_goal_fighter_command"
+		texturefile = "gfx/interface/goals/Fighter_Command.png"
+	}
+	SpriteType = {
+		name = "GFX_goal_fleet_for_fighters2"
+		texturefile = "gfx/interface/goals/Fleet_for_Fighters2.png"
+	}
+	SpriteType = {
+		name = "GFX_goal_picket_strategy"
+		texturefile = "gfx/interface/goals/Picket_Strategy.png"
+	}
+	SpriteType = {
+		name = "GFX_goal_seek_out_cala_cruisers"
+		texturefile = "gfx/interface/goals/Seek_Out_Calamari_Cruisers2.png"
+	}
+	SpriteType = {
+		name = "GFX_goal_deal_with_nym"
+		texturefile = "gfx/interface/goals/A_Deal_with_Nym.png"
+	}
+	SpriteType = {
+		name = "GFX_goal_establishing_self_sufficiency"
+		texturefile = "gfx/interface/goals/Establishing_Self-Sufficiency.png"
+	}
+	SpriteType = {
+		name = "GFX_goal_fuel_the_mimbanese"
+		texturefile = "gfx/interface/goals/Fuel_the_Mimbanese.png"
+	}
+	SpriteType = {
+		name = "GFX_goal_seek_armco_lobbyists"
+		texturefile = "gfx/interface/goals/Seek_Out_Armco_Lobbyists.png"
+	}
+	SpriteType = {
+		name = "GFX_goal_stoke_freedom_fighters"
+		texturefile = "gfx/interface/goals/Stoke_the_Freedom_Fighters.png"
+	}
+	SpriteType = {
+		name = "GFX_goal_sabotage_shield_gen"
+		texturefile = "gfx/interface/goals/Sabotage_the_Shield_Generator.png"
+	}
+	SpriteType = {
+		name = "GFX_goal_rein_in_local_cells"
+		texturefile = "gfx/interface/goals/Rein_in_Local_cells.png"
+	}
+	SpriteType = {
+		name = "GFX_goal_final_bastion_of_republic"
+		texturefile = "gfx/interface/goals/Final_Bastion_of_the_Republic.png"
+	}
+	SpriteType = {
+		name = "GFX_goal_probin"
+		texturefile = "gfx/interface/goals/Probin.png"
+	}
+	SpriteType = {
+		name = "GFX_goal_an_armored_rebel"
+		texturefile = "gfx/interface/goals/An_Armored_Rebel.png"
+	}
+	SpriteType = {
+		name = "GFX_goal_establish_lessu_senate"
+		texturefile = "gfx/interface/goals/Establish_the_Lessu_Senate.png"
+	}
+	SpriteType = {
+		name = "GFX_goal_rothana_vote"
+		texturefile = "gfx/interface/goals/The_Rothana_Vote.png"
+	}
+	SpriteType = {
+		name = "GFX_goal_vanguard_of_alliance"
+		texturefile = "gfx/interface/goals/Vanguard_of_the_Alliance.png"
+	}
+	SpriteType = {
+		name = "GFX_goal_hunt_for_ships"
+		texturefile = "gfx/interface/goals/Hunt_for_Ships.png"
+	}
+	SpriteType = {
+		name = "GFX_goal_remnants_of_the_republic"
+		texturefile = "gfx/interface/goals/The_Remnants_of_the_Republic2.png"
+	}
+	SpriteType = {
+		name = "GFX_goal_rally_the_expeditionaries"
+		texturefile = "gfx/interface/goals/Rally_the_Expeditionaries.png"
+	}
+	SpriteType = {
+		name = "GFX_goal_generic_cr90"
+		texturefile = "gfx/interface/goals/CR90s.png"
+	}
+	SpriteType = {
+		name = "GFX_goal_generic_t2b"
+		texturefile = "gfx/interface/goals/Improvised_Repulsorcraft.png"
+	}
+	SpriteType = {
+		name = "GFX_goal_kamino_strategy"
+		texturefile = "gfx/interface/goals/The_Kamino_Strat.png"
+	}
+	SpriteType = {
+		name = "GFX_goal_one_fleet_one_rebellion"
+		texturefile = "gfx/interface/goals/One_Fleet_One_Rebellion.png"
+	}
+	SpriteType = {
+		name = "GFX_goal_kota_soldier_dude"
+		texturefile = "gfx/interface/goals/Generic_Rebel_Kota1.png"
+	}
+	SpriteType = {
+		name = "GFX_goal_bebel_beneric"
+		texturefile = "gfx/interface/goals/Massassi_Expeditionary_Bebel.png"
+	}
+	SpriteType = {
+		name = "GFX_goal_pinpoint_landing_zones"
+		texturefile = "gfx/interface/goals/Pinpoint_Landing_Zones.png"
+	}
+	SpriteType = {
+		name = "GFX_goal_selkath_popular_uprising"
+		texturefile = "gfx/interface/goals/Selkath_Popular_Uprising.png"
+	}
+	SpriteType = {
+		name = "GFX_goal_the_manaan_dance"
+		texturefile = "gfx/interface/goals/The_Manaan_Dance.png"
+	}
+	SpriteType = {
+		name = "GFX_goal_beacon_of_the_order"
+		texturefile = "gfx/interface/goals/Beacon_of_the_Order.png"
+	}
+	SpriteType = {
+		name = "GFX_idea_call_up_old_vets"
+		texturefile = "gfx/interface/goals/Call Up Old Veterans.png"
+	}
+	SpriteType = {
+		name = "GFX_goal_antarian_rangers"
+		texturefile = "gfx/interface/goals/Antarian_Rangers.png"
+	}
+	SpriteType = {
+		name = "GFX_goal_alderaan_naval_engineers"
+		texturefile = "gfx/interface/goals/Alderaan_Naval_Engineers.png"
+	}
+	SpriteType = {
+		name = "GFX_goal_haven_for_galactic_dissidents"
+		texturefile = "gfx/interface/goals/Haven_for_Galactic_Dissidents.png"
+	}
+	SpriteType = {
+		name = "GFX_goal_generic_havoc_fighter"
+		texturefile = "gfx/interface/goals/Generic_Havoc_Fighter.png"
+	}
+	SpriteType = {
+		name = "GFX_goal_hunt_the_dark_lord"
+		texturefile = "gfx/interface/goals/Hunt_the_Dark_Lord.png"
+	}
+	SpriteType = {
+		name = "GFX_goal_local_strategy"
+		texturefile = "gfx/interface/goals/Local_Strategy.png"
+	}
+	SpriteType = {
+		name = "GFX_goal_rebuilding_the_rim"
+		texturefile = "gfx/interface/goals/Rebuilding_the_Rim.png"
+	}
+	SpriteType = {
+		name = "GFX_goal_militia_member_1"
+		texturefile = "gfx/interface/goals/From_Militia_to_Army.png"
+	}
+	SpriteType = {
+		name = "GFX_goal_galactic_liberation_scheme"
+		texturefile = "gfx/interface/goals/Galactic_Liberation_Scheme.png"
+	}
+	SpriteType = {
+		name = "GFX_goal_purchase_peltas"
+		texturefile = "gfx/interface/goals/Purchase_Peltas.png"
+	}
+	SpriteType = {
+		name = "GFX_goal_rothana_shipyards"
+		texturefile = "gfx/interface/goals/Rothana_Shipyard.png"
+	}
+	SpriteType = {
+		name = "GFX_goal_rothana_factories"
+		texturefile = "gfx/interface/goals/Rothana_Factories.png"
+	}
+	SpriteType = {
+		name = "GFX_goal_rothana_foothold"
+		texturefile = "gfx/interface/goals/Foothold_Rothana.png"
+	}
+	SpriteType = {
+		name = "GFX_goal_align_wavering_stars"
+		texturefile = "gfx/interface/goals/Align_the_Wavering_Stars.png"
+	}
+	SpriteType = {
+		name = "GFX_goal_bff1_bulk_freighters"
+		texturefile = "gfx/interface/goals/Outer_Rim_Trade_Authority.png"
+	}
+	SpriteType = {
+		name = "GFX_goal_scout_mustafar_castle"
+		texturefile = "gfx/interface/goals/Scout_Mustafar_Castle.png"
+	}
+	SpriteType = {
+		name = "GFX_goal_operation_lightfall"
+		texturefile = "gfx/interface/goals/Operation_Lightfall.png"
+	}
+	SpriteType = {
+		name = "GFX_goal_pantoran_assembly_icon"
+		texturefile = "gfx/interface/goals/Pantoran_Assembly_Icon.png"
+	}
+	SpriteType = {
+		name = "GFX_goal_frontier_new_republic"
+		texturefile = "gfx/interface/goals/Frontier_of_a_New_Republic.png"
+	}
+	SpriteType = {
+		name = "GFX_goal_kaminoan_migration_project"
+		texturefile = "gfx/interface/goals/Kaminoan_Migration_Project.png"
+	}
+	SpriteType = {
+		name = "GFX_goal_kota_rishi_network_icon"
+		texturefile = "gfx/interface/goals/Adopt_the_Rishi_Network.png"
+	}
+	SpriteType = {
+		name = "GFX_goal_surrendering_the_post"
+		texturefile = "gfx/interface/goals/Surrendering_the_Post.png"
+	}
+	SpriteType = {
+		name = "GFX_goal_nar_shaddaa_attack"
+		texturefile = "gfx/interface/goals/Nar_Shaddaa_Attack.png"
+	}
+	SpriteType = {
+		name = "GFX_goal_rothana_strike_on_rothana"
+		texturefile = "gfx/interface/goals/Strike_on_Rothana.png"
+	}		
+	SpriteType = {
+		name = "GFX_goal_sidewinder"
+		texturefile = "gfx/interface/goals/Sidewinder.png"
+	}	
+	SpriteType = {
+		name = "GFX_goal_elite_milita_men"
+		texturefile = "gfx/interface/goals/Elite_Militia_Men.png"
+	}			
+	SpriteType = {
+		name = "GFX_goal_kota_militia_helmet"
+		texturefile = "gfx/interface/goals/Kota_Militia_Helmet.png"
+	}	
+	SpriteType = {
+		name = "GFX_goal_p1_clone_helmet"
+		texturefile = "gfx/interface/goals/P1_Clone_Helmet.png"
+	}		
+	SpriteType = {
+		name = "GFX_goal_galaxy_patriots"
+		texturefile = "gfx/interface/goals/Galaxys_Patriots.png"
+	}			
+	SpriteType = {
+		name = "GFX_goal_luthen_scout"
+		texturefile = "gfx/interface/goals/Luthen_Scout.png"
+	}			
+
+	### spirits ###
+
+	SpriteType = {
+		name = "GFX_idea_generals_army"
+		texturefile = "gfx/interface/ideas/KOT/Generals_Army.png"
+	}
+	SpriteType = {
+		name = "GFX_idea_bulwark_liberation"
+		texturefile = "gfx/interface/ideas/KOT/Bulwark_the_Liberation.png"
+	}
+	SpriteType = {
+		name = "GFX_idea_remnants_of_republic"
+		texturefile = "gfx/interface/ideas/KOT/Remnants_of_the_Republic.png"
+	}
+	SpriteType = {
+		name = "GFX_idea_last_bastion_of_republic"
+		texturefile = "gfx/interface/ideas/KOT/Last_Reminder_of_the_Jedi.png"
+	}
+	spriteType = {
+		name = "GFX_idea_vanguard_of_the_alliance"
+		texturefile = "gfx/interface/ideas/KOT/Vanguard_of_the_Alliance.png"
+	}
+	spriteType = {
+		name = "GFX_idea_the_lone_jedi"
+		texturefile = "gfx/interface/ideas/KOT/The_Lone_Jedi.png"
+	}
+	spriteType = {
+		name = "GFX_idea_kota_research_debuff"
+		texturefile = "gfx/interface/ideas/KOT/Kota_Research_Debuff.png"
+	}
+	spriteType = {
+		name = "GFX_idea_kota_endured_the_tyranny"
+		texturefile = "gfx/interface/ideas/KOT/Generic_Kota_Emblem.png"
+	}
+	spriteType = {
+		name = "GFX_idea_rein_in_local_cells_idea"
+		texturefile = "gfx/interface/ideas/KOT/Rebel_Fishin.png"
+	}
+	spriteType = {
+		name = "GFX_idea_pantoran_civil_autonomy"
+		texturefile = "gfx/interface/ideas/KOT/pantoran_civil_autonomy.png"
+	}
+	spriteType = {
+		name = "GFX_idea_tipoca_senate"
+		texturefile = "gfx/interface/ideas/KOT/Tipoca_Senate.png"
+	}	
+	spriteType = {
+		name = "GFX_idea_lessu_senate"
+		texturefile = "gfx/interface/ideas/KOT/Lessu_Senate.png"
+	}	
+	spriteType = {
+		name = "GFX_idea_kaminoan_simulators"
+		texturefile = "gfx/interface/ideas/KOT/Kaminoan_Simulators.png"
+	}			
+	spriteType = {
+		name = "GFX_idea_limited_cloning"
+		texturefile = "gfx/interface/ideas/KOT/Limited_Cloning.png"
+	}		
+	spriteType = {
+		name = "GFX_idea_clone_animosity"
+		texturefile = "gfx/interface/ideas/KOT/Clone_Animosity.png"
+	}		
+	spriteType = {
+		name = "GFX_idea_alderaanian_naval_engineers"
+		texturefile = "gfx/interface/ideas/KOT/Alderaan_Naval_Engineers.png"
+	}
+
+	### BOP ###
+	
+	SpriteType = {
+		name = "GFX_bop_valarebel"
+		texturefile = "gfx/interface/bop/valabop_Rebel.png"
+	}
+	SpriteType = {
+		name = "GFX_bop_valakota"
+		texturefile = "gfx/interface/bop/valabop_Kota.png"
+	}
+}

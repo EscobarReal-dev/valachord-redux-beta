@@ -1,0 +1,483 @@
+MANDO_remove_imperial_dependency = {
+	hidden_effect = {
+		remove_ideas = imperial_dependency
+		add_timed_idea = {
+			idea = imperial_dependency
+			days = 365
+		}
+	}
+	custom_effect_tooltip = KWN_condemn_in_silence_tt
+	if = {
+		limit = {
+			gives_military_access_to = EMP
+		}
+		diplomatic_relation = {
+			country = EMP
+			relation = military_access
+			active = no
+		}
+	}
+}
+
+MANDO_claim_all_mandalorian_worlds = {
+	every_state = {
+		limit = {
+			or = {
+				#MDP
+				state = 118
+				state = 119
+				state = 120
+				state = 121
+				state = 122
+
+				#MND
+				state = 117
+				state = 255
+				
+				#CRD
+				state = 250
+				
+				#KWN
+				state = 251
+				
+				#KLV
+				state = 252
+				
+				#GRG
+				state = 253
+			}
+			not = {
+				is_claimed_by = ROOT
+				is_core_of = ROOT
+			}
+		}
+		add_claim_by = ROOT
+	}
+}
+
+MANDO_unite_mandalore_effect = {
+	set_country_flag = mandalore_formed
+	set_cosmetic_tag = notag_mandalore
+	set_major = yes
+	every_state = {
+		limit = {
+			or = {
+				#MDP
+				state = 118
+				state = 119
+				state = 120
+				state = 121
+				state = 122
+
+				#MND
+				state = 117
+				state = 255
+				
+				#CRD
+				state = 250
+				
+				#KWN
+				state = 251
+				
+				#KLV
+				state = 252
+				
+				#GRG
+				state = 253
+			}
+			not = {
+				is_core_of = ROOT
+			}
+		}
+		hidden_effect = {
+			remove_claim_by = ROOT
+		}
+		add_core_of = ROOT
+		effect_tooltip = {
+			add_dynamic_modifier = {
+				modifier = MANDO_outlaw_control
+			}
+		}
+	}
+	hidden_effect = {
+		country_event = {
+			id = mnd_legit.20
+			days = 10
+			random_days = 5
+		}
+		news_event = mnd_legit.21
+		every_state = {
+			limit = {
+				or = {
+					#MDP
+					state = 118
+					state = 119
+					state = 120
+					state = 121
+					state = 122
+
+					#MND
+					state = 117
+					
+					#CRD
+					state = 250
+					
+					#KWN
+					state = 251
+					
+					#KLV
+					state = 252
+					
+					#GRG
+					state = 253
+				}
+			}
+			add_dynamic_modifier = {
+				modifier = MANDO_outlaw_control
+			}
+		}
+		if = {
+			limit = {
+				not = {
+					original_tag = MDP
+				}
+			}
+			every_state = {
+				limit = {
+					or = {
+						is_core_of = MDP
+						is_claimed_by = MDP
+					}
+				}
+				remove_claim_by = MDP
+				remove_core_of = MDP
+			}
+		}
+		if = {
+			limit = {
+				not = {
+					original_tag = MND
+				}
+			}
+			every_state = {
+				limit = {
+					or = {
+						is_core_of = MND
+						is_claimed_by = MND
+					}
+				}
+				remove_claim_by = MND
+				remove_core_of = MND
+			}
+		}
+		if = {
+			limit = {
+				not = {
+					original_tag = CRD
+				}
+			}
+			every_state = {
+				limit = {
+					or = {
+						is_core_of = CRD
+						is_claimed_by = CRD
+					}
+				}
+				remove_claim_by = CRD
+				remove_core_of = CRD
+			}
+		}
+		if = {
+			limit = {
+				not = {
+					original_tag = KWN
+				}
+			}
+			every_state = {
+				limit = {
+					or = {
+						is_core_of = KWN
+						is_claimed_by = KWN
+					}
+				}
+				remove_claim_by = KWN
+				remove_core_of = KWN
+			}
+		}
+		if = {
+			limit = {
+				not = {
+					original_tag = KLV
+				}
+			}
+			every_state = {
+				limit = {
+					or = {
+						is_core_of = KLV
+						is_claimed_by = KLV
+					}
+				}
+				remove_claim_by = KLV
+				remove_core_of = KLV
+			}
+		}
+		if = {
+			limit = {
+				not = {
+					original_tag = GRG
+				}
+			}
+			every_state = {
+				limit = {
+					or = {
+						is_core_of = GRG
+						is_claimed_by = GRG
+					}
+				}
+				remove_claim_by = GRG
+				remove_core_of = GRG
+			}
+		}
+		if = {
+			limit = {
+				not = {
+					original_tag = REV
+				}
+			}
+			every_state = {
+				limit = {
+					or = {
+						is_core_of = REV
+						is_claimed_by = REV
+					}
+				}
+				remove_claim_by = REV
+				remove_core_of = REV
+			}
+		}
+	}
+}
+
+MANDO_remove_treacherous_politics = {
+	add_political_power = 100
+	remove_ideas = mandalore_civil_war_scars
+}
+
+MANDO_hate_maul_and_quislings = {
+	add_opinion_modifier = {
+		target = CRD
+		modifier = MANDO_the_shadow_of_maul
+	}
+	add_opinion_modifier = {
+		target = CRI
+		modifier = MANDO_the_shadow_of_maul
+	}
+}
+
+MANDO_unlock_outlaw_pacification = {
+	unlock_decision_category_tooltip = MANDO_outlaw_pacification
+	set_country_flag = MANDO_unlocked_outlaw_pacification
+}
+
+MANDO_outlaw_pacification_cost = {
+	hidden_effect = {
+		add_equipment_to_stockpile = {
+			type = infantry_equipment
+			amount = -200
+		}
+		add_political_power = -50
+		army_experience = -5
+	}
+}
+
+MANDO_add_crusade_victim = {
+	custom_effect_tooltip = MANDO_victim_of_crusade_tt
+	hidden_effect = {
+		add_timed_idea = {
+			idea = MANDO_victim_of_crusade
+			years = 1
+		}
+	}
+}
+
+MANDO_add_mando_cw = {
+	custom_effect_tooltip = add_mandalorian_civil_war_tt
+	hidden_effect = {
+		add_ideas = mandalorian_civil_war
+	}
+}
+MANDO_remove_mando_cw = {
+	custom_effect_tooltip = remove_mandalorian_civil_war_tt
+	hidden_effect = {
+		remove_ideas = mandalorian_civil_war
+	}
+}
+
+GRG_minimal_danger_mission = {
+	hidden_effect = {
+		random_list = {
+			1 = { add_manpower = -15 }
+			1 = { add_manpower = -7 }
+			1 = { add_manpower = -20 }
+			1 = { add_manpower = -1 }
+		}
+	}
+	custom_effect_tooltip = minimum_danger_tt
+}
+
+GRG_moderate_danger_mission = {
+	hidden_effect = {
+		random_list = {
+			1 = { add_manpower = -54 }
+			1 = { add_manpower = -72 }
+			1 = { add_manpower = -100 }
+			1 = { add_manpower = -24 }
+		}
+		random_list = {
+			1 = {
+				random_unit_leader = {
+					add_timed_unit_leader_trait = {
+						trait = wounded
+						days = 120
+					}
+				}
+				army_experience = 15
+			}
+			1 = {
+				random_unit_leader = {
+					add_timed_unit_leader_trait = {
+						trait = wounded
+						days = 60
+					}
+				}
+				army_experience = 15
+			}
+			2 = {
+				army_experience = 15
+			}
+		}
+	}
+	custom_effect_tooltip = moderate_danger_tt
+}
+
+GRG_high_danger_mission = {
+	hidden_effect = {
+		random_list = {
+			1 = { add_manpower = -345 }
+			1 = { add_manpower = -289 }
+			1 = { add_manpower = -588 }
+			1 = { add_manpower = -700 }
+		}
+		random_list = {
+			1 = {
+				random_unit_leader = {
+					add_timed_unit_leader_trait = {
+						trait = wounded
+						days = 120
+					}
+				}
+				army_experience = 15
+			}
+			1 = {
+				random_unit_leader = {
+					add_timed_unit_leader_trait = {
+						trait = wounded
+						days = 60
+					}
+				}
+				army_experience = 15
+			}
+			2 = {
+				army_experience = 15
+			}
+		}
+		random_list = {
+			1 = {
+				add_named_threat = {
+					threat = 3
+					name = GRG_mission_threat
+				}
+			}
+			1 = {
+				add_named_threat = {
+					threat = 6
+					name = GRG_mission_threat
+				}
+			}
+			1 = {
+				add_named_threat = {
+					threat = 4
+					name = GRG_mission_threat
+				}
+			}
+		}
+	}
+	custom_effect_tooltip = high_danger_tt
+}
+
+GRG_extreme_danger_mission = {
+	hidden_effect = {
+		random_list = {
+			1 = { add_manpower = -1105 }
+			1 = { add_manpower = -988 }
+			1 = { add_manpower = -1243 }
+			1 = { add_manpower = -1500 }
+		}
+		random_list = {
+			1 = {
+				random_unit_leader = {
+					add_timed_unit_leader_trait = {
+						trait = wounded
+						days = 120
+					}
+				}
+				army_experience = 15
+			}
+			1 = {
+				random_unit_leader = {
+					add_timed_unit_leader_trait = {
+						trait = wounded
+						days = 60
+					}
+				}
+				army_experience = 15
+			}
+			2 = {
+				army_experience = 15
+			}
+		}
+		random_list = {
+			1 = {
+				add_named_threat = {
+					threat = 3
+					name = GRG_mission_threat
+				}
+			}
+			1 = {
+				add_named_threat = {
+					threat = 6
+					name = GRG_mission_threat
+				}
+			}
+			1 = {
+				add_named_threat = {
+					threat = 4
+					name = GRG_mission_threat
+				}
+			}
+		}
+	}
+	custom_effect_tooltip = extreme_danger_tt
+}
+
+MANDO_grant_duchess = {
+	custom_effect_tooltip = MANDO_duchess_tech_and_unit_tt
+	hidden_effect = {
+		set_technology = {
+			arc_generation_weapon = 1
+		}
+	}
+	custom_effect_tooltip = generic_skip_one_line_tt
+}
+
+	

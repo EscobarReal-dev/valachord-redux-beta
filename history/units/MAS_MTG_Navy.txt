@@ -1,0 +1,45 @@
+units = {
+	fleet = {
+		name = "Massassi Group"
+		naval_base = 288
+		task_force = {
+			name = "Massassi Group"
+			location = 288
+			
+			ship = {
+				name = "Nev"
+				definition = heavy_cruiser
+				pride_of_the_fleet = yes
+				equipment = {
+					ship_hull_cruiser_2 = {
+						amount = 1
+						owner = MAS
+						version_name = "Dreadnought Class Heavy Cruiser"
+					}
+				}
+			}
+			ship = {
+				name = "Starstryker"
+				definition = heavy_cruiser
+				equipment = {
+					ship_hull_cruiser_2 = {
+						amount = 1
+						owner = MAS
+						version_name = "Dreadnought Class Heavy Cruiser"
+					}
+				}
+			}
+			ship = {
+				name = "Neutron"
+				definition = heavy_cruiser
+				equipment = {
+					ship_hull_cruiser_2 = {
+						amount = 1
+						owner = MAS
+						version_name = "Dreadnought Class Heavy Cruiser"
+					}
+				}
+			}
+		}
+	}
+}

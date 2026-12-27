@@ -1,0 +1,232 @@
+add_namespace = sus
+
+news_event = {
+	id = sus.1
+	title = sus.1.t
+	desc = sus.1.d
+	picture = GFX_report_event_sus_2
+	
+	major = yes
+	
+	fire_only_once = yes
+	
+	trigger = {
+		ZZZ = {
+			check_variable = {
+				var = sus_mode
+				value = 1
+				compare = equals
+			}
+		}
+		date > 1001.11.16
+	}
+	
+	option = {
+		name = sus.1.a
+	}
+	option = {
+		name = sus.1.b
+	}
+	
+}
+
+news_event = {
+	id = sus.2
+	title = sus.2.t
+	desc = sus.2.d
+	picture = GFX_news_event_001
+	
+	major = yes
+	
+	trigger = {
+		63 = { is_controlled_by = SUL }
+		63 = { is_owned_by = CHS }
+		SUL = {
+			has_war = yes
+		}
+		NOT = { has_global_flag = fall_of_soggopolis }
+	}
+	
+	fire_only_once = yes
+	
+	immediate = {
+		set_global_flag = fall_of_soggopolis
+	}
+	
+	option = {
+		name = sus.2.a
+		trigger = { NOT = { TAG = SUL } }
+	}
+	
+	option = {
+		name = sus.2.b
+		trigger = { TAG = SUL }
+	}
+	
+}
+
+news_event = {
+	id = sus.3
+	title = sus.3.t
+	desc = sus.3.d
+	picture = GFX_news_event_003
+	
+	major = yes
+	
+	fire_only_once = yes
+	
+	trigger = {
+		ZZZ = {
+			check_variable = {
+				var = sus_mode
+				value = 1
+				compare = equals
+			}
+		}
+		date > 995.1.1
+	}
+	
+	option = {
+		name = sus.3.a
+	}
+	
+}
+
+news_event = {
+	id = sus.4
+	title = sus.4.t
+	desc = sus.4.d
+	picture = GFX_report_event_sus_1
+	
+	major = yes
+	
+	fire_only_once = yes
+	
+	trigger = {
+		ZZZ = {
+			check_variable = {
+				var = sus_mode
+				value = 1
+				compare = equals
+			}
+		}
+		date > 996.5.15
+	}
+	
+	option = {
+		name = sus.4.a
+	}
+	
+}
+
+country_event = {
+	id = sus.5
+	title = sus.5.t
+	desc = sus.5.d
+	picture = GFX_report_event_boowomp
+	
+	fire_only_once = yes
+	
+	trigger = {
+		tag = ZZZ
+		is_ai = no
+		NOT = {
+			ZZZ = {
+				check_variable = {
+					var = sus_mode
+					value = 1
+					compare = equals
+				}
+			}
+		}
+	}
+	
+	option = {
+		name = sus.5.a
+		
+		
+		EMP = {
+			annex_country = {
+				target = ZZZ
+				transfer_troops = yes
+			}
+		}
+	}
+}
+
+news_event = {
+	id = sus.6
+	title = sus.6.t
+	desc = sus.6.d
+	picture = GFX_news_event_003
+	
+	major = yes
+	
+	fire_only_once = yes
+	
+	trigger = {
+		ZZZ = {
+			check_variable = {
+				var = sus_mode
+				value = 1
+				compare = equals
+			}
+			has_tech = ship_hull_heavy_3
+		}
+	}
+	
+	option = {
+		name = sus.6.a
+	}
+}
+
+news_event = {
+	id = sus.7
+	title = sus.7.t
+	desc = sus.7.d
+	picture = GFX_I_CAN_POST_ANYTHING
+	
+	major = yes
+	
+	fire_only_once = yes
+	
+	trigger = {
+		ZZZ = {
+			check_variable = {
+				var = sus_mode
+				value = 1
+				compare = equals
+			}
+		}
+	}
+	
+	option = {
+		name = sus.7.a
+	}
+}
+
+#country_event = {
+#	id = sus.8
+#	title = sus.8.t
+#	desc = sus.8.d
+#	picture = GFX_report_event_boowomp
+#	
+#	fire_only_once = yes
+#	
+#	trigger = {
+#		#tag = EMP
+#		#is_ai = no
+#	}
+#	
+#	option = {
+#		name = sus.8.a
+#		
+#		
+#		ZZZ = {
+#			annex_country = {
+#				target = EMP
+#				transfer_troops = yes
+#			}
+#		}
+#	}
+#}

@@ -1,0 +1,44 @@
+characters = {
+	JAB_trigg_vildehar = {
+		name = "Trigg Vildehar"
+		country_leader = {
+			desc = "POLITICS_TRIGG_DESC"
+			ideology = populism
+			traits = { disdain_for_politicians_1 }
+		}
+		country_leader = {
+			desc = "POLITICS_TRIGG_DESC"
+			ideology = imperial_subtype
+			traits = { disdain_for_politicians_1 }
+		}
+		field_marshal = {
+			traits = { infantry_officer land_clonewars_veteran trait_reckless  }
+			skill = 3
+			attack_skill = 5
+			defense_skill = 2
+			planning_skill = 2
+			logistics_skill = 2
+		}
+		advisor = {
+			slot = army_chief
+			idea_token = JAB_trigg_vildehar_idea
+			ledger = army
+			cost = 150
+			allowed = {
+				original_tag = JAB
+			}
+			traits = {
+				army_chief_offensive_2
+			}
+			ai_will_do = {
+				factor = 1.000
+			}
+		}
+		portraits = {
+			civilian = {
+				large = "gfx/leaders/JAB/Trigg_Vildehar.png"
+				small = "gfx/interface/ideas/JAB/Minister_Trigg.png"
+			}
+		}
+	}
+}

@@ -1,0 +1,598 @@
+KAR_slave_revolts = { 
+	kar_kachircho_revolt = {
+		icon = GFX_decision_generic_handcuffs
+		visible = { 
+			NOT = {
+				KAR = {
+					controls_state = 141
+				}
+			}
+			has_completed_focus = kar_begin_liberating_slaves
+		}
+		activation = {
+			has_completed_focus = kar_begin_liberating_slaves
+		}
+		custom_cost_text = decision_cost_CP_10
+		custom_cost_trigger = {
+			command_power > 9.99
+			has_equipment = {
+				infantry_equipment_1 > 999
+			}
+		}
+		highlight_states = {
+			highlight_state_targets = {
+			state = 141
+			}
+		highlight_color_while_active = 3
+		highlight_color_before_active = 2
+		}
+		days_mission_timeout = 30
+		timeout_effect = {
+				KAE = {
+					add_stability = 0.03
+				}
+				141 = {
+					add_compliance = 5
+					add_resistance = -5
+				}
+		}
+		selectable_mission = yes
+		ai_will_do = {
+			base  = 100
+		}
+		cancel_trigger = {
+			controls_state = 141
+		}
+		complete_effect = {
+			add_command_power = -10
+			141 = {
+					add_compliance = -5
+					add_resistance = 5
+					add_manpower = -5000
+			}
+			145 = {
+				add_manpower = 5000
+			}
+			damage_building = {
+				type = industrial_complex
+				state = 141
+				damage = 0.5
+			}
+			add_equipment_to_stockpile = {
+				type = infantry_equipment
+				amount = -1000
+				producer = KAR
+			}
+		}
+		days_re_enable = 90
+	}
+	
+	kar_rwookrrorro_revolt = {
+		icon = GFX_decision_generic_handcuffs
+		visible = { 
+			NOT = {
+				KAR = {
+					controls_state = 142
+				}
+			}
+			has_completed_focus = kar_begin_liberating_slaves
+		}
+		activation = {
+			has_completed_focus = kar_begin_liberating_slaves
+		}
+		custom_cost_text = decision_cost_CP_10
+		custom_cost_trigger = {
+			command_power > 9.99
+			has_equipment = {
+				infantry_equipment_1 > 999
+			}
+		}
+		highlight_states = {
+			highlight_state_targets = {
+			state = 142
+			}
+		highlight_color_while_active = 3
+		highlight_color_before_active = 2
+		}
+		days_mission_timeout = 30
+		timeout_effect = {
+				KAE = {
+					add_stability = 0.03
+				}
+				142 = {
+					add_compliance = 5
+					add_resistance = -5
+				}
+		}
+		selectable_mission = yes
+		ai_will_do = {
+			base  = 100
+		}
+		cancel_trigger = {
+			controls_state = 142
+		}
+		complete_effect = {
+			add_manpower = 2000
+			add_command_power = -10
+			142 = {
+					add_compliance = -5
+					add_resistance = 5
+					add_manpower = -5000
+			}
+			145 = {
+				add_manpower = 5000
+			}
+			damage_building = {
+				type = industrial_complex
+				state = 142
+				damage = 0.5
+			}
+			add_equipment_to_stockpile = {
+				type = infantry_equipment
+				amount = -1000
+				producer = KAR
+			}
+		}
+		days_re_enable = 90
+	}
+	
+	kar_okikuti_revolt = {
+		icon = GFX_decision_generic_handcuffs
+		visible = { 
+			NOT = {
+				KAR = {
+					controls_state = 143
+				}
+			}
+			has_completed_focus = kar_begin_liberating_slaves
+		}
+		activation = {
+			has_completed_focus = kar_begin_liberating_slaves
+		}
+		custom_cost_text = decision_cost_CP_10
+		custom_cost_trigger = {
+			command_power > 9.99
+			has_equipment = {
+				infantry_equipment_1 > 999
+			}
+		}
+		highlight_states = {
+			highlight_state_targets = {
+			state = 143
+			}
+		highlight_color_while_active = 3
+		highlight_color_before_active = 2
+		}
+		days_mission_timeout = 30
+		timeout_effect = {
+				KAE = {
+					add_stability = 0.03
+				}
+				143 = {
+					add_compliance = 5
+					add_resistance = -5
+				}
+		}
+		selectable_mission = yes
+		ai_will_do = {
+			base  = 100
+		}
+		cancel_trigger = {
+			controls_state = 143
+		}
+		complete_effect = {
+			add_manpower = 2000
+			add_command_power = -10
+			143 = {
+					add_compliance = -5
+					add_resistance = 5
+					add_manpower = -5000
+			}
+			145 = {
+				add_manpower = 5000
+			}
+			damage_building = {
+				type = industrial_complex
+				state = 142
+				damage = 0.5
+			}
+			add_equipment_to_stockpile = {
+				type = infantry_equipment
+				amount = -1000
+				producer = KAR
+			}
+		}
+		days_re_enable = 90
+	}
+
+	kar_kahiyuk_revolt = {
+		icon = GFX_decision_generic_handcuffs
+		visible = { 
+			NOT = {
+				KAR = {
+					controls_state = 144
+				}
+			}
+			has_completed_focus = kar_begin_liberating_slaves
+		}
+		activation = {
+			has_completed_focus = kar_begin_liberating_slaves
+		}
+		custom_cost_text = decision_cost_CP_10
+		custom_cost_trigger = {
+			command_power > 9.99
+			has_equipment = {
+				infantry_equipment_1 > 999
+			}
+		}
+		highlight_states = {
+			highlight_state_targets = {
+			state = 144
+			}
+		highlight_color_while_active = 3
+		highlight_color_before_active = 2
+		}
+		days_mission_timeout = 30
+		timeout_effect = {
+				KAE = {
+					add_stability = 0.03
+				}
+				144 = {
+					add_compliance = 5
+					add_resistance = -5
+				}
+		}
+		selectable_mission = yes
+		ai_will_do = {
+			base  = 100
+		}
+		cancel_trigger = {
+			controls_state = 144
+		}
+		complete_effect = {
+			add_manpower = 2000
+			add_command_power = -10
+			144 = {
+					add_compliance = -5
+					add_resistance = 5
+					add_manpower = -5000
+			}
+			145 = {
+				add_manpower = 5000
+			}
+			damage_building = {
+				type = industrial_complex
+				state = 142
+				damage = 0.5
+			}
+			add_equipment_to_stockpile = {
+				type = infantry_equipment
+				amount = -1000
+				producer = KAR
+			}
+		}
+		days_re_enable = 90
+	}
+
+}
+KAR_industrial_expansion = {
+	kar_power_expansion = {
+		allowed = { tag = KAR}
+		available = {
+			num_of_civilian_factories_available_for_projects > 1
+			has_completed_focus = kar_hidden_expansion
+		}
+		modifier = {
+			civilian_factory_use = 2
+		}
+		fire_only_once = yes
+		cost = 50
+		days_remove = 120
+		ai_will_do = {
+			base  = 100
+		}
+		remove_effect = {
+			145 ={
+				add_extra_state_shared_building_slots = 1
+			}
+			add_to_variable = {
+					KAR_efficiency_gain_modifier = 0.05
+			}
+			custom_effect_tooltip = kar_power_expansion_tt
+		}
+	}
+	kar_develop_new_tools = {
+		allowed = { tag = KAR}
+		available = {
+			num_of_civilian_factories_available_for_projects > 0
+			has_completed_focus = kar_hidden_expansion
+		}
+		modifier = {
+			civilian_factory_use = 1
+		}
+		fire_only_once = yes
+		cost = 25
+		days_remove = 100
+		ai_will_do = {
+			base  = 100
+		}
+		remove_effect = {
+			add_to_variable = {
+				KAR_efficiency_max_modifier = 0.1
+			}
+			add_to_variable = {
+				KAR_construction_speed_modifier = 0.1
+			}
+			custom_effect_tooltip = kar_develop_new_tools_tt
+		}
+	}	
+	kar_industrial_research = {
+		allowed = { tag = KAR}
+		available = {
+			num_of_civilian_factories_available_for_projects > 0
+			has_completed_focus = kar_research_new_industrial_methods
+		}
+		modifier = {
+			civilian_factory_use = 1
+		}
+		fire_only_once = yes
+		cost = 35
+		days_remove = 50
+		ai_will_do = {
+			base  = 100
+		}
+		remove_effect = {
+			add_tech_bonus = {
+				bonus = 0.75
+				uses = 1
+				category = industry
+			}
+			add_to_variable = {
+					KAR_construction_speed_modifier = 0.1
+			}
+			custom_effect_tooltip = kar_industrial_research_tt
+		}
+	}
+	kar_salvage_electronics = {
+		allowed = { tag = KAR}
+		available = {
+			num_of_civilian_factories_available_for_projects > 0
+			has_completed_focus = kar_research_new_industrial_methods
+		}
+		modifier = {
+			civilian_factory_use = 1
+		}
+		fire_only_once = yes
+		cost = 25
+		days_remove = 20
+		ai_will_do = {
+			base  = 100
+		}
+		remove_effect = {
+			add_tech_bonus = {
+				bonus = 0.25
+				uses = 2
+				category = electronics
+			}
+			add_to_variable = {
+					KAR_efficiency_gain_modifier = 0.025
+			}
+			custom_effect_tooltip = kar_salvage_electronic_tt
+		}
+	}
+	kar_expand_arms_production = {
+		allowed = { tag = KAR}
+		available = {
+			num_of_civilian_factories_available_for_projects > 2
+			has_completed_focus = kar_hidden_expansion
+		}
+		modifier = {
+			civilian_factory_use = 3
+		}
+		fire_only_once = yes
+		cost = 100
+		days_remove = 120
+		ai_will_do = {
+			base  = 200
+		}
+		remove_effect = {
+			145 ={
+				add_extra_state_shared_building_slots = 1
+				add_building_construction = {
+					type = arms_factory
+					level = 1
+					instant_build = yes
+				}
+			}
+			add_to_variable = {
+					KAR_efficiency_max_modifier = 0.05
+			}
+			custom_effect_tooltip = kar_expand_arms_production_tt
+		}
+	}
+	kar_wroshyr_extraction = {
+		allowed = { tag = KAR}
+		available = {
+			num_of_civilian_factories_available_for_projects > 2
+			has_completed_focus = kar_research_new_industrial_methods
+		}
+		modifier = {
+			civilian_factory_use = 3
+		}
+		fire_only_once = yes
+		cost = 75
+		days_remove = 60
+		ai_will_do = {
+			base  = 100
+		}
+		remove_effect = {
+			add_to_variable = {
+					KAR_resources_modifier = 0.15
+			}
+			add_to_variable = {
+					KAR_resource_penalty_modifier = -0.1
+			}
+			custom_effect_tooltip = kar_wroshyr_extraction_tt
+		}
+	}
+	kar_aviation_industry = {
+		allowed = { tag = KAR}
+		available = {
+			num_of_civilian_factories_available_for_projects > 0
+			has_completed_focus = kar_restore_airforce
+		}
+		modifier = {
+			civilian_factory_use = 1
+		}
+		fire_only_once = yes
+		cost = 25
+		days_remove = 30
+		ai_will_do = {
+			base  = 100
+		}
+		remove_effect = {
+			145 ={
+				add_building_construction = {
+					type = 	air_base
+					level = 3
+					instant_build = yes
+				}
+			}
+		}
+	}
+	kar_workshop_funding = {
+		allowed = { tag = KAR}
+		available = {
+			num_of_civilian_factories_available_for_projects > 1
+			has_completed_focus = kar_hidden_expansion
+		}
+		modifier = {
+			civilian_factory_use = 2
+		}
+		fire_only_once = yes
+		cost = 60
+		days_remove = 120
+		ai_will_do = {
+			base  = 400
+		}
+		remove_effect = {
+			145 ={
+				add_extra_state_shared_building_slots = 1
+				add_building_construction = {
+					type = industrial_complex
+					level = 1
+					instant_build = yes
+				}
+			}
+			add_to_variable = {
+					KAR_construction_speed_modifier = 0.1
+			}
+			add_to_variable = {
+					KAR_resource_penalty_modifier = -0.05
+			}
+			custom_effect_tooltip = kar_workshop_funding_tt
+		}
+	}
+	kar_grid_amplification = {
+		allowed = { tag = KAR}
+		available = {
+			num_of_civilian_factories_available_for_projects > 2
+			has_completed_focus = kar_hidden_expansion
+		}
+		modifier = {
+			civilian_factory_use = 3
+		}
+		fire_only_once = yes
+		cost = 50
+		days_remove = 30
+		ai_will_do = {
+			base  = 100
+		}
+		remove_effect = {
+			add_to_variable = {
+				KAR_building_slots_modifier = 0.2
+			}
+			add_to_variable = {
+				KAR_industrial_output = 0.05
+			}
+			custom_effect_tooltip = kar_grid_amplification_tt
+		}
+	}
+	kar_utilize_wroshyr_timber = {
+		allowed = { tag = KAR}
+		available = {
+			num_of_civilian_factories_available_for_projects > 2
+			has_completed_focus = kar_diversify_wroshyr_tree_usage
+		}
+		modifier = {
+			civilian_factory_use = 1
+		}
+		fire_only_once = yes
+		cost = 50
+		days_remove = 30
+		ai_will_do = {
+			base  = 100
+		}
+		remove_effect = {
+				add_resource = {
+					type = aluminium
+					amount = 6
+					state = 145
+				}
+			add_to_variable = {
+					KAR_resources_modifier = 0.05
+			}
+			custom_effect_tooltip = kar_utilize_wroshyr_timber_tt
+		}
+	}
+	kar_wroshyr_synthetics = {
+		allowed = { tag = KAR}
+		available = {
+			num_of_civilian_factories_available_for_projects > 2
+			has_completed_focus = kar_diversify_wroshyr_tree_usage
+		}
+		modifier = {
+			civilian_factory_use = 3
+		}
+		fire_only_once = yes
+		cost = 50
+		days_remove = 30
+		ai_will_do = {
+			base  = 100
+		}
+		remove_effect = {
+			add_resource = {
+					type = rubber
+					amount = 4
+					state = 145
+			}
+			add_tech_bonus = {
+				bonus = 0.75
+				uses = 2
+				category = cat_synth_rubber
+			}
+		}
+	}
+	kar_exploring_the_depths = {
+		allowed = { tag = KAR}
+		available = {
+			num_of_civilian_factories_available_for_projects > 5
+			has_completed_focus = kar_tailor_economic_needs
+		}
+		modifier = {
+			civilian_factory_use = 6
+		}
+		fire_only_once = yes
+		cost = 200
+		days_remove = 180
+		ai_will_do = {
+			base  = 100
+		}
+		remove_effect = {
+			145 = {
+				increase_state_category = yes
+			}
+		}
+	}
+}
+

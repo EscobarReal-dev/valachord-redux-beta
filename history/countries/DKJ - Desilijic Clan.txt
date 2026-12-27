@@ -1,0 +1,68 @@
+﻿capital = 249
+
+set_politics = {
+	ruling_party = neutrality
+	elections_allowed = no
+}
+
+set_popularities = {
+	neutrality = 100
+}
+
+set_convoys = 99
+
+set_research_slots = 1
+
+set_stability = 0.35
+set_war_support = 0.20
+
+set_technology = {
+	infantry_weapons = 1
+	infantry_weapons1 = 1
+	gw_artillery = 1
+	interwar_antiair = 1
+	tech_recon = 1
+	tech_support = 1		
+	tech_engineers = 1
+	basic_naval_mines = 1
+	submarine_mine_laying = 1
+	early_ship_hull_light = 1
+	basic_ship_hull_light = 1
+	early_ship_hull_submarine = 1
+	basic_ship_hull_submarine = 1
+	early_ship_hull_cruiser = 1
+	basic_battery = 1
+	basic_dp_light_battery = 1
+	basic_cruiser_armor_scheme = 1
+	basic_torpedo = 1
+	basic_depth_charges = 1
+	coastal_defense_ships = 1
+	mtg_transport = 1
+	
+	camelry = 1
+	basic_train = 1
+}
+
+
+add_ideas = {
+	mercenary_culture
+	black_market_economy
+	DKJ_decadent_traditions
+}
+
+#leaders
+recruit_character = DKJ_jabba
+recruit_character = DKJ_jiliac
+
+#admirals//generals
+recruit_character = DKJ_greedo
+recruit_character = DKJ_wam_lufba
+recruit_character = DKJ_torkil
+
+#advisors
+recruit_character = DKJ_max_rebo
+recruit_character = DKJ_salacious_b_crumb
+recruit_character = DKJ_T3PO
+
+#generics
+

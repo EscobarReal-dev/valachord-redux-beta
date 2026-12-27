@@ -1,0 +1,9 @@
+air_wings = {
+	229 = {
+		small_plane_airframe_1 =  {
+			owner = "TIB" version_name = "A-wing" 
+			amount = 100
+		}
+		name = "Tuuk Squadron"
+	}
+}

@@ -1,0 +1,20 @@
+﻿capital = 1
+
+set_politics = {
+	ruling_party = neutrality
+	elections_allowed = no
+}
+
+set_popularities = {
+	neutrality = 100
+}
+
+recruit_character = BHG_boba
+recruit_character = BHG_bossk
+recruit_character = BHG_latts_razzi
+recruit_character = BHG_embo
+recruit_character = BHG_ig88
+recruit_character = BHG_zuckuss
+recruit_character = BHG_fennec_shand
+recruit_character = BHG_4lom
+recruit_character = BHG_c21

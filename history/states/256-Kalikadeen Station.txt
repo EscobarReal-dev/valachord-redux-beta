@@ -1,0 +1,25 @@
+state = {
+	id = 256
+	name = "STATE_256"
+	provinces = {
+		13174
+	}
+	resources = {
+		
+	}
+	history = {
+		owner = TIB
+		add_core_of = TIB
+		buildings = {
+			infrastructure = 2
+			dockyard = 1
+			13174 = {
+				naval_base = 2
+			}
+		}
+		victory_points = { 13174 1 }
+	}
+	manpower = 20648
+	state_category=tiny_space_station
+	buildings_max_level_factor = 1.000
+}

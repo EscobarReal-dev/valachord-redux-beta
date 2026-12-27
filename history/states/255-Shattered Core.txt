@@ -1,0 +1,18 @@
+state={
+	id=255
+	name="STATE_255"
+	provinces={
+		151
+	}
+	history = {
+		owner = MND
+		add_core_of = MND
+		victory_points = { 1205 5 }
+		victory_points = { 1199 3 }
+		victory_points = { 263 1 }
+	}
+	manpower=1 #error log demands someone be trapped here
+	state_category=wasteland
+	buildings_max_level_factor=0
+	impassable = yes
+}

@@ -1,0 +1,42 @@
+state={
+	id=251
+	name="STATE_251"
+
+	state_category = town
+
+	resources = {
+		chromium = 16
+		steel = 7
+	}
+
+	history={
+		owner = KWN
+		add_core_of = KWN
+		add_claim_by = MDP
+		buildings = {
+			infrastructure = 2
+			industrial_complex = 2
+			arms_factory = 1
+			air_base = 1
+			13103 = {
+				naval_base = 1
+			}
+			13114 = {
+				supply_node = 1
+			}
+		}
+		victory_points = {
+			13114 5
+		}
+		victory_points = {
+			13103 1
+		}
+
+	}
+	provinces={
+		13103 13104 13105 13106 13107 13108 13109 13110 13111 13112 13114 13131
+	}
+	manpower=183098
+	buildings_max_level_factor=1.000
+	local_supplies=0.000
+}

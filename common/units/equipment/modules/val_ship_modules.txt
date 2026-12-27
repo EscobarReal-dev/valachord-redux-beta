@@ -1,0 +1,55 @@
+equipment_modules = {
+	limit = {
+		has_dlc = "Man the Guns" 
+	}
+	
+	superheavy_composite_turbolaser = {
+		category = ship_heavy_battery
+		sfx = sfx_ui_sd_module_turret
+		add_equipment_type = capital_ship
+		
+		add_stats = {
+			hg_attack = 35
+			build_cost_ic = 250
+		}
+		multiply_stats = {
+			naval_speed = -0.30
+			reliability = -0.10
+		}
+		add_average_stats = {
+			hg_armor_piercing = 100
+		}
+		build_cost_resources = {
+			steel = 10
+			chromium = 8
+		}
+		can_convert_from = {
+			module_category = ship_heavy_battery
+			convert_cost_ic = 30
+		}
+		critical_parts = { damaged_heavy_guns }
+	}
+	
+	interdiction_capability = {
+		category = ship_radar
+		sfx = sfx_ui_sd_module_sonar
+
+		multiply_stats = {
+			lg_attack = 0.1
+			hg_attack = 0.1
+			anti_air_attack = 0.1
+		}
+		add_stats = {
+			
+			build_cost_ic = 250
+			surface_detection = 35
+			sub_detection = 30
+			#naval_enemy_retreat_chance = -0.9
+		}
+		can_convert_from = {
+			module_category = ship_radar
+			convert_cost_ic = 9
+			convert_cost_ic = 11
+		}
+	}
+}

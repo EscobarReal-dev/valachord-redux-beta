@@ -1,0 +1,90 @@
+﻿l_english:
+ #These are all organized by what country starts with the state
+ #Empire
+ develop_kuat_aluminium_deposits:0 "Develop Aluminium Deposits in Altoxlo"
+ develop_keclicato_steel_deposits:0 "Develop Steel Foundries in Keclicato"
+ develop_bogoth_steel_deposits:0 "Develop Steel Foundries in Bogoth"
+ develop_confor_chromium_deposits:0 "Develop Chromium Deposits in Confor"
+ develop_curamelle_tungsten_deposits:0 "Develop Tungsten Deposits in Curamelle"
+ develop_vandor_oil_deposits:0 "Develop Vandor Oil Refineries"
+ develop_vandor_oil_deposits_ii:0 "Further Develop Vandor Oil Refineries"
+ develop_tanaab_rubber:0 "Increase Rubber Extraction in Tanaab"
+ develop_carida_steel_foundries:0 "Build Steel Foundries in Carida"
+ develop_byss_oil:0 "Build Oil Refineries in Byss"
+ develop_tython_aluminum:0 "Develop Aluminium Deposits in Tython"
+ develop_korvella_steel:0 "Develop Steel Foundries in Korvella"
+ develop_korvella_steel_ii:0 "Further Develop Steel Foundries in Korvella"
+ develop_nanth_chromium:0 "Develop Chromium Deposits in Nanth"
+ develop_trandoshia_rubber:0 "Increase Rubber Extraction on Trandosha"
+ develop_lola_sayu_steel:0 "Build Steel Foundries on Lola Sayu"
+ develop_saleucami_steel:0 "Build Steel Foundries on Saleucami"
+ develop_akiva_steel:0 "Build Steel Foundries on Akiva"
+ develop_steel_oreen:0 "Build Steel Foundries on O'Reen"
+ #Alderaan
+ develop_dantooine_oil:0 "Develop Oil Refineries on Dantooine"
+ develop_dantooine_oil_ii:0 "Further Develop Oil Refineries on Dantooine"
+ develop_drevstarn_steel:0 "Develop Steel Foundries in Drev'starn"
+ develop_drevstarn_steel_ii:0 "Further Develop Steel Foundries in Drev'starn"
+ develop_dreelstarn_tungsten:0 "Develop Chromium Deposits in Dreelstarn"
+ develop_dreelstarn_tungsten_ii:0 "Further Develop Chromium Deposits in Dreelstarn"
+ develop_crait_steel:0 "Build Steel Foundries on Crait"
+ develop_vulpter_oil:0 "Develop Oil Refineries on Vulpter"
+ develop_aluminum_kothal:0 "Develop Aluminium Deposits in The Shadowlands"
+ develop_steel_shadowlands:0 "Build Steel Foundries in The Shadowlands"
+ develop_chromium_chandrila:0 "Develop Chromium Deposits on Chandrila"
+ develop_oil_massassi:0 "Develop Oil Fields in Massassi Base"
+ develop_rubber_yavin:0 "Increase Rubber Extraction in the Yavin Jungles"
+ develop_tungsten_lok:0 "Develop Tungsten Deposits on Lok"
+ #Ryloth (Empire)
+ develop_steel_lessu:0 "Build Steel Foundries on Lessu"
+ develop_steel_kalauun:0 "Build Steel Foundries on Kala'uun"
+ #Ryloth (Rebel)
+ develop_aluminum_rhovari:0 "Develop Aluminium Deposits in Rhovari"
+ #Kota
+ develop_steel_rishi:0 "Build Steel Foundries on Rishi Moon"
+ develop_tungsten_rishi:0 "Develop Tungsten Deposits on Rishi Moon"
+ develop_oil_ukio:0 "Develop Oil Fields on Ukio"
+ #Malastare
+ develop_oil_rotorua:0 "Develop Oil Fields in Rotorua"
+ develop_oil_pixelito:0 "Develop Oil Fields in Pixelito"
+ #Pantora
+ develop_oil_ordo_plutonia:0 "Develop Oil Fields on Orto Plutonia"
+ develop_steel_pantora:0 "Build Steel Foundries on Pantora"
+ #Unclaimed Territories
+ develop_oil_ord_pardron:0 "Develop Oil Fields on Ord Pardron"
+ #Outer Rim Authority
+ develop_chromium_christophsis:0 "Develop Chromium Deposits on Christophsis"
+ develop_steel_rodia:0 "Build Steel Foundries on Rodia"
+ develop_steel_arkanis:0 "Build Steel Foundries on Arkanis"
+ develop_tungsten_commenor:0 "Develop Tungsten Deposits on Commenor"
+ develop_steel_honoghr:0 "Build Steel Foundries on Honoghr"
+ #Naboo
+ develop_steel_theed:0 "Build Steel Foundries in Theed"
+ develop_steel_keren:0 "Build Steel Foundries in Keren"
+ develop_steel_paonga:0 "Build Steel Foundries in Paonga"
+ #Sullust
+ develop_tungsten_pirin:0 "Develop Tungsten Deposits in Pirin City"
+ develop_steel_pirin:0 "Build Steel Foundries in Pirin City"
+ develop_steel_piringiisi:0 "Build Steel Foundries in Piringiisi"
+ develop_aluminum_serres_serano:0 "Develop Aluminium Deposits in Serres Serano"
+ #Lothal
+ develop_steel_lothal:0 "Build Steel Foundries on Lothal"
+ develop_aluminum_lothal:0 "Develop Aluminium Deposits on Lothal"
+ #Fartisans
+ develop_steel_cadera:0 "Build Steel Foundries in Cadera"
+ develop_steel_aluminum:0 "Develop Aluminium Deposits in Ai-Jed"
+ #Tibrin
+ develop_tibrin_rubber:0 "Increase Rubber Extraction on Tibrin"
+ #Mandalore
+ develop_steel_concord_dawn:0 "Build Steel Foundries on Concord Dawn"
+ develop_tungsten_concordia:0 "Develop Tungsten Deposits on Concordia"
+ develop_krownest_chromium_deposits:0 "Develop Chromium Deposits on Krownest"
+ develop_aluminum_kalevala:0 "Develop Aluminium Deposits on Kalevala"
+ develop_gargon_oil_deposits:0 "Develop Oil Fields on Gargon"
+ develop_mandalore_tungsten:0 "Develop Tungsten Deposits in the Wastes"
+ 
+ #Gungan Protest Event
+ generic.26.t:0 "Gungans Protest in Paonga"
+ generic.26.d:0 "A small group of Gungans was reported to have gathered in their city of Otoh Gunga, protesting the construction of steel foundries in the area. Gungan leaders say that the construction of these foundries is harmful to the local environment, and construction must cease immediately.\n\nOutside of the Gungans, it appears no one is fazed by the proposal, and no one seems to even realize the Gungans are protesting."
+ generic.26.a:0 "Why are you bothering me with this?"
+ generic.26.b:0 "Cancel the project"

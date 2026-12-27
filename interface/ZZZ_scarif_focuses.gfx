@@ -1,0 +1,17 @@
+spriteTypes = {
+
+	### spirits ###
+
+	spriteType = {
+		name = "GFX_idea_the_citadel"
+		texturefile = "gfx/interface/ideas/SCA/The_Citadel.png"
+	}
+	spriteType = {
+		name = "GFX_idea_shield_gate"
+		texturefile = "gfx/interface/ideas/SCA/Planetary_Shield_Gate.png"
+	}
+	spriteType = {
+		name = "GFX_idea_galen_erso"
+		texturefile = "gfx/interface/ideas/SCA/Galen_Erso.png"
+	}
+}

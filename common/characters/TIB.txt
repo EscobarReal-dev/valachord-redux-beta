@@ -1,0 +1,679 @@
+characters = {
+	TIB_kalikeedan = {
+		name = "Krai Pouldi"
+		country_leader = {
+			desc = "POLITICS_KALIKEEDAN_DESC"
+			ideology = republican_subtype
+		}
+		country_leader = {
+			desc = "POLITICS_KALIKEEDAN_DESC"
+			ideology = imperial_subtype
+		}
+		field_marshal = {
+			traits = { politically_connected }
+			skill = 2
+			attack_skill= 2 
+			defense_skill = 1
+			planning_skill = 2
+			logistics_skill = 1
+		}
+		advisor = {
+			slot = army_chief
+			idea_token = TIB_kalikeedan_advisor
+			ledger = army
+			cost = 100
+				allowed = {
+					original_tag = TIB
+				}
+				traits = {
+					army_chief_morale_2
+				}
+				ai_will_do = {
+					factor = 1.000
+				}
+		}
+		portraits = {
+			civilian = {
+				large = "gfx/leaders/TIB/Kalikeedan.png"
+				small = "gfx/interface/ideas/TIB/Minister_Kalikeedan.png"
+			}
+		}
+	}
+	TIB_mersil_mai = {
+		name = "Mersil Mai"
+		navy_leader = {
+			traits = { battleship_adherent ironside navy_clonewars_veteran politically_connected emp_admiral }
+			skill = 3
+			attack_skill = 2
+			defense_skill = 3
+			maneuvering_skill = 3
+			coordination_skill = 1
+		}
+		advisor = {
+			slot = navy_chief
+			idea_token = TIB_mersil_mai_advisor
+			ledger = navy
+			cost = 200
+				allowed = {
+					original_tag = TIB
+				}
+				traits = {
+					navy_chief_decisive_battle_3
+				}
+				ai_will_do = {
+					factor = 2.000
+				}
+		}
+		portraits = {
+			army = {
+				large = "gfx/leaders/TIB/Mersil_Mai.png"
+				small = "gfx/interface/ideas/TIB/Minister_Mai.png"
+			}
+		}
+	}
+	TIB_divina_slayne = {
+		name = "Divi Salyin"
+		gender = female
+		navy_leader = {
+			traits = { bold fly_swatter cruiser_captain emp_commander }
+			skill = 2
+			attack_skill = 2
+			defense_skill = 4
+			maneuvering_skill = 1
+			coordination_skill = 3
+		}
+		advisor = {
+			slot = navy_chief
+			idea_token = TIB_divina_slayne_advisor
+			ledger = navy
+			cost = 100
+				allowed = {
+					original_tag = TIB
+				}
+				traits = {
+					navy_chief_maneuver_2
+				}
+				ai_will_do = {
+					factor = 1.000
+				}
+		}
+		portraits = {
+			army = {
+				large = "gfx/leaders/TIB/Divina_Slayne.png"
+				small = "gfx/interface/ideas/TIB/Minister_Divina.png"
+			}
+		}
+	}
+	TIB_atlacoya_mai = {
+		name = "Atlacoya Mai"
+		gender = female
+		navy_leader = {
+			traits = { naval_lineage ironside safety_first crisis_magician emp_captain }
+			skill = 2
+			attack_skill = 3
+			defense_skill = 2
+			maneuvering_skill = 4
+			coordination_skill = 3
+		}
+		advisor = {
+			slot = high_command
+			idea_token = TIB_atlacoya_mai_advisor
+			ledger = navy
+			cost = 50
+				allowed = {
+					original_tag = TIB
+				}
+				traits = {
+					navy_capital_ship_1
+				}
+				ai_will_do = {
+					factor = 1.000
+				}
+		}
+		portraits = {
+			army = {
+				large = "gfx/leaders/TIB/Atlacoya_Mai.png"
+				small = "gfx/interface/ideas/TIB/Minister_Atlacoya.png"
+			}
+		}
+	}
+	TIB_alkudi_dak = {
+		name = "Alkudi Dak"
+		corps_commander = {
+			traits = { career_officer organizer }
+			skill = 2
+			attack_skill = 3
+			defense_skill = 1
+			planning_skill = 2
+			logistics_skill = 2
+		}
+		advisor = {
+			slot = high_command
+			idea_token = TIB_alkudi_dak_advisor
+			ledger = army
+			cost = 50
+				allowed = {
+					original_tag = TIB
+				}
+				traits = {
+					army_regrouping_1
+				}
+				ai_will_do = {
+					factor = 1.000
+				}
+		}
+		portraits = {
+			army = {
+				large = "gfx/leaders/TIB/Alkudi_Dak.png"
+				small = "gfx/interface/ideas/TIB/Minister_Alkudi.png"
+			}
+		}
+	}
+	TIB_eunszi_mazatoc = {
+		name = "Eunszi te Mazatoc"
+		corps_commander = {
+			traits = { career_officer infantry_leader trickster expert_improviser }
+			skill = 3
+			attack_skill = 3
+			defense_skill = 2
+			planning_skill = 4
+			logistics_skill = 2
+		}
+		advisor = {
+			slot = army_chief
+			idea_token = TIB_eunszi_mazatoc_advisor
+			ledger = army
+			cost = 100
+				allowed = {
+					original_tag = TIB
+				}
+				traits = {
+					army_chief_drill_2
+				}
+				ai_will_do = {
+					factor = 1.000
+				}
+		}
+		portraits = {
+			army = {
+				large = "gfx/leaders/TIB/Eunszi_te_Mazatoc.png"
+				small = "gfx/interface/ideas/TIB/Minister_Alkudi.png"
+			}
+		}
+	}
+	TIB_dinsi_mai = {
+		name = "Dinsi Mai"
+		corps_commander = {
+			traits = { trait_reckless harsh_leader trait_engineer }
+			skill = 1
+			attack_skill = 1
+			defense_skill = 2
+			planning_skill = 1
+			logistics_skill = 1
+		}
+		advisor = {
+			slot = political_advisor
+			idea_token = TIB_dinsi_mai_advisor
+			ledger = civilian
+			cost = 150
+				allowed = {
+					original_tag = TIB
+				}
+				traits = {
+					inspired_engineer
+				}
+				modifier = {
+					dockyard_donations = 1
+				}
+				ai_will_do = {
+					factor = 1.000
+				}
+		}
+		portraits = {
+			army = {
+				large = "gfx/leaders/TIB/Dinsi_Mai.png"
+				small = "gfx/interface/ideas/TIB/Minister_Alkudi.png"
+			}
+		}
+	}
+	TIB_prits_galodin = {
+		name = "Prits Galodin"
+		corps_commander = {
+			traits = { trait_cautious bearer_of_artillery cariod }
+			skill = 1
+			attack_skill = 1
+			defense_skill = 2
+			planning_skill = 1
+			logistics_skill = 2
+		}
+		advisor = {
+			slot = army_chief
+			idea_token = TIB_prits_galodin_advisor
+			ledger = army
+			cost = 50
+				allowed = {
+					original_tag = TIB
+				}
+				traits = {
+					army_chief_defensive_1
+				}
+				ai_will_do = {
+					factor = 1.000
+				}
+		}
+		portraits = {
+			army = {
+				large = "gfx/leaders/TIB/Prits_Galodin.png"
+				small = "gfx/interface/ideas/TIB/Minister_Prits.png"
+			}
+		}
+	}
+	TIB_govi = {
+		name = "Govi"
+		advisor = {
+			slot = political_advisor
+			idea_token = TIB_govi_advisor
+			ledger = civilian
+			cost = 150
+				allowed = {
+					original_tag = TIB
+				}
+				traits = {
+					silent_workhorse
+				}
+				modifier = {
+					stability_weekly = 0.001
+				}
+				ai_will_do = {
+					factor = 1.000
+				}
+		}
+		portraits = {
+			civilian = {
+				large = "gfx/leaders/TIB/Govi.png"
+				small = "gfx/interface/ideas/TIB/Minister_Govi.png"
+			}
+		}
+	}
+	TIB_tubdil_gluht = {
+		name = "Tubdil Gluht"
+		advisor = {
+			slot = political_advisor
+			idea_token = TIB_tubdil_gluht_advisor
+			ledger = civilian
+			cost = 150
+				allowed = {
+					original_tag = TIB
+				}
+				traits = {
+					captain_of_industry
+				}
+				modifier = {
+					industrial_factory_donations = 1
+				}
+				ai_will_do = {
+					factor = 1.000
+				}
+		}
+		portraits = {
+			army = {
+				large = "gfx/leaders/TIB/Tubdil_Gluht.png"
+				small = "gfx/interface/ideas/TIB/Minister_Gluht.png"
+			}
+		}
+	}
+	TIB_coruum_sadia = {
+		name = "Coruum Sa'dia"
+		advisor = {
+			slot = political_advisor
+			idea_token = TIB_coruum_sadia_advisor
+			ledger = civilian
+			cost = 150
+				allowed = {
+				}
+				available = {
+					has_completed_focus = TIB_appoint_shipping_magnate					
+				}
+				traits = {
+					TIB_shipping_magnate
+				}
+				ai_will_do = {
+					factor = 1.000
+				}
+		}
+		portraits = {
+			civilian = {
+				small = "gfx/interface/ideas/TIB/Minister_Coruum.png"
+			}
+		}
+	}
+	TIB_lyiv_agar = {
+		name = "Lyiv Agar"
+		gender = female
+		corps_commander = {
+			traits = {  jetpack_specialist career_officer commando paratroopers }
+			skill = 3
+			attack_skill = 3
+			defense_skill = 2
+			planning_skill = 4
+			logistics_skill = 3
+			visible = {
+				has_country_flag = TIB_lyiv_agar_unlocked
+			}
+		}
+		advisor = {
+			slot = high_command
+			idea_token = TIB_lyiv_agar_advisor
+			ledger = army
+			cost = 200
+				allowed = {
+				}
+				available = {
+					has_completed_focus = TIB_tibrini_gunship_works
+				}
+				traits = {
+					army_armored_3
+				}
+				ai_will_do = {
+					factor = 1.000
+				}
+		}
+		portraits = {
+			army = {
+				large = "gfx/leaders/TIB/Lyiv_Agar.png"
+				small = "gfx/interface/ideas/TIB/Minister_Starfish.png"
+			}
+		}
+	}
+	TIB_hapley_kordos = {
+		name = "Hapley Kordos"
+		corps_commander = {
+			traits = { old_guard organizer }
+			skill = 3
+			attack_skill = 2
+			defense_skill = 2
+			planning_skill = 4
+			logistics_skill = 5
+			visible = {
+				has_country_flag = TIB_hapley_kordos_unlocked
+			}
+		}
+		advisor = {
+			slot = high_command
+			idea_token = TIB_hapley_kordos_advisor
+			ledger = army
+			cost = 200
+				allowed = {
+				}
+				available = {
+					has_completed_focus = TIB_request_emperors_finest
+				}
+				traits = {
+					army_logistics_3
+				}
+				ai_will_do = {
+					factor = 1.000
+				}
+		}
+		portraits = {
+			army = {
+				large = "gfx/leaders/TIB/Hapley_Kordos.png"
+				small = "gfx/interface/ideas/TIB/Minister_Kordos.png"
+			}
+		}
+	}
+	TIB_snibi_thout = {
+		name = "Snibi Thout"
+		advisor = {
+			slot = political_advisor
+			idea_token = TIB_snibi_thout_advisor
+			ledger = civilian
+			cost = 150
+				traits = {
+					prudent_senator
+				}
+				available = {
+					has_completed_focus = TIB_empty_holy_court
+					NOT = {
+						has_country_leader = {
+							character = TIB_snibi_thout
+						}
+					}
+				}
+				ai_will_do = {
+					factor = 15.000
+				}
+		}		
+		portraits = {
+			army = {
+				large = "gfx/leaders/TIB/Snibi_Thout.png"
+				small = "gfx/interface/ideas/TIB/Minister_Thout.png"
+			}
+		}
+	}
+	TIB_cotetchtle = {
+		name = "Cotetchtle"
+		advisor = {
+			slot = political_advisor
+			idea_token = TIB_cotetchtle_advisor
+			ledger = civilian
+			cost = 150
+				allowed = {
+					original_tag = TIB
+				}
+				traits = {
+					quartermaster_general
+				}
+				modifier = {
+					military_factory_donations = 1
+				}
+				ai_will_do = {
+					factor = 1.000
+				}
+		}
+		portraits = {
+			army = {
+				small = "gfx/interface/ideas/TIB/Minister_Cotetchtle.png"
+			}
+		}
+	}
+	TIB_drxureretue = {
+		name = "Dr'xureretue"
+		advisor = {
+			slot = political_advisor
+			idea_token = TIB_drxureretue_advisor
+			ledger = civilian
+			cost = 150
+				allowed = {
+					original_tag = TIB
+				}
+				traits = {
+					TIB_friendly_drue
+				}
+				ai_will_do = {
+					factor = 1.000
+				}
+		}
+		portraits = {
+			army = {
+				small = "gfx/interface/ideas/TIB/Minister_Drxureretue.png"
+			}
+		}
+	}
+	TIB_volk_aymeric = {
+		name = "Volk Aymeric"
+		navy_leader = {
+			traits = { emp_commander }
+			skill = 1
+			attack_skill = 1
+			defense_skill = 1
+			maneuvering_skill = 1
+			coordination_skill = 2
+		}
+		advisor = {
+			slot = high_command
+			idea_token = TIB_volk_aymeric_advisor
+			ledger = navy
+			cost = 50
+				allowed = {
+					original_tag = TIB
+				}
+				available = {
+					has_completed_focus = TIB_power_to_admiralty
+				}
+				traits = {
+					navy_fleet_logistics_1
+				}
+				ai_will_do = {
+					factor = 1.000
+				}
+		}
+		portraits = {
+			army = {
+				large = "gfx/leaders/TIB/Volk_Aymeric.png"
+				small = "gfx/interface/ideas/TIB/Minister_Elzian.png"
+			}
+		}
+	}
+	TIB_elzian = {
+		name = "Elizan"
+		advisor = {
+			slot = high_command
+			idea_token = TIB_elzian_advisor
+			ledger = navy
+			cost = 50
+				allowed = {
+					original_tag = TIB
+				}
+				available = {
+					has_completed_focus = TIB_power_to_admiralty
+				}
+				traits = {
+					navy_anti_submarine_1
+				}
+				ai_will_do = {
+					factor = 1.000
+				}
+		}
+		portraits = {
+			army = {
+				small = "gfx/interface/ideas/TIB/Minister_Elzian.png"
+			}
+		}
+	}
+	TIB_ral_garas = {
+		name = "Ral Garas"
+		advisor = {
+			slot = theorist
+			idea_token = TIB_ral_garas_advisor
+			ledger = army
+			cost = 100
+				allowed = {
+					original_tag = TIB
+				}
+				traits = {
+					military_theorist
+				}
+				ai_will_do = {
+					factor = 1.000
+				}
+		}
+		portraits = {
+			army = {
+				small = "gfx/interface/ideas/TIB/Minister_Garas.png"
+			}
+		}
+	}
+	TIB_quich_marae = {
+		name = "Quich Marae"
+		advisor = {
+			slot = theorist
+			idea_token = TIB_quich_marae_advisor
+			ledger = navy
+			cost = 100
+				allowed = {
+					original_tag = TIB
+				}
+				traits = {
+					naval_theorist
+				}
+				ai_will_do = {
+					factor = 1.000
+				}
+		}
+		portraits = {
+			army = {
+				small = "gfx/interface/ideas/TIB/Minister_Quich.png"
+			}
+		}
+	}
+	TIB_gerrick_lond = {
+		name = "Gerrick Lond"
+		advisor = {
+			slot = theorist
+			idea_token = TIB_gerrick_lond_advisor
+			ledger = air
+			cost = 100
+				allowed = {
+					original_tag = TIB
+				}
+				traits = {
+					air_warfare_theorist
+				}
+				ai_will_do = {
+					factor = 1.000
+				}
+		}
+		portraits = {
+			army = {
+				small = "gfx/interface/ideas/Minister_Generic_Ishi_5.png"
+			}
+		}
+	}
+	TIB_kazen_pylokam = {
+		name = "Kazen Pylokam" #marcille came up with this one to fill the gaps
+		advisor = {
+			slot = air_chief
+			idea_token = TIB_kazen_pylokam_idea
+			ledger = air
+			cost = 100
+			allowed = {
+				original_tag = TIB
+			}
+			traits = {
+				air_chief_reform_2
+			}
+			ai_will_do = {
+				factor = 10.000
+			}
+		}
+		portraits = {
+			civilian = {
+				small = "gfx/interface/ideas/Minister_Generic_Ishi_2.png"
+			}
+		}
+	}
+	TIB_rautog_askol = {
+		name = "Rautog Askol" #marcille came up with this one to fill the gaps
+		advisor = {
+			slot = air_chief
+			idea_token = TIB_rautog_askol_idea
+			ledger = air
+			cost = 100
+			allowed = {
+				original_tag = TIB
+			}
+			traits = {
+				air_chief_ground_support_2
+			}
+			ai_will_do = {
+				factor = 10.000
+			}
+		}
+		portraits = {
+			civilian = {
+				small = "gfx/interface/ideas/Minister_Generic_Ishi_4.png"
+			}
+		}
+	}
+}

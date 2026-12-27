@@ -1,0 +1,29 @@
+state={
+	id=132
+	name="STATE_132"
+	provinces={
+		103 170 589 639 1224 1229 
+	}
+	resources = {
+		steel = 42
+		aluminium = 12
+		tungsten = 2
+	}
+	history = {
+		owner = HAP
+		add_core_of = HAP
+		buildings = {
+			infrastructure = 2
+			1229 = {
+				naval_base = 3
+				coastal_bunker = 2
+			}
+			industrial_complex = 3
+			arms_factory = 2
+		}
+		victory_points = { 1229 10 }
+	}
+	manpower=7845641
+	state_category=large_city
+	buildings_max_level_factor=1.000
+}

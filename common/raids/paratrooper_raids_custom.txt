@@ -1,0 +1,295 @@
+types = {
+	KLV_nite_owl_raid = {
+		days_to_prepare = 45
+
+		category = paratrooper_raids
+		custom_map_icon = GFX_raid_type_icon_other_raid
+
+		ai_will_do = {
+			base = 5
+		}
+
+		command_power = 25 # command power allocation cost
+
+		allowed = {
+			original_tag = KLV
+		}
+		
+		# Raid Type is visible
+		visible = {
+			has_country_flag = KLV_nite_owl_raids_unlocked
+		}
+		
+		# Specific Target is visible
+		show_target = {
+			or = {
+				FROM = {
+					original_tag = MDP
+				}
+				has_war_with = FROM
+			}
+		}
+
+		# Can prepare
+		available = {
+
+		}
+
+		launchable = {
+			if = {
+				limit = {
+					FROM = {
+						not = {
+							original_tag = MDP
+						}
+					}
+				}
+				has_war_with = FROM
+			}
+		}
+		unit_requirements = {
+			battalion_types = {
+				beskar_commando = { min = 3 }
+			}
+		}
+		unit_requirements = {
+			battalion_types = {
+				paratrooper = { min = 3 }
+			}
+		}
+		essential_equipment = {
+			transport_plane_equipment = 10
+		}
+		additional_equipment = {
+			# list of equipment archetypes and numbers
+			support_equipment = 200
+		}
+
+		target_type = {
+			state = {
+				impassable = no
+			}
+		}
+		target_icon = GFX_idea_nite_owl_warriors
+
+		target_loc_key = raid_target_name_owl
+
+		launch_sound = raid_launch_paratrooper
+		arrow = {
+		    type = air
+		}
+        unit_model = {
+            equipment = air_transport
+        }
+
+		starting_point = {
+			types = { air_base }
+		}
+
+		success_factors = {
+			success = {
+				base = 0.6
+
+				# Raiding unit modifiers
+				experience = {
+					weight = 0.05
+					start_weight = -0.05
+					reference = 0.5
+				}
+
+				organisation = {
+					weight = 0.05
+					start_weight = -0.05
+					reference = 100
+				}
+				strength = {
+					weight = 0.05
+					start_weight = -0.05
+					reference = 1
+				}
+				recon = {
+					weight = 0.05
+					reference = 10
+				}
+
+				### Target Modifiers
+
+				resistance = {
+					reference = 100
+					start_reference = 20 # Resistance below 20 doesn't help
+					weight = 0.5
+				}
+				air_superiority = {
+					reference = 1
+					weight = 0.25
+					start_weight = -0.25
+				}
+				anti_air = {
+					reference = 5
+					weight = -0.2
+				}
+				interception = {
+					reference = 500 # More than 500 fighters won't really make any difference
+					weight = -0.2
+				}
+				intel = {
+					weight = 0.2
+					#start_reference = 50
+					reference = 100
+				}
+			}
+
+			critical = {
+				base = 0.15
+			}
+		}
+
+		success_levels = {
+			failure = {
+			    victim_effects = {
+			    }
+				actor_effects = {
+					# Damage to unit
+					raid_damage_units = {
+						org_damage = 100
+						str_damage = 50
+					}
+
+					# Unit Experience
+					raid_add_unit_experience = 0.05
+
+				}
+				# Other unit effects
+				division_effects = {
+					add_divisional_commander_xp = 50
+				}
+			}
+			limited_success = {
+			    victim_effects = {
+					var:target_state = {
+						damage_building = {
+							type = infrastructure
+							damage = 1
+						}
+						damage_building = {
+							type = industrial_complex
+							damage = 1
+						}
+						damage_building = {
+							type = arms_factory
+							damage = 1
+						}
+						damage_building = {
+							type = dockyard
+							damage = 1
+						}
+					}
+			    }
+				actor_effects = {
+
+					var:actor_country = {
+						army_experience = 1
+						air_experience = 1
+					}
+					# Damage to unit
+					raid_damage_units = {
+						org_damage = 80
+						str_damage = 30
+					}
+
+					# Unit Experience
+					raid_add_unit_experience = 0.1
+				}
+				division_effects = {
+					add_divisional_commander_xp = 100
+				}
+			}
+			success = {
+			    victim_effects = {
+					var:target_state = {
+						damage_building = {
+							type = infrastructure
+							damage = 2
+						}
+						damage_building = {
+							type = industrial_complex
+							damage = 2
+						}
+						damage_building = {
+							type = arms_factory
+							damage = 2
+						}
+						damage_building = {
+							type = dockyard
+							damage = 2
+						}
+					}
+			    }
+				actor_effects = {
+
+					var:actor_country = {
+						army_experience = 5
+						air_experience = 5
+					}
+					# Damage to unit
+					raid_damage_units = {
+						org_damage = 60
+						str_damage = 20
+					}
+
+					# Unit Experience
+					raid_add_unit_experience = 0.2
+				}
+				# Other unit effects
+				division_effects = {
+					add_divisional_commander_xp = 250
+				}
+			}
+			critical_success = {
+			    victim_effects = {
+					var:target_state = {
+						damage_building = {
+							type = infrastructure
+							damage = 3
+						}
+						damage_building = {
+							type = industrial_complex
+							damage = 3
+						}
+						damage_building = {
+							type = arms_factory
+							damage = 3
+						}
+						damage_building = {
+							type = dockyard
+							damage = 3
+						}
+					}
+			    }
+				actor_effects = {
+
+					var:actor_country = {
+						army_experience = 10
+						air_experience = 10
+					}
+					# Damage to unit
+					raid_damage_units = {
+						org_damage = 40
+						str_damage = 10
+					}
+
+
+					# Unit Experience
+					raid_add_unit_experience = 0.35
+				}
+				# Other unit effects
+				division_effects = {
+					add_divisional_commander_xp = 500
+				}
+			}
+		}
+	}
+
+	
+	
+}

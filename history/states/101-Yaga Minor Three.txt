@@ -1,0 +1,21 @@
+state={
+	id=101
+	name="STATE_101"
+	provinces={
+		12 239 419 520 806 1081 1082 1086 
+	}
+	history = {
+		owner = EMP
+		buildings = {
+			infrastructure = 1
+			industrial_complex = 1
+		}
+		victory_points = { 12 1 }
+	}
+	resources = {
+		aluminium = 8
+	}
+	manpower=3964211
+	state_category=large_town
+	buildings_max_level_factor=1.000
+}

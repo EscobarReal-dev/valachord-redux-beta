@@ -1,0 +1,29 @@
+state={
+	id=91
+	name="STATE_91"
+	provinces={
+		174 277 551 726 1377 
+	}
+	resources = {
+		steel = 12
+		aluminium = 8
+	}
+	history = {
+		owner = ALD
+		add_core_of = ALD
+		buildings = {
+			infrastructure = 3
+			dockyard = 4
+			air_base = 4
+			industrial_complex = 3
+			726 = {
+				naval_base = 3
+				supply_node = 1
+			}
+		}
+		victory_points = { 726 25 }
+	}
+	manpower=34812647
+	state_category = large_city
+	buildings_max_level_factor=1.000
+}

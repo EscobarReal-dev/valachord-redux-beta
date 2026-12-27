@@ -1,0 +1,103 @@
+division_template = {
+	name = "Fief Militia"
+	division_names_group = KLV_MIL_01
+	regiments = {
+		militia = { x = 0 y = 0 }
+		militia = { x = 0 y = 1 }
+		militia = { x = 1 y = 0 }
+		militia = { x = 1 y = 1 }
+	}
+}
+division_template = {
+	name = "Battlement Regiment"
+	division_names_group = KLV_INF_01
+	regiments = {
+		infantry = { x = 0 y = 0 }
+		infantry = { x = 0 y = 1 }
+		infantry = { x = 0 y = 2 }
+		infantry = { x = 1 y = 0 }
+		infantry = { x = 1 y = 1 }
+	}
+}
+division_template = {
+	name = "Nite Owl Company"
+	template_counter = 15
+	division_names_group = KLV_SPEC_01
+	regiments = {
+		beskar_commando = { x = 0 y = 0 }
+		beskar_commando = { x = 0 y = 1 }
+		beskar_commando = { x = 0 y = 2 }
+		beskar_commando = { x = 0 y = 3 }
+		beskar_commando = { x = 1 y = 0 }
+		beskar_commando = { x = 1 y = 1 }
+		beskar_commando = { x = 1 y = 2 }
+	}
+	support = {
+		recon = { x = 0 y = 0}
+	}
+	is_locked = yes
+}
+units = {
+	division= {
+        division_name = {
+			is_name_ordered = yes
+			name_order = 1
+        }
+		location = 13124
+		division_template = "Nite Owl Company"
+		start_experience_factor = 0.75
+		start_equipment_factor = 1.0
+	}
+	division= {
+        division_name = {
+			is_name_ordered = yes
+			name_order = 1
+        }
+		location = 13124
+		division_template = "Battlement Regiment"
+		start_experience_factor = 0.3
+		start_equipment_factor = 1.0
+	}
+	division= {
+        division_name = {
+			is_name_ordered = yes
+			name_order = 1
+        }
+		location = 13121
+		division_template = "Fief Militia"
+		start_experience_factor = 0.1
+		start_equipment_factor = 0.6
+	}
+	division= {
+        division_name = {
+			is_name_ordered = yes
+			name_order = 2
+        }
+		location = 13116
+		division_template = "Fief Militia"
+		start_experience_factor = 0.1
+		start_equipment_factor = 0.6
+	}
+}
+
+instant_effect = {
+	add_equipment_production = {
+		equipment = {
+			type = infantry_equipment_0
+			creator = "KLV"
+		}
+		requested_factories = 1
+		progress = 0.1
+		efficiency = 50
+	}
+	
+	add_equipment_production = {
+		equipment = {
+			type = support_equipment_1
+			creator = "KLV"
+		}
+		requested_factories = 1
+		progress = 0.1
+		efficiency = 50
+	}
+}

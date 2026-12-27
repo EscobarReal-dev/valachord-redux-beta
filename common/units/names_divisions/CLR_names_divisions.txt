@@ -1,0 +1,19 @@
+CLR_MOT_01 = {
+	name = "Cloud Riders"
+	for_countries = { CLR }
+	can_use = { always = yes }
+	division_types = { "motorized" }
+	fallback_name = "%d Swoop Division"
+	ordered = {
+		1 = { "Enfys Nest's Crew" }
+		2 = { "Weazel's Crew" }
+		3 = { "Chussido's Crew" }
+	}
+}
+CLR_INF_01 = {
+	name = "Worker Militia"
+	for_countries = { CLR }
+	can_use = { always = yes }
+	division_types = { "infantry" }
+	fallback_name = "%d Worker Militia"
+}

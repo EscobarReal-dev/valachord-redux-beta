@@ -1,0 +1,158 @@
+division_template = {
+	name = "Guerilla Band"
+	regiments = {
+		irregular_infantry = { x = 0 y = 0 }
+		irregular_infantry = { x = 0 y = 1 }
+		irregular_infantry = { x = 1 y = 0 }
+		irregular_infantry = { x = 1 y = 1 }
+	}
+}
+division_template = {
+	name = "Partisan Column"
+	regiments = {
+		infantry = { x = 0 y = 0 }
+		infantry = { x = 0 y = 1 }
+		infantry = { x = 0 y = 2 }
+		infantry = { x = 1 y = 0 }
+		infantry = { x = 1 y = 1 }
+	}
+}
+
+division_template = {
+	name = "Gererra's Squadron"
+	template_counter = 12
+	regiments = {
+		infantry = { x = 0 y = 0 }
+		infantry = { x = 0 y = 1 }
+		infantry = { x = 0 y = 2 }
+		infantry = { x = 0 y = 3 }
+		vanguard_infantry = { x = 1 y = 0 }
+		vanguard_infantry = { x = 1 y = 1 }
+		vanguard_infantry = { x = 1 y = 2 }
+		vanguard_infantry = { x = 1 y = 3 }
+		
+	}
+	support = {
+       	engineer = { x = 0 y = 0 }
+       	recon = { x = 0 y = 1 }
+       	artillery = { x = 0 y = 2 }
+	}
+	is_locked = yes
+}
+
+units = {
+	division= {
+		name = "Onderonian Exile Squadron"
+		location = 13242
+		division_template = "Gererra's Squadron"
+		start_experience_factor = 0.75
+		start_equipment_factor = 1.0
+		officer = {
+			name = PAR_lysander_barks_name
+			portraits =  {
+				army = {
+					large = "gfx/leaders/PAR/Lysander_Barks.png"
+					small = "gfx/interface/ideas/PAR/Minister_Barks.png"
+				}
+			}
+		}
+	}
+	division= {
+		name = "D'Qar Base Group"
+		location = 13242
+		division_template = "Partisan Column"
+		start_experience_factor = 0.3
+		start_equipment_factor = 1.0
+	}
+	division= {
+		name = "Corlus Pilot Column"
+		location = 13225
+		division_template = "Partisan Column"
+		start_experience_factor = 0.3
+		start_equipment_factor = 1.0
+	}
+	division= {
+		name = "Jeosyn Scout Column"
+		location = 13207
+		division_template = "Partisan Column"
+		start_experience_factor = 0.3
+		start_equipment_factor = 1.0
+	}
+	division= {
+		name = "Berzite Headquarters Group"
+		location = 64
+		division_template = "Partisan Column"
+		start_experience_factor = 0.3
+		start_equipment_factor = 1.0
+	}
+	division= {
+		name = "Berzite Local Guerillas"
+		location = 64
+		division_template = "Guerilla Band"
+		start_experience_factor = 0.1
+		start_equipment_factor = 0.8
+	}
+	division= {
+		name = "Berzite Volunteer Guerillas"
+		location = 728
+		division_template = "Guerilla Band"
+		start_experience_factor = 0.1
+		start_equipment_factor = 0.8
+	}
+	division= {
+		name = "Kinooine Guerillas"
+		location = 1456
+		division_template = "Guerilla Band"
+		start_experience_factor = 0.1
+		start_equipment_factor = 0.8
+	}
+	division= {
+		name = "NaJedha Monitors"
+		location = 13199
+		division_template = "Guerilla Band"
+		start_experience_factor = 0.5
+		start_equipment_factor = 1.0
+		officer = {
+			name = PAR_jalice_andit_name
+			portraits =  {
+				army = {
+					large = "gfx/leaders/PAR/Jalice_Andit.png"
+					small = "gfx/interface/ideas/PAR/Minister_Andit.png"
+				}
+			}
+		}
+	}
+	division= {
+		name = "Wrea Guerillas"
+		location = 13268
+		division_template = "Guerilla Band"
+		start_experience_factor = 0.1
+		start_equipment_factor = 0.8
+	}
+	division= {
+		name = "D'Qar Trained Guerillas"
+		location = 13242
+		division_template = "Guerilla Band"
+		start_experience_factor = 0.5
+		start_equipment_factor = 1.0
+	}
+	division= {
+		name = "D'Qar Recruits"
+		location = 13239
+		division_template = "Guerilla Band"
+		start_experience_factor = 0.1
+		start_equipment_factor = 0.8
+	}
+}
+
+instant_effect = {
+	add_equipment_production = {
+		equipment = {
+			type = infantry_equipment_0
+			creator = "PAR"
+		}
+		requested_factories = 1
+		progress = 0.1
+		efficiency = 50
+	}
+}

@@ -1,0 +1,23 @@
+# Compatibilidade com HOI4 1.20: definicoes que arquivos do jogo chamam
+can_unlock_second_track_of_sf_doctrine = {
+	if = {
+		limit = { check_variable = { sf_trees > 1 } }
+		custom_trigger_tooltip = {
+			tooltip = can_unlock_second_track_special_forces_doctrine_yes
+			check_variable = { sf_trees > 1 }
+		}
+	}
+	else = {
+		custom_trigger_tooltip = {
+			tooltip = can_unlock_second_track_special_forces_doctrine_no
+			always = no
+		}
+	}
+}
+CHI_greater_game_states = { always = no }
+CHI_northern_mandate_states = { always = no }
+CHI_southern_mandate_states = { always = no }
+CZE_RUT_is_not_its_own_thing = { always = no }
+is_literally_china = { always = no }
+ROM_is_improving_relations = { always = no }
+WTT_is_chinese_country = { always = no }

@@ -1,0 +1,32 @@
+state={
+	id=182
+	name="STATE_182"
+	provinces={
+		12487 12488 12490 12491 12494 12496 12497 12498 12499 12500 12501 
+	}
+	history = {
+		owner = BAT
+		add_core_of = BAT
+		buildings = {
+			infrastructure = 2
+			arms_factory = 1
+			industrial_complex = 3
+			air_base = 1
+			12498 = {
+				naval_base = 3
+				coastal_bunker = 4
+			}
+		}
+		victory_points = { 12498 5 }
+		victory_points = { 12494 1 }
+		victory_points = { 12497 5 }
+	}
+	resources = {
+		steel = 11
+		tungsten = 29
+		chromium = 32
+	}
+	manpower=264752
+	state_category = town
+	buildings_max_level_factor=1.000
+}

@@ -1,0 +1,96 @@
+add_namespace = puppet_war
+
+# escondido, 1 dia depois da declaracao: garante que a guerra ficou so entre os dois
+country_event = {
+	id = puppet_war.1
+	hidden = yes
+	is_triggered_only = yes
+
+	immediate = {
+		if = {
+			limit = {
+				tag = KAE
+				country_exists = KAR
+			}
+			puppet_war_empire_peace_KAR = yes
+			if = {
+				limit = { NOT = { has_war_with = KAR } }
+				KAR = {
+					declare_war_on = {
+						target = KAE
+						type = take_core_state
+					}
+				}
+			}
+		}
+		if = {
+			limit = {
+				tag = MON
+				country_exists = MNR
+			}
+			puppet_war_empire_peace_MNR = yes
+		}
+	}
+}
+
+# tratado de Kashyyyk
+country_event = {
+	id = puppet_war.2
+	title = puppet_war.2.t
+	desc = puppet_war.2.d
+	picture = GFX_report_event_hologram
+	is_triggered_only = yes
+
+	option = {
+		name = puppet_war.2.a
+		trigger = { NOT = { tag = KAR } }
+	}
+	option = {
+		name = puppet_war.2.b
+		trigger = { tag = KAR }
+	}
+}
+
+# Mon Calamari livre
+country_event = {
+	id = puppet_war.3
+	title = puppet_war.3.t
+	desc = puppet_war.3.d
+	picture = GFX_report_event_hologram
+	is_triggered_only = yes
+
+	option = {
+		name = puppet_war.3.a
+		trigger = { NOT = { tag = MNR } }
+	}
+	option = {
+		name = puppet_war.3.b
+		trigger = { tag = MNR }
+	}
+}
+
+# fim da guerra: o puppet voltou
+country_event = {
+	id = puppet_war.4
+	title = puppet_war.4.t
+	desc = puppet_war.4.d
+	picture = GFX_report_event_hologram
+	is_triggered_only = yes
+
+	option = {
+		name = puppet_war.4.a
+	}
+}
+
+# comeco da guerra: o puppet luta sozinho
+country_event = {
+	id = puppet_war.5
+	title = puppet_war.5.t
+	desc = puppet_war.5.d
+	picture = GFX_report_event_hologram
+	is_triggered_only = yes
+
+	option = {
+		name = puppet_war.5.a
+	}
+}

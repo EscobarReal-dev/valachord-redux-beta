@@ -1,0 +1,31 @@
+state={
+	id=228
+	name="STATE_228"
+
+	state_category = rural
+
+	history={
+		owner = SPE
+		add_core_of = SPE
+		buildings = {
+			infrastructure = 2
+			air_base = 1
+			
+			12941 = {
+				naval_base = 1
+			}
+
+		}
+
+		victory_points = {
+			12941 5
+		}
+
+	}
+	provinces={
+		12940 12941 12942 12944 3660 12954
+	}
+	manpower=24671
+	buildings_max_level_factor=1.000
+	local_supplies=0.000
+}

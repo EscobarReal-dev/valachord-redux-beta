@@ -1,0 +1,25 @@
+ideas = {
+	country = {
+		MNR_king_on_the_throne = {
+			allowed = { always = no }
+			allowed_civil_war = { always = yes }
+			removal_cost = -1
+			picture = MON_king_lee_char
+			modifier = {
+				stability_factor = 0.2
+				war_support_factor = 0.1
+				political_power_factor = 0.1
+			}
+		}
+		MNR_fighting_beneath_the_waves = {
+			allowed = { always = no }
+			allowed_civil_war = { always = yes }
+			removal_cost = -1
+			picture = liberation_army
+			modifier = {
+				army_core_attack_factor = 0.1
+				army_core_defence_factor = 0.1
+			}
+		}
+	}
+}

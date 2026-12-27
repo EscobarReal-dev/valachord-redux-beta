@@ -1,0 +1,15 @@
+on_actions = {
+	on_startup = {
+		effect = {
+			#ryloth resource concessions
+			if = {
+				limit = {
+					has_dlc = "Man the Guns"
+				}
+				RYE = {
+					give_resource_rights = { receiver = EMP state = 47 }
+				}
+			}
+		}
+	}
+}

@@ -1,0 +1,54 @@
+characters = {	
+	VIE_capital_junta = {
+		country_leader = {
+			ideology = aristocracy
+			desc = POLITICS_JUNTA_DESC
+		}
+		name = "Capital Junta"
+		portraits = {
+			civilian = {
+				large = "gfx/leaders/VIE/capital_junta.png"
+			}
+		}
+	}
+	VIE_gredarr_tane = {
+		name = "Gredarr Tane"
+		corps_commander = {
+			skill = 2
+			attack_skill = 2
+			defense_skill = 1
+			planning_skill = 1
+			logistics_skill = 2
+		}
+	}
+	VIE_davals_orurt = {
+		name = "Davals Orurt"
+		navy_leader = {
+			skill = 1
+			attack_skill = 1
+			defense_skill = 2
+			maneuvering_skill = 1
+			coordination_skill = 1
+		}
+	}
+	VIE_A3PO = {
+		name = "A-3PO"
+		advisor = {
+			slot = political_advisor
+			idea_token = VIE_A3P0_advisor
+			ledger = civilian
+			cost = 150
+			allowed = {
+				original_tag = VIE
+			}
+			traits = {
+				droid_trait
+			}
+		}
+		portraits = {
+			civilian = {
+				small = "gfx/interface/ideas/Minister_3PO-4.png"
+			}
+		}
+	}
+}

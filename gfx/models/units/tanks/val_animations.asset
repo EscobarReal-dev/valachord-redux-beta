@@ -1,0 +1,89 @@
+##########################
+# TIE mauler
+##########################
+animation = {
+	name = "tie_mauler_idle_animation"
+	file = "tie_mauler_idle.anim"
+}
+
+animation = {
+	name = "tie_mauler_moving_animation"
+	file = "tie_mauler_moving.anim"
+}
+
+animation = {
+	name = "tie_mauler_attack_animation"
+	file = "tie_mauler_attack.anim"
+}
+
+##########################
+# TX 130
+##########################
+animation = {
+	name = "tx130_idle_animation"
+	file = "tx130_idle.anim"
+}
+
+animation = {
+	name = "tx130_moving_animation"
+	file = "tx130_moving.anim"
+}
+
+animation = {
+	name = "tx130_attack_animation"
+	file = "tx130_attack.anim"
+}
+
+##########################
+# TIE crawler
+##########################
+animation = {
+	name = "tie_crawler_idle_animation"
+	file = "tie_crawler_idle.anim"
+}
+
+animation = {
+	name = "tie_crawler_moving_animation"
+	file = "tie_crawler_moving.anim"
+}
+
+animation = {
+	name = "tie_crawler_attack_animation"
+	file = "tie_crawler_attack.anim"
+}
+
+##########################
+# T3B
+##########################
+animation = {
+	name = "t3b_idle_animation"
+	file = "t3b_idle.anim"
+}
+
+animation = {
+	name = "t3b_moving_animation"
+	file = "t3b_moving.anim"
+}
+
+animation = {
+	name = "t3b_attack_animation"
+	file = "t3b_attack.anim"
+}
+
+##########################
+# T4B
+##########################
+animation = {
+	name = "t4b_idle_animation"
+	file = "t4b_idle.anim"
+}
+
+animation = {
+	name = "t4b_moving_animation"
+	file = "t4b_moving.anim"
+}
+
+animation = {
+	name = "t4b_attack_animation"
+	file = "t4b_attack.anim"
+}

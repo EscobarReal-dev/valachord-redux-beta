@@ -1,0 +1,25 @@
+﻿l_english:
+#Decisions
+ military_affairs:0 "Military Affairs"
+ lightsaber_decision_cat:0 "A Jedi's Training"
+ lightsaber_decision_cat_desc:0 "The Force is said to run through all living beings, yet it seems some among our ranks are especially sensitive to the magic. If they are to embrace the Jedi arts, it will be the beginning of a long journey... one that could make them very powerful indeed."
+ lightsaber_seek_blade:0 "Send Hero to Build Lightsaber"
+ lightsaber_seek_blade_desc:0 "One of our heroes has recently discovered their attunement with §3the Force§!. Though their abilities are powerful, the ways of the Jedi are not complete without a lightsaber."
+ lightsaber_seeking_blade:0 "Hero's Lightsaber Pilgrimage"
+ 
+ #Flags
+ lightsaber_pilgrim:0 "Lightsaber Pilgrim"
+ lightsaber_mission:0 "[ROOT.GetFlag][ROOT.GetLeader] has already dispatched a hero on a pilgrimage"
+ any_lightsaber_mission:0 "§3The Force§! is forbidding visitors to Ilum"
+ completed_feat:0 "Completed a feat of §3the Force§!"
+ 
+ #Tooltips
+ ilum_pilgrimage:0 "Our hero will begin a §Rthree-month pilgrimage§! to §1Ilum§! in an effort to further their training and build a lightsaber"
+ 
+ #Events
+ lightsaber_pilgrimage.1.t:0 "A Successful Pilgrimage"
+ lightsaber_pilgrimage.1.d:0 "After a dangerous flight to Ilum and a long time in the subsurface caves, our valiant hero has returned with the ultimate weapon: a lightsaber. Now a full-fledged Jedi warrior, they will prove an extraordinary asset on the battlefield."
+ lightsaber_pilgrimage.1.a:0 "A new Jedi!"
+ jedi_feat.1.t:0 "[From.GetName] Performs Feat"
+ jedi_feat.1.d:0 "In a recent operation, [From.GetRank] [From.GetName] discovered [From.GetHerHis] surprisingly powerful attunement with the Force, allowing [From.GetHerHim] to extricate [From.GetHerHis] forces from a dangerous position. [From.GetHerHisCap] troops, exhilarated by their commander's abilities, will now fight twice as hard."
+ jedi_feat.1.a:0 "Excellent."

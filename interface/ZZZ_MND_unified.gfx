@@ -1,0 +1,213 @@
+spriteTypes = {
+	SpriteType = {
+		name = "GFX_goal_mandalorian_journeymen"
+		texturefile = "gfx/interface/goals/Empower_the_Journeymen.png"
+	}
+	SpriteType = {
+		name = "GFX_goal_mandalorian_police"
+		texturefile = "gfx/interface/goals/Reestablish_Policing.png"
+	}
+	SpriteType = {
+		name = "GFX_goal_imprision_mandalorians"
+		texturefile = "gfx/interface/goals/Imprison_Political_Rivals.png"
+	}
+	SpriteType = {
+		name = "GFX_goal_next_crusade"
+		texturefile = "gfx/interface/goals/The_Next_Crusade.png"
+	}
+	SpriteType = {
+		name = "GFX_goal_mandalorian_lawmen_helm"
+		texturefile = "gfx/interface/goals/Enlist_Local_Lawmen.png"
+	}
+	SpriteType = {
+		name = "GFX_goal_generic_tracking_fob"
+		texturefile = "gfx/interface/goals/Generic_Tracking_Fob.png"
+	}
+	SpriteType = {
+		name = "GFX_goal_death_watch_symbol"
+		texturefile = "gfx/interface/goals/The_Watch_Ascendant.png"
+	}
+	SpriteType = {
+		name = "GFX_goal_seize_dathomir"
+		texturefile = "gfx/interface/goals/Seize_Dathomir.png"
+	}
+	SpriteType = {
+		name = "GFX_goal_dawns_fold"
+		texturefile = "gfx/interface/goals/Dawns_Fold.png"
+	}
+	SpriteType = {
+		name = "GFX_goal_disarm_former_opponents"
+		texturefile = "gfx/interface/goals/Disarm_Former_Opponents.png"
+	}
+	SpriteType = {
+		name = "GFX_goal_pursue_fleeing_enemies"
+		texturefile = "gfx/interface/goals/Pursue_Fleeing_Enemies.png"
+	}
+	SpriteType = {
+		name = "GFX_goal_geonosis_colossuem"
+		texturefile = "gfx/interface/goals/The_Politician_Colosseum.png"
+	}		
+	SpriteType = {
+		name = "GFX_goal_bounty_hunters"
+		texturefile = "gfx/interface/goals/Bounty_Hunter_Guildsmen.png"
+	}	
+	SpriteType = {
+		name = "GFX_goal_destroy_crimson_dawn"
+		texturefile = "gfx/interface/goals/Destroy_Crimson_Dawn.png"
+	}	
+	SpriteType = {
+		name = "GFX_goal_our_own_bandits"
+		texturefile = "gfx/interface/goals/Our_Own_Bandits.png"
+	}	
+	SpriteType = {
+		name = "GFX_goal_mandalore_imperial"
+		texturefile = "gfx/interface/goals/Mandalore_Imperial.png"
+	}	
+	SpriteType = {
+		name = "GFX_goal_mandalore_rebel"
+		texturefile = "gfx/interface/goals/Mandalore_Rebel.png"
+	}			
+	SpriteType = {
+		name = "GFX_goal_mandalore_alone"
+		texturefile = "gfx/interface/goals/Mandalore_Alone.png"
+	}					
+	SpriteType = {
+		name = "GFX_goal_generic_sever_hyperlanes"
+		texturefile = "gfx/interface/goals/Generic_Sever_Hyperlanes.png"
+	}	
+	SpriteType = {
+		name = "GFX_goal_generic_senate_pod"
+		texturefile = "gfx/interface/goals/Generic_Senate_Pod1.png"
+	}				
+	SpriteType = {
+		name = "GFX_goal_guns_for_hire"
+		texturefile = "gfx/interface/goals/Guns_for_Hire.png"
+	}						
+	SpriteType = {
+		name = "GFX_goal_keldabe_kiss"
+		texturefile = "gfx/interface/goals/Keldabe_Kiss.png"
+	}					
+	SpriteType = {
+		name = "GFX_goal_mend_ancient_fued"
+		texturefile = "gfx/interface/goals/Mend_the_Ancient_Feud.png"
+	}				
+	SpriteType = {
+		name = "GFX_goal_new_sith_empire"
+		texturefile = "gfx/interface/goals/New_Sith_Empire.png"
+	}			
+	SpriteType = {
+		name = "GFX_goal_honor_and_death"
+		texturefile = "gfx/interface/goals/Honor_and_Death.png"
+	}			
+	SpriteType = {
+		name = "GFX_goal_eyeing_the_known_galaxy"
+		texturefile = "gfx/interface/goals/Eyeing_the_Known_Galaxy.png"
+	}			
+	SpriteType = {
+		name = "GFX_goal_council_of_neutral_systems"
+		texturefile = "gfx/interface/goals/Council_of_Neutral_Systems.png"
+	}			
+	SpriteType = {
+		name = "GFX_goal_confederation_of_mandalorians"
+		texturefile = "gfx/interface/goals/Confederation_of_Mandalorians.png"
+	}			
+	SpriteType = {
+		name = "GFX_goal_all_must_serve"
+		texturefile = "gfx/interface/goals/All_Must_Serve.png"
+	}			
+	SpriteType = {
+		name = "GFX_goal_mando_mercs"
+		texturefile = "gfx/interface/goals/Mando_Mercs.png"
+	}		
+	SpriteType = {
+		name = "GFX_goal_shadow_collective"
+		texturefile = "gfx/interface/goals/The_Shadow_Collective.png"
+	}		
+	SpriteType = {
+		name = "GFX_goal_march_legions_onwards"
+		texturefile = "gfx/interface/goals/March_the_Legions_Onwards.png"
+	}	
+	SpriteType = {
+		name = "GFX_goal_mandalore_stoke_civil_wars"
+		texturefile = "gfx/interface/goals/Mandalore_Stoke_Civil_Wars.png"
+	}	
+	SpriteType = {
+		name = "GFX_goal_mandalore_seize_unclaimed"
+		texturefile = "gfx/interface/goals/Seize_Unclaimed_MND.png"
+	}		
+	SpriteType = {
+		name = "GFX_goal_handcuffs_yes"
+		texturefile = "gfx/interface/goals/Handcuffs_Yes.png"
+	}	
+	SpriteType = {
+		name = "GFX_goal_handcuffs_no"
+		texturefile = "gfx/interface/goals/Handcuffs_No.png"
+	}	
+	SpriteType = {
+		name = "GFX_goal_order_of_sith"
+		texturefile = "gfx/interface/goals/Order_Of_the_Sith.png"
+	}	
+	SpriteType = {
+		name = "GFX_goal_tarre_viszla_statue"
+		texturefile = "gfx/interface/goals/Tarre_Viszla_Statue.png"
+	}	
+	SpriteType = {
+		name = "GFX_goal_spirit_of_watch"
+		texturefile = "gfx/interface/goals/Spirit_of_Watch.png"
+	}	
+
+	### BUSTS ###
+
+	SpriteType = {
+		name = "GFX_goal_heroes_of_old"
+		texturefile = "gfx/interface/goals/Heroes_of_Old.png"
+	}
+	SpriteType = {
+		name = "GFX_goal_fenn_shysa_bust"
+		texturefile = "gfx/interface/goals/The_Protector_of_Honor.png"
+	}
+	SpriteType = {
+		name = "GFX_goal_vera_beroya_bust"
+		texturefile = "gfx/interface/goals/The_Young_Warrior.png"
+	}		
+	SpriteType = {
+		name = "GFX_goal_chopaa_bust"
+		texturefile = "gfx/interface/goals/Chopaa_Bust.png"
+	}	
+
+	############################# 
+	### Infant Republic Icons ###
+	#############################
+
+	SpriteType = {
+		name = "GFX_goal_the_infant_republic"
+		texturefile = "gfx/interface/goals/The_Infant_Republic.png"
+	}
+	SpriteType = {
+		name = "GFX_goal_the_infant_republic_shysa"
+		texturefile = "gfx/interface/goals/The_Infant_Republic_Shysa.png"
+	}
+	SpriteType = {
+		name = "GFX_goal_the_infant_republic_vera"
+		texturefile = "gfx/interface/goals/The_Infant_Republic_Vera.png"
+	}
+	SpriteType = {
+		name = "GFX_goal_the_infant_republic_wren"
+		texturefile = "gfx/interface/goals/The_Infant_Republic_Wren.png"
+	}
+	SpriteType = {
+		name = "GFX_goal_the_infant_republic_kryze"
+		texturefile = "gfx/interface/goals/The_Infant_Republic_Kryze.png"
+	}
+
+
+	# spirits #
+
+	spriteType = {
+		name = "GFX_idea_spirit_of_crusade"
+		texturefile = "gfx/interface/ideas/MND/Spirit_of_Crusade.png"
+	}
+
+	# BOP
+
+}

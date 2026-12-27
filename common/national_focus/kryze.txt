@@ -1,0 +1,856 @@
+focus_tree = {
+	id = kryze
+	
+	country = {
+		factor = 0
+		modifier = {
+			add = 50
+			tag = KLV
+		}
+	}
+	continuous_focus_position = {
+		x = 80
+		y = 1800
+	}
+
+    ###   POLITICAL BRANCH   ###
+
+	focus = {
+		id = KLV_last_of_the_lineage
+		icon = GFX_goal_the_last_kryze
+		x = 4
+		y = 0
+		cost = 8
+		search_filters = { FOCUS_FILTER_POLITICAL }
+
+		ai_will_do = {
+			factor = 500
+		}
+		
+		available = {
+		}
+		
+		completion_reward = {
+			add_political_power = 150
+		}
+	}
+
+	focus = {
+		id = KLV_denounce_clan_saxon
+		icon = GFX_goal_flag_burning_empire
+		x = 0
+		y = 1
+		cost = 8
+		search_filters = { FOCUS_FILTER_POLITICAL }
+		relative_position_id = KLV_last_of_the_lineage
+
+        prerequisite = { focus = KLV_last_of_the_lineage }
+
+		ai_will_do = {
+			factor = 500
+		}
+		
+		available = {
+		}
+		
+		completion_reward = {
+			add_stability = 0.1
+			add_war_support = 0.1
+			every_country = {
+				limit = {
+					tag = MDP
+				}
+				country_event = { id = mandalore_clan_kryze_denounce_clan_saxon.1 hours = 6 }
+				effect_tooltip = {
+					add_timed_idea = {
+						idea = KLV_kryzes_defiance
+						days = 730
+					}
+				}
+			}
+		}
+	}
+
+	focus = {
+		id = KLV_satines_old_friends
+		icon = GFX_goal_satines_old_friends
+		x = -1
+		y = 2
+		cost = 8
+		search_filters = { FOCUS_FILTER_MANDALORIAN_LEGITIMACY }
+		relative_position_id = KLV_last_of_the_lineage
+
+        prerequisite = { focus = KLV_denounce_clan_saxon }
+
+		ai_will_do = {
+			factor = 500
+		}
+		
+		available = {
+		}
+		
+		completion_reward = {
+			add_ideas = KLV_pacifist_allies
+			every_state = {
+				limit = {
+					state = 252
+				}
+				BUILD_FACTORIES_INFRASTRUCTURE_2_STATE_DECMOD = yes
+				add_building_construction = {
+					type = naval_base
+					province = 13116
+					level = 1
+					instant_build = yes
+				}
+			}
+			add_power_balance_value = {
+				id = KLV_LEGIT_power_balance
+				value = 0.05
+			}
+		}
+	}
+
+	focus = {
+		id = KLV_align_viszlas_holdouts
+		icon = GFX_goal_viszlas_holdouts
+		x = 1
+		y = 2
+		cost = 8
+		search_filters = { FOCUS_FILTER_MANPOWER }
+		relative_position_id = KLV_last_of_the_lineage
+
+        prerequisite = { focus = KLV_denounce_clan_saxon }
+
+		ai_will_do = {
+			factor = 500
+		}
+		
+		available = {
+		}
+		
+		completion_reward = {
+			add_ideas = KLV_deathwatch_holdouts
+			
+			if = {
+				limit = {
+					NOT = {
+						has_tech = marines
+					}
+				}
+				set_technology = {
+					marines = 1
+				}
+			}
+			custom_effect_tooltip = KLV_align_viszlas_holdouts_unit_reward_tooltip
+			hidden_effect = {
+				division_template = {
+					name = "Death Watch Remnants"
+					division_names_group = KLV_INF_01
+
+					regiments = {
+						marine = { x = 0 y = 0 }
+						marine = { x = 0 y = 1 }
+						marine = { x = 0 y = 2 }
+						marine = { x = 0 y = 3 }
+						
+						marine = { x = 1 y = 0 }
+						marine = { x = 1 y = 1 }
+						marine = { x = 1 y = 2 }
+						marine = { x = 1 y = 3 }
+					}
+					support = {
+						recon = { x = 0 y = 0 }
+					}
+				}
+				capital_scope = {
+					create_unit = {
+						division = "division_template = \"Death Watch Remnants\" start_experience_factor = 0.5 start_equipment_factor = 1"
+						owner = ROOT
+						#prioritize_location = province_id # optional
+						count = 1
+					}
+				}
+			}
+		}
+	}
+
+	focus = {
+		id = KLV_coffers_of_kalevala
+		icon = GFX_goal_generic_credits
+		x = -2
+		y = 3
+		cost = 8
+		search_filters = { FOCUS_FILTER_INDUSTRY }
+		relative_position_id = KLV_last_of_the_lineage
+
+        prerequisite = { focus = KLV_satines_old_friends }
+
+		ai_will_do = {
+			factor = 500
+		}
+		
+		available = {
+		}
+		
+		completion_reward = {
+			add_ideas = KLV_mandalores_treasures
+			BUILD_FACTORIES_CIVILIAN_2_DECMOD = yes
+		}
+	}
+
+	focus = {
+		id = KLV_owls_in_the_night
+		icon = GFX_goal_test_governors_men
+		x = 0
+		y = 3
+		cost = 8
+		search_filters = { FOCUS_FILTER_MANDALORIAN_LEGITIMACY FOCUS_FILTER_ANNEXATION FOCUS_FILTER_MANPOWER }
+		relative_position_id = KLV_last_of_the_lineage
+
+        prerequisite = { focus = KLV_satines_old_friends }
+        prerequisite = { focus = KLV_align_viszlas_holdouts }
+
+		ai_will_do = {
+			factor = 500
+		}
+		
+		available = {
+			has_army_manpower = {
+				size > 99999
+			}
+			has_political_power > 199
+			has_country_flag = can_civil_war
+			NOT = {
+				has_global_flag = mandalore_provoked
+			}
+		}
+		
+		completion_reward = {
+			set_global_flag = mandalore_provoked
+			add_power_balance_value = {
+				id = KLV_LEGIT_power_balance
+				value = 0.15
+			}
+			add_political_power = -200
+			add_ideas = vode_an
+		}
+	}
+
+	focus = {
+		id = KLV_remember_the_princess
+		icon = GFX_goal_remember_the_princess
+		x = 2
+		y = 3
+		cost = 8
+		search_filters = { FOCUS_FILTER_POLITICAL }
+		relative_position_id = KLV_last_of_the_lineage
+
+        prerequisite = { focus = KLV_align_viszlas_holdouts }
+
+		ai_will_do = {
+			factor = 500
+		}
+		
+		available = {
+		}
+		
+		completion_reward = {
+			every_country = {
+				limit = {
+					OR = {
+						tag = CRD
+						tag = GRG
+					}
+				}
+				add_timed_idea = {
+					idea = KLV_kryze_loyalists
+					days = 365
+				}
+				country_event = { id = mandalore_clan_kryze_loyalists.1 hours = 6 }
+			}
+			add_timed_idea = {
+				idea = KLV_defector_influx
+				days = 365
+			}
+		}
+	}
+
+	focus = {
+		id = KLV_restore_kryze_castle
+		icon = GFX_goal_castle_kryze
+		x = -3
+		y = 4
+		cost = 8
+		search_filters = { FOCUS_FILTER_MANPOWER }
+		relative_position_id = KLV_last_of_the_lineage
+
+        prerequisite = { focus = KLV_coffers_of_kalevala }
+
+		ai_will_do = {
+			factor = 500
+		}
+		
+		available = {
+		}
+		
+		completion_reward = {
+			every_state = {
+				limit = {
+					state = 252
+				}
+				BUILD_FACTORIES_AA_2_STATE_DECMOD = yes
+				if = {
+					limit = {
+						ROOT = { has_tech = radio_detection }
+						radar_station < 5
+					}
+					add_building_construction = {
+						type = radar_station
+						level = 1
+						instant_build = yes
+					}
+				}
+				add_building_construction = {
+					type = bunker
+					province = {
+						all_provinces = yes
+						limit_to_victory_point = yes
+					}
+					level = 2
+					instant_build = yes
+				}
+				add_building_construction = {
+					type = bunker
+					province = {
+						all_provinces = yes
+						limit_to_supply_node = yes
+					}
+					level = 1
+					instant_build = yes
+				}
+				
+				add_building_construction = {
+					type = coastal_bunker
+					province = {
+						all_provinces = yes
+						limit_to_naval_base = yes
+					}
+					level = 1
+					instant_build = yes
+				}
+				add_building_construction = {
+					type = coastal_bunker
+					province = {
+						all_provinces = yes
+						limit_to_naval_base = yes
+					}
+					level = 1
+					instant_build = yes
+				}
+			}
+			add_manpower = 5000
+		}
+	}
+
+	focus = {
+		id = KLV_privateers_of_the_watch
+		icon = GFX_goal_privateers_of_the_watch
+		x = -1
+		y = 4
+		cost = 8
+		search_filters = {  }
+		relative_position_id = KLV_last_of_the_lineage
+
+        prerequisite = { focus = KLV_coffers_of_kalevala }
+
+		ai_will_do = {
+			factor = 500
+		}
+		
+		available = {
+		}
+		
+		completion_reward = {
+			if = {
+				limit = {
+					has_dlc = "Man the Guns"
+				}
+				create_ship = {
+					type = ship_hull_cruiser_1
+					equipment_variant = "Kiltirin Class"
+					creator = ROOT
+					name = "Arson"
+				}
+				create_ship = {
+					type = ship_hull_cruiser_1
+					equipment_variant = "Kiltirin Class"
+					creator = ROOT
+					name = "Transgressor"
+				}
+				
+				create_ship = {
+					type = ship_hull_light_1
+					equipment_variant = "Crusader Class"
+					creator = ROOT
+					name = "Blood Duelist"
+				}
+				create_ship = {
+					type = ship_hull_light_1
+					equipment_variant = "Crusader Class"
+					creator = ROOT
+					name = "Kalevala"
+				}
+				
+				create_ship = {
+					type = ship_hull_submarine_1
+					equipment_variant = "YT-1300 Freighter"
+					creator = ROOT
+					name = "Beskar Talon"
+				}
+				create_ship = {
+					type = ship_hull_submarine_1
+					equipment_variant = "YT-1300 Freighter"
+					creator = ROOT
+					name = "Frontier Hawk"
+				}
+				create_ship = {
+					type = ship_hull_submarine_1
+					equipment_variant = "YT-1300 Freighter"
+					creator = ROOT
+					name = "Goldhawk"
+				}
+				create_ship = {
+					type = ship_hull_submarine_1
+					equipment_variant = "YT-1300 Freighter"
+					creator = ROOT
+					name = "Ravager's Crest"
+				}
+				create_ship = {
+					type = ship_hull_submarine_1
+					equipment_variant = "YT-1300 Freighter"
+					creator = ROOT
+					name = "Resol'nare"
+				}
+			}
+			else = {
+				add_equipment_production = {
+					equipment = {
+						type = destroyer_1
+						creator = ROOT
+					}
+					requested_factories = 1
+					progress = 0.8
+					amount = 2
+				}
+				add_equipment_production = {
+					equipment = {
+						type = light_cruiser_1
+						creator = ROOT
+					}
+					requested_factories = 1
+					progress = 0.8
+					amount = 2
+				}
+				add_equipment_production = {
+					equipment = {
+						type = submarine_1
+						creator = ROOT
+					}
+					requested_factories = 1
+					progress = 0.8
+					amount = 5
+				}
+			}
+			
+			add_equipment_to_stockpile = {
+				type = convoy
+				amount = 30
+			}
+			if = {
+				limit = {
+					has_dlc = "Man the Guns"
+				}
+				set_technology = {
+					mtg_landing_craft = 1
+				}
+				add_equipment_to_stockpile = {
+					type = floating_harbor_equipment
+					amount = 1
+				}
+			}
+		}
+	}
+
+	focus = {
+		id = KLV_seek_the_warriors_death
+		icon = GFX_goal_seek_warriors_death
+		x = 1
+		y = 4
+		cost = 8
+		search_filters = { FOCUS_FILTER_MANPOWER }
+		relative_position_id = KLV_last_of_the_lineage
+
+        prerequisite = { focus = KLV_remember_the_princess }
+
+		ai_will_do = {
+			factor = 500
+		}
+		
+		available = {
+		}
+		
+		completion_reward = {
+			custom_effect_tooltip = KLV_seek_the_warriors_death_unit_reward_1_tooltip
+			custom_effect_tooltip = KLV_seek_the_warriors_death_unit_reward_2_tooltip
+			add_manpower = 10000
+			hidden_effect = {
+				division_template = {
+					name = "Kryze Bannermen"
+					division_names_group = KLV_MIL_01
+
+					regiments = {
+						militia = { x = 0 y = 0 }
+						militia = { x = 0 y = 1 }
+						militia = { x = 0 y = 2 }
+						
+						militia = { x = 1 y = 0 }
+						militia = { x = 1 y = 1 }
+						militia = { x = 1 y = 2 }
+					}
+					support = {
+						recon = { x = 0 y = 0 }
+					}
+				}
+				random_core_state = {
+					prioritize = { 252 }
+					limit = {
+						is_controlled_by = ROOT
+					}
+					create_unit = {
+						division = "division_template = \"Kryze Bannermen\" start_experience_factor = 0.3 start_equipment_factor = 1"
+						owner = ROOT
+						#prioritize_location = province_id # optional
+						count = 5
+					}
+				}
+				
+				division_template = {
+					name = "Kryze Regulars"
+					division_names_group = KLV_INF_01
+
+					regiments = {
+						infantry = { x = 0 y = 0 }
+						infantry = { x = 0 y = 1 }
+						infantry = { x = 0 y = 2 }
+						infantry = { x = 0 y = 3 }
+						
+						infantry = { x = 1 y = 0 }
+						infantry = { x = 1 y = 1 }
+						infantry = { x = 1 y = 2 }
+						infantry = { x = 1 y = 3 }
+					}
+					support = {
+						recon = { x = 0 y = 0 }
+					}
+				}
+				random_core_state = {
+					prioritize = { 252 }
+					limit = {
+						is_controlled_by = ROOT
+					}
+					create_unit = {
+						division = "division_template = \"Kryze Regulars\" start_experience_factor = 0.3 start_equipment_factor = 1"
+						owner = ROOT
+						#prioritize_location = province_id # optional
+						count = 1
+					}
+				}
+			}
+		}
+	}
+
+	focus = {
+		id = KLV_jetpack_lightning_raid
+		icon = GFX_goal_generic_jetpack
+		x = 3
+		y = 4
+		cost = 8
+		search_filters = { FOCUS_FILTER_MANPOWER }
+		relative_position_id = KLV_last_of_the_lineage
+
+        prerequisite = { focus = KLV_remember_the_princess }
+
+		ai_will_do = {
+			factor = 500
+		}
+		
+		available = {
+		}
+		
+		completion_reward = {
+			if = {
+				limit = {
+					has_dlc = "Gotterdammerung"
+				}
+				custom_effect_tooltip = KLV_unlocks_nite_owl_raid_tt
+			}
+			if = {
+				limit = {
+					NOT = {
+						has_tech = paratroopers
+					}
+				}
+				set_technology = {
+					paratroopers = 1
+				}
+			}
+			custom_effect_tooltip = KLV_jetpack_lightning_raid_unit_reward_tooltip
+			hidden_effect = {
+				division_template = {
+					name = "Kryze Jet-Assault Troops"
+					division_names_group = KLV_PAR_01
+
+					regiments = {
+						paratrooper = { x = 0 y = 0 }
+						paratrooper = { x = 0 y = 1 }
+						paratrooper = { x = 0 y = 2 }
+						paratrooper = { x = 0 y = 3 }
+						
+						paratrooper = { x = 1 y = 0 }
+						paratrooper = { x = 1 y = 1 }
+						paratrooper = { x = 1 y = 2 }
+						paratrooper = { x = 1 y = 3 }
+					}
+					support = {
+						recon = { x = 0 y = 0 }
+					}
+				}
+				capital_scope = {
+					create_unit = {
+						division = "division_template = \"Kryze Jet-Assault Troops\" start_experience_factor = 0.3 start_equipment_factor = 1"
+						owner = ROOT
+						#prioritize_location = province_id # optional
+						count = 1
+					}
+				}
+			}
+			set_country_flag = KLV_nite_owl_raids_unlocked
+		}
+	}
+
+	focus = {
+		id = KLV_fulcrum_links
+		icon = GFX_goal_organas_network
+		x = -2
+		y = 5
+		cost = 8
+		search_filters = { FOCUS_FILTER_MANDALORIAN_LEGITIMACY }
+		relative_position_id = KLV_last_of_the_lineage
+
+        prerequisite = { focus = KLV_restore_kryze_castle }
+        prerequisite = { focus = KLV_privateers_of_the_watch }
+
+		ai_will_do = {
+			factor = 500
+		}
+		
+		available = {
+		}
+		
+		completion_reward = {
+			add_ideas = KLV_tanos_assistance
+			add_power_balance_value = {
+				id = KLV_LEGIT_power_balance
+				value = 0.05
+			}
+		}
+	}
+
+	focus = {
+		id = KLV_darksaber_reclamation
+		icon = GFX_goal_generic_darksaber
+		x = 0
+		y = 5
+		cost = 8
+		search_filters = { FOCUS_FILTER_POLITICAL }
+		relative_position_id = KLV_last_of_the_lineage
+
+        prerequisite = { focus = KLV_privateers_of_the_watch }
+        prerequisite = { focus = KLV_seek_the_warriors_death }
+
+		ai_will_do = {
+			factor = 500
+		}
+		
+		available = {
+		}
+		
+		completion_reward = {
+			add_timed_idea = {
+				idea = KLV_darksaber_reclamation
+				days = 730
+			}
+			custom_effect_tooltip = KLV_darksaber_reclamation_decisions_tooltip
+		}
+	}
+
+	focus = {
+		id = KLV_countess_overtures
+		icon = GFX_goal_countess_overtures
+		x = 2
+		y = 5
+		cost = 8
+		search_filters = {  }
+		relative_position_id = KLV_last_of_the_lineage
+
+        prerequisite = { focus = KLV_seek_the_warriors_death }
+        prerequisite = { focus = KLV_jetpack_lightning_raid }
+
+		ai_will_do = {
+			factor = 500
+		}
+		
+		available = {
+		}
+		
+		completion_reward = {
+			if = {
+				limit = {
+					KWN = {
+						exists = yes
+					}
+				}
+				
+			}
+			else = {
+				251 = {
+					add_dynamic_modifier = {
+						modifier = KLV_push_for_krownest
+						scope = ROOT
+					}
+				}
+				add_state_core = 251
+			}
+			custom_effect_tooltip = KLV_overtures_tt
+		}
+	}
+
+	focus = {
+		id = KLV_kryze_apart
+		icon = GFX_goal_bo_katan_bust
+		x = -1
+		y = 6
+		cost = 8
+		search_filters = { FOCUS_FILTER_RESEARCH FOCUS_FILTER_INDUSTRY }
+		relative_position_id = KLV_last_of_the_lineage
+
+        prerequisite = { focus = KLV_fulcrum_links }
+        prerequisite = { focus = KLV_darksaber_reclamation }
+
+        mutually_exclusive = { focus = KLV_favor_repaid }
+
+		ai_will_do = {
+			base = 0
+			modifier = {
+				add = 20
+				has_game_rule = {
+					rule = KLV_ai_behavior
+					option = DEFAULT
+				}
+			}
+		}
+		
+		available = {
+		}
+		
+		completion_reward = {
+			add_ideas = KLV_kryze_autarky
+			add_research_slot = 1
+			set_country_flag = MANDO_KLV_neutral_path
+		}
+	}
+
+	focus = {
+		id = KLV_favor_repaid
+		icon = GFX_goal_favor_repaid
+		x = 1
+		y = 6
+		cost = 8
+		search_filters = { FOCUS_FILTER_POLITICAL FOCUS_FILTER_RESEARCH }
+		relative_position_id = KLV_last_of_the_lineage
+
+        prerequisite = { focus = KLV_countess_overtures }
+        prerequisite = { focus = KLV_darksaber_reclamation }
+
+        mutually_exclusive = { focus = KLV_kryze_apart }
+
+		ai_will_do = {
+			base = 0
+			modifier = {
+				add = 20
+				has_game_rule = {
+					rule = KLV_ai_behavior
+					option = REPUBLICAN
+				}
+			}
+		}
+		
+		available = {
+		}
+		
+		completion_reward = {
+			add_ideas = KLV_republic_nostalgia
+			add_research_slot = 1
+			set_country_flag = MANDO_KLV_republican_path
+			set_politics = {
+				ruling_party = republican
+				elections_allowed = no
+			}
+			set_country_leader_ideology = republican_subtype
+			add_popularity = {
+				ideology = republican
+				popularity = 0.4
+			}
+			add_country_leader_role = {
+				character = KLV_bo_katan
+				country_leader = {
+					ideology = republican_subtype
+					traits = {  }
+					desc = POLITICS_BOKATAN_DESC
+				} 
+				promote_leader = yes
+			}
+		}
+	}
+
+	focus = {
+		id = KLV_sisters_bid
+		icon = GFX_goal_rise_of_the_mandalorians
+		x = 0
+		y = 7
+		cost = 8
+		search_filters = { FOCUS_FILTER_POLITICAL }
+		relative_position_id = KLV_last_of_the_lineage
+
+        prerequisite = { focus = KLV_kryze_apart focus = KLV_favor_repaid }
+
+		ai_will_do = {
+			factor = 1000
+		}
+		
+		available = {
+			has_country_flag = mandalore_formed
+		}
+		
+		completion_reward = {
+			add_ideas = KLV_succession_upheld
+			load_focus_tree = united_mandalore
+		}
+	}
+
+    ################################################
+    ###   PASTE IN GENERIC BRANCHES WHEN CODED   ###
+    ################################################
+	shared_focus = mandalorian_generic_disciplining_the_marauders
+	shared_focus = mandalorian_generic_restore_the_ancient_fleet
+}

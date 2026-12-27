@@ -1,0 +1,24 @@
+state={
+	id=12
+	name="STATE_12"
+	provinces={
+		795 
+	}
+	history = {
+		owner = EMP
+		add_core_of = EMP
+		buildings = {
+			infrastructure = 3
+			air_base = 4
+
+			795 = {
+				naval_base = 8
+				coastal_bunker = 8
+			}
+		}
+		victory_points = { 795 15 }
+	}
+	manpower=1023
+	state_category=enclave
+	buildings_max_level_factor=1.000
+}

@@ -1,0 +1,539 @@
+add_namespace = ryloth
+
+country_event = {
+	id = ryloth.1
+	title = ryloth.1.t
+	desc = ryloth.1.d
+	picture = GFX_report_event_hutt
+	
+	fire_only_once = yes
+	is_triggered_only = yes
+	
+	option = {
+		name = ryloth.1.a
+	}
+}
+
+country_event = {
+	id = ryloth.2
+	title = ryloth.2.t
+	desc = ryloth.2.d
+	picture = GFX_report_event_hutt
+	
+	fire_only_once = yes
+	is_triggered_only = yes
+	
+	option = {
+		name = ryloth.2.a
+	}
+}
+
+#A Dangerous Gambit
+country_event = {
+	id = ryloth.3
+	title = ryloth.3.t
+	desc = ryloth.3.d
+	picture = GFX_report_event_hutt
+	
+	fire_only_once = yes
+	is_triggered_only = yes
+	
+	option = {
+		name = ryloth.3.a
+		
+		add_war_support = 0.2
+		add_stability = -0.15
+		
+		set_power_balance = {
+			id = RYL_power_balance
+			left_side = RYL_taa_side # will keep the last set side if not specified
+			right_side = RYL_cham_side # will keep the last set side if not specified
+			set_default = yes # whether or not to reset the power balance to the initial value, default = no
+		}
+		hidden_effect = {
+			EMP = {
+				country_event = {
+					id = ryloth.9
+				}
+			}
+		}
+	}
+}
+
+#Ryloth - Win
+country_event = {
+	id = ryloth.4
+	title = ryloth.4.t
+	desc = ryloth.4.d
+	picture = GFX_report_event_hutt
+	
+	fire_only_once = yes
+	is_triggered_only = yes
+	
+	option = {
+		name = ryloth.4.a
+	}
+}
+
+#Ryloth - Lose
+country_event = {
+	id = ryloth.5
+	title = ryloth.5.t
+	desc = ryloth.5.d
+	picture = GFX_report_event_hutt
+	
+	fire_only_once = yes
+	is_triggered_only = yes
+	
+	option = {
+		name = ryloth.5.a
+		
+		
+	}
+}
+
+#Ryloth - Cancel
+country_event = {
+	id = ryloth.6
+	title = ryloth.6.t
+	desc = ryloth.6.d
+	picture = GFX_report_event_hutt
+	
+	fire_only_once = yes
+	is_triggered_only = yes
+	
+	option = {
+		name = ryloth.6.a
+		
+		
+	}
+}
+
+#Request More Autonomy
+country_event = {
+	id = ryloth.7
+	title = ryloth.7.t
+	desc = ryloth.7.d
+	picture = GFX_report_event_hutt
+	
+	fire_only_once = yes
+	is_triggered_only = yes
+	
+	option = {
+		name = ryloth.7.a
+		
+		set_autonomy = {
+			target = RYE
+			autonomy_state = autonomy_authority
+		}
+		
+		hidden_effect = {
+			RYL = {
+				country_event = {
+					id = ryloth.8
+				}
+			}
+		}
+		
+		ai_chance = {
+			factor = 1
+		}
+	}
+	
+	option = {
+		name = ryloth.7.b
+		
+		ai_chance = {
+			factor = 0
+		}
+	}
+}
+
+#Request More Autonomy - RYLOTH RECEIVE
+country_event = {
+	id = ryloth.8
+	title = ryloth.8.t
+	desc = ryloth.8.d
+	picture = GFX_report_event_hutt
+	
+	fire_only_once = yes
+	is_triggered_only = yes
+	
+	option = {
+		name = ryloth.8.a
+		
+		
+	}
+}
+
+#A Dangerous Gambit
+country_event = {
+	id = ryloth.9
+	title = ryloth.9.t
+	desc = ryloth.9.d
+	picture = GFX_report_event_hutt
+	
+	fire_only_once = yes
+	is_triggered_only = yes
+	
+	option = {
+		name = ryloth.9.a
+
+		add_stability = -0.05
+		RYE = {
+			add_stability = -0.10
+			retire_country_leader = yes
+			add_country_leader_role = {
+				character = RYE_orn_free_taa
+				promote_leader = yes
+				country_leader = {
+					ideology = imperial_subtype
+					desc = "POLITICS_TAA_DESC"
+					traits = {  }
+				}
+			}
+		}
+		
+		ai_chance = {
+			factor = 1
+		}
+	}
+	option = {
+		name = ryloth.9.b
+		
+		add_stability = -0.1
+		RYE = {
+			add_stability = -0.2
+		}
+		
+		ai_chance = {
+			factor = 0
+		}
+	}
+}
+
+#Request Investment
+country_event = {
+	id = ryloth.10
+	title = ryloth.10.t
+	desc = ryloth.10.d
+	picture = GFX_report_event_generic_industry
+
+	is_triggered_only = yes
+	
+	option = {
+		name = ryloth.10.a
+		
+		RYL = {
+			add_offsite_building = { type = industrial_complex level = 1 }
+		}
+		
+		add_political_power = -50
+		
+		hidden_effect = {
+			RYL = {
+				country_event = {
+					id = ryloth.11
+					days = 2
+				}
+			}
+		}
+		
+		ai_chance = {
+			factor = 1
+			modifier = {
+				factor = 9
+				tag = ALD
+			}
+		}
+	}
+	option = {
+		name = ryloth.10.b
+		
+		hidden_effect = {
+			RYL = {
+				country_event = {
+					id = ryloth.12
+					days = 2
+				}
+			}
+		}
+		
+		ai_chance = {
+			factor = 1
+		}
+	}
+}
+
+#Request Investment - ACCEPTED
+country_event = {
+	id = ryloth.11
+	title = ryloth.11.t
+	desc = ryloth.11.d
+	picture = GFX_report_event_generic_industry
+	
+	fire_only_once = yes
+	is_triggered_only = yes
+	
+	option = {
+		name = ryloth.11.a
+		
+		effect_tooltip = {
+			RYL = {
+				add_offsite_building = { type = industrial_complex level = 1 }
+			}
+		}
+		
+		ai_chance = {
+			factor = 1
+		}
+	}
+}
+
+#Request Investment - DECLINED
+country_event = {
+	id = ryloth.12
+	title = ryloth.12.t
+	desc = ryloth.12.d
+	picture = GFX_report_event_generic_industry
+	
+	fire_only_once = yes
+	is_triggered_only = yes
+	
+	option = {
+		name = ryloth.12.a
+		
+		ai_chance = {
+			factor = 1
+		}
+	}
+}
+
+#Fate of Ryloth
+country_event = {
+	id = ryloth.13
+	title = ryloth.13.t
+	desc = ryloth.13.d
+	picture = GFX_report_event_generic_industry
+	
+	fire_only_once = yes
+	is_triggered_only = yes
+	
+	option = {
+		name = ryloth.13.a
+		
+		ALD = {
+			add_to_faction = RYL
+		}
+		
+		ai_chance = {
+			factor = 4
+		}
+	}
+	option = {
+		name = ryloth.13.b
+		
+		set_truce = {
+			target = EMP
+			days = 1460
+		}
+		
+		ai_chance = {
+			factor = 6
+		}
+	}
+}
+
+#Imperial Retreat from Ryloth
+country_event = {
+	id = ryloth.14
+	title = ryloth.14.t
+	desc = ryloth.14.d
+	picture = GFX_report_event_generic_industry
+	
+	fire_only_once = yes
+	is_triggered_only = yes
+	
+	immediate = {
+		hidden_effect = {
+			if = {
+				limit = { EMP = { has_war_with = RYL } }
+				EMP = {
+					white_peace = RYL
+				}
+			}
+			#if = {
+			#	limit = { RYE = { has_war_with = RYL } }
+			#	RYE = {
+			#		white_peace = RYL
+			#	}
+			#}
+			
+			RYL = {
+				transfer_state = 47
+				transfer_state = 48
+				transfer_state = 244
+				transfer_state = 245
+				transfer_state = 49
+				country_event = {
+					id = mimban.2
+				}
+				news_event = {
+					id = valachord.17
+				}
+			}
+		}
+	}
+	
+	option = {
+		name = ryloth.14.a
+		
+		effect_tooltip = {
+			custom_effect_tooltip = ryloth_withdrawal
+			RYL = {
+				transfer_state = 47
+				transfer_state = 48
+				transfer_state = 244
+				transfer_state = 245
+				transfer_state = 49
+			}
+		}
+	}
+}
+
+#Tales of the Jedi
+country_event = {
+	id = ryloth.15
+	title = ryloth.15.t
+	desc = ryloth.15.d
+	picture = GFX_report_event_generic_industry
+	
+	fire_only_once = yes
+	is_triggered_only = yes
+	
+	option = {
+		name = ryloth.15.a
+		
+		ai_chance = {
+			factor = 1
+		}
+	}
+}
+
+
+#Asks For Ferrix
+country_event = {
+	id = ryloth.16
+	title = ryloth.16.t
+	desc = ryloth.16.d
+	picture = GFX_report_event_generic_industry
+	
+	fire_only_once = yes
+	is_triggered_only = yes
+	
+	option = {
+		name = ryloth.16.a
+		RYE = {
+			country_event = {
+				id = ryloth.18
+				days = 5
+			}
+			transfer_state = 214
+		}
+		
+		ai_chance = {
+			factor = 10
+		}
+	}
+	option = {
+		name = ryloth.16.b
+		
+		RYE = {
+			country_event = {
+				id = ryloth.19
+				days = 5
+			}
+		}
+		ai_chance = {
+			factor = 0
+		}
+	}
+}
+
+
+#Askes For Morlana
+country_event = {
+	id = ryloth.17
+	title = ryloth.17.t
+	desc = ryloth.17.d
+	picture = GFX_report_event_generic_industry
+	
+	fire_only_once = yes
+	is_triggered_only = yes
+	
+	option = {
+		name = ryloth.17.a
+		RYE = {
+			country_event = {
+				id = ryloth.18
+				days = 5
+			}
+			transfer_state = 213
+		}
+		ai_chance = {
+			factor = 10
+		}
+	}
+	option = {
+		name = ryloth.17.b
+		RYE = {
+			country_event = {
+				id = ryloth.19
+				days = 5
+			}
+		}
+		ai_chance = {
+			factor = 0
+		}
+	}
+}
+
+#Yes
+country_event = {
+	id = ryloth.18
+	title = ryloth.18.t
+	desc = ryloth.18.d
+	picture = GFX_report_event_generic_peaceful_annexation
+	
+	fire_only_once = yes
+	is_triggered_only = yes
+	
+	option = {
+		name = ryloth.18.a
+		
+		ai_chance = {
+			factor = 10
+		}
+		
+	}
+}
+
+#Nope
+country_event = {
+	id = ryloth.19
+	title = ryloth.19.t
+	desc = ryloth.19.d
+	picture = GFX_report_event_election_vote
+	
+	fire_only_once = yes
+	is_triggered_only = yes
+	
+	option = {
+		name = ryloth.19.a
+		
+		ai_chance = {
+			factor = 10
+		}
+		
+	}
+}

@@ -1,0 +1,22 @@
+state={
+	id=4
+	name="STATE_4"
+	provinces={
+		95 129 200 442 521 746 820 871 998 1304 1322 
+	}
+	state_category = megalopolis
+	history = {
+		owner = EMP
+		buildings = {
+			infrastructure = 1
+		}
+		add_dynamic_modifier = { modifier = EMP_city_in_darkness }
+		victory_points = { 820 20 }
+		victory_points = { 871 5 }
+		victory_points = { 200 5 }
+		victory_points = { 442 10 }
+	}
+	
+	manpower=148168315
+	buildings_max_level_factor=1.000
+}

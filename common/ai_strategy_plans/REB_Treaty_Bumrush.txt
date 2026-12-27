@@ -1,0 +1,33 @@
+REB_treaty_strategy_plan = {
+	name = "Rebel Corellian Treaty rush"
+	desc = "Forces the AI to rush for the Corellian treaty so they don't get caught with their pants down"
+	
+	allowed = {
+		original_tag = ALD
+	}
+	
+	enable = {
+		has_cosmetic_tag = REB_alliance
+	}
+	abort = {
+		has_completed_focus = REB_corellian_treaty
+	}
+	
+	ai_national_focuses = {
+		REB_establish_provisional_council
+		REB_diplomatic_envoys
+		REB_establish_research_division
+		REB_declaration_of_rebellion
+		REB_alliance_civil_government
+		REB_establish_trade_networks
+		REB_rebel_governors
+		REB_corellian_treaty
+	}
+	
+	weight = {
+		factor = 3.0
+		modifier = {
+			factor = 1.0
+		}
+	}
+}

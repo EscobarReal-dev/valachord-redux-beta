@@ -1,0 +1,27 @@
+state={
+	id=143
+	name="STATE_143"
+	provinces={
+		243 300 749 787 881 1261 1275 1288 
+	}
+	resources = {
+		rubber = 18
+		aluminium = 2
+	}
+	history = {
+		owner = KAE
+		add_core_of = KAR
+		buildings = {
+			infrastructure = 2
+			industrial_complex = 2
+			arms_factory = 1
+			300 = {
+				supply_node = 1
+			}
+		}
+		victory_points = { 300 5 }
+	}
+	manpower=3487154
+	state_category=city
+	buildings_max_level_factor=1.000
+}

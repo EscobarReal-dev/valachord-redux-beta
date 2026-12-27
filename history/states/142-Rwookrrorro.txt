@@ -1,0 +1,28 @@
+state={
+	id=142
+	name="STATE_142"
+	provinces={
+		165 360 492 509 1285 1295 1296 1302 
+	}
+	resources = {
+		rubber = 28
+		aluminium = 7
+	}
+	history = {
+		owner = KAE
+		add_core_of = KAR
+		buildings = {
+			infrastructure = 2
+			arms_factory = 2
+			industrial_complex = 1
+			1295 = {
+				naval_base = 3
+				coastal_bunker = 2
+			}
+		}
+		victory_points = { 1295 10 }
+	}
+	manpower=1348741
+	state_category=city
+	buildings_max_level_factor=1.000
+}

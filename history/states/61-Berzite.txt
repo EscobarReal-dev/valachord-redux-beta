@@ -1,0 +1,27 @@
+state={
+	id=61
+	name="STATE_61"
+	provinces={
+		37 64 319 414 494 570 728 751 1507 1510 1523 
+	}
+	history = {
+		owner = PAR
+		add_core_of = PAR
+		buildings = {
+			infrastructure = 3
+			arms_factory = 1
+			industrial_complex = 1
+			728 = {
+				naval_base = 1
+			}
+			64 = {
+				bunker = 2
+			}
+		}
+		victory_points = { 64 5 }
+		victory_points = { 728 1 }
+	}
+	manpower=946125
+	state_category=town
+	buildings_max_level_factor=1.000
+}

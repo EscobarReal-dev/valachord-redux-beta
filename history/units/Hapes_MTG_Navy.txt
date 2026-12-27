@@ -1,0 +1,413 @@
+units = {
+	fleet = {
+		name = "Royal Hapan Navy"
+		naval_base = 641
+		task_force = {
+			name = "Honor Fleet"
+			location = 641
+			
+			ship = {
+				name = "Dragon Queen"
+				definition = battleship
+				pride_of_the_fleet = yes
+				equipment = {
+					ship_hull_heavy_2 = {
+						amount = 1
+						owner = HAP
+						version_name = "Hapes Class"
+					}
+				}
+			}
+			
+			ship = {
+				name = "Hapes"
+				definition = battleship
+				equipment = {
+					ship_hull_heavy_2 = {
+						amount = 1
+						owner = HAP
+						version_name = "Hapes Class"
+					}
+				}
+			}			
+
+			ship = {
+				name = "Andalia"
+				definition = battleship
+				equipment = {
+					ship_hull_heavy_2 = {
+						amount = 1
+						owner = HAP
+						version_name = "Hapes Class"
+					}
+				}
+			}
+
+			ship = {
+				name = "Terephon"
+				definition = battleship
+				equipment = {
+					ship_hull_heavy_2 = {
+						amount = 1
+						owner = HAP
+						version_name = "Hapes Class"
+					}
+				}
+			}
+
+			ship = {
+				name = "Vergill"
+				definition = battleship
+				equipment = {
+					ship_hull_heavy_2 = {
+						amount = 1
+						owner = HAP
+						version_name = "Hapes Class"
+					}
+				}
+			}			
+		}
+
+		task_force = {
+			name = "Palace Fleet"
+			location = 1229
+			
+			ship = {
+				name = "Autumn Sentinel"
+				definition = battleship
+				equipment = {
+					ship_hull_heavy_2 = {
+						amount = 1
+						owner = HAP
+						version_name = "Hapes Class"
+						}
+					}
+				}
+				
+			ship = {
+				name = "Seneschal"
+				definition = battleship
+				equipment = {
+					ship_hull_heavy_1 = {
+						amount = 1
+						owner = HAP
+						version_name = "Pulsar Class"
+						}
+					}
+				}				
+
+			ship = {
+				name = "Ladybell"
+				definition = light_cruiser
+				equipment = {
+					ship_hull_cruiser_1 = {
+						amount = 1
+						owner = HAP
+						version_name = "Galder Class"
+						}
+					}
+				}
+
+			ship = {
+				name = "Old Prayer"
+				definition = light_cruiser
+				equipment = {
+					ship_hull_cruiser_1 = {
+						amount = 1
+						owner = HAP
+						version_name = "Galder Class"
+						}
+					}
+				}
+
+			ship = {
+				name = "Daring"
+				definition = light_cruiser
+				equipment = {
+					ship_hull_cruiser_1 = {
+						amount = 1
+						owner = HAP
+						version_name = "Galder Class"
+						}
+					}
+				}
+
+			ship = {
+				name = "Kinship"
+				definition = destroyer
+				equipment = {
+					ship_hull_light_1 = {
+						amount = 1
+						owner = HAP
+						version_name = "Baidam Class"
+						}
+					}
+				}	
+
+			ship = {
+				name = "Sweetberry"
+				definition = destroyer
+				equipment = {
+					ship_hull_light_1 = {
+						amount = 1
+						owner = HAP
+						version_name = "Baidam Class"
+						}
+					}
+				}				
+
+			}			
+		}	
+
+fleet = {
+		name = "Requud Duchal Fleet"
+		naval_base = 1259
+		task_force = {
+			name = "Andalia Group"
+			location = 1259
+			
+			ship = {
+				name = "Deserving Gem"
+				definition = battleship
+				equipment = {
+					ship_hull_heavy_2 = {
+						amount = 1
+						owner = HAP
+						version_name = "Hapes Class"
+						}
+					}
+				}
+				
+			ship = {
+				name = "Andal Guardian"
+				definition = battleship
+				equipment = {
+					ship_hull_heavy_2 = {
+						amount = 1
+						owner = HAP
+						version_name = "Hapes Class"
+						}
+					}
+				}
+
+			ship = {
+				name = "Torrentweaver"
+				definition = battleship
+				equipment = {
+					ship_hull_heavy_2 = {
+						amount = 1
+						owner = HAP
+						version_name = "Hapes Class"
+						}
+					}
+				}
+
+			ship = {
+				name = "Southshield"
+				definition = light_cruiser
+				equipment = {
+					ship_hull_cruiser_2 = {
+						amount = 1
+						owner = HAP
+						version_name = "Nova Class"
+						}
+					}
+				}
+
+			ship = {
+				name = "Violetta"
+				definition = light_cruiser
+				equipment = {
+					ship_hull_cruiser_2 = {
+						amount = 1
+						owner = HAP
+						version_name = "Nova Class"
+						}
+					}
+				}
+
+			ship = {
+				name = "Miraculous"
+				definition = light_cruiser
+				equipment = {
+					ship_hull_cruiser_2 = {
+						amount = 1
+						owner = HAP
+						version_name = "Nova Class"
+						}
+					}
+				}
+
+			ship = {
+				name = "Invincibility"
+				definition = light_cruiser
+				equipment = {
+					ship_hull_cruiser_2 = {
+						amount = 1
+						owner = HAP
+						version_name = "Nova Class"
+						}
+					}
+				}
+
+			ship = {
+				name = "Destined"
+				definition = destroyer
+				equipment = {
+					ship_hull_light_1 = {
+						amount = 1
+						owner = HAP
+						version_name = "Baidam Class"
+						}
+					}
+				}				
+			
+		
+			}
+
+		
+		}
+
+fleet = {
+		name = "Galney Duchal Fleet"
+		naval_base = 74
+		task_force = {
+			name = "Terephon Group"
+			location = 74
+			
+			ship = {
+				name = "Daphoros"
+				definition = battleship
+				equipment = {
+					ship_hull_heavy_2 = {
+						amount = 1
+						owner = HAP
+						version_name = "Hapes Class"
+						}
+					}
+				}
+				
+			
+
+			ship = {
+				name = "Goodhearted"
+				definition = light_cruiser
+				equipment = {
+					ship_hull_cruiser_2 = {
+						amount = 1
+						owner = HAP
+						version_name = "Nova Class"
+						}
+					}
+				}
+
+			ship = {
+				name = "Vanguard"
+				definition = light_cruiser
+				equipment = {
+					ship_hull_cruiser_2 = {
+						amount = 1
+						owner = HAP
+						version_name = "Nova Class"
+						}
+					}
+				}
+
+			ship = {
+				name = "Lady Luck"
+				definition = light_cruiser
+				equipment = {
+					ship_hull_cruiser_2 = {
+						amount = 1
+						owner = HAP
+						version_name = "Nova Class"
+						}
+					}
+				}
+		
+			}
+
+		
+		}
+
+fleet = {
+		name = "Algray Duchal Fleet"
+		naval_base = 1206
+		task_force = {
+			name = "Vergill Group"
+			location = 1206
+			
+			ship = {
+				name = "Kendall"
+				definition = battleship
+				equipment = {
+					ship_hull_heavy_2 = {
+						amount = 1
+						owner = HAP
+						version_name = "Hapes Class"
+						}
+					}
+				}
+				
+			
+
+			ship = {
+				name = "Frost"
+				definition = light_cruiser
+				equipment = {
+					ship_hull_cruiser_2 = {
+						amount = 1
+						owner = HAP
+						version_name = "Nova Class"
+						}
+					}
+				}
+
+			ship = {
+				name = "Falling Star"
+				definition = light_cruiser
+				equipment = {
+					ship_hull_cruiser_2 = {
+						amount = 1
+						owner = HAP
+						version_name = "Nova Class"
+						}
+					}
+				}
+		
+			}
+			
+		task_force = {
+			name = "Thane Group"
+			location = 1203
+			
+			ship = {
+				name = "Starscaper"
+				definition = light_cruiser
+				equipment = {
+					ship_hull_cruiser_1 = {
+						amount = 1
+						owner = HAP
+						version_name = "Galder Class"
+						}
+					}
+				}
+
+			ship = {
+				name = "Myriad"
+				definition = light_cruiser
+				equipment = {
+					ship_hull_cruiser_1 = {
+						amount = 1
+						owner = HAP
+						version_name = "Galder Class"
+						}
+					}
+				}
+		
+			}			
+
+		
+		}		
+
+	}

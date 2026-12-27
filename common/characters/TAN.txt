@@ -1,0 +1,15 @@
+characters = {	
+	TAN_lyan_besradi = {
+		name = "Lyan Besradi"
+		portraits = {
+			civilian = {
+				large = "gfx/leaders/TAN/Lyan_Besradi.png"
+			}
+		}
+		country_leader = {
+			desc = "POLITICS_LYAN_DESC"
+			ideology = republican_subtype
+			traits = { seasoned_senator }
+		}
+	}
+}

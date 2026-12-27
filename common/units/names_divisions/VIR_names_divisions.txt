@@ -1,0 +1,33 @@
+VIR_ARM_01 = {
+	name = "Virgillian Militia"
+	for_countries = { VIR }
+	can_use = { always = yes }
+	division_types = { "infantry" }
+	fallback_name = "%d Militia Unit"
+	ordered = {
+		1 = { "1st Sevillan Militia" }
+		2 = { "3rd Kifli Militia" }
+		3 = { "2nd Sevillan Militia" }
+		4 = { "4th Militia" }
+		5 = { "5th Militia" }
+		6 = { "6th Militia" }
+		7 = { "7th Militia" }
+		8 = { "8th Militia" }
+		9 = { "9th Militia" }
+		10 = { "10th Militia" }
+		11 = { "11th Militia" }
+		12 = { "12th Militia" }
+		13 = { "13th Militia" }
+		14 = { "14th Militia" }
+		15 = { "15th Militia" }
+		16 = { "16th Militia" }
+		17 = { "17th Militia" }
+		18 = { "18th Militia" }
+		19 = { "19th Militia" }
+		20 = { "20th Militia" }
+		21 = { "21st Militia" }
+		22 = { "22nd Militia" }
+		23 = { "23rd Militia" }
+		24 = { "24th Militia" }
+	}
+}

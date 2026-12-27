@@ -1,0 +1,130 @@
+objectTypes = {
+	pdxmesh = {
+		name = "Pirate_gozanti_mesh"
+		file = "gfx/models/units/NewShips/Pirategozanti_submarine.mesh"
+		
+		animation = { id = "idle"			type = "generic_submarine_idle_animation" }
+		animation = { id = "attack"			type = "generic_submarine_attack_animation" }
+		animation = { id = "defend"			type = "generic_submarine_defend_animation" }
+		animation = { id = "damaged_attack"	type = "generic_submarine_attack_animation" }
+		animation = { id = "damaged_defend"	type = "generic_submarine_defend_animation" }
+		animation = { id = "death"			type = "generic_submarine_death_animation" }
+		
+		meshsettings = {	
+			texture_diffuse = "STATICgozanti_diffuse.dds"
+			texture_normal = "blanks_n.dds"
+			texture_specular = "blanks_s.dds"
+			shader = PdxMeshAdvanced
+		}		
+		
+	}
+	pdxmesh = {
+		name = "Pirate_gozanti_carrier_mesh"
+		file = "gfx/models/units/NewShips/Pirategozanti.mesh"
+		
+		animation = { id = "idle"			type = "generic_carrier_idle_animation" }
+		animation = { id = "death"			type = "generic_carrier_death_animation" }
+		animation = { id = "death2"			type = "generic_carrier_death2_animation" }
+	}
+	pdxmesh = {
+		name = "Pirate_carrier_mesh"
+		file = "gfx/models/units/ships/gr75.mesh"
+		
+		animation = { id = "idle"			type = "generic_carrier_idle_animation" }
+		animation = { id = "death"			type = "generic_carrier_death_animation" }
+		animation = { id = "death2"			type = "generic_carrier_death2_animation" }
+		
+		meshsettings = {	
+			texture_diffuse = "gr75.dds"
+		}			
+		
+	}
+	pdxmesh = {
+		name = "Pirate_pelta_mesh"
+		file = "gfx/models/units/NewShips/GenericPiratepelta.mesh"
+		
+		animation = { id = "idle"			type = "generic_light_cruiser_idle_animation" }
+		animation = { id = "attack"			type = "generic_light_cruiser_attack_animation" }
+		animation = { id = "defend"			type = "generic_light_cruiser_defend_animation" }
+		animation = { id = "damaged_attack"	type = "generic_light_cruiser_attack_animation" }
+		animation = { id = "damaged_defend"	type = "generic_light_cruiser_defend_animation" }
+		animation = { id = "death"			type = "generic_light_cruiser_death_animation" }
+	}	
+	pdxmesh = {
+		name = "Pirate_destroyer_mesh"
+		file = "gfx/models/units/NewShips/GenericPiratecr90.mesh"
+		
+		animation = { id = "idle"			type = "generic_destroyer_idle_animation" }
+		animation = { id = "attack"			type = "generic_destroyer_attack_animation" }
+		animation = { id = "defend"			type = "generic_destroyer_defend_animation" }
+		animation = { id = "damaged_attack"	type = "generic_destroyer_attack_animation" }
+		animation = { id = "damaged_defend"	type = "generic_destroyer_defend_animation" }
+		animation = { id = "death"			type = "generic_destroyer_death_animation" }
+	}
+	pdxmesh = {
+		name = "HUT_pelta_mesh"
+		file = "gfx/models/units/NewShips/HUTPiratepelta.mesh"
+		
+		animation = { id = "idle"			type = "generic_light_cruiser_idle_animation" }
+		animation = { id = "attack"			type = "generic_light_cruiser_attack_animation" }
+		animation = { id = "defend"			type = "generic_light_cruiser_defend_animation" }
+		animation = { id = "damaged_attack"	type = "generic_light_cruiser_attack_animation" }
+		animation = { id = "damaged_defend"	type = "generic_light_cruiser_defend_animation" }
+		animation = { id = "death"			type = "generic_light_cruiser_death_animation" }
+	}	
+	pdxmesh = {
+		name = "HUT_destroyer_mesh"
+		file = "gfx/models/units/NewShips/HUTPiratecr90.mesh"
+		
+		animation = { id = "idle"			type = "generic_destroyer_idle_animation" }
+		animation = { id = "attack"			type = "generic_destroyer_attack_animation" }
+		animation = { id = "defend"			type = "generic_destroyer_defend_animation" }
+		animation = { id = "damaged_attack"	type = "generic_destroyer_attack_animation" }
+		animation = { id = "damaged_defend"	type = "generic_destroyer_defend_animation" }
+		animation = { id = "death"			type = "generic_destroyer_death_animation" }
+	}
+	pdxmesh = {
+		name = "PYK_pelta_mesh"
+		file = "gfx/models/units/NewShips/PYKPiratepelta.mesh"
+		
+		animation = { id = "idle"			type = "generic_light_cruiser_idle_animation" }
+		animation = { id = "attack"			type = "generic_light_cruiser_attack_animation" }
+		animation = { id = "defend"			type = "generic_light_cruiser_defend_animation" }
+		animation = { id = "damaged_attack"	type = "generic_light_cruiser_attack_animation" }
+		animation = { id = "damaged_defend"	type = "generic_light_cruiser_defend_animation" }
+		animation = { id = "death"			type = "generic_light_cruiser_death_animation" }
+	}	
+	pdxmesh = {
+		name = "PYK_destroyer_mesh"
+		file = "gfx/models/units/NewShips/PYKPiratecr90.mesh"
+		
+		animation = { id = "idle"			type = "generic_destroyer_idle_animation" }
+		animation = { id = "attack"			type = "generic_destroyer_attack_animation" }
+		animation = { id = "defend"			type = "generic_destroyer_defend_animation" }
+		animation = { id = "damaged_attack"	type = "generic_destroyer_attack_animation" }
+		animation = { id = "damaged_defend"	type = "generic_destroyer_defend_animation" }
+		animation = { id = "death"			type = "generic_destroyer_death_animation" }
+	}
+	pdxmesh = {
+		name = "BLS_pelta_mesh"
+		file = "gfx/models/units/NewShips/BLSPiratepelta.mesh"
+		
+		animation = { id = "idle"			type = "generic_light_cruiser_idle_animation" }
+		animation = { id = "attack"			type = "generic_light_cruiser_attack_animation" }
+		animation = { id = "defend"			type = "generic_light_cruiser_defend_animation" }
+		animation = { id = "damaged_attack"	type = "generic_light_cruiser_attack_animation" }
+		animation = { id = "damaged_defend"	type = "generic_light_cruiser_defend_animation" }
+		animation = { id = "death"			type = "generic_light_cruiser_death_animation" }
+	}	
+	pdxmesh = {
+		name = "BLS_destroyer_mesh"
+		file = "gfx/models/units/NewShips/BLSPiratecr90.mesh"
+		
+		animation = { id = "idle"			type = "generic_destroyer_idle_animation" }
+		animation = { id = "attack"			type = "generic_destroyer_attack_animation" }
+		animation = { id = "defend"			type = "generic_destroyer_defend_animation" }
+		animation = { id = "damaged_attack"	type = "generic_destroyer_attack_animation" }
+		animation = { id = "damaged_defend"	type = "generic_destroyer_defend_animation" }
+		animation = { id = "death"			type = "generic_destroyer_death_animation" }
+	}	
+}

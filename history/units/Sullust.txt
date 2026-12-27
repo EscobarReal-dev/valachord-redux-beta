@@ -1,0 +1,158 @@
+division_template = {
+	name = "Stormtrooper Legion"
+	division_names_group = EMP_ARM_01
+
+	regiments = {
+		stormtrooper = { x = 0 y = 0 }
+		stormtrooper = { x = 0 y = 1 }
+		stormtrooper = { x = 0 y = 2 }
+		stormtrooper = { x = 1 y = 0 }
+		stormtrooper = { x = 1 y = 1 }
+		stormtrooper = { x = 1 y = 2 }
+		stormtrooper = { x = 2 y = 0 }
+	}
+	support = {
+		engineer = { x = 0 y = 0}
+	}
+}
+division_template = {
+	name = "Imperial Regular"
+	division_names_group = EMP_ARM_02
+
+	regiments = {
+		infantry = { x = 0 y = 0 }
+		infantry = { x = 0 y = 1 }
+		infantry = { x = 0 y = 2 }
+		infantry = { x = 1 y = 0 }
+		infantry = { x = 1 y = 1 }
+		infantry = { x = 1 y = 2 }
+	}
+	support = {
+		engineer = { x = 0 y = 0}
+	}
+}
+division_template = {
+	name = "SoroSuub Security"
+	division_names_group = EMP_ARM_02
+	override_model = infantry_entity
+
+	regiments = {
+		militia = { x = 0 y = 0 }
+		militia = { x = 0 y = 1 }
+		militia = { x = 0 y = 2 }
+		militia = { x = 1 y = 0 }
+		militia = { x = 1 y = 1 }
+	}
+	support = {
+		
+	}
+}
+units = {
+	division= {	# "1era División del Ejaculate"
+		name = "Derrem City Guards"
+		location = 78 # Aldera City
+		division_template = "SoroSuub Security"
+		start_experience_factor = 0.1
+		start_equipment_factor = 0.8
+	}
+	division= {	# "1era División del Ejaculate"
+		name = "Derrem City Guards"
+		location = 261 # Aldera City
+		division_template = "SoroSuub Security"
+		start_experience_factor = 0.1
+		start_equipment_factor = 0.8
+	}
+	division= {	# "1era División del Ejaculate"
+		name = "Timira City Guard"
+		location = 18 # Aldera City
+		division_template = "SoroSuub Security"
+		start_experience_factor = 0.1
+		start_equipment_factor = 0.8
+	}
+	division= {	# "1era División del Ejaculate"
+		name = "Timira City Guard"
+		location = 18 # Aldera City
+		division_template = "SoroSuub Security"
+		start_experience_factor = 0.1
+		start_equipment_factor = 0.8
+	}
+	division= {	# "1era División del Ejaculate"
+		name = "Tipoca City Guard"
+		location = 701 # Aldera City
+		division_template = "SoroSuub Security"
+		start_experience_factor = 0.1
+		start_equipment_factor = 1.0
+	}
+	division= {	# "1era División del Ejaculate"
+		name = "Tipoca City Guard"
+		location = 701 # Aldera City
+		division_template = "SoroSuub Security"
+		start_experience_factor = 0.1
+		start_equipment_factor = 0.95
+	}
+	division= {	# "1era División del Ejaculate"
+		name = "Tipoca City Guard"
+		location = 701 # Aldera City
+		division_template = "SoroSuub Security"
+		start_experience_factor = 0.1
+		start_equipment_factor = 1.0
+	}
+	division= {	# "1era División del Ejaculate"
+		name = "Kaminoan Surface Guard"
+		location = 981 # Aldera City
+		division_template = "SoroSuub Security"
+		start_experience_factor = 0.1
+		start_equipment_factor = 0.9
+	}
+	division= {	# "1era División del Ejaculate"
+		name = "Kaminoan Surface Guard"
+		location = 981 # Aldera City
+		division_template = "SoroSuub Security"
+		start_experience_factor = 0.1
+		start_equipment_factor = 0.9
+	}
+	division= {	# "1era División del Ejaculate"
+		name = "47th (Sullust) Infantry Division"
+		location = 1572 # Aldera City
+		division_template = "Imperial Regular"
+		start_experience_factor = 0.1
+		start_equipment_factor = 0.7
+	}
+	division= {	# "1era División del Ejaculate"
+		name = "82nd (SoroSuub) Infantry Division"
+		location = 1572 # Aldera City
+		division_template = "Imperial Regular"
+		start_experience_factor = 0.1
+		start_equipment_factor = 0.7
+	}
+	division= {	# "1era División del Ejaculate"
+		name = "147th (Lyman) Stormtrooper Legion"
+		location = 1572 # Aldera City
+		division_template = "Stormtrooper Legion"
+		start_experience_factor = 0.1
+		start_equipment_factor = 0.65
+	}
+}
+
+instant_effect = {
+
+	add_equipment_production = {
+		equipment = {
+			type = infantry_equipment_0
+			creator = "SUL"
+		}
+		requested_factories = 1
+		progress = 0.1
+		efficiency = 50
+	}
+	
+	add_equipment_production = {
+		equipment = {
+			type = support_equipment_1
+			creator = "SUL"
+		}
+		requested_factories = 1
+		progress = 0.1
+		efficiency = 50
+	}
+}

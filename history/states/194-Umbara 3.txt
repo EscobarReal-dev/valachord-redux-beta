@@ -1,0 +1,35 @@
+
+state={
+	id=194
+	name="STATE_194"
+	resources={
+		steel=22
+		chromium=4.000
+	}
+	history={
+		owner = UMB
+		add_core_of = UMB
+		buildings = {
+			infrastructure = 3
+			dockyard = 2
+			12710 = {
+				naval_base = 4
+
+			}
+			air_base = 1
+
+		}
+		victory_points = {
+			12710 8
+		}
+
+	}
+
+	provinces={
+		12710 12711 12712 12716 12718 12721 12724 12725 12727 
+	}
+	manpower=113556
+	buildings_max_level_factor=1.000
+	state_category=town
+	local_supplies=0.000
+}

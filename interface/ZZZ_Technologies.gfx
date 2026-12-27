@@ -1,0 +1,320 @@
+spriteTypes = {
+
+	SpriteType = {
+		name = "GFX_galactic_2d_transport_plane_equipment_1_medium"
+		texturefile = "gfx/interface/technologies/LAAT.png"
+	}	
+	
+	SpriteType = {
+		name = "GFX_galactic_2d_early_transport_plane_medium"
+		texturefile = "gfx/interface/technologies/LAAT.png"
+	}	
+	
+	SpriteType = {
+		name = "GFX_galactic_2d_improved_transport_plane_medium"
+		texturefile = "gfx/interface/technologies/transport2.png"
+	}
+	
+	SpriteType = {
+		name = "GFX_galactic_2d_transport_plane_equipment_2_medium"
+		texturefile = "gfx/interface/technologies/transport2.png"
+	}
+	
+	SpriteType = {
+		name = "GFX_galactic_2d_strategic_airlifter_medium"
+		texturefile = "gfx/interface/technologies/transport3.png"
+	}
+	
+	SpriteType = {
+		name = "GFX_galactic_2d_transport_plane_equipment_3_medium"
+		texturefile = "gfx/interface/technologies/transport3.png"
+	}
+	
+	SpriteType = {
+		name = "GFX_galactic_2d_early_bomber_medium"
+		texturefile = "gfx/interface/technologies/BTL-B Y-Wing.png"
+	}		
+	
+	SpriteType = {
+		name = "GFX_galactic_2d_tac_bomber_equipment_0_medium"
+		texturefile = "gfx/interface/technologies/BTL-B Y-Wing.png"
+	}
+	
+	SpriteType = {
+		name = "GFX_galactic_2d_early_fighter_medium"
+		texturefile = "gfx/interface/technologies/Z-95 Headhunter.png"
+	}
+	SpriteType = {
+		name = "GFX_galactic_2d_fighter_equipment_0_medium"
+		texturefile = "gfx/interface/technologies/Z-95 Headhunter.png"
+	}	
+
+	SpriteType = {
+		name = "GFX_galactic_2d_fighter1_medium"
+		texturefile = "gfx/interface/technologies/R-60 T-Wing.png"
+	}
+
+	SpriteType = {
+		name = "GFX_galactic_2d_fighter_equipment_1_medium"
+		texturefile = "gfx/interface/technologies/R-60 T-Wing.png"
+	}
+
+	SpriteType = {
+		name = "GFX_galactic_2d_fighter2_medium"
+		texturefile = "gfx/interface/technologies/R-22 Spearhead.png"
+	}
+	SpriteType = {
+		name = "GFX_galactic_2d_fighter_equipment_2_medium"
+		texturefile = "gfx/interface/technologies/R-22 Spearhead.png"
+	}	
+
+	SpriteType = {
+		name = "GFX_galactic_2d_fighter3_medium"
+		texturefile = "gfx/interface/technologies/T-65B X-Wing.png"
+	}
+	
+	SpriteType = {
+		name = "GFX_galactic_2d_fighter_equipment_3_medium"
+		texturefile = "gfx/interface/technologies/T-65B X-Wing.png"
+	}
+
+	SpriteType = {
+		name = "GFX_galactic_2d_heavy_fighter1_medium"
+		texturefile = "gfx/interface/technologies/ARC-170_Starfighter.png"
+	}
+	
+	SpriteType = {
+		name = "GFX_galactic_2d_heavy_fighter_equipment_1_medium"
+		texturefile = "gfx/interface/technologies/ARC-170_Starfighter.png"
+	}
+
+	SpriteType = {
+		name = "GFX_galactic_2d_heavy_fighter2_medium"
+		texturefile = "gfx/interface/technologies/heavy2.png"
+	}
+
+	SpriteType = {
+		name = "GFX_galactic_2d_heavy_fighter_equipment_2_medium"
+		texturefile = "gfx/interface/technologies/heavy2.png"
+	}
+
+	SpriteType = {
+		name = "GFX_galactic_2d_heavy_fighter3_medium"
+		texturefile = "gfx/interface/technologies/heavy3.png"
+	}
+
+	SpriteType = {
+		name = "GFX_galactic_2d_heavy_fighter_equipment_3_medium"
+		texturefile = "gfx/interface/technologies/heavy3.png"
+	}
+
+	SpriteType = {
+		name = "GFX_galactic_2d_CAS1_medium"
+		texturefile = "gfx/interface/technologies/support1.png"
+	}
+	
+	SpriteType = {
+		name = "GFX_galactic_2d_air_support_equipment_1_medium"
+		texturefile = "gfx/interface/technologies/support1.png"
+	}
+
+	SpriteType = {
+		name = "GFX_galactic_2d_air_support_equipment_2_medium"
+		texturefile = "gfx/interface/technologies/Dunelizard_Fighter.png"
+	}
+
+	SpriteType = {
+		name = "GFX_galactic_2d_CAS2_medium"
+		texturefile = "gfx/interface/technologies/Dunelizard_Fighter.png"
+	}
+
+	SpriteType = {
+		name = "GFX_galactic_2d_CAS3_medium"
+		texturefile = "gfx/interface/technologies/Rihkxyrx_Heavy_Starfighter.png"
+	}
+	
+	SpriteType = {
+		name = "GFX_galactic_2d_air_support_equipment_3_medium"
+		texturefile = "gfx/interface/technologies/Rihkxyrx_Heavy_Starfighter.png"
+	}
+	
+	SpriteType = {
+		name = "GFX_galactic_2d_strategic_bomber1_medium"
+		texturefile = "gfx/interface/technologies/strat1.png"
+	}
+
+	SpriteType = {
+		name = "GFX_galactic_2d_strat_bomber_equipment_1_medium"
+		texturefile = "gfx/interface/technologies/strat1.png"
+	}
+
+	SpriteType = {
+		name = "GFX_galactic_2d_strategic_bomber2_medium"
+		texturefile = "gfx/interface/technologies/X4_Gunship.png"
+	}
+
+	SpriteType = {
+		name = "GFX_galactic_2d_strat_bomber_equipment_2_medium"
+		texturefile = "gfx/interface/technologies/X4_Gunship.png"
+	}
+
+	SpriteType = {
+		name = "GFX_galactic_2d_strategic_bomber3_medium"
+		texturefile = "gfx/interface/technologies/X5.png"
+	}
+
+	SpriteType = {
+		name = "GFX_galactic_2d_strat_bomber_equipment_3_medium"
+		texturefile = "gfx/interface/technologies/X5.png"
+	}
+
+	SpriteType = {
+		name = "GFX_galactic_2d_naval_bomber1_medium"
+		texturefile = "gfx/interface/technologies/nav1.png"
+	}
+	
+	SpriteType = {
+		name = "GFX_galactic_2d_nav_bomber_equipment_1_medium"
+		texturefile = "gfx/interface/technologies/nav1.png"
+	}
+	
+	SpriteType = {
+		name = "GFX_galactic_2d_naval_bomber2_medium"
+		texturefile = "gfx/interface/technologies/R-41-2 Starbomber.png"
+	}	
+
+	SpriteType = {
+		name = "GFX_galactic_2d_nav_bomber_equipment_2_medium"
+		texturefile = "gfx/interface/technologies/R-41-2 Starbomber.png"
+	}	
+
+	SpriteType = {
+		name = "GFX_galactic_2d_naval_bomber3_medium"
+		texturefile = "gfx/interface/technologies/nav3.png"
+	}
+	
+	SpriteType = {
+		name = "GFX_galactic_2d_nav_bomber_equipment_3_medium"
+		texturefile = "gfx/interface/technologies/nav3.png"
+	}
+	
+	SpriteType = {
+		name = "GFX_galactic_2d_tactical_bomber3_medium"
+		texturefile = "gfx/interface/technologies/ASF-01 n 02 B-Wing.png"
+	}
+	
+	SpriteType = {
+		name = "GFX_galactic_2d_tac_bomber_equipment_3_medium"
+		texturefile = "gfx/interface/technologies/ASF-01 n 02 B-Wing.png"
+	}
+	
+	SpriteType = {
+		name = "GFX_galactic_2d_tactical_bomber2_medium"
+		texturefile = "gfx/interface/technologies/B-6 Blade Wing.png"
+	}	
+	
+	SpriteType = {
+		name = "GFX_galactic_2d_tac_bomber_equipment_2_medium"
+		texturefile = "gfx/interface/technologies/B-6 Blade Wing.png"
+	}
+	
+	SpriteType = {
+		name = "GFX_galactic_2d_tactical_bomber1_medium"
+		texturefile = "gfx/interface/technologies/BTL-A4 Y-Wing.png"
+	}
+	
+	SpriteType = {
+		name = "GFX_galactic_2d_tac_bomber_equipment_1_medium"
+		texturefile = "gfx/interface/technologies/BTL-A4 Y-Wing.png"
+	}
+
+	SpriteType = {
+		name = "GFX_galactic_2d_jet_fighter2_medium"
+		texturefile = "gfx/interface/technologies/E-7 E-Wing.png"
+	}	
+
+	SpriteType = {
+		name = "GFX_galactic_2d_jet_fighter_equipment_2_medium"
+		texturefile = "gfx/interface/technologies/E-7 E-Wing.png"
+	}	
+
+	SpriteType = {
+		name = "GFX_galactic_2d_jet_fighter1_medium"
+		texturefile = "gfx/interface/technologies/Ixiyen_Attacker.png"
+	}
+	
+	SpriteType = {
+		name = "GFX_galactic_2d_jet_fighter_equipment_1_medium"
+		texturefile = "gfx/interface/technologies/Ixiyen_Attacker.png"
+	}
+	
+	SpriteType = {
+		name = "GFX_galactic_2d_jet_strategic_bomber1_medium"
+		texturefile = "gfx/interface/technologies/XG-1.png"
+	}	
+
+	SpriteType = {
+		name = "GFX_galactic_2d_jet_strat_bomber_equipment_1_medium"
+		texturefile = "gfx/interface/technologies/XG-1.png"
+	}
+
+	SpriteType = {
+		name = "GFX_galactic_2d_rocket_interceptor_medium"
+		texturefile = "gfx/interface/technologies/rocket_interceptor.dds"
+	}
+
+	SpriteType = {
+		name = "GFX_galactic_2d_suicide_craft_medium"
+		texturefile = "gfx/interface/technologies/jap_suicide_craft_medium.dds"
+	}
+	
+	SpriteType = {
+		name = "GFX_galactic_2d_JAP_suicide_craft_medium"
+		texturefile = "gfx/interface/technologies/jap_suicide_craft_medium.dds"
+	}
+	
+	SpriteType = {
+		name = "GFX_galactic_2d_jet_tactical_bomber3_medium"
+		texturefile = "gfx/interface/technologies/jet_tactical_bomber3.dds"
+	}	
+	
+	SpriteType = {
+		name = "GFX_galactic_2d_jet_tactical_bomber2_medium"
+		texturefile = "gfx/interface/technologies/BTL-S8 K-Wing.png"
+	}
+	
+	SpriteType = {
+		name = "GFX_galactic_2d_jet_tac_bomber_equipment_2_medium"
+		texturefile = "gfx/interface/technologies/BTL-S8 K-Wing.png"
+	}
+	
+	SpriteType = {
+		name = "GFX_galactic_2d_jet_tactical_bomber1_medium"
+		texturefile = "gfx/interface/technologies/jet_tac1.png"
+	}	
+	
+	SpriteType = {
+		name = "GFX_galactic_2d_jet_tac_bomber_equipment_1_medium"
+		texturefile = "gfx/interface/technologies/jet_tac1.png"
+	}	
+	
+	SpriteType = {
+		name = "GFX_galactic_2d_scout_plane1_medium"
+		texturefile = "gfx/interface/technologies/scout1.png"
+	}		
+	
+	SpriteType = {
+		name = "GFX_galactic_2d_scout_plane_equipment_1_medium"
+		texturefile = "gfx/interface/technologies/scout1.png"
+	}		
+	
+	SpriteType = {
+		name = "GFX_galactic_2d_scout_plane2_medium"
+		texturefile = "gfx/interface/technologies/scout2.png"
+	}		
+	
+	SpriteType = {
+		name = "GFX_galactic_2d_scout_plane_equipment_2_medium"
+		texturefile = "gfx/interface/technologies/scout2.png"
+	}		
+}

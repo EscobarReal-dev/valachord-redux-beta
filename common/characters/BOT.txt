@@ -1,0 +1,66 @@
+characters = {	
+	BOT_borsk = {
+		name = "Borsk Fey'lya"
+		country_leader = {
+			ideology = neutrality_subtype
+			traits = { gentle_scholar }			
+			desc = "POLITICS_BORSK_DESC"
+		}
+		country_leader = {
+			ideology = centrism
+			traits = { gentle_scholar }		
+			desc = "POLITICS_BORSK_DESC"
+		}
+		country_leader = {
+			ideology = liberation_movement
+			traits = { gentle_scholar }		
+			desc = "POLITICS_BORSK_DESC"
+		}
+		portraits = {
+			civilian = {
+				large = "gfx/leaders/BOT/Borsk.png"
+				small = "gfx/interface/ideas/ALD/Minister_Borsk.png"
+			}
+		}
+		corps_commander = {
+			traits = { trait_reckless politically_connected commando }
+			skill = 2
+			attack_skill = 2
+			defense_skill = 1
+			planning_skill = 3
+			logistics_skill = 2
+			visible = {
+				OR = {
+					ALD = { NOT = { has_character = BOT_borsk_feylya } }
+					BOT = {
+						OR = {
+							NOT = { is_in_faction_with = ALD }
+							NOT = { is_subject_of = ALD }
+						}
+					}
+				}
+			}
+		}
+		advisor = {
+			slot = army_chief
+			idea_token = BOT_borsk
+			ledger = army
+			cost = 150
+			allowed = {
+				original_tag = BOT
+			}
+			traits = {
+				army_chief_morale_3
+			}
+			ai_will_do = {
+				factor = 1.000
+			}
+		}
+		portraits = {
+			civilian = {
+				large = "gfx/leaders/BOT/Borsk.png"
+				small = "gfx/interface/ideas/ALD/Minister_Borsk.png"
+			}
+		}
+	}
+}

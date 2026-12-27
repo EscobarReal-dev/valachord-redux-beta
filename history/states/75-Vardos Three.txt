@@ -1,0 +1,20 @@
+state={
+	id=75
+	name="STATE_75"
+	provinces={
+		547 879 1210 
+	}
+	history = {
+		owner = EMP
+		add_core_of = EMP
+		buildings = {
+			industrial_complex = 1
+			infrastructure = 1
+		}
+		add_dynamic_modifier = { modifier = imperial_loyalty_vardos }
+	}
+	
+	manpower=176292
+	state_category = rural
+	buildings_max_level_factor=1.000
+}

@@ -1,0 +1,563 @@
+spriteTypes = {
+	
+	SpriteType = {
+		name = "GFX_idea_traits_strip"
+		texturefile = "gfx/interface/ideas/idea_traits_strip.dds"
+		noOfFrames = 25
+	}
+
+	### ECONOMY LAWS ###
+
+	spriteType = {
+		name = "GFX_idea_mercenary_culture"
+		texturefile = "gfx/interface/ideas/idea_mercenary_culture.dds"
+	}
+	spriteType = {
+		name = "GFX_idea_black_market_economy"
+		texturefile = "gfx/interface/ideas/idea_black_market_economy.dds"
+	}
+	spriteType = {
+		name = "GFX_idea_overburdened_fleetworks"
+		texturefile = "gfx/interface/ideas/idea_overburdened_fleetworks.dds"
+	}
+	spriteType = {
+		name = "GFX_idea_GRG_spice_monopoly_law"
+		texturefile = "gfx/interface/ideas/idea_spice_eco.dds"
+	}
+
+	#### NATIONAL SPIRITS ###
+
+	spriteType = {
+		name = "GFX_idea_imp_shipyard"
+		texturefile = "gfx/interface/ideas/GENERIC_IDEAS/Imperial_Shipyard.png"
+	}
+	spriteType = {
+		name = "GFX_idea_spice_monopoly"
+		texturefile = "gfx/interface/ideas/Spice_Monopoly.png"
+	}
+	spriteType = {
+		name = "GFX_idea_imperial_dependency"
+		texturefile = "gfx/interface/ideas/Empire_Something2.png"
+	}
+	spriteType = {
+		name = "GFX_idea_alien_population"
+		texturefile = "gfx/interface/ideas/No_Aliens_in_the_Corps.png"
+	}
+	spriteType = {
+		name = "GFX_idea_empire_futures_program_revival"
+		texturefile = "gfx/interface/ideas/EMP/Empire_Futures_Program.png"
+	}
+	spriteType = {
+		name = "GFX_idea_isb_survelliance"
+		texturefile = "gfx/interface/ideas/EMP/isb_survelliance.png"
+	}
+	spriteType = {
+		name = "GFX_idea_EMP_emperor_palpatine"
+		texturefile = "gfx/interface/ideas/Palpatine.png"
+	}
+	spriteType = {
+		name = "GFX_idea_damorian_production_deal"
+		texturefile = "gfx/interface/ideas/EMP/Damorian_Production_Deal.png"
+	}
+	spriteType = {
+		name = "GFX_idea_unclaimed_territories"
+		texturefile = "gfx/interface/ideas/Neutral_Cocks.png"
+	}
+	spriteType = {
+		name = "GFX_idea_extremist_tactics_icon"
+		texturefile = "gfx/interface/ideas/Extremist_Tactics.png"
+	}
+	spriteType = {
+		name = "GFX_idea_widespread_officer_corruption"
+		texturefile = "gfx/interface/ideas/Wide_Spread_Officer_Corruption.png"
+	}
+	spriteType = {
+		name = "GFX_idea_kuat_licencing_agreement"
+		texturefile = "gfx/interface/ideas/Kuat_Licencing_Agreement.png"
+	}
+	spriteType = {
+		name = "GFX_idea_sienar_licencing_agreement"
+		texturefile = "gfx/interface/ideas/Sienar_Licencing_Agreement.png"
+	}
+	spriteType = {
+		name = "GFX_idea_stormtrooper_salute"
+		texturefile = "gfx/interface/ideas/Generic_Storm_Salute.png"
+	}
+	spriteType = {
+		name = "GFX_idea_political_isolation"
+		texturefile = "gfx/interface/ideas/Hapan_Political_Isolation.png"
+	}
+	spriteType = {
+		name = "GFX_idea_flag_imperial_burning"
+		texturefile = "gfx/interface/ideas/Flag_Imperial_Burning.png"
+	}
+	spriteType = {
+		name = "GFX_idea_thorough_screening"
+		texturefile = "gfx/interface/ideas/Thorough_Screening.png"
+	}
+	spriteType = {
+		name = "GFX_idea_cooperation_with_empire"
+		texturefile = "gfx/interface/ideas/Cooperation_With_the_Empire.png"
+	}
+
+	### GENERIC IDEAS
+
+	spriteType = {
+		name = "GFX_idea_generic_refugees"
+		texturefile = "gfx/interface/ideas/GENERIC_IDEAS/Generic_Refugees.png"
+	}
+	spriteType = {
+		name = "GFX_idea_send_volunteers"
+		texturefile = "gfx/interface/ideas/GENERIC_IDEAS/Generic_War_Fisting.png"
+	}
+	spriteType = {
+		name = "GFX_idea_generic_toast"
+		texturefile = "gfx/interface/ideas/GENERIC_IDEAS/Generic_Toast.png"
+	}
+	spriteType = {
+		name = "GFX_idea_generic_turbolaser_good"
+		texturefile = "gfx/interface/ideas/GENERIC_IDEAS/Generic_Turbolazer_Good.png"
+	}
+	spriteType = {
+		name = "GFX_idea_generic_turbolaser_bad"
+		texturefile = "gfx/interface/ideas/GENERIC_IDEAS/Generic_Turbolazer_Bad.png"
+	}
+	spriteType = {
+		name = "GFX_idea_generic_factory_imperial"
+		texturefile = "gfx/interface/ideas/GENERIC_IDEAS/Generic_Factory_Imperial.png"
+	}
+	spriteType = {
+		name = "GFX_idea_generic_factory_rebel"
+		texturefile = "gfx/interface/ideas/GENERIC_IDEAS/Generic_Factory_Rebel.png"
+	}
+	spriteType = {
+		name = "GFX_idea_generic_factory"
+		texturefile = "gfx/interface/ideas/GENERIC_IDEAS/Generic_Factory1.png"
+	}
+	spriteType = {
+		name = "GFX_idea_generic_factory2"
+		texturefile = "gfx/interface/ideas/GENERIC_IDEAS/Generic_Factory2.png"
+	}
+	spriteType = {
+		name = "GFX_idea_bad_factory"
+		texturefile = "gfx/interface/ideas/GENERIC_IDEAS/Generic_Factory3.png"
+	}
+	spriteType = {
+		name = "GFX_idea_good_factory"
+		texturefile = "gfx/interface/ideas/GENERIC_IDEAS/Generic_Factory4.png"
+	}
+	spriteType = {
+		name = "GFX_idea_generic_planetary_submission"
+		texturefile = "gfx/interface/ideas/GENERIC_IDEAS/Generic_Planetary_Submission.png"
+	}
+	spriteType = {
+		name = "GFX_idea_local_population_law"
+		texturefile = "gfx/interface/ideas/GENERIC_IDEAS/Generic_Local_Population_Law.png"
+	}
+	spriteType = {
+		name = "GFX_idea_generic_credits"
+		texturefile = "gfx/interface/ideas/GENERIC_IDEAS/Generic_Credits.png"
+	}
+	spriteType = {
+		name = "GFX_idea_shipyard_good"
+		texturefile = "gfx/interface/ideas/GENERIC_IDEAS/Shipyard_Good.png"
+	}
+	spriteType = {
+		name = "GFX_idea_shipyard_bad"
+		texturefile = "gfx/interface/ideas/GENERIC_IDEAS/Shipyard_Bad.png"
+	}
+	spriteType = {
+		name = "GFX_idea_generic_doonium_bars"
+		texturefile = "gfx/interface/ideas/GENERIC_IDEAS/Generic_Doonium_Bars.png"
+	}
+	spriteType = {
+		name = "GFX_idea_generic_holonet_speech"
+		texturefile = "gfx/interface/ideas/GENERIC_IDEAS/Holonet_Censoring.png"
+	}
+	spriteType = {
+		name = "GFX_idea_generic_holonet_censorship"
+		texturefile = "gfx/interface/ideas/GENERIC_IDEAS/Holonet_Speech.png"
+	}
+	SpriteType = {
+		name = "GFX_idea_generic_construction"
+		texturefile = "gfx/interface/ideas/GENERIC_IDEAS/Generic_Construction.png"
+	}
+	SpriteType = {
+		name = "GFX_idea_mining_droid"
+		texturefile = "gfx/interface/ideas/GENERIC_IDEAS/Generic_Mining_Droid.png"
+	}
+	SpriteType = {
+		name = "GFX_idea_wayfinder"
+		texturefile = "gfx/interface/ideas/GENERIC_IDEAS/Wayfinder.png"
+	}
+	SpriteType = {
+		name = "GFX_idea_shipyard_crushed"
+		texturefile = "gfx/interface/ideas/GENERIC_IDEAS/Shipyard_Crushed.png"
+	}	
+	spriteType = {
+		name = "GFX_idea_bunker"
+		texturefile = "gfx/interface/ideas/GENERIC_IDEAS/Bunker.png"
+	}
+
+	### SENATE GENERICS ###
+
+	SpriteType = {
+		name = "GFX_idea_neutral_nation_icon"
+		texturefile = "gfx/interface/ideas/GENERIC_IDEAS/Senate_Symbol.png"
+	}
+	spriteType = {
+		name = "GFX_idea_senate_laurel"
+		texturefile = "gfx/interface/ideas/GENERIC_IDEAS/Senate_Laurel.png"
+	}
+	SpriteType = {
+		name = "GFX_idea_senate_bad"
+		texturefile = "gfx/interface/ideas/GENERIC_IDEAS/Senate_Bad.png"
+	}
+	SpriteType = {
+		name = "GFX_idea_senate_good"
+		texturefile = "gfx/interface/ideas/GENERIC_IDEAS/Senate_Good.png"
+	}		
+	spriteType = {
+		name = "GFX_idea_senate_stirred"
+		texturefile = "gfx/interface/ideas/GENERIC_IDEAS/A_Stirring_in_the_Senate.png"
+	}
+	spriteType = {
+		name = "GFX_idea_generic_democratic_drift_bonus"
+		texturefile = "gfx/interface/ideas/GENERIC_IDEAS/Liberty_Ethos.png"
+	}
+
+	### REBEL GENERICS ###
+
+	spriteType = {
+		name = "GFX_idea_rebel_cell"
+		texturefile = "gfx/interface/ideas/GENERIC_IDEAS/Rebel_Cell.png"
+	}
+	spriteType = {
+		name = "GFX_idea_hidden_base"
+		texturefile = "gfx/interface/ideas/Hidden_Base.png"
+	}
+	spriteType = {
+		name = "GFX_idea_rebel_symbol"
+		texturefile = "gfx/interface/ideas/GENERIC_IDEAS/Rebel_Symbol.png"
+	}
+	spriteType = {
+		name = "GFX_idea_radical_symbol"
+		texturefile = "gfx/interface/ideas/GENERIC_IDEAS/Radical_Symbol.png"
+	}
+	SpriteType = {
+		name = "GFX_idea_resistance_cell"
+		texturefile = "gfx/interface/ideas/GENERIC_IDEAS/Rebel_Cell.png"
+	}
+	spriteType = {
+		name = "GFX_idea_rebel_officer_salute"
+		texturefile = "gfx/interface/ideas/GENERIC_IDEAS/Rebel_Officer_Salute.png"
+	}
+	spriteType = {
+		name = "GFX_idea_rebel_pilots"
+		texturefile = "gfx/interface/ideas/GENERIC_IDEAS/Rebel_Pilots.png"
+	}
+	spriteType = {
+		name = "GFX_idea_rebel_military_good"
+		texturefile = "gfx/interface/ideas/GENERIC_IDEAS/Rebel_Solider_Good.png"
+	}
+	spriteType = {
+		name = "GFX_idea_rebel_military_bad"
+		texturefile = "gfx/interface/ideas/GENERIC_IDEAS/Rebel_Solider_Bad.png"
+	}
+
+	### EMPIRE GENERICS ###
+
+	spriteType = {
+		name = "GFX_idea_imperial_officer_salute"
+		texturefile = "gfx/interface/ideas/GENERIC_IDEAS/Imperial_Officer_Salute.png"
+	}
+	spriteType = {
+		name = "GFX_idea_imperial_pilots"
+		texturefile = "gfx/interface/ideas/GENERIC_IDEAS/Imperial_Pilots.png"
+	}
+	SpriteType = {
+		name = "GFX_idea_imperial_army_good"
+		texturefile = "gfx/interface/ideas/GENERIC_IDEAS/Empire_Officer_Good.png"
+	}
+	SpriteType = {
+		name = "GFX_idea_imperial_army_bad"
+		texturefile = "gfx/interface/ideas/GENERIC_IDEAS/Empire_Officer_Bad.png"
+	}
+	SpriteType = {
+		name = "GFX_idea_stormtrooper_good"
+		texturefile = "gfx/interface/ideas/GENERIC_IDEAS/Stormtrooper_Good.png"
+	}
+	SpriteType = {
+		name = "GFX_idea_stormtrooper_bad"
+		texturefile = "gfx/interface/ideas/GENERIC_IDEAS/Stormtrooper_Bad.png"
+	}
+	SpriteType = {
+		name = "GFX_idea_stormtrooper_helmet_bad"
+		texturefile = "gfx/interface/ideas/GENERIC_IDEAS/Stormtrooper_Helmet1.png"
+	}
+	SpriteType = {
+		name = "GFX_idea_stormtrooper_helmet_good"
+		texturefile = "gfx/interface/ideas/GENERIC_IDEAS/Stormtrooper_Helmet2.png"
+	}
+
+	### GENERIC SPY // ESPIONAGE ###
+
+	spriteType = {
+		name = "GFX_idea_luthen_spy_network"
+		texturefile = "gfx/interface/ideas/GENERIC_IDEAS/Luthen_Spy_Network.png"
+	}
+	spriteType = {
+		name = "GFX_idea_generic_comlink"
+		texturefile = "gfx/interface/ideas/GENERIC_IDEAS/Generic_Comlink.png"
+	}
+	spriteType = {
+		name = "GFX_idea_generic_comlink_broken"
+		texturefile = "gfx/interface/ideas/GENERIC_IDEAS/Generic_Comlink_Broken.png"
+	}
+
+	### GENERIC FIGHTERS ###
+
+	spriteType = {
+		name = "GFX_idea_fund_ties"
+		texturefile = "gfx/interface/ideas/GENERIC_IDEAS/Generic_Tie_Fighter.png"
+	}
+	spriteType = {
+		name = "GFX_idea_generic_x_wing"
+		texturefile = "gfx/interface/ideas/GENERIC_IDEAS/Generic_X-Wing.png"
+	}
+	spriteType = {
+		name = "GFX_idea_generic_b_wing"
+		texturefile = "gfx/interface/ideas/GENERIC_IDEAS/Generic_B-Wing.png"
+	}
+	spriteType = {
+		name = "GFX_idea_generic_tie_bomber"
+		texturefile = "gfx/interface/ideas/GENERIC_IDEAS/Generic_Tie_Bomber.png"
+	}
+	spriteType = {
+		name = "GFX_idea_generic_havoc"
+		texturefile = "gfx/interface/ideas/GENERIC_IDEAS/Generic_Havoc.png"
+	}
+
+	### GENERIC PLANETS ###
+
+	spriteType = {
+		name = "GFX_idea_planet_concord_dawn"
+		texturefile = "gfx/interface/ideas/GENERIC_IDEAS/Planet_Concord_Dawn.png"
+	}
+	spriteType = {
+		name = "GFX_idea_planet_concordia"
+		texturefile = "gfx/interface/ideas/GENERIC_IDEAS/Planet_Concordia.png"
+	}
+	spriteType = {
+		name = "GFX_idea_planet_gargon"
+		texturefile = "gfx/interface/ideas/GENERIC_IDEAS/Planet_Gargon.png"
+	}
+	spriteType = {
+		name = "GFX_idea_planet_gargon_red"
+		texturefile = "gfx/interface/ideas/GENERIC_IDEAS/Planet_Gargon_Red.png"
+	}
+	spriteType = {
+		name = "GFX_idea_planet_kalevala"
+		texturefile = "gfx/interface/ideas/GENERIC_IDEAS/Planet_Kalevala.png"
+	}
+	spriteType = {
+		name = "GFX_idea_planet_krownest"
+		texturefile = "gfx/interface/ideas/GENERIC_IDEAS/Planet_Krownest.png"
+	}
+	spriteType = {
+		name = "GFX_idea_planet_mandalore"
+		texturefile = "gfx/interface/ideas/GENERIC_IDEAS/Planet_Mandalore.png"
+	}				
+
+	### SER ###
+
+	spriteType = {
+		name = "GFX_idea_ruling_family"
+		texturefile = "gfx/interface/ideas/SER/Serenno_Ruling_Family.png"
+	}
+	spriteType = {
+		name = "GFX_idea_serenno_economy"
+		texturefile = "gfx/interface/ideas/SER/Serenno_Pin.png"
+	}
+
+	### PRE ###	
+
+	spriteType = {
+		name = "GFX_idea_preox_security_forces"
+		texturefile = "gfx/interface/ideas/PRE/Preox-Morlana_Security_Forces.png"
+	}
+	spriteType = {
+		name = "GFX_idea_preox_puppet"
+		texturefile = "gfx/interface/ideas/PRE/Preox_Morlana_Puppet.png"
+	}
+
+	### HAP ###
+
+	spriteType = {
+		name = "GFX_idea_star_home"
+		texturefile = "gfx/interface/ideas/HAP/Star_Home.png"
+	}
+	spriteType = {
+		name = "GFX_idea_astrographic_isolation"
+		texturefile = "gfx/interface/ideas/HAP/Astrographic_Isolation.png"
+	}
+
+	### MAL ###
+
+	spriteType = {
+		name = "GFX_idea_malastare_fuel"
+		texturefile = "gfx/interface/ideas/MAL/Malastarian_Fuel_Refineries.png"
+	}
+
+	### MIM ###
+
+	spriteType = {
+		name = "GFX_idea_last_of_republic"
+		texturefile = "gfx/interface/ideas/MIM/Last_of_the_Republic.png"
+	}
+	spriteType = {
+		name = "GFX_idea_liberation_army"
+		texturefile = "gfx/interface/ideas/MIM/Liberation_Army.png"
+	}
+
+	### UMB ###
+
+	spriteType = {
+		name = "GFX_idea_umbara_shadow_world"
+		texturefile = "gfx/interface/ideas/UMB/umbara_shadow_world.png"
+	}
+	spriteType = {
+		name = "GFX_idea_umbara_republic_scars"
+		texturefile = "gfx/interface/ideas/UMB/umbara_republic_scars.png"
+	}
+
+	### BRO ###
+
+	spriteType = {
+		name = "GFX_idea_brogan"
+		texturefile = "gfx/interface/ideas/BRO/Brogan.png"
+	}
+
+	### HUTT NATIONS ###
+
+	spriteType = {
+		name = "GFX_idea_hutt_cartel"
+		texturefile = "gfx/interface/ideas/HUT/Hutt_Cartel.png"
+	}
+	spriteType = {
+		name = "GFX_idea_boontana_hutta"
+		texturefile = "gfx/interface/ideas/HUT/Boontana_Hutta.png"
+	}
+	spriteType = {
+		name = "GFX_idea_primeval_fleet"
+		texturefile = "gfx/interface/ideas/HUT/primeval_fleet.png"
+	}
+	spriteType = {
+		name = "GFX_idea_prosperous_centuries"
+		texturefile = "gfx/interface/ideas/HUT/Prosperous_Centuries.png"
+	}
+	spriteType = {
+		name = "GFX_idea_decadent_traditions"
+		texturefile = "gfx/interface/ideas/HUT/Decadent_Traditions.png"
+	}
+
+	### MON ###
+
+	spriteType = {
+		name = "GFX_idea_mon_cal_monarchy"
+		texturefile = "gfx/interface/ideas/MON/Mon_Cala_Monarchy.png"
+	}
+	spriteType = {
+		name = "GFX_idea_MON_king_lee_char"
+		texturefile = "gfx/interface/ideas/MON/King_Lee-Char.png"
+	}
+	spriteType = {
+		name = "GFX_idea_mon_cala_shipyards_spirit"
+		texturefile = "gfx/interface/ideas/MON/mon_cala_shipyards.png"
+	}	
+	spriteType = {
+		name = "GFX_idea_moncal_shipyard_deal"
+		texturefile = "gfx/interface/ideas/Mon_Cala_Shipyard_Deal.png"
+	}
+
+	### AZA ###
+
+	spriteType = {
+		name = "GFX_idea_twin_suns"
+		texturefile = "gfx/interface/ideas/AZA/Twin_Suns.png"
+	}
+
+	### PYK ###
+
+	spriteType = {
+		name = "GFX_idea_pyke_syndicate"
+		texturefile = "gfx/interface/ideas/PYK/Pyke_Syndicate.png"
+	}
+
+	### ??? ###
+
+	spriteType = {
+		name = "GFX_idea_traditional_protectionism"
+		texturefile = "gfx/interface/ideas/Traditional_Protectionism.png"
+	}
+	spriteType = {
+		name = "GFX_idea_desert_combat_training"
+		texturefile = "gfx/interface/ideas/Desert_Combat_Training.png"
+	}
+	spriteType = {
+		name = "GFX_idea_rural_militia_support"
+		texturefile = "gfx/interface/ideas/Rural_Milita_Support.png"
+	}
+	spriteType = {
+		name = "GFX_idea_fleet_drills"
+		texturefile = "gfx/interface/ideas/Fleet_Drills.png"
+	}
+	spriteType = {
+		name = "GFX_idea_planetary_invasion_planning"
+		texturefile = "gfx/interface/ideas/Planetary_Invasion_Planning.png"
+	}
+	spriteType = {
+		name = "GFX_idea_probe_droid_utilization"
+		texturefile = "gfx/interface/ideas/Probe_Droid_Utilization.png"
+	}
+	spriteType = {
+		name = "GFX_idea_aratech_repulsor_company"
+		texturefile = "gfx/interface/ideas/Aratech_Repulsor_Company.png"
+	}
+	spriteType = {
+		name = "GFX_idea_generic_rebel_motorized"
+		texturefile = "gfx/interface/ideas/Generic_Rebel_Motorized.png"
+	}
+	spriteType = {
+		name = "GFX_idea_impromptu_tank_production"
+		texturefile = "gfx/interface/ideas/Impromptu_Tank_Production.png"
+	}
+	spriteType = {
+		name = "GFX_idea_duro_volunteers"
+		texturefile = "gfx/interface/ideas/duro_volunteers.png"
+	}
+	spriteType = {
+		name = "GFX_idea_rebel_ring"
+		texturefile = "gfx/interface/ideas/rebel_ring.png"
+	}
+	spriteType = {
+		name = "GFX_idea_steal_imperial_crates"
+		texturefile = "gfx/interface/ideas/steal_imperial_crates.png"
+	}
+	spriteType = {
+		name = "GFX_idea_rebel_insurgents"
+		texturefile = "gfx/interface/ideas/stormtooper_helmet_pyke.png"
+	}
+	spriteType = {
+		name = "GFX_idea_understaffed_naval_production"
+		texturefile = "gfx/interface/ideas/understaffed_naval_production.png"
+	}
+	spriteType = {
+		name = "GFX_idea_generic_rebel_planning"
+		texturefile = "gfx/interface/ideas/Generic_Rebel_Planning.png"
+	}
+	spriteType = {
+		name = "GFX_idea_planetary_survey_division"
+		texturefile = "gfx/interface/ideas/Planetary_Survery_Divisions.png"
+	}
+}

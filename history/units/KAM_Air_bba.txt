@@ -1,0 +1,9 @@
+air_wings = {
+	220 = {
+		small_plane_airframe_1 = {
+			owner = "KAM" version_name = "TIE Fighter" 
+			amount = 100
+		}
+		name = "Onyx Squadron"
+	}
+}

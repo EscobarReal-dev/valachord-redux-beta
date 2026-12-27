@@ -1,0 +1,179 @@
+ideas = {
+
+	country = {
+		
+		CRD_horned_helmets = {
+		
+			name = CRD_horned_helmets
+			
+			picture = horned_helmets
+			
+			allowed = {
+				
+			}
+
+			allowed_civil_war = {
+				
+			}
+
+			removal_cost = -1
+			
+			modifier = {
+				army_morale_factor = 0.15
+				max_training = 0.15
+				special_forces_cap = 0.25
+			}
+		}
+
+		CRD_unequivocally_defeated = {
+		
+			name = CRD_unequivocally_defeated
+			
+			picture = unequivocally_defeated
+			
+			allowed = {
+				
+			}
+
+			allowed_civil_war = {
+				
+			}
+
+			removal_cost = -1
+			
+			modifier = {
+				political_power_factor = -0.15
+				research_speed_factor = -0.20
+				stability_weekly_factor = -0.10
+				war_support_weekly_factor = -0.10
+				production_speed_buildings_factor = -0.20
+				industrial_capacity_factory = -0.30
+			}
+		}
+
+		CRD_preying_assassins = {
+			allowed = {
+				always = no
+			}
+			picture = preying_assassins
+			removal_cost = -1
+			modifier = {
+				political_power_factor = -0.15
+				stability_factor = -0.1
+			}
+		}
+
+		CRD_endor_cell = {
+			allowed = {
+				always = no
+			}
+			picture = endor_cell
+			removal_cost = -1
+			modifier = {
+				weekly_manpower = 500
+				war_support_weekly_factor = 0.5
+				experience_gain_army = 0.05
+			}
+		}
+
+		CRD_bloodguard = {
+			allowed = {
+				always = no
+			}
+			picture = bloodguard
+			removal_cost = -1
+			modifier = {
+				special_forces_cap = 0.5
+				special_forces_attack_factor = 0.2
+				special_forces_defence_factor = 0.2
+				#special_forces_speed_factor # doesnt exist damn
+				land_night_attack = 0.15
+				pocket_penalty = -0.2
+			}
+		}
+		
+		CRD_kyrstad_reborn = {
+			allowed = {
+				always = no
+			}
+			picture = kyrtsad_reborn_spirit
+			removal_cost = -1
+			modifier = {
+				political_power_factor = 0.1
+				war_support_weekly_factor = 0.1
+				conscription = 0.02
+				max_command_power = 25
+			}
+		}
+
+		CRD_mauls_shadow = {
+			allowed = {
+				always = no
+			}
+			picture = mauls_shadow
+			removal_cost = -1
+			modifier = {
+				political_power_gain = -0.05
+			}
+			targeted_modifier = {
+				tag = CRD
+				attack_bonus_against = -0.15
+				extra_trade_to_target_factor = -0.5
+			}
+		}
+
+		CRD_crippled_leadership = {
+			allowed = {
+				always = no
+			}
+			picture = crimson_dawn_crippled
+			removal_cost = -1
+			rule = {
+				can_join_factions = no
+				can_not_declare_war = yes
+			}
+		}
+
+		CRD_crimson_dawn_recruits = {
+			allowed = {
+				always = no
+			}
+			picture = crimson_dawn_symbol
+			removal_cost = -1
+			modifier = {
+				weekly_manpower = 800
+				political_power_factor = -0.1
+			}
+		}
+		CRD_lost_apprentice = {
+			allowed = {
+				always = no
+			}
+			picture = bygone_apprentice_spirit
+			removal_cost = -1
+			modifier = {
+				war_support_factor = 0.3
+				training_time_army_factor = -0.15
+				army_morale_factor = 0.15
+				breakthrough_factor = 0.15
+				offence = 0.05
+			}
+		}
+		CRD_only_the_strongest = {
+			allowed = {
+				always = no
+			}
+			picture = mandalorian_throne
+			removal_cost = -1
+			modifier = {
+				army_morale_factor = 0.15
+				army_core_defence_factor = 0.2
+				political_power_factor = 0.15
+				command_power_gain_mult = 0.15
+				special_forces_cap = 0.5
+			}
+		}
+		
+	}
+
+}

@@ -1,0 +1,32 @@
+KAR_slave_revolts = {
+	allowed = {
+		original_tag = KAR
+	}
+	visible_when_empty = yes
+	visible = {
+		has_completed_focus = kar_begin_liberating_slaves
+	}
+
+	priority = 20
+	on_map_area = {
+		state = 141
+		state = 142
+		state = 143
+		state = 144
+		name = my_localisation_key
+		zoom = 400
+		target_root_trigger = {
+        tag = KAR
+		}
+	}
+}
+KAR_industrial_expansion = {
+	allowed = {
+		original_tag = KAR
+	}
+	visible_when_empty = no
+	visible = {
+		OR = { has_completed_focus = kar_begin_industrial_rebuilding has_completed_focus = kar_local_workshops }
+	}
+	priority = 30
+}

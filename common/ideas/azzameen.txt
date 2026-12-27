@@ -1,0 +1,24 @@
+ideas = {
+
+	country = {
+		twin_suns = {
+			allowed = {
+				always = no
+			}
+			
+			allowed_civil_war = {
+				always = no
+			}
+			
+			removal_cost = -1
+			
+			picture = twin_suns
+			
+			modifier = {
+				stability_factor = 0.15
+				production_speed_dockyard_factor = 0.10
+				convoy_escort_efficiency = 0.25
+			}
+		}
+	}
+}

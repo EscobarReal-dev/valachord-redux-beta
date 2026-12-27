@@ -1,0 +1,229 @@
+spriteTypes = {
+	
+# # # # # # # # # # # # # # # # # # # # # # # # #
+#                                               #
+#        # # #  # # #  # # #  # # #  #          #
+#        #   #  #      #   #  #      #          #
+#        # # #  # #    # #    # #    #          #
+#        # #    #      #   #  #      #          #
+#        #   #  # # #  # # #  # # #  # # #      #
+#                                               #
+# # # # # # # # # # # # # # # # # # # # # # # #	#
+	
+	SpriteType = {	
+		name = "GFX_BOT_early_ship_hull_light_medium"
+		texturefile = "gfx/interface/technologies/Dornean_Gunship.png"
+	}
+	SpriteType = {
+		name = "GFX_BOT_basic_ship_hull_light_medium"
+		texturefile = "gfx/interface/technologies/Hammerhead_Corvette.png"
+	}
+	SpriteType = {
+		name = "GFX_BOT_improved_ship_hull_light_medium"
+		texturefile = "gfx/interface/technologies/CR90.png"
+	}
+	SpriteType = {
+		name = "GFX_BOT_advanced_ship_hull_light_medium"
+		texturefile = "gfx/interface/technologies/MC40A.png"
+	}
+
+
+### REBEL CRUISERS ###
+	
+	SpriteType = {
+		name = "GFX_BOT_early_ship_hull_cruiser_medium"
+		texturefile = "gfx/interface/technologies/Pelta_Frigate.png"
+	}
+	SpriteType = {
+		name = "GFX_BOT_basic_ship_hull_cruiser_medium"
+		texturefile = "gfx/interface/technologies/Dreadnought_Cruiser.png"
+	}
+	SpriteType = {
+		name = "GFX_BOT_ship_hull_cruiser_2_medium"
+		texturefile = "gfx/interface/technologies/Dreadnought_Cruiser.png"
+	}
+	SpriteType = {
+		name = "GFX_BOT_improved_ship_hull_cruiser_medium"
+		texturefile = "gfx/interface/technologies/Nebulon_B.png"
+	}
+	SpriteType = {
+		name = "GFX_BOT_advanced_ship_hull_cruiser_medium"
+		texturefile = "gfx/interface/technologies/Dreadnought_Frigate.png"
+	}
+	
+
+### REBEL BATTLESHIPS ###
+
+	SpriteType = {	
+		name = "GFX_BOT_early_ship_hull_heavy_medium"
+		texturefile = "gfx/interface/technologies/Venator_Cruiser.png"
+	}
+	SpriteType = {	
+		name = "GFX_BOT_basic_ship_hull_heavy_medium"
+		texturefile = "gfx/interface/technologies/Star_Cruiser.png"
+	}
+	SpriteType = {	
+		name = "GFX_BOT_improved_ship_hull_heavy_medium"
+		texturefile = "gfx/interface/technologies/MC80B.png"
+	}
+	SpriteType = {	
+		name = "GFX_BOT_improved_ship_hull_heavy_medium2"
+		texturefile = "gfx/interface/technologies/Dauntless.png"
+	}
+	SpriteType = {	
+		name = "GFX_BOT_advanced_ship_hull_heavy_medium"
+		texturefile = "gfx/interface/technologies/Bothan_Assault_Cruiser.png"
+	}
+	SpriteType = {
+		name = "GFX_BOT_ship_hull_super_heavy_medium"
+		texturefile = "gfx/interface/technologies/Mediator_Battlecruiser.png"
+	}
+
+### REBEL CARRIERS ###
+	
+	SpriteType = {	
+		name = "GFX_BOT_early_ship_hull_carrier_medium"
+		texturefile = "gfx/interface/technologies/GR75.png"
+	}
+	SpriteType = {	
+		name = "GFX_BOT_basic_ship_hull_carrier_medium"
+		texturefile = "gfx/interface/technologies/Neutron_Star_Carrier.png"
+	}
+	SpriteType = {	
+		name = "GFX_BOT_improved_ship_hull_carrier_medium"
+		texturefile = "gfx/interface/technologies/Quasar.png"
+	}
+	SpriteType = {	
+		name = "GFX_BOT_advanced_ship_hull_carrier_medium"
+		texturefile = "gfx/interface/technologies/Liberator.png"
+	}
+	
+### REBEL SUBMARINES ###
+
+	SpriteType = {	
+		name = "GFX_BOT_early_ship_hull_submarine_medium"
+		texturefile = "gfx/interface/technologies/YT1300.png"
+	}
+	SpriteType = {	
+		name = "GFX_BOT_basic_ship_hull_submarine_medium"
+		texturefile = "gfx/interface/technologies/YT2400.png"
+	}
+	SpriteType = {	
+		name = "GFX_BOT_improved_ship_hull_submarine_medium"
+		texturefile = "gfx/interface/technologies/VCX100.png"
+	}
+	SpriteType = {	
+		name = "GFX_BOT_advanced_ship_hull_submarine_medium"
+		texturefile = "gfx/interface/technologies/YV929.png"
+	}
+	
+	
+### IMPERIAL INFANTRY EQUIPMENT ###
+	
+	SpriteType = {	
+		name = "GFX_BOT_infantry_weapons1_medium"
+		texturefile = "gfx/interface/technologies/Rebels/reb_infantry_weapons1.png"
+	}
+	SpriteType = {	
+		name = "GFX_BOT_infantry_weapons_medium"
+		texturefile = "gfx/interface/technologies/Rebels/reb_basic_equipment.png"
+	}
+	SpriteType = {	
+		name = "GFX_BOT_improved_infantry_weapons_medium"
+		texturefile = "gfx/interface/technologies/Rebels/reb_improved_infantry_weapons.png"
+	}
+	SpriteType = {	
+		name = "GFX_BOT_advanced_infantry_weapons_medium"
+		texturefile = "gfx/interface/technologies/Rebels/reb_advanced_infantry_weapons.png"
+	}
+	
+### REBEL TANK EQUIPMENT ###
+
+	SpriteType = {
+		name = "GFX_BOT_basic_light_tank_medium"
+		texturefile = "gfx/interface/technologies/Rebels/reb_basic_light_tank.png"
+	}
+	
+	SpriteType = {
+		name = "GFX_BOT_improved_light_tank_medium"
+		texturefile = "gfx/interface/technologies/Rebels/reb_imp_light_tank.png"
+	}	
+	
+	SpriteType = {
+		name = "GFX_BOT_advanced_light_tank_medium"
+		texturefile = "gfx/interface/technologies/Rebels/reb_adv_light_tank.png"
+	}	
+	
+	SpriteType = {
+		name = "GFX_BOT_basic_medium_tank_medium"
+		texturefile = "gfx/interface/technologies/Rebels/reb_basic_medium_tank.png"
+	}	
+	
+	SpriteType = {
+		name = "GFX_BOT_improved_medium_tank_medium"
+		texturefile = "gfx/interface/technologies/Rebels/reb_imp_medium_tank.png"
+	}
+
+	SpriteType = {
+		name = "GFX_BOT_advanced_medium_tank_medium"
+		texturefile = "gfx/interface/technologies/Rebels/reb_adv_medium_Tank.png"
+	}
+
+	SpriteType = {
+		name = "GFX_BOT_main_battle_tank_medium"
+		texturefile = "gfx/interface/technologies/Rebels/reb_modern_tank.png"
+	}	
+
+	SpriteType = {
+		name = "GFX_BOT_basic_heavy_tank_medium"
+		texturefile = "gfx/interface/technologies/Rebels/reb_basic_heavy_tank.png"
+	}	
+	
+	SpriteType = {
+		name = "GFX_BOT_improved_heavy_tank_medium"
+		texturefile = "gfx/interface/technologies/Rebels/reb_imp_heavy_tank.png"
+	}
+
+	SpriteType = {
+		name = "GFX_BOT_advanced_heavy_tank_medium"
+		texturefile = "gfx/interface/technologies/Rebels/reb_adv_heavy_tank.png"
+	}
+
+	SpriteType = {
+		name = "GFX_BOT_super_heavy_tank_medium"
+		texturefile = "gfx/interface/technologies/Rebels/.png"
+	}
+	SpriteType = {
+		name = "GFX_BOT_gwtank_medium"
+		texturefile = "gfx/interface/technologies/Rebels/reb_great_war_tank.png"
+	}
+	SpriteType = {
+		name = "GFX_BOT_mechanised_infantry3_medium"
+		texturefile = "gfx/interface/technologies/Rebels/reb_mechanized_equipment_3.png"
+	}
+
+	SpriteType = {
+		name = "GFX_BOT_mechanised_infantry2_medium"
+		texturefile = "gfx/interface/technologies/Rebels/reb_mechanized_equipment_2.png"
+	}
+
+	SpriteType = {
+		name = "GFX_BOT_mechanised_infantry_medium"
+		texturefile = "gfx/interface/technologies/Rebels/reb_mechanized_equipment_1.png"
+	}
+	SpriteType = {
+		name = "GFX_BOT_motorized_equipment_1_medium"
+		texturefile = "gfx/interface/technologies/Rebels/reb_motorized_equipment.png"
+	}
+	
+	SpriteType = {
+		name = "GFX_scout_plane1_medium"
+		texturefile = "gfx/interface/technologies/longprobe.png"
+	}
+	SpriteType = {
+		name = "GFX_scout_plane2_medium"
+		texturefile = "gfx/interface/technologies/longprobe.png"
+	}
+	
+	#### NSB TANKS ####
+}

@@ -1,0 +1,407 @@
+characters = {	
+	# RYE_lessu_regime = {
+	#	country_leader = {
+	#		ideology = tarkin_doctrine
+	#		traits = { }
+	#		
+	#		desc = POLITICS_LESSU_DESC
+	#	}
+	#	name = "Lessu Regime"
+	#	portraits = {
+	#		civilian = {
+	#			large = "gfx/leaders/RYE/lessu_regime.png"
+	#		}
+	#	}
+	# }
+	RYE_delian_mors = {
+		name = "Delian Mors"
+		country_leader = {
+			ideology = tarkin_doctrine
+			traits = { strict_austerity_adherent }
+			
+			desc = POLITICS_DELIAN_MORS_DESC
+		}
+		field_marshal = {
+			traits = { politically_connected tarkinist_officer }
+			skill = 2
+			attack_skill = 2
+			defense_skill = 3
+			planning_skill = 2
+			logistics_skill = 2
+		}
+		advisor = {
+			slot = army_chief
+			idea_token = RYE_delian_mors_idea
+			ledger = army
+			cost = 150
+			allowed = {
+				original_tag = RYE
+			}
+			traits = {
+				army_chief_defensive_1
+			}
+			ai_will_do = {
+				factor = 5.000
+			}
+		}
+		portraits = {
+			civilian = {
+				large = "gfx/leaders/RYE/delian_mors.png"
+				small = "gfx/interface/ideas/RYE/Minister_Mors.png"
+			}
+		}
+	}
+	RYE_orn_free_taa = {
+		country_leader = {
+			ideology = tarkin_doctrine
+			traits = { }
+			
+			desc = POLITICS_FREE_TAA_DESC
+		}
+		advisor = {
+			slot = political_advisor
+			idea_token = RYE_orn_free_taa_advisor
+			ledger = army
+			cost = 75
+				allowed = {
+					original_tag = RYE
+				}
+				traits = {
+					political_chameleon
+				}
+				available = {
+					has_government = imperial
+					NOT = {
+						has_country_leader = {
+							character = RYE_orn_free_taa
+						}
+					}
+				}
+				ai_will_do = {
+					factor = 25.000
+				}
+		}
+		portraits = {
+			civilian = {
+				large = "gfx/leaders/RYE/orn_free_taa.png"
+				small = "gfx/interface/ideas/RYE/Minister_Orn.png"
+			}
+		}
+	}
+	RYE_barrow_oicunn = {
+		name = "Barrow Oicunn"
+		navy_leader = {
+			skill = 2
+			attack_skill = 2
+			defense_skill = 2
+			maneuvering_skill = 2
+			coordination_skill = 1
+			traits = { navy_clonewars_veteran battleship_adherent spotter emp_captain }
+		}
+		advisor = {
+			slot = navy_chief
+			idea_token = RYE_barrow_oicunn_advisor
+			ledger = navy
+			cost = 150
+				allowed = {
+					original_tag = RYE
+				}
+				traits = {
+					navy_chief_commerce_raiding_1
+				}
+				ai_will_do = {
+					factor = 3.000
+				}
+		}
+		portraits = {
+			navy = {
+				large = "gfx/leaders/RYE/Barrow_Oicunn.png"
+				small = "gfx/interface/ideas/RYE/Minister_Barrow.png"
+			}
+		}
+	}
+	RYE_steen_borkas = {
+		name = "Steen Borkas"
+		corps_commander = {
+			traits = { career_officer desert_fox trait_engineer tarkinist_officer }
+			skill = 3
+			attack_skill = 2
+			defense_skill = 3
+			planning_skill = 2
+			logistics_skill = 4
+		}
+		advisor = {
+			slot = political_advisor
+			idea_token = RYE_steen_borkas_advisor
+			ledger = civilian
+			cost = 150
+				allowed = {
+					original_tag = RYE
+				}
+				traits = {
+					war_industrialist
+				}
+				available = {
+					has_country_leader = {
+						character = RYE_delian_mors
+					}
+				}
+				ai_will_do = {
+					factor = 5.000
+				}
+		}
+		portraits = {
+			navy = {
+				large = "gfx/leaders/RYE/steen_borkas.png"
+				small = "gfx/interface/ideas/RYE/Minister_Steen.png"
+			}
+		}
+	}
+	RYE_luitt = {
+		name = "Luitt"
+		navy_leader = {
+			traits = { emp_captain safety_first old_guard_navy navy_clonewars_veteran }
+			skill = 2
+			attack_skill = 1
+			defense_skill = 2
+			maneuvering_skill = 2
+			coordination_skill = 2
+		}
+		advisor = {
+			slot = navy_chief
+			idea_token = RYE_luitt_advisor
+			ledger = navy
+			cost = 150
+				allowed = {
+					original_tag = RYE
+				}
+				traits = {
+					navy_chief_old_guard
+				}
+				ai_will_do = {
+					factor = 5.000
+				}
+		}
+		portraits = {
+			navy = {
+				large = "gfx/leaders/RYE/Luitt.png"
+				small = "gfx/interface/ideas/RYE/Minister_Luitt.png"
+			}
+		}
+	}
+	RYE_arami_dolphe = {
+		name = "Arami Dolphe"
+		gender = female
+		navy_leader = {
+			traits = { emp_captain air_controller flight_deck_manager  }
+			skill = 1
+			attack_skill = 1
+			defense_skill = 1
+			maneuvering_skill = 2
+			coordination_skill = 1
+		}
+		advisor = {
+			slot = high_command
+			idea_token = RYE_arami_dolphe_advisor
+			ledger = navy
+			cost = 150
+				allowed = {
+					original_tag = RYE
+				}
+				traits = {
+					navy_carrier_1
+				}
+				ai_will_do = {
+					factor = 1.000
+				}
+		}
+		portraits = {
+			navy = {
+				large = "gfx/leaders/RYE/Arami_Dolphe.png"
+				small = "gfx/interface/ideas/RYE/Minister_Dolphe.png"
+			}
+		}
+	}
+	RYE_dastar_lee = {
+		name = "Dastar Lee"
+		advisor = {
+			slot = air_chief
+			idea_token = RYE_dastar_lee_advisor
+			ledger = air
+			cost = 150
+				allowed = {
+					original_tag = RYE
+				}
+				traits = {
+					air_chief_night_operations_1
+				}
+				ai_will_do = {
+					factor = 3.000
+				}
+		}
+		portraits = {
+			navy = {
+				large = "gfx/leaders/RYE/Dastar_Lee.png"
+				small = "gfx/interface/ideas/RYE/Minister_DastarLee.png"
+			}
+		}
+	}
+	RYE_mostaza = {
+		name = "Mostaza"
+		corps_commander = {
+			traits = { bearer_of_artillery cautious }
+			skill = 2
+			attack_skill = 2
+			defense_skill = 3
+			planning_skill = 2
+			logistics_skill = 2
+		}
+		advisor = {
+			slot = high_command
+			idea_token = RYE_mostaza_advisor
+			ledger = army
+			cost = 150
+				allowed = {
+					original_tag = RYE
+				}
+				traits = {
+					army_artillery_2
+				}
+				ai_will_do = {
+					factor = 5.000
+				}
+		}
+		portraits = {
+			army = {
+				large = "gfx/leaders/RYE/major_mustard.png"
+				small = "gfx/interface/ideas/RYE/Minister_Mustard.png"
+			}
+		}
+	}
+	RYE_sibelius_makitons = {
+		name = "Sibelius Makitons"
+		corps_commander = {
+			traits = { politically_connected organizer tarkinist_officer }
+			skill = 2
+			attack_skill = 2
+			defense_skill = 1
+			planning_skill = 2
+			logistics_skill = 2
+		}
+		advisor = {
+			slot = high_command
+			idea_token = RYE_sibelius_makitons_advisor
+			ledger = army
+			cost = 150
+				allowed = {
+					original_tag = RYE
+				}
+				traits = {
+					army_logistics_1
+				}
+				ai_will_do = {
+					factor = 5.000
+				}
+		}
+		portraits = {
+			army = {
+				large = "gfx/leaders/RYE/sibelius_makitons.png"
+				small = "gfx/interface/ideas/RYE/Minister_Makitons.png"
+			}
+		}
+	}
+	#advisors
+	
+	RYE_tol_sivron = {
+		name = "Tol Sivron"
+		advisor = {
+			slot = political_advisor
+			idea_token = RYE_tol_sivron_advisor
+			ledger = civilian
+			cost = 100
+				allowed = {
+					original_tag = RYE
+				}
+				traits = {
+					idm_researcher
+				}
+				available = {
+					has_completed_focus = RYE_idm_research_grant
+				}
+				ai_will_do = {
+					factor = 10.000
+				}
+		}
+		portraits = {
+			civilian = {
+				large = "gfx/leaders/RYE/tol_sivron.png"
+				small = "gfx/interface/ideas/RYE/Minister_Sivron.png"
+			}
+		}
+	}
+
+	RYE_moogai_khan = {
+		name = "Moogai Khan"
+		portraits = {
+			civilian = {
+				small = "gfx/interface/ideas/RYE/Minister_Moogai.png"
+			}
+		}
+	}
+	
+	RYE_supi = {
+		name = "Supi"
+		gender = female
+		advisor = {
+			slot = political_advisor
+			idea_token = RYE_supi_advisor
+			ledger = civilian
+			cost = 150
+				allowed = {
+					original_tag = RYE
+				}
+				traits = {
+					propaganda_expert
+				}
+				available = {
+					has_completed_focus = RYE_preserving_the_peace
+				}
+				ai_will_do = {
+					factor = 1.000
+				}
+		}
+		portraits = {
+			civilian = {
+				small = "gfx/interface/ideas/RYE/Minister_Supi.png"
+			}
+		}
+	}
+	
+	RYE_pampy = {
+		name = "Pampy"
+		gender = female
+		advisor = {
+			slot = political_advisor
+			idea_token = RYE_pampy_advisor
+			ledger = civilian
+			cost = 150
+				allowed = {
+					original_tag = RYE
+				}
+				traits = {
+					connected_citizen
+				}
+				available = {
+					has_completed_focus = RYE_preserving_the_peace
+				}
+				ai_will_do = {
+					factor = 1.000
+				}
+		}
+		portraits = {
+			civilian = {
+				small = "gfx/interface/ideas/RYE/Minister_Pampy.png"
+			}
+		}
+	}
+}

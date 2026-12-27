@@ -1,0 +1,124 @@
+﻿l_english:
+ COUNTRY_autonomy_oversector:0 "$NONIDEOLOGY$ Oversector"
+ COUNTRY_autonomy_oversector_DEF:0 "the $NONIDEOLOGY$ Oversector"
+ COUNTRY_autonomy_oversector_ADJ:0 "$OVERLORDADJ$ $NONIDEOLOGYADJ$"
+ COUNTRY_autonomy_authority:0 "$NONIDEOLOGY$ Authority"
+ COUNTRY_autonomy_authority_DEF:0 "the $NONIDEOLOGY$ Authority"
+ COUNTRY_autonomy_authority_ADJ:0 "$OVERLORDADJ$ $NONIDEOLOGYADJ$"
+ COUNTRY_autonomy_protectorate:0 "$NONIDEOLOGY$ Protectorate"
+ COUNTRY_autonomy_protectorate_DEF:0 "the $NONIDEOLOGY$ Protectorate"
+ COUNTRY_autonomy_protectorate_ADJ:0 "$OVERLORDADJ$ $NONIDEOLOGYADJ$"
+ COUNTRY_autonomy_aligned_sector:0 "$NONIDEOLOGY$ Sector"
+ COUNTRY_autonomy_aligned_sector_DEF:0 "the $NONIDEOLOGY$ Sector"
+ COUNTRY_autonomy_aligned_sector_ADJ:0 "$OVERLORDADJ$ $NONIDEOLOGYADJ$"
+
+
+ KOT_republic_remnants_republican:0 "Outer Rim Commonwealth"
+ KOT_republic_remnants_republican_DEF:0 "the Outer Rim Commonwealth"
+ KOT_republic_remnants_republican_ADJ:0 "Commonwealth"
+ 
+ REB_alliance_republican:0 "Rebel Alliance"
+ REB_alliance_republican_DEF:0 "the Rebel Alliance"
+ REB_alliance_republican_ADJ:0 "Rebel"
+ 
+ EMP_empire_of_hand_imperial:0 "Empire of the Hand"
+ EMP_empire_of_hand_imperial_DEF:0 "the Empire of the Hand"
+ EMP_empire_of_hand_imperial_ADJ:0 "Imperial"
+ 
+ MUN_EMP_imperial:0 "Muunilist Oversector"
+ MUN_EMP_imperial_DEF:0 "the Muunilist Oversector"
+ MUN_EMP_imperial_ADJ:0 "Muun"
+ 
+ ALD_new_republic:0 "New Republic"
+ ALD_new_republic_DEF:0 "the New Republic"
+ ALD_new_republic_ADJ:0 "Republican"
+ ALD_republic:0 "Galactic Republic"
+ ALD_republic_DEF:0 "the Galactic Republic"
+ ALD_republic_ADJ:0 "Republican"
+ 
+ PAR_dreamers:0 "Staven's Dreamers"
+ PAR_dreamers_DEF:0 "Staven's Dreamers"
+ PAR_dreamers_ADJ:0 "Dreamer"
+  
+ PAR_angels:0 "Benthic's Angels"
+ PAR_angels_DEF:0 "Benthic's Angels"
+ PAR_angels_ADJ:0 "Cavern Angel"
+  
+ PAR_alliance:0 "Partisan Alliance"
+ PAR_alliance_DEF:0 "the Partisan Alliance"
+ PAR_alliance_ADJ:0 "Partisan"
+  
+ PAR_onderon:0 "Free Onderon"
+ PAR_onderon_DEF:0 "Free Onderon"
+ PAR_onderon_ADJ:0 "Free Onderonian"
+ 
+ KOT_expansionary_command:0 "Expansionary Command"
+ KOT_expansionary_command_DEF:0 "Expansionary Command"
+ KOT_expansionary_command_ADJ:0 "Expansionary"
+ 
+ GLE_partisans:0 "Nautolan Revolt"
+ GLE_partisans_DEF:0 "the Nautolan Revolt"
+ GLE_partisans_ADJ:0 "Nautolan"
+ 
+ RYL_ryloth:0 "Ryloth"
+ RYL_ryloth_DEF:0 "Ryloth"
+ RYL_ryloth_ADJ:0 "Twi'lek"
+
+ GRG_notimo_legion: "Notimo's Legion"
+ GRG_notimo_legion_DEF: "Notimo's Legion"
+ GRG_notimo_legion_ADJ: "Gargon"
+
+ GRG_clan_beroya: "Clan Beroya"
+ GRG_clan_beroya_DEF: "Clan Beroya"
+ GRG_clan_beroya_ADJ: "Gargon"
+
+ CRD_death_watch: "Death Watch"
+ CRD_death_watch_DEF: "the Death Watch"
+ CRD_death_watch_ADJ: "Kast"
+    
+ notag_mandalore: "Mandalore"
+ notag_mandalore_DEF: "Mandalore"
+ notag_mandalore_ADJ: "Mandalorian"
+
+ MANDO_confederation: "Mandalorian Confederation"
+ MANDO_confederation_DEF: "the Mandalorian Confederation"
+ MANDO_confederation_ADJ: "Mandalorian"
+
+ MANDO_new_mandalore:0 "New Mandalore"
+ MANDO_new_mandalore_DEF: "New Mandalore"
+ MANDO_new_mandalore_ADJ: "Mandalorian"
+
+ MANDO_watch: "Mandalorian Watch"
+ MANDO_watch_DEF: "the Mandalorian Watch"
+ MANDO_watch_ADJ: "Mandalorian"
+
+ MANDO_sith: "Sith Mandalore"
+ MANDO_sith_DEF: "Sith Mandalore"
+ MANDO_sith_ADJ: "Mandalorian"
+ 
+ MANDO_mandalorian_legion: "Mandalorian Legion"
+ MANDO_mandalorian_legion_DEF: "the Mandalorian Legion"
+ MANDO_mandalorian_legion_ADJ: "Legionnaire"
+ 
+ MANDO_crusaders: "Mandalorian Crusaders"
+ MANDO_crusaders_DEF: "the Mandalorian Crusaders"
+ MANDO_crusaders_ADJ: "Crusader"
+ 
+ OND_mariodeme:0 "Onderon Mariodeme"
+ OND_mariodeme_DEF: "the Onderon Mariodeme"
+ OND_mariodeme_ADJ: "Onderonian"
+ 
+ VAN_mariodeme:0 "Vandor Mariodeme"
+ VAN_mariodeme_DEF: "the Vandor Mariodeme"
+ VAN_mariodeme_ADJ: "Vandorian"
+ 
+ TAN_mariodeme:0 "Tanaab Mariodeme"
+ TAN_mariodeme_DEF: "the Tanaab Mariodeme"
+ TAN_mariodeme_ADJ: "Tanaabian"
+ 
+ GAR_spellhaus:0 "Spellhaus Garrison"
+ GAR_spellhaus_DEF:0 "the Spellhaus Garrison"
+ GAR_jalindi:0 "Jalindi Garrison"
+ GAR_jalindi_DEF:0 "the Jalindi Garrison"
+ GAR_faos:0 "Faos Station Garrison"
+ GAR_faos_DEF:0 "the Faos Station Garrison"

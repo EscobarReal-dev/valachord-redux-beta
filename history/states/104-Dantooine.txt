@@ -1,0 +1,33 @@
+state={
+	id=104
+	name="STATE_104"
+	provinces={
+		143 327 373 600 625 805 846 852 1069 1070 1071 1072 1073 
+	}
+	resources = {
+		chromium = 13
+		tungsten = 21
+		oil = 3
+	}
+	history = {
+		owner = ALD
+		add_core_of = ALD
+		buildings = {
+			infrastructure = 1
+			1072 = {
+				naval_base = 3
+				coastal_bunker = 2
+			}
+			1070 = {
+				naval_base = 2
+				coastal_bunker = 1
+			}
+		}
+		victory_points = { 1072 5 }
+		victory_points = { 327 2 }
+		victory_points = { 1070 5 }
+	}
+	manpower=54312
+	state_category =  rural
+	buildings_max_level_factor=1.000
+}

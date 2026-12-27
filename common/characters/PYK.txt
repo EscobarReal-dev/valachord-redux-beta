@@ -1,0 +1,174 @@
+characters = {	
+	PYK_vardeesio_ran = {
+		name = "Vardeesio Ran"
+		country_leader = {
+			ideology = crime_syndicate
+			traits = { pragmatic_imperator }
+			desc = POLITICS_VARDEESIO_DESC
+		}
+		field_marshal = {
+			traits = { harsh_leader politically_connected swamp_fox }
+			skill = 3
+			attack_skill = 2
+			defense_skill = 3
+			planning_skill = 2
+			logistics_skill = 2
+		}
+		advisor = {
+			slot = army_chief
+			idea_token = PYK_vardeesio_ran_advisor
+			ledger = army
+			cost = 150
+			traits = {
+				army_chief_defensive_1
+			}
+			ai_will_do = {
+				factor = 10.000
+			}
+		}
+		portraits = {
+			civilian = {
+				large = "gfx/leaders/PYK/Boss.png"
+				small = "gfx/interface/ideas/PYK/Minister_Boss.png"
+			}
+		}
+	}
+	PYK_cad_bane = {
+		name = "Cad Bane"
+		corps_commander = {
+			traits = { bounty_hunter media_personality harsh_leader infantry_leader ambusher urban_assault_specialist }
+			skill = 4
+			attack_skill = 5
+			defense_skill = 3
+			planning_skill = 4
+			logistics_skill = 3
+		}
+		advisor = {
+			slot = high_command
+			idea_token = PYK_cad_bane_advisor
+			ledger = army
+			cost = 150
+			traits = {
+				hired_gun
+			}
+			ai_will_do = {
+				factor = 15.000
+			}
+		}
+		portraits = {
+			civilian = {
+				large = "gfx/leaders/PYK/Cad_Bane.png"
+				small = "gfx/interface/ideas/PYK/Minister_Bane.png"
+			}
+		}
+	}
+
+	PYK_gorak_palas = {
+		name = "Gorak Palas"
+		corps_commander = {
+			traits = { harsh_leader munitions_officer politically_connected }
+			skill = 2
+			attack_skill = 2
+			defense_skill = 2
+			planning_skill = 3
+			logistics_skill = 2
+		}
+		advisor = {
+			slot = political_advisor
+			idea_token = PYK_gorak_palas_idea
+			ledger = civilian
+			cost = 150
+				traits = {
+					competent_underboss
+				}
+				ai_will_do = {
+					factor = 8.000
+				}
+		}	
+		portraits = {
+			civilian = {
+				large = "gfx/leaders/PYK/Gorak_Palas.png"
+				small = "gfx/interface/ideas/PYK/Minister_Gorak.png"
+			}
+		}
+	}
+
+	PYK_kapon = {
+		name = "Ka-Pon"
+		corps_commander = {
+			traits = { bounty_hunter trait_reckless desert_fox commando }
+			skill = 2
+			attack_skill = 4
+			defense_skill = 3
+			planning_skill = 2
+			logistics_skill = 2
+		}
+		advisor = {
+			slot = high_command
+			idea_token = PYK_kapon_idea
+			ledger = army
+			cost = 150
+				traits = {
+					army_commando_2
+				}
+				ai_will_do = {
+					factor = 5.000
+				}
+		}	
+		portraits = {
+			civilian = {
+				large = "gfx/leaders/PYK/KaPon.png"
+				small = "gfx/interface/ideas/PYK/Minister_KaPon.png"
+			}
+		}
+	}
+
+	### ADVISORS
+
+	PYK_maul = {
+		name = "Maul"
+		advisor = {
+			slot = political_advisor
+			idea_token = PYK_maul_idea
+			ledger = civilian
+			cost = 150
+				allowed = {
+					original_tag = PYK
+				}
+				traits = {
+					prince_of_terror
+				}
+				ai_will_do = {
+					factor = 5.000
+				}
+		}
+		portraits = {
+			civilian = {
+				small = "gfx/interface/ideas/CRI/Minister_Maul.png"
+			}
+		}
+	}
+	PYK_K3PO = {
+		name = "K-3PO"
+		advisor = {
+			slot = political_advisor
+			idea_token = PYK_K3P0_advisor
+			ledger = civilian
+			cost = 150
+			allowed = {
+				original_tag = PYK
+			}
+			traits = {
+				droid_trait
+			}
+			ai_will_do = {
+				factor = 2.000
+			}
+		}
+		portraits = {
+			civilian = {
+				small = "gfx/interface/ideas/Minister_3PO-5.png"
+			}
+		}
+	}
+}

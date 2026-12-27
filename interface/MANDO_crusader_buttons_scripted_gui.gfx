@@ -1,0 +1,18 @@
+spriteTypes = {
+		spriteType = {
+			name = "GFX_MANDO_crusade_buttons_bg"
+			texturefile = "gfx/interface/decisions/scripted_ui_bgs/MANDO_crusade_buttons_bg.dds"
+		}
+		spriteType = {
+			name = "GFX_MANDO_recruitment_teams_button"
+			texturefile = "gfx/interface/decisions/scripted_ui_buttons/MANDO_recruitment_teams_button.dds"
+		}
+		spriteType = {
+			name = "GFX_MANDO_send_infiltrators"
+			texturefile = "gfx/interface/decisions/scripted_ui_buttons/MANDO_send_infiltrators.dds"
+		}
+		spriteType = {
+			name = "GFX_MANDO_stoke_uprising"
+			texturefile = "gfx/interface/decisions/scripted_ui_buttons/MANDO_stoke_uprising.dds"
+		}
+}

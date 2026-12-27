@@ -1,0 +1,8 @@
+air_wings = {
+	"Trepidation" = {
+		small_plane_airframe_1 = { owner = "MON" version_name = "TIE Fighter" amount = 100 }
+	}
+	"Malevolent" = {
+		small_plane_airframe_1 = { owner = "MON" version_name = "TIE Fighter" amount = 100 }
+	}
+}

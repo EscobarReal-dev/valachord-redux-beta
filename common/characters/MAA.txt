@@ -1,0 +1,169 @@
+characters = {
+	MAA_oodoora_shuuru = {
+		name = "Oodoora Shuuru"
+		portraits = {
+			civilian = {
+				large = "gfx/leaders/MAA/Oodoora_Shuuru.png"
+			}
+		}
+		country_leader = {
+			desc = "POLITICS_OODOORA_DESC"
+			ideology = populism
+			traits = {  }
+		}
+	}
+	MAA_kodo_sav = {
+		name = "Kodo Sav"
+		advisor = {
+			slot = high_command
+			idea_token = MAA_kodo_sav_advisor
+			ledger = army
+			cost = 100
+				allowed = {
+					original_tag = KOT
+				}
+				available = {
+					has_country_flag = recruit_selkath_mf
+				}
+				traits = {
+					army_armored_2
+				}
+				ai_will_do = {
+					factor = 1.000
+				}
+		}
+		corps_commander = {
+			traits = { commando armor_officer }
+			skill = 2
+			attack_skill = 3
+			defense_skill = 2
+			planning_skill = 2
+			logistics_skill = 3
+			visible = {
+				has_country_flag = recruit_selkath_mf
+			}
+		}
+		portraits = {
+			army = {
+				small = "gfx/interface/ideas/Minister_Kodo.png"
+				large = "gfx/leaders/MAA/Kodo_Sav.png"
+			}
+		}
+	}
+	MAA_tomen_kay = {
+		name = "Tomen Kay"		
+		country_leader = {
+			desc = "POLITICS_KAY_DESC"
+			ideology = imperial_subtype
+			traits = { stammer }
+		}		
+		advisor = {
+			slot = political_advisor
+			idea_token = MAA_tomen_kay_advisor
+			ledger = civilian
+			cost = 150
+				allowed = {
+					original_tag = MAA
+				}
+				traits = {
+					appointee_governor
+				}
+				ai_will_do = {
+					factor = 1.000
+				}
+		}
+		portraits = {
+		
+			civilian = {
+				large = "gfx/leaders/MAA/tomen_kay.png"
+			}
+		}
+	}
+	MAA_gunt = {
+		name = "Thavo Gunt"
+		corps_commander = {
+			traits = { infantry_officer organizer }
+			skill = 1
+			attack_skill = 1
+			defense_skill = 1
+			planning_skill = 2
+			logistics_skill = 2
+		}
+		advisor = {
+			slot = army_chief
+			idea_token = MAA_gunt_advisor
+			ledger = army
+			cost = 150
+				allowed = {
+					original_tag = MAA
+				}
+				traits = {
+					army_chief_planning_1
+				}
+				ai_will_do = {
+					factor = 2.000
+				}
+		}
+		portraits = {
+			army = {
+				large = "gfx/leaders/MAA/Thavo_Gunt.png"
+				small = "gfx/interface/ideas/MAA/Minister_Gunt.png"
+			}
+		}
+	}
+	MAA_fatha = {
+		name = "Mito Fatha"
+		corps_commander = {
+			traits = { trait_cautious old_guard }
+			skill = 1
+			attack_skill = 1
+			defense_skill = 2
+			planning_skill = 1
+			logistics_skill = 1
+		}
+		advisor = {
+			slot = high_command
+			idea_token = MAA_fatha_advisor
+			ledger = army
+			cost = 150
+				allowed = {
+					original_tag = MAA
+				}
+				traits = {
+					army_entrenchment_1
+				}
+				ai_will_do = {
+					factor = 1.000
+				}
+		}
+		portraits = {
+			army = {
+				large = "gfx/leaders/MAA/Mito_Fatha.png"
+				small = "gfx/interface/ideas/MAA/Minister_Mito.png"
+			}
+		}
+	}
+	MAA_K3PO = {
+		name = "K-3PO"
+		advisor = {
+			slot = political_advisor
+			idea_token = MAA_K3PO_advisor
+			ledger = civilian
+			cost = 150
+			allowed = {
+				original_tag = MAA
+			}
+			traits = {
+				droid_trait
+			}
+			ai_will_do = {
+				factor = 1.000
+			}
+		}
+		portraits = {
+			civilian = {
+				small = "gfx/interface/ideas/Minister_3PO-5.png"
+			}
+		}
+	}
+}

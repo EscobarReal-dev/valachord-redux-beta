@@ -1,0 +1,521 @@
+characters = {	
+	KWN_ursa_wren = {
+		country_leader = {
+			ideology = neutrality_subtype
+			traits = {  }			
+			desc = "POLITICS_URSA_WREN_DESC"
+		}
+		country_leader = {
+			ideology = imperial_subtype
+			traits = {  }			
+			desc = "POLITICS_URSA_WREN_DESC"
+		}
+		name = "Ursa Wren"
+		gender = female
+		field_marshal = {
+			traits = { infantry_officer scout_officer jetpack_specialist nite_owl }
+			skill = 3
+			attack_skill = 2
+			defense_skill = 2
+			planning_skill = 2
+			logistics_skill = 2
+		}
+		advisor = {
+			slot = army_chief
+			idea_token = KWN_ursa_wren_idea
+			ledger = army
+			cost = 50
+			allowed = {
+				original_tag = KWN
+			}
+			traits = {
+				army_chief_morale_1
+			}
+			ai_will_do = {
+				factor = 1.000
+			}
+		}
+		portraits = {
+			civilian = {
+				large = "gfx/leaders/KWN/ursa_wren.png"
+				small = "gfx/interface/ideas//KWN/Minister_UrsaWrenn.png"
+			}
+		}
+	}
+	KWN_miari_ekiw = {
+		name = "Miari Ekiw"
+		corps_commander = {
+			traits = { infantry_leader land_clonewars_veteran munitions_officer }
+			skill = 2
+			attack_skill = 1
+			defense_skill = 2
+			planning_skill = 2
+			logistics_skill = 1
+		}
+		advisor = {
+			slot = high_command
+			idea_token = KWN_miari_ekiw_advisor
+			ledger = army
+			cost = 150
+			allowed = {
+				original_tag = KWN
+			}
+			traits = {
+				army_infantry_1
+			}
+			ai_will_do = {
+				factor = 4.000
+			}
+		}
+		portraits = {
+			civilian = {
+				large = "gfx/leaders/KWN/Miari_Ekiw.png"
+				small = "gfx/interface/ideas/KWN/Minister_Miari.png"
+			}
+		}
+	}
+	KWN_rageon_vart = {
+		name = "Rageon Vart"
+		corps_commander = {
+			traits = { trait_engineer ranger land_clonewars_veteran beskar_officer }
+			skill = 2
+			attack_skill = 1
+			defense_skill = 3
+			planning_skill = 2
+			logistics_skill = 2
+		}
+		advisor = {
+			slot = high_command
+			idea_token = KWN_rageon_vart_advisor
+			ledger = army
+			cost = 150
+			allowed = {
+				original_tag = KWN
+			}
+			traits = {
+				army_entrenchment_1
+			}
+			ai_will_do = {
+				factor = 4.000
+			}
+		}
+		portraits = {
+			civilian = {
+				large = "gfx/leaders/KWN/Rageon_Vart.png"
+				small = "gfx/interface/ideas/KWN/Minister_Vart.png"
+			}
+		}
+	}
+	KWN_weno_deowasoac = {
+		name = "Weno Deowasoac"
+		corps_commander = {
+			traits = { beskar_officer commando land_clonewars_veteran }
+			skill = 2
+			attack_skill = 3
+			defense_skill = 1
+			planning_skill = 2
+			logistics_skill = 3
+		}
+		advisor = {
+			slot = high_command
+			idea_token = KWN_weno_deowasoac_advisor
+			ledger = army
+			cost = 150
+			allowed = {
+				original_tag = KWN
+			}
+			traits = {
+				army_commando_1
+			}
+			ai_will_do = {
+				factor = 6.000
+			}
+		}
+		portraits = {
+			civilian = {
+				large = "gfx/leaders/KWN/Weno_Deowasoac.png"
+				small = "gfx/interface/ideas/KWN/Minister_Weno.png"
+			}
+		}
+	}
+	KWN_agreb_inaspo = {
+		name = "Agreb Inaspo"
+		navy_leader = {
+			traits = { blockade_runner emp_commander }
+			skill = 1
+			attack_skill = 1
+			defense_skill = 1
+			maneuvering_skill = 2
+			coordination_skill = 1
+		}
+		advisor = {
+			slot = navy_chief
+			idea_token = KWN_agreb_inaspo_idea
+			ledger = navy
+			cost = 50
+				allowed = {
+					original_tag = KWN
+				}
+				traits = {
+					navy_chief_maneuver_1
+				}
+				ai_will_do = {
+					factor = 3.000
+				}
+		}
+		portraits = {
+			civilian = {
+				large = "gfx/leaders/Generics/Generic_MandalorianKWN2.png"
+				small = "gfx/interface/ideas//GENERICS/Minister_MandalorianKWN2.png"
+			}
+		}
+	}
+	KWN_aclosk_eosnibige = {
+		name = "Aclosk Eosnibige"
+		corps_commander = {
+			traits = { engineer_officer land_clonewars_veteran }
+			skill = 1
+			attack_skill = 1
+			defense_skill = 1
+			planning_skill = 2
+			logistics_skill = 1
+		}
+		advisor = {
+			slot = political_advisor
+			idea_token = KWN_aclosk_eosnibige_idea
+			ledger = civilian
+			cost = 150
+				allowed = {
+					original_tag = KWN
+				}
+				traits = {
+					quartermaster_general
+				}
+				ai_will_do = {
+					factor = 3.000
+				}
+		}
+		portraits = {
+			civilian = {
+				large = "gfx/leaders/Generics/Generic_MandalorianKWN1.png"
+				small = "gfx/interface/ideas//GENERICS/Minister_MandalorianKWN1.png"
+			}
+		}
+	}
+	KWN_yonson = {
+		name = "Goc Yonson"
+		corps_commander = {
+			traits = {  }
+			skill = 1
+			attack_skill = 1
+			defense_skill = 1
+			planning_skill = 1
+			logistics_skill = 1
+		}
+		advisor = {
+			slot = high_command
+			idea_token = KWN_yonson_idea
+			ledger = civilian
+			cost = 150
+				allowed = {
+					original_tag = KWN
+				}
+				traits = {
+					army_concealment_1
+				}
+				ai_will_do = {
+					factor = 1.000
+				}
+		}
+		portraits = {
+			civilian = {
+				large = "gfx/leaders/KWN/Yonson.png"
+				small = "gfx/interface/ideas/KWN/Minister_Yonson.png"
+			}
+		}
+	}
+	KWN_alrich_wren = {
+		name = "Alrich Wren"
+		advisor = {
+			slot = political_advisor
+			idea_token = KWN_alrich_wren_idea
+			ledger = civilian
+			cost = 150
+			allowed = {
+				original_tag = KWN
+			}
+			available = {
+				has_country_flag = KWN_alrich_rescued
+			}
+			traits = {
+				painting_pacifist
+			}
+			ai_will_do = {
+				factor = 10.000
+			}
+		}
+		portraits = {
+			civilian = {
+				small = "gfx/interface/ideas//KWN/Minister_Alrich.png"
+			}
+		}
+	}
+	KWN_gra_tia_feresyl = {
+		name = "Gra'tia Feresyl" #marcille came up with this one to fill the gaps
+		gender = female
+		advisor = {
+			slot = political_advisor
+			idea_token = KWN_gra_tia_feresyl_idea
+			ledger = civilian
+			cost = 150
+			allowed = {
+				original_tag = KWN
+			}
+			traits = {
+				MANDO_weapons_smith
+			}
+			ai_will_do = {
+				factor = 10.000
+			}
+		}
+		portraits = {
+			civilian = {
+				small = "gfx/interface/ideas//GENERICS/Minister_MandalorianKWN1.png"
+			}
+		}
+	}
+	KWN_dochek_djenn = {
+		name = "Dochek Djenn" #marcille came up with this one to fill the gaps
+		advisor = {
+			slot = political_advisor
+			idea_token = KWN_dochek_djenn_idea
+			ledger = civilian
+			cost = 150
+			allowed = {
+				original_tag = KWN
+			}
+			traits = {
+				silent_workhorse
+			}
+			ai_will_do = {
+				factor = 10.000
+			}
+		}
+		portraits = {
+			civilian = {
+				small = "gfx/interface/ideas//GENERICS/Minister_MandalorianKWN2.png"
+			}
+		}
+	}
+	KWN_senaara_kusp = {
+		name = "Senaara Kusp" #marcille came up with this one to fill the gaps
+		gender = female
+		advisor = {
+			slot = political_advisor
+			idea_token = KWN_senaara_kusp_idea
+			ledger = civilian
+			cost = 150
+			allowed = {
+				original_tag = KWN
+			}
+			traits = {
+				MANDO_bounty_hunter
+			}
+			ai_will_do = {
+				factor = 10.000
+			}
+		}
+		portraits = {
+			civilian = {
+				small = "gfx/interface/ideas//GENERICS/Minister_MandalorianKWN2.png"
+			}
+		}
+	}
+	KWN_mav_t_arch = {
+		name = "Mav T'arch" #marcille came up with this one to fill the gaps
+		gender = female
+		advisor = {
+			slot = political_advisor
+			idea_token = KWN_mav_t_arch_idea
+			ledger = civilian
+			cost = 150
+			allowed = {
+				original_tag = KWN
+			}
+			traits = {
+				war_industrialist
+			}
+			ai_will_do = {
+				factor = 10.000
+			}
+		}
+		portraits = {
+			civilian = {
+				small = "gfx/interface/ideas//GENERICS/Minister_MandalorianKWN1.png"
+			}
+		}
+	}
+	KWN_kyne_kolla = {
+		name = "Kyne Kolla" #marcille came up with this one to fill the gaps
+		advisor = {
+			slot = theorist
+			idea_token = KWN_kyne_kolla_idea
+			ledger = army
+			cost = 100
+			allowed = {
+				original_tag = KWN
+			}
+			traits = {
+				military_theorist
+			}
+			ai_will_do = {
+				factor = 10.000
+			}
+		}
+		portraits = {
+			civilian = {
+				small = "gfx/interface/ideas//GENERICS/Minister_MandalorianKWN1.png"
+			}
+		}
+	}
+	KWN_ferro_davran = {
+		name = "Ferro Davran" #marcille came up with this one to fill the gaps
+		advisor = {
+			slot = theorist
+			idea_token = KWN_ferro_davran_idea
+			ledger = navy
+			cost = 100
+			allowed = {
+				original_tag = KWN
+			}
+			traits = {
+				naval_theorist
+			}
+			ai_will_do = {
+				factor = 10.000
+			}
+		}
+		portraits = {
+			civilian = {
+				small = "gfx/interface/ideas//GENERICS/Minister_MandalorianKWN2.png"
+			}
+		}
+	}
+	KWN_parja_kelke = {
+		name = "Parja Kelke" #marcille came up with this one to fill the gaps
+		advisor = {
+			slot = theorist
+			idea_token = KWN_parja_kelke_idea
+			ledger = air
+			cost = 100
+			allowed = {
+				original_tag = KWN
+			}
+			traits = {
+				air_warfare_theorist
+			}
+			ai_will_do = {
+				factor = 10.000
+			}
+		}
+		portraits = {
+			civilian = {
+				small = "gfx/interface/ideas//GENERICS/Minister_MandalorianKWN2.png"
+			}
+		}
+	}
+	KWN_gorr_den = {
+		name = "Gorr Den" #marcille came up with this one to fill the gaps
+		advisor = {
+			slot = army_chief
+			idea_token = KWN_gorr_den_idea
+			ledger = army
+			cost = 50
+			allowed = {
+				original_tag = KWN
+			}
+			traits = {
+				army_chief_organizational_1
+			}
+			ai_will_do = {
+				factor = 10.000
+			}
+		}
+		portraits = {
+			civilian = {
+				small = "gfx/interface/ideas//GENERICS/Minister_MandalorianKWN1.png"
+			}
+		}
+	}
+	KWN_harvast_quade = {
+		name = "Harvast Quade" #marcille came up with this one to fill the gaps
+		advisor = {
+			slot = navy_chief
+			idea_token = KWN_harvast_quade_idea
+			ledger = navy
+			cost = 50
+			allowed = {
+				original_tag = KWN
+			}
+			traits = {
+				navy_chief_decisive_battle_1
+			}
+			ai_will_do = {
+				factor = 10.000
+			}
+		}
+		portraits = {
+			civilian = {
+				small = "gfx/interface/ideas//GENERICS/Minister_MandalorianKWN1.png"
+			}
+		}
+	}
+	KWN_ruusaan_ajak = {
+		name = "Ruusaan Ajak" #marcille came up with this one to fill the gaps
+		gender = female
+		advisor = {
+			slot = air_chief
+			idea_token = KWN_ruusaan_ajak_idea
+			ledger = air
+			cost = 50
+			allowed = {
+				original_tag = KWN
+			}
+			traits = {
+				air_chief_ground_support_1
+			}
+			ai_will_do = {
+				factor = 10.000
+			}
+		}
+		portraits = {
+			civilian = {
+				small = "gfx/interface/ideas//GENERICS/Minister_MandalorianKWN1.png"
+			}
+		}
+	}
+	KWN_talysa_inor = {
+		name = "Talysa Inor" #marcille came up with this one to fill the gaps
+		gender = female
+		advisor = {
+			slot = air_chief
+			idea_token = KWN_talysa_inor_idea
+			ledger = air
+			cost = 100
+			allowed = {
+				original_tag = KWN
+			}
+			traits = {
+				air_chief_reform_2
+			}
+			ai_will_do = {
+				factor = 10.000
+			}
+		}
+		portraits = {
+			civilian = {
+				small = "gfx/interface/ideas//GENERICS/Minister_MandalorianKWN2.png"
+			}
+		}
+	}
+}

@@ -1,0 +1,45 @@
+KLV_push_for_krownest = {
+	enable = {
+		OR = {
+			NOT = { controls_state = 251 }
+			NOT= {
+				251 = {
+					is_controlled_by_ROOT_or_ally = yes
+				}
+			}
+		}
+	}
+
+	icon = GFX_indigenous_resistance
+	
+	army_attack_factor = 0.15
+	army_attack_speed_factor = 0.15
+	army_morale_factor = 0.15
+}
+
+MANDO_outlaw_control = {
+	enable = { always = yes }
+	
+	icon = GFX_EMP_city_in_darkness
+	
+	attrition = 0.1
+	recruitable_population_factor = -0.75
+	state_resources_factor = -0.5
+}
+
+MANDO_mandalorian_infiltrators = {
+	enable = { always = yes }
+
+	remove_trigger = {
+		controller = {
+			MANDO_is_mandalorian_tag = yes
+		}
+	}
+	
+	icon = GFX_EMP_city_in_darkness
+	
+	no_compliance_gain = 1
+	resistance_activity = 0.3
+	resistance_damage_to_garrison = 0.25
+	resistance_target = 0.25
+}

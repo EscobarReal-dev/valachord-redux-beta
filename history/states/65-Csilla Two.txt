@@ -1,0 +1,27 @@
+state={
+	id=65
+	name="STATE_65"
+	provinces={
+		167 432 567 661 813 976 1313 1320 1331 
+	}
+	resources = {
+		steel = 38
+	}
+	history = {
+		owner = CHS
+		add_core_of = CHS
+		buildings = {
+			infrastructure = 4
+			industrial_complex = 1
+			arms_factory = 2
+			dockyard = 1
+			1331 = {
+				naval_base = 1
+			}
+		}
+		victory_points = { 1331 10 }
+	}
+	state_category = large_town
+	manpower=4865125
+	buildings_max_level_factor=1.000
+}

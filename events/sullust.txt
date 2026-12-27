@@ -1,0 +1,45 @@
+
+#imperial sullust
+add_namespace = sullust_strike_fear
+
+#Notification for Alderaan for Operation Strike Fear
+country_event = {
+	id = sullust_strike_fear.1
+	title = sullust_strike_fear.1.t
+	desc = sullust_strike_fear.1.d
+	
+	fire_only_once = yes
+	is_triggered_only = yes
+	
+	option = {
+		name = sullust_strike_fear.1.a
+	}
+}
+
+#Notification for Alderaan for Sian Tevv Kidnapping
+country_event = {
+	id = sullust_strike_fear.2
+	title = sullust_strike_fear.2.t
+	desc = sullust_strike_fear.2.d
+	
+	fire_only_once = yes
+	is_triggered_only = yes
+	
+	option = {
+		name = sullust_strike_fear.2.a
+	}
+}
+
+#Notification for Sullust for Sian Tevv Rescue
+country_event = {
+	id = sullust_strike_fear.3
+	title = sullust_strike_fear.3.t
+	desc = sullust_strike_fear.3.d
+	
+	fire_only_once = yes
+	is_triggered_only = yes
+	
+	option = {
+		name = sullust_strike_fear.3.a
+	}
+}

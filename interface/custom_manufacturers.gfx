@@ -1,0 +1,218 @@
+spriteTypes = {
+	spriteType = {
+		name = "GFX_idea_kuat_nav"
+		texturefile = "gfx/interface/ideas/kuat_nav.png"
+	}
+	spriteType = {
+		name = "GFX_idea_rothana_tank"
+		texturefile = "gfx/interface/ideas/rothana_tank.png"
+	}
+	spriteType = {
+		name = "GFX_idea_incom_air"
+		texturefile = "gfx/interface/ideas/incom_air.png"
+	}
+	spriteType = {
+		name = "GFX_idea_sienar_air"
+		texturefile = "gfx/interface/ideas/sienar_air.png"
+	}
+	spriteType = {
+		name = "GFX_idea_kuat_air"
+		texturefile = "gfx/interface/ideas/kuat_air.png"
+	}
+	spriteType = {
+		name = "GFX_idea_corellian_nav"
+		texturefile = "gfx/interface/ideas/corellian_nav.png"
+	}
+	spriteType = {
+		name = "GFX_idea_cygnus_nav"
+		texturefile = "gfx/interface/ideas/cygnus_nav.png"
+	}
+	spriteType = {
+		name = "GFX_idea_sorosuub_nav"
+		texturefile = "gfx/interface/ideas/sorosuub_nav.png"
+	}
+	spriteType = {
+		name = "GFX_idea_sorosuub_nav"
+		texturefile = "gfx/interface/ideas/sorosuub_nav.png"
+	}
+	spriteType = {
+		name = "GFX_idea_rothana_tank_manufacturer"
+		texturefile = "gfx/interface/ideas/rothana_tank_manufacturer.png"
+	}
+	spriteType = {
+		name = "GFX_idea_rothana_materiel_idea"
+		texturefile = "gfx/interface/ideas/rothana_materiel_idea.png"
+	}
+	spriteType = {
+		name = "GFX_idea_merr_son"
+		texturefile = "gfx/interface/ideas/merr_son.png"
+	}
+	spriteType = {
+		name = "GFX_idea_carbanti"
+		texturefile = "gfx/interface/ideas/carbanti.png"
+	}
+	spriteType = {
+		name = "GFX_idea_chempat"
+		texturefile = "gfx/interface/ideas/Chempat.png"
+	}
+	spriteType = {
+		name = "GFX_idea_de_sheke_corporation"
+		texturefile = "gfx/interface/ideas/De-Sheke_Bakery.png"
+	}
+	spriteType = {
+		name = "GFX_idea_de_hoersch"
+		texturefile = "gfx/interface/ideas/De-Hoersch-Kessel_Drive.png"
+	}
+	spriteType = {
+		name = "GFX_idea_leisuremech"
+		texturefile = "gfx/interface/ideas/LeisureMech_Enterprises.png"
+	}
+	spriteType = {
+		name = "GFX_idea_nervian"
+		texturefile = "gfx/interface/ideas/Nervian_Heavy_Industries.png"
+	}
+	spriteType = {
+		name = "GFX_idea_outer_rim_supply"
+		texturefile = "gfx/interface/ideas/Outer_Rim_Supply_CO.png"
+	}
+	spriteType = {
+		name = "GFX_idea_timms"
+		texturefile = "gfx/interface/ideas/Timms_UniStar_Armaments.png"
+	}
+	spriteType = {
+		name = "GFX_idea_transgalmeg"
+		texturefile = "gfx/interface/ideas/TransGalMeg_Industries_Incorporated.png"
+	}
+	spriteType = {
+		name = "GFX_idea_trilon"
+		texturefile = "gfx/interface/ideas/Trilon_Inc.png"
+	}
+	spriteType = {
+		name = "GFX_idea_ulban"
+		texturefile = "gfx/interface/ideas/Ulban_Arms.png"
+	}
+	spriteType = {
+		name = "GFX_idea_ubrikkian"
+		texturefile = "gfx/interface/ideas/Ubrikkian.png"
+	}
+	spriteType = {
+		name = "GFX_idea_ubrikkian_tank"
+		texturefile = "gfx/interface/ideas/Ubrikkian.png"
+	}
+	spriteType = {
+		name = "GFX_idea_sienar_tank"
+		texturefile = "gfx/interface/ideas/Santhe_Technologies.png"
+	}
+	spriteType = {
+		name = "GFX_idea_kuat_tank"
+		texturefile = "gfx/interface/ideas/kuat_nav.png"
+	}
+	spriteType = {
+		name = "GFX_idea_blastech"
+		texturefile = "gfx/interface/ideas/BlasTech.png"
+	}
+	spriteType = {
+		name = "GFX_idea_mining_guild_idea"
+		texturefile = "gfx/interface/ideas/Miners_Guild.png"
+	}
+	spriteType = {
+		name = "GFX_idea_telgorn"
+		texturefile = "gfx/interface/ideas/Telgorn_Corporation.png"
+	}
+	spriteType = {
+		name = "GFX_idea_yutrane_trackata"
+		texturefile = "gfx/interface/ideas/Yutrane-Trackata.png"
+	}
+	spriteType = {
+		name = "GFX_idea_ubrikkian_sympathizers_tank"
+		texturefile = "gfx/interface/ideas/Ubrikkian.png"
+	}
+	spriteType = {
+		name = "GFX_idea_sorosuub_sympathizers_nav"
+		texturefile = "gfx/interface/ideas/sorosuub_nav.png"
+	}
+	spriteType = {
+		name = "GFX_idea_kuat_sympathizers_nav"
+		texturefile = "gfx/interface/ideas/kuat_nav.png"
+	}
+	spriteType = {
+		name = "GFX_idea_incom_sympathizers_air"
+		texturefile = "gfx/interface/ideas/incom_air.png"
+	}
+	spriteType = {
+		name = "GFX_idea_slayn_korpil"
+		texturefile = "gfx/interface/ideas/Slayn___Korpil.png"
+	}
+	spriteType = {
+		name = "GFX_idea_chempat_engineered_defenses"
+		texturefile = "gfx/interface/ideas/chempat.png"
+	}
+	spriteType = {
+		name = "GFX_idea_koensayr_manufacturer"
+		texturefile = "gfx/interface/ideas/Koensayr_Manufacturing.png"
+	}
+	spriteType = {
+		name = "GFX_idea_kuat_sympathizers_air"
+		texturefile = "gfx/interface/ideas/kuat_nav.png"
+	}
+	spriteType = {
+		name = "GFX_idea_naboo_tank"
+		texturefile = "gfx/interface/ideas/Theed_Palace_Space_Vessel_Engineering_Corps.png"
+	}
+	spriteType = {
+		name = "GFX_idea_trilon_inc"
+		texturefile = "gfx/interface/ideas/Trilon_Inc.png"
+	}
+	spriteType = {
+		name = "GFX_idea_timms_unistar"
+		texturefile = "gfx/interface/ideas/Timms_UniStar_Armaments.png"
+	}
+	spriteType = {
+		name = "GFX_idea_transgalmeg_industries"
+		texturefile = "gfx/interface/ideas/TransGalMeg_Industries_Incorporated.png"
+	}
+	spriteType = {
+		name = "GFX_idea_hoersch_kessel_drive"
+		texturefile = "gfx/interface/ideas/Hoersch-Kessel_Drive.png"
+	}
+	spriteType = {
+		name = "GFX_idea_wesar_driveyards"
+		texturefile = "gfx/interface/ideas/Wesar_Drive_Yards.png"
+	}
+	spriteType = {
+		name = "GFX_idea_nervian_industries"
+		texturefile = "gfx/interface/ideas/Nervian_Heavy_Industries.png"
+	}
+	spriteType = {
+		name = "GFX_idea_rendili_stardrive"
+		texturefile = "gfx/interface/ideas/Rendili_StarDrive.png"
+	}
+	spriteType = {
+		name = "GFX_idea_leisuremech_enterprises"
+		texturefile = "gfx/interface/ideas/LeisureMech_Enterprises.png"
+	}
+	spriteType = {
+		name = "GFX_idea_ulban_shipyards"
+		texturefile = "gfx/interface/ideas/Ulban_Arms.png"
+	}
+	spriteType = {
+		name = "GFX_idea_trade_federation"
+		texturefile = "gfx/interface/ideas/Trade_Federation.png"
+	}
+	SpriteType = {
+		name = "GFX_idea_armco"
+		texturefile = "gfx/interface/ideas/Armco.png"
+	}
+	SpriteType = {
+		name = "GFX_idea_mon_calamari_shipyards"
+		texturefile = "gfx/interface/ideas/Mon Calamari Shipyard.png"
+	}
+	spriteType = {
+		name = "GFX_idea_chiss_dockyards"
+		texturefile = "gfx/interface/ideas/chiss_dockyards.png"
+	}
+	spriteType = {
+		name = "GFX_idea_acamotlaza_eng"
+		texturefile = "gfx/interface/ideas/Acamotlaza Sublight Engineering.png"
+	}
+}

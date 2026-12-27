@@ -1,0 +1,221 @@
+characters = {
+	LOK_nym = {
+		name = "Nym"
+		country_leader = {
+			desc = "POLITICS_NYM_DESC"
+			ideology = piracy
+		}
+		navy_leader = {
+			traits = { fly_swatter seawolf navy_clonewars_veteran emp_captain }
+			skill = 1
+			attack_skill = 2
+			defense_skill = 1
+			maneuvering_skill = 2
+			coordination_skill = 1
+		}
+		advisor = {
+			slot = air_chief
+			idea_token = LOK_nym
+			ledger = air
+			cost = 150
+			allowed = {
+				original_tag = LOK
+			}
+			traits = {
+				air_strategic_bombing_3
+			}
+		}
+		portraits = {
+			civilian = {
+				large = "gfx/leaders/LOK/Nym.png"
+				small = "gfx/interface/ideas/LOK/Minister_Nym.png"
+			}
+		}
+	}
+	LOK_kole = {
+		name = "Kole"
+		corps_commander = {
+			traits = { engineer_officer trickster land_clonewars_veteran  }
+			skill = 1
+			attack_skill = 1
+			defense_skill = 1
+			planning_skill = 2
+			logistics_skill = 1
+		}
+		advisor = {
+			slot = army_chief
+			idea_token = LOK_kole_advisor
+			ledger = army
+			cost = 150
+			allowed = {
+				original_tag = LOK
+			}
+			traits = {
+				army_chief_morale_1
+			}
+		}
+		portraits = {
+			civilian = {
+				large = "gfx/leaders/LOK/Kole.png"
+				small = "gfx/interface/ideas/LOK/Minister_Kole.png"
+			}
+		}
+	}
+	LOK_jinkins = {
+		name = "Jinkins"
+		field_marshal = {
+			traits = { engineer_officer scavenger land_clonewars_veteran }
+			skill = 2
+			attack_skill = 2
+			defense_skill = 1
+			planning_skill = 2
+			logistics_skill = 2
+		}
+		advisor = {
+			slot = political_advisor
+			idea_token = LOK_jinkins_advisor
+			ledger = civilian
+			cost = 150
+			allowed = {
+				original_tag = LOK
+			}
+			traits = {
+				inspired_engineer
+			}
+		}
+		portraits = {
+			civilian = {
+				large = "gfx/leaders/LOK/Jinkins.png"
+				small = "gfx/interface/ideas/LOK/Minister_Jinkins.png"
+			}
+		}
+	}
+	LOK_gren_zittoun = {
+		name = "Gren Zittoun"
+		corps_commander = {
+			traits = { trickster swamp_fox }
+			skill = 1
+			attack_skill = 1
+			defense_skill = 1
+			planning_skill = 2
+			logistics_skill = 1
+		}
+		advisor = {
+			slot = high_command
+			idea_token = LOK_gren_zittoun_advisor
+			ledger = army
+			cost = 150
+			allowed = {
+				original_tag = LOK
+			}
+			traits = {
+				army_regrouping_1
+			}
+		}
+		portraits = {
+			civilian = {
+				large = "gfx/leaders/LOK/Gren_Zittoun.png"
+				small = "gfx/interface/ideas/LOK/Minister_Gren.png"
+			}
+		}
+	}
+	LOK_ralia_reeven = {
+		name = "Ralia Reevan"
+		navy_leader = {
+			traits = { aviation_enthusiast }
+			skill = 1
+			attack_skill = 2
+			defense_skill = 1
+			maneuvering_skill = 1
+			coordination_skill = 1
+		}
+		advisor = {
+			slot = political_advisor
+			idea_token = LOK_ralia_reeven_advisor
+			ledger = civilian
+			cost = 150
+			allowed = {
+				original_tag = LOK
+			}
+			traits = {
+				quartermaster_trainee
+			}
+		}
+		portraits = {
+			civilian = {
+				large = "gfx/leaders/LOK/Ralia_Reeven.png"
+				small = "gfx/interface/ideas/LOK/Minister_Ralia.png"
+			}
+		}
+	}
+	LOK_rei_reeven = {
+		name = "Rei Reevan"
+		corps_commander = {
+			traits = {  }
+			skill = 1
+			attack_skill = 1
+			defense_skill = 1
+			planning_skill = 2
+			logistics_skill = 1
+		}
+		advisor = {
+			slot = high_command
+			idea_token = LOK_rei_reeven_advisor
+			ledger = army
+			cost = 150
+			allowed = {
+				original_tag = LOK
+			}
+			traits = {
+				army_concealment_1
+			}
+		}
+		portraits = {
+			civilian = {
+				large = "gfx/leaders/LOK/Rei_Reeven.png"
+				small = "gfx/interface/ideas/LOK/Minister_Rei.png"
+			}
+		}
+	}
+	LOK_dip44 = {
+		name = "DIP-44"
+		advisor = {
+			slot = political_advisor
+			idea_token = LOK_dip44_advisor
+			ledger = civilian
+			cost = 150
+			allowed = {
+				original_tag = LOK
+			}
+			traits = {
+				droid_trait
+			}
+		}
+		portraits = {
+			civilian = {
+				large = "gfx/leaders/LOK/dip44.png"
+				small = "gfx/interface/ideas/LOK/Minister_DIP44.png"
+			}
+		}
+	}
+	LOK_phor_clan = {
+		name = "Phor Cl-lan"
+		advisor = {
+			slot = political_advisor
+			idea_token = LOK_phor_clan_advisor
+			ledger = civilian
+			cost = 150
+			allowed = {
+				original_tag = LOK
+			}
+			traits = {
+				agricultural_capitalist
+			}
+		}
+		portraits = {
+			civilian = {
+				small = "gfx/interface/ideas/LOK/Minister_Phor.png"
+			}
+		}
+	}
+}

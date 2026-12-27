@@ -1,0 +1,72 @@
+units = {
+	fleet = {
+		name = "Mandalore System Force"
+		naval_base = 1026
+		task_force = {
+			name = "Demolisher Squadron"
+			location = 1026
+			
+			ship = {
+				name = "Demolisher"
+				definition = battleship
+				equipment = {
+					ship_hull_heavy_2 = {
+						amount = 1
+						owner = EMP
+						version_name = "Imperial Class"
+					}
+				}
+			}
+			ship = {
+				name = "Starlion"
+				definition = light_cruiser
+				equipment = {
+					ship_hull_cruiser_2 = {
+						amount = 1
+						owner = EMP
+						version_name = "Arquitens Class"
+					}
+				}
+			}
+			ship = {
+				name = "Imp"
+				definition = light_cruiser
+				equipment = {
+					ship_hull_cruiser_2 = {
+						amount = 1
+						owner = EMP
+						version_name = "Arquitens Class"
+					}
+				}
+			}
+			ship = {
+				name = "Rebelslayer"
+				definition = light_cruiser
+				equipment = {
+					ship_hull_cruiser_2 = {
+						amount = 1
+						owner = EMP
+						version_name = "Arquitens Class"
+					}
+				}
+			}
+			ship = {
+				name = "Empress Regent"
+				definition = light_cruiser
+				equipment = {
+					ship_hull_cruiser_2 = {
+						amount = 1
+						owner = EMP
+						version_name = "Arquitens Class"
+					}
+				}
+			}
+		}
+	}
+}
+
+air_wings = {
+	"Demolisher" = {
+		small_plane_airframe_1 = { owner = "MDP" version_name = "TIE Fighter" amount = 100 }
+	}
+}

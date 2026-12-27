@@ -1,0 +1,9 @@
+technologies = {
+	kar_bowcasters = {
+        allow = {
+            always = no
+        }
+    
+        enable_subunits = { wookiee_infantry }
+    }
+}

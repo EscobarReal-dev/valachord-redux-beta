@@ -1,0 +1,846 @@
+	entity = {
+		name = "MND_beskar_commando_entity"
+		pdxmesh = "protectors_beskar_mesh"
+		
+		default_state = "idle"
+		state = { name = "attack"			animation = "charge_mg" 					animation_blend_time = 0.0  animation_speed = 1.0 looping = no next_state = "attack" chance = 2 propagate_state = { rifle1 = "idle" } }
+		state = { name = "attack"			animation = "charge_mg_shoot" 			animation_blend_time = 0.0  animation_speed = 1.0 looping = no next_state = "attack" chance = 1 }
+		state = { name = "defend"			animation = "attack" 			animation_blend_time = 0.3  animation_speed = 1.0 }
+		state = { name = "support_attack"	animation = "support_attack" 	animation_blend_time = 0.3 animation_speed = 1.0 }
+		state = { name = "move"				animation = "move" 				animation_blend_time = 0.0 animation_speed = 1.0 chance = 1
+			event = { sound = { soundeffect = "infantry_move_animation" } }
+		}
+		state = { name = "retreat"			animation = "retreat" 			animation_blend_time = 0.3 animation_speed = 1.0 }
+		state = { name = "death"			animation = "death" 			animation_blend_time = 0.3 animation_speed = 1.0 }
+		state = { name = "idle"				animation = "idle"       		animation_blend_time = 0.3 animation_speed = 1.0 chance = 15 looping = no }
+		state = { name = "training"				animation = "training" 			animation_blend_time = 0.3 animation_speed = 1.0 chance = 2 looping = no }
+		state = { name = "training"				animation = "aim_exercise" 		animation_blend_time = 0.3 animation_speed = 1.0 chance = 1 looping = no }
+
+		attach = { 	name = "rifle1"	Right_Hand_node = "infantry_weapon_weapon_westar_right_entity" }
+		attach = { 	name = "rifle2"	Left_Hand_node = "infantry_weapon_weapon_westar_left_entity" }
+		attach = { 	name = "rifle4"	Root_node_2 = "infantry_weapon_weapon_westar_right_entity" }
+		attach = { 	name = "rifle3"	mid_back_node = "infantry_weapon_weapon_westar_long_idle_entity" }
+		
+		scale = 0.8		
+	}
+	
+	entity = {
+		name = "MND_beskar_commando_alt_0_entity"
+		pdxmesh = "protectors_green_beskar_mesh"
+		
+		default_state = "idle"
+		state = { name = "attack"			animation = "charge_mg" 					animation_blend_time = 0.0  animation_speed = 1.0 looping = no next_state = "attack" chance = 2 propagate_state = { rifle1 = "idle" } }
+		state = { name = "attack"			animation = "charge_mg_shoot" 			animation_blend_time = 0.0  animation_speed = 1.0 looping = no next_state = "attack" chance = 1 }
+		state = { name = "defend"			animation = "attack" 			animation_blend_time = 0.3  animation_speed = 1.0 }
+		state = { name = "support_attack"	animation = "support_attack" 	animation_blend_time = 0.3 animation_speed = 1.0 }
+		state = { name = "move"				animation = "move" 				animation_blend_time = 0.0 animation_speed = 1.0 chance = 1
+			event = { sound = { soundeffect = "infantry_move_animation" } }
+		}
+		state = { name = "retreat"			animation = "retreat" 			animation_blend_time = 0.3 animation_speed = 1.0 }
+		state = { name = "death"			animation = "death" 			animation_blend_time = 0.3 animation_speed = 1.0 }
+		state = { name = "idle"				animation = "idle"       		animation_blend_time = 0.3 animation_speed = 1.0 chance = 15 looping = no }
+		state = { name = "training"				animation = "training" 			animation_blend_time = 0.3 animation_speed = 1.0 chance = 2 looping = no }
+		state = { name = "training"				animation = "aim_exercise" 		animation_blend_time = 0.3 animation_speed = 1.0 chance = 1 looping = no }
+
+		attach = { 	name = "rifle1"	Right_Hand_node = "infantry_weapon_weapon_westar_right_entity" }
+		attach = { 	name = "rifle2"	Left_Hand_node = "infantry_weapon_weapon_westar_left_entity" }
+		attach = { 	name = "rifle4"	Root_node_2 = "infantry_weapon_weapon_westar_right_entity" }
+		attach = { 	name = "rifle3"	mid_back_node = "infantry_weapon_weapon_westar_long_idle_entity" }
+		
+		scale = 0.8		
+	}
+	
+	entity = {
+		name = "REV_beskar_commando_entity"
+		pdxmesh = "protectors_green_beskar_mesh"
+		
+		default_state = "idle"
+		state = { name = "attack"			animation = "charge_mg" 					animation_blend_time = 0.0  animation_speed = 1.0 looping = no next_state = "attack" chance = 2 propagate_state = { rifle1 = "idle" } }
+		state = { name = "attack"			animation = "charge_mg_shoot" 			animation_blend_time = 0.0  animation_speed = 1.0 looping = no next_state = "attack" chance = 1 }
+		state = { name = "defend"			animation = "attack" 			animation_blend_time = 0.3  animation_speed = 1.0 }
+		state = { name = "support_attack"	animation = "support_attack" 	animation_blend_time = 0.3 animation_speed = 1.0 }
+		state = { name = "move"				animation = "move" 				animation_blend_time = 0.0 animation_speed = 1.0 chance = 1
+			event = { sound = { soundeffect = "infantry_move_animation" } }
+		}
+		state = { name = "retreat"			animation = "retreat" 			animation_blend_time = 0.3 animation_speed = 1.0 }
+		state = { name = "death"			animation = "death" 			animation_blend_time = 0.3 animation_speed = 1.0 }
+		state = { name = "idle"				animation = "idle"       		animation_blend_time = 0.3 animation_speed = 1.0 chance = 15 looping = no }
+		state = { name = "training"				animation = "training" 			animation_blend_time = 0.3 animation_speed = 1.0 chance = 2 looping = no }
+		state = { name = "training"				animation = "aim_exercise" 		animation_blend_time = 0.3 animation_speed = 1.0 chance = 1 looping = no }
+
+		attach = { 	name = "rifle1"	Right_Hand_node = "infantry_weapon_weapon_westar_right_entity" }
+		attach = { 	name = "rifle2"	Left_Hand_node = "infantry_weapon_weapon_westar_left_entity" }
+		attach = { 	name = "rifle4"	Root_node_2 = "infantry_weapon_weapon_westar_right_entity" }
+		attach = { 	name = "rifle3"	mid_back_node = "infantry_weapon_weapon_westar_long_idle_entity" }
+		
+		scale = 0.8		
+	}
+	
+	entity = {
+		name = "KWN_beskar_commando_entity"
+		pdxmesh = "wren_beskar_mesh"
+		
+		default_state = "idle"
+		state = { name = "attack"			animation = "charge_mg" 					animation_blend_time = 0.0  animation_speed = 1.0 looping = no next_state = "attack" chance = 2 propagate_state = { rifle1 = "idle" } }
+		state = { name = "attack"			animation = "charge_mg_shoot" 			animation_blend_time = 0.0  animation_speed = 1.0 looping = no next_state = "attack" chance = 1 }
+		state = { name = "defend"			animation = "attack" 			animation_blend_time = 0.3  animation_speed = 1.0 }
+		state = { name = "support_attack"	animation = "support_attack" 	animation_blend_time = 0.3 animation_speed = 1.0 }
+		state = { name = "move"				animation = "move" 				animation_blend_time = 0.0 animation_speed = 1.0 chance = 1
+			event = { sound = { soundeffect = "infantry_move_animation" } }
+		}
+		state = { name = "retreat"			animation = "retreat" 			animation_blend_time = 0.3 animation_speed = 1.0 }
+		state = { name = "death"			animation = "death" 			animation_blend_time = 0.3 animation_speed = 1.0 }
+		state = { name = "idle"				animation = "idle"       		animation_blend_time = 0.3 animation_speed = 1.0 chance = 15 looping = no }
+		state = { name = "training"				animation = "training" 			animation_blend_time = 0.3 animation_speed = 1.0 chance = 2 looping = no }
+		state = { name = "training"				animation = "aim_exercise" 		animation_blend_time = 0.3 animation_speed = 1.0 chance = 1 looping = no }
+
+		attach = { 	name = "rifle1"	Right_Hand_node = "infantry_weapon_weapon_westar_right_entity" }
+		attach = { 	name = "rifle2"	Left_Hand_node = "infantry_weapon_weapon_westar_left_entity" }
+		attach = { 	name = "rifle4"	Root_node_2 = "infantry_weapon_weapon_westar_right_entity" }
+		attach = { 	name = "rifle3"	mid_back_node = "infantry_weapon_weapon_westar_long_idle_entity" }
+		
+		scale = 0.8		
+	}
+
+	entity = {
+		name = "KLV_beskar_commando_entity"
+		pdxmesh = "kryze_beskar_mesh"
+		
+		default_state = "idle"
+		state = { name = "attack"			animation = "charge_mg" 					animation_blend_time = 0.0  animation_speed = 1.0 looping = no next_state = "attack" chance = 2 propagate_state = { rifle1 = "idle" } }
+		state = { name = "attack"			animation = "charge_mg_shoot" 			animation_blend_time = 0.0  animation_speed = 1.0 looping = no next_state = "attack" chance = 1 }
+		state = { name = "defend"			animation = "attack" 			animation_blend_time = 0.3  animation_speed = 1.0 }
+		state = { name = "support_attack"	animation = "support_attack" 	animation_blend_time = 0.3 animation_speed = 1.0 }
+		state = { name = "move"				animation = "move" 				animation_blend_time = 0.0 animation_speed = 1.0 chance = 1
+			event = { sound = { soundeffect = "infantry_move_animation" } }
+		}
+		state = { name = "retreat"			animation = "retreat" 			animation_blend_time = 0.3 animation_speed = 1.0 }
+		state = { name = "death"			animation = "death" 			animation_blend_time = 0.3 animation_speed = 1.0 }
+		state = { name = "idle"				animation = "idle"       		animation_blend_time = 0.3 animation_speed = 1.0 chance = 15 looping = no }
+		state = { name = "training"				animation = "training" 			animation_blend_time = 0.3 animation_speed = 1.0 chance = 2 looping = no }
+		state = { name = "training"				animation = "aim_exercise" 		animation_blend_time = 0.3 animation_speed = 1.0 chance = 1 looping = no }
+
+		attach = { 	name = "rifle1"	Right_Hand_node = "infantry_weapon_weapon_westar_right_entity" }
+		attach = { 	name = "rifle2"	Left_Hand_node = "infantry_weapon_weapon_westar_left_entity" }
+		attach = { 	name = "rifle4"	Root_node_2 = "infantry_weapon_weapon_westar_right_entity" }
+		attach = { 	name = "rifle3"	mid_back_node = "infantry_weapon_weapon_westar_long_idle_entity" }
+		
+		scale = 0.8		
+	}
+
+	entity = {
+		name = "CRD_beskar_commando_entity"
+		pdxmesh = "kast_beskar_mesh"
+		
+		default_state = "idle"
+		state = { name = "attack"			animation = "charge_mg" 					animation_blend_time = 0.0  animation_speed = 1.0 looping = no next_state = "attack" chance = 2 propagate_state = { rifle1 = "idle" } }
+		state = { name = "attack"			animation = "charge_mg_shoot" 			animation_blend_time = 0.0  animation_speed = 1.0 looping = no next_state = "attack" chance = 1 }
+		state = { name = "defend"			animation = "attack" 			animation_blend_time = 0.3  animation_speed = 1.0 }
+		state = { name = "support_attack"	animation = "support_attack" 	animation_blend_time = 0.3 animation_speed = 1.0 }
+		state = { name = "move"				animation = "move" 				animation_blend_time = 0.0 animation_speed = 1.0 chance = 1
+			event = { sound = { soundeffect = "infantry_move_animation" } }
+		}
+		state = { name = "retreat"			animation = "retreat" 			animation_blend_time = 0.3 animation_speed = 1.0 }
+		state = { name = "death"			animation = "death" 			animation_blend_time = 0.3 animation_speed = 1.0 }
+		state = { name = "idle"				animation = "idle"       		animation_blend_time = 0.3 animation_speed = 1.0 chance = 15 looping = no }
+		state = { name = "training"				animation = "training" 			animation_blend_time = 0.3 animation_speed = 1.0 chance = 2 looping = no }
+		state = { name = "training"				animation = "aim_exercise" 		animation_blend_time = 0.3 animation_speed = 1.0 chance = 1 looping = no }
+
+		attach = { 	name = "rifle1"	Right_Hand_node = "infantry_weapon_weapon_westar_right_entity" }
+		attach = { 	name = "rifle2"	Left_Hand_node = "infantry_weapon_weapon_westar_left_entity" }
+		attach = { 	name = "rifle4"	Root_node_2 = "infantry_weapon_weapon_westar_right_entity" }
+		attach = { 	name = "rifle3"	mid_back_node = "infantry_weapon_weapon_westar_long_idle_entity" }
+		
+		scale = 0.8		
+	}
+	
+	entity = {
+		name = "GRG_beskar_commando_entity"
+		pdxmesh = "gargon_beskar_mesh"
+		
+		default_state = "idle"
+		state = { name = "attack"			animation = "charge_mg" 					animation_blend_time = 0.0  animation_speed = 1.0 looping = no next_state = "attack" chance = 2 propagate_state = { rifle1 = "idle" } }
+		state = { name = "attack"			animation = "charge_mg_shoot" 			animation_blend_time = 0.0  animation_speed = 1.0 looping = no next_state = "attack" chance = 1 }
+		state = { name = "defend"			animation = "attack" 			animation_blend_time = 0.3  animation_speed = 1.0 }
+		state = { name = "support_attack"	animation = "support_attack" 	animation_blend_time = 0.3 animation_speed = 1.0 }
+		state = { name = "move"				animation = "move" 				animation_blend_time = 0.0 animation_speed = 1.0 chance = 1
+			event = { sound = { soundeffect = "infantry_move_animation" } }
+		}
+		state = { name = "retreat"			animation = "retreat" 			animation_blend_time = 0.3 animation_speed = 1.0 }
+		state = { name = "death"			animation = "death" 			animation_blend_time = 0.3 animation_speed = 1.0 }
+		state = { name = "idle"				animation = "idle"       		animation_blend_time = 0.3 animation_speed = 1.0 chance = 15 looping = no }
+		state = { name = "training"				animation = "training" 			animation_blend_time = 0.3 animation_speed = 1.0 chance = 2 looping = no }
+		state = { name = "training"				animation = "aim_exercise" 		animation_blend_time = 0.3 animation_speed = 1.0 chance = 1 looping = no }
+
+		attach = { 	name = "rifle1"	Right_Hand_node = "infantry_weapon_weapon_westar_right_entity" }
+		attach = { 	name = "rifle2"	Left_Hand_node = "infantry_weapon_weapon_westar_left_entity" }
+		attach = { 	name = "rifle4"	Root_node_2 = "infantry_weapon_weapon_westar_right_entity" }
+		attach = { 	name = "rifle3"	mid_back_node = "infantry_weapon_weapon_westar_long_idle_entity" }
+		
+		scale = 0.8		
+	}
+
+	entity = {
+		name = "MDP_beskar_commando_entity"
+		pdxmesh = "kast_beskar_mesh"
+		
+		default_state = "idle"
+		state = { name = "attack"			animation = "charge_mg" 					animation_blend_time = 0.0  animation_speed = 1.0 looping = no next_state = "attack" chance = 2 propagate_state = { rifle1 = "idle" } }
+		state = { name = "attack"			animation = "charge_mg_shoot" 			animation_blend_time = 0.0  animation_speed = 1.0 looping = no next_state = "attack" chance = 1 }
+		state = { name = "defend"			animation = "attack" 			animation_blend_time = 0.3  animation_speed = 1.0 }
+		state = { name = "support_attack"	animation = "support_attack" 	animation_blend_time = 0.3 animation_speed = 1.0 }
+		state = { name = "move"				animation = "move" 				animation_blend_time = 0.0 animation_speed = 1.0 chance = 1
+			event = { sound = { soundeffect = "infantry_move_animation" } }
+		}
+		state = { name = "retreat"			animation = "retreat" 			animation_blend_time = 0.3 animation_speed = 1.0 }
+		state = { name = "death"			animation = "death" 			animation_blend_time = 0.3 animation_speed = 1.0 }
+		state = { name = "idle"				animation = "idle"       		animation_blend_time = 0.3 animation_speed = 1.0 chance = 15 looping = no }
+		state = { name = "training"				animation = "training" 			animation_blend_time = 0.3 animation_speed = 1.0 chance = 2 looping = no }
+		state = { name = "training"				animation = "aim_exercise" 		animation_blend_time = 0.3 animation_speed = 1.0 chance = 1 looping = no }
+
+		attach = { 	name = "rifle1"	Right_Hand_node = "infantry_weapon_weapon_westar_right_entity" }
+		attach = { 	name = "rifle2"	Left_Hand_node = "infantry_weapon_weapon_westar_left_entity" }
+		attach = { 	name = "rifle4"	Root_node_2 = "infantry_weapon_weapon_westar_right_entity" }
+		attach = { 	name = "rifle3"	mid_back_node = "infantry_weapon_weapon_westar_long_idle_entity" }
+		
+		scale = 0.8		
+	}
+	
+	entity = {
+		name = "super_commando_entity"
+		pdxmesh = "super_commando_mesh"
+		
+		default_state = "idle"
+		state = { name = "attack"			animation = "charge_mg" 					animation_blend_time = 0.0  animation_speed = 1.0 looping = no next_state = "attack" chance = 2 propagate_state = { rifle1 = "idle" } }
+		state = { name = "attack"			animation = "charge_mg_shoot" 			animation_blend_time = 0.0  animation_speed = 1.0 looping = no next_state = "attack" chance = 1 }
+		state = { name = "defend"			animation = "attack" 			animation_blend_time = 0.3  animation_speed = 1.0 }
+		state = { name = "support_attack"	animation = "support_attack" 	animation_blend_time = 0.3 animation_speed = 1.0 }
+		state = { name = "move"				animation = "move" 				animation_blend_time = 0.0 animation_speed = 1.0 chance = 1
+			event = { sound = { soundeffect = "infantry_move_animation" } }
+		}
+		state = { name = "retreat"			animation = "retreat" 			animation_blend_time = 0.3 animation_speed = 1.0 }
+		state = { name = "death"			animation = "death" 			animation_blend_time = 0.3 animation_speed = 1.0 }
+		state = { name = "idle"				animation = "idle"       		animation_blend_time = 0.3 animation_speed = 1.0 chance = 15 looping = no }
+		state = { name = "training"				animation = "training" 			animation_blend_time = 0.3 animation_speed = 1.0 chance = 2 looping = no }
+		state = { name = "training"				animation = "aim_exercise" 		animation_blend_time = 0.3 animation_speed = 1.0 chance = 1 looping = no }
+
+		attach = { 	name = "rifle1"	Right_Hand_node = "infantry_weapon_weapon_DLT19_right_entity" }
+		attach = { 	name = "rifle2"	Left_Hand_node = "infantry_weapon_weapon_DLT19_left_entity" }
+		attach = { 	name = "rifle4"	Root_node_2 = "infantry_weapon_weapon_DLT19_right_entity" }
+		attach = { 	name = "rifle3"	mid_back_node = "infantry_weapon_weapon_DLT19_long_idle_entity" }
+		
+		scale = 0.8		
+	}
+	
+	entity = {
+		name = "GRG_infantry_entity"
+		pdxmesh = "gargon_generic_mesh"
+		
+		default_state = "idle"
+		state = { name = "attack"			animation = "charge_mg" 					animation_blend_time = 0.0  animation_speed = 1.0 looping = no next_state = "attack" chance = 2 propagate_state = { rifle1 = "idle" } }
+		state = { name = "attack"			animation = "charge_mg_shoot" 			animation_blend_time = 0.0  animation_speed = 1.0 looping = no next_state = "attack" chance = 1 }
+		state = { name = "defend"			animation = "attack" 			animation_blend_time = 0.3  animation_speed = 1.0 }
+		state = { name = "support_attack"	animation = "support_attack" 	animation_blend_time = 0.3 animation_speed = 1.0 }
+		state = { name = "move"				animation = "move" 				animation_blend_time = 0.0 animation_speed = 1.0 chance = 1
+			event = { sound = { soundeffect = "infantry_move_animation" } }
+		}
+		state = { name = "retreat"			animation = "retreat" 			animation_blend_time = 0.3 animation_speed = 1.0 }
+		state = { name = "death"			animation = "death" 			animation_blend_time = 0.3 animation_speed = 1.0 }
+		state = { name = "idle"				animation = "idle"       		animation_blend_time = 0.3 animation_speed = 1.0 chance = 15 looping = no }
+		state = { name = "training"				animation = "training" 			animation_blend_time = 0.3 animation_speed = 1.0 chance = 2 looping = no }
+		state = { name = "training"				animation = "aim_exercise" 		animation_blend_time = 0.3 animation_speed = 1.0 chance = 1 looping = no }
+
+		attach = { 	name = "rifle1"	Right_Hand_node = "infantry_weapon_weapon_e11_right_entity" }
+		attach = { 	name = "rifle2"	Left_Hand_node = "infantry_weapon_weapon_e11_left_entity" }
+		attach = { 	name = "rifle4"	Root_node_2 = "infantry_weapon_weapon_e11_right_entity" }
+		attach = { 	name = "rifle3"	mid_back_node = "infantry_weapon_weapon_e11_long_idle_entity" }
+		
+		scale = 0.8		
+	}
+	
+	entity = {
+		name = "GRG_infantry_2_entity"
+		pdxmesh = "gargon_generic_mesh"
+		
+		default_state = "idle"
+		state = { name = "attack"			animation = "charge_mg" 					animation_blend_time = 0.0  animation_speed = 1.0 looping = no next_state = "attack" chance = 2 propagate_state = { rifle1 = "idle" } }
+		state = { name = "attack"			animation = "charge_mg_shoot" 			animation_blend_time = 0.0  animation_speed = 1.0 looping = no next_state = "attack" chance = 1 }
+		state = { name = "defend"			animation = "attack" 			animation_blend_time = 0.3  animation_speed = 1.0 }
+		state = { name = "support_attack"	animation = "support_attack" 	animation_blend_time = 0.3 animation_speed = 1.0 }
+		state = { name = "move"				animation = "move" 				animation_blend_time = 0.0 animation_speed = 1.0 chance = 1
+			event = { sound = { soundeffect = "infantry_move_animation" } }
+		}
+		state = { name = "retreat"			animation = "retreat" 			animation_blend_time = 0.3 animation_speed = 1.0 }
+		state = { name = "death"			animation = "death" 			animation_blend_time = 0.3 animation_speed = 1.0 }
+		state = { name = "idle"				animation = "idle"       		animation_blend_time = 0.3 animation_speed = 1.0 chance = 15 looping = no }
+		state = { name = "training"				animation = "training" 			animation_blend_time = 0.3 animation_speed = 1.0 chance = 2 looping = no }
+		state = { name = "training"				animation = "aim_exercise" 		animation_blend_time = 0.3 animation_speed = 1.0 chance = 1 looping = no }
+
+		attach = { 	name = "rifle1"	Right_Hand_node = "infantry_weapon_weapon_westar_right_entity" }
+		attach = { 	name = "rifle2"	Left_Hand_node = "infantry_weapon_weapon_westar_left_entity" }
+		attach = { 	name = "rifle4"	Root_node_2 = "infantry_weapon_weapon_westar_right_entity" }
+		attach = { 	name = "rifle3"	mid_back_node = "infantry_weapon_weapon_westar_long_idle_entity" }
+		
+		scale = 0.8		
+	}
+	
+	entity = {
+		clone = "GRG_infantry_2_entity"
+		name = "GRG_infantry_3_entity"
+	}
+	
+	entity = {
+		name = "CRD_infantry_entity"
+		pdxmesh = "kast_generic_mesh"
+		
+		default_state = "idle"
+		state = { name = "attack"			animation = "charge_mg" 					animation_blend_time = 0.0  animation_speed = 1.0 looping = no next_state = "attack" chance = 2 propagate_state = { rifle1 = "idle" } }
+		state = { name = "attack"			animation = "charge_mg_shoot" 			animation_blend_time = 0.0  animation_speed = 1.0 looping = no next_state = "attack" chance = 1 }
+		state = { name = "defend"			animation = "attack" 			animation_blend_time = 0.3  animation_speed = 1.0 }
+		state = { name = "support_attack"	animation = "support_attack" 	animation_blend_time = 0.3 animation_speed = 1.0 }
+		state = { name = "move"				animation = "move" 				animation_blend_time = 0.0 animation_speed = 1.0 chance = 1
+			event = { sound = { soundeffect = "infantry_move_animation" } }
+		}
+		state = { name = "retreat"			animation = "retreat" 			animation_blend_time = 0.3 animation_speed = 1.0 }
+		state = { name = "death"			animation = "death" 			animation_blend_time = 0.3 animation_speed = 1.0 }
+		state = { name = "idle"				animation = "idle"       		animation_blend_time = 0.3 animation_speed = 1.0 chance = 15 looping = no }
+		state = { name = "training"				animation = "training" 			animation_blend_time = 0.3 animation_speed = 1.0 chance = 2 looping = no }
+		state = { name = "training"				animation = "aim_exercise" 		animation_blend_time = 0.3 animation_speed = 1.0 chance = 1 looping = no }
+
+		attach = { 	name = "rifle1"	Right_Hand_node = "infantry_weapon_weapon_e11_right_entity" }
+		attach = { 	name = "rifle2"	Left_Hand_node = "infantry_weapon_weapon_e11_left_entity" }
+		attach = { 	name = "rifle4"	Root_node_2 = "infantry_weapon_weapon_e11_right_entity" }
+		attach = { 	name = "rifle3"	mid_back_node = "infantry_weapon_weapon_e11_long_idle_entity" }
+		
+		scale = 0.8		
+	}
+	
+	entity = {
+		name = "CRD_infantry_2_entity"
+		pdxmesh = "kast_generic_mesh"
+		
+		default_state = "idle"
+		state = { name = "attack"			animation = "charge_mg" 					animation_blend_time = 0.0  animation_speed = 1.0 looping = no next_state = "attack" chance = 2 propagate_state = { rifle1 = "idle" } }
+		state = { name = "attack"			animation = "charge_mg_shoot" 			animation_blend_time = 0.0  animation_speed = 1.0 looping = no next_state = "attack" chance = 1 }
+		state = { name = "defend"			animation = "attack" 			animation_blend_time = 0.3  animation_speed = 1.0 }
+		state = { name = "support_attack"	animation = "support_attack" 	animation_blend_time = 0.3 animation_speed = 1.0 }
+		state = { name = "move"				animation = "move" 				animation_blend_time = 0.0 animation_speed = 1.0 chance = 1
+			event = { sound = { soundeffect = "infantry_move_animation" } }
+		}
+		state = { name = "retreat"			animation = "retreat" 			animation_blend_time = 0.3 animation_speed = 1.0 }
+		state = { name = "death"			animation = "death" 			animation_blend_time = 0.3 animation_speed = 1.0 }
+		state = { name = "idle"				animation = "idle"       		animation_blend_time = 0.3 animation_speed = 1.0 chance = 15 looping = no }
+		state = { name = "training"				animation = "training" 			animation_blend_time = 0.3 animation_speed = 1.0 chance = 2 looping = no }
+		state = { name = "training"				animation = "aim_exercise" 		animation_blend_time = 0.3 animation_speed = 1.0 chance = 1 looping = no }
+
+		attach = { 	name = "rifle1"	Right_Hand_node = "infantry_weapon_weapon_westar_right_entity" }
+		attach = { 	name = "rifle2"	Left_Hand_node = "infantry_weapon_weapon_westar_left_entity" }
+		attach = { 	name = "rifle4"	Root_node_2 = "infantry_weapon_weapon_westar_right_entity" }
+		attach = { 	name = "rifle3"	mid_back_node = "infantry_weapon_weapon_westar_long_idle_entity" }
+		
+		scale = 0.8		
+	}
+	
+	entity = {
+		clone = "CRD_infantry_2_entity"
+		name = "CRD_infantry_3_entity"
+	}
+	
+	entity = {
+		name = "KLV_infantry_entity"
+		pdxmesh = "kryze_generic_mesh"
+		
+		default_state = "idle"
+		state = { name = "attack"			animation = "charge_mg" 					animation_blend_time = 0.0  animation_speed = 1.0 looping = no next_state = "attack" chance = 2 propagate_state = { rifle1 = "idle" } }
+		state = { name = "attack"			animation = "charge_mg_shoot" 			animation_blend_time = 0.0  animation_speed = 1.0 looping = no next_state = "attack" chance = 1 }
+		state = { name = "defend"			animation = "attack" 			animation_blend_time = 0.3  animation_speed = 1.0 }
+		state = { name = "support_attack"	animation = "support_attack" 	animation_blend_time = 0.3 animation_speed = 1.0 }
+		state = { name = "move"				animation = "move" 				animation_blend_time = 0.0 animation_speed = 1.0 chance = 1
+			event = { sound = { soundeffect = "infantry_move_animation" } }
+		}
+		state = { name = "retreat"			animation = "retreat" 			animation_blend_time = 0.3 animation_speed = 1.0 }
+		state = { name = "death"			animation = "death" 			animation_blend_time = 0.3 animation_speed = 1.0 }
+		state = { name = "idle"				animation = "idle"       		animation_blend_time = 0.3 animation_speed = 1.0 chance = 15 looping = no }
+		state = { name = "training"				animation = "training" 			animation_blend_time = 0.3 animation_speed = 1.0 chance = 2 looping = no }
+		state = { name = "training"				animation = "aim_exercise" 		animation_blend_time = 0.3 animation_speed = 1.0 chance = 1 looping = no }
+
+		attach = { 	name = "rifle1"	Right_Hand_node = "infantry_weapon_weapon_e11_right_entity" }
+		attach = { 	name = "rifle2"	Left_Hand_node = "infantry_weapon_weapon_e11_left_entity" }
+		attach = { 	name = "rifle4"	Root_node_2 = "infantry_weapon_weapon_e11_right_entity" }
+		attach = { 	name = "rifle3"	mid_back_node = "infantry_weapon_weapon_e11_long_idle_entity" }
+		
+		scale = 0.8		
+	}
+	
+	entity = {
+		name = "KLV_infantry_2_entity"
+		pdxmesh = "kryze_generic_mesh"
+		
+		default_state = "idle"
+		state = { name = "attack"			animation = "charge_mg" 					animation_blend_time = 0.0  animation_speed = 1.0 looping = no next_state = "attack" chance = 2 propagate_state = { rifle1 = "idle" } }
+		state = { name = "attack"			animation = "charge_mg_shoot" 			animation_blend_time = 0.0  animation_speed = 1.0 looping = no next_state = "attack" chance = 1 }
+		state = { name = "defend"			animation = "attack" 			animation_blend_time = 0.3  animation_speed = 1.0 }
+		state = { name = "support_attack"	animation = "support_attack" 	animation_blend_time = 0.3 animation_speed = 1.0 }
+		state = { name = "move"				animation = "move" 				animation_blend_time = 0.0 animation_speed = 1.0 chance = 1
+			event = { sound = { soundeffect = "infantry_move_animation" } }
+		}
+		state = { name = "retreat"			animation = "retreat" 			animation_blend_time = 0.3 animation_speed = 1.0 }
+		state = { name = "death"			animation = "death" 			animation_blend_time = 0.3 animation_speed = 1.0 }
+		state = { name = "idle"				animation = "idle"       		animation_blend_time = 0.3 animation_speed = 1.0 chance = 15 looping = no }
+		state = { name = "training"				animation = "training" 			animation_blend_time = 0.3 animation_speed = 1.0 chance = 2 looping = no }
+		state = { name = "training"				animation = "aim_exercise" 		animation_blend_time = 0.3 animation_speed = 1.0 chance = 1 looping = no }
+
+		attach = { 	name = "rifle1"	Right_Hand_node = "infantry_weapon_weapon_westar_right_entity" }
+		attach = { 	name = "rifle2"	Left_Hand_node = "infantry_weapon_weapon_westar_left_entity" }
+		attach = { 	name = "rifle4"	Root_node_2 = "infantry_weapon_weapon_westar_right_entity" }
+		attach = { 	name = "rifle3"	mid_back_node = "infantry_weapon_weapon_westar_long_idle_entity" }
+		
+		scale = 0.8		
+	}
+	
+	entity = {
+		clone = "KLV_infantry_2_entity"
+		name = "KLV_infantry_3_entity"
+	}
+	
+	entity = {
+		name = "MND_infantry_entity"
+		pdxmesh = "protectors_generic_mesh"
+		
+		default_state = "idle"
+		state = { name = "attack"			animation = "charge_mg" 					animation_blend_time = 0.0  animation_speed = 1.0 looping = no next_state = "attack" chance = 2 propagate_state = { rifle1 = "idle" } }
+		state = { name = "attack"			animation = "charge_mg_shoot" 			animation_blend_time = 0.0  animation_speed = 1.0 looping = no next_state = "attack" chance = 1 }
+		state = { name = "defend"			animation = "attack" 			animation_blend_time = 0.3  animation_speed = 1.0 }
+		state = { name = "support_attack"	animation = "support_attack" 	animation_blend_time = 0.3 animation_speed = 1.0 }
+		state = { name = "move"				animation = "move" 				animation_blend_time = 0.0 animation_speed = 1.0 chance = 1
+			event = { sound = { soundeffect = "infantry_move_animation" } }
+		}
+		state = { name = "retreat"			animation = "retreat" 			animation_blend_time = 0.3 animation_speed = 1.0 }
+		state = { name = "death"			animation = "death" 			animation_blend_time = 0.3 animation_speed = 1.0 }
+		state = { name = "idle"				animation = "idle"       		animation_blend_time = 0.3 animation_speed = 1.0 chance = 15 looping = no }
+		state = { name = "training"				animation = "training" 			animation_blend_time = 0.3 animation_speed = 1.0 chance = 2 looping = no }
+		state = { name = "training"				animation = "aim_exercise" 		animation_blend_time = 0.3 animation_speed = 1.0 chance = 1 looping = no }
+
+		attach = { 	name = "rifle1"	Right_Hand_node = "infantry_weapon_weapon_e11_right_entity" }
+		attach = { 	name = "rifle2"	Left_Hand_node = "infantry_weapon_weapon_e11_left_entity" }
+		attach = { 	name = "rifle4"	Root_node_2 = "infantry_weapon_weapon_e11_right_entity" }
+		attach = { 	name = "rifle3"	mid_back_node = "infantry_weapon_weapon_e11_long_idle_entity" }
+		
+		scale = 0.8		
+	}
+	
+	entity = {
+		name = "MND_infantry_2_entity"
+		pdxmesh = "protectors_generic_mesh"
+		
+		default_state = "idle"
+		state = { name = "attack"			animation = "charge_mg" 					animation_blend_time = 0.0  animation_speed = 1.0 looping = no next_state = "attack" chance = 2 propagate_state = { rifle1 = "idle" } }
+		state = { name = "attack"			animation = "charge_mg_shoot" 			animation_blend_time = 0.0  animation_speed = 1.0 looping = no next_state = "attack" chance = 1 }
+		state = { name = "defend"			animation = "attack" 			animation_blend_time = 0.3  animation_speed = 1.0 }
+		state = { name = "support_attack"	animation = "support_attack" 	animation_blend_time = 0.3 animation_speed = 1.0 }
+		state = { name = "move"				animation = "move" 				animation_blend_time = 0.0 animation_speed = 1.0 chance = 1
+			event = { sound = { soundeffect = "infantry_move_animation" } }
+		}
+		state = { name = "retreat"			animation = "retreat" 			animation_blend_time = 0.3 animation_speed = 1.0 }
+		state = { name = "death"			animation = "death" 			animation_blend_time = 0.3 animation_speed = 1.0 }
+		state = { name = "idle"				animation = "idle"       		animation_blend_time = 0.3 animation_speed = 1.0 chance = 15 looping = no }
+		state = { name = "training"				animation = "training" 			animation_blend_time = 0.3 animation_speed = 1.0 chance = 2 looping = no }
+		state = { name = "training"				animation = "aim_exercise" 		animation_blend_time = 0.3 animation_speed = 1.0 chance = 1 looping = no }
+
+		attach = { 	name = "rifle1"	Right_Hand_node = "infantry_weapon_weapon_westar_right_entity" }
+		attach = { 	name = "rifle2"	Left_Hand_node = "infantry_weapon_weapon_westar_left_entity" }
+		attach = { 	name = "rifle4"	Root_node_2 = "infantry_weapon_weapon_westar_right_entity" }
+		attach = { 	name = "rifle3"	mid_back_node = "infantry_weapon_weapon_westar_long_idle_entity" }
+		
+		scale = 0.8		
+	}
+	
+	entity = {
+		clone = "MND_infantry_2_entity"
+		name = "MND_infantry_3_entity"
+	}
+	
+	entity = {
+		name = "MND_infantry_alt_0_entity"
+		pdxmesh = "protectors_green_generic_mesh"
+		
+		default_state = "idle"
+		state = { name = "attack"			animation = "charge_mg" 					animation_blend_time = 0.0  animation_speed = 1.0 looping = no next_state = "attack" chance = 2 propagate_state = { rifle1 = "idle" } }
+		state = { name = "attack"			animation = "charge_mg_shoot" 			animation_blend_time = 0.0  animation_speed = 1.0 looping = no next_state = "attack" chance = 1 }
+		state = { name = "defend"			animation = "attack" 			animation_blend_time = 0.3  animation_speed = 1.0 }
+		state = { name = "support_attack"	animation = "support_attack" 	animation_blend_time = 0.3 animation_speed = 1.0 }
+		state = { name = "move"				animation = "move" 				animation_blend_time = 0.0 animation_speed = 1.0 chance = 1
+			event = { sound = { soundeffect = "infantry_move_animation" } }
+		}
+		state = { name = "retreat"			animation = "retreat" 			animation_blend_time = 0.3 animation_speed = 1.0 }
+		state = { name = "death"			animation = "death" 			animation_blend_time = 0.3 animation_speed = 1.0 }
+		state = { name = "idle"				animation = "idle"       		animation_blend_time = 0.3 animation_speed = 1.0 chance = 15 looping = no }
+		state = { name = "training"				animation = "training" 			animation_blend_time = 0.3 animation_speed = 1.0 chance = 2 looping = no }
+		state = { name = "training"				animation = "aim_exercise" 		animation_blend_time = 0.3 animation_speed = 1.0 chance = 1 looping = no }
+
+		attach = { 	name = "rifle1"	Right_Hand_node = "infantry_weapon_weapon_e11_right_entity" }
+		attach = { 	name = "rifle2"	Left_Hand_node = "infantry_weapon_weapon_e11_left_entity" }
+		attach = { 	name = "rifle4"	Root_node_2 = "infantry_weapon_weapon_e11_right_entity" }
+		attach = { 	name = "rifle3"	mid_back_node = "infantry_weapon_weapon_e11_long_idle_entity" }
+		
+		scale = 0.8		
+	}
+	
+	entity = {
+		name = "MND_infantry_2_alt_0_entity"
+		pdxmesh = "protectors_green_generic_mesh"
+		
+		default_state = "idle"
+		state = { name = "attack"			animation = "charge_mg" 					animation_blend_time = 0.0  animation_speed = 1.0 looping = no next_state = "attack" chance = 2 propagate_state = { rifle1 = "idle" } }
+		state = { name = "attack"			animation = "charge_mg_shoot" 			animation_blend_time = 0.0  animation_speed = 1.0 looping = no next_state = "attack" chance = 1 }
+		state = { name = "defend"			animation = "attack" 			animation_blend_time = 0.3  animation_speed = 1.0 }
+		state = { name = "support_attack"	animation = "support_attack" 	animation_blend_time = 0.3 animation_speed = 1.0 }
+		state = { name = "move"				animation = "move" 				animation_blend_time = 0.0 animation_speed = 1.0 chance = 1
+			event = { sound = { soundeffect = "infantry_move_animation" } }
+		}
+		state = { name = "retreat"			animation = "retreat" 			animation_blend_time = 0.3 animation_speed = 1.0 }
+		state = { name = "death"			animation = "death" 			animation_blend_time = 0.3 animation_speed = 1.0 }
+		state = { name = "idle"				animation = "idle"       		animation_blend_time = 0.3 animation_speed = 1.0 chance = 15 looping = no }
+		state = { name = "training"				animation = "training" 			animation_blend_time = 0.3 animation_speed = 1.0 chance = 2 looping = no }
+		state = { name = "training"				animation = "aim_exercise" 		animation_blend_time = 0.3 animation_speed = 1.0 chance = 1 looping = no }
+
+		attach = { 	name = "rifle1"	Right_Hand_node = "infantry_weapon_weapon_westar_right_entity" }
+		attach = { 	name = "rifle2"	Left_Hand_node = "infantry_weapon_weapon_westar_left_entity" }
+		attach = { 	name = "rifle4"	Root_node_2 = "infantry_weapon_weapon_westar_right_entity" }
+		attach = { 	name = "rifle3"	mid_back_node = "infantry_weapon_weapon_westar_long_idle_entity" }
+		
+		scale = 0.8		
+	}
+	
+	entity = {
+		clone = "MND_infantry_2_alt_0_entity"
+		name = "MND_infantry_3_alt_0_entity"
+	}
+	
+	entity = {
+		name = "REV_infantry_entity"
+		pdxmesh = "revolt_generic_mesh"
+		
+		default_state = "idle"
+		state = { name = "attack"			animation = "charge_mg" 					animation_blend_time = 0.0  animation_speed = 1.0 looping = no next_state = "attack" chance = 2 propagate_state = { rifle1 = "idle" } }
+		state = { name = "attack"			animation = "charge_mg_shoot" 			animation_blend_time = 0.0  animation_speed = 1.0 looping = no next_state = "attack" chance = 1 }
+		state = { name = "defend"			animation = "attack" 			animation_blend_time = 0.3  animation_speed = 1.0 }
+		state = { name = "support_attack"	animation = "support_attack" 	animation_blend_time = 0.3 animation_speed = 1.0 }
+		state = { name = "move"				animation = "move" 				animation_blend_time = 0.0 animation_speed = 1.0 chance = 1
+			event = { sound = { soundeffect = "infantry_move_animation" } }
+		}
+		state = { name = "retreat"			animation = "retreat" 			animation_blend_time = 0.3 animation_speed = 1.0 }
+		state = { name = "death"			animation = "death" 			animation_blend_time = 0.3 animation_speed = 1.0 }
+		state = { name = "idle"				animation = "idle"       		animation_blend_time = 0.3 animation_speed = 1.0 chance = 15 looping = no }
+		state = { name = "training"				animation = "training" 			animation_blend_time = 0.3 animation_speed = 1.0 chance = 2 looping = no }
+		state = { name = "training"				animation = "aim_exercise" 		animation_blend_time = 0.3 animation_speed = 1.0 chance = 1 looping = no }
+
+		attach = { 	name = "rifle1"	Right_Hand_node = "infantry_weapon_weapon_e11_right_entity" }
+		attach = { 	name = "rifle2"	Left_Hand_node = "infantry_weapon_weapon_e11_left_entity" }
+		attach = { 	name = "rifle4"	Root_node_2 = "infantry_weapon_weapon_e11_right_entity" }
+		attach = { 	name = "rifle3"	mid_back_node = "infantry_weapon_weapon_e11_long_idle_entity" }
+		
+		scale = 0.8		
+	}
+	
+	entity = {
+		name = "REV_infantry_2_entity"
+		pdxmesh = "revolt_generic_mesh"
+		
+		default_state = "idle"
+		state = { name = "attack"			animation = "charge_mg" 					animation_blend_time = 0.0  animation_speed = 1.0 looping = no next_state = "attack" chance = 2 propagate_state = { rifle1 = "idle" } }
+		state = { name = "attack"			animation = "charge_mg_shoot" 			animation_blend_time = 0.0  animation_speed = 1.0 looping = no next_state = "attack" chance = 1 }
+		state = { name = "defend"			animation = "attack" 			animation_blend_time = 0.3  animation_speed = 1.0 }
+		state = { name = "support_attack"	animation = "support_attack" 	animation_blend_time = 0.3 animation_speed = 1.0 }
+		state = { name = "move"				animation = "move" 				animation_blend_time = 0.0 animation_speed = 1.0 chance = 1
+			event = { sound = { soundeffect = "infantry_move_animation" } }
+		}
+		state = { name = "retreat"			animation = "retreat" 			animation_blend_time = 0.3 animation_speed = 1.0 }
+		state = { name = "death"			animation = "death" 			animation_blend_time = 0.3 animation_speed = 1.0 }
+		state = { name = "idle"				animation = "idle"       		animation_blend_time = 0.3 animation_speed = 1.0 chance = 15 looping = no }
+		state = { name = "training"				animation = "training" 			animation_blend_time = 0.3 animation_speed = 1.0 chance = 2 looping = no }
+		state = { name = "training"				animation = "aim_exercise" 		animation_blend_time = 0.3 animation_speed = 1.0 chance = 1 looping = no }
+
+		attach = { 	name = "rifle1"	Right_Hand_node = "infantry_weapon_weapon_westar_right_entity" }
+		attach = { 	name = "rifle2"	Left_Hand_node = "infantry_weapon_weapon_westar_left_entity" }
+		attach = { 	name = "rifle4"	Root_node_2 = "infantry_weapon_weapon_westar_right_entity" }
+		attach = { 	name = "rifle3"	mid_back_node = "infantry_weapon_weapon_westar_long_idle_entity" }
+		
+		scale = 0.8		
+	}
+	
+	entity = {
+		clone = "REV_infantry_2_entity"
+		name = "REV_infantry_3_entity"
+	}
+	
+	entity = {
+		name = "KWN_infantry_entity"
+		pdxmesh = "wren_generic_mesh"
+		
+		default_state = "idle"
+		state = { name = "attack"			animation = "charge_mg" 					animation_blend_time = 0.0  animation_speed = 1.0 looping = no next_state = "attack" chance = 2 propagate_state = { rifle1 = "idle" } }
+		state = { name = "attack"			animation = "charge_mg_shoot" 			animation_blend_time = 0.0  animation_speed = 1.0 looping = no next_state = "attack" chance = 1 }
+		state = { name = "defend"			animation = "attack" 			animation_blend_time = 0.3  animation_speed = 1.0 }
+		state = { name = "support_attack"	animation = "support_attack" 	animation_blend_time = 0.3 animation_speed = 1.0 }
+		state = { name = "move"				animation = "move" 				animation_blend_time = 0.0 animation_speed = 1.0 chance = 1
+			event = { sound = { soundeffect = "infantry_move_animation" } }
+		}
+		state = { name = "retreat"			animation = "retreat" 			animation_blend_time = 0.3 animation_speed = 1.0 }
+		state = { name = "death"			animation = "death" 			animation_blend_time = 0.3 animation_speed = 1.0 }
+		state = { name = "idle"				animation = "idle"       		animation_blend_time = 0.3 animation_speed = 1.0 chance = 15 looping = no }
+		state = { name = "training"				animation = "training" 			animation_blend_time = 0.3 animation_speed = 1.0 chance = 2 looping = no }
+		state = { name = "training"				animation = "aim_exercise" 		animation_blend_time = 0.3 animation_speed = 1.0 chance = 1 looping = no }
+
+		attach = { 	name = "rifle1"	Right_Hand_node = "infantry_weapon_weapon_e11_right_entity" }
+		attach = { 	name = "rifle2"	Left_Hand_node = "infantry_weapon_weapon_e11_left_entity" }
+		attach = { 	name = "rifle4"	Root_node_2 = "infantry_weapon_weapon_e11_right_entity" }
+		attach = { 	name = "rifle3"	mid_back_node = "infantry_weapon_weapon_e11_long_idle_entity" }
+		
+		scale = 0.8		
+	}
+	
+	entity = {
+		name = "KWN_infantry_2_entity"
+		pdxmesh = "wren_generic_mesh"
+		
+		default_state = "idle"
+		state = { name = "attack"			animation = "charge_mg" 					animation_blend_time = 0.0  animation_speed = 1.0 looping = no next_state = "attack" chance = 2 propagate_state = { rifle1 = "idle" } }
+		state = { name = "attack"			animation = "charge_mg_shoot" 			animation_blend_time = 0.0  animation_speed = 1.0 looping = no next_state = "attack" chance = 1 }
+		state = { name = "defend"			animation = "attack" 			animation_blend_time = 0.3  animation_speed = 1.0 }
+		state = { name = "support_attack"	animation = "support_attack" 	animation_blend_time = 0.3 animation_speed = 1.0 }
+		state = { name = "move"				animation = "move" 				animation_blend_time = 0.0 animation_speed = 1.0 chance = 1
+			event = { sound = { soundeffect = "infantry_move_animation" } }
+		}
+		state = { name = "retreat"			animation = "retreat" 			animation_blend_time = 0.3 animation_speed = 1.0 }
+		state = { name = "death"			animation = "death" 			animation_blend_time = 0.3 animation_speed = 1.0 }
+		state = { name = "idle"				animation = "idle"       		animation_blend_time = 0.3 animation_speed = 1.0 chance = 15 looping = no }
+		state = { name = "training"				animation = "training" 			animation_blend_time = 0.3 animation_speed = 1.0 chance = 2 looping = no }
+		state = { name = "training"				animation = "aim_exercise" 		animation_blend_time = 0.3 animation_speed = 1.0 chance = 1 looping = no }
+
+		attach = { 	name = "rifle1"	Right_Hand_node = "infantry_weapon_weapon_westar_right_entity" }
+		attach = { 	name = "rifle2"	Left_Hand_node = "infantry_weapon_weapon_westar_left_entity" }
+		attach = { 	name = "rifle4"	Root_node_2 = "infantry_weapon_weapon_westar_right_entity" }
+		attach = { 	name = "rifle3"	mid_back_node = "infantry_weapon_weapon_westar_long_idle_entity" }
+		
+		scale = 0.8		
+	}
+	
+	entity = {
+		clone = "KWN_infantry_2_entity"
+		name = "KWN_infantry_3_entity"
+	}
+	
+	entity = {
+		name = "MND_vanguard_infantry_entity"
+		pdxmesh = "protectors_generic_mesh"
+		
+		default_state = "idle"
+		state = { name = "attack"			animation = "charge_mg" 					animation_blend_time = 0.0  animation_speed = 1.0 looping = no next_state = "attack" chance = 2 propagate_state = { rifle1 = "idle" } }
+		state = { name = "attack"			animation = "charge_mg_shoot" 			animation_blend_time = 0.0  animation_speed = 1.0 looping = no next_state = "attack" chance = 1 }
+		state = { name = "defend"			animation = "attack" 			animation_blend_time = 0.3  animation_speed = 1.0 }
+		state = { name = "support_attack"	animation = "support_attack" 	animation_blend_time = 0.3 animation_speed = 1.0 }
+		state = { name = "move"				animation = "move" 				animation_blend_time = 0.0 animation_speed = 1.0 chance = 1
+			event = { sound = { soundeffect = "infantry_move_animation" } }
+		}
+		state = { name = "retreat"			animation = "retreat" 			animation_blend_time = 0.3 animation_speed = 1.0 }
+		state = { name = "death"			animation = "death" 			animation_blend_time = 0.3 animation_speed = 1.0 }
+		state = { name = "idle"				animation = "idle"       		animation_blend_time = 0.3 animation_speed = 1.0 chance = 15 looping = no }
+		state = { name = "training"				animation = "training" 			animation_blend_time = 0.3 animation_speed = 1.0 chance = 2 looping = no }
+		state = { name = "training"				animation = "aim_exercise" 		animation_blend_time = 0.3 animation_speed = 1.0 chance = 1 looping = no }
+
+		attach = { 	name = "rifle1"	Right_Hand_node = "infantry_weapon_weapon_z6_right_entity" }
+		attach = { 	name = "rifle2"	Left_Hand_node = "infantry_weapon_weapon_z6_left_entity" }
+		attach = { 	name = "rifle4"	Root_node_2 = "infantry_weapon_weapon_z6_right_entity" }
+		attach = { 	name = "rifle3"	mid_back_node = "infantry_weapon_weapon_z6_long_idle_entity" }
+		
+		scale = 0.8		
+	}
+	
+	entity = {
+		name = "MND_vanguard_infantry_alt_0_entity"
+		pdxmesh = "protectors_green_generic_mesh"
+		
+		default_state = "idle"
+		state = { name = "attack"			animation = "charge_mg" 					animation_blend_time = 0.0  animation_speed = 1.0 looping = no next_state = "attack" chance = 2 propagate_state = { rifle1 = "idle" } }
+		state = { name = "attack"			animation = "charge_mg_shoot" 			animation_blend_time = 0.0  animation_speed = 1.0 looping = no next_state = "attack" chance = 1 }
+		state = { name = "defend"			animation = "attack" 			animation_blend_time = 0.3  animation_speed = 1.0 }
+		state = { name = "support_attack"	animation = "support_attack" 	animation_blend_time = 0.3 animation_speed = 1.0 }
+		state = { name = "move"				animation = "move" 				animation_blend_time = 0.0 animation_speed = 1.0 chance = 1
+			event = { sound = { soundeffect = "infantry_move_animation" } }
+		}
+		state = { name = "retreat"			animation = "retreat" 			animation_blend_time = 0.3 animation_speed = 1.0 }
+		state = { name = "death"			animation = "death" 			animation_blend_time = 0.3 animation_speed = 1.0 }
+		state = { name = "idle"				animation = "idle"       		animation_blend_time = 0.3 animation_speed = 1.0 chance = 15 looping = no }
+		state = { name = "training"				animation = "training" 			animation_blend_time = 0.3 animation_speed = 1.0 chance = 2 looping = no }
+		state = { name = "training"				animation = "aim_exercise" 		animation_blend_time = 0.3 animation_speed = 1.0 chance = 1 looping = no }
+
+		attach = { 	name = "rifle1"	Right_Hand_node = "infantry_weapon_weapon_z6_right_entity" }
+		attach = { 	name = "rifle2"	Left_Hand_node = "infantry_weapon_weapon_z6_left_entity" }
+		attach = { 	name = "rifle4"	Root_node_2 = "infantry_weapon_weapon_z6_right_entity" }
+		attach = { 	name = "rifle3"	mid_back_node = "infantry_weapon_weapon_z6_long_idle_entity" }
+		
+		scale = 0.8		
+	}
+	
+	entity = {
+		name = "CRD_vanguard_infantry_entity"
+		pdxmesh = "kast_generic_mesh"
+		
+		default_state = "idle"
+		state = { name = "attack"			animation = "charge_mg" 					animation_blend_time = 0.0  animation_speed = 1.0 looping = no next_state = "attack" chance = 2 propagate_state = { rifle1 = "idle" } }
+		state = { name = "attack"			animation = "charge_mg_shoot" 			animation_blend_time = 0.0  animation_speed = 1.0 looping = no next_state = "attack" chance = 1 }
+		state = { name = "defend"			animation = "attack" 			animation_blend_time = 0.3  animation_speed = 1.0 }
+		state = { name = "support_attack"	animation = "support_attack" 	animation_blend_time = 0.3 animation_speed = 1.0 }
+		state = { name = "move"				animation = "move" 				animation_blend_time = 0.0 animation_speed = 1.0 chance = 1
+			event = { sound = { soundeffect = "infantry_move_animation" } }
+		}
+		state = { name = "retreat"			animation = "retreat" 			animation_blend_time = 0.3 animation_speed = 1.0 }
+		state = { name = "death"			animation = "death" 			animation_blend_time = 0.3 animation_speed = 1.0 }
+		state = { name = "idle"				animation = "idle"       		animation_blend_time = 0.3 animation_speed = 1.0 chance = 15 looping = no }
+		state = { name = "training"				animation = "training" 			animation_blend_time = 0.3 animation_speed = 1.0 chance = 2 looping = no }
+		state = { name = "training"				animation = "aim_exercise" 		animation_blend_time = 0.3 animation_speed = 1.0 chance = 1 looping = no }
+
+		attach = { 	name = "rifle1"	Right_Hand_node = "infantry_weapon_weapon_z6_right_entity" }
+		attach = { 	name = "rifle2"	Left_Hand_node = "infantry_weapon_weapon_z6_left_entity" }
+		attach = { 	name = "rifle4"	Root_node_2 = "infantry_weapon_weapon_z6_right_entity" }
+		attach = { 	name = "rifle3"	mid_back_node = "infantry_weapon_weapon_z6_long_idle_entity" }
+		
+		scale = 0.8		
+	}
+	entity = {
+		name = "KWN_vanguard_infantry_entity"
+		pdxmesh = "wren_generic_mesh"
+		
+		default_state = "idle"
+		state = { name = "attack"			animation = "charge_mg" 					animation_blend_time = 0.0  animation_speed = 1.0 looping = no next_state = "attack" chance = 2 propagate_state = { rifle1 = "idle" } }
+		state = { name = "attack"			animation = "charge_mg_shoot" 			animation_blend_time = 0.0  animation_speed = 1.0 looping = no next_state = "attack" chance = 1 }
+		state = { name = "defend"			animation = "attack" 			animation_blend_time = 0.3  animation_speed = 1.0 }
+		state = { name = "support_attack"	animation = "support_attack" 	animation_blend_time = 0.3 animation_speed = 1.0 }
+		state = { name = "move"				animation = "move" 				animation_blend_time = 0.0 animation_speed = 1.0 chance = 1
+			event = { sound = { soundeffect = "infantry_move_animation" } }
+		}
+		state = { name = "retreat"			animation = "retreat" 			animation_blend_time = 0.3 animation_speed = 1.0 }
+		state = { name = "death"			animation = "death" 			animation_blend_time = 0.3 animation_speed = 1.0 }
+		state = { name = "idle"				animation = "idle"       		animation_blend_time = 0.3 animation_speed = 1.0 chance = 15 looping = no }
+		state = { name = "training"				animation = "training" 			animation_blend_time = 0.3 animation_speed = 1.0 chance = 2 looping = no }
+		state = { name = "training"				animation = "aim_exercise" 		animation_blend_time = 0.3 animation_speed = 1.0 chance = 1 looping = no }
+
+		attach = { 	name = "rifle1"	Right_Hand_node = "infantry_weapon_weapon_z6_right_entity" }
+		attach = { 	name = "rifle2"	Left_Hand_node = "infantry_weapon_weapon_z6_left_entity" }
+		attach = { 	name = "rifle4"	Root_node_2 = "infantry_weapon_weapon_z6_right_entity" }
+		attach = { 	name = "rifle3"	mid_back_node = "infantry_weapon_weapon_z6_long_idle_entity" }
+		
+		scale = 0.8		
+	}
+	entity = {
+		name = "KLV_vanguard_infantry_entity"
+		pdxmesh = "kryze_generic_mesh"
+		
+		default_state = "idle"
+		state = { name = "attack"			animation = "charge_mg" 					animation_blend_time = 0.0  animation_speed = 1.0 looping = no next_state = "attack" chance = 2 propagate_state = { rifle1 = "idle" } }
+		state = { name = "attack"			animation = "charge_mg_shoot" 			animation_blend_time = 0.0  animation_speed = 1.0 looping = no next_state = "attack" chance = 1 }
+		state = { name = "defend"			animation = "attack" 			animation_blend_time = 0.3  animation_speed = 1.0 }
+		state = { name = "support_attack"	animation = "support_attack" 	animation_blend_time = 0.3 animation_speed = 1.0 }
+		state = { name = "move"				animation = "move" 				animation_blend_time = 0.0 animation_speed = 1.0 chance = 1
+			event = { sound = { soundeffect = "infantry_move_animation" } }
+		}
+		state = { name = "retreat"			animation = "retreat" 			animation_blend_time = 0.3 animation_speed = 1.0 }
+		state = { name = "death"			animation = "death" 			animation_blend_time = 0.3 animation_speed = 1.0 }
+		state = { name = "idle"				animation = "idle"       		animation_blend_time = 0.3 animation_speed = 1.0 chance = 15 looping = no }
+		state = { name = "training"				animation = "training" 			animation_blend_time = 0.3 animation_speed = 1.0 chance = 2 looping = no }
+		state = { name = "training"				animation = "aim_exercise" 		animation_blend_time = 0.3 animation_speed = 1.0 chance = 1 looping = no }
+
+		attach = { 	name = "rifle1"	Right_Hand_node = "infantry_weapon_weapon_z6_right_entity" }
+		attach = { 	name = "rifle2"	Left_Hand_node = "infantry_weapon_weapon_z6_left_entity" }
+		attach = { 	name = "rifle4"	Root_node_2 = "infantry_weapon_weapon_z6_right_entity" }
+		attach = { 	name = "rifle3"	mid_back_node = "infantry_weapon_weapon_z6_long_idle_entity" }
+		
+		scale = 0.8		
+	}
+	entity = {
+		name = "GRG_vanguard_infantry_entity"
+		pdxmesh = "gargon_generic_mesh"
+		
+		default_state = "idle"
+		state = { name = "attack"			animation = "charge_mg" 					animation_blend_time = 0.0  animation_speed = 1.0 looping = no next_state = "attack" chance = 2 propagate_state = { rifle1 = "idle" } }
+		state = { name = "attack"			animation = "charge_mg_shoot" 			animation_blend_time = 0.0  animation_speed = 1.0 looping = no next_state = "attack" chance = 1 }
+		state = { name = "defend"			animation = "attack" 			animation_blend_time = 0.3  animation_speed = 1.0 }
+		state = { name = "support_attack"	animation = "support_attack" 	animation_blend_time = 0.3 animation_speed = 1.0 }
+		state = { name = "move"				animation = "move" 				animation_blend_time = 0.0 animation_speed = 1.0 chance = 1
+			event = { sound = { soundeffect = "infantry_move_animation" } }
+		}
+		state = { name = "retreat"			animation = "retreat" 			animation_blend_time = 0.3 animation_speed = 1.0 }
+		state = { name = "death"			animation = "death" 			animation_blend_time = 0.3 animation_speed = 1.0 }
+		state = { name = "idle"				animation = "idle"       		animation_blend_time = 0.3 animation_speed = 1.0 chance = 15 looping = no }
+		state = { name = "training"				animation = "training" 			animation_blend_time = 0.3 animation_speed = 1.0 chance = 2 looping = no }
+		state = { name = "training"				animation = "aim_exercise" 		animation_blend_time = 0.3 animation_speed = 1.0 chance = 1 looping = no }
+
+		attach = { 	name = "rifle1"	Right_Hand_node = "infantry_weapon_weapon_z6_right_entity" }
+		attach = { 	name = "rifle2"	Left_Hand_node = "infantry_weapon_weapon_z6_left_entity" }
+		attach = { 	name = "rifle4"	Root_node_2 = "infantry_weapon_weapon_z6_right_entity" }
+		attach = { 	name = "rifle3"	mid_back_node = "infantry_weapon_weapon_z6_long_idle_entity" }
+		
+		scale = 0.8		
+	}
+	entity = {
+		name = "REV_vanguard_infantry_entity"
+		pdxmesh = "revolt_generic_mesh"
+		
+		default_state = "idle"
+		state = { name = "attack"			animation = "charge_mg" 					animation_blend_time = 0.0  animation_speed = 1.0 looping = no next_state = "attack" chance = 2 propagate_state = { rifle1 = "idle" } }
+		state = { name = "attack"			animation = "charge_mg_shoot" 			animation_blend_time = 0.0  animation_speed = 1.0 looping = no next_state = "attack" chance = 1 }
+		state = { name = "defend"			animation = "attack" 			animation_blend_time = 0.3  animation_speed = 1.0 }
+		state = { name = "support_attack"	animation = "support_attack" 	animation_blend_time = 0.3 animation_speed = 1.0 }
+		state = { name = "move"				animation = "move" 				animation_blend_time = 0.0 animation_speed = 1.0 chance = 1
+			event = { sound = { soundeffect = "infantry_move_animation" } }
+		}
+		state = { name = "retreat"			animation = "retreat" 			animation_blend_time = 0.3 animation_speed = 1.0 }
+		state = { name = "death"			animation = "death" 			animation_blend_time = 0.3 animation_speed = 1.0 }
+		state = { name = "idle"				animation = "idle"       		animation_blend_time = 0.3 animation_speed = 1.0 chance = 15 looping = no }
+		state = { name = "training"				animation = "training" 			animation_blend_time = 0.3 animation_speed = 1.0 chance = 2 looping = no }
+		state = { name = "training"				animation = "aim_exercise" 		animation_blend_time = 0.3 animation_speed = 1.0 chance = 1 looping = no }
+
+		attach = { 	name = "rifle1"	Right_Hand_node = "infantry_weapon_weapon_z6_right_entity" }
+		attach = { 	name = "rifle2"	Left_Hand_node = "infantry_weapon_weapon_z6_left_entity" }
+		attach = { 	name = "rifle4"	Root_node_2 = "infantry_weapon_weapon_z6_right_entity" }
+		attach = { 	name = "rifle3"	mid_back_node = "infantry_weapon_weapon_z6_long_idle_entity" }
+		
+		scale = 0.8		
+	}
+
+	entity = {
+		name = "infantry_weapon_weapon_westar_right_entity"
+		pdxmesh = "infantry_weapon_weapon_westar_mesh"
+		scale = 1.0
+
+		get_state_from_parent = yes
+		default_state = "idle"
+		state = { name = "idle" }
+		state = { name = "move"	}
+
+		state = { name = "attack"	animation = "attack"
+			event = { time = 0.5 node="muzzle" particle = "mg_muzzle_particle"  keep_particle = yes   light = "mg_muzzle_flash" sound = { soundeffect = infantry_mg_attack } }
+			event = { time = 0.5 node="muzzle" particle = "mg_muzzle_smoke_particle"  keep_particle = yes   light = "mg_muzzle_flash" sound = { soundeffect = infantry_mg_attack } }
+		}
+
+		state = { name = "defend"
+			event = { time = 0 node="muzzle" particle = "mg_muzzle_particle"  keep_particle = yes   light = "mg_muzzle_flash" sound = { soundeffect = infantry_mg_attack } }
+		}
+
+		state = { name = "support_attack"	animation = "support_attack"
+			event = { time = 0 node="muzzle" particle = "mg_muzzle_particle"  keep_particle = yes   light = "mg_muzzle_flash" sound = { soundeffect = infantry_mg_attack } }
+			event = { time = 0 node="muzzle" particle = "mg_muzzle_smoke_particle"  keep_particle = yes   light = "mg_muzzle_flash" sound = { soundeffect = infantry_mg_attack } }
+		}
+	}
+	entity = {
+		name = "infantry_weapon_weapon_westar_long_idle_entity"
+		pdxmesh = "infantry_weapon_weapon_westar_mesh"
+		scale = 1.0
+	}
+
+	entity = {
+		name = "infantry_weapon_weapon_westar_left_entity"
+		pdxmesh = "infantry_weapon_weapon_westar_mesh"
+		scale = 1.0
+	}

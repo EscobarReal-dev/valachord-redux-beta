@@ -1,0 +1,50 @@
+add_namespace = hutt
+
+country_event = {
+	id = hutt.1
+	title = hutt.1.t
+	desc = hutt.1.d
+	picture = GFX_jiliac_death
+	
+	fire_only_once = yes
+	is_triggered_only = no
+
+	trigger = {
+		tag = DKJ
+		date > 997.3.5
+	}
+	option = {
+		name = hutt.1.a
+				add_country_leader_role = {
+				character = DKJ_jabba
+				promote_leader = yes
+				country_leader = {
+					ideology = despotism
+					desc = "POLITICS_JABBA_DESC"
+					traits = { corpulent }
+					}
+				}
+		
+		ai_chance = {
+			factor = 1
+		}
+	}
+}
+
+country_event = {
+	id = hutt.2
+	title = hutt.2.t
+	desc = hutt.2.d
+	picture = GFX_news_event_005
+	
+	is_triggered_only = yes
+	
+	option = {
+		name = hutt.2.a
+		
+		ai_chance = {
+			factor = 1
+		}
+		
+	}
+}

@@ -1,0 +1,63 @@
+KLV_historical_strategy_plan = {
+	name = "Kryze Neutral Path"
+	desc = "Incentivizes the AI to go down Bo-Katan Kryze's neutral leadership path"
+	
+	allowed = {
+		original_tag = KLV
+	}
+	
+	enable = {
+		OR = {
+			is_historical_focus_on = yes
+			has_game_rule = {
+				rule = KLV_ai_behavior
+				option = DEFAULT
+			}
+		}
+	}
+	abort = {
+	}
+	
+	ai_national_focuses = {
+		KLV_kryze_apart
+	}
+	
+	weight = {
+		factor = 1.0
+		modifier = {
+			factor = 1.0
+		}
+	}
+}
+
+KLV_alternate_strategy_plan = {
+	name = "Kryze Republic Path"
+	desc = "Incentivizes the AI to go down the Bo-Katan republican path"
+	
+	allowed = {
+		original_tag = KLV
+	}
+	
+	enable = {
+		OR = {
+			is_historical_focus_on = no
+			has_game_rule = {
+				rule = KLV_ai_behavior
+				option = REPUBLICAN
+			}
+		}
+	}
+	abort = {
+	}
+	
+	ai_national_focuses = {
+		KLV_favor_repaid
+	}
+	
+	weight = {
+		factor = 1.0
+		modifier = {
+			factor = 1.0
+		}
+	}
+}

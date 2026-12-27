@@ -1,0 +1,528 @@
+ideas = {
+
+	country = {
+		steadfast_pacifism = {
+			allowed = {
+				always = no
+			}
+			
+			allowed_civil_war = {
+				always = no
+			}
+			
+			removal_cost = -1
+			
+			picture = steadfast_pacifism
+			
+			modifier = {
+				conscription_factor = -0.75
+				war_stability_factor = -0.3
+			}
+		}
+		impromptu_tank_production = {
+			allowed = {
+				always = no
+			}
+			
+			allowed_civil_war = {
+				always = no
+			}
+			
+			removal_cost = -1
+			
+			picture = impromptu_tank_production
+			
+			modifier = {
+				
+			}
+			
+			equipment_bonus = {
+				medium_tank_chassis = {
+					instant = yes
+					build_cost_ic = -0.3
+				}
+				light_tank_chassis = {
+					instant = yes
+					build_cost_ic = -0.3
+				}
+				heavy_tank_chassis = {
+					instant = yes
+					build_cost_ic = -0.15
+				}
+			}
+		}
+		neglected_military = {
+			allowed = {
+				always = no
+			}
+			
+			allowed_civil_war = {
+				always = no
+			}
+			
+			removal_cost = -1
+			
+			picture = rebel_military_bad
+			
+			modifier = {
+				training_time_factor = 0.3
+				special_forces_training_time_factor = 0.30
+				max_command_power = -10
+			}
+		}
+		
+		only_the_best = {
+			allowed = {
+				always = no
+			}
+			
+			allowed_civil_war = {
+				always = no
+			}
+			
+			removal_cost = -1
+			
+			picture = rebel_military_good
+			
+			modifier = {
+				max_training = 0.20
+				minimum_training_level = 0.30
+			}
+		}
+		massassi_cell_logi = {
+			name = massassi_cell_logi
+			allowed = {
+				always = no
+			}
+			
+			allowed_civil_war = {
+				always = no
+			}
+			
+			removal_cost = -1
+			
+			picture = massassi_cell_logi
+			
+			modifier = {
+				floating_harbor_range = 0.5
+				equipment_capture_factor = 0.1
+				equipment_conversion_speed = 0.1
+				production_factory_efficiency_gain_factor = 0.05
+			}
+		}
+		alderaanean_monarchy = {
+			name = alderaanean_monarchy
+			allowed = {
+				always = no
+			}
+			
+			allowed_civil_war = {
+				always = no
+			}
+			
+			removal_cost = -1
+			
+			picture = alderaanean_monarchy
+			
+			modifier = {
+				stability_factor = 0.05
+			}
+		}
+		stirring_in_the_senate = {
+			allowed = {
+				always = no
+			}
+			
+			allowed_civil_war = {
+				always = no
+			}
+			
+			removal_cost = -1
+			
+			picture = senate_stirred
+			
+			modifier = {
+				power_balance_weekly = -0.01
+			}
+		}
+	}
+	
+	naval_manufacturer = {
+	
+		designer = yes
+		
+		mon_calamari_shipyards = {
+			
+			allowed = {
+				OR = {
+					tag = ALD
+					TAG = CRL
+					TAG = KOT
+					TAG = MAS
+					TAG = CHA
+					TAG = SPE
+					TAG = KAR
+					TAG = RYL
+					TAG = PAR
+					TAG = MIM
+					TAG = HAP
+				}
+			}
+			
+			available = {
+				has_global_flag = mon_cala_uprising
+			}
+			
+			visible = {
+				#
+			}
+						
+			research_bonus = {
+				naval_equipment = 0.15
+			}
+			
+			traits = { mon_cala_designer }
+			
+			ai_will_do = {
+				factor = 100
+			}
+
+		}
+		
+		kuat_sympathizers_nav = {
+			
+			allowed = {
+				OR = {
+					original_TAG = ALD
+					TAG = CRL
+					TAG = KOT
+					TAG = MAS
+					TAG = CHA
+					TAG = SPE
+					TAG = KAR
+					TAG = RYL
+					TAG = PAR
+					TAG = MIM
+					TAG = HAP
+				}
+			}
+						
+			research_bonus = {
+				naval_equipment = 0.15
+			}
+			
+			traits = { kuat_designer_bad }
+
+			ai_will_do = {
+				factor = 0
+			}
+		}
+		
+		sorosuub_sympathizers_nav = {
+			
+			allowed = {
+				OR = {
+					original_TAG = ALD
+					TAG = CRL
+					TAG = KOT
+					TAG = MAS
+					TAG = CHA
+					TAG = SPE
+					TAG = KAR
+					TAG = RYL
+					TAG = PAR
+					TAG = MIM
+					TAG = HAP
+				}
+			}
+						
+			research_bonus = {
+				naval_equipment = 0.15
+			}
+			
+			traits = { sorosuub_naval_bad }
+
+			ai_will_do = {
+				factor = 0
+			}
+		}
+	}
+	
+	aircraft_manufacturer = {
+		
+		designer = yes
+		
+		incom_sympathizers_air = {
+			
+			allowed = {
+				OR = {
+					original_TAG = ALD
+					TAG = CRL
+					#TAG = KOT
+					TAG = MAS
+					TAG = CHA
+					TAG = SPE
+					TAG = KAR
+					TAG = RYL
+					TAG = PAR
+					TAG = MIM
+					TAG = HAP
+				}
+			}
+			
+			available = {
+				if = {
+					limit = {
+						tag = ALD
+					}
+					ALD = {
+						has_completed_focus = REB_accept_defecting_incom_employees
+					}
+				}
+				
+			}
+						
+			research_bonus = {
+				air_equipment = 0.15
+			}
+			
+			traits = { incom_aircraft }
+
+			ai_will_do = {
+				factor = 0
+			}
+		}
+		
+		slayn_korpil = {
+			
+			allowed = {
+				OR = {
+					original_TAG = ALD
+					TAG = CRL
+					TAG = KOT
+					TAG = MAS
+					TAG = CHA
+					TAG = SPE
+					TAG = KAR
+					TAG = RYL
+					TAG = PAR
+					TAG = MIM
+					TAG = HAP
+				}
+			}
+						
+			research_bonus = {
+				air_equipment = -0.15
+			}
+			
+			traits = { slayn_korpil_trait }
+
+			ai_will_do = {
+				factor = 100
+			}
+		}
+		
+		kuat_sympathizers_air = {
+			
+			allowed = {
+				OR = {
+					original_TAG = ALD
+					TAG = CRL
+					TAG = KOT
+					TAG = MAS
+					TAG = CHA
+					TAG = SPE
+					TAG = KAR
+					TAG = RYL
+					TAG = PAR
+					TAG = MIM
+					TAG = HAP
+				}
+			}
+						
+			research_bonus = {
+				air_equipment = 0.15
+			}
+			
+			traits = { kuat_aircraft_bad }
+
+			ai_will_do = {
+				factor = 0
+			}
+		}
+		
+		chempat_engineered_defenses = {
+			
+			allowed = {
+				OR = {
+					original_TAG = ALD
+					TAG = CRL
+					TAG = KOT
+					TAG = MAS
+					TAG = CHA
+					TAG = SPE
+					TAG = KAR
+					TAG = RYL
+					TAG = PAR
+					TAG = MIM
+					TAG = HAP
+				}
+			}
+						
+			research_bonus = {
+				air_equipment = 0.15
+			}
+			
+			traits = { chempat_trait }
+
+			ai_will_do = {
+				factor = 0
+			}
+		}
+		
+		koensayr_manufacturer = {
+			
+			allowed = {
+				OR = {
+					original_TAG = ALD
+					TAG = CRL
+					TAG = KOT
+					TAG = MAS
+					TAG = CHA
+					TAG = SPE
+					TAG = KAR
+					TAG = RYL
+					TAG = PAR
+					TAG = MIM
+					TAG = HAP
+				}
+			}
+						
+			research_bonus = {
+				air_equipment = 0.15
+			}
+			
+			traits = { koensayr_trait }
+
+			ai_will_do = {
+				factor = 0
+			}
+		}
+	}
+	
+	tank_manufacturer = {
+		yutrane_trackata = {
+			
+			allowed = {
+				OR = {
+					original_TAG = ALD
+					TAG = CRL
+					TAG = KOT
+					TAG = MAS
+					TAG = CHA
+					TAG = SPE
+					TAG = KAR
+					TAG = RYL
+					TAG = PAR
+					TAG = MIM
+					TAG = HAP
+				}
+			}
+			
+
+			
+			research_bonus = {
+				armor = 0.15
+			}
+			
+			traits = { rothana_tank_manufacturer }
+			
+			modifier = {
+			}
+			
+			ai_will_do = {
+				factor = 100
+			}
+		}
+		
+		naboo_tank = {
+			
+			allowed = {
+				OR = {
+					original_TAG = ALD
+					TAG = CRL
+					TAG = KOT
+					TAG = MAS
+					TAG = CHA
+					TAG = SPE
+					TAG = KAR
+					TAG = RYL
+					TAG = PAR
+					TAG = MIM
+					TAG = HAP
+					TAG = NAB
+				}
+			}
+			
+			visible = {
+				OR = {
+					tag = NAB
+					has_global_flag = NAB_rise_up
+				}
+			}
+			
+			research_bonus = {
+				armor = 0.15
+			}
+			
+			traits = { naboo_tank_trait }
+			
+			modifier = {
+			}
+			
+			ai_will_do = {
+				factor = 100
+			}
+		}
+		
+		ubrikkian_sympathizers_tank = {
+			
+			allowed = {
+				OR = {
+					original_TAG = ALD
+					TAG = CRL
+					TAG = KOT
+					TAG = MAS
+					TAG = CHA
+					TAG = SPE
+					TAG = KAR
+					TAG = RYL
+					TAG = PAR
+					TAG = MIM
+					TAG = HAP
+				}
+			}
+			
+
+			
+			research_bonus = {
+				armor = 0.15
+			}
+			
+			traits = { armored_car_manufacturer }
+			
+			modifier = {
+			}
+			
+			ai_will_do = {
+				factor = 100
+			}
+		}
+	}
+	
+	materiel_manufacturer = {
+		designer = yes
+		
+		
+	}
+}

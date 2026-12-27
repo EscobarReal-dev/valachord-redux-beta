@@ -1,0 +1,47 @@
+ideas = {
+
+	country = {
+		preox_security_forces = {
+			allowed = {
+				always = no
+			}
+			
+			allowed_civil_war = {
+				always = no
+			}
+			
+			removal_cost = -1
+			
+			picture = preox_security_forces
+			
+			modifier = {
+				stability_factor = 0.05
+				training_time_factor = -0.1
+				army_org_factor = 0.05
+				army_morale_factor = 0.05
+				#compliance_growth = 0.025
+			}
+		}
+		
+		preox_puppet_idea = {
+			allowed = {
+				always = no
+			}
+			
+			allowed_civil_war = {
+				always = no
+			}
+			
+			removal_cost = -1
+			
+			picture = preox_puppet
+			
+			modifier = {
+				stability_factor = -0.05
+				training_time_factor = 0.25
+				army_morale_factor = -0.1
+				imperial_acceptance = 75
+			}
+		}
+	}
+}

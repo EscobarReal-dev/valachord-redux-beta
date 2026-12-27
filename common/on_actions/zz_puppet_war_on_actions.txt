@@ -1,0 +1,138 @@
+on_actions = {
+	# ROOT = quem declarou, FROM = alvo
+	on_declare_war = {
+		effect = {
+			if = {
+				limit = {
+					tag = KAR
+					FROM = {
+						tag = KAE
+						NOT = { has_country_flag = puppet_war_active }
+					}
+				}
+				if = {
+					limit = { has_country_flag = KAR_already_fighting_empire }
+					KAE = { set_country_flag = puppet_war_prior_war }
+				}
+				KAE = {
+					puppet_war_leave = yes
+					# sai das outras guerras em que so estava por causa do Imperio
+					every_country = {
+						limit = {
+							has_war_with = KAE
+							NOT = { tag = KAR }
+							NOT = { is_in_faction_with = KAR }
+							NOT = { is_subject_of = KAR }
+						}
+						white_peace = KAE
+					}
+					country_event = { id = puppet_war.1 days = 1 }
+					country_event = { id = puppet_war.5 }
+				}
+				puppet_war_empire_peace_KAR = yes
+				if = {
+					limit = { country_exists = ORA }
+					ORA = { country_event = { id = puppet_war.5 } }
+				}
+			}
+		}
+	}
+
+	# guarda se os Wookiees ja estavam em guerra com o Imperio antes de atacar a KAE
+	on_daily_KAR = {
+		effect = {
+			if = {
+				limit = {
+					OR = {
+						has_war_with = EMP
+						has_war_with = ORA
+					}
+				}
+				set_country_flag = KAR_already_fighting_empire
+			}
+			else_if = {
+				limit = { has_country_flag = KAR_already_fighting_empire }
+				clr_country_flag = KAR_already_fighting_empire
+			}
+		}
+	}
+
+	on_daily_KAE = {
+		effect = {
+			if = {
+				limit = { has_country_flag = { flag = puppet_war_active days > 3 } }
+				if = {
+					limit = {
+						country_exists = KAR
+						has_war_with = KAR
+					}
+					if = {
+						limit = { KAR_side_controls_kashyyyk = yes }
+						add_to_variable = { puppet_war_rebel_days = 1 }
+						if = {
+							limit = { check_variable = { puppet_war_rebel_days > 29 } }
+							puppet_war_treaty_kashyyyk = yes
+						}
+					}
+					else = {
+						set_variable = { puppet_war_rebel_days = 0 }
+					}
+				}
+				else_if = {
+					limit = {
+						OR = {
+							has_war = no
+							has_country_flag = puppet_war_prior_war
+						}
+					}
+					puppet_war_return = yes
+				}
+			}
+		}
+	}
+
+	on_daily_MON = {
+		effect = {
+			if = {
+				limit = { has_country_flag = { flag = puppet_war_active days > 3 } }
+				if = {
+					limit = {
+						country_exists = MNR
+						has_war_with = MNR
+					}
+					if = {
+						limit = { MNR_side_controls_mon_cala = yes }
+						add_to_variable = { puppet_war_rebel_days = 1 }
+						if = {
+							limit = { check_variable = { puppet_war_rebel_days > 29 } }
+							puppet_war_treaty_mon_cala = yes
+						}
+					}
+					else = {
+						set_variable = { puppet_war_rebel_days = 0 }
+					}
+				}
+				else_if = {
+					limit = { has_war = no }
+					puppet_war_return = yes
+				}
+			}
+		}
+	}
+
+	# se a KAE capitular antes dos 30 dias, sai o mesmo tratado e ela mantem Trandosha
+	on_capitulation_immediate = {
+		effect = {
+			if = {
+				limit = {
+					ROOT = {
+						tag = KAE
+						has_country_flag = puppet_war_active
+						has_war_with = KAR
+					}
+				}
+				puppet_war_treaty_kashyyyk = yes
+			}
+		}
+	}
+}

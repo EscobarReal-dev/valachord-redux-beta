@@ -1,0 +1,22 @@
+state={
+	id=31
+	name="STATE_31"
+	provinces={
+		101 117 459 739 754 790 1004 1596 1598 1601 1607 1614 1616 
+	}
+	history = {
+		owner = ALD
+		add_core_of = ALD
+		buildings = {
+			infrastructure = 1
+			air_base = 4
+			1596 = {
+				naval_base = 1
+			}
+		}
+		victory_points = { 754 1 }
+	}
+	state_category = wasteland
+	manpower=147
+	buildings_max_level_factor=1.000
+}

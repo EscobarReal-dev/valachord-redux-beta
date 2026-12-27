@@ -1,0 +1,176 @@
+characters = {
+	DOR_haret_dalakta = {
+		name = "Haret Da'lakta"
+		country_leader = {
+			desc = "POLITICS_HARET_DESC"
+			ideology = populism
+			traits = {  }
+		}
+		portraits = {
+			army = {
+				small = "gfx/interface/ideas/DOR/Minister_Haret.png"
+				large = "gfx/leaders/DOR/Haret_Dalakta.png"
+			}
+		}
+	}
+	DOR_etahn_abaht = {
+		name = "Etahn A'baht"
+		navy_leader = {
+			traits = { superior_tactician blockade_runner gentlemanly naval_lineage emp_admiral }
+			skill = 4
+			attack_skill = 2
+			defense_skill = 4
+			maneuvering_skill = 3
+			coordination_skill = 4
+		}
+		advisor = {
+			slot = navy_chief
+			idea_token = DOR_etahn_abaht_advisor
+			ledger = navy
+			cost = 150
+				allowed = {
+					OR = {
+						original_tag = DOR
+						has_cosmetic_tag = REB_alliance
+					}
+				}
+				traits = {
+					navy_chief_decisive_battle_3
+				}
+				ai_will_do = {
+					factor = 50.000
+				}
+		}
+		portraits = {
+			army = {
+				small = "gfx/interface/ideas/DOR/Minister_Etahn.png"
+				large = "gfx/leaders/DOR/etahn_abaht.png"
+			}
+		}
+	}
+	DOR_hiyori_onara = {
+		name = "Hiyori Onara"
+		field_marshal = {
+			traits = { defensive_doctrine unyielding_defender infantry_officer old_guard land_clonewars_veteran }
+			skill = 3
+			attack_skill = 2
+			defense_skill = 4
+			planning_skill = 3
+			logistics_skill = 3 
+		}
+		advisor = {
+			slot = army_chief
+			idea_token = DOR_hiyori_onara_idea
+			ledger = army
+			cost = 150
+				traits = {
+					army_chief_defensive_3
+				}
+				ai_will_do = {
+					factor = 10.000
+				}
+		}
+		portraits = {
+			civilian = {
+				large = "gfx/leaders/DOR/Hiyori_Onara.png"
+				small = "gfx/interface/ideas/DOR/Minister_Hiyori.png"
+			}
+		}
+	}
+	DOR_maran_dalakta = {
+		name = "Maran Da’lakta"
+		corps_commander = {
+			traits = { trait_cautious politically_connected trait_mountaineer naval_invader }
+			skill = 2
+			attack_skill = 1
+			defense_skill = 3
+			planning_skill = 1
+			logistics_skill = 2
+		}
+		advisor = {
+			slot = political_advisor
+			idea_token = DOR_maran_dalakta_advisor
+			ledger = civilian
+			cost = 150
+				allowed = {
+					original_tag = DOR
+				}
+				traits = {
+					popular_figurehead
+				}
+				ai_will_do = {
+					factor = 1.000
+				}
+		}
+		portraits = {
+			army = {
+				small = "gfx/interface/ideas/DOR/Minister_Maran.png"
+				large = "gfx/leaders/DOR/Maran_Dalakta.png"
+			}
+		}
+	}
+	DOR_kiles_ltoth = {
+		name = "Kiles L'toth"
+		navy_leader = {
+			traits = { gentlemanly naval_lineage emp_captain }
+			skill = 2
+			attack_skill = 1
+			defense_skill = 2
+			maneuvering_skill = 3
+			coordination_skill = 2
+		}
+		advisor = {
+			slot = high_command
+			idea_token = DOR_kiles_ltoth_advisor
+			ledger = navy
+			cost = 150
+				allowed = {
+					original_tag = DOR
+				}
+				traits = {
+					astrographic_surveyor
+				}
+				ai_will_do = {
+					factor = 2.000
+				}
+		}
+		portraits = {
+			army = {
+				small = "gfx/interface/ideas/DOR/Minister_Kiles.png"
+				large = "gfx/leaders/DOR/Kiles_L_toth.png"
+			}
+		}
+	}
+	DOR_been_ltoth = {
+		name = "Been L'toth"
+		navy_leader = {
+			traits = { naval_lineage emp_commander }
+			skill = 1
+			attack_skill = 1
+			defense_skill = 1
+			maneuvering_skill = 2
+			coordination_skill = 2
+		}
+		advisor = {
+			slot = high_command
+			idea_token = DOR_kiles_ltoth_advisor
+			ledger = navy
+			cost = 150
+				allowed = {
+					original_tag = DOR
+				}
+				traits = {
+					navy_submarine_1
+				}
+				ai_will_do = {
+					factor = 1.000
+				}
+		}
+		portraits = {
+			army = {
+				small = "gfx/interface/ideas/DOR/Minister_Been.png"
+				large = "gfx/leaders/DOR/Been_L_toth.png"
+			}
+		}
+	}
+}

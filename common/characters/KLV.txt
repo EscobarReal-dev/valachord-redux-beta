@@ -1,0 +1,522 @@
+characters = {	
+	KLV_bo_katan = {
+		country_leader = {
+			ideology = neutrality_subtype
+			traits = {  }			
+			desc = "POLITICS_BOKATAN_DESC"
+		}
+		name = "Bo-Katan Kryze"
+		gender = female
+		field_marshal = {
+			traits = { infantry_officer nite_owl jetpack_specialist beskar_officer }
+			skill = 3
+			attack_skill = 4
+			defense_skill = 2
+			planning_skill = 1
+			logistics_skill = 3
+		}
+		advisor = {
+			slot = army_chief
+			idea_token = KLV_bo_katan_idea
+			ledger = army
+			cost = 100
+			allowed = {
+				original_tag = KLV
+			}
+			traits = {
+				army_chief_offensive_2
+			}
+			ai_will_do = {
+				factor = 10.000
+			}
+		}
+		portraits = {
+			civilian = {
+				large = "gfx/leaders/KLV/bokatan_kryze.png"
+				small = "gfx/interface/ideas/KLV/Minister_BoKatan.png"
+			}
+		}
+	}
+	KLV_koska_reeves = {
+		name = "Koska Reeves"
+		gender = female
+		corps_commander = {
+			traits = { infantry_officer trait_reckless nite_owl }
+			skill = 2
+			attack_skill = 2
+			defense_skill = 1
+			planning_skill = 2
+			logistics_skill = 2
+		}
+		advisor = {
+			slot = high_command
+			idea_token = KLV_koska_reeves_idea
+			ledger = army
+			cost = 150
+				allowed = {
+					original_tag = KLV
+				}
+				traits = {
+					army_infantry_2
+				}
+				ai_will_do = {
+					factor = 5.000
+				}
+		}
+		portraits = {
+			civilian = {
+				large = "gfx/leaders/KLV/Koska_Reeves.png"
+				small = "gfx/interface/ideas/KLV/Minister_Reeves.png"
+			}
+		}
+	}
+	KLV_axe_woves = {
+		name = "Axe Woves"
+		navy_leader = {
+			traits = { fleet_protector cuts_corners blockade_runner emp_commander }
+			skill = 2
+			attack_skill = 2
+			defense_skill = 2
+			maneuvering_skill = 3
+			coordination_skill = 2
+		}
+		advisor = {
+			slot = navy_chief
+			idea_token = KLV_axe_woves_idea
+			ledger = navy
+			cost = 50
+				traits = {
+					navy_chief_commerce_raiding_1
+				}
+				ai_will_do = {
+					factor = 5.000
+				}
+		}
+		portraits = {
+			civilian = {
+				large = "gfx/leaders/KLV/Axe_Woves.png"
+				small = "gfx/interface/ideas/KLV/Minister_Woves.png"
+			}
+		}
+	}
+	KLV_trevit_parr = {
+		name = "Trevit Parr"
+		navy_leader = {
+			traits = { blockade_runner emp_commander }
+			skill = 1
+			attack_skill = 1
+			defense_skill = 1
+			maneuvering_skill = 2
+			coordination_skill = 2
+		}
+		advisor = {
+			slot = air_chief
+			idea_token = KLV_trevit_parr_idea
+			ledger = air
+			cost = 50
+				allowed = {
+					original_tag = KLV
+				}
+				traits = {
+					air_chief_ground_support_1
+				}
+				ai_will_do = {
+					factor = 3.000
+				}
+		}
+		portraits = {
+			civilian = {
+				large = "gfx/leaders/KLV/Mandalorian_Fleet_Commander.png"
+				small = "gfx/interface/ideas/KLV/Minister_FleetCommander.png"
+			}
+		}
+	}
+	KLV_peclou_sunwaver = {
+		name = "Peclou Sunwaver"
+		corps_commander = {
+			traits = { commando land_clonewars_veteran jetpack_specialist }
+			skill = 1
+			attack_skill = 2
+			defense_skill = 1
+			planning_skill = 2
+			logistics_skill = 1
+		}
+		advisor = {
+			slot = high_command
+			idea_token = KLV_peclou_sunwaver_idea
+			ledger = army
+			cost = 150
+				allowed = {
+					original_tag = KLV
+				}
+				traits = {
+					army_commando_1
+				}
+				ai_will_do = {
+					factor = 5.000
+				}
+		}
+		portraits = {
+			civilian = {
+				large = "gfx/leaders/Generics/Generic_MandalorianKLV1.png"
+				small = "gfx/interface/ideas//GENERICS/Minister_MandalorianKLV1.png"
+			}
+		}
+	}
+	KLV_irkeva_icra = {
+		name = "Irkeva Icra"
+		corps_commander = {
+			traits = { land_clonewars_veteran cavalry_officer }
+			skill = 1
+			attack_skill = 1
+			defense_skill = 2
+			planning_skill = 1
+			logistics_skill = 1
+		}
+		advisor = {
+			slot = high_command
+			idea_token = KLV_irkeva_icraidea
+			ledger = army
+			cost = 150
+				allowed = {
+					original_tag = KLV
+				}
+				traits = {
+					army_regrouping_1
+				}
+				ai_will_do = {
+					factor = 5.000
+				}
+		}
+		portraits = {
+			civilian = {
+				large = "gfx/leaders/Generics/Generic_MandalorianKLV2.png"
+				small = "gfx/interface/ideas//GENERICS/Minister_MandalorianKLV2.png"
+			}
+		}
+	}
+	KLV_skini_payit = {
+		name = "Skini Pay'it"
+		corps_commander = {
+			traits = { engineer_officer trait_cautious land_clonewars_veteran }
+			skill = 1
+			attack_skill = 1
+			defense_skill = 1
+			planning_skill = 1
+			logistics_skill = 2
+		}
+		advisor = {
+			slot = high_command
+			idea_token = KLV_skini_payit_idea
+			ledger = army
+			cost = 150
+				allowed = {
+					original_tag = KLV
+				}
+				traits = {
+					army_logistics_1
+				}
+				ai_will_do = {
+					factor = 3.000
+				}
+		}
+		portraits = {
+			civilian = {
+				large = "gfx/leaders/KLV/Skini_Payit.png"
+				small = "gfx/interface/ideas/KLV/Minister_Skini.png"
+			}
+		}
+	}
+	KLV_korkie_kryze = {
+		name = "Korkie Kryze"
+		corps_commander = {
+			traits = { land_clonewars_veteran organizer career_officer politically_connected }
+			skill = 1
+			attack_skill = 1
+			defense_skill = 1
+			planning_skill = 2
+			logistics_skill = 1
+		}
+		advisor = {
+			slot = political_advisor
+			idea_token = KLV_korkie_kryze_idea
+			ledger = civilian
+			cost = 150
+				allowed = {
+					original_tag = KLV
+				}
+				traits = {
+					MANDO_crime_fighter
+				}
+				ai_will_do = {
+					factor = 3.000
+				}
+		}
+		portraits = {
+			civilian = {
+				large = "gfx/leaders/KLV/Korkie_Kryze.png"
+				small = "gfx/interface/ideas/KLV/Minister_Korkie.png"
+			}
+		}
+	}
+	KLV_teuro_krey = {
+		name = "Teuro Krey" #marcille came up with this one to fill the gaps
+		advisor = {
+			slot = political_advisor
+			idea_token = KLV_teuro_krey_idea
+			ledger = civilian
+			cost = 150
+			allowed = {
+				original_tag = KLV
+			}
+			traits = {
+				MANDO_bounty_hunter
+			}
+			ai_will_do = {
+				factor = 10.000
+			}
+		}
+		portraits = {
+			civilian = {
+				small = "gfx/interface/ideas//GENERICS/Minister_MandalorianKLV2.png"
+			}
+		}
+	}
+	KLV_talysa_kregg = {
+		name = "Talysa Kregg" #marcille came up with this one to fill the gaps
+		gender = female
+		advisor = {
+			slot = political_advisor
+			idea_token = KLV_talysa_kregg_idea
+			ledger = civilian
+			cost = 150
+			allowed = {
+				original_tag = KLV
+			}
+			traits = {
+				MANDO_weapons_smith
+			}
+			ai_will_do = {
+				factor = 10.000
+			}
+		}
+		portraits = {
+			civilian = {
+				small = "gfx/interface/ideas//GENERICS/Minister_MandalorianKLV2.png"
+			}
+		}
+	}
+	KLV_gra_tua_rauhut = {
+		name = "Gra'tua Rauhut" #marcille came up with this one to fill the gaps
+		advisor = {
+			slot = political_advisor
+			idea_token = KLV_gra_tua_rauhut_idea
+			ledger = civilian
+			cost = 150
+			allowed = {
+				original_tag = KLV
+			}
+			traits = {
+				MANDO_isolationist
+			}
+			ai_will_do = {
+				factor = 10.000
+			}
+		}
+		portraits = {
+			civilian = {
+				small = "gfx/interface/ideas//GENERICS/Minister_MandalorianKLV1.png"
+			}
+		}
+	}
+	KLV_nari_cadera = {
+		name = "Nari Cadera" #marcille came up with this one to fill the gaps
+		gender = female
+		advisor = {
+			slot = political_advisor
+			idea_token = KLV_nari_cadera_idea
+			ledger = civilian
+			cost = 150
+			allowed = {
+				original_tag = KLV
+			}
+			traits = {
+				MANDO_royal_guard_veteran
+			}
+			ai_will_do = {
+				factor = 10.000
+			}
+		}
+		portraits = {
+			civilian = {
+				small = "gfx/interface/ideas//GENERICS/Minister_MandalorianKLV1.png"
+			}
+		}
+	}
+	KLV_cabur_morri = {
+		name = "Cabur Morri" #marcille came up with this one to fill the gaps
+		gender = female
+		advisor = {
+			slot = political_advisor
+			idea_token = KLV_cabur_morri_idea
+			ledger = civilian
+			cost = 150
+			allowed = {
+				original_tag = KLV
+			}
+			traits = {
+				fortification_engineer
+			}
+			ai_will_do = {
+				factor = 10.000
+			}
+		}
+		portraits = {
+			civilian = {
+				small = "gfx/interface/ideas//GENERICS/Minister_MandalorianKLV2.png"
+			}
+		}
+	}
+	KLV_denaar_quade = {
+		name = "Denaar Quade" #marcille came up with this one to fill the gaps
+		advisor = {
+			slot = theorist
+			idea_token = KLV_denaar_quade_idea
+			ledger = army
+			cost = 100
+			allowed = {
+				original_tag = KLV
+			}
+			traits = {
+				military_theorist
+			}
+			ai_will_do = {
+				factor = 10.000
+			}
+		}
+		portraits = {
+			civilian = {
+				small = "gfx/interface/ideas//GENERICS/Minister_MandalorianKLV1.png"
+			}
+		}
+	}
+	KLV_mira_kolla = {
+		name = "Mira Kolla" #marcille came up with this one to fill the gaps
+		gender = female
+		advisor = {
+			slot = theorist
+			idea_token = KLV_mira_kolla_idea
+			ledger = navy
+			cost = 100
+			allowed = {
+				original_tag = KLV
+			}
+			traits = {
+				naval_theorist
+			}
+			ai_will_do = {
+				factor = 10.000
+			}
+		}
+		portraits = {
+			civilian = {
+				small = "gfx/interface/ideas//GENERICS/Minister_MandalorianKLV2.png"
+			}
+		}
+	}
+	KLV_valsi_cikartan = {
+		name = "Valsi Cikartan" #marcille came up with this one to fill the gaps
+		gender = female
+		advisor = {
+			slot = theorist
+			idea_token = KLV_valsi_cikartan_idea
+			ledger = air
+			cost = 100
+			allowed = {
+				original_tag = KLV
+			}
+			traits = {
+				air_warfare_theorist
+			}
+			ai_will_do = {
+				factor = 10.000
+			}
+		}
+		portraits = {
+			civilian = {
+				small = "gfx/interface/ideas//GENERICS/Minister_MandalorianKLV2.png"
+			}
+		}
+	}
+	KLV_satine_hokan = {
+		name = "Satine Hokan" #marcille came up with this one to fill the gaps
+		gender = female
+		advisor = {
+			slot = army_chief
+			idea_token = KLV_satine_hokan_idea
+			ledger = army
+			cost = 50
+			allowed = {
+				original_tag = KLV
+			}
+			traits = {
+				army_chief_drill_1
+			}
+			ai_will_do = {
+				factor = 10.000
+			}
+		}
+		portraits = {
+			civilian = {
+				small = "gfx/interface/ideas//GENERICS/Minister_MandalorianKLV1.png"
+			}
+		}
+	}
+	KLV_drace_sunn = {
+		name = "Drace Sunn" #marcille came up with this one to fill the gaps
+		advisor = {
+			slot = navy_chief
+			idea_token = KLV_drace_sunn_idea
+			ledger = navy
+			cost = 50
+			allowed = {
+				original_tag = KLV
+			}
+			traits = {
+				navy_chief_reform_1
+			}
+			ai_will_do = {
+				factor = 10.000
+			}
+		}
+		portraits = {
+			civilian = {
+				small = "gfx/interface/ideas//GENERICS/Minister_MandalorianKLV2.png"
+			}
+		}
+	}
+	KLV_senaara_rauhut = {
+		name = "Senaara Rauhut" #marcille came up with this one to fill the gaps
+		gender = female
+		advisor = {
+			slot = air_chief
+			idea_token = KLV_senaara_rauhut_idea
+			ledger = air
+			cost = 50
+			allowed = {
+				original_tag = KLV
+			}
+			traits = {
+				air_chief_safety_1
+			}
+			ai_will_do = {
+				factor = 10.000
+			}
+		}
+		portraits = {
+			civilian = {
+				small = "gfx/interface/ideas//GENERICS/Minister_MandalorianKLV1.png"
+			}
+		}
+	}
+}

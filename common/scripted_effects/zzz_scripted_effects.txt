@@ -1,0 +1,28 @@
+random_number_kota = {
+	
+	randomize_temp_variable = {
+		var = KOT_planet_numbers_temp
+		distribution = uniform
+		min = 0
+		max = 5
+	}
+	set_variable = {
+		var = KOT_planet_numbers
+		value = KOT_planet_numbers_temp
+	}
+	log = "[?KOT_planet_numbers]"
+}
+deep_space_thangy = {
+	
+	set_variable_to_random = {
+		var = DSW_random_number_temp
+		min = 0
+		max = 11
+		integer = yes
+	}
+	set_variable = {
+		DSW_random_number = var:DSW_random_number_temp
+	}
+	clear_variable = DSW_random_number_temp
+	#log = "[?DSW_random_number]"
+}

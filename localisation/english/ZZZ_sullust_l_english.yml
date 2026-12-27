@@ -1,0 +1,24 @@
+﻿l_english:
+ #Decisions and Categories
+ SUL_execute_operation_strike_fear:0 "Execute Operation §RStrike Fear§!"
+ SUL_kidnapp_sian_tevv:0 "Kidnap Sian Tevv"
+ 
+ #Custom effect tooltips
+ SUL_execute_operation_strike_fear_tt:0 "We will begin quelling rebel resistance on Sullust."
+ SUL_execute_operation_strike_fear_end_tt:0 "We will suspend anti-rebel operations on Sullust."
+ sul_sian_tevv_kidnapped_tt:0 "We will kidnap the resistance leader §YSian Tevv§!."
+ sul_sian_tevv_imprisoned_tt:0 "We will securely imprison §YSian Tevv§!."
+
+ #Events
+ sullust_strike_fear.1.t:0 "Operation - Strike Fear"
+ sullust_strike_fear.1.d:0 "Operation Strike Fear is a code name for the plan initiated by the Empire in response to their loss at the Battle of Turkana. It was drafted by Firmus Piett. The objective was to suppress Rebel opposition and spread the Emperor's power. Its secondary purpose is yet to be known. \n\nThe result was a rising anti-Imperial stance among Sullustan diplomats and leaders. They've secretly begun negotiations with us to organize a workers' strike and join the Rebel Alliance."
+ sullust_strike_fear.1.a:0 ""
+ sullust_strike_fear.2.t:0 "Sian Tevv Kidnapping"
+ sullust_strike_fear.2.d:0 "After spending several weeks working with Alliance High Command, the Imperials kidnapped Tevv and began the journey back to the Invincible."
+ sullust_strike_fear.2.a:0 "Troubling"
+ sullust_strike_fear.3.t:0 "Sian Tevv Rescued"
+ sullust_strike_fear.3.d:0 "Our daring rescue attempt was successful thanks to the efforts of Blastweel and Farlander. They managed to disable Tevv's shuttle and safely bring him to the Alliance. His voice will be of great assistance in the pro-Alliance uprisings to come."
+ sullust_strike_fear.3.a:0 "Wonderful!"
+
+ #Country Flags
+sul_operation_strike_fear:0 "Operation §RStrike Fear§! is in effect on §YSullust§!"

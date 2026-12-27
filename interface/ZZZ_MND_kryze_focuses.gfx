@@ -1,0 +1,88 @@
+spriteTypes = {
+	SpriteType = {
+		name = "GFX_goal_castle_kryze"
+		texturefile = "gfx/interface/goals/Restore_Kryze_Castle.png"
+	}
+	SpriteType = {
+		name = "GFX_goal_generic_jetpack"
+		texturefile = "gfx/interface/goals/Generic_Jetpack.png"
+	}
+	SpriteType = {
+		name = "GFX_goal_viszlas_holdouts"
+		texturefile = "gfx/interface/goals/Viszlas_Holdouts.png"
+	}
+	SpriteType = {
+		name = "GFX_goal_the_last_kryze"
+		texturefile = "gfx/interface/goals/The_Last_Kryze.png"
+	}
+	SpriteType = {
+		name = "GFX_goal_remember_the_princess"
+		texturefile = "gfx/interface/goals/Remember_the_Princess.png"
+	}
+	SpriteType = {
+		name = "GFX_goal_satines_old_friends"
+		texturefile = "gfx/interface/goals/Satines_Old_Friends.png"
+	}
+	SpriteType = {
+		name = "GFX_goal_rise_of_the_mandalorians"
+		texturefile = "gfx/interface/goals/Rise_of_the_Mandalorians.png"
+	}
+	SpriteType = {
+		name = "GFX_goal_privateers_of_the_watch"
+		texturefile = "gfx/interface/goals/Privateers_of_the_Watch.png"
+	}
+	SpriteType = {
+		name = "GFX_goal_countess_overtures"
+		texturefile = "gfx/interface/goals/Countess_Overtures.png"
+	}
+	SpriteType = {
+		name = "GFX_goal_seek_warriors_death"
+		texturefile = "gfx/interface/goals/Seek_the_Warriors_Death.png"
+	}
+	SpriteType = {
+		name = "GFX_goal_bo_katan_bust"
+		texturefile = "gfx/interface/goals/A_Kryze_Apart.png"
+	}
+	SpriteType = {
+		name = "GFX_goal_favor_repaid"
+		texturefile = "gfx/interface/goals/A_Favor_Repaid.png"
+	}
+
+	# spirits #
+
+	spriteType = {
+		name = "GFX_idea_nite_owl_warriors"
+		texturefile = "gfx/interface/ideas/KLV/Nite_Owl_Warriors.png"
+	}
+	spriteType = {
+		name = "GFX_idea_mnd_pacifist_allies"
+		texturefile = "gfx/interface/ideas/KLV/Pacifist_Allies.png"
+	}
+	spriteType = {
+		name = "GFX_idea_death_watch_symbol"
+		texturefile = "gfx/interface/ideas/KLV/Death_Watch_Symbol.png"
+	}
+	spriteType = {
+		name = "GFX_idea_kryze_loyalists"
+		texturefile = "gfx/interface/ideas/KLV/Kryze_Loyalists.png"
+	}
+	spriteType = {
+		name = "GFX_idea_darksaber"
+		texturefile = "gfx/interface/ideas/KLV/Darksaber.png"
+	}
+	spriteType = {
+		name = "GFX_idea_beskar_pile"
+		texturefile = "gfx/interface/ideas/KLV/Mandalores_Treasures.png"
+	}
+	spriteType = {
+		name = "GFX_idea_kryzes_defiance"
+		texturefile = "gfx/interface/ideas/KLV/Kryzes_Defiance.png"
+	}
+	spriteType = {
+		name = "GFX_idea_republic_nostalgia"
+		texturefile = "gfx/interface/ideas/KLV/Republic_Nostalgia.png"
+	}	
+
+	# BOP
+
+}

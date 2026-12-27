@@ -1,0 +1,22 @@
+state = {
+	id = 245
+	name = "STATE_245"
+	provinces = {
+		148 270 337 391 919 1597 1604 13053 13054 
+	}
+	resources = {
+		
+	}
+	history = {
+		owner = RYE
+		add_core_of = RYL
+		buildings = {
+
+		}
+		victory_points = { 270 3 }
+		victory_points = { 337 1 }
+	}
+	manpower = 140367
+	state_category = rural
+	buildings_max_level_factor = 1.000
+}

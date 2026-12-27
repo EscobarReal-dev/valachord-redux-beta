@@ -1,0 +1,3171 @@
+focus_tree = {
+	id = partisans_tree
+	
+	country = {
+		factor = 0
+		modifier = {
+			add = 20
+			tag = PAR
+		}
+	}
+
+	continuous_focus_position = {
+		x = 80
+		y = 1800
+	}
+
+	##	PRE-JEDHA TREE	##
+
+	focus = {
+		id = PAR_friction_in_the_air
+		icon = GFX_goal_friction_in_the_air
+		x = 4
+		y = 0
+		cost = 8
+		search_filters = { FOCUS_FILTER_POLITICAL }
+
+		ai_will_do = {
+			factor = 500
+		}
+
+		completion_reward = {
+			add_political_power = 150
+			custom_effect_tooltip = PAR_ships_tt
+			hidden_effect = {
+				country_event = {
+					id = saws_partisans.3
+					days = 40
+				}
+				create_ship = {
+					type = ship_hull_submarine_1
+					equipment_variant = "YT-1300 Freighter"
+					creator = HUT
+					name = "Onderon Racer"
+				}
+				create_ship = {
+					type = ship_hull_submarine_1
+					equipment_variant = "YT-1300 Freighter"
+					creator = HUT
+					name = "Scrapper's Joy"
+				}
+				create_ship = {
+					type = ship_hull_submarine_1
+					equipment_variant = "YT-1300 Freighter"
+					creator = HUT
+					name = "Alimony"
+				}
+				set_variable = {
+					var = gererra_angel_shoulder_var
+					value = 0
+				}
+				set_variable = {
+					var = gererra_devil_shoulder_var
+					value = 0
+				}
+			}
+		}
+	}
+
+	focus = {
+		id = PAR_underground_weapon_fabricators
+		icon = GFX_goal_underground_weapon_fabricators
+		x = -2
+		y = 1
+		cost = 8
+		search_filters = { FOCUS_FILTER_INDUSTRY }
+		relative_position_id = PAR_friction_in_the_air
+
+        prerequisite = { focus = PAR_friction_in_the_air }
+
+		ai_will_do = {
+			factor = 500
+		}
+
+		completion_reward = {
+			add_offsite_building = {
+				type = industrial_complex
+				level = 1
+			}
+			add_offsite_building = {
+				type = arms_factory
+				level = 1
+			}
+		}
+	}	
+
+	focus = {
+		id = PAR_ire_of_emperors
+		icon = GFX_goal_partisans_symbol
+		x = 0
+		y = 1
+		cost = 8
+		search_filters = {  }
+		relative_position_id = PAR_friction_in_the_air
+
+        prerequisite = { focus = PAR_friction_in_the_air }
+
+		ai_will_do = {
+			factor = 500
+		}
+
+		completion_reward = {
+			set_country_flag = PAR_shaking_the_pursuit_active
+			unlock_decision_category_tooltip = PAR_shaking_the_pursuit_category
+			activate_mission = PAR_abandon_camp
+		}
+	}		
+
+	focus = {
+		id = PAR_intimidate_local_shipwrights
+		icon = GFX_goal_generic_dockyard
+		x = 2
+		y = 1
+		cost = 8
+		search_filters = {  }
+		relative_position_id = PAR_friction_in_the_air
+
+        prerequisite = { focus = PAR_friction_in_the_air }
+
+		ai_will_do = {
+			factor = 500
+		}
+
+		completion_reward = {
+			add_offsite_building = {
+				type = dockyard
+				level = 2
+			}
+		}
+	}	
+
+	focus = {
+		id = PAR_kashyyyk_connections
+		icon = GFX_goal_befriend_kashyyykresistance
+		x = -3
+		y = 2
+		cost = 8
+		search_filters = {  }
+		relative_position_id = PAR_friction_in_the_air
+
+        prerequisite = { focus = PAR_underground_weapon_fabricators }
+
+		ai_will_do = {
+			factor = 500
+		}
+
+		completion_reward = {
+			show_unit_leaders_tooltip = KAR_wookie_general
+			custom_effect_tooltip = PAR_kashyyyk_connections_wookie_general_tt
+			hidden_effect = {
+				KAR = {
+					KAR_wookie_general = {
+						set_nationality = PAR
+					}
+				}
+			}
+			add_equipment_to_stockpile = { 
+				type = transport_plane_equipment_1
+				amount = 100
+				producer = KAR
+			}
+			division_template = {
+				name = "Rhaomprra's Wookie Warband"
+				override_model = KAR_infantry_entity
+				template_counter = 42
+
+				regiments = {
+					infantry = { x = 0 y = 0 }
+					infantry = { x = 0 y = 1 }
+					infantry = { x = 0 y = 2 }
+					infantry = { x = 1 y = 0 }
+					infantry = { x = 1 y = 1 }
+					infantry = { x = 1 y = 2 }
+					vanguard_infantry = { x = 2 y = 0 }
+					vanguard_infantry = { x = 2 y = 1 }
+					vanguard_infantry = { x = 2 y = 2 }
+				}
+			}
+			capital_scope = {
+				create_unit = {
+					division = "name = \"Wookie Warrior Clan\" division_template = \"Wookie Warrior Clan\" start_experience_factor = 1.0" 
+					owner = PAR
+					count = 1
+				}
+			}
+		}
+	}		
+
+	focus = {
+		id = PAR_strongarm_the_ox
+		icon = GFX_goal_saw_yes
+		x = -1
+		y = 2
+		cost = 8
+		search_filters = {  }
+		relative_position_id = PAR_friction_in_the_air
+
+		mutually_exclusive = { focus = PAR_refusing_the_call }
+
+        prerequisite = { focus = PAR_ire_of_emperors }
+        prerequisite = { focus = PAR_underground_weapon_fabricators focus = PAR_intimidate_local_shipwrights }
+
+		available = {
+			has_country_flag = spellhaus_raid_proposed
+		}
+
+		ai_will_do = {
+			factor = 500
+		}
+
+		completion_reward = {
+			custom_effect_tooltip = PAR_spellhaus_raid_accept_tt
+			add_days_mission_timeout = {
+				mission = PAR_abandon_camp
+				days = 90
+			}
+			add_political_power = 100
+			add_tech_bonus = {
+				bonus = 0.5
+				uses = 1
+				category = infantry_weapons
+			}
+			add_tech_bonus = {
+				bonus = 0.5
+				uses = 1
+				category = air_equipment
+			}
+			add_tech_bonus = {
+				bonus = 0.5
+				uses = 1
+				category = naval_equipment
+			}
+			hidden_effect = {
+				add_to_variable = {
+					var = gererra_angel_shoulder_var
+					value = 1
+				}
+			}
+		}
+	}			
+
+	focus = {
+		id = PAR_refusing_the_call
+		icon = GFX_goal_saw_no
+		x = 1
+		y = 2
+		cost = 8
+		search_filters = {  }
+		relative_position_id = PAR_friction_in_the_air
+
+		mutually_exclusive = { focus = PAR_strongarm_the_ox }
+
+        prerequisite = { focus = PAR_ire_of_emperors }
+        prerequisite = { focus = PAR_underground_weapon_fabricators focus = PAR_intimidate_local_shipwrights }
+		
+		available = {
+			has_country_flag = spellhaus_raid_proposed
+		}
+		
+		ai_will_do = {
+			factor = 500
+		}
+
+		completion_reward = {
+			custom_effect_tooltip = PAR_spellhaus_raid_refuse_tt
+			add_political_power = -50
+			add_equipment_to_stockpile = {
+				type = infantry_equipment
+				amount = 500
+				producer = PAR
+			}
+			hidden_effect = {
+				add_to_variable = {
+					var = gererra_devil_shoulder_var
+					value = 1
+				}
+			}
+		}
+	}		
+
+	focus = {
+		id = PAR_ryloth_conspiracy
+		icon = GFX_goal_befriend_ryloth
+		x = 3
+		y = 2
+		cost = 8
+		search_filters = { FOCUS_FILTER_POLITICAL }
+		relative_position_id = PAR_friction_in_the_air
+
+        prerequisite = { focus = PAR_intimidate_local_shipwrights }
+
+		ai_will_do = {
+			factor = 500
+		}
+
+		completion_reward = {
+			show_unit_leaders_tooltip = PAR_dahna
+			show_unit_leaders_tooltip = PAR_beezer_fortuna			
+			country_event = saws_partisans.4
+			set_country_flag = PAR_ryloth_conspiracy_dahna_flag
+		}
+	}			
+
+	focus = {
+		id = PAR_rapid_relocation_techniques
+		icon = GFX_goal_rapid_relocation_techniques
+		x = -2
+		y = 3
+		cost = 8
+		search_filters = {  }
+		relative_position_id = PAR_friction_in_the_air
+
+        prerequisite = { focus = PAR_kashyyyk_connections }
+
+		ai_will_do = {
+			factor = 500
+		}
+
+		completion_reward = {
+			add_equipment_to_stockpile = {
+				type = motorized_equipment_0
+				amount = 300
+				producer = PAR
+			}
+			every_core_state = {
+				add_building_construction = {
+					type = infrastructure
+					level = 1
+					instant_build = yes
+				}
+			}
+		}
+	}			
+
+	focus = {
+		id = PAR_the_spellhaus_raid
+		icon = GFX_goal_luthen_generic
+		x = 0
+		y = 3
+		cost = 8
+		search_filters = { FOCUS_FILTER_POLITICAL }
+		relative_position_id = PAR_friction_in_the_air
+
+        prerequisite = { focus = PAR_strongarm_the_ox focus = PAR_refusing_the_call }
+
+		ai_will_do = {
+			factor = 500
+		}
+
+		completion_reward = {
+			if = {
+				limit = {
+					has_completed_focus = PAR_strongarm_the_ox
+				}
+				hidden_effect = {
+					GAR = {
+						transfer_state = 264
+						add_state_core = 264
+						set_cosmetic_tag = GAR_spellhaus
+					}
+					declare_war_on = {
+						target = GAR
+						type = take_state_focus
+						generator = { 264 }
+					}
+					264 = {
+						create_unit = {
+							division = "name = \"Derelict Legion\" division_template = \"Stormtrooper Legion\" start_experience_factor = 0.6 start_equipment_factor = 1"
+							owner = GAR
+							count = 1
+						}
+						create_unit = {
+							division = "name = \"Derelict Regiment\" division_template = \"Imperial Regular\" start_experience_factor = 0.3 start_equipment_factor = 0.5"
+							owner = GAR
+							count = 4
+						}
+					}
+				}
+				custom_effect_tooltip = PAR_spellhaus_raid_yummers_tt
+				set_country_flag = spellhaus_raid_underway
+			}
+			else_if = {
+				limit = {
+					has_completed_focus = PAR_refusing_the_call
+				}
+				army_experience = 25
+				air_experience = 25
+				custom_effect_tooltip = PAR_spellhaus_raid_no_yummers_tt
+			}
+			else = {
+				custom_effect_tooltip = PAR_spellhaus_raid_indecisive_yummers_tt
+			}
+			custom_effect_tooltip = partisan_network_tt
+		}
+	}			
+
+	focus = {
+		id = PAR_harry_imperial_shipments
+		icon = GFX_goal_generic_gozanti_carrier
+		x = 2
+		y = 3
+		cost = 8
+		search_filters = {  }
+		relative_position_id = PAR_friction_in_the_air
+
+        prerequisite = { focus = PAR_ryloth_conspiracy }
+
+		ai_will_do = {
+			factor = 500
+		}
+
+		completion_reward = {
+			add_equipment_to_stockpile = {
+				type = convoy
+				amount = 50
+				producer = EMP
+			}
+			hidden_effect = {
+				create_ship = {
+					type = ship_hull_submarine_1
+					equipment_variant = "Gozanti-Class"
+					name = "Freighter PV-31223"
+					creator = EMP
+				}
+				create_ship = {
+					type = ship_hull_submarine_1
+					equipment_variant = "Gozanti-Class"
+					name = "Freighter PV-050925"
+					creator = EMP
+				}
+				create_ship = {
+					type = ship_hull_submarine_1
+					equipment_variant = "Gozanti-Class"
+					name = "Freighter PV-051823"
+					creator = EMP
+				}
+			}
+			custom_effect_tooltip = PAR_harry_shipments_tt
+		}
+	}
+
+	focus = {
+		id = PAR_seek_the_moffs_demise
+		icon = GFX_goal_war_naboo
+		x = -1
+		y = 4
+		cost = 20
+		search_filters = {  }
+		relative_position_id = PAR_friction_in_the_air
+
+		mutually_exclusive = { focus = PAR_partisans_in_the_depths }
+
+        prerequisite = { focus = PAR_rapid_relocation_techniques }
+        prerequisite = { focus = PAR_the_spellhaus_raid }
+
+		ai_will_do = {
+			factor = 500
+		}
+
+		completion_reward = {
+			custom_effect_tooltip = PAR_seek_the_moffs_demise_tt
+			custom_effect_tooltip = generic_skip_one_line_tt
+			add_timed_idea = {
+				idea = PAR_theed_agent
+				years = 1
+			}
+
+		}
+	}				
+
+	focus = {
+		id = PAR_partisans_in_the_depths
+		icon = GFX_goal_befriend_naboo
+		x = 1
+		y = 4
+		cost = 20
+		search_filters = {  }
+		relative_position_id = PAR_friction_in_the_air
+
+		mutually_exclusive = { focus = PAR_seek_the_moffs_demise }
+
+        prerequisite = { focus = PAR_harry_imperial_shipments }
+        prerequisite = { focus = PAR_the_spellhaus_raid }
+
+		ai_will_do = {
+			factor = 500
+		}
+
+		completion_reward = {
+			custom_effect_tooltip = PAR_partisans_in_the_depths_tt
+			add_timed_idea = {
+				idea = PAR_theed_agent
+				years = 1
+			}
+		}
+	}		
+
+	focus = {
+		id = PAR_permanent_holouts
+		icon = GFX_goal_generic_rebel_barracks
+		x = -2
+		y = 5
+		cost = 8
+		search_filters = { FOCUS_FILTER_INDUSTRY }
+		relative_position_id = PAR_friction_in_the_air
+
+        prerequisite = { focus = PAR_rapid_relocation_techniques }
+
+		ai_will_do = {
+			factor = 500
+		}
+
+		completion_reward = {
+			hidden_effect = {
+				add_equipment_to_stockpile = {
+					type = rotary_blaster_cannon
+					amount = 800
+					producer = KOT
+				}
+			}
+			division_template = {
+				name = "Camp Defenders"
+				template_counter = 12
+				
+				regiments = {
+					vanguard_infantry = { x = 0 y = 0 }
+					vanguard_infantry = { x = 0 y = 1 }
+					vanguard_infantry = { x = 0 y = 2 }
+					vanguard_infantry = { x = 0 y = 3 }
+					infantry = { x = 1 y = 0 }
+					infantry = { x = 1 y = 1 }
+					infantry = { x = 1 y = 2 }
+					infantry = { x = 1 y = 3 }
+					infantry = { x = 2 y = 0 }
+					infantry = { x = 2 y = 1 }
+				}
+				support = {
+					engineer = { x = 0 y = 0 }
+					recon = { x = 0 y = 1 }
+				}
+				is_locked = yes
+			}
+			258 = {
+				create_unit = {
+					division = "name = \"Dreamer Camp Defenders\" division_template = \"Camp Defenders\" start_experience_factor = 0.3 start_equipment_factor = 1"
+					owner = ROOT
+					count = 1
+					id = 201
+				}
+				add_extra_state_shared_building_slots = 3
+				add_building_construction = {
+					type = arms_factory
+					level = 1
+					instant_build = yes
+				}
+				add_building_construction = {
+					type = industrial_complex
+					level = 1
+					instant_build = yes
+				}
+				add_building_construction = {
+					type = dockyard
+					level = 1
+					instant_build = yes
+				}
+			}
+			260 = {
+				create_unit = {
+					division = "name = \"Angel Camp Defenders\" division_template = \"Camp Defenders\" start_experience_factor = 0.3 start_equipment_factor = 1"
+					owner = ROOT
+					count = 1
+					id = 202
+				}
+				add_extra_state_shared_building_slots = 3
+				add_building_construction = {
+					type = arms_factory
+					level = 1
+					instant_build = yes
+				}
+				add_building_construction = {
+					type = industrial_complex
+					level = 1
+					instant_build = yes
+				}
+				add_building_construction = {
+					type = dockyard
+					level = 1
+					instant_build = yes
+				}
+			}
+		}
+	}					
+
+	focus = {
+		id = PAR_fall_upon_naboo
+		icon = GFX_goal_fall_upon_naboo
+		x = 0
+		y = 5
+		cost = 8
+		search_filters = { FOCUS_FILTER_POLITICAL }
+		relative_position_id = PAR_friction_in_the_air
+
+        prerequisite = { focus = PAR_seek_the_moffs_demise focus = PAR_partisans_in_the_depths }
+
+		ai_will_do = {
+			factor = 500
+		}
+
+		completion_reward = {
+			custom_effect_tooltip = PAR_fall_upon_naboo_1_tt
+			custom_effect_tooltip = generic_skip_one_line_tt
+			effect_tooltip = {
+				country_event = saws_partisans.11
+				add_ideas = PAR_gerreras_justice
+				add_political_power = 200
+				army_experience = 50
+			}
+			hidden_effect = {
+				if = {
+					limit = {
+						has_completed_focus = PAR_seek_the_moffs_demise
+					}
+					country_event = saws_partisans.11
+					add_ideas = PAR_gerreras_justice
+					add_political_power = 200
+					army_experience = 50
+				}
+			}
+			custom_effect_tooltip = generic_skip_one_line_tt
+			custom_effect_tooltip = PAR_fall_upon_naboo_2_tt
+			custom_effect_tooltip = generic_skip_one_line_tt
+			effect_tooltip = {
+				country_event = saws_partisans.14
+				add_equipment_to_stockpile = {
+					type = infantry_equipment
+					amount = 2500
+					producer = EMP
+				}
+				if = {
+					limit = { has_dlc = "By Blood Alone" }
+					add_equipment_to_stockpile = {
+						type = small_plane_airframe_1
+						variant_name = "TIE Fighter"
+						amount = 200
+						producer = NAB
+					}
+				}
+				else = {
+					add_equipment_to_stockpile = {
+						type = fighter_equipment_1
+						amount = 200
+						producer = NAB
+					}
+				}
+			}
+			hidden_effect = {
+				if = {
+					limit = {
+						has_completed_focus = PAR_partisans_in_the_depths	
+					}
+					country_event = saws_partisans.14
+				}
+			}
+		}
+	}			
+
+	focus = {
+		id = PAR_vanguard_smugglers 
+		icon = GFX_goal_generic_yt2400
+		x = 2
+		y = 5
+		cost = 8
+		search_filters = {  }
+		relative_position_id = PAR_friction_in_the_air
+
+        prerequisite = { focus = PAR_harry_imperial_shipments }
+
+		ai_will_do = {
+			factor = 500
+		}
+
+		completion_reward = {
+			show_unit_leaders_tooltip = PAR_woan_barso
+			custom_effect_tooltip = PAR_vanguard_smugglers_freighter_tt
+			set_country_flag = PAR_vanguard_smugglers_woan_flag
+			hidden_effect = {
+				create_ship = {
+					type = ship_hull_submarine_2
+					equipment_variant = "YT-2400 Freighter"
+					name = "Steela's Gaze"
+					creator = ALD
+				}
+				create_ship = {
+					type = ship_hull_submarine_2
+					equipment_variant = "YT-2400 Freighter"
+					name = "Onderonian Dice Throw"
+					creator = ALD
+				}
+				create_ship = {
+					type = ship_hull_submarine_2
+					equipment_variant = "YT-2400 Freighter"
+					name = "Just Here For Money"
+					creator = ALD
+				}
+				create_ship = {
+					type = ship_hull_submarine_2
+					equipment_variant = "YT-2400 Freighter"
+					name = "Rancor IV"
+					creator = ALD
+				}
+				create_ship = {
+					type = ship_hull_submarine_2
+					equipment_variant = "YT-2400 Freighter"
+					name = "Rhydo's Brother"
+					creator = ALD
+				}
+			}
+		}
+	}				
+
+	focus = {
+		id = PAR_strike_on_jalindi
+		icon = GFX_goal_strike_on_jalindi
+		x = -1
+		y = 6
+		cost = 8
+		search_filters = { FOCUS_FILTER_POLITICAL }
+		relative_position_id = PAR_friction_in_the_air
+
+        prerequisite = { focus = PAR_fall_upon_naboo }
+
+		ai_will_do = {
+			factor = 500
+		}
+
+		completion_reward = {
+			unlock_decision_tooltip = {
+				decision = PAR_jalindi_raid
+				show_effect_tooltip = yes
+			}
+		}
+	}	
+
+	focus = {
+		id = PAR_faos_station_attack
+		icon = GFX_goal_faos_station_attack
+		x = 1
+		y = 6
+		cost = 8
+		search_filters = { FOCUS_FILTER_POLITICAL }
+		relative_position_id = PAR_friction_in_the_air
+
+        prerequisite = { focus = PAR_fall_upon_naboo }
+
+		ai_will_do = {
+			factor = 500
+		}
+
+		completion_reward = {
+			unlock_decision_tooltip = {
+				decision = PAR_faos_raid
+				show_effect_tooltip = yes
+			}
+		}
+	}			
+
+	focus = {
+		id = PAR_summit_of_the_rebellions
+		icon = GFX_goal_corellian_treaty
+		x = 0
+		y = 7
+		cost = 8
+		search_filters = {  }
+		relative_position_id = PAR_friction_in_the_air
+
+        prerequisite = { focus = PAR_strike_on_jalindi }
+        prerequisite = { focus = PAR_faos_station_attack }
+
+		ai_will_do = {
+			factor = 500
+		}
+
+		completion_reward = {
+			custom_effect_tooltip = par_summit_of_rebellions_tt
+			country_event = saws_partisans.17
+		}
+	}						
+
+	##	JEDHA TREE	##
+
+	focus = {
+		id = PAR_clarity_of_purpose
+		icon = GFX_goal_audience_with_saw
+		x = 16
+		y = 0
+		cost = 8
+		search_filters = { FOCUS_FILTER_POLITICAL }
+
+		ai_will_do = {
+			factor = 500
+		}
+		
+		available = {
+			has_completed_focus = PAR_summit_of_the_rebellions
+		}
+
+		completion_reward = {
+			clr_country_flag = PAR_shaking_the_pursuit_active
+			remove_mission = PAR_abandon_camp
+		}
+	}
+
+	##	HISTORICAL TREE	##
+
+	focus = {
+		id = PAR_a_struggle_unrelenting
+		icon = GFX_goal_struggle_unrelenting
+		x = -4
+		y = 1
+		cost = 8
+		search_filters = { FOCUS_FILTER_POLITICAL }
+		relative_position_id = PAR_clarity_of_purpose
+		
+		mutually_exclusive = { focus = PAR_the_forces_guidance }
+
+        prerequisite = { focus = PAR_clarity_of_purpose }
+		
+		available = {
+			has_country_flag = PAR_rebel_rejection_flag
+		}
+
+		ai_will_do = {
+			factor = 500
+		}
+
+		completion_reward = {
+			custom_effect_tooltip = PAR_jedha_missions_tt
+			add_state_core = 71
+			transfer_state = 71
+			set_capital = { state = 71 }
+			## UNLOCKS K-OHN, GARVA UBRENTO ADVISORS
+		}
+	}					
+
+	focus = {
+		id = PAR_advanced_desert_tatics
+		icon = GFX_goal_generic_dewback
+		x = -2
+		y = 1
+		cost = 8
+		search_filters = {  }
+		relative_position_id = PAR_a_struggle_unrelenting
+
+        prerequisite = { focus = PAR_a_struggle_unrelenting }
+
+		ai_will_do = {
+			factor = 500
+		}
+
+		completion_reward = {
+			every_army_leader = {
+				limit = {
+					not = {
+						has_trait = desert_fox
+					}
+				}
+				random_select_amount = 3
+				add_trait = { trait = desert_fox }
+			}
+			
+			custom_effect_tooltip = PAR_advanced_desert_tatics_damage_tt
+			hidden_effect = {
+				every_state = {
+					limit = {
+						OR = {
+							state = 69
+							state = 70
+							state = 71
+							state = 266
+							state = 267
+							state = 268
+						}
+					}
+					damage_units = {
+						state = THIS
+						limit = {
+							OR = {
+								tag = WIL
+								tag = EMP
+							}
+						}
+						damage = 0.5
+						#org_damage = 0.5
+						#str_damage = 0.3
+						ratio = yes  
+						army = yes
+					}
+				}
+			}
+		}
+	}			
+
+	focus = {
+		id = PAR_holy_city_defenders
+		icon = GFX_goal_holy_city_defenders
+		x = 0
+		y = 1
+		cost = 8
+		search_filters = { FOCUS_FILTER_MANPOWER }
+		relative_position_id = PAR_a_struggle_unrelenting
+
+        prerequisite = { focus = PAR_a_struggle_unrelenting }
+
+		ai_will_do = {
+			factor = 500
+		}
+
+		completion_reward = {
+			add_equipment_to_stockpile = {
+				type = infantry_equipment
+				amount = 5000
+				producer = EMP
+			}
+			custom_effect_tooltip = PAR_holy_city_defenders_tt
+			custom_effect_tooltip = generic_skip_one_line_tt
+			custom_effect_tooltip = PAR_holy_city_recruitment_tt
+			#improve template somehow
+			hidden_effect = {
+				division_template = {
+					name = "Holy City Defenders"
+					
+					regiments = {
+						irregular_infantry = { x = 0 y = 0 }
+						irregular_infantry = { x = 0 y = 1 }
+						irregular_infantry = { x = 0 y = 2 }
+						irregular_infantry = { x = 0 y = 3 }
+						
+						irregular_infantry = { x = 1 y = 0 }
+						irregular_infantry = { x = 1 y = 1 }
+						irregular_infantry = { x = 1 y = 2 }
+						irregular_infantry = { x = 1 y = 3 }
+					}
+					support = {
+						engineer = { x = 0 y = 0 }
+						recon = { x = 0 y = 1 }
+					}
+				}
+				random_core_state = {
+					limit = {
+						is_controlled_by = ROOT
+					}
+					create_unit = {
+						division = "division_template = \"Holy City Defenders\" start_experience_factor = 0.7 start_equipment_factor = 0.7"
+						owner = ROOT
+						#prioritize_location = province_id # optional
+						count = 3
+					}
+				}
+				
+				random_list = {
+					50 = {
+						country_event = { id = saws_partisans_holy_city_defenders.1 days = 2 }
+						#event_option_tooltip = saws_partisans_holy_city_defenders.1.a
+					}
+					50 = {
+						
+					}
+				}
+
+				#random list for guardians of the whills
+				random_list = {
+					30 = {
+						country_event = { id = saws_partisans_holy_city_defenders.2 days = 2 }
+						#event_option_tooltip = saws_partisans_holy_city_defenders.2.a
+					}
+					70 = {
+						
+					}
+				}
+			}
+		}
+	}			
+
+	focus = {
+		id = PAR_summon_galactic_volunteers
+		icon = GFX_goal_summon_galactic_volunteers
+		x = 2
+		y = 1
+		cost = 8
+		search_filters = {  }
+		relative_position_id = PAR_a_struggle_unrelenting
+
+        prerequisite = { focus = PAR_a_struggle_unrelenting }
+
+		ai_will_do = {
+			factor = 500
+		}
+
+		completion_reward = {
+			add_equipment_to_stockpile = {
+				type = infantry_equipment
+				amount = 1000
+				producer = MIM
+			}
+			add_equipment_to_stockpile = {
+				type = support_equipment
+				amount = 1000
+				producer = RYL
+			}
+			add_equipment_to_stockpile = {
+				type = artillery_equipment
+				amount = 1000
+				producer = KAR
+			}
+			custom_effect_tooltip = PAR_summon_galactic_volunteers_troops_tt
+			hidden_effect = {
+				
+				#change up the templates for each species
+				division_template = {
+					name = "Wookie Volunteers"
+					override_model = PAR_infantry_alt_0_entity #wookie model
+					
+					regiments = {
+						infantry = { x = 0 y = 0 }
+						infantry = { x = 0 y = 1 }
+						infantry = { x = 0 y = 2 }
+						
+						infantry = { x = 1 y = 0 }
+						infantry = { x = 1 y = 1 }
+						infantry = { x = 1 y = 2 }
+						
+						infantry = { x = 2 y = 0 }
+						infantry = { x = 2 y = 1 }
+						infantry = { x = 2 y = 2 }
+					}
+					support = {
+						engineer = { x = 0 y = 0 }
+						recon = { x = 0 y = 1 }
+						artillery = { x = 0 y = 2 }
+					}
+				}
+				
+				division_template = {
+					name = "Twi'lek Volunteers"
+					override_model = PAR_infantry_alt_1_entity #twilek model
+					
+					regiments = {
+						infantry = { x = 0 y = 0 }
+						infantry = { x = 0 y = 1 }
+						infantry = { x = 0 y = 2 }
+						
+						infantry = { x = 1 y = 0 }
+						infantry = { x = 1 y = 1 }
+						infantry = { x = 1 y = 2 }
+						
+						infantry = { x = 2 y = 0 }
+						infantry = { x = 2 y = 1 }
+						infantry = { x = 2 y = 2 }
+					}
+					support = {
+						engineer = { x = 0 y = 0 }
+						recon = { x = 0 y = 1 }
+					}
+				}
+				
+				division_template = {
+					name = "Mimbanese Volunteers"
+					#override_model = PAR_infantry_alt_2_entity #mimbanese model - we dont have those
+					
+					regiments = {
+						infantry = { x = 0 y = 0 }
+						infantry = { x = 0 y = 1 }
+						infantry = { x = 0 y = 2 }
+						
+						infantry = { x = 1 y = 0 }
+						infantry = { x = 1 y = 1 }
+						infantry = { x = 1 y = 2 }
+						
+						infantry = { x = 2 y = 0 }
+						infantry = { x = 2 y = 1 }
+						infantry = { x = 2 y = 2 }
+					}
+					support = {
+						engineer = { x = 0 y = 0 }
+						recon = { x = 0 y = 1 }
+					}
+				}
+				
+				random_core_state = {
+					limit = {
+						is_controlled_by = ROOT
+					}
+					create_unit = {
+						division = "division_template = \"Wookie Volunteers\" start_experience_factor = 0.2 start_equipment_factor = 0.8"
+						owner = ROOT
+						#prioritize_location = province_id # optional
+						count = 1
+					}
+				}
+				random_core_state = {
+					limit = {
+						is_controlled_by = ROOT
+					}
+					create_unit = {
+						division = "division_template = \"Twi'lek Volunteers\" start_experience_factor = 0.2 start_equipment_factor = 0.8"
+						owner = ROOT
+						#prioritize_location = province_id # optional
+						count = 1
+					}
+				}
+				random_core_state = {
+					limit = {
+						is_controlled_by = ROOT
+					}
+					create_unit = {
+						division = "division_template = \"Mimbanese Volunteers\" start_experience_factor = 0.2 start_equipment_factor = 0.8"
+						owner = ROOT
+						#prioritize_location = province_id # optional
+						count = 1
+					}
+				}
+			}
+		}
+	}			
+
+	focus = {
+		id = PAR_jedha_city_insurrection
+		icon = GFX_goal_martial_law_jedha
+		x = 0
+		y = 2
+		cost = 8
+		search_filters = { FOCUS_FILTER_ANNEXATION FOCUS_FILTER_MANPOWER }
+		relative_position_id = PAR_a_struggle_unrelenting
+
+        prerequisite = { focus = PAR_advanced_desert_tatics }
+        prerequisite = { focus = PAR_holy_city_defenders }
+        prerequisite = { focus = PAR_summon_galactic_volunteers }				
+
+		ai_will_do = {
+			factor = 500
+		}
+
+		completion_reward = {
+			add_ace = {
+				name = "Bodhi"
+				surname = "Rook"
+				callsign = "Eadu Flier"
+				type = transport_unique
+			}
+			add_equipment_to_stockpile = {
+				type = transport_plane_equipment_1
+				amount = 100
+				producer = EMP
+			}
+			add_state_core = 69
+			add_state_core = 267
+		}
+	}			
+
+	focus = {
+		id = PAR_spectre_contact
+		icon = GFX_goal_befriend_phoenix
+		x = 0
+		y = 3
+		cost = 8
+		search_filters = { FOCUS_FILTER_POLITICAL }
+		relative_position_id = PAR_a_struggle_unrelenting
+
+        prerequisite = { focus = PAR_jedha_city_insurrection }		
+
+		ai_will_do = {
+			factor = 500
+		}
+
+		completion_reward = {
+			add_ideas = KLV_tanos_assistance
+			
+			give_military_access = SPE
+			SPE = {
+				give_military_access = PAR
+			}
+			
+			add_opinion_modifier = {
+				target = SPE
+				modifier = large_increase
+			}
+			SPE = {
+				add_opinion_modifier = {
+					target = PAR
+					modifier = large_increase
+				}
+			}
+		}
+	}			
+
+	focus = {
+		id = PAR_dreamers_in_dark
+		icon = GFX_goal_dreamers_in_the_dark
+		x = -1
+		y = 4
+		cost = 16
+		search_filters = {  }
+		relative_position_id = PAR_a_struggle_unrelenting
+
+		mutually_exclusive = { focus = PAR_angels_in_stars }
+
+        prerequisite = { focus = PAR_spectre_contact }		
+
+		ai_will_do = {
+			factor = 500
+		}
+		
+		available = {
+		}
+
+		completion_reward = {
+			custom_effect_tooltip = dreamers_in_dark_tt
+			add_ideas = PAR_rebellious_daydreams
+			hidden_effect = {
+				retire_character = PAR_leaderless
+				set_country_flag = has_piikow
+				add_country_leader_role = {
+					character = PAR_staven
+					promote_leader = yes
+					country_leader = {
+						ideology = liberation_movement
+						traits = { }
+					}
+				}
+				set_cosmetic_tag = PAR_dreamers
+				every_character = {
+					limit = {
+						OR = {
+							has_trait = cavern_angel
+							has_trait = nebula
+							has_trait = guardian_whills
+						}
+					}
+					set_nationality = PER
+				}
+				remove_ideas = {
+					PAR_first_guerillas
+					PAR_gerreras_vendetta
+				}
+				set_capital = {
+					state = 258
+				}
+				delete_unit = {
+					id = 202
+					disband = yes
+				}
+				PER = {
+					division_template = {
+						name = "Camp Defenders"
+						template_counter = 12
+						
+						regiments = {
+							vanguard_infantry = { x = 0 y = 0 }
+							vanguard_infantry = { x = 0 y = 1 }
+							vanguard_infantry = { x = 0 y = 2 }
+							vanguard_infantry = { x = 0 y = 3 }
+							infantry = { x = 1 y = 0 }
+							infantry = { x = 1 y = 1 }
+							infantry = { x = 1 y = 2 }
+							infantry = { x = 1 y = 3 }
+							infantry = { x = 2 y = 0 }
+							infantry = { x = 2 y = 1 }
+						}
+						support = {
+							engineer = { x = 0 y = 0 }
+							recon = { x = 0 y = 1 }
+						}
+						is_locked = yes
+					}
+					transfer_state = 260
+					add_state_core = 260
+					set_capital = {
+						state = 260
+					}
+					set_cosmetic_tag = PAR_angels
+					add_ideas = PAR_partisan_morals
+					add_country_leader_role = {
+						character = PAR_benthic
+						promote_leader = yes
+						country_leader = {
+							ideology = liberation_movement
+							traits = { }
+						}
+					}
+					country_event = {
+						id = saws_partisans.29
+						days = 1
+					}
+				}
+			}
+		}
+	}
+
+	focus = {
+		id = PAR_angels_in_stars
+		icon = GFX_goal_angels_in_the_stars
+		x = 1
+		y = 4
+		cost = 16
+		search_filters = {  }
+		relative_position_id = PAR_a_struggle_unrelenting
+
+		mutually_exclusive = { focus = PAR_dreamers_in_dark }
+
+        prerequisite = { focus = PAR_spectre_contact }		
+
+		ai_will_do = {
+			factor = 500
+		}
+		
+		available = {
+		}
+
+		completion_reward = {
+			custom_effect_tooltip = angels_in_stars_tt
+			add_ideas = PAR_partisan_morals
+			hidden_effect = {
+				retire_character = PAR_leaderless
+				add_country_leader_role = {
+					character = PAR_benthic
+					promote_leader = yes
+					country_leader = {
+						ideology = liberation_movement
+						traits = { }
+					}
+				}
+				set_cosmetic_tag = PAR_angels
+				every_character = {
+					limit = {
+						OR = {
+							has_trait = dreamer
+						}
+					}
+					set_nationality = PER
+				}
+				remove_ideas = {
+					PAR_first_guerillas
+					PAR_gerreras_vendetta
+				}
+				set_capital = {
+					state = 260
+				}
+				delete_unit = {
+					id = 201
+					disband = yes
+				}
+				PER = {
+					division_template = { 
+						name = "Camp Defenders"
+						template_counter = 12
+						
+						regiments = {
+							vanguard_infantry = { x = 0 y = 0 }
+							vanguard_infantry = { x = 0 y = 1 }
+							vanguard_infantry = { x = 0 y = 2 }
+							vanguard_infantry = { x = 0 y = 3 }
+							infantry = { x = 1 y = 0 }
+							infantry = { x = 1 y = 1 }
+							infantry = { x = 1 y = 2 }
+							infantry = { x = 1 y = 3 }
+							infantry = { x = 2 y = 0 }
+							infantry = { x = 2 y = 1 }
+						}
+						support = {
+							engineer = { x = 0 y = 0 }
+							recon = { x = 0 y = 1 }
+						}
+						is_locked = yes
+					}
+					transfer_state = 258
+					add_state_core = 258
+					transfer_state = 259
+					add_state_core = 259
+					set_capital = {
+						state = 258
+					}
+					set_cosmetic_tag = PAR_dreamers
+					add_ideas = PAR_rebellious_daydreams
+					add_country_leader_role = {
+						character = PAR_staven
+						promote_leader = yes
+						country_leader = {
+							ideology = liberation_movement
+							traits = { }
+						}
+					}
+					country_event = {
+						id = saws_partisans.29
+						days = 1
+					}
+				}
+			}
+		}
+	}			
+
+	focus = {
+		id = PAR_jeosyn_recruiting
+		icon = GFX_goal_jeosyn_recruiting
+		x = -2
+		y = 5
+		cost = 8
+		search_filters = { FOCUS_FILTER_MANPOWER }
+		relative_position_id = PAR_a_struggle_unrelenting
+
+        prerequisite = { focus = PAR_dreamers_in_dark }		
+
+		ai_will_do = {
+			factor = 500
+		}
+
+		completion_reward = {
+			add_manpower = 15000
+			set_country_flag = has_seyn_marana
+			show_unit_leaders_tooltip = PAR_seyn_marana
+		}
+	}	
+
+	focus = {
+		id = PAR_the_fanatical_cause
+		icon = GFX_goal_fanatical_cause
+		x = 0
+		y = 5
+		cost = 8
+		search_filters = { FOCUS_FILTER_POLITICAL }
+		relative_position_id = PAR_a_struggle_unrelenting
+
+        prerequisite = { focus = PAR_dreamers_in_dark focus = PAR_angels_in_stars }		
+
+		ai_will_do = {
+			factor = 500
+		}
+
+		completion_reward = {
+			if = {
+				limit = {
+					has_completed_focus = PAR_dreamers_in_dark
+				}
+				declare_war_on = {
+					target = PER
+					type = civil_war
+					generator = { 260 }
+				}
+				add_political_power = 300
+				add_offsite_building = {
+					type = arms_factory
+					level = 2
+				}
+			}
+			else_if = {
+				limit = {
+					has_completed_focus = PAR_angels_in_stars
+				}
+				declare_war_on = {
+					target = PER
+					type = civil_war
+					generator = { 258 259 }
+				}
+				add_political_power = 300
+				add_offsite_building = {
+					type = dockyard
+					level = 2
+				}
+			}
+			else = {
+				add_political_power = 300
+				custom_effect_tooltip = fanatical_cause_tt
+			}
+		}
+	}		
+
+	focus = {
+		id = PAR_squadron_up
+		icon = GFX_goal_squadron_up
+		x = 2
+		y = 5
+		cost = 8
+		search_filters = { FOCUS_FILTER_RESEARCH }
+		relative_position_id = PAR_a_struggle_unrelenting
+
+        prerequisite = { focus = PAR_angels_in_stars }
+		
+		available = {
+			OR = { has_tech = fighter2 has_tech = improved_small_airframe }
+		}
+
+		ai_will_do = {
+			factor = 500
+		}
+
+		completion_reward = {
+			add_tech_bonus = {
+				name = PAR_squadron_up
+				bonus = 3
+				uses = 2
+				category = air_equipment
+			}
+			if = {
+				limit = { has_dlc = "By Blood Alone" }
+				add_equipment_to_stockpile = {
+					type = small_plane_airframe_1
+					variant_name = "A-wing"
+					amount = 100
+					producer = PAR
+				}
+			}
+			else = {
+				add_equipment_to_stockpile = {
+					type = fighter_equipment_2
+					amount = 100
+					producer = PAR
+				}
+			}
+			add_manpower = 10000
+		}
+	}	
+
+	focus = {
+		id = PAR_know_no_tyrants
+		icon = GFX_goal_know_no_tyrants
+		x = -1
+		y = 6
+		cost = 8
+		search_filters = { FOCUS_FILTER_ANNEXATION FOCUS_FILTER_MANPOWER }
+		relative_position_id = PAR_a_struggle_unrelenting
+
+        prerequisite = { focus = PAR_the_fanatical_cause }		
+
+		ai_will_do = {
+			factor = 500
+		}
+
+		completion_reward = {
+			set_major = yes
+			create_faction = "Partisan Front"
+			every_state = {
+				limit = {
+					is_core_of = WIL
+				}
+				add_core_of = PAR
+			}
+		}
+	}	
+
+	focus = {
+		id = PAR_reach_for_shipyards
+		icon = GFX_goal_generic_dockyard
+		x = 1
+		y = 6
+		cost = 8
+		search_filters = { FOCUS_FILTER_ANNEXATION FOCUS_FILTER_MANPOWER }
+		relative_position_id = PAR_a_struggle_unrelenting
+
+        prerequisite = { focus = PAR_the_fanatical_cause }		
+
+		ai_will_do = {
+			factor = 500
+		}
+
+		completion_reward = {
+			add_state_core = 15
+			custom_effect_tooltip = PAR_reach_for_shipyards_bilbringi_capture
+			unlock_decision_category_tooltip = PAR_shipyards_reactivation_category
+			set_variable = { var = par_var_dockyard_overclocking value = 0.05 }
+		}
+	}	
+
+	focus = {
+		id = PAR_one_to_lead_us
+		icon = GFX_goal_gererra_forever
+		x = 0
+		y = 7
+		cost = 8
+		search_filters = { FOCUS_FILTER_POLITICAL }
+		relative_position_id = PAR_a_struggle_unrelenting
+
+        prerequisite = { focus = PAR_know_no_tyrants }		
+        prerequisite = { focus = PAR_reach_for_shipyards }		
+
+		ai_will_do = {
+			factor = 500
+		}
+
+		completion_reward = {
+			add_ideas = PAR_first_among_rebellion
+			country_event = saws_partisans.28
+			if = {
+				limit = {
+					NOT = {
+						has_war_with = EMP
+					}
+				}
+				declare_war_on = {
+					target = EMP
+					type = topple_government
+				}
+			}
+			if = {
+				limit = {
+					NOT = {
+						has_war_with = WIL
+					}
+				}
+				declare_war_on = {
+					target = WIL
+					type = take_core_state
+					generator = { 69 }
+				}
+			}
+		}
+	}	
+
+	##	ONDERON TREE	##	
+
+	focus = {
+		id = PAR_where_onderon_lies
+		icon = GFX_goal_where_onderon_lies
+		x = 0
+		y = 5
+		cost = 8
+		search_filters = { FOCUS_FILTER_ANNEXATION FOCUS_FILTER_POLITICAL }
+		relative_position_id = PAR_clarity_of_purpose
+
+        prerequisite = { focus = PAR_spectre_contact focus = PAR_unify_the_cells }			
+
+		ai_will_do = {
+			factor = 500
+		}
+
+		completion_reward = {
+			add_state_claim = 189
+			add_state_claim = 190
+			add_state_claim = 191
+		}
+	}	
+
+	focus = {
+		id = PAR_a_sisters_wish
+		icon = GFX_goal_a_sisters_wish
+		x = 0
+		y = 1
+		cost = 8
+		search_filters = { FOCUS_FILTER_MANPOWER FOCUS_FILTER_POLITICAL }
+		relative_position_id = PAR_where_onderon_lies
+
+        prerequisite = { focus = PAR_where_onderon_lies }
+		
+		available = {
+			has_full_control_of_state = 189
+			has_full_control_of_state = 190
+			has_full_control_of_state = 191
+		}
+
+		ai_will_do = {
+			factor = 500
+		}
+
+		completion_reward = {
+
+			add_ideas = PAR_steelas_dream	
+			custom_effect_tooltip = PAR_sisters_wish_tt
+
+
+			hidden_effect = {
+				add_state_core = 189
+				add_state_core = 190
+				add_state_core = 191
+
+				EMP = {
+					remove_state_core = 189
+					remove_state_core = 190
+					remove_state_core = 191
+				}
+				OND = {
+					remove_state_core = 189
+					remove_state_core = 190
+					remove_state_core = 191
+				}
+			}
+		}
+	}	
+
+	focus = {
+		id = PAR_kingless_armies
+		icon = GFX_goal_onderonian_training
+		x = -1
+		y = 2
+		cost = 8
+		search_filters = { FOCUS_FILTER_MANPOWER }
+		relative_position_id = PAR_where_onderon_lies
+
+        prerequisite = { focus = PAR_a_sisters_wish }			
+
+		ai_will_do = {
+			factor = 500
+		}
+
+		completion_reward = {
+			if = {
+				limit = {
+					NOT = { has_tech = blaster_cannons }
+				}
+				set_technology = {
+					blaster_cannons = 1
+				}
+			}
+			if = {
+				limit = {
+					NOT = { has_tech = railway_gun }
+				}
+				set_technology = {
+					railway_gun = 1
+				}
+			}
+			build_railway = {
+				#level = 1
+				start_province = 12709 #iziz
+				target_province = 12717 #ptolemus
+			}
+			create_railway_gun = {
+				equipment = railway_gun_equipment_1
+				name = "Steela's Arm"
+				location = 12709 #iziz
+			}
+		}
+	}	
+
+	focus = {
+		id = PAR_refurbished_domain
+		icon = GFX_goal_valachord_generic_production
+		x = 1
+		y = 2
+		cost = 8
+		search_filters = { FOCUS_FILTER_RESEARCH FOCUS_FILTER_INDUSTRY }
+		relative_position_id = PAR_where_onderon_lies
+
+        prerequisite = { focus = PAR_a_sisters_wish }		
+
+		available = {
+			OR = {
+				controls_state = 189
+				controls_state = 190
+				controls_state = 191
+			}
+		}		
+
+		ai_will_do = {
+			factor = 500
+		}
+
+		completion_reward = {
+			random_owned_controlled_state = {
+				prioritize = { 189 }
+				limit = {
+					OR = {
+						state = 189
+						state = 190
+						state = 191
+					}
+					free_building_slots = {
+						building = industrial_complex
+						size > 0
+						include_locked = yes
+					}
+				}
+				add_extra_state_shared_building_slots = 3
+				add_building_construction = {
+					type = industrial_complex
+					level = 1
+					instant_build = yes
+				}
+			}
+			random_owned_controlled_state = {
+				prioritize = { 190 }
+				limit = {
+					OR = {
+						state = 189
+						state = 190
+						state = 191
+					}
+					free_building_slots = {
+						building = arms_factory
+						size > 0
+						include_locked = yes
+					}
+				}
+				add_extra_state_shared_building_slots = 3
+				add_building_construction = {
+					type = arms_factory
+					level = 1
+					instant_build = yes
+				}
+			}
+			random_owned_controlled_state = {
+				prioritize = { 191 }
+				limit = {
+					OR = {
+						state = 189
+						state = 190
+						state = 191
+					}
+					free_building_slots = {
+						building = arms_factory
+						size > 0
+						include_locked = yes
+					}
+				}
+				add_extra_state_shared_building_slots = 3
+				add_building_construction = {
+					type = arms_factory
+					level = 1
+					instant_build = yes
+				}
+			}
+			random_owned_controlled_state = {
+				limit = {
+					OR = {
+						state = 189
+						state = 190
+						state = 191
+					}
+					free_building_slots = {
+						building = air_base
+						size > 3
+					}
+				}
+				add_building_construction = {
+					type = air_base
+					level = 3
+					instant_build = yes
+				}
+			}
+			add_research_slot = 1
+		}
+	}		
+
+	focus = {
+		id = PAR_onderon_reborn
+		icon = GFX_goal_onderon_reborn
+		x = 0
+		y = 3
+		cost = 8
+		search_filters = { FOCUS_FILTER_POLITICAL }
+		relative_position_id = PAR_where_onderon_lies
+
+        prerequisite = { focus = PAR_kingless_armies }			
+        prerequisite = { focus = PAR_refurbished_domain }
+
+		allow_branch = {
+			has_country_leader = {
+				character = PAR_lux_bonteri
+				ruling_only = yes
+			}
+			#mark_focus_tree_layout_dirty = yes to reveal this
+		}
+
+		available = {
+			has_country_leader = {
+				character = PAR_lux_bonteri
+				ruling_only = yes
+			}
+			has_full_control_of_state = 189
+			has_full_control_of_state = 190
+			has_full_control_of_state = 191
+		}
+
+		ai_will_do = {
+			factor = 500
+		}
+
+		completion_reward = {
+			set_capital = { state = 191 }
+			set_cosmetic_tag = PAR_onderon
+			add_country_leader_trait = iziz_triumphator
+		}
+	}		
+
+	##	GUARDIANS TREE	##	
+
+	focus = {
+		id = PAR_the_forces_guidance
+		icon = GFX_goal_forces_guidance
+		x = 4
+		y = 1
+		cost = 8
+		search_filters = { FOCUS_FILTER_POLITICAL }
+		relative_position_id = PAR_clarity_of_purpose
+		
+		mutually_exclusive = { focus = PAR_a_struggle_unrelenting }
+
+        prerequisite = { focus = PAR_clarity_of_purpose }
+		
+		available = {
+			has_country_flag = PAR_rebel_approval_flag
+			has_country_flag = saw_alive
+		}
+
+		ai_will_do = {
+			factor = 500
+		}
+
+		completion_reward = {
+			custom_effect_tooltip = PAR_jedha_missions_tt
+			add_state_core = 257
+			transfer_state = 257
+			set_capital = { state = 257 }
+		}
+	}					
+
+	focus = {
+		id = PAR_integrate_jedhas_resistance
+		icon = GFX_goal_integrate_jedhas_resistance
+		x = -1
+		y = 1
+		cost = 8
+		search_filters = { FOCUS_FILTER_MANPOWER }
+		relative_position_id = PAR_the_forces_guidance
+
+        prerequisite = { focus = PAR_the_forces_guidance }
+
+		ai_will_do = {
+			factor = 500
+		}
+
+		completion_reward = {
+			custom_effect_tooltip = PAR_integrate_jedhas_resistance_tt
+			hidden_effect = {
+				division_template = {
+					name = "Kyber Militias"
+					division_names_group = PAR_MIL_02
+
+					regiments = {
+						militia = { x = 0 y = 0 }
+						militia = { x = 0 y = 1 }
+						militia = { x = 0 y = 2 }
+						militia = { x = 0 y = 3 }
+						
+						militia = { x = 1 y = 0 }
+						militia = { x = 1 y = 1 }
+						militia = { x = 1 y = 2 }
+						militia = { x = 1 y = 3 }
+						
+						militia = { x = 2 y = 0 }
+						militia = { x = 2 y = 1 }
+						militia = { x = 2 y = 2 }
+						militia = { x = 2 y = 3 }
+					}
+					support = {
+						recon = { x = 0 y = 0 }
+					}
+				}
+				random_core_state = {
+					limit = {
+						is_controlled_by = ROOT
+					}
+					create_unit = {
+						division = "division_template = \"Kyber Militias\" start_experience_factor = 0.1 start_equipment_factor = 0.6"
+						owner = ROOT
+						#prioritize_location = province_id # optional
+						count = 3
+					}
+				}
+				random_core_state = {
+					limit = {
+						is_controlled_by = ROOT
+					}
+					create_unit = {
+						division = "division_template = \"Kyber Militias\" start_experience_factor = 0.1 start_equipment_factor = 0.6"
+						owner = ROOT
+						#prioritize_location = province_id # optional
+						count = 3
+					}
+				}
+			}
+		}
+	}			
+
+	focus = {
+		id = PAR_rallying_the_guardians
+		icon = GFX_goal_rallying_the_guardians
+		x = 1
+		y = 1
+		cost = 8
+		search_filters = {  }
+		relative_position_id = PAR_the_forces_guidance
+
+        prerequisite = { focus = PAR_the_forces_guidance }
+
+		ai_will_do = {
+			factor = 500
+		}
+
+		completion_reward = {
+			set_country_flag = has_guardians_of_the_whills
+			
+			add_ideas = PAR_guardians_of_the_whills
+			custom_effect_tooltip = generic_skip_one_line_tt
+			
+			show_unit_leaders_tooltip = PAR_chirrut_imwe
+			show_unit_leaders_tooltip = PAR_baze_malbus
+
+			custom_effect_tooltip = generic_skip_one_line_tt
+			custom_effect_tooltip = PAR_the_guardians_tt
+		}
+	}			
+
+	focus = {
+		id = PAR_seize_holy_city
+		icon = GFX_goal_martial_law_jedha
+		x = 0
+		y = 2
+		cost = 8
+		search_filters = { FOCUS_FILTER_POLITICAL FOCUS_FILTER_ANNEXATION }
+		relative_position_id = PAR_the_forces_guidance
+
+        prerequisite = { focus = PAR_integrate_jedhas_resistance }
+        prerequisite = { focus = PAR_rallying_the_guardians }		
+
+		ai_will_do = {
+			factor = 500
+		}
+
+		completion_reward = {
+			add_ace = {
+				name = "Bodhi"
+				surname = "Rook"
+				callsign = "Eadu Flier"
+				type = transport_unique
+			}
+			add_equipment_to_stockpile = {
+				type = transport_plane_equipment_1
+				amount = 100
+				producer = EMP
+			}
+			add_state_core = 69
+			add_state_core = 267
+		}
+	}			
+
+	focus = {
+		id = PAR_unify_the_cells
+		icon = GFX_goal_seeds_of_rebellion
+		x = 0
+		y = 3
+		cost = 8
+		search_filters = { FOCUS_FILTER_POLITICAL }
+		relative_position_id = PAR_the_forces_guidance
+
+        prerequisite = { focus = PAR_seize_holy_city }	
+
+		ai_will_do = {
+			factor = 500
+		}
+
+		completion_reward = {
+			country_event = saws_partisans.26
+		}
+	}	
+
+	focus = {
+		id = PAR_kyber_surveillance
+		icon = GFX_goal_kyber_container
+		x = -1
+		y = 4
+		cost = 8
+		search_filters = { FOCUS_FILTER_POLITICAL }
+		relative_position_id = PAR_the_forces_guidance
+
+        prerequisite = { focus = PAR_unify_the_cells }	
+
+		ai_will_do = {
+			factor = 500
+		}
+
+		completion_reward = {
+			unlock_decision_tooltip = {
+				decision = PAR_kyber_raid
+				show_effect_tooltip = yes
+			}
+		}
+	}			
+
+	focus = {
+		id = PAR_star_destroyer_raid
+		icon = GFX_goal_generic_isd_raid
+		x = 1
+		y = 4
+		cost = 8
+		search_filters = {  }
+		relative_position_id = PAR_the_forces_guidance
+
+        prerequisite = { focus = PAR_unify_the_cells }	
+
+		ai_will_do = {
+			factor = 500
+		}
+
+		completion_reward = {
+			country_event = saws_partisans_star_destroyer_raid.1
+		}
+	}						
+
+	focus = {
+		id = PAR_wild_space_campaign
+		icon = GFX_goal_generic_sever_hyperlanes
+		x = -2
+		y = 5
+		cost = 8
+		search_filters = { FOCUS_FILTER_ANNEXATION FOCUS_FILTER_MANPOWER }
+		relative_position_id = PAR_the_forces_guidance
+
+        prerequisite = { focus = PAR_kyber_surveillance }	
+
+		ai_will_do = {
+			factor = 500
+		}
+
+		completion_reward = {
+			custom_effect_tooltip = PAR_campaign_tt
+			hidden_effect = {
+				create_ship = {
+					type = ship_hull_light_1
+					equipment_variant = "Crusader Class"
+					creator = HUT
+					name = "That Bastard"
+				}
+				create_ship = {
+					type = ship_hull_light_1
+					equipment_variant = "Crusader Class"
+					creator = HUT
+					name = "Steela"
+				}
+				create_ship = {
+					type = ship_hull_light_1
+					equipment_variant = "Crusader Class"
+					creator = HUT
+					name = "Boat"
+				}
+				create_ship = {
+					type = ship_hull_light_1
+					equipment_variant = "Crusader Class"
+					creator = HUT
+					name = "Perfumed Kwazel Maw"
+				}
+				create_ship = {
+					type = ship_hull_cruiser_2
+					equipment_variant = "Dreadnought Class"
+					creator = ALD
+					name = "Birdstrike"
+				}
+			}
+			add_equipment_to_stockpile = {
+				type = convoy
+				amount = 30
+				producer = PAR
+			}
+		}
+	}
+
+
+	focus = {
+		id = PAR_the_partisan_alliance
+		icon = GFX_goal_partisans_alliance
+		x = 0
+		y = 5
+		cost = 8
+		search_filters = { FOCUS_FILTER_POLITICAL }
+		relative_position_id = PAR_the_forces_guidance
+
+        prerequisite = { focus = PAR_kyber_surveillance }	
+		prerequisite = { focus = PAR_star_destroyer_raid }
+
+		ai_will_do = {
+			factor = 500
+		}
+
+		completion_reward = {
+			set_cosmetic_tag = PAR_alliance
+			ALD = {
+				add_to_faction = PAR
+			}
+			swap_ideas = {
+				remove_idea = PAR_gerreras_vendetta
+				add_idea = PAR_gerreras_revelation
+			}
+		}
+	}				
+
+
+	focus = {
+		id = PAR_align_silent_dissidents
+		icon = GFX_goal_generic_hands_together
+		x = 2
+		y = 5
+		cost = 8
+		search_filters = { FOCUS_FILTER_POLITICAL }
+		relative_position_id = PAR_the_forces_guidance
+
+        prerequisite = { focus = PAR_star_destroyer_raid }	
+
+		ai_will_do = {
+			factor = 500
+		}
+
+		completion_reward = {
+			reverse_add_opinion_modifier = {
+				target = SHA
+				modifier = VALA_friendship
+			}
+			SHA = {
+				give_military_access = PAR
+			}
+			custom_effect_tooltip = PAR_nautolan_revolt_tt
+			hidden_effect = {
+				72 = {
+					add_core_of = GLE
+					transfer_state_to = GLE
+				}
+				GLE = {
+					set_cosmetic_tag = GLE_partisans
+				}
+				set_autonomy = {
+					target = GLE
+					autonomous_state = autonomy_puppet
+					end_wars = no
+					end_civil_wars = no
+				}
+			}
+			hidden_effect = {
+				GLE = {
+					division_template = {
+						name = "Nautolan Guerillas"
+						division_names_group = PAR_MIL_02
+
+						regiments = {
+							militia = { x = 0 y = 0 }
+							militia = { x = 0 y = 1 }
+							militia = { x = 0 y = 2 }
+							
+							militia = { x = 1 y = 0 }
+							militia = { x = 1 y = 1 }
+						}
+					}
+					random_core_state = {
+						limit = {
+							is_controlled_by = GLE
+						}
+						create_unit = {
+							division = "division_template = \"Nautolan Guerillas\" start_experience_factor = 0.2 start_equipment_factor = 0.7"
+							owner = GLE
+							#prioritize_location = province_id # optional
+							count = 4
+						}
+					}
+				}
+			}
+		}
+	}					
+
+
+	focus = {
+		id = PAR_deposing_trios
+		icon = GFX_goal_war_shutorun
+		x = -1
+		y = 6
+		cost = 8
+		search_filters = { FOCUS_FILTER_ANNEXATION }
+		relative_position_id = PAR_the_forces_guidance
+
+        prerequisite = { focus = PAR_wild_space_campaign }
+		
+		bypass = {
+			SHU = { exists = no }
+		}
+
+		ai_will_do = {
+			factor = 500
+		}
+
+		completion_reward = {
+			create_wargoal = {
+				target = SHU
+				type = puppet_wargoal_focus
+				expire = 0
+			}
+			every_state = {
+				limit = {
+					is_core_of = SHU
+				}
+				add_claim_by = PAR
+			}
+		}
+	}					
+
+	focus = {
+		id = PAR_southern_flank
+		icon = GFX_goal_war_wildspace
+		x = 1
+		y = 6
+		cost = 8
+		search_filters = { FOCUS_FILTER_ANNEXATION }
+		relative_position_id = PAR_the_forces_guidance
+
+        prerequisite = { focus = PAR_align_silent_dissidents }	
+
+		ai_will_do = {
+			factor = 500
+		}
+
+		completion_reward = {
+			every_state = {
+				limit = {
+					is_owned_by = WIL
+				}
+				add_core_of = PAR
+			}
+		}
+	}				
+
+	focus = {
+		id = PAR_gerrera_forever
+		icon = GFX_goal_gererra_forever
+		x = 0
+		y = 7
+		cost = 8
+		search_filters = {  }
+		relative_position_id = PAR_the_forces_guidance
+
+        prerequisite = { focus = PAR_deposing_trios }	
+        prerequisite = { focus = PAR_southern_flank }			
+
+		ai_will_do = {
+			factor = 500
+		}
+
+		completion_reward = {
+			add_ideas = PAR_first_among_rebellion
+			every_army_leader = {
+				gain_xp = 1000
+			}
+			every_country_division = {
+				add_divisional_commander_xp = 500
+			}
+			if = {
+				limit = {
+					NOT = {
+						has_war_with = EMP
+					}
+				}
+				declare_war_on = {
+					target = EMP
+					type = topple_government
+				}
+			}
+			if = {
+				limit = {
+					NOT = {
+						has_war_with = WIL
+					}
+				}
+				declare_war_on = {
+					target = WIL
+					type = take_core_state
+					generator = { 69 }
+				}
+			}
+		}
+	}			
+
+	##	ARMY TREE	##	
+
+	focus = {
+		id = PAR_professional_insurgency
+		icon = GFX_goal_professional_insurgency
+		x = 26
+		y = 0
+		cost = 8
+		search_filters = { FOCUS_FILTER_ARMY_XP }
+
+		ai_will_do = {
+			factor = 100
+		}
+
+		completion_reward = {
+			army_experience = 50
+			add_tech_bonus = {
+				bonus = 1
+				uses = 1
+				category = infantry_weapons
+			}
+			add_doctrine_cost_reduction = {
+				name = PAR_professional_insurgency
+				cost_reduction = 0.5
+				uses = 1
+				category = land_doctrine
+			}
+		}
+	}					
+
+	focus = {
+		id = PAR_refurbished_speeders
+		icon = GFX_goal_generic_v35_speeder
+		x = -1
+		y = 1
+		cost = 8
+		search_filters = { FOCUS_FILTER_RESEARCH }
+		relative_position_id = PAR_professional_insurgency
+
+        prerequisite = { focus = PAR_professional_insurgency }
+
+		ai_will_do = {
+			factor = 100
+		}
+
+		completion_reward = {
+			add_tech_bonus = {
+				bonus = 1
+				uses = 2
+				category = motorized_equipment
+			}
+		}
+	}				
+
+	focus = {
+		id = PAR_alliance_defectors
+		icon = GFX_goal_rebel_trooper_helmet
+		x = 1
+		y = 1
+		cost = 8
+		search_filters = { FOCUS_FILTER_POLITICAL }
+		relative_position_id = PAR_professional_insurgency
+
+        prerequisite = { focus = PAR_professional_insurgency }
+
+		ai_will_do = {
+			factor = 100
+		}
+
+		completion_reward = {
+			show_unit_leaders_tooltip = PAR_leevan_tenza
+			custom_effect_tooltip = generic_skip_one_line_tt
+			custom_effect_tooltip = available_military_high_command
+			show_ideas_tooltip = PAR_leevan_tenza_idea
+			add_ace = {
+				name = "Jumblo"
+				surname = "Cextron"
+				callsign = "Stache"
+				type = fighter_good
+			}
+
+			#Euwood Bor not added yet
+			#show_unit_leaders_tooltip = PAR_euwood_bor
+			#show_ideas_tooltip = PAR_euwood_bor_idea
+		}
+	}				
+
+	focus = {
+		id = PAR_scattered_weapon_depots
+		icon = GFX_goal_generic_e11_crate
+		x = 3
+		y = 1
+		cost = 8
+		search_filters = {  }
+		relative_position_id = PAR_professional_insurgency
+
+        prerequisite = { focus = PAR_professional_insurgency }
+
+		ai_will_do = {
+			factor = 100
+		}
+
+		completion_reward = {
+			add_equipment_to_stockpile = {
+				type = infantry_equipment
+				amount = 3000
+				producer = PAR
+			}
+			add_equipment_to_stockpile = {
+				type = support_equipment
+				amount = 250
+				producer = PAR
+			}
+		}
+	}			
+
+	focus = {
+		id = PAR_hidden_camps
+		icon = GFX_goal_generic_bunker_giant_ass_gun
+		x = -2
+		y = 2
+		cost = 8
+		search_filters = { FOCUS_FILTER_RESEARCH }
+		relative_position_id = PAR_professional_insurgency
+
+        prerequisite = { focus = PAR_refurbished_speeders }
+
+		ai_will_do = {
+			factor = 100
+		}
+
+		completion_reward = {
+			#add forts
+			add_tech_bonus = {
+				bonus = 1
+				uses = 2
+				category = support_tech
+			}
+		}
+	}		
+
+	focus = {
+		id = PAR_support_the_angels
+		icon = GFX_goal_generic_artillery_republic
+		x = 0
+		y = 2
+		cost = 8
+		search_filters = { FOCUS_FILTER_RESEARCH }
+		relative_position_id = PAR_professional_insurgency
+
+        prerequisite = { focus = PAR_refurbished_speeders }
+
+		ai_will_do = {
+			factor = 100
+		}
+
+		completion_reward = {
+			add_tech_bonus = {
+				bonus = 1
+				uses = 1
+				category = artillery
+			}
+			add_tech_bonus = {
+				bonus = 1
+				uses = 1
+				category = cat_anti_air
+			}
+		}
+	}				
+
+	focus = {
+		id = PAR_valiant_shock_troops
+		icon = GFX_goal_alderaan_infantry_guy
+		x = 2
+		y = 2
+		cost = 8
+		search_filters = { FOCUS_FILTER_MANPOWER }
+		relative_position_id = PAR_professional_insurgency
+
+		mutually_exclusive = { focus = PAR_plentiful_guerillas }
+
+        prerequisite = { focus = PAR_scattered_weapon_depots }
+
+		ai_will_do = {
+			factor = 100
+		}
+
+		completion_reward = {
+			if = {
+				limit = {
+					NOT = { has_tech = blaster_cannons }
+				}
+				set_technology = {
+					blaster_cannons = 1
+				}
+			}
+			custom_effect_tooltip = PAR_valiant_shock_troops_tt
+			hidden_effect = {
+				division_template = {
+					name = "Partisan Shocktroops"
+					division_names_group = PAR_VAN_02
+
+					regiments = {
+						vanguard_infantry = { x = 0 y = 0 }
+						vanguard_infantry = { x = 0 y = 1 }
+						vanguard_infantry = { x = 0 y = 2 }
+						
+						vanguard_infantry = { x = 1 y = 0 }
+						vanguard_infantry = { x = 1 y = 1 }
+						vanguard_infantry = { x = 1 y = 2 }
+						
+						vanguard_infantry = { x = 2 y = 0 }
+						vanguard_infantry = { x = 2 y = 1 }
+						vanguard_infantry = { x = 2 y = 2 }
+					}
+					support = {
+						recon = { x = 0 y = 0 }
+						engineer = { x = 0 y = 1 }
+						artillery = { x = 0 y = 2 }
+					}
+				}
+				random_core_state = {
+					limit = {
+						is_controlled_by = ROOT
+					}
+					create_unit = {
+						division = "division_template = \"Partisan Shocktroops\" start_experience_factor = 1 start_equipment_factor = 1"
+						owner = ROOT
+						#prioritize_location = province_id # optional
+						count = 2
+					}
+				}
+			}
+		}
+	}	
+
+	focus = {
+		id = PAR_plentiful_guerillas
+		icon = GFX_goal_generic_rebel_infantry
+		x = 4
+		y = 2
+		cost = 8
+		search_filters = { FOCUS_FILTER_MANPOWER }
+		relative_position_id = PAR_professional_insurgency
+
+		mutually_exclusive = { focus = PAR_valiant_shock_troops }
+
+        prerequisite = { focus = PAR_scattered_weapon_depots }
+
+		ai_will_do = {
+			factor = 100
+		}
+
+		completion_reward = {
+			custom_effect_tooltip = PAR_plentiful_guerillas_tt
+			hidden_effect = {
+				division_template = {
+					name = "Partisan Guerillas"
+					division_names_group = PAR_MIL_02
+
+					regiments = {
+						militia = { x = 0 y = 0 }
+						militia = { x = 0 y = 1 }
+						militia = { x = 0 y = 2 }
+						
+						militia = { x = 1 y = 0 }
+						militia = { x = 1 y = 1 }
+						militia = { x = 1 y = 2 }
+					}
+					support = {
+						recon = { x = 0 y = 0 }
+					}
+				}
+				random_core_state = {
+					limit = {
+						is_controlled_by = ROOT
+					}
+					create_unit = {
+						division = "division_template = \"Partisan Guerillas\" start_experience_factor = 0.2 start_equipment_factor = 0.7"
+						owner = ROOT
+						#prioritize_location = province_id # optional
+						count = 3
+					}
+				}
+				random_core_state = {
+					limit = {
+						is_controlled_by = ROOT
+					}
+					create_unit = {
+						division = "division_template = \"Partisan Guerillas\" start_experience_factor = 0.2 start_equipment_factor = 0.7"
+						owner = ROOT
+						#prioritize_location = province_id # optional
+						count = 3
+					}
+				}
+				random_core_state = {
+					limit = {
+						is_controlled_by = ROOT
+					}
+					create_unit = {
+						division = "division_template = \"Partisan Guerillas\" start_experience_factor = 0.2 start_equipment_factor = 0.7"
+						owner = ROOT
+						#prioritize_location = province_id # optional
+						count = 2
+					}
+				}
+			}
+		}
+	}				
+
+	focus = {
+		id = PAR_expand_recruitment_efforts
+		icon = GFX_goal_underground_recruitment
+		x = -1
+		y = 3
+		cost = 8
+		search_filters = { FOCUS_FILTER_ARMY_XP FOCUS_FILTER_MANPOWER }
+		relative_position_id = PAR_professional_insurgency
+
+        prerequisite = { focus = PAR_hidden_camps }
+        prerequisite = { focus = PAR_support_the_angels }		
+
+		ai_will_do = {
+			factor = 100
+		}
+
+		completion_reward = {
+			army_experience = 25
+			add_manpower = 20000
+		}
+	}						
+
+	focus = {
+		id = PAR_partisan_armor
+		icon = GFX_goal_generic_v25_combat_speeder
+		x = 1
+		y = 3
+		cost = 8
+		search_filters = { FOCUS_FILTER_RESEARCH }
+		relative_position_id = PAR_professional_insurgency
+
+        prerequisite = { focus = PAR_valiant_shock_troops }
+
+		ai_will_do = {
+			factor = 100
+		}
+
+		completion_reward = {
+			add_tech_bonus = {
+				bonus = 1
+				uses = 2
+				category = armor
+			}
+		}
+	}					
+
+	focus = {
+		id = PAR_troopers_over_insurgents
+		icon = GFX_goal_rebel_support
+		x = 3
+		y = 3
+		cost = 8
+		search_filters = { FOCUS_FILTER_RESEARCH FOCUS_FILTER_MANPOWER }
+		relative_position_id = PAR_professional_insurgency
+
+        prerequisite = { focus = PAR_valiant_shock_troops focus = PAR_plentiful_guerillas }
+
+		ai_will_do = {
+			factor = 100
+		}
+
+		completion_reward = {
+			army_experience = 15
+			add_doctrine_cost_reduction = {
+				name = PAR_troopers_over_insurgents
+				cost_reduction = 0.5
+				uses = 2
+				category = special_forces_doctrine
+			}
+		}
+	}	
+
+	focus = {
+		id = PAR_onderonian_training
+		icon = GFX_goal_onderonian_training
+		x = 5
+		y = 3
+		cost = 8
+		search_filters = { FOCUS_FILTER_RESEARCH }
+		relative_position_id = PAR_professional_insurgency
+
+        prerequisite = { focus = PAR_plentiful_guerillas }
+
+		ai_will_do = {
+			factor = 100
+		}
+
+		completion_reward = {
+			add_tech_bonus = {
+				bonus = 1
+				uses = 2
+				category = infantry_weapons
+			}
+		}
+	}		
+
+	focus = {
+		id = PAR_standardize_infantry
+		icon = GFX_goal_more_than_ad_hoc
+		x = 3
+		y = 4
+		cost = 8
+		search_filters = {  }
+		relative_position_id = PAR_professional_insurgency
+
+        prerequisite = { focus = PAR_troopers_over_insurgents }
+
+		ai_will_do = {
+			factor = 100
+		}
+
+		completion_reward = {
+			add_ideas = PAR_partisan_soldiery
+		}
+	}		
+
+	##	NAVY AIR TREE	##	
+
+	focus = {
+		id = PAR_angel_squadrons
+		icon = GFX_goal_angels_squadrons
+		x = 36
+		y = 0
+		cost = 8
+		search_filters = { FOCUS_FILTER_RESEARCH FOCUS_FILTER_AIR_XP }
+
+		ai_will_do = {
+			factor = 100
+		}
+
+		completion_reward = {
+			air_experience = 25
+			add_doctrine_cost_reduction = {
+				name = PAR_angel_squadrons
+				cost_reduction = 0.5
+				uses = 1
+				category = air_doctrine
+			}
+		}
+	}					
+
+	focus = {
+		id = PAR_fleet_of_shadows
+		icon = GFX_goal_generic_escape_pod
+		x = 38
+		y = 0
+		cost = 8
+		search_filters = { FOCUS_FILTER_RESEARCH FOCUS_FILTER_NAVY_XP }
+
+		ai_will_do = {
+			factor = 100
+		}
+
+		completion_reward = {
+			navy_experience = 25
+			if = {
+				limit = {
+					has_dlc = "Man the Guns"
+				}
+				add_tech_bonus = {
+					bonus = 1
+					uses = 3
+					category = ship_modules_tech
+				}
+			}
+			add_doctrine_cost_reduction = {
+				name = PAR_fleet_of_shadows
+				cost_reduction = 0.5
+				uses = 1
+				category = naval_doctrine
+			}
+		}
+	}		
+
+	focus = {
+		id = PAR_lowflying_snubfighters
+		icon = GFX_goal_generic_t47_speeder
+		x = -1
+		y = 1
+		cost = 8
+		search_filters = { FOCUS_FILTER_RESEARCH }
+		relative_position_id = PAR_angel_squadrons
+
+        prerequisite = { focus = PAR_angel_squadrons }
+
+		ai_will_do = {
+			factor = 100
+		}
+
+		completion_reward = {
+			add_tech_bonus = {
+				bonus = 1
+				uses = 2
+				category = light_fighter
+			}
+		}
+	}				
+
+	focus = {
+		id = PAR_securing_rhydo
+		icon = GFX_goal_secure_rhydonium
+		x = 1
+		y = 1
+		cost = 8
+		search_filters = { FOCUS_FILTER_INDUSTRY }
+		relative_position_id = PAR_angel_squadrons
+
+        prerequisite = { focus = PAR_angel_squadrons }
+        prerequisite = { focus = PAR_fleet_of_shadows }		
+
+		ai_will_do = {
+			factor = 100
+		}
+
+		completion_reward = {
+			if = {
+				limit = {
+					NOT = { has_tech = fuel_silos }
+				}
+				set_technology = {
+					fuel_silos = 1
+				}
+			}
+			if = {
+				limit = {
+					NOT = { has_tech = synth_oil_experiments }
+				}
+				set_technology = {
+					synth_oil_experiments = 1
+				}
+			}
+			if = {
+				limit = {
+					NOT = { has_tech = synth_oil_experiments }
+				}
+				effect_tooltip = {
+					random_owned_controlled_state = {
+						prioritize = { 260 }
+						add_extra_state_shared_building_slots = 1
+						add_building_construction = {
+							type = synthetic_refinery
+							level = 1
+							instant_build = yes
+						}
+					}
+					random_owned_controlled_state = {
+						prioritize = { 258 259 }
+						add_extra_state_shared_building_slots = 1
+						add_building_construction = {
+							type = synthetic_refinery
+							level = 1
+							instant_build = yes
+						}
+					}
+				}
+			}
+			else = {
+				random_owned_controlled_state = {
+					prioritize = { 260 }
+					limit = {
+						free_building_slots = {
+							building = synthetic_refinery
+							size > 1
+							include_locked = yes
+						}
+					}
+					add_extra_state_shared_building_slots = 1
+					add_building_construction = {
+						type = synthetic_refinery
+						level = 1
+						instant_build = yes
+					}
+				}
+				random_owned_controlled_state = {
+					prioritize = { 258 259 }
+					limit = {
+						free_building_slots = {
+							building = synthetic_refinery
+							size > 1
+							include_locked = yes
+						}
+					}
+					add_extra_state_shared_building_slots = 1
+					add_building_construction = {
+						type = synthetic_refinery
+						level = 1
+						instant_build = yes
+					}
+				}
+			}
+			
+			add_fuel = 100000
+		}
+	}	
+
+	focus = {
+		id = PAR_partisan_screening
+		icon = GFX_goal_generic_yv865
+		x = 3
+		y = 1
+		cost = 8
+		search_filters = { FOCUS_FILTER_RESEARCH }
+		relative_position_id = PAR_angel_squadrons
+
+        prerequisite = { focus = PAR_fleet_of_shadows }		
+
+		ai_will_do = {
+			factor = 100
+		}
+
+		completion_reward = {
+			add_tech_bonus = {
+				bonus = 1
+				uses = 2
+				category = dd_tech
+				category = cl_tech
+				category = ca_tech
+			}
+		}
+	}				
+
+	focus = {
+		id = PAR_acquiring_privateers
+		icon = GFX_goal_generic_credits
+		x = 5
+		y = 1
+		cost = 8
+		search_filters = { FOCUS_FILTER_POLITICAL }
+		relative_position_id = PAR_angel_squadrons
+
+        prerequisite = { focus = PAR_fleet_of_shadows }		
+
+		ai_will_do = {
+			factor = 100
+		}
+
+		completion_reward = {
+			unlock_decision_category_tooltip = mandalore_ships_for_hire_cat
+			set_country_flag = privateer_hirer
+		}
+	}				
+
+	focus = {
+		id = PAR_new_patrol_craft
+		icon = GFX_goal_x_wing
+		x = -2
+		y = 2
+		cost = 8
+		search_filters = { FOCUS_FILTER_RESEARCH }
+		relative_position_id = PAR_angel_squadrons
+
+        prerequisite = { focus = PAR_lowflying_snubfighters }		
+
+		ai_will_do = {
+			factor = 100
+		}
+
+		completion_reward = {
+			add_tech_bonus = {
+				bonus = 1
+				uses = 1
+				category = cat_heavy_fighter
+			}
+			add_tech_bonus = {
+				bonus = 1
+				uses = 1
+				category = cas_bomber
+				category = naval_bomber
+			}
+		}
+	}	
+
+	focus = {
+		id = PAR_strike_capabilities
+		icon = GFX_goal_y_wing
+		x = 0
+		y = 2
+		cost = 8
+		search_filters = { FOCUS_FILTER_RESEARCH }
+		relative_position_id = PAR_angel_squadrons
+
+        prerequisite = { focus = PAR_lowflying_snubfighters }		
+
+		ai_will_do = {
+			factor = 100
+		}
+
+		completion_reward = {
+			add_tech_bonus = {
+				bonus = 1
+				uses = 1
+				category = tactical_bomber
+			}
+			add_tech_bonus = {
+				bonus = 1
+				uses = 1
+				category = cat_strategic_bomber
+			}
+		}
+	}				
+
+	focus = {
+		id = PAR_capital_ship_transition
+		icon = GFX_goal_generic_dockyard
+		x = 3
+		y = 2
+		cost = 8
+		search_filters = { FOCUS_FILTER_RESEARCH FOCUS_FILTER_NAVY_XP }
+		relative_position_id = PAR_angel_squadrons
+
+        prerequisite = { focus = PAR_partisan_screening }		
+
+		ai_will_do = {
+			factor = 100
+		}
+
+		completion_reward = {
+			navy_experience = 15
+			add_tech_bonus = {
+				bonus = 1
+				uses = 3
+				category = bb_tech
+				category = bc_tech
+			}
+		}
+	}		
+
+	focus = {
+		id = PAR_beware_the_black_wings
+		icon = GFX_goal_gunship_horde
+		x = -1
+		y = 3
+		cost = 8
+		search_filters = {  }
+		relative_position_id = PAR_angel_squadrons
+
+        prerequisite = { focus = PAR_new_patrol_craft }	
+        prerequisite = { focus = PAR_strike_capabilities }		
+		
+		available = {
+			OR = { has_tech = fighter2 has_tech = improved_small_airframe }
+			OR = { has_tech = improved_transport_plane has_tech = bba_improved_transport_plane }
+		}
+
+		ai_will_do = {
+			factor = 100
+		}
+
+		completion_reward = {
+			if = {
+				limit = { has_dlc = "By Blood Alone" }
+				add_equipment_to_stockpile = {
+					type = small_plane_airframe_1
+					variant_name = "A-wing"
+					amount = 100
+					producer = PAR
+				}
+			}
+			else = {
+				add_equipment_to_stockpile = {
+					type = fighter_equipment_2
+					amount = 100
+					producer = PAR
+				}
+			}
+			add_equipment_to_stockpile = {
+				type = transport_plane_equipment
+				amount = 100
+				producer = PAR
+			}
+			add_ace = {
+				name = "Xosad"
+				surname = "Hozem"
+				callsign = "Maverick"
+				type = fighter_good
+			}
+		}
+	}		
+}

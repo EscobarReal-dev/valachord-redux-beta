@@ -1,0 +1,62 @@
+units = {
+	fleet = {
+		name = "Hadar Sector Patrol"
+		naval_base = 13169
+		task_force = {
+			name = "Tibrin Force"
+			location = 13169
+			
+			ship = {
+				name = "Crucifier"
+				definition = battleship
+				equipment = {
+					ship_hull_heavy_2 = {
+						amount = 1
+						owner = EMP
+						version_name = "Imperial Class"
+					}
+				}
+			}
+			
+			ship = {
+				name = "Principality"
+				definition = light_cruiser
+				equipment = {
+					ship_hull_cruiser_2 = {
+						amount = 1
+						owner = EMP
+						version_name = "Arquitens Class"
+					}
+				}
+			}
+			ship = {
+				name = "Banshee"
+				definition = light_cruiser
+				equipment = {
+					ship_hull_cruiser_2 = {
+						amount = 1
+						owner = EMP
+						version_name = "Arquitens Class"
+					}
+				}
+			}
+			ship = {
+				name = "Revenant"
+				definition = light_cruiser
+				equipment = {
+					ship_hull_cruiser_2 = {
+						amount = 1
+						owner = EMP
+						version_name = "Arquitens Class"
+					}
+				}
+			}
+		}
+	}
+}
+
+air_wings = {
+	"Crucifier" = {
+		small_plane_airframe_1 = { owner = "TIB" creator = "EMP" version_name = "TIE Fighter" amount = 100 }
+	}
+}

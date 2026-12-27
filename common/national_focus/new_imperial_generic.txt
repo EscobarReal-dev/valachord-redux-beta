@@ -1,0 +1,1569 @@
+focus_tree = {
+	id = new_imperial_generic 
+	
+	country = {
+		factor = 0
+		
+		modifier = {
+			add = 10
+			OR = {
+				tag = WIL
+				tag = KAM
+				tag = FED
+				tag = SUL
+				tag = MDP
+				tag = KAE
+				tag = LOT
+				tag = SCA
+				tag = MON
+				is_subject_of = EMP
+			}
+		}
+	}
+	
+	continuous_focus_position = { x = 50 y = 2000 }
+
+     focus = {
+		id = support_imperialization
+		icon = GFX_goal_oath_to_emperor
+		x = 4
+		y = 0
+		cost = 8
+		search_filters = { FOCUS_FILTER_POLITICAL }
+		mutually_exclusive = { focus = isolation_from_empire }
+		
+		ai_will_do = {
+			factor = 1
+		}	
+
+		completion_reward = {
+			add_political_power = 75
+			reverse_add_opinion_modifier = {
+				target = EMP
+				modifier = oath_reaffirmed
+			}
+		}
+	}
+	focus = {
+		id = deploy_the_garrison
+		icon = GFX_goal_imperial_regulars_flag_2
+		x = 1
+		y = 1
+		cost = 8
+		relative_position_id = support_imperialization
+		search_filters = { FOCUS_FILTER_MANPOWER }
+		prerequisite = { focus = support_imperialization } 
+
+		completion_reward = {
+			random_owned_controlled_state = {
+				limit = {
+					impassable = no
+				}
+				create_unit = { division = "name = \"Imperial Regular\" division_template = \"Imperial Regular\" start_experience_factor = 1.0"  owner = ROOT }
+				create_unit = { division = "name = \"Imperial Regular\" division_template = \"Imperial Regular\" start_experience_factor = 1.0"  owner = ROOT }
+			}
+		}
+	}
+	focus = {
+		id = really_want_order
+		icon = GFX_goal_generic_joint_chiefs_table
+		x = -1
+		y = 1
+		cost = 8
+		relative_position_id = support_imperialization
+		search_filters = {  }
+		prerequisite = { focus = support_imperialization } 
+
+		completion_reward = {
+            army_experience = 25
+            navy_experience = 25
+            air_experience = 25
+		}
+	}
+	focus = {
+		id = strength_the_regime
+		icon = GFX_goal_extraction_team_bravo
+		x = -2
+		y = 2
+		cost = 6
+		relative_position_id = support_imperialization
+		search_filters = {  }
+		prerequisite = { focus = really_want_order } 
+
+		completion_reward = {
+			add_political_power = 150
+		}
+	}
+	focus = {
+		id = prepare_for_the_inevitable
+		icon = GFX_goal_industry_empire_logo
+		x = 3
+		y = 1
+		cost = 8
+		relative_position_id = support_imperialization
+		search_filters = {  }
+		prerequisite = { focus = support_imperialization } 
+
+		completion_reward = {
+			add_timed_idea = {
+				idea = prepare_for_the_inevitable
+				days = 180
+			}
+		}
+	}
+	focus = {
+		id = secure_imperial_interests
+		icon = GFX_goal_empire_senate_scale
+		x = 0
+		y = 2
+		cost = 8
+		relative_position_id = support_imperialization
+		#search_filters = {  }
+		prerequisite = { focus = really_want_order } 
+
+		completion_reward = {
+			add_political_power = 75
+			add_stability = 0.1
+		}
+	}
+	focus = {
+		id = retrofit_civilian_works
+		icon = GFX_goal_retrofit_civilian_works
+		x = 2
+		y = 2
+		cost = 8
+		relative_position_id = support_imperialization
+		search_filters = { FOCUS_FILTER_INDUSTRY }
+		prerequisite = { focus = prepare_for_the_inevitable } 
+
+		completion_reward = {
+			BUILD_FACTORIES_MILITARY_1_DECMOD = yes
+		}
+	}
+	focus = {
+		id = submit_to_joint_chiefs
+		icon = GFX_goal_develop_listening_posts
+		x = 4
+		y = 2
+		cost = 7
+		relative_position_id = support_imperialization
+		#search_filters = {  }
+		prerequisite = { focus = prepare_for_the_inevitable } 
+
+		completion_reward = {
+			BUILD_FACTORIES_MILITARY_1_DECMOD = yes
+		}
+	}
+	focus = {
+		id = promote_reservists
+		icon = GFX_goal_promote_reservists
+		x = 3
+		y = 3
+		cost = 8
+		relative_position_id = support_imperialization
+		#search_filters = {  }
+		prerequisite = { focus = prepare_for_the_inevitable }
+
+		completion_reward = {
+			random_owned_controlled_state = {
+				limit = {
+					impassable = no
+				}
+				create_unit = { division = "name = \"Stormtrooper Legion\" division_template = \"Stormtrooper Legion\" start_experience_factor = 1.0"  owner = ROOT }
+				create_unit = { division = "name = \"Stormtrooper Legion\" division_template = \"Stormtrooper Legion\" start_experience_factor = 1.0"  owner = ROOT }
+			}
+		}
+	}
+	focus = {
+		id = mobilize_stormtroopers
+		icon = GFX_goal_generic_stormtroopers1
+		x = 3
+		y = 4
+		cost = 8
+		relative_position_id = support_imperialization
+		search_filters = { FOCUS_FILTER_ARMY_XP }
+		prerequisite = { focus = promote_reservists }
+
+		completion_reward = {
+			army_experience = 10
+			add_doctrine_cost_reduction = {
+				name = SAF_special_service_battalion
+				cost_reduction = 0.25
+				uses = 1
+				category = land_doctrine
+			}
+		}
+	}
+	focus = {
+		id = imperial_legions
+		icon = GFX_goal_first_gen_troopers
+		x = 0
+		y = 3
+		cost = 8
+		relative_position_id = support_imperialization
+		#search_filters = {  }
+		prerequisite = { focus = secure_imperial_interests } 
+
+		completion_reward = {
+			add_timed_idea = { idea = imperial_legion days = 120}
+		}
+	}
+	focus = {
+		id = research_sharing
+		icon = GFX_goal_kyber_crystal_research
+		x = 1
+		y = 4
+		cost = 8
+		relative_position_id = support_imperialization
+		#search_filters = {  }
+		prerequisite = { focus = imperial_legions } 
+
+		completion_reward = {
+			add_to_tech_sharing_group = imperial_research
+		}
+	}
+	focus = {
+		id = tradition_protectionism
+		icon = GFX_goal_generic_camtono
+		x = 2
+		y = 5
+		cost = 8
+		relative_position_id = support_imperialization
+		#search_filters = {  }
+		prerequisite = { focus = research_sharing } 
+		prerequisite = { focus = mobilize_stormtroopers } 
+        mutually_exclusive = { focus = imperial_economic_model }
+
+		completion_reward = {
+			add_ideas = { traditional_protectionism }
+		}
+	}
+	focus = {
+		id = imperial_economic_model
+		icon = GFX_goal_generic_mouse_droid
+		x = 4
+		y = 5
+		cost = 8
+		relative_position_id = support_imperialization
+		#search_filters = {  }
+		prerequisite = { focus = research_sharing } 
+		prerequisite = { focus = mobilize_stormtroopers } 
+        mutually_exclusive = { focus = tradition_protectionism }
+
+		completion_reward = {
+			add_tech_bonus = {
+				bonus = 1.5
+				uses = 3
+				category = industry
+			}
+		}
+	}
+	focus = {
+		id = research_slot_emp
+		icon = GFX_goal_generic_project
+		x = -1
+		y = 4
+		cost = 8
+		relative_position_id = support_imperialization
+		#search_filters = {  }
+		prerequisite = { focus = imperial_legions } 
+        prerequisite = { focus = strength_the_regime } 
+
+		completion_reward = {
+			add_research_slot = 1
+		}
+	}
+	focus = {
+		id = poltical_indoctrination
+		icon = GFX_goal_imperial_officer_datapad
+		x = -2
+		y = 5
+		cost = 8
+		relative_position_id = support_imperialization
+		#search_filters = {  }
+		prerequisite = { focus = research_slot_emp } 
+
+		completion_reward = {
+			add_war_support = 0.1
+		}
+	}
+	focus = {
+		id = happy_empire_day
+		icon = GFX_goal_generic_domination
+		x = 0
+		y = 5
+		cost = 8
+		relative_position_id = support_imperialization
+		search_filters = { FOCUS_FILTER_ARMY_XP }
+		prerequisite = { focus = research_slot_emp } 
+
+		completion_reward = {
+			add_tech_bonus = {
+				bonus = 1
+				uses = 1
+				category = mountaineers_tech
+			}
+			add_doctrine_cost_reduction = {
+				name = SAF_special_service_battalion
+				cost_reduction = 0.25
+				uses = 1
+				category = air_doctrine
+			}
+			add_doctrine_cost_reduction = {
+				name = SAF_special_service_battalion
+				cost_reduction = 0.25
+				uses = 1
+				category = land_doctrine
+			}
+			army_experience = 15
+			air_experience = 15
+		}
+	}
+	focus = {
+		id = ban_local_support
+		icon = GFX_goal_deal_with_segregation
+		x = -1
+		y = 6
+		cost = 8
+		relative_position_id = support_imperialization
+		#search_filters = { FOCUS_FILTER_POLITICAL }
+		prerequisite = { focus = happy_empire_day }
+		mutually_exclusive = { focus = allow_natives_to_support }
+
+		completion_reward = {
+			add_stability = 0.1
+			add_political_power = 50
+		}
+	}
+	focus = {
+		id = allow_natives_to_support
+		icon = GFX_goal_rally_the_expeditionaries
+		x = 1
+		y = 6
+		cost = 8
+		relative_position_id = support_imperialization
+		#search_filters = { FOCUS_FILTER_POLITICAL }
+		prerequisite = { focus = happy_empire_day }
+		mutually_exclusive = { focus = ban_local_support }
+
+		completion_reward = {
+			if = {
+				limit = {
+					has_idea = small_alien_population
+				}
+				swap_ideas = {
+					remove_idea = alien_population
+					add_idea = small_alien_population_local_support
+				}
+			}
+			if = {
+				limit = {
+					has_idea = alien_population
+				}
+				swap_ideas = {
+					remove_idea = alien_population
+					add_idea = alien_population_local_support
+				}
+			}
+			
+		}
+	}
+	focus = {
+		id = supply_the_empire
+		icon = GFX_goal_supply_empire
+		x = 0
+		y = 7
+		cost = 8
+		relative_position_id = support_imperialization
+		#search_filters = { FOCUS_FILTER_POLITICAL }
+		prerequisite = { focus = happy_empire_day }
+
+		completion_reward = {
+			reverse_add_opinion_modifier = {
+				target = EMP
+				modifier = loyalty_is_service
+			}
+		}
+	}
+	
+	#################
+	# INDUSTRY TREE #
+	#################
+	
+	focus = {
+		id = planetwide_infrastructure
+		icon = GFX_goal_generic_infrastructure_effort
+		x = 12
+		y = 1
+		cost = 8
+		search_filters = { FOCUS_FILTER_INDUSTRY }
+		prerequisite = { focus = support_imperialization focus = isolation_from_empire }
+		
+		completion_reward = {
+			BUILD_FACTORIES_INFRASTRUCTURE_1_DECMOD = yes
+			BUILD_FACTORIES_INFRASTRUCTURE_1_DECMOD = yes
+			BUILD_FACTORIES_INFRASTRUCTURE_1_DECMOD = yes
+		}
+	}
+	focus = {
+		id = invite_investors
+		icon = GFX_goal_encourage_oversector_elites
+		x = -2
+		y = 1
+		cost = 8
+		search_filters = { FOCUS_FILTER_INDUSTRY }
+		prerequisite = { focus = planetwide_infrastructure }
+		relative_position_id = planetwide_infrastructure
+
+		completion_reward = {
+			add_timed_idea = {
+				idea = invite_oversector_investors
+				days = 90
+			}
+		}
+	}
+	focus = {
+		id = exploit_local_production
+		icon = GFX_goal_generic_mining_droid
+		x = 0
+		y = 1
+		cost = 8
+		search_filters = { FOCUS_FILTER_INDUSTRY }
+		prerequisite = { focus = planetwide_infrastructure }
+		relative_position_id = planetwide_infrastructure
+
+		completion_reward = {
+			add_ideas = exploit_local_production
+		}
+	}
+	focus = {
+		id = civil_construction_commission
+		icon = GFX_goal_valachord_generic_production
+		x = 2
+		y = 1
+		cost = 8
+		search_filters = { FOCUS_FILTER_INDUSTRY }
+		prerequisite = { focus = planetwide_infrastructure }
+		relative_position_id = planetwide_infrastructure
+
+		completion_reward = {
+			add_ideas = civil_construction_commission
+		}
+	}
+	focus = {
+		id = imperial_labour_laws
+		icon = GFX_goal_selective_martial_law
+		x = -1
+		y = 2
+		cost = 8
+		search_filters = { FOCUS_FILTER_INDUSTRY }
+		prerequisite = { focus = exploit_local_production }
+		relative_position_id = planetwide_infrastructure
+
+		completion_reward = {
+			add_tech_bonus = {
+				bonus = 1
+				uses = 2
+				category = industry
+			}
+		}
+	}
+	focus = {
+		id = native_laws_act
+		icon = GFX_goal_generic_datapad
+		x = 1
+		y = 2
+		cost = 8
+		search_filters = { FOCUS_FILTER_INDUSTRY }
+		prerequisite = { focus = exploit_local_production }
+		relative_position_id = planetwide_infrastructure
+
+		completion_reward = {
+			add_ideas = native_laws_act
+		}
+	}
+	focus = {
+		id = classify_aliens
+		icon = GFX_goal_reshape_planetary_culture
+		x = 1
+		y = 3
+		cost = 8
+		search_filters = { FOCUS_FILTER_RESEARCH FOCUS_FILTER_INDUSTRY }
+		prerequisite = { focus = native_laws_act }
+		relative_position_id = planetwide_infrastructure
+
+		completion_reward = {
+			swap_ideas = {
+				remove_idea = native_laws_act
+				add_idea = native_laws_act_ii
+			}
+			add_research_slot = 1
+		}
+	}
+	
+	##########################
+	# BREAK FROM EMPIRE TREE #
+	##########################
+	
+	focus = {
+		id = isolation_from_empire
+		icon = GFX_goal_seeds_of_rebellion
+		x = 19
+		y = 0
+		cost = 8
+		search_filters = { FOCUS_FILTER_POLITICAL }
+		mutually_exclusive = { focus = support_imperialization }
+		
+		ai_will_do = {
+			factor = 0
+		}	
+
+		completion_reward = {
+			add_ideas = coruscant_rejected
+			reverse_add_opinion_modifier = {
+				target = EMP
+				modifier = mandate_rejected
+			}
+			hidden_effect = {
+				add_opinion_modifier = {
+					target = EMP
+					modifier = mandate_rejected
+				}
+			}
+		}
+	}
+	focus = {
+		id = establish_planetary_militia
+		icon = GFX_goal_generic_military1
+		x = -3
+		y = 1
+		cost = 8
+		search_filters = { FOCUS_FILTER_POLITICAL }
+		prerequisite = { focus = isolation_from_empire }
+		relative_position_id = isolation_from_empire
+
+		completion_reward = {
+			hidden_effect = {
+				division_template = {
+					name = "Planetary Militia"
+					regiments = {
+						infantry = { x = 0 y = 0 }
+						infantry = { x = 0 y = 1 }
+						infantry = { x = 1 y = 0 }
+						infantry = { x = 1 y = 1 }
+					}
+				}
+			}
+			random_owned_controlled_state = {
+				limit = {
+					impassable = no
+				}
+				create_unit = { division = "name = \"Planetary Militia\" division_template = \"Planetary Militia\" start_experience_factor = 0.5" owner = ROOT }
+			}
+			random_owned_controlled_state = {
+				limit = {
+					impassable = no
+				}
+				create_unit = { division = "name = \"Planetary Militia\" division_template = \"Planetary Militia\" start_experience_factor = 0.5" owner = ROOT }
+			}
+			random_owned_controlled_state = {
+				limit = {
+					impassable = no
+				}
+				create_unit = { division = "name = \"Planetary Militia\" division_template = \"Planetary Militia\" start_experience_factor = 0.5" owner = ROOT }
+			}
+			random_owned_controlled_state = {
+				limit = {
+					impassable = no
+				}
+				create_unit = { division = "name = \"Planetary Militia\" division_template = \"Planetary Militia\" start_experience_factor = 0.5" owner = ROOT }
+			}
+		}
+	}
+	focus = {
+		id = amend_unfair_laws
+		icon = GFX_goal_rebel_governors
+		x = -1
+		y = 1
+		cost = 8
+		search_filters = { FOCUS_FILTER_MANPOWER }
+		prerequisite = { focus = isolation_from_empire }
+		relative_position_id = isolation_from_empire
+
+		completion_reward = {
+			if = {
+				limit = {
+					has_idea = alien_population
+				}
+				remove_ideas = alien_population
+			}else = {
+				add_manpower = 10000
+			}
+		}
+	}
+	focus = {
+		id = limited_self_rule
+		icon = GFX_goal_toast
+		x = 1
+		y = 1
+		cost = 8
+		search_filters = { FOCUS_FILTER_MANPOWER }
+		prerequisite = { focus = isolation_from_empire }
+		relative_position_id = isolation_from_empire
+
+		completion_reward = {
+			add_manpower = 30000
+			add_political_power = 120
+			add_stability = 0.05
+			add_war_support = 0.05
+		}
+	}
+	focus = {
+		id = remove_imperial_symbols
+		icon = GFX_goal_flag_burning_empire
+		x = -2
+		y = 2
+		cost = 8
+		search_filters = { FOCUS_FILTER_POLITICAL }
+		prerequisite = { focus = establish_planetary_militia }
+		prerequisite = { focus = amend_unfair_laws }
+		relative_position_id = isolation_from_empire
+
+		completion_reward = {
+			add_ideas = imperial_insignia_removed
+			reverse_add_opinion_modifier = {
+				target = EMP
+				modifier = subject_insignia_removed
+			}
+			hidden_effect = {
+				add_opinion_modifier = {
+					target = EMP
+					modifier = subject_insignia_removed
+				}
+			}
+		}
+	}
+	focus = {
+		id = planetary_construction_efforts
+		icon = GFX_goal_generic_factory
+		x = 0
+		y = 2
+		cost = 8
+		search_filters = { FOCUS_FILTER_INDUSTRY }
+		prerequisite = { focus = isolation_from_empire }
+		relative_position_id = isolation_from_empire
+
+		completion_reward = {
+			BUILD_FACTORIES_INFRASTRUCTURE_1_DECMOD = yes
+			BUILD_FACTORIES_INFRASTRUCTURE_1_DECMOD = yes
+		}
+	}
+	
+	focus = {
+		id = dismantle_stormtrooper_garrisons
+		icon = GFX_goal_stormtrooper_surrender
+		x = -4
+		y = 3
+		cost = 8
+		search_filters = { FOCUS_FILTER_STABILITY }
+		prerequisite = { focus = remove_imperial_symbols }
+		relative_position_id = isolation_from_empire
+
+		completion_reward = {
+			add_autonomy_ratio = {
+				value = 0.5
+				localization = dismantle_stormtrooper
+			}
+			add_stability = -0.05
+			add_war_support = -0.15
+		}
+	}
+	focus = {
+		id = protect_natives_rights
+		icon = GFX_goal_generic_power_station
+		x = -2
+		y = 3
+		cost = 8
+		search_filters = { FOCUS_FILTER_STABILITY }
+		prerequisite = { focus = remove_imperial_symbols }
+		relative_position_id = isolation_from_empire
+
+		completion_reward = {
+			add_stability = 0.05
+		}
+	}
+	focus = {
+		id = restore_extraction_industries
+		icon = GFX_goal_generic_moisture_farming
+		x = 0
+		y = 3
+		cost = 8
+		search_filters = { FOCUS_FILTER_INDUSTRY }
+		prerequisite = { focus = planetary_construction_efforts }
+		relative_position_id = isolation_from_empire
+
+		completion_reward = {
+			BUILD_FACTORIES_CIVILIAN_1_DECMOD = yes
+		}
+	}
+	
+	focus = {
+		id = expel_the_imperial_governor
+		icon = GFX_goal_storm_governor_palace
+		x = -3
+		y = 4
+		cost = 8
+		search_filters = { FOCUS_FILTER_POLITICAL }
+		prerequisite = { focus = dismantle_stormtrooper_garrisons }
+		prerequisite = { focus = protect_natives_rights }
+		relative_position_id = isolation_from_empire
+		
+		available = {
+			if = {
+				limit = {
+					has_dlc = "Together for Victory"
+				}
+				ROOT = {
+					OR = {
+						has_autonomy_state = autonomy_authority
+						has_autonomy_state = autonomy_protectorate
+					}
+				}
+			}
+			
+		}
+
+		completion_reward = {
+			custom_effect_tooltip = storm_governors_palace
+			hidden_effect = {
+				retire_country_leader = yes
+				
+				create_country_leader = {
+					name = "Military Junta"
+					desc = POLITICS_JUNTA_DESC
+					picture = GFX_junta
+					expire = "1965.1.1"
+					ideology = imperial_subtype
+				}
+				
+				add_autonomy_ratio = {
+					value = 0.75
+					localization = storm_governors_palace
+				}
+				add_political_power = 75
+			}
+		}
+	}
+	focus = {
+		id = celebrate_success
+		icon = GFX_goal_generic_golden_dice
+		x = -1
+		y = 4
+		cost = 8
+		search_filters = { FOCUS_FILTER_POLITICAL }
+		prerequisite = { focus = restore_extraction_industries }
+		relative_position_id = isolation_from_empire
+
+		completion_reward = {
+			add_popularity = {
+				ideology = imperial
+				popularity = -0.15
+			}
+		}
+	}
+	focus = {
+		id = loyalty_to_the_cause
+		icon = GFX_goal_rebel_support
+		x = 1
+		y = 4
+		cost = 8
+		search_filters = { FOCUS_FILTER_STABILITY }
+		prerequisite = { focus = restore_extraction_industries }
+		relative_position_id = isolation_from_empire
+
+		completion_reward = {
+			add_ideas = { loyalty_to_the_cause }
+			add_stability = 0.05
+		}
+	}
+	focus = {
+		id = peace_and_freedom
+		icon = GFX_goal_dismantle_stormtroopers
+		x = -1
+		y = 5
+		cost = 8
+		search_filters = { FOCUS_FILTER_POLITICAL }
+		prerequisite = { focus = expel_the_imperial_governor }
+		prerequisite = { focus = celebrate_success }
+		prerequisite = { focus = loyalty_to_the_cause }
+		relative_position_id = isolation_from_empire
+		
+		available = {
+			NOT = {
+				EMP = {
+					has_subject = ROOT
+				}
+			}
+		}
+
+		completion_reward = {
+			leave_faction = yes
+			reverse_add_opinion_modifier = {
+				target = EMP
+				modifier = subject_break_free
+			}
+			if = {
+				limit = {
+					AND = {
+						has_idea = imperial_insignia_removed
+						has_idea = coruscant_rejected
+					}
+				}
+				remove_ideas = {
+					imperial_insignia_removed
+					coruscant_rejected
+				}
+			}else_if = {
+				limit = {
+					has_idea = imperial_insignia_removed
+				}
+				remove_ideas = imperial_insignia_removed
+			}else_if = {
+				limit = {
+					has_idea = coruscant_rejected
+				}
+				remove_ideas = coruscant_rejected
+			}
+			
+			
+			if = {
+				limit = {
+					has_idea = imperial_subject_1
+				}
+				remove_ideas = imperial_subject_1
+			}else_if = {
+				limit = {
+					has_idea = imperial_subject_2
+				}
+				remove_ideas = imperial_subject_2
+			}else_if = {
+				limit = {
+					has_idea = imperial_subject_3
+				}
+				remove_ideas = imperial_subject_3
+			}
+		}
+	}
+	
+	#############
+	# NAVY TREE #
+	#############
+	
+	focus = {
+		id = sector_defence_fleet
+		icon = GFX_goal_fleet_from_nothing
+		x = 8
+		y = 0
+		cost = 8
+		search_filters = { FOCUS_FILTER_NAVY_XP }
+		relative_position_id = isolation_from_empire
+
+		completion_reward = {
+			navy_experience = 50
+			add_doctrine_cost_reduction = {
+				name = SAF_special_service_battalion
+				cost_reduction = 0.25
+				uses = 2
+				category = naval_doctrine
+			}
+		}
+	}
+	focus = {
+		id = imperial_naval_academy
+		icon = GFX_goal_imperial_officer
+		x = -3
+		y = 1
+		cost = 8
+		search_filters = {  }
+		prerequisite = { focus = sector_defence_fleet }
+		relative_position_id = sector_defence_fleet
+
+		completion_reward = {
+			add_doctrine_cost_reduction = {
+				name = SAF_special_service_battalion
+				cost_reduction = 0.35
+				uses = 2
+				category = cat_trade_interdiction
+			}
+			add_timed_idea = {
+				idea = imperial_naval_academy
+				days = 120
+			}
+		}
+	}
+	focus = {
+		id = develop_local_repair
+		icon = GFX_goal_generic_crane_icon
+		x = -1
+		y = 1
+		cost = 8
+		search_filters = { FOCUS_FILTER_INDUSTRY }
+		prerequisite = { focus = sector_defence_fleet }
+		relative_position_id = sector_defence_fleet
+
+		completion_reward = {
+			BUILD_FACTORIES_DOCKYARD_1_DECMOD = yes
+			BUILD_FACTORIES_DOCKYARD_1_DECMOD = yes
+			BUILD_FACTORIES_DOCKYARD_1_DECMOD = yes
+			navy_experience = 25
+		}
+	}
+	focus = {
+		id = cruiser_yippie #wie cool ist das bitte!!
+		icon = GFX_goal_yularen_doctrine
+		x = 1
+		y = 1
+		cost = 8
+		search_filters = { FOCUS_FILTER_NAVY_XP }
+		prerequisite = { focus = sector_defence_fleet }
+		relative_position_id = sector_defence_fleet
+
+		completion_reward = {
+			navy_experience = 25
+			if = {
+				limit = {
+					has_dlc = "Man the Guns"
+				}
+				add_tech_bonus = {
+					bonus = 0.2
+					uses = 2
+					category = cl_tech
+				}
+			}
+		}
+	}
+	focus = {
+		id = expand_ties
+		icon = GFX_goal_generic_shipyard
+		x = 5
+		y = 1
+		cost = 8
+		search_filters = {  }
+		prerequisite = { focus = sector_defence_fleet }
+		relative_position_id = sector_defence_fleet
+
+		completion_reward = {
+			BUILD_FACTORIES_AIRBASE_1_DECMOD = yes
+		}
+	}
+	focus = {
+		id = advanced_patrol_ships
+		icon = GFX_goal_ipv_icon
+		x = -2
+		y = 2
+		cost = 8
+		search_filters = { FOCUS_FILTER_MANPOWER }
+		prerequisite = { focus = imperial_naval_academy }
+		prerequisite = { focus = develop_local_repair }
+		relative_position_id = sector_defence_fleet
+
+		completion_reward = {
+			if = {
+				limit = {
+					has_dlc = "Man the Guns"
+				}
+				add_tech_bonus = {
+					bonus = 1
+					uses = 1
+					category = dd_tech
+				}
+			}
+		}
+	}
+	focus = {
+		id = offensive_fleet_abilities
+		icon = GFX_goal_large_navy
+		x = 0
+		y = 2
+		cost = 8
+		search_filters = {  }
+		prerequisite = { focus = cruiser_yippie }
+		relative_position_id = sector_defence_fleet
+		mutually_exclusive = { focus = strengthen_space_port }
+
+		completion_reward = {
+			navy_experience = 25
+			BUILD_FACTORIES_DOCKYARD_1_DECMOD = yes
+			BUILD_FACTORIES_DOCKYARD_1_DECMOD = yes
+		}
+	}
+	focus = {
+		id = strengthen_space_port
+		icon = GFX_goal_local_defensive_measures
+		x = 2
+		y = 2
+		cost = 8
+		search_filters = {  }
+		prerequisite = { focus = cruiser_yippie }
+		relative_position_id = sector_defence_fleet
+		mutually_exclusive = { focus = offensive_fleet_abilities }
+		
+
+		completion_reward = {
+			BUILD_FACTORIES_DOCKYARD_1_DECMOD = yes
+			BUILD_FACTORIES_DOCKYARD_1_DECMOD = yes
+			BUILD_FACTORIES_DOCKYARD_1_DECMOD = yes
+		}
+	}
+	focus = {
+		id = battlefront_fighter_support
+		icon = GFX_goal_imperial_tie_pilot
+		x = 4
+		y = 2
+		cost = 8
+		search_filters = {  }
+		prerequisite = { focus = expand_ties }
+		relative_position_id = sector_defence_fleet
+		mutually_exclusive = { focus = carrier_focus }
+
+		completion_reward = {
+			add_tech_bonus = {
+				bonus = 1
+				uses = 2
+				category = light_air
+				category = heavy_air
+			}
+			air_experience = 25
+		}
+	}
+	focus = {
+		id = carrier_focus
+		icon = GFX_goal_mobile_hangers
+		x = 6
+		y = 2
+		cost = 8
+		search_filters = {  }
+		prerequisite = { focus = expand_ties }
+		relative_position_id = sector_defence_fleet
+		mutually_exclusive = { focus = battlefront_fighter_support }
+
+		completion_reward = {
+			if = {
+				limit = {
+					has_dlc = "Man the Guns"
+				}
+				add_tech_bonus = {
+					bonus = 0.5
+					uses = 2
+					category = bb_tech
+				}
+			}
+			navy_experience = 25
+		}
+	}
+	focus = {
+		id = victory_ii_effort
+		icon = GFX_goal_scrap_old_equipment
+		x = -1
+		y = 3
+		cost = 8
+		search_filters = {  }
+		prerequisite = { focus = advanced_patrol_ships }
+		relative_position_id = sector_defence_fleet
+
+		completion_reward = {
+			if = {
+				limit = {
+					has_dlc = "Man the Guns"
+				}
+				add_tech_bonus = {
+					bonus = 1
+					uses = 1
+					category = bb_tech
+				}
+			}
+		}
+	}
+	focus = {
+		id = tarkin_doctrine
+		icon = GFX_goal_expand_tarkin_doctrine
+		x = 1
+		y = 3
+		cost = 8
+		search_filters = {  }
+		prerequisite = { focus = offensive_fleet_abilities focus = strengthen_space_port }
+		relative_position_id = sector_defence_fleet
+
+		completion_reward = {
+			add_doctrine_cost_reduction = {
+				name = SAF_special_service_battalion
+				cost_reduction = 0.5
+				uses = 2
+				category = naval_doctrine
+			}
+		}
+	}
+	focus = {
+		id = anti_fighter_tactics
+		icon = GFX_goal_fund_tie_defences
+		x = 4
+		y = 3
+		cost = 8
+		search_filters = {  }
+		prerequisite = { focus = battlefront_fighter_support }
+		relative_position_id = sector_defence_fleet
+
+		completion_reward = {
+			air_experience = 15
+			add_ideas = {
+				starfighter_hunters
+			}
+		}
+	}
+	focus = {
+		id = pride_of_the_sector
+		icon = GFX_goal_establish_true_carrier
+		x = 6
+		y = 3
+		cost = 8
+		search_filters = { FOCUS_FILTER_POLITICAL }
+		prerequisite = { focus = carrier_focus }
+		relative_position_id = sector_defence_fleet
+
+		completion_reward = {
+			if = {
+				limit = { has_dlc = "Man the Guns" }
+				
+				if = {
+					limit = { NOT = { has_tech = basic_ship_hull_heavy } }
+					create_ship = {
+						type = ship_hull_heavy_1
+						equipment_variant = "Victory I Class"
+						creator = EMP
+						name_group = EMP_BB_HISTORICAL
+					}
+				}
+				
+				if = {
+					limit = { has_tech = basic_ship_hull_heavy }
+					create_ship = {
+						type = ship_hull_heavy_2
+						equipment_variant = "Imperial Class"
+						creator = EMP
+						name_group = EMP_BB_HISTORICAL
+					}
+				}
+			}
+		}
+	}
+	focus = {
+		id = isd_imperial_command
+		icon = GFX_goal_generic_ISD2
+		x = 0
+		y = 4
+		cost = 8
+		search_filters = {  }
+		prerequisite = { focus = victory_ii_effort }
+		relative_position_id = sector_defence_fleet
+
+		completion_reward = {
+			if = {
+				limit = { has_dlc = "Man the Guns" }
+				hidden_effect = {
+					create_equipment_variant = {
+						name = "Imperial Class"
+						type = ship_hull_heavy_2
+						name_group = EMP_BB_HISTORICAL
+						allow_without_tech = yes
+						parent_version = 0
+						modules = {
+							fixed_ship_battery_slot = ship_heavy_battery_2
+							fixed_ship_anti_air_slot = ship_anti_air_1
+							fixed_ship_fire_control_system_slot = ship_fire_control_system_1
+							fixed_ship_radar_slot = empty
+							fixed_ship_engine_slot = heavy_ship_engine_1
+							fixed_ship_secondaries_slot = ship_secondaries_1
+							fixed_ship_armor_slot = ship_armor_bb_1
+							front_1_custom_slot = ship_heavy_battery_2
+							mid_1_custom_slot = ship_airplane_launcher_1
+							mid_2_custom_slot = ship_secondaries_1
+							rear_1_custom_slot = ship_heavy_battery_2
+						}
+					}
+				}
+				create_ship = {
+					type = ship_hull_heavy_2
+					equipment_variant = "Imperial Class"
+					creator = ROOT
+				}
+			}
+		}
+	}
+	focus = {
+		id = local_defence_fleet
+		icon = GFX_goal_generic_cruiser2
+		x = -2
+		y = 4
+		cost = 8
+		#search_filters = { FOCUS_FILTER_POLITICAL }
+		prerequisite = { focus = victory_ii_effort }
+		relative_position_id = sector_defence_fleet
+
+		completion_reward = {
+			if = {
+				limit = { has_dlc = "Man the Guns" }
+				hidden_effect = {
+					create_equipment_variant = {
+						name = "Arquitens-Class"
+						type = ship_hull_cruiser_2
+						name_group = EMP_C_HISTORICAL
+						allow_without_tech = yes
+						parent_version = 0
+						modules = {
+							fixed_ship_battery_slot = ship_light_medium_battery_1
+							fixed_ship_anti_air_slot = ship_anti_air_1
+							fixed_ship_fire_control_system_slot = ship_fire_control_system_0
+							fixed_ship_radar_slot = empty
+							fixed_ship_engine_slot = cruiser_ship_engine_1
+							fixed_ship_armor_slot = ship_armor_cruiser_1
+							mid_1_custom_slot = ship_torpedo_1
+							mid_2_custom_slot = empty
+							rear_1_custom_slot = empty
+						}
+					}
+				}
+				create_ship = {
+					type = ship_hull_cruiser_2
+					equipment_variant = "Arquitens-Class"
+					creator = ROOT
+				}
+				create_ship = {
+					type = ship_hull_cruiser_2
+					equipment_variant = "Arquitens-Class"
+					creator = ROOT
+				}
+			}
+		}
+	}
+	
+	#################
+	# INFANTRY TREE #
+	#################
+	
+	focus = {
+		id = defence_effort
+		icon = GFX_goal_stormtrooer_helmet
+		x = 36
+		y = 0
+		cost = 8
+		#search_filters = { FOCUS_FILTER_POLITICAL }
+		#prerequisite = { focus = isolation_from_empire }
+		#relative_position_id = isolation_from_empire
+
+		completion_reward = {
+			add_command_power = 25
+			army_experience = 25
+		}
+	}
+	focus = {
+		id = governors_legion
+		icon = GFX_goal_generic_imperial_battle_officer
+		x = -1
+		y = 1
+		cost = 8
+		#search_filters = { FOCUS_FILTER_POLITICAL }
+		prerequisite = { focus = defence_effort }
+		relative_position_id = defence_effort
+		
+		bypass = {
+			has_completed_focus = isolation_from_empire
+		}
+
+		completion_reward = {
+			random_owned_controlled_state = {
+				limit = {
+					impassable = no
+				}
+				create_unit = { division = "name = \"Stormtrooper Legion\" division_template = \"Stormtrooper Legion\" start_experience_factor = 0.5" owner = ROOT }
+			}
+			random_owned_controlled_state = {
+				limit = {
+					impassable = no
+				}
+				create_unit = { division = "name = \"Stormtrooper Legion\" division_template = \"Stormtrooper Legion\" start_experience_factor = 0.5" owner = ROOT }
+			}
+		}
+	}
+	focus = {
+		id = fear_fuelled_stability
+		icon = GFX_goal_industry_factory1
+		x = 1
+		y = 1
+		cost = 8
+		#search_filters = { FOCUS_FILTER_POLITICAL }
+		prerequisite = { focus = defence_effort }
+		relative_position_id = defence_effort
+
+		completion_reward = {
+			BUILD_FACTORIES_MILITARY_1_DECMOD = yes
+		}
+	}
+	focus = {
+		id = war_efforts
+		icon = GFX_goal_generic_shield
+		x = 4
+		y = 1
+		cost = 8
+		#search_filters = { FOCUS_FILTER_POLITICAL }
+		prerequisite = { focus = defence_effort }
+		relative_position_id = defence_effort
+
+		completion_reward = {
+			add_timed_idea = {
+				idea = war_efforts
+				days = 120
+			}
+		}
+	}
+	focus = {
+		id = standardization
+		icon = GFX_goal_generic_e11_crate
+		x = 6
+		y = 1
+		cost = 8
+		search_filters = { FOCUS_FILTER_ARMY_XP }
+		prerequisite = { focus = defence_effort }
+		relative_position_id = defence_effort
+
+		completion_reward = {
+			army_experience = 20
+			add_tech_bonus = {
+				bonus = 1
+				uses = 2
+				category = infantry_tech
+				category = support_tech
+				category = armor
+				category = artillery
+			}
+		}
+	}
+	focus = {
+		id = fund_tie_defences
+		icon = GFX_goal_generic_fighter_focus2
+		x = 0
+		y = 2
+		cost = 8
+		#search_filters = { FOCUS_FILTER_POLITICAL }
+		prerequisite = { focus = governors_legion }
+		prerequisite = { focus = fear_fuelled_stability }
+		relative_position_id = defence_effort
+
+		completion_reward = {
+			if = {
+				limit = { NOT = { has_dlc = "By Blood Alone" } }
+				add_tech_bonus = {
+					bonus = 1
+					uses = 2
+					category = light_fighter
+				}
+				else = {
+					add_tech_bonus = {
+						bonus = 1
+						uses = 1
+						category = light_air
+					}
+				}
+			}
+			add_timed_idea = {
+				idea = fund_ties
+				days = 90
+			}
+		}
+	}
+	focus = {
+		id = dispatch_atte
+		icon = GFX_goal_empire_dispatch_armor
+		x = 2
+		y = 2
+		cost = 8
+		#search_filters = { FOCUS_FILTER_POLITICAL }
+		prerequisite = { focus = fear_fuelled_stability }
+		relative_position_id = defence_effort
+
+		completion_reward = {
+			hidden_effect = {
+				division_template = {
+					name = "All Terrain-Armoured Transport"
+					is_locked = yes
+					regiments = {
+						super_heavy_armor = { x = 0 y = 0 }
+						super_heavy_armor = { x = 0 y = 1 }
+						super_heavy_armor = { x = 0 y = 2 }
+						infantry = { x = 1 y = 0 }
+						infantry = { x = 1 y = 1 }
+						infantry = { x = 1 y = 2 }
+					}
+					support = {
+						
+					}
+				}
+				create_equipment_variant = {
+					name = "All Terrain Armoured Transport"
+					type = super_heavy_tank_chassis_1
+					allow_without_tech = yes
+					obsolete = yes
+					modules = {
+						main_armament_slot = tank_super_heavy_cannon
+						turret_type_slot = tank_super_heavy_four_man_tank_turret
+						suspension_type_slot = tank_christie_suspension
+						armor_type_slot = tank_riveted_armor
+						engine_type_slot = tank_gasoline_engine
+					}
+					upgrades = {
+						tank_nsb_engine_upgrade = 5
+					}
+				}
+				add_equipment_to_stockpile = {
+					variant_name = "All Terrain Armoured Transport"
+					type = super_heavy_tank_chassis
+					amount = 240
+					producer = EMP
+				}
+			}
+			
+			random_owned_controlled_state = {
+				limit = {
+					impassable = no
+				}
+				create_unit = {
+					division = "name = \"AT-AT Division\" division_template = \"All Terrain-Armoured Transport\" start_experience_factor = 0.5"
+					owner = ROOT
+				}
+			}
+			random_owned_controlled_state = {
+				limit = {
+					impassable = no
+				}
+				create_unit = {
+					division = "name = \"AT-AT Division\" division_template = \"All Terrain-Armoured Transport\" start_experience_factor = 0.5"
+					owner = ROOT
+				}
+			}
+		}
+	}
+	focus = {
+		id = joint_chief_wargames
+		icon = GFX_goal_pursue_joint_chiefs
+		x = 5
+		y = 2
+		cost = 8
+		#search_filters = { FOCUS_FILTER_POLITICAL }
+		prerequisite = { focus = standardization }
+		relative_position_id = defence_effort
+		
+		available = {
+			EMP = {
+				has_completed_focus = EMP_imperial_joint_chiefs
+			}
+			NOT = { has_completed_focus = isolation_from_empire }
+		}
+
+		completion_reward = {
+			add_doctrine_cost_reduction = {
+				name = SAF_special_service_battalion
+				cost_reduction = 0.5
+				uses = 2
+				category = land_doctrine
+			}
+		}
+	}
+	focus = {
+		id = imperial_support_divisions
+		icon = GFX_goal_combat_analysis_division
+		x = 7
+		y = 2
+		cost = 8
+		#search_filters = { FOCUS_FILTER_POLITICAL }
+		prerequisite = { focus = standardization }
+		relative_position_id = defence_effort
+
+		completion_reward = {
+			army_experience = 5
+			add_doctrine_cost_reduction = {
+				name = SAF_special_service_battalion
+				cost_reduction = 1
+				uses = 1
+				category = artillery
+			}
+		}
+	}
+	focus = {
+		id = tie_bomber_effort
+		icon = GFX_goal_tie_bombers
+		x = 0
+		y = 3
+		cost = 8
+		relative_position_id = defence_effort
+		#search_filters = { FOCUS_FILTER_POLITICAL }
+		prerequisite = { focus = fund_tie_defences } 
+
+		completion_reward = {
+			if = {
+				limit = { NOT = { has_dlc = "By Blood Alone" } }
+				add_tech_bonus = {
+					bonus = 1
+					uses = 2
+					category = tactical_bomber
+				}
+				else = {
+					add_tech_bonus = {
+						bonus = 1
+						uses = 1
+						category = medium_air
+					}
+				}
+			}
+			add_timed_idea = {
+				idea = tie_bombers
+				days = 90
+			}
+		}
+	}
+	focus = {
+		id = every_stormtrooper_will_fight
+		icon = GFX_goal_storming_trupas
+		x = 3
+		y = 3
+		cost = 8
+		#search_filters = { FOCUS_FILTER_POLITICAL }
+		prerequisite = { focus = dispatch_atte }
+		prerequisite = { focus = war_efforts }
+		relative_position_id = defence_effort
+
+		completion_reward = {
+			add_stability = -0.1
+			add_timed_idea = {
+				idea = everyone_fights
+				days = 90
+			}
+		}
+	}
+	focus = {
+		id = fortification_effort
+		icon = GFX_goal_generic_turbolaser_tower
+		x = 6
+		y = 3
+		cost = 8
+		#search_filters = { FOCUS_FILTER_POLITICAL }
+		prerequisite = { focus = standardization }
+		relative_position_id = defence_effort
+
+		completion_reward = {
+			add_timed_idea = {
+				idea = fortification_effort
+				days = 90
+			}
+		}
+	}
+	
+}

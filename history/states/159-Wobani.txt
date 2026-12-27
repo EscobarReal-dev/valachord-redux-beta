@@ -1,0 +1,25 @@
+state={
+	id=159
+	name="STATE_159"
+	provinces={
+		566 583 614 709 855 876 980 986 1192 1198 1202 1212 
+	}
+	resources = {
+		steel = 26
+	}
+	history = {
+		owner = ORA
+		#add_core_of = WOB
+		buildings = {
+			infrastructure = 2
+			566 = {
+				naval_base = 2
+				coastal_bunker = 1
+			}
+		}
+		victory_points = { 566 5 }
+	}
+	manpower=54875
+	state_category=town
+	buildings_max_level_factor=1.000
+}

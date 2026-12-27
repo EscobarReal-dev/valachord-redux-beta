@@ -1,0 +1,11 @@
+ORA_mimban_campaign_category = {
+	icon = GFX_Decision_Category_Icon_ISD
+	priority = 200
+	allowed = {
+		original_tag = ORA
+	}
+	visible = {
+		has_war_with = MIM
+		NOT = { has_country_flag = ORA_mimban_resolved }
+	}
+}

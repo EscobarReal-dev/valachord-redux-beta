@@ -1,0 +1,12 @@
+# marcador invisivel: so libera o casco, nao aparece na pesquisa
+technologies = {
+	viscount_hull_tech = {
+		allow = {
+			always = no
+		}
+
+		enable_equipments = {
+			ship_hull_viscount
+		}
+	}
+}

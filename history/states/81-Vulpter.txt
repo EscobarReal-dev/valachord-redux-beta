@@ -1,0 +1,31 @@
+state={
+	id=81
+	name="STATE_81"
+	provinces={
+		136 485 546 647 659 678 803 1433 1440 1443 1446 
+	}
+	resources = {
+		steel = 12
+		oil = 4
+		aluminium = 12
+	}
+	history = {
+		owner = CRL
+		add_core_of = CRL
+		add_claim_by = EMP
+		buildings = {
+			infrastructure = 3
+			arms_factory = 3
+			industrial_complex = 1
+			air_base = 1
+			136 = {
+				naval_base = 2
+				coastal_bunker = 1
+			}
+		}
+		victory_points = { 136 10 }
+	}
+	manpower=1257364
+	state_category = city
+	buildings_max_level_factor=1.000
+}

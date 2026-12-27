@@ -1,0 +1,4 @@
+﻿l_english:
+  TACTIC_WEIGHT_MODIFIER_ARMY_GENERAL_PREFERRED_TACTIC:0 "       Ground Hero Preferred Tactic: $MODIFIER|H$\n"
+ TACTIC_WEIGHT_MODIFIER_FIELD_MARSHAL_PREFERRED_TACTIC:0 "       Major Hero Preferred Tactic: $MODIFIER|H$\n"
+    

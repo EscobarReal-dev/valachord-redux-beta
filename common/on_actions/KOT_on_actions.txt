@@ -1,0 +1,14 @@
+on_actions = {
+
+	on_weekly_KOT = {
+		effect = {
+			if = {
+				limit = {
+					has_completed_focus = kot_revitalise_cloning_facilities
+				}
+				KOT_add_clone_creation_progress = yes
+			}
+		}
+	}
+
+}

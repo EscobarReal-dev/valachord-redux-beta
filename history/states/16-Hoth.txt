@@ -1,0 +1,17 @@
+
+state={
+	id=16
+	name="STATE_16"
+	provinces={
+		157 379 731 779 858 1024 1592 1593 1595 1602 
+	}
+	history = {
+		owner = ZZZ
+		buildings = {
+			infrastructure = 1
+		}
+	}
+	manpower=10
+	state_category = wasteland
+	buildings_max_level_factor=1.000
+}

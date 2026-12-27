@@ -1,0 +1,23 @@
+state={
+	id=180
+	name="STATE_180"
+	provinces={
+		12513 12514 12515 12516 12517 12518 12519 12520 12524 12526 12528 
+	}
+	history = {
+		owner = SER
+		add_core_of = SER
+		buildings = {
+			infrastructure = 2
+			arms_factory = 1
+			industrial_complex = 2
+			12517 = {
+				naval_base = 5
+			}
+		}
+		victory_points = { 12517 25 }
+	}
+	manpower = 698579
+	state_category = city
+	buildings_max_level_factor=1.000
+}

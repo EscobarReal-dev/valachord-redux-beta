@@ -1,0 +1,34 @@
+imperial_mandate = {
+
+	remove_trigger = {
+		NOT = { is_controlled_by = EMP }
+	}
+
+	icon = GFX_bustling_ecumenopolis
+	
+	local_factories = 0.25
+	local_resources = 0.25
+	starting_compliance = 0.1
+	resistance_growth = -0.5
+	recruitable_population_factor = -0.75
+}
+
+striking_imperial_mandate = {
+
+	remove_trigger = {
+		NOT = { is_controlled_by = EMP }
+	}
+
+	icon = GFX_EMP_city_in_darkness
+	
+	local_factories = -1
+	local_resources = -1
+	resistance_growth = 0.5
+	resistance_target = 0.5
+	recruitable_population_factor = -1
+}
+
+TIB_dockyard_overclocking_dynamic_modifier = {
+	industrial_capacity_dockyard = tib_var_dockyard_overclocking
+}
+

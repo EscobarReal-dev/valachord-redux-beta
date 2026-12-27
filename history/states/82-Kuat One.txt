@@ -1,0 +1,26 @@
+state={
+	id=82
+	name="STATE_82"
+	provinces={
+		184 406 891 997 1484 1491 1495 
+	}
+	resources = {
+		steel = 2
+	}
+	history = {
+		owner = EMP
+		add_core_of = EMP
+		buildings = {
+			infrastructure = 2
+			1495 = {
+				naval_base = 4
+				coastal_bunker = 3
+			}
+		}
+		victory_points = { 1495 15 }
+		add_dynamic_modifier = { modifier = dockyard_planet }
+	}
+	manpower=9874143
+	state_category = large_city
+	buildings_max_level_factor=1.000
+}

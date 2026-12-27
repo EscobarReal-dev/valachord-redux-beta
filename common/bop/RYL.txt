@@ -1,0 +1,214 @@
+
+RYL_power_balance = {
+	initial_value = 0.2
+	left_side = RYL_taa_side	
+	right_side = RYL_cham_side
+	decision_category = ryloth_balance_of_power_cat
+	
+	### Neutral status
+	range = {
+		id = RYL_balance_range
+		min = -0.10
+		max = 0.10
+		modifier = {
+		}
+		on_activate = {
+			set_global_flag = RYL_balanced_control
+		}
+		on_deactivate = {
+			clr_global_flag = RYL_balanced_control
+		}
+	}
+	
+	side = {
+		id = RYL_taa_side
+		icon = GFX_bop_valataa
+		
+		range = {
+			id = RYL_taa_low_control
+			min = -0.3
+			max = -0.1
+			modifier = {
+				war_support_factor = -0.05
+				resistance_activity = -0.025
+
+				production_speed_infrastructure_factor = 0.05
+				production_speed_rail_way_factor = 0.05
+				production_speed_industrial_complex_factor = 0.05
+				training_time_factor = 0.025
+				mobilization_laws_cost_factor = 0.05
+			}
+			on_activate = {
+				set_global_flag = RYL_taa_low_control
+			}
+			on_deactivate = {
+				clr_global_flag = RYL_taa_low_control
+			}
+		}
+
+		range = {
+			id = RYL_taa_medium_control
+			min = -0.6
+			max = -0.3
+			modifier = {
+				political_advisor_cost_factor = 0.1
+				war_support_factor = -0.1
+				resistance_activity = -0.075
+
+				production_speed_infrastructure_factor = 0.1
+				production_speed_rail_way_factor = 0.1
+				production_speed_industrial_complex_factor = 0.1
+				training_time_factor = 0.05
+				mobilization_laws_cost_factor = 0.1
+			}
+			on_activate = {
+				set_global_flag = RYL_taa_medium_control
+			}
+			on_deactivate = {
+				clr_global_flag = RYL_taa_medium_control
+			}
+		}
+
+		range = {
+			id = RYL_taa_high_control
+			min = -0.9
+			max = -0.6
+			modifier = {
+				political_advisor_cost_factor = 0.2
+				war_support_factor = -0.15
+				resistance_activity = -0.15
+
+				production_speed_infrastructure_factor = 0.15
+				production_speed_rail_way_factor = 0.15
+				production_speed_industrial_complex_factor = 0.15
+				training_time_factor = 0.1
+				mobilization_laws_cost_factor = 0.15
+			}
+			on_activate = {
+				set_country_flag = RYL_taa_high_control
+			}
+			on_deactivate = {
+				clr_country_flag = RYL_taa_high_control
+			}
+		}
+
+		range = {
+			id = RYL_taa_total_control
+			min = -1
+			max = -0.9
+			modifier = {
+				political_advisor_cost_factor = 0.25
+				war_support_factor = -0.2
+				resistance_activity = -0.30
+
+				production_speed_infrastructure_factor = 0.2
+				production_speed_rail_way_factor = 0.2
+				production_speed_industrial_complex_factor = 0.2
+				training_time_factor = 0.15
+				mobilization_laws_cost_factor = 0.2
+			}
+			on_activate = {
+				country_event = {
+					id = kota.51
+				}
+				remove_power_balance = {
+					id = RYL_power_balance
+				}
+				set_country_flag = RYL_taa_total_control
+			}
+			on_deactivate = {
+			}
+		}
+	}
+	
+	side = {
+		id = RYL_cham_side
+		icon = GFX_bop_valacham
+		
+		range = {
+			id = RYL_cham_low_control
+			min = 0.1
+			max = 0.3
+			modifier = {
+				war_support_factor = 0.05
+				production_factory_max_efficiency_factor = 0.05
+				production_factory_efficiency_gain_factor = 0.05
+				production_factory_start_efficiency_factor = 0.05
+				mobilization_speed = 0.05
+				mobilization_laws_cost_factor = -0.05
+				resistance_activity = 0.05
+			}
+			on_activate = {
+				set_global_flag = RYL_cham_low_control
+			}
+			on_deactivate = {
+				clr_global_flag = RYL_cham_low_control
+			}
+		}
+
+		range = {
+			id = RYL_cham_medium_control
+			min = 0.3
+			max = 0.6
+			modifier = {
+				war_support_factor = 0.08
+				training_time_factor = -0.1
+				production_factory_max_efficiency_factor = 0.1
+				production_factory_efficiency_gain_factor = 0.1
+				production_factory_start_efficiency_factor = 0.1
+				mobilization_speed = 0.1
+				mobilization_laws_cost_factor = -0.1
+				resistance_activity = 0.15
+			}
+			on_activate = {
+				set_global_flag = RYL_cham_medium_control
+			}
+			on_deactivate = {
+				clr_global_flag = RYL_cham_medium_control
+			}
+		}
+
+		range = {
+			id = RYL_cham_high_control
+			min = 0.6
+			max = 0.9
+			modifier = {
+				war_support_factor = 0.10
+				training_time_factor = -0.15
+				production_factory_max_efficiency_factor = 0.15
+				production_factory_efficiency_gain_factor = 0.15
+				production_factory_start_efficiency_factor = 0.15
+				mobilization_speed = 0.15
+				mobilization_laws_cost_factor = -0.15
+				resistance_activity = 0.3
+			}
+			on_activate = {
+				set_global_flag = RYL_cham_high_control
+			}
+			on_deactivate = {
+				clr_global_flag = RYL_cham_high_control
+			}
+		}
+
+		range = {
+			id = RYL_cham_total_control
+			min = 0.9
+			max = 1
+			modifier = {
+				war_support_factor = 0.10
+				training_time_factor = -0.2
+				production_factory_max_efficiency_factor = 0.2
+				production_factory_efficiency_gain_factor = 0.2
+				production_factory_start_efficiency_factor = 0.2
+				mobilization_speed = 0.2
+				mobilization_laws_cost_factor = -0.2
+			}
+			on_activate = {
+				set_global_flag = RYL_cham_total_control
+			}
+			on_deactivate = {
+				clr_global_flag = RYL_cham_total_control
+			}
+		}
+	}
+}

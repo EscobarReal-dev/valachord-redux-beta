@@ -1,0 +1,135 @@
+air_wings = {
+	"Devastator" = {
+		small_plane_airframe_1 = { owner = "EMP" version_name = "TIE Fighter" amount = 100 }
+	}
+	"Tyrant" = {
+		small_plane_airframe_1 = { owner = "EMP" version_name = "TIE Fighter" amount = 100 }
+	}
+	"Ultimatum" = {
+		small_plane_airframe_1 = { owner = "EMP" version_name = "TIE Fighter" amount = 100 }
+	}
+	"Subsistence" = {
+		small_plane_airframe_1 = { owner = "EMP" version_name = "TIE Fighter" amount = 100 }
+	}
+	"Advocator" = {
+		small_plane_airframe_1 = { owner = "EMP" version_name = "TIE Fighter" amount = 100 }
+	}
+	"Avenger" = {
+		small_plane_airframe_1 = { owner = "EMP" version_name = "TIE Fighter" amount = 100 }
+	}
+	"Conquest" = {
+		small_plane_airframe_1 = { owner = "EMP" version_name = "TIE Fighter" amount = 100 }
+	}
+	"Stalker" = {
+		small_plane_airframe_1 = { owner = "EMP" version_name = "TIE Fighter" amount = 100 }
+	}
+	"Resolute" = {
+		small_plane_airframe_1 = { owner = "EMP" version_name = "TIE Fighter" amount = 100 }
+	}
+	"Eleemosynary" = {
+		small_plane_airframe_1 = { owner = "EMP" version_name = "TIE Fighter" amount = 100 }
+	}
+	"Pathfinder" = {
+		small_plane_airframe_1 = { owner = "EMP" version_name = "TIE Fighter" amount = 100 }
+	}
+	"Wyvern" = {
+		small_plane_airframe_1 = { owner = "EMP" version_name = "TIE Fighter" amount = 100 }
+	}
+	"Paramount" = {
+		small_plane_airframe_1 = { owner = "EMP" version_name = "TIE Fighter" amount = 100 }
+	}
+	"Herald" = {
+		small_plane_airframe_1 = { owner = "EMP" version_name = "TIE Fighter" amount = 100 }
+	}
+	"Fortitude" = {
+		small_plane_airframe_1 = { owner = "EMP" version_name = "TIE Fighter" amount = 100 }
+	}
+	"Intruder" = {
+		small_plane_airframe_1 = { owner = "EMP" version_name = "TIE Fighter" amount = 100 }
+	}
+	"Humility" = {
+		small_plane_airframe_1 = { owner = "EMP" version_name = "TIE Fighter" amount = 100 }
+	}
+	"Ocelot" = {
+		small_plane_airframe_1 = { owner = "EMP" version_name = "TIE Fighter" amount = 100 }
+	}
+	"Phalanx" = {
+		small_plane_airframe_1 = { owner = "EMP" version_name = "TIE Fighter" amount = 100 }
+	}
+	"Aurora" = {
+		small_plane_airframe_1 = { owner = "EMP" version_name = "TIE Fighter" amount = 100 }
+	}
+	"Misery" = {
+		small_plane_airframe_1 = { owner = "EMP" version_name = "TIE Fighter" amount = 100 }
+	}
+	"Triumph" = {
+		small_plane_airframe_1 = { owner = "EMP" version_name = "TIE Fighter" amount = 100 }
+	}
+	"Requiem" = {
+		small_plane_airframe_1 = { owner = "EMP" version_name = "TIE Fighter" amount = 100 }
+	}
+	"Firedrake" = {
+		small_plane_airframe_1 = { owner = "EMP" version_name = "TIE Fighter" amount = 100 }
+	}
+	"Harbinger" = {
+		small_plane_airframe_1 = { owner = "EMP" version_name = "TIE Fighter" amount = 100 }
+	}
+	"Mazzi" = {
+		small_plane_airframe_1 = { owner = "EMP" version_name = "TIE Fighter" amount = 100 }
+	}
+	"Misthunter" = {
+		small_plane_airframe_1 = { owner = "EMP" version_name = "TIE Fighter" amount = 100 }
+	}
+	"Stormbird" = {
+		small_plane_airframe_1 = { owner = "EMP" version_name = "TIE Fighter" amount = 100 }
+	}
+	"Ralsei" = {
+		small_plane_airframe_1 = { owner = "EMP" version_name = "TIE Fighter" amount = 100 }
+	}
+	5 = {
+		small_plane_airframe_1 = {
+			owner = "EMP" version_name = "TIE Fighter" 
+			amount = 100
+		}
+		name = "Epsilon Squadron"
+		small_plane_airframe_1 = {
+			owner = "EMP" version_name = "TIE Fighter" 
+			amount = 100
+		}
+		name = "Gamma Squadron"
+		small_plane_cas_airframe_1 = {
+			owner = "EMP" version_name = "TIE/sk Striker" 
+			amount = 36
+		}
+		name = "Fear Squadron"
+	}
+}
+
+	#########################
+	## STARTING PRODUCTION ##
+	#########################
+instant_effect = {
+
+	add_equipment_production = {
+		equipment = {
+			type = small_plane_airframe_1
+			creator = "EMP"
+			version_name = "TIE Fighter" 
+		}
+		requested_factories = 1
+		progress = 0.15
+		efficiency = 50
+	}
+
+	add_equipment_production = {
+		equipment = {
+			type = small_plane_cas_airframe_1
+			creator = "EMP"
+			version_name = "TIE/sk Striker" 
+		}
+		requested_factories = 1
+		progress = 0.1
+		efficiency = 50
+	}
+}
+	#####################

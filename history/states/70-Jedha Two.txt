@@ -1,0 +1,24 @@
+state={
+	id=70
+	name="STATE_70"
+	provinces={
+		43 249 495 673 727 1348  
+	}
+	history = {
+		owner = WIL
+		add_core_of = JED
+		buildings = {
+			infrastructure = 3
+			industrial_complex = 1
+			arms_factory = 2
+			249 = {
+				naval_base = 2
+				coastal_bunker = 1
+			}
+		}
+		victory_points = { 249 5 }
+	}
+	manpower=103452
+	state_category=town
+	buildings_max_level_factor=1.000
+}

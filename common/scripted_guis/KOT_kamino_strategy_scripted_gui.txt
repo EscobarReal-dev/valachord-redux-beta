@@ -1,0 +1,28 @@
+scripted_gui = {
+
+	KOT_kamino_strategy_ui = {
+		context_type = decision_category
+		window_name = "KOT_kamino_strategy_decision_ui_window"
+
+		properties = {
+			KOT_kamino_strategy_progressbar = {
+				frame = KOT_kamino_strategy_progress_total
+			}
+		}
+
+		effects = {
+			fetch_KOT_taken_decisions = {
+				if = {
+					limit = {
+						check_variable = { KOT_taken_kamino_decisions^num > 0 }
+					}
+					KOT_print_taken_decisions = yes
+				}
+				else = {
+					custom_effect_tooltip = KOT_no_decisions_taken
+				}
+			}
+		}
+	}
+}
+

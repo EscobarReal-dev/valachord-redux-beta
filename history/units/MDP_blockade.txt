@@ -1,0 +1,62 @@
+units = {
+	fleet = {
+		name = "Concord Dawn Blockade"
+		naval_base = 1026
+		task_force = {
+			name = "Blockading Squadron"
+			location = 1026
+			
+			ship = {
+				name = "Amigone"
+				definition = battleship
+				equipment = {
+					ship_hull_heavy_2 = {
+						amount = 1
+						owner = EMP
+						version_name = "Imperial Class"
+					}
+				}
+			}
+			
+			ship = {
+				name = "Pilferer"
+				definition = light_cruiser
+				equipment = {
+					ship_hull_cruiser_2 = {
+						amount = 1
+						owner = EMP
+						version_name = "Arquitens Class"
+					}
+				}
+			}
+			ship = {
+				name = "Cloak"
+				definition = light_cruiser
+				equipment = {
+					ship_hull_cruiser_2 = {
+						amount = 1
+						owner = EMP
+						version_name = "Arquitens Class"
+					}
+				}
+			}
+			ship = {
+				name = "Dagger"
+				definition = light_cruiser
+				equipment = {
+					ship_hull_cruiser_2 = {
+						amount = 1
+						owner = EMP
+						version_name = "Arquitens Class"
+					}
+				}
+			}
+		}
+	}
+}
+
+air_wings = {
+	"Amigone" = {
+		small_plane_airframe_1 = { owner = "MDP" version_name = "TIE Fighter" amount = 100 }
+	}
+}

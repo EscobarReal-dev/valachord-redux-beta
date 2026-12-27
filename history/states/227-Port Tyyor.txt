@@ -1,0 +1,30 @@
+state={
+	id=227
+	name="STATE_227"
+
+	state_category = rural
+
+	history={
+		owner = MAA
+		add_core_of = MAA
+		buildings = {
+			infrastructure = 2
+
+			1559 = {
+				naval_base = 2
+			}
+
+		}
+
+		victory_points = {
+			1559 1
+		}
+
+	}
+	provinces={
+		1559 12623 
+	}
+	manpower=27540
+	buildings_max_level_factor=1.000
+	local_supplies=0.000
+}

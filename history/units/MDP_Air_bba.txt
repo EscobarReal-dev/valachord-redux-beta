@@ -1,0 +1,5 @@
+air_wings = {
+	"Emperor's Hand" = {
+		small_plane_airframe_1 = { owner = "MDP" version_name = "TIE Fighter" amount = 100 }
+	}
+}

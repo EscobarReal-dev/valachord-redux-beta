@@ -1,0 +1,25 @@
+state={
+	id=214
+	name="STATE_214"
+	provinces={
+		12835 12836 12838 12839 12840 12844 
+	}
+	history = {
+		owner = PRE
+		add_core_of = PRE
+		add_core_of = BIX
+		buildings = {
+			infrastructure = 2
+			12838 = {
+				naval_base = 3
+			}
+		}
+		victory_points = { 12838 5 }
+	}
+	resources = {
+		steel = 28
+	}
+	manpower=375423
+	state_category=pastoral
+	buildings_max_level_factor=1.000
+}

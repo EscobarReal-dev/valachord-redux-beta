@@ -1,0 +1,241 @@
+defined_text = {
+	name = GetAbandonCampName
+	text = {
+		trigger = {
+			count_triggers = {
+				amount = 2
+				owns_state = 62
+				owns_state = 261
+				owns_state = 263
+				owns_state = 257
+				owns_state = 264
+				owns_state = 262
+			}
+		}
+		localization_key = PAR_abandon_camp_regular
+	}
+	text = {
+		trigger = {
+			count_triggers = {
+				amount = 1
+				owns_state = 62
+				owns_state = 261
+				owns_state = 263
+				owns_state = 257
+				owns_state = 264
+				owns_state = 262
+			}
+		}
+		localization_key = PAR_abandon_camp_bad_news
+	}
+}
+
+defined_text = {
+	name = GetAbandonCampDesc
+	text = {
+		trigger = {
+			count_triggers = {
+				amount = 2
+				owns_state = 62
+				owns_state = 261
+				owns_state = 263
+				owns_state = 257
+				owns_state = 264
+				owns_state = 262
+			}
+		}
+		localization_key = PAR_abandon_camp_desc_regular
+	}
+	text = {
+		trigger = {
+			count_triggers = {
+				amount = 1
+				owns_state = 62
+				owns_state = 261
+				owns_state = 263
+				owns_state = 257
+				owns_state = 264
+				owns_state = 262
+			}
+		}
+		localization_key = PAR_abandon_camp_desc_bad_news
+	}
+}
+
+defined_text = {
+	name = GetSpellhausEventTitle
+	text = {
+		trigger = {
+			has_country_flag = failed_spellhaus
+		}
+		localization_key = PAR_spellhaus_failed_title
+	}
+	text = {
+		trigger = {
+			has_country_flag = won_spellhaus
+		}
+		localization_key = PAR_spellhaus_victory_title
+	}
+}
+
+defined_text = {
+	name = GetSpellhausEventBody
+	text = {
+		trigger = {
+			has_country_flag = failed_spellhaus
+		}
+		localization_key = PAR_spellhaus_failed_body
+	}
+	text = {
+		trigger = {
+			has_country_flag = won_spellhaus
+		}
+		localization_key = PAR_spellhaus_victory_body
+	}
+}
+
+defined_text = {
+	name = GetAssistingCell
+	text = {
+		trigger = {
+			has_country_flag = maya_pei_mission
+		}
+		localization_key = PAR_assisting_maya_pei_brigade
+	}
+	text = {
+		trigger = {
+			has_country_flag = wookie_underground_mission
+		}
+		localization_key = PAR_assisting_wookie_underground
+	}
+	text = {
+		trigger = {
+			has_country_flag = phoenix_squadron_mission
+		}
+		localization_key = PAR_assisting_phoenix_squadron
+	}
+	text = {
+		trigger = {
+			has_country_flag = jalindi_raid_underway
+		}
+		localization_key = PAR_attacking_jalindi
+	}
+	text = {
+		trigger = {
+			has_country_flag = faos_raid_underway
+		}
+		localization_key = PAR_attacking_faos
+	}
+	text = {
+		trigger = {
+			has_country_flag = kyber_raid_underway
+		}
+		localization_key = PAR_attacking_kyber_convoy
+	}
+	text = {
+		trigger = {
+			has_country_flag = ilum_raid_underway
+		}
+		localization_key = PAR_attacking_ilum
+	}
+	text = {
+		trigger = {
+			has_country_flag = jedha_raid_underway
+		}
+		localization_key = PAR_attacking_jedha
+	}
+	text = {
+		localization_key = PAR_assisting_no_one
+	}
+}
+
+defined_text = {
+	name = GetAssistingCellLeader
+	text = {
+		trigger = {
+			has_country_flag = maya_pei_mission
+		}
+		localization_key = PAR_maya_pei_name
+	}
+	text = {
+		trigger = {
+			has_country_flag = wookie_underground_mission
+		}
+		localization_key = PAR_wookie_underground_leader_name
+	}
+	text = {
+		trigger = {
+			has_country_flag = phoenix_squadron_mission
+		}
+		localization_key = PAR_phoenix_squadron_leader_name
+	}
+	text = {
+		localization_key = PAR_nameless_cell
+	}
+}
+
+defined_text = {
+	name = PAR_get_station_level
+	text = {
+		trigger = {
+			15 = {
+				has_state_category = tiny_space_station
+			}
+		}
+		localization_key = PAR_bilbringi_level_0
+	}
+	text = {
+		trigger = {
+			15 = {
+				has_state_category = minor_space_station
+			}
+		}
+		localization_key = PAR_bilbringi_level_1
+	}
+	text = {
+		trigger = {
+			15 = {
+				has_state_category = medium_space_station
+			}
+		}
+		localization_key = PAR_bilbringi_level_2
+	}
+	text = {
+		trigger = {
+			15 = {
+				has_state_category = major_space_station
+			}
+		}
+		localization_key = PAR_bilbringi_level_3
+	}
+	text = {
+		trigger = {
+			15 = {
+				has_state_category = huge_space_station
+			}
+		}
+		localization_key = PAR_bilbringi_level_4
+	}
+}
+defined_text = {
+	name = PAR_get_research_labs_unlocked
+	text = {
+		trigger = {
+			not = {
+				has_country_flag = PAR_research_labs_flag
+			}
+		}
+		localization_key = TIB_research_labs_unlocked
+	}
+}
+defined_text = {
+	name = PAR_get_mining_drones_unlocked
+	text = {
+		trigger = {
+			not = {
+				has_country_flag = PAR_mining_drones_flag
+			}
+		}
+		localization_key = TIB_mining_drones_unlocked
+	}
+}

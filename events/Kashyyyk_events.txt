@@ -1,0 +1,234 @@
+add_namespace = kashyyyk
+
+country_event = {
+	id = kashyyyk.1
+	title = kashyyyk.1.t
+	desc = kashyyyk.1.d
+	picture = GFX_event_valachord_event_17
+	is_triggered_only = yes
+	trigger  = { 
+		tag = KAR
+	}
+	option = {
+		name = kashyyyk.1.a
+		ai_chance = { 
+			factor = 30 
+		}
+		effect_tooltip = {
+			KAR = {
+				complete_national_focus = { 
+					focus = kar_kerrithrarrs_republic
+				}
+			remove_ideas = kar_uniting_the_tribes
+			}
+		}	
+		KAR = {
+			complete_national_focus = { 
+				focus = kar_kerrithrarrs_republic
+			}
+			remove_ideas = kar_uniting_the_tribes
+		}
+		set_country_flag = republican_kashyyyk
+	}
+	option = {
+		name = kashyyyk.1.b
+		ai_chance = { 
+			factor = 60 
+		}
+		effect_tooltip = {
+			KAR = {
+				complete_national_focus = { 
+					focus = kar_compromise
+				}
+			}
+		remove_ideas = kar_uniting_the_tribes
+		}	
+		KAR = {
+				complete_national_focus = { 
+					focus = kar_compromise
+			}
+		}
+		remove_ideas = kar_uniting_the_tribes
+		set_country_flag = compromise_kashyyyk
+	}
+	option = {
+		name = kashyyyk.1.c
+		ai_chance = { 
+			factor = 30 
+		}
+		effect_tooltip = {
+			KAR = {
+				complete_national_focus = { 
+					focus = kar_tarffuls_radicalism
+				}
+			}
+		remove_ideas = kar_uniting_the_tribes
+		}
+		
+		KAR = {
+				complete_national_focus = { 
+					focus = kar_tarffuls_radicalism
+			}
+		}
+		remove_ideas = kar_uniting_the_tribes
+		set_country_flag = radical_kashyyyk
+	}
+}
+country_event = {
+	id = kashyyyk.2
+	title = kashyyyk.2.t
+	desc = kashyyyk.2.d
+	picture = GFX_report_event_generic_lightsaber_crate
+	
+	is_triggered_only = yes
+	trigger  = { 
+		tag = KAR
+	}
+	option = {
+		name = kashyyyk.2.a
+		ai_chance = { 
+			factor = 1000
+		}	
+		add_corps_commander_role = {
+			Character = KAR_gungi
+			traits = { green_lightsaber padawan }
+			skill = 3
+			attack_skill = 2
+			defense_skill = 4
+			planning_skill = 3
+			logistics_skill = 2
+		}
+	}
+}
+country_event = {
+	id = kashyyyk.3
+	title = kashyyyk.3.t
+	desc = kashyyyk.3.d
+	picture = GFX_report_event_hutt
+	
+	is_triggered_only = yes
+	trigger  = { 
+		tag = KAR
+	}
+	option = {
+		name = kashyyyk.3.a
+		ai_chance = { 
+			factor = 1000
+		}	
+		add_corps_commander_role = {
+			Character = KAR_krrsantan
+			traits = { harsh_leader commando }
+			skill = 3
+			attack_skill = 4
+			defense_skill = 1
+			planning_skill = 3
+			logistics_skill = 2
+		}
+		add_advisor_role = {
+			character = KAR_krrsantan
+			advisor = {
+				slot = high_command
+				cost = 150
+				idea_token = krrsantan_advisor.png
+				traits = {
+					army_concealment_1
+				}
+			}
+		}
+		add_corps_commander_role = {
+			Character = KAR_snoova
+			traits = { brilliant_strategist infantry_leader engineer }
+			skill = 3
+			attack_skill = 2
+			defense_skill = 4
+			planning_skill = 4
+			logistics_skill = 2
+		}
+	}
+}
+
+country_event = {
+	id = kashyyyk.5
+	title = kashyyyk.5.t
+	desc = kashyyyk.5.d
+	picture = GFX_report_event_generic_industry
+	
+	is_triggered_only = yes
+	trigger  = { 
+		tag = KAR
+	}
+	option = {
+		name = kashyyyk.5.a
+		ai_chance = { 
+			factor = 33
+		}
+		
+		145 = {
+				add_extra_state_shared_building_slots = 2
+				add_building_construction = {
+				type = industrial_complex
+				level = 2
+				instant_build = yes
+				}
+			}
+	}
+	option = {
+		name = kashyyyk.5.b
+		ai_chance = { 
+			factor = 33
+		}
+		145 = {
+				add_extra_state_shared_building_slots = 2
+				add_building_construction = {
+				type = industrial_complex
+				level = 1
+				instant_build = yes
+				}
+				add_building_construction = {
+				type = arms_factory
+				level = 1
+				instant_build = yes
+				}
+			}
+	}
+	option = {
+		name = kashyyyk.5.c
+		ai_chance = { 
+			factor = 33 
+		}
+		145 = {
+			add_extra_state_shared_building_slots = 2
+			add_building_construction = {
+				type = arms_factory
+				level = 2
+				instant_build = yes
+			}
+		}
+	}
+}
+country_event = {
+	id = kashyyyk.6
+	title = kashyyyk.6.t
+	desc = kashyyyk.6.d
+	picture = GFX_report_event_victory_screech
+	
+	is_triggered_only = yes
+	trigger  = { 
+		tag = KAR
+	}
+	option = {
+		name = kashyyyk.6.a
+		ai_chance = { 
+			factor = 1000
+		}	
+		add_corps_commander_role = {
+				Character = KAR_salporin
+				traits = { infantry_leader old_guard war_hero }
+				skill = 2
+				attack_skill = 1
+				defense_skill = 3
+				planning_skill = 2
+				logistics_skill = 1
+		}
+	}
+}

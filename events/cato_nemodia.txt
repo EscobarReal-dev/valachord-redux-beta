@@ -1,0 +1,22 @@
+
+#imperial cato neimoidia
+add_namespace = cato
+
+#otto andii death event
+country_event = {
+	id = cato.1
+	title = cato.1.t
+	desc = cato.1.d
+	picture = GFX_otto_andii_death
+	
+	fire_only_once = yes
+	is_triggered_only = yes
+	
+	option = {
+		name = cato.1.a
+
+		ai_chance = {
+			factor = 1
+		}
+	}
+}

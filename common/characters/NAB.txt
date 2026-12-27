@@ -1,0 +1,123 @@
+characters = {
+	NAB_quarsh_panaka = {
+		name = "Quarsh Panaka"
+		country_leader = {
+			desc = "POLITICS_PANAKA_DESC"
+			traits = { former_security_captain }
+			ideology = imperial_subtype
+		}
+		field_marshal = {
+			traits = { politically_connected career_officer }
+			skill = 2
+			attack_skill = 1
+			defense_skill = 2
+			planning_skill = 2
+			logistics_skill = 2
+		}
+		advisor = {
+			slot = army_chief
+			idea_token = NAB_quarsh_panaka_advisor
+			ledger = army
+			cost = 150
+				allowed = {
+					original_tag = NAB
+				}
+				traits = {
+					army_chief_old_guard
+				}
+				available = {
+					has_government = imperial
+				}
+				ai_will_do = {
+					factor = 5.000
+				}
+		}
+		portraits = {
+			civilian = {
+				large = "gfx/leaders/NAB/Panukkus.png"
+			}
+			army = {
+				large = "gfx/leaders/NAB/Panukkus.png"
+				small = "gfx/interface/ideas/NAB/Minister_Panaka.png"
+			}
+		}
+	}
+	NAB_gregar_typho = {
+		name = "Gregar Typho"
+		corps_commander = {
+			traits = { politically_connected career_officer }
+			skill = 1
+			attack_skill = 1
+			defense_skill = 1
+			planning_skill = 1
+			logistics_skill = 2
+		}
+		advisor = {
+			slot = political_advisor
+			idea_token = NAB_gregar_typho_advisor
+			ledger = army
+			cost = 150
+			allowed = {
+				original_tag = NAB
+			}
+			traits = {
+				fortification_engineer
+			}
+			available = {
+				has_country_leader = {
+					character = NAB_dalne
+				}
+			}
+			ai_will_do = {
+				factor = 5.000
+			}
+		}
+		portraits = {
+			army = {
+				large = "gfx/leaders/NAB/Gregar_Typho.png"
+				small = "gfx/interface/ideas/NAB/Minister_Typho.png"
+			}
+		}
+	}
+	NAB_dalne = {
+		name = "Dalné"
+		country_leader = {
+			desc = "POLITICS_DALNE_DESC"
+			traits = { inexperienced_monarch }
+			ideology = monarchy
+		}
+		advisor = {
+			slot = political_advisor
+			idea_token = NAB_dalne_advisor
+			ledger = civilian
+			cost = 150
+				allowed = {
+					original_tag = NAB
+				}
+				traits = {
+					elected_monarchist
+				}
+				available = {
+					NOT = {
+						has_country_leader = {
+							character = NAB_dalne
+						}
+					}
+				}
+				ai_will_do = {
+					factor = 25.000
+				}
+		}
+		#country_leader={
+		#	desc="POLITICS_DALNE_DESC"
+		#	traits = { inexperienced_monarch }
+		#	ideology=elective_monarchy
+		#}
+		portraits = {
+			civilian = {
+				large = "gfx/leaders/NAB/Dalne.png"
+				small = "gfx/interface/ideas/NAB/Minister_Dalne.png"
+			}
+		}
+	}
+}

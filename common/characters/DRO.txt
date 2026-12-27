@@ -1,0 +1,38 @@
+characters = {	
+	DRO_jenssar_sobilles = {
+		name = "Jenssar SoBilles"
+		country_leader = {
+			ideology = neutrality_subtype
+			traits = { professional_crisis_solver }			
+			desc = "POLITICS_JENSSAR_DESC"
+		}
+		country_leader = {
+			ideology = centrism
+			traits = { professional_crisis_solver }		
+			desc = "POLITICS_JENSSAR_DESC"
+		}
+		country_leader = {
+			ideology = liberation_movement
+			traits = { professional_crisis_solver }		
+			desc = "POLITICS_JENSSAR_DESC"
+		}
+		advisor = {
+			slot = political_advisor
+			idea_token = DRO_jenssar_sobilles_idea
+			ledger = civilian
+			cost = 150
+				traits = {
+					economy_reformer
+				}
+				ai_will_do = {
+					factor = 1.000
+				}
+		}		
+		portraits = {
+			civilian = {
+				large = "gfx/leaders/DRO/Jenssar_SoBilles.png"
+				small = "gfx/interface/ideas/DRO/Minister_SoBilles.png"
+			}
+		}
+	}
+}

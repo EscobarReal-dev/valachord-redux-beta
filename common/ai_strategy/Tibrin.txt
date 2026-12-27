@@ -1,0 +1,30 @@
+TIB_war_with_empire = {
+	allowed = { original_tag = TIB }
+	
+	enable = {
+		EMP = {
+			owns_state = 254
+		}
+	}
+	abort = {
+		TIB = {
+			controls_state = 254
+		}
+	}
+	
+	ai_strategy = {
+		type = role_ratio
+		id = infantry
+		value = 80
+	}
+	ai_strategy = {
+		type = role_ratio
+		id = marines
+		value = 20
+	}
+	ai_strategy = {
+		type = prepare_for_war
+		id = EMP
+		value = 100
+	}
+}

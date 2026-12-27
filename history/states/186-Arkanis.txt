@@ -1,0 +1,25 @@
+state={
+	id=186
+	name="STATE_186"
+	provinces={
+		12502 12503 12504 12505 12506 12507 12508 12509 12510 12511 12512 
+	}
+	resources = {
+		steel = 25
+	}
+	history = {
+		owner = ORA
+		add_core_of = ORA
+		buildings = {
+			infrastructure = 2
+			dockyard = 1
+			12502 = {
+				naval_base = 3
+			}
+		}
+		victory_points = { 12502 5 }
+	}
+	manpower=356183
+	state_category = rural
+	buildings_max_level_factor=1.000
+}

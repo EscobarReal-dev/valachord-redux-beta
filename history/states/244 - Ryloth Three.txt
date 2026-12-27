@@ -1,0 +1,25 @@
+state = {
+	id = 244
+	name = "STATE_244"
+	provinces = {
+		558 1610 13048 13049 13051 13052 13060 
+	}
+	resources = {
+		
+	}
+	history = {
+		owner = RYE
+		add_core_of = RYE
+		add_core_of = RYL
+		buildings = {
+
+			1610 = {
+				bunker = 2
+			}
+		}
+		victory_points = { 1610 3 }
+	}
+	manpower = 140367
+	state_category = rural
+	buildings_max_level_factor = 1.000
+}

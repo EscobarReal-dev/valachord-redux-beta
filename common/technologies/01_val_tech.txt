@@ -1,0 +1,86 @@
+technologies = {
+	
+	plextrooper_tech = {
+		
+		enable_subunits = {
+			plextrooper
+		}		
+
+		research_cost = 1
+		start_year = 977
+		
+		allow = {
+			always = no
+		}
+	}
+	
+	antarian_ranger_tech = {
+		
+		enable_subunits = {
+			antarian_ranger
+		}		
+
+		research_cost = 1
+		start_year = 977
+		
+		allow = {
+			always = no
+		}
+	}
+	
+	shadowtrooper_tech = {
+		
+		enable_subunits = {
+			shadowtrooper
+		}		
+
+		research_cost = 1
+		start_year = 977
+		
+		allow = {
+			always = no
+		}
+	}
+	
+	stormtrooper_tech = {
+		
+		enable_subunits = {
+			stormtrooper
+		}		
+
+		research_cost = 1
+		start_year = 977
+		
+		allow = {
+			always = no
+		}
+	}
+	
+	clonetrooper_tech = {
+		
+		enable_subunits = {
+			clonetrooper
+		}		
+
+		research_cost = 1
+		start_year = 977
+		
+		allow = {
+			always = no
+		}
+	}
+	
+	darktrooper_tech = {
+		
+		enable_subunits = {
+			darktrooper
+		}		
+
+		research_cost = 1
+		start_year = 977
+		
+		allow = {
+			always = no
+		}
+	}
+}

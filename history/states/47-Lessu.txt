@@ -1,0 +1,29 @@
+state={
+	id=47
+	name="STATE_47"
+	provinces={
+		841 1599 1605 13050 13056 
+	}
+	resources = {
+		steel = 16
+	}
+	history = {
+		owner = RYE
+		add_core_of = RYE
+		add_core_of = RYL
+		buildings = {
+			infrastructure = 2
+			arms_factory = 1
+			industrial_complex = 1
+			air_base = 1
+			1599 = {
+				naval_base = 4
+				coastal_bunker = 3
+			}
+		}
+		victory_points = { 1599 15 }
+	}
+	manpower=12487452
+	state_category=metropolis
+	buildings_max_level_factor=1.000
+}

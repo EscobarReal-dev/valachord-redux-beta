@@ -1,0 +1,35 @@
+# escopo: estado
+KAR_side_controls_state = {
+	CONTROLLER = {
+		OR = {
+			tag = KAR
+			is_in_faction_with = KAR
+			is_subject_of = KAR
+		}
+	}
+}
+MNR_side_controls_state = {
+	CONTROLLER = {
+		OR = {
+			tag = MNR
+			is_in_faction_with = MNR
+			is_subject_of = MNR
+		}
+	}
+}
+KAR_side_controls_kashyyyk = {
+	141 = { KAR_side_controls_state = yes }
+	142 = { KAR_side_controls_state = yes }
+	143 = { KAR_side_controls_state = yes }
+	144 = { KAR_side_controls_state = yes }
+	145 = { KAR_side_controls_state = yes }
+}
+MNR_side_controls_mon_cala = {
+	7 = { MNR_side_controls_state = yes }
+	8 = { MNR_side_controls_state = yes }
+	9 = { MNR_side_controls_state = yes }
+	10 = { MNR_side_controls_state = yes }
+	11 = { MNR_side_controls_state = yes }
+	238 = { MNR_side_controls_state = yes }
+	239 = { MNR_side_controls_state = yes }
+}

@@ -1,0 +1,37 @@
+units = {
+	fleet = {
+		name = "Tibrin Corvette Group"
+		naval_base = 12950 # Tibrina
+		task_force = {
+			name = "Raider One"
+			location = 12950
+		
+			ship = {
+				name = "Seasmoke"
+				definition = destroyer
+				equipment = {
+					ship_hull_light_1 = {
+						amount = 1
+						owner = HUT
+						version_name = "Crusader Class"
+					}
+				}
+			}			
+			
+			ship = {
+				name = "Wandersail"
+				definition = destroyer
+				equipment = {
+					ship_hull_light_1 = {
+						amount = 1
+						owner = HUT
+						version_name = "Crusader Class"
+					}
+				}
+			}
+
+		}			
+		
+	}
+	
+}	

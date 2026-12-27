@@ -1,0 +1,22 @@
+VIE_crush_rebellion = {
+	allowed = {
+		original_tag = VIR
+	}
+	
+	enable = {
+		AND = {
+			country_exists = VIE
+			date > 1004.1.1
+		}
+	}
+	
+	abort = {
+		NOT = { country_exists = VIE }
+	}
+	
+	ai_strategy = {
+		type = conquer
+		id = "VIE"
+		value = 100
+	}
+}

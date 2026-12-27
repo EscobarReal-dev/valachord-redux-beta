@@ -1,0 +1,103 @@
+# DIVISION TEMPLATES
+
+division_template = {
+	name = "Palace Guard"
+	division_names_group = HUTT_ARMY_01
+
+	regiments = {
+		infantry = { x = 0 y = 0 }
+		infantry = { x = 0 y = 1 }
+		infantry = { x = 1 y = 0 }
+		infantry = { x = 1 y = 1 }
+		infantry = { x = 2 y = 0 }
+		infantry = { x = 2 y = 1 }
+	}
+}
+
+
+division_template = {
+	name = "Cutthroat Band"
+	division_names_group = HUTT_ARMY_02
+
+	regiments = {
+		infantry = { x = 0 y = 0 }
+		infantry = { x = 0 y = 1 }
+		infantry = { x = 0 y = 2 }
+	}
+}
+
+division_template = {
+	name = "Gamorrean Company"
+	division_names_group = HUTT_ARMY_03
+
+	regiments = {
+		infantry = { x = 0 y = 0 }
+		infantry = { x = 0 y = 1 }
+		infantry = { x = 1 y = 0 }
+		infantry = { x = 1 y = 1 }
+		infantry = { x = 2 y = 0 }
+	}
+}
+
+
+# DIVISION SPAWNING
+
+units = {
+	division= {
+		name = "Granee Gardo"
+		location = 13031 # Kor Besadii
+		division_template = "Palace Guard"
+		start_experience_factor = 0.5
+		start_equipment_factor = 1.0
+	}
+
+}
+
+units = {
+	division= {
+		name = "Grandio Panchee"
+		location = 13031 # Kor Besadii
+		division_template = "Palace Guard"
+		start_experience_factor = 0.1
+		start_equipment_factor = 1.0
+	}
+
+}
+
+units = {
+	division= {
+		name = "Durga Concern"
+		location = 13034 # Kor Besadii
+		division_template = "Palace Guard"
+		start_experience_factor = 0.2
+		start_equipment_factor = 1.0
+	}
+
+}
+
+
+units = {
+	division= {
+		name = "Wonky Shag-poonyo"
+		location = 13047 # Ylesia
+		division_template = "Cutthroat Band"
+		start_experience_factor = 0.1
+		start_equipment_factor = 1.0
+	}
+
+}
+
+
+instant_effect = {
+
+	add_equipment_production = {
+		equipment = {
+			type = infantry_equipment_1
+			creator = "HUT"
+		}
+		requested_factories = 3
+		progress = 0.1
+		efficiency = 50
+	}
+
+}

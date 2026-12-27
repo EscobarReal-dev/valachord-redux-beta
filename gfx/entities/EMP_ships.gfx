@@ -1,0 +1,141 @@
+objectTypes = {
+	pdxmesh = {
+		name = "imperial_star_destroyer_mesh"
+		file = "gfx/models/units/ships/EMP_star_destroyer.mesh"
+		
+		animation = { id = "idle"			type = "generic_battleship_idle_animation" }
+		animation = { id = "attack"			type = "generic_battleship_attack_animation" }
+		animation = { id = "defend"			type = "generic_battleship_defend_animation" }
+		animation = { id = "damaged_attack"	type = "generic_battleship_attack_animation" }
+		animation = { id = "damaged_defend"	type = "generic_battleship_defend_animation" }
+		animation = { id = "death"			type = "generic_battleship_death_animation" }
+		
+	}
+	pdxmesh = {
+		name = "EMP_victory_mesh"
+		file = "gfx/models/units/ships/victory.mesh"
+		
+		animation = { id = "idle"			type = "generic_battleship_idle_animation" }
+		animation = { id = "attack"			type = "generic_battleship_attack_animation" }
+		animation = { id = "defend"			type = "generic_battleship_defend_animation" }
+		animation = { id = "damaged_attack"	type = "generic_battleship_attack_animation" }
+		animation = { id = "damaged_defend"	type = "generic_battleship_defend_animation" }
+		animation = { id = "death"			type = "generic_battleship_death_animation" }
+		
+	}
+	pdxmesh = {
+		name = "EMP_interdictor_mesh"
+		file = "gfx/models/units/ships/interdictor.mesh"
+		
+		animation = { id = "idle"			type = "generic_battleship_idle_animation" }
+		animation = { id = "attack"			type = "generic_battleship_attack_animation" }
+		animation = { id = "defend"			type = "generic_battleship_defend_animation" }
+		animation = { id = "damaged_attack"	type = "generic_battleship_attack_animation" }
+		animation = { id = "damaged_defend"	type = "generic_battleship_defend_animation" }
+		animation = { id = "death"			type = "generic_battleship_death_animation" }
+		
+	}
+	pdxmesh = {
+		name = "EMP_onager_mesh"
+		file = "gfx/models/units/ships/onager.mesh"
+		
+		animation = { id = "idle"			type = "generic_battleship_idle_animation" }
+		animation = { id = "attack"			type = "generic_battleship_attack_animation" }
+		animation = { id = "defend"			type = "generic_battleship_defend_animation" }
+		animation = { id = "damaged_attack"	type = "generic_battleship_attack_animation" }
+		animation = { id = "damaged_defend"	type = "generic_battleship_defend_animation" }
+		animation = { id = "death"			type = "generic_battleship_death_animation" }
+		
+	}
+	pdxmesh = {
+		name = "EMP_super_star_destroyer_mesh"
+		file = "gfx/models/units/ships/super_star_destroyer.mesh"
+		
+		animation = { id = "idle"			type = "generic_super_heavy_battleship_idle_animation" }
+		animation = { id = "attack"			type = "generic_super_heavy_battleship_attack_animation" }
+		animation = { id = "defend"			type = "generic_super_heavy_battleship_defend_animation" }
+		animation = { id = "damaged_attack"	type = "generic_super_heavy_battleship_attack_animation" }
+		animation = { id = "damaged_defend"	type = "generic_super_heavy_battleship_defend_animation" }
+		animation = { id = "death"			type = "generic_super_heavy_battleship_death_animation" }
+		
+	}
+	pdxmesh = {
+		name = "EMP_gozanti_mesh"
+		file = "gfx/models/units/ships/EMP_gozanti.mesh"
+		
+		animation = { id = "idle"			type = "generic_carrier_idle_animation" }
+		animation = { id = "death"			type = "generic_carrier_death_animation" }
+		animation = { id = "death2"			type = "generic_carrier_death2_animation" }
+	}
+	pdxmesh = {
+		name = "EMP_decimator_mesh"
+		file = "gfx/models/units/ships/EMP_decimator.mesh"
+		
+		animation = { id = "idle"			type = "generic_submarine_idle_animation" }
+		animation = { id = "attack"			type = "generic_submarine_attack_animation" }
+		animation = { id = "defend"			type = "generic_submarine_defend_animation" }
+		animation = { id = "damaged_attack"	type = "generic_submarine_attack_animation" }
+		animation = { id = "damaged_defend"	type = "generic_submarine_defend_animation" }
+		animation = { id = "death"			type = "generic_submarine_death_animation" }
+	}
+	pdxmesh = {
+		name = "EMP_acclamator_mesh"
+		file = "gfx/models/units/ships/EMP_acclamator.mesh"
+		
+		animation = { id = "idle"			type = "generic_carrier_idle_animation" }
+		animation = { id = "death"			type = "generic_carrier_death_animation" }
+		animation = { id = "death2"			type = "generic_carrier_death2_animation" }
+	}
+	pdxmesh = {
+		name = "EMP_carrier_mesh"
+		file = "gfx/models/units/ships/EMP_quasar.mesh"
+		
+		animation = { id = "idle"			type = "generic_carrier_idle_animation" }
+		animation = { id = "death"			type = "generic_carrier_death_animation" }
+		animation = { id = "death2"			type = "generic_carrier_death2_animation" }
+	}
+	pdxmesh = {
+		name = "EMP_light_cruiser_mesh"
+		file = "gfx/models/units/ships/EMP_tartan.mesh"
+		
+		animation = { id = "idle"			type = "generic_light_cruiser_idle_animation" }
+		animation = { id = "attack"			type = "generic_light_cruiser_attack_animation" }
+		animation = { id = "defend"			type = "generic_light_cruiser_defend_animation" }
+		animation = { id = "damaged_attack"	type = "generic_light_cruiser_attack_animation" }
+		animation = { id = "damaged_defend"	type = "generic_light_cruiser_defend_animation" }
+		animation = { id = "death"			type = "generic_light_cruiser_death_animation" }
+	}
+	pdxmesh = {
+		name = "EMP_arquitens_mesh"
+		file = "gfx/models/units/ships/EMP_arquitens.mesh"
+		
+		animation = { id = "idle"			type = "generic_light_cruiser_idle_animation" }
+		animation = { id = "attack"			type = "generic_light_cruiser_attack_animation" }
+		animation = { id = "defend"			type = "generic_light_cruiser_defend_animation" }
+		animation = { id = "damaged_attack"	type = "generic_light_cruiser_attack_animation" }
+		animation = { id = "damaged_defend"	type = "generic_light_cruiser_defend_animation" }
+		animation = { id = "death"			type = "generic_light_cruiser_death_animation" }
+	}
+	pdxmesh = {
+		name = "EMP_gladiator_mesh"
+		file = "gfx/models/units/ships/EMP_gladiator.mesh"
+		
+		animation = { id = "idle"			type = "generic_light_cruiser_idle_animation" }
+		animation = { id = "attack"			type = "generic_light_cruiser_attack_animation" }
+		animation = { id = "defend"			type = "generic_light_cruiser_defend_animation" }
+		animation = { id = "damaged_attack"	type = "generic_light_cruiser_attack_animation" }
+		animation = { id = "damaged_defend"	type = "generic_light_cruiser_defend_animation" }
+		animation = { id = "death"			type = "generic_light_cruiser_death_animation" }
+	}
+	pdxmesh = {
+		name = "EMP_destroyer_mesh"
+		file = "gfx/models/units/ships/EMP_broadside.mesh"
+		
+		animation = { id = "idle"			type = "generic_destroyer_idle_animation" }
+		animation = { id = "attack"			type = "generic_destroyer_attack_animation" }
+		animation = { id = "defend"			type = "generic_destroyer_defend_animation" }
+		animation = { id = "damaged_attack"	type = "generic_destroyer_attack_animation" }
+		animation = { id = "damaged_defend"	type = "generic_destroyer_defend_animation" }
+		animation = { id = "death"			type = "generic_destroyer_death_animation" }
+	}	
+}

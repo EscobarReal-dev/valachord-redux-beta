@@ -1,0 +1,744 @@
+add_namespace = valachord
+
+#Destruction of Alderaan
+news_event = {
+	id = valachord.1
+	title = valachord.1.t
+	desc = valachord.1.d
+	picture = GFX_event_valachord_001
+	
+	
+	is_triggered_only = yes
+	
+	major = yes
+	
+	option = {
+		name = valachord.1.a
+		trigger = {
+			NOT = {
+				TAG = EMP
+				TAG = ALD
+			}
+		}
+	}
+	option = {
+		name = valachord.1.b
+		trigger = { TAG = EMP }
+	}
+	option = {
+		name = valachord.1.c
+		trigger = { TAG = ALD }
+	}
+}
+
+#Mining Incident on Jedha
+news_event = {
+	id = valachord.2
+	title = valachord.2.t
+	desc = valachord.2.d
+	picture = GFX_event_valachord_jedha_KABOOM
+	
+	
+	is_triggered_only = yes
+	
+	major = yes
+	
+	option = {
+		name = valachord.2.a
+		trigger = {
+			NOT = {
+				TAG = EMP
+			}
+		}
+	}
+	option = {
+		name = valachord.2.b
+		trigger = { TAG = EMP }
+	}
+}
+
+#Dissolution of the Senate
+news_event = {
+	id = valachord.3
+	title = valachord.3.t
+	desc = valachord.3.d
+	picture = GFX_event_valachord_palpys_gamble2
+	
+	
+	is_triggered_only = yes
+	
+	major = yes
+	
+	option = {
+		name = valachord.3.a
+		
+		trigger = { TAG = EMP }
+	}
+	option = {
+		name = valachord.3.b
+		trigger = {
+			NOT = {
+				TAG = EMP
+			}
+		}
+	}
+}
+
+#Tarkin Remains
+news_event = {
+	id = valachord.4
+	title = valachord.4.t
+	desc = valachord.4.d
+	picture = GFX_event_valachord_004
+	
+	
+	is_triggered_only = yes
+	
+	option = {
+		name = valachord.4.a
+	}
+}
+
+#Yularen's Ascension
+news_event = {
+	id = valachord.5
+	title = valachord.5.t
+	desc = valachord.5.d
+	picture = GFX_event_valachord_005
+	
+	
+	is_triggered_only = yes
+	
+	major = yes
+	
+	option = {
+		name = valachord.5.a
+		trigger = {
+			NOT = {
+				TAG = EMP
+			}
+		}
+	}
+	option = {
+		name = valachord.5.b
+		trigger = { TAG = EMP }
+	}
+}
+
+#Krennic Promotion
+news_event = {
+	id = valachord.6
+	title = valachord.6.t
+	desc = valachord.6.d
+	picture = GFX_event_valachord_battle_endor_imp
+	
+	
+	is_triggered_only = yes
+	
+	major = yes
+	
+	option = {
+		name = valachord.6.a
+		trigger = {
+			NOT = {
+				TAG = EMP
+			}
+		}
+	}
+	option = {
+		name = valachord.6.b
+		trigger = { TAG = EMP }
+	}
+}
+
+#Battle of Endor -- IMPERIAL VICTORY
+news_event = {
+	id = valachord.7
+	title = valachord.7.t
+	desc = valachord.7.d
+	picture = GFX_event_valachord_battle_endor_imp
+	
+	
+	is_triggered_only = yes
+	
+	major = yes
+	
+	option = {
+		name = valachord.7.a
+		trigger = { TAG = EMP }
+	}
+	option = {
+		name = valachord.7.b
+		trigger = {
+			NOT = {
+				TAG = EMP
+			}
+		}
+	}
+}
+
+#Battle of Endor -- REBEL VICTORY
+news_event = {
+	id = valachord.8
+	title = valachord.8.t
+	desc = valachord.8.d
+	picture = GFX_event_endor
+	
+	
+	is_triggered_only = yes
+	
+	major = yes
+	
+	option = {
+		name = valachord.8.a
+		trigger = { TAG = EMP }
+	}
+	option = {
+		name = valachord.8.b
+		trigger = {
+			NOT = {
+				TAG = EMP
+			}
+		}
+	}
+}
+
+#Thrawn Seizes Control
+news_event = {
+	id = valachord.9
+	title = valachord.9.t
+	desc = valachord.9.d
+	picture = GFX_event_thrawn_control
+	
+	
+	is_triggered_only = yes
+	
+	major = yes
+	
+	option = {
+		name = valachord.9.a
+		trigger = {
+			NOT = {
+				TAG = EMP
+			}
+		}
+	}
+	option = {
+		name = valachord.9.b
+		trigger = { TAG = EMP }
+	}
+}
+
+#Arrest of Tarkin
+news_event = {
+	id = valachord.10
+	title = valachord.10.t
+	desc = valachord.10.d
+	picture = GFX_event_tarkin_arrest
+	
+	
+	is_triggered_only = yes
+	
+	major = yes
+	
+	option = {
+		name = valachord.10.a
+		trigger = {
+			NOT = {
+				TAG = EMP
+			}
+		}
+	}
+	option = {
+		name = valachord.10.b
+		trigger = { TAG = EMP }
+	}
+}
+
+#Tarkin Allies with Yularen
+news_event = {
+	id = valachord.11
+	title = valachord.11.t
+	desc = valachord.11.d
+	picture = GFX_event_valachord_009
+	
+	is_triggered_only = yes
+	
+	major = yes
+	
+	option = {
+		name = valachord.11.a
+		trigger = {
+			NOT = {
+				TAG = EMP
+			}
+		}
+	}
+	option = {
+		name = valachord.11.b
+		trigger = { TAG = EMP }
+	}
+}
+
+#Discovery of Project Stardust
+news_event = {
+	id = valachord.12
+	title = valachord.12.t
+	desc = valachord.12.d
+	picture = GFX_event_valachord_discovery_stardust
+	
+	is_triggered_only = yes
+	
+	major = yes
+	
+	immediate = {
+		hidden_effect = {
+			add_named_threat = {
+				threat = 10
+				name = EMP_stardust_discovered
+			}
+		}
+	}
+	
+	option = {
+		name = valachord.12.a
+		trigger = {
+			NOT = {
+				tag = EMP
+			}
+		}
+	}
+	option = {
+		name = valachord.12.b
+		trigger = { tag = EMP }
+	}
+}
+
+#Confrontation in the Senate
+news_event = {
+	id = valachord.13
+	title = valachord.13.t
+	desc = valachord.13.d
+	picture = GFX_event_valachord_senate_confrontation
+	
+	is_triggered_only = yes
+	
+	major = yes
+	
+	option = {
+		name = valachord.13.a
+		trigger = {
+			NOT = {
+				TAG = EMP
+			}
+		}
+	}
+	option = {
+		name = valachord.13.b
+		trigger = { TAG = EMP }
+	}
+}
+
+#Battle of Yavin
+news_event = {
+	id = valachord.14
+	title = valachord.14.t
+	desc = valachord.14.d
+	picture = GFX_event_battle_of_yavin
+	
+	is_triggered_only = yes
+	
+	major = yes
+	
+	immediate = {
+		hidden_effect = {
+			EMP = {
+				retire_character = EMP_wilhuff_tarkin
+				promote_character = EMP_sheev_palpatine
+			}
+			# se o Tarkin ainda estava na Outer Rim, sai de la tambem
+			if = {
+				limit = {
+					country_exists = ORA
+					ORA = { has_character = ORA_wilhuff_tarkin }
+				}
+				ORA = {
+					if = {
+						limit = { has_country_leader = { character = ORA_wilhuff_tarkin ruling_only = yes } }
+						retire_character = ORA_wilhuff_tarkin
+						add_country_leader_role = {
+							character = ORA_ardus_kaine
+							promote_leader = yes
+							country_leader = {
+								ideology = tarkin_doctrine
+								traits = {  }
+							}
+						}
+					}
+					else = {
+						retire_character = ORA_wilhuff_tarkin
+					}
+				}
+			}
+		}
+	}
+	
+	option = {
+		name = valachord.14.a
+		trigger = {
+			NOT = {
+				TAG = EMP
+			}
+		}
+	}
+	option = {
+		name = valachord.14.b
+		trigger = { TAG = EMP }
+	}
+}
+
+#Ghorman Shipping Lanes Debate
+news_event = {
+	id = valachord.15
+	title = valachord.15.t
+	desc = valachord.15.d
+	picture = GFX_event_valachord_011
+	
+	is_triggered_only = yes
+	
+	major = yes
+	
+	option = {
+		name = valachord.15.a
+		trigger = {
+			NOT = {
+				OR = {
+					TAG = EMP
+					is_puppet_of = EMP
+				}
+			}
+		}
+	}
+	option = {
+		name = valachord.15.b
+		trigger = { OR = { TAG = EMP is_puppet_of = EMP }  }
+	}
+}
+
+#Imperial defeat on Mimban
+news_event = {
+	id = valachord.16
+	title = valachord.16.t
+	desc = valachord.16.d
+	picture = GFX_event_valachord_010
+	
+	is_triggered_only = yes
+	
+	major = yes
+	
+	option = {
+		name = valachord.16.a
+		trigger = {
+			NOT = {
+				OR = {
+					TAG = EMP
+					is_puppet_of = EMP
+				}
+			}
+		}
+	}
+	option = {
+		name = valachord.16.b
+		trigger = { OR = { TAG = EMP is_puppet_of = EMP }  }
+	}
+}
+
+#Aldhani Heist
+news_event = {
+	id = valachord.17
+	title = valachord.17.t
+	desc = valachord.17.d
+	picture = GFX_event_valachord_aldhani
+	
+	is_triggered_only = yes
+	
+	major = yes
+	
+	option = {
+		name = valachord.17.a
+		trigger = {
+			NOT = {
+				OR = {
+					TAG = EMP
+					is_puppet_of = EMP
+				}
+			}
+		}
+	}
+	option = {
+		name = valachord.17.b
+		trigger = { OR = { TAG = EMP is_puppet_of = EMP }  }
+	}
+}
+
+#Fall of Coruscant
+news_event = {
+	id = valachord.18
+	title = valachord.18.t
+	desc = valachord.18.d
+	picture = GFX_event_liberation_of_coruscant
+	
+	fire_only_once = yes
+	
+	trigger = {
+		2 = { NOT = { is_controlled_by = EMP } }
+		3 = { NOT = { is_controlled_by = EMP } }
+		4 = { NOT = { is_controlled_by = EMP } }
+		5 = { NOT = { is_controlled_by = EMP } }
+		6 = { NOT = { is_controlled_by = EMP } }
+		
+		2 = { is_owned_by = EMP }
+		3 = { is_owned_by = EMP }
+		4 = { is_owned_by = EMP }
+		5 = { is_owned_by = EMP }
+		6 = { is_owned_by = EMP }
+		EMP = { has_war_with = ALD }
+	}
+	
+	major = yes
+	
+	option = {
+		name = valachord.18.a
+	}
+}
+
+#Fall of Kuat
+news_event = {
+	id = valachord.19
+	title = valachord.19.t
+	desc = valachord.19.d
+	picture = GFX_event_generic_planet_fall
+	
+	fire_only_once = yes
+	
+	trigger = {
+		82 = { NOT = { is_controlled_by = EMP } }
+		83 = { NOT = { is_controlled_by = EMP } }
+		84 = { NOT = { is_controlled_by = EMP } }
+		85 = { NOT = { is_controlled_by = EMP } }
+		86 = { NOT = { is_controlled_by = EMP } }
+		87 = { NOT = { is_controlled_by = EMP } }
+		88 = { NOT = { is_controlled_by = EMP } }
+		89 = { NOT = { is_controlled_by = EMP } }
+		
+		82 = { is_owned_by = EMP }
+		83 = { is_owned_by = EMP }
+		84 = { is_owned_by = EMP }
+		85 = { is_owned_by = EMP }
+		86 = { is_owned_by = EMP }
+		87 = { is_owned_by = EMP }
+		88 = { is_owned_by = EMP }
+		89 = { is_owned_by = EMP }
+		EMP = { has_war_with = ALD }
+	}
+	
+	major = yes
+	
+	option = {
+		name = valachord.19.a
+	}
+}
+
+#Fall of Naboo (Hidden)
+news_event = {
+	id = valachord.20
+	title = valachord.20.t
+	desc = valachord.20.d
+	picture = GFX_event_generic_planet_fall
+	
+	fire_only_once = yes
+	
+	trigger = {
+		37 = { NOT = { is_owned_by = EMP } }
+		38 = { NOT = { is_owned_by = EMP } }
+		39 = { NOT = { is_owned_by = EMP } }
+		
+		NAB = { exists = no }
+	}
+	
+	hidden = yes
+	fire_only_once = yes
+	
+	immediate = {
+		EMP = {
+			news_event = {
+				id = valachord.21
+			}
+		}
+		ALD = {
+			news_event = {
+				id = valachord.21
+			}
+		}
+	}
+}
+
+#Fall of Naboo
+news_event = {
+	id = valachord.21
+	title = valachord.21.t
+	desc = valachord.21.d
+	picture = GFX_event_battle_of_naboo
+	
+	fire_only_once = yes
+	
+	is_triggered_only = yes
+	fire_only_once = yes
+	
+	option = {
+		name = valachord.21.a
+		trigger = { OR = { TAG = EMP is_puppet_of = EMP }  }
+	}
+	option = {
+		name = valachord.21.b
+		trigger = { TAG = ALD  }
+	}
+}
+
+#Fall of Hoth (Hidden)
+news_event = {
+	id = valachord.22
+	title = valachord.22.t
+	desc = valachord.22.d
+	picture = GFX_report_event_fall_of_hoth
+	
+	trigger = {
+		OR = {
+			AND = {
+				16 = { is_owned_by = EMP }
+				17 = { is_owned_by = EMP }
+			}
+			AND = {
+				16 = {is_controlled_by = EMP }
+				17 = {is_controlled_by = EMP }
+			}
+		}
+	}
+	
+	hidden = yes
+	fire_only_once = yes
+	
+	immediate = {
+		hidden_effect = {
+			EMP = {
+				news_event = {
+					id = valachord.23
+				}
+			}
+			ALD = {
+				news_event = {
+					id = valachord.23
+				}
+			}
+		}
+	}
+}
+
+#Fall of Hoth
+news_event = {
+	id = valachord.23
+	title = valachord.23.t
+	desc = valachord.23.d
+	picture = GFX_report_event_fall_of_hoth
+	
+	fire_only_once = yes
+	
+	is_triggered_only = yes
+	fire_only_once = yes
+	
+	trigger = {
+		
+	}
+	
+	option = {
+		name = valachord.19.a
+	}
+}
+
+#Fall of Kamino
+news_event = {
+	id = valachord.24
+	title = valachord.24.t
+	desc = valachord.24.d
+	picture = GFX_event_battle_of_kamino
+	
+	fire_only_once = yes
+	
+	trigger = {
+		149 = { is_owned_by = KOT }
+		150 = { is_owned_by = KOT }
+		151 = { is_owned_by = KOT }
+		152 = { is_owned_by = KOT }
+	}
+	
+	major = yes
+	fire_only_once = yes
+	
+	option = {
+		name = valachord.24.a
+		trigger = { NOT = { OR = { TAG = EMP is_puppet_of = EMP } } }
+	}
+	option = {
+		name = valachord.24.b
+		trigger = { OR = { TAG = EMP is_puppet_of = EMP }  }
+	}
+}
+
+#Selkath Uprising
+news_event = {
+	id = valachord.25
+	title = valachord.25.t
+	desc = valachord.25.d
+	picture = GFX_event_battle_of_kamino
+	
+	is_triggered_only = yes
+	major = yes
+	fire_only_once = yes
+	
+	option = {
+		name = valachord.25.a
+		trigger = { NOT = { OR = { TAG = EMP is_puppet_of = EMP } } }
+	}
+	option = {
+		name = valachord.25.b
+		trigger = { OR = { TAG = EMP is_puppet_of = EMP }  }
+	}
+}
+
+#Denounce Senator Taa
+news_event = {
+	id = valachord.26
+	title = valachord.26.t
+	desc = valachord.26.d
+	picture = GFX_event_senator_taa
+	
+	is_triggered_only = yes
+	major = yes
+	
+	option = {
+		name = valachord.26.a
+		if = {
+			limit = {
+				tag = RYL
+			}
+			add_stability = -0.15
+			add_political_power = -100
+			add_war_support = 0.05
+		}
+		trigger = { NOT = { OR = { TAG = EMP is_puppet_of = EMP } } }
+	}
+	option = {
+		name = valachord.26.b
+		trigger = { OR = { TAG = EMP is_puppet_of = EMP }  }
+	}
+}

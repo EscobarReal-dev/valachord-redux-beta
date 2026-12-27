@@ -1,0 +1,6 @@
+spriteTypes = {
+	spriteType = {
+		name = "GFX_sp_medium_deflector_shields"
+		texturefile = "gfx/interface/special_project/project_icons/sp_medium_deflector_shields.dds"
+	}
+}

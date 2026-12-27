@@ -1,0 +1,3 @@
+
+graphical_culture = rebel_gfx
+graphical_culture_2d = rebel_2d

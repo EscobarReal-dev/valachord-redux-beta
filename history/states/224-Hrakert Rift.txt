@@ -1,0 +1,29 @@
+
+state={
+	id=224
+	name="STATE_224"
+
+	state_category = rural
+
+	history={
+		owner = MAA
+		add_core_of = MAA
+		buildings = {
+			infrastructure = 2
+			air_base = 1
+			industrial_complex = 2
+
+			1521 = { supply_node = 1 }
+
+		}
+
+		victory_points = { 1521 8 }
+
+	}
+	provinces={
+		517 584 686 1521 1538 1554 12626 
+	}
+	manpower=1200032
+	buildings_max_level_factor=1.000
+	local_supplies=0.000
+}

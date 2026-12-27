@@ -1,0 +1,84 @@
+# battleships da frota de MNR_mon_calamari_fleet. Mesmos numeros do ship_hull_heavy_2.
+# NENHUMA tech libera este casco, de proposito: assim o design nao pode ser mudado.
+equipments = {
+	ship_hull_mc75 = {
+		year = 995
+
+		archetype = ship_hull_heavy
+		priority = 1500
+		visual_level = 1
+		module_slots = {
+			fixed_ship_battery_slot = {
+				required = yes
+				allowed_module_categories = { ship_heavy_battery }
+			}
+			fixed_ship_anti_air_slot = {
+				required = yes
+				allowed_module_categories = { ship_anti_air }
+			}
+			fixed_ship_fire_control_system_slot = {
+				required = yes
+				allowed_module_categories = { ship_fire_control_system }
+			}
+			fixed_ship_radar_slot = {
+				required = yes
+				allowed_module_categories = { ship_radar }
+			}
+			fixed_ship_engine_slot = {
+				required = yes
+				allowed_module_categories = { heavy_ship_engine }
+			}
+			fixed_ship_secondaries_slot = {
+				required = yes
+				allowed_module_categories = { ship_dp_secondaries }
+			}
+			fixed_ship_armor_slot = {
+				required = yes
+				allowed_module_categories = { ship_heavy_armor }
+			}
+			front_1_custom_slot = {
+				required = yes
+				allowed_module_categories = { ship_anti_air }
+			}
+			mid_1_custom_slot = {
+				required = yes
+				allowed_module_categories = { ship_airplane_launcher }
+			}
+			mid_2_custom_slot = {
+				required = yes
+				allowed_module_categories = { ship_airplane_launcher }
+			}
+			rear_1_custom_slot = {
+				required = yes
+				allowed_module_categories = { ship_heavy_battery }
+			}
+		}
+		default_modules = {
+			fixed_ship_battery_slot = ship_heavy_battery_2
+			fixed_ship_anti_air_slot = ship_anti_air_2
+			fixed_ship_fire_control_system_slot = ship_fire_control_system_2
+			fixed_ship_radar_slot = ship_radar_2
+			fixed_ship_engine_slot = heavy_ship_engine_2
+			fixed_ship_secondaries_slot = dp_ship_secondaries_1
+			fixed_ship_armor_slot = ship_armor_mon_calamari_shields
+			front_1_custom_slot = ship_anti_air_2
+			mid_1_custom_slot = ship_airplane_launcher_1
+			mid_2_custom_slot = ship_airplane_launcher_1
+			rear_1_custom_slot = ship_heavy_battery_2
+		}
+		naval_range = 3500
+		naval_dominance_factor = 350
+		max_strength = 370
+		carrier_size = 10 # hangar embutido: 100 aeronaves
+		reliability = 0.85
+		fuel_consumption = 67
+		naval_speed = 22
+		build_cost_ic = 3400
+		resources = {
+			steel = 3
+			chromium = 1
+		}
+
+		manpower = 4300
+	}
+}

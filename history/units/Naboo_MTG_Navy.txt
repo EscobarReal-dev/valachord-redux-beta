@@ -1,0 +1,70 @@
+units = {
+	fleet = {
+		name = "Bravo Squadron"
+		naval_base = 400
+		task_force = {
+			name = "Bravo Squadron"
+			location = 400
+			
+			ship = {
+				name = "Tarpal"
+				definition = light_cruiser
+				equipment = {
+					ship_hull_cruiser_1 = {
+						amount = 1
+						owner = NAB
+						version_name = "Pelta Class"
+					}
+				}
+			}
+			ship = {
+				name = "Bibble"
+				definition = light_cruiser
+				equipment = {
+					ship_hull_cruiser_1 = {
+						amount = 1
+						owner = NAB
+						version_name = "Pelta Class"
+					}
+				}
+			}
+			ship = {
+				name = "Alpha"
+				definition = destroyer
+				equipment = {
+					ship_hull_light_2 = {
+						amount = 1
+						owner = NAB
+						version_name = "Hammerhead Corvette"
+					}
+				}
+			}
+			ship = {
+				name = "Bravo"
+				definition = destroyer
+				equipment = {
+					ship_hull_light_2 = {
+						amount = 1
+						owner = NAB
+						version_name = "Hammerhead Corvette"
+					}
+				}
+			}
+			ship = {
+				name = "Delta"
+				definition = destroyer
+				equipment = {
+					ship_hull_light_2 = {
+						amount = 1
+						owner = NAB
+						version_name = "Hammerhead Corvette"
+					}
+				}
+			}
+		}
+	}
+}
+
+instant_effect = {
+	
+}

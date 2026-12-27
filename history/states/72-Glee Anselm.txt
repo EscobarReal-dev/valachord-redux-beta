@@ -1,0 +1,26 @@
+state={
+	id=72
+	name="STATE_72"
+	provinces={
+		83 375 534 591 685 965 1023 1042 1053 1241 1242 1254 1262 
+	}
+	history = {
+		owner = WIL
+		add_core_of = WIL
+		victory_points = { 1262 10 }
+		victory_points = { 1241 5 }
+		victory_points = { 1053 1 }
+		buildings = {
+			infrastructure = 3
+			industrial_complex = 3
+			dockyard = 1
+			1262 = {
+				naval_base = 2
+				coastal_bunker = 1
+			}
+		}
+	}
+	manpower=7648123
+	state_category=city
+	buildings_max_level_factor=1.000
+}

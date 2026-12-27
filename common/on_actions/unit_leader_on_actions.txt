@@ -1,0 +1,97 @@
+on_actions = {
+	
+	#Tibrin Bariodship
+	on_army_leader_won_combat = {
+		effect = {
+			if = {
+				limit = {
+					set_temp_variable = { chance = 0.005 }
+					set_temp_variable = { factor = 1.0 }
+					multiply_temp_variable = { chance = factor }
+					check_variable = { random < chance }
+					ROOT = {
+						tag = TIB
+					}
+					NOT = { has_trait = bariod }
+					NOT = { has_trait = cariod }
+					NOT = { has_trait = viscariod }
+					NOT = { has_trait = mariod }
+					skill > 2
+				}
+				add_unit_leader_trait = bariod
+				
+				unit_leader_event = { id = tibrin_ennobling.1 }
+			}
+		}
+	}
+	
+	#Tibrin Cariodship
+	on_army_leader_won_combat = {
+		effect = {
+			if = {
+				limit = {
+					set_temp_variable = { chance = 0.001 }
+					set_temp_variable = { factor = 1.0 }
+					multiply_temp_variable = { chance = factor }
+					check_variable = { random < chance }
+					has_trait = bariod
+					ROOT = {
+						tag = TIB
+					}
+					skill > 2
+				}
+				add_unit_leader_trait = cariod
+				remove_unit_leader_trait = bariod
+				
+				unit_leader_event = { id = tibrin_ennobling.2 }
+			}
+		}
+	}
+	
+	#Tibrin Viscariodship
+	on_army_leader_won_combat = {
+		effect = {
+			if = {
+				limit = {
+					set_temp_variable = { chance = 0.001 }
+					set_temp_variable = { factor = 1.0 }
+					multiply_temp_variable = { chance = factor }
+					check_variable = { random < chance }
+					has_trait = cariod
+					ROOT = {
+						tag = TIB
+					}
+					skill > 3
+				}
+				add_unit_leader_trait = viscariod
+				remove_unit_leader_trait = cariod
+				
+				unit_leader_event = { id = tibrin_ennobling.3 }
+			}
+		}
+	}
+	
+	#Tibrin Mariodship
+	on_army_leader_won_combat = {
+		effect = {
+			if = {
+				limit = {
+					set_temp_variable = { chance = 0.001 }
+					set_temp_variable = { factor = 1.0 }
+					multiply_temp_variable = { chance = factor }
+					check_variable = { random < chance }
+					has_trait = cariod
+					ROOT = {
+						tag = TIB
+					}
+					skill > 3
+				}
+				add_unit_leader_trait = mariod
+				remove_unit_leader_trait = viscariod
+				
+				unit_leader_event = { id = tibrin_ennobling.4 }
+			}
+		}
+	}
+	
+}

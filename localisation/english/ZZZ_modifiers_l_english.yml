@@ -1,0 +1,12 @@
+﻿l_english:
+ republican_drift:0 "Daily Republican Support"
+ radical_drift:0 "Daily Radical Support"
+ imperial_drift:0 "Daily Imperial Support"
+ radical_acceptance:0 "Acceptance of Radical Diplomacy"
+ republican_acceptance:0 "Acceptance of Republican Diplomacy"
+ imperial_acceptance:0 "Acceptance of Imperial Diplomacy"
+ 
+ VALA_friendship:0 "Friendship"
+ 
+ modifier_experience_gain_dreadnought_training_factor:0 "Dreadnought Training Experience Gain"
+ modifier_experience_gain_dreadnought_combat_factor:0 "Dreadnought Combat Experience Gain"

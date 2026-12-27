@@ -1,0 +1,193 @@
+spriteTypes = {
+	SpriteType = {
+		name = "GFX_goal_partisans_symbol"
+		texturefile = "gfx/interface/goals/Partisans_Symbol.png"
+	}
+	SpriteType = {
+		name = "GFX_goal_dreamers_in_the_dark"
+		texturefile = "gfx/interface/goals/Dreamers_in_the_Dark.png"
+	}
+	SpriteType = {
+		name = "GFX_goal_angels_in_the_stars"
+		texturefile = "gfx/interface/goals/Angels_in_the_Stars.png"
+	}
+	SpriteType = {
+		name = "GFX_goal_rapid_relocation_techniques"
+		texturefile = "gfx/interface/goals/Rapid_Relocation_Techniques.png"
+	}
+	SpriteType = {
+		name = "GFX_goal_struggle_unrelenting"
+		texturefile = "gfx/interface/goals/A_Struggle_Unrelenting.png"
+	}
+	SpriteType = {
+		name = "GFX_goal_holy_city_defenders"
+		texturefile = "gfx/interface/goals/Holy_City_Defenders.png"
+	}
+	SpriteType = {
+		name = "GFX_goal_forces_guidance"
+		texturefile = "gfx/interface/goals/The_Forces_Guidance.png"
+	}			
+	SpriteType = {
+		name = "GFX_goal_kyber_container"
+		texturefile = "gfx/interface/goals/Kyber_Surveillance.png"
+	}	
+	SpriteType = {
+		name = "GFX_goal_generic_isd_raid"
+		texturefile = "gfx/interface/goals/Generic_ISD_Raid.png"
+	}		
+	SpriteType = {
+		name = "GFX_goal_where_onderon_lies"
+		texturefile = "gfx/interface/goals/Where_Onderon_Lies.png"
+	}				
+	SpriteType = {
+		name = "GFX_goal_fall_upon_naboo"
+		texturefile = "gfx/interface/goals/Fall_Upon_Naboo.png"
+	}			
+	SpriteType = {
+		name = "GFX_goal_professional_insurgency"
+		texturefile = "gfx/interface/goals/Professional_Insurgency.png"
+	}				
+	SpriteType = {
+		name = "GFX_goal_onderon_reborn"
+		texturefile = "gfx/interface/goals/Befriend_Onderon.png"
+	}			
+	SpriteType = {
+		name = "GFX_goal_partisans_alliance"
+		texturefile = "gfx/interface/goals/Partisan_Alliance.png"
+	}			
+	SpriteType = {
+		name = "GFX_goal_friction_in_the_air"
+		texturefile = "gfx/interface/goals/Friction_in_the_Air.png"
+	}			
+	SpriteType = {
+		name = "GFX_goal_underground_weapon_fabricators"
+		texturefile = "gfx/interface/goals/Underground_Weapon_Fabricators.png"
+	}		
+	SpriteType = {
+		name = "GFX_goal_saw_yes"
+		texturefile = "gfx/interface/goals/Saw_Yes.png"
+	}		
+	SpriteType = {
+		name = "GFX_goal_saw_no"
+		texturefile = "gfx/interface/goals/Saw_No.png"
+	}		
+	SpriteType = {
+		name = "GFX_goal_faos_station_attack"
+		texturefile = "gfx/interface/goals/Faos_Station_Attack.png"
+	}		
+	SpriteType = {
+		name = "GFX_goal_strike_on_jalindi"
+		texturefile = "gfx/interface/goals/Strike_on_Jalindi.png"
+	}		
+	SpriteType = {
+		name = "GFX_goal_angels_squadrons"
+		texturefile = "gfx/interface/goals/Angel_Squadrons.png"
+	}		
+	SpriteType = {
+		name = "GFX_goal_onderonian_training"
+		texturefile = "gfx/interface/goals/Onderonian_Training.png"
+	}	
+	SpriteType = {
+		name = "GFX_goal_a_sisters_wish"
+		texturefile = "gfx/interface/goals/A_Sisters_Wish.png"
+	}	
+	SpriteType = {
+		name = "GFX_goal_rallying_the_guardians"
+		texturefile = "gfx/interface/goals/Rallying_the_Guardians.png"
+	}	
+	SpriteType = {
+		name = "GFX_goal_integrate_jedhas_resistance"
+		texturefile = "gfx/interface/goals/Integrate_Jedhas_Resistance.png"
+	}			
+	### reusable generics ###
+	SpriteType = {
+		name = "GFX_goal_squadron_up"
+		texturefile = "gfx/interface/goals/Squadron_Up.png"
+	}	
+	SpriteType = {
+		name = "GFX_goal_know_no_tyrants"
+		texturefile = "gfx/interface/goals/Know_No_Tyrants.png"
+	}		
+	SpriteType = {
+		name = "GFX_goal_summon_galactic_volunteers"
+		texturefile = "gfx/interface/goals/Summon_Galactic_Volunteers.png"
+	}			
+	SpriteType = {
+		name = "GFX_goal_fanatical_cause"
+		texturefile = "gfx/interface/goals/Fanatical_Cause.png"
+	}	
+	SpriteType = {
+		name = "GFX_goal_more_than_ad_hoc"
+		texturefile = "gfx/interface/goals/More_than_Ad_Hoc.png"
+	}
+	SpriteType = {
+		name = "GFX_goal_gunship_horde"
+		texturefile = "gfx/interface/goals/Gunship_Horde.png"
+	}	
+	SpriteType = {
+		name = "GFX_goal_gererra_forever"
+		texturefile = "gfx/interface/goals/Gererra_Forever.png"
+	}	
+	SpriteType = {
+		name = "GFX_goal_jeosyn_recruiting"
+		texturefile = "gfx/interface/goals/Jeosyn_Recruiting.png"
+	}	
+
+	### OLD PAR TREE ICONS ###
+
+	SpriteType = {
+		name = "GFX_goal_underground_recruitment"
+		texturefile = "gfx/interface/goals/Underground_Recruitment.png"
+	}
+	SpriteType = {
+		name = "GFX_goal_urban_terror_campaigns"
+		texturefile = "gfx/interface/goals/Urban_Terror_Campaigns.png"
+	}
+	SpriteType = {
+		name = "GFX_goal_dissect_imperial_equipment"
+		texturefile = "gfx/interface/goals/Dissect_Imperial_Equipment.png"
+	}
+	SpriteType = {
+		name = "GFX_goal_fortress_gut"
+		texturefile = "gfx/interface/goals/Fortress_Gut.png"
+	}
+
+	### SPIRITS ### 
+
+	SpriteType = {
+		name = "GFX_idea_clarity_of_purpose"
+		texturefile = "gfx/interface/ideas/PAR/Clarity_of_Purpose.png"
+	}			
+	SpriteType = {
+		name = "GFX_idea_cavern_angels"
+		texturefile = "gfx/interface/ideas/PAR/Cavern_Angels.png"
+	}
+	SpriteType = {
+		name = "GFX_idea_onderonian_roots"
+		texturefile = "gfx/interface/ideas/PAR/Onderonian_Roots.png"
+	}
+	SpriteType = {
+		name = "GFX_idea_first_guerillas"
+		texturefile = "gfx/interface/ideas/PAR/First_Guerillas.png"
+	}
+	SpriteType = {
+		name = "GFX_idea_steelas_dream"
+		texturefile = "gfx/interface/ideas/PAR/Steelas_Dream.png"
+	}
+	SpriteType = {
+		name = "GFX_idea_guardians_of_the_whills"
+		texturefile = "gfx/interface/ideas/PAR/Guardians_Of_The_Whills.png"
+	}			
+	SpriteType = {
+		name = "GFX_idea_first_among_rebellion"
+		texturefile = "gfx/interface/ideas/PAR/First_Among_Rebellion.png"
+	}			
+	SpriteType = {
+		name = "GFX_idea_gerrera_forever"
+		texturefile = "gfx/interface/ideas/PAR/Gererra_Forever.png"
+	}		
+	spriteType = {
+		name = "GFX_idea_mended_fracture"
+		texturefile = "gfx/interface/ideas/PAR/Mended_Fracture.png"
+	}		
+}

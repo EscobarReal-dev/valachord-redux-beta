@@ -1,0 +1,82 @@
+units = {
+	fleet = {
+		name = "Bravo Squadron"
+		naval_base = 136
+		task_force = {
+			name = "Bravo Squadron"
+			location = 136
+			
+			ship = {
+				name = "Verteidiger"
+				definition = heavy_cruiser
+				equipment = {
+					ship_hull_cruiser_2 = {
+						amount = 1
+						owner = CRL
+						version_name = "Dreadnought-Class Heavy Cruiser"
+					}
+				}
+			}
+			ship = {
+				name = "Flammen"
+				definition = heavy_cruiser
+				equipment = {
+					ship_hull_cruiser_2 = {
+						amount = 1
+						owner = CRL
+						version_name = "Dreadnought-Class Heavy Cruiser"
+					}
+				}
+			}
+			ship = {
+				name = "Schlingpflanze"
+				definition = heavy_cruiser
+				equipment = {
+					ship_hull_cruiser_2 = {
+						amount = 1
+						owner = CRL
+						version_name = "Dreadnought-Class Heavy Cruiser"
+					}
+				}
+			}
+			ship = {
+				name = "Befreier"
+				definition = heavy_cruiser
+				equipment = {
+					ship_hull_cruiser_2 = {
+						amount = 1
+						owner = CRL
+						version_name = "Dreadnought-Class Heavy Cruiser"
+					}
+				}
+			}
+			ship = {
+				name = "Rächer"
+				definition = heavy_cruiser
+				equipment = {
+					ship_hull_cruiser_2 = {
+						amount = 1
+						owner = CRL
+						version_name = "Dreadnought-Class Heavy Cruiser"
+					}
+				}
+			}
+			ship = {
+				name = "Brüste"
+				definition = heavy_cruiser
+				pride_of_the_fleet = yes
+				equipment = {
+					ship_hull_cruiser_2 = {
+						amount = 1
+						owner = CRL
+						version_name = "Dreadnought-Class Heavy Cruiser"
+					}
+				}
+			}
+		}
+	}
+}
+
+instant_effect = {
+	
+}

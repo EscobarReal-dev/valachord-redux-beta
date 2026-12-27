@@ -1,0 +1,49 @@
+ideas = {
+
+	country = {
+		last_of_the_republic = {
+			name = last_of_the_republic
+			allowed = {
+				always = no
+			}
+			
+			allowed_civil_war = {
+				always = no
+			}
+			
+			removal_cost = -1
+			
+			picture = last_of_republic
+			
+			modifier = {
+				republican_acceptance = 35
+				opinion_gain_monthly_same_ideology_factor = 0.2
+				lend_lease_tension = -0.2
+				surrender_limit = 0.1 # 80% base + 10% = capitula com 90% perdido
+			}
+		}
+		
+		liberation_army = {
+			name = liberation_army
+			allowed = {
+				always = no
+			}
+			
+			allowed_civil_war = {
+				always = no
+			}
+			
+			removal_cost = -1
+			
+			picture = liberation_army
+			
+			modifier = {
+				required_garrison_factor = -0.2
+				resistance_activity = -0.2
+				army_core_defence_factor = 0.2
+				weekly_manpower = 250
+			}
+		}		
+		
+	}
+}

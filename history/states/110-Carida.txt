@@ -1,0 +1,28 @@
+state={
+	id=110
+	name="STATE_110"
+	provinces={
+		56 304 516 545 549 923 925 927 999 1305 1315 
+	}
+	history = {
+		owner = ORA
+		buildings = {
+			infrastructure = 2
+			industrial_complex = 2
+			1305 = {
+				naval_base = 4
+				coastal_bunker = 2
+			}
+			air_base = 3
+			radar_station = 1
+		}
+		victory_points = { 1305 5 }
+		victory_points = { 56 1 }
+	}
+	resources = {
+		aluminium = 11
+	}
+	manpower=4452873
+	state_category=large_city
+	buildings_max_level_factor=1.000
+}

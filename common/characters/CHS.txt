@@ -1,0 +1,52 @@
+characters = {
+	CHS_nine_ruling_families = {
+		name = "Nine Ruling Families"
+		portraits = {
+			civilian = {
+				large = "gfx/leaders/CHS/Ruling_Families.png"
+			}
+		}
+		country_leader = {
+			desc = "POLITICS_RULING_FAMILIES_DESC"
+			ideology = oligarchy
+		}
+	}
+	CHS_aralani = {
+		navy_leader = {
+			traits = { navy_career_officer bold emp_captain }
+			skill = 3
+			attack_skill = 3
+			defense_skill = 3
+			maneuvering_skill = 2
+			coordination_skill = 3
+		}
+		name = "Ar'alani"
+		gender = female
+		portraits = {
+			navy = {
+				large = "gfx/leaders/CHS/ArAlani.png"
+				small = "gfx/interface/ideas/CHS/Minister_ArAlani.png"
+			}
+		}
+	}
+	CHS_J3PO = {
+		name = "J-3PO"
+		advisor = {
+			slot = political_advisor
+			idea_token = CHS_J3P0_advisor
+			ledger = civilian
+			cost = 150
+			allowed = {
+				original_tag = CHS
+			}
+			traits = {
+				droid_trait
+			}
+		}
+		portraits = {
+			civilian = {
+				small = "gfx/interface/ideas/Minister_3PO-5.png"
+			}
+		}
+	}
+}

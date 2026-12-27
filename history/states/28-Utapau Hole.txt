@@ -1,0 +1,21 @@
+state={
+	id=28
+	name="STATE_28"
+	provinces={
+		144 536 577 865 884 943 1631 1633 
+	}
+	history = {
+		owner = UTA
+		add_core_of = UTA
+		buildings = {
+			infrastructure = 1
+			industrial_complex = 1
+		}
+	}
+	resources = {
+		chromium = 5
+	}
+	manpower=256987
+	state_category = large_town
+	buildings_max_level_factor=1.000
+}

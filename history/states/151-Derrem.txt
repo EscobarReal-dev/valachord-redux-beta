@@ -1,0 +1,33 @@
+
+state={
+	id=151
+	name="STATE_151"
+
+	history={
+		owner = KAM
+		add_core_of = KAM
+		buildings = {
+			infrastructure = 2
+			arms_factory = 1
+			industrial_complex = 2
+			1490 = {
+				naval_base = 3
+				coastal_bunker = 2
+
+			}
+
+		}
+		victory_points = {
+			541 20 
+		}
+
+	}
+
+	provinces={
+		541 1460 1490 6590 11704 
+	}
+	manpower=12932
+	buildings_max_level_factor=1.000
+	state_category=large_city
+	local_supplies=0.000
+}

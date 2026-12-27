@@ -1,0 +1,278 @@
+defined_text = {
+	name = KOT_search_manaan_status
+	text = {
+		trigger = {
+			not = {
+				has_country_flag = KOT_soto_yarrin_found_flag
+			}
+			not = {
+				has_decision = KOT_search_manaan
+			}
+		}
+		localization_key = KOT_not_yet_searched
+	}
+	text = {
+		trigger = {
+			not = {
+				has_country_flag = KOT_soto_yarrin_found_flag
+			}
+			has_decision = KOT_search_manaan
+		}
+		localization_key = KOT_search_underway
+	}
+	text = {
+		trigger = {
+			has_country_flag = KOT_manaan_search_over_flag
+		}
+		localization_key = KOT_no_one
+	}
+}
+defined_text = {
+	name = KOT_search_ryloth_status
+	text = {
+		trigger = {
+			not = {
+				has_country_flag = KOT_ryloth_search_over_flag
+			}
+			not = {
+				has_decision = KOT_search_ryloth
+			}
+		}
+		localization_key = KOT_not_yet_searched
+	}
+	text = {
+		trigger = {
+			not = {
+				has_country_flag = KOT_ryloth_search_over_flag
+			}
+			has_decision = KOT_search_ryloth
+		}
+		localization_key = KOT_search_underway
+	}
+	text = {
+		trigger = {
+			has_country_flag = KOT_ryloth_search_over_flag
+		}
+		localization_key = KOT_no_one
+	}
+}
+defined_text = {
+	name = KOT_search_dathomir_status
+	text = {
+		trigger = {
+			not = {
+				has_country_flag = KOT_rachi_sitra_found_flag
+			}
+			not = {
+				has_decision = KOT_search_dathomir
+			}
+		}
+		localization_key = KOT_not_yet_searched
+	}
+	text = {
+		trigger = {
+			not = {
+				has_country_flag = KOT_rachi_sitra_found_flag
+			}
+			has_decision = KOT_search_dathomir
+		}
+		localization_key = KOT_search_underway
+	}
+	text = {
+		trigger = {
+			has_country_flag = KOT_rachi_sitra_found_flag
+		}
+		localization_key = KOT_rachi_sitra_found
+	}
+}
+defined_text = {
+	name = KOT_search_felucia_status
+	text = {
+		trigger = {
+			not = {
+				has_country_flag = KOT_maris_brood_found_flag
+			}
+			not = {
+				has_decision = KOT_search_felucia
+			}
+		}
+		localization_key = KOT_not_yet_searched
+	}
+	text = {
+		trigger = {
+			not = {
+				has_country_flag = KOT_maris_brood_found_flag
+			}
+			has_decision = KOT_search_felucia
+		}
+		localization_key = KOT_search_underway
+	}
+	text = {
+		trigger = {
+			has_country_flag = KOT_maris_brood_found_flag
+		}
+		localization_key = KOT_maris_brood_found
+	}
+}
+defined_text = {
+	name = KOT_search_tatooine_status
+	text = {
+		trigger = {
+			not = {
+				has_country_flag = KOT_tatooine_search_over_flag
+			}
+			not = {
+				has_decision = KOT_search_tatooine
+			}
+		}
+		localization_key = KOT_not_yet_searched
+	}
+	text = {
+		trigger = {
+			not = {
+				has_country_flag = KOT_tatooine_search_over_flag
+			}
+			has_decision = KOT_search_tatooine
+		}
+		localization_key = KOT_search_underway
+	}
+	text = {
+		trigger = {
+			has_country_flag = KOT_tatooine_search_over_flag
+		}
+		localization_key = KOT_no_one
+	}
+}
+defined_text = {
+	name = KOT_search_mon_cala_status
+	text = {
+		trigger = {
+			not = {
+				has_country_flag = KOT_mon_cala_search_over_flag
+			}
+			not = {
+				has_decision = KOT_search_mon_cala
+			}
+		}
+		localization_key = KOT_not_yet_searched
+	}
+	text = {
+		trigger = {
+			not = {
+				has_country_flag = KOT_mon_cala_search_over_flag
+			}
+			has_decision = KOT_search_mon_cala
+		}
+		localization_key = KOT_search_underway
+	}
+	text = {
+		trigger = {
+			has_country_flag = KOT_mon_cala_search_over_flag
+		}
+		localization_key = KOT_no_one
+	}
+}
+
+defined_text = {
+	name = KOT_luna_loves_elli
+	text = { localization_key = "[?nyaa.GetTokenKey]_taken" }
+}
+defined_text = {
+	name = KOT_get_kamino_prep_naval_planning
+	text = {
+		trigger = {
+			has_country_flag = KOT_naval_planning_flag
+		}
+		localization_key = KOT_naval_planning_taken_idea
+	}
+}
+defined_text = {
+	name = KOT_get_kamino_prep_ocean_combat_planning
+	text = {
+		trigger = {
+			has_country_flag = KOT_ocean_combat_planning_flag
+		}
+		localization_key = KOT_ocean_combat_planning_taken_idea
+	}
+}
+defined_text = {
+	name = KOT_get_kamino_prep_urban_warfare_planning
+	text = {
+		trigger = {
+			has_country_flag = KOT_urban_warfare_planning_flag
+		}
+		localization_key = KOT_urban_warfare_planning_taken_idea
+	}
+}
+defined_text = {
+	name = KOT_get_kamino_prep_space_planning
+	text = {
+		trigger = {
+			has_country_flag = KOT_space_planning_flag
+		}
+		localization_key = KOT_space_planning_taken_idea
+	}
+}
+defined_text = {
+	name = KOT_get_kamino_prep_space_spotting_planning
+	text = {
+		trigger = {
+			has_country_flag = KOT_space_spotting_planning_flag
+		}
+		localization_key = KOT_space_spotting_planning_taken_idea
+	}
+}
+defined_text = {
+	name = KOT_get_kamino_cloning_on_off_button_tt
+	text = {
+		trigger = {
+			or = {
+				has_idea = KOT_limited_cloning_0
+				has_idea = KOT_limited_cloning_1
+				has_idea = KOT_limited_cloning_2
+				has_idea = KOT_limited_cloning_3
+				has_idea = KOT_limited_cloning_4
+			}
+		}
+		localization_key = KOT_kamino_clone_labs_on
+	}
+	text = {
+		trigger = {
+			not = {
+				has_idea = KOT_limited_cloning_0
+				has_idea = KOT_limited_cloning_1
+				has_idea = KOT_limited_cloning_2
+				has_idea = KOT_limited_cloning_3
+				has_idea = KOT_limited_cloning_4
+			}
+		}
+		localization_key = KOT_kamino_clone_labs_off
+	}
+}
+defined_text = {
+	name = KOT_get_kamino_cloning_on_off_tt
+	text = {
+		trigger = {
+			or = {
+				has_idea = KOT_limited_cloning_0
+				has_idea = KOT_limited_cloning_1
+				has_idea = KOT_limited_cloning_2
+				has_idea = KOT_limited_cloning_3
+				has_idea = KOT_limited_cloning_4
+			}
+		}
+		localization_key = KOT_kamino_clone_labs_online
+	}
+	text = {
+		trigger = {
+			not = {
+				has_idea = KOT_limited_cloning_0
+				has_idea = KOT_limited_cloning_1
+				has_idea = KOT_limited_cloning_2
+				has_idea = KOT_limited_cloning_3
+				has_idea = KOT_limited_cloning_4
+			}
+		}
+		localization_key = KOT_kamino_clone_labs_offline
+	}
+}

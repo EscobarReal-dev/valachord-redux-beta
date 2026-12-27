@@ -1,0 +1,61 @@
+MIM_designed_to_lose = {
+	allowed = {
+		original_tag = MIM
+	}
+	enable = {
+		has_war_with = EMP
+		date < 995.011.30
+	}
+	abort_when_not_enabled = yes
+	
+	ai_strategy = {
+        type = front_control
+        tag = EMP
+		ordertype = front
+		execution_type = rush_weak
+		execute_order = yes
+		priority = 1100
+		manual_attack = no
+	}
+	ai_strategy = {
+		type = front_unit_request
+		tag = EMP
+		value = 1000
+	}
+	ai_strategy = {
+		type = area_priority
+		id = mimban
+		value = 1000
+	}
+}
+
+MIM_designed_to_lose_ORA = {
+	allowed = {
+		original_tag = MIM
+	}
+	enable = {
+		has_war_with = ORA
+		date < 995.011.30
+	}
+	abort_when_not_enabled = yes
+	
+	ai_strategy = {
+        type = front_control
+        tag = ORA
+		ordertype = front
+		execution_type = rush_weak
+		execute_order = yes
+		priority = 1100
+		manual_attack = no
+	}
+	ai_strategy = {
+		type = front_unit_request
+		tag = ORA
+		value = 1000
+	}
+	ai_strategy = {
+		type = area_priority
+		id = mimban
+		value = 1000
+	}
+}

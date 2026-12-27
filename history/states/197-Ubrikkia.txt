@@ -1,0 +1,23 @@
+state={
+	id=197
+	name="STATE_197"
+	provinces={
+		12659 12660 12666 12667 12670 12675 
+	}
+	history = {
+		owner = ORA
+		add_core_of = ORA
+		buildings = {
+			infrastructure = 3
+			dockyard = 4
+			12666 = {
+				naval_base = 5
+				coastal_bunker = 1
+			}
+		}
+		victory_points = { 12666 1 }
+	}
+	manpower=732987
+	state_category=large_city
+	buildings_max_level_factor=1.000
+}

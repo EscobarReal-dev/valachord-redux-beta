@@ -1,0 +1,537 @@
+defined_text = {
+	name = MND_get_monthly_prisoners_118
+	text = {
+		trigger = {
+			check_variable = {
+				MND_captives_in_118_var < 7500
+			}
+			MDP = {
+				controls_state = 118
+			}
+		}
+		localization_key = MND_monthly_prisoners_118
+	}
+}
+defined_text = {
+	name = MND_get_monthly_prisoners_120
+	text = {
+		trigger = {
+			check_variable = {
+				MND_captives_in_120_var < 4000
+			}
+			MDP = {
+				controls_state = 120
+			}
+		}
+		localization_key = MND_monthly_prisoners_120
+	}
+}
+defined_text = {
+	name = MND_get_monthly_prisoners_121
+	text = {
+		trigger = {
+			check_variable = {
+				MND_captives_in_121_var < 2500
+			}
+			MDP = {
+				controls_state = 121
+			}
+		}
+		localization_key = MND_monthly_prisoners_121
+	}
+}
+defined_text = {
+	name = MND_get_monthly_prisoners_119
+	text = {
+		trigger = {
+			check_variable = {
+				MND_captives_in_119_var < 1500
+			}
+			MDP = {
+				controls_state = 119
+			}
+		}
+		localization_key = MND_monthly_prisoners_119
+	}
+}
+defined_text = {
+	name = MND_get_monthly_prisoners_122
+	text = {
+		trigger = {
+			check_variable = {
+				MND_captives_in_122_var < 500
+			}
+			MDP = {
+				controls_state = 122
+			}
+		}
+		localization_key = MND_monthly_prisoners_122
+	}
+}
+defined_text = {
+	name = MND_get_gargon_tt
+	text = {
+		trigger = {
+			not = {
+				country_exists = GRG
+			}
+		}
+		localization_key = MND_gargon_0
+	}
+	text = {
+		trigger = {
+			country_exists = GRG
+			not = {
+				MANDO_currently_active_cubikahd_strategy = yes
+			}
+		}
+		localization_key = MND_gargon_1
+	}
+	text = {
+		trigger = {
+			country_exists = GRG
+			MANDO_currently_active_cubikahd_strategy = yes
+		}
+		localization_key = MND_gargon_2
+	}
+}
+defined_text = {
+	name = MND_get_concordia_tt
+	text = {
+		trigger = {
+			not = {
+				country_exists = CRD
+			}
+		}
+		localization_key = MND_concordia_0
+	}
+	text = {
+		trigger = {
+			country_exists = CRD
+			not = {
+				MANDO_currently_active_cubikahd_strategy = yes
+			}
+		}
+		localization_key = MND_concordia_1
+	}
+	text = {
+		trigger = {
+			country_exists = CRD
+			MANDO_currently_active_cubikahd_strategy = yes
+		}
+		localization_key = MND_concordia_2
+	}
+}
+defined_text = {
+	name = MND_get_kalevala_tt
+	text = {
+		trigger = {
+			not = {
+				country_exists = KLV
+			}
+		}
+		localization_key = MND_kalevala_0
+	}
+	text = {
+		trigger = {
+			country_exists = KLV
+			not = {
+				MANDO_currently_active_cubikahd_strategy = yes
+			}
+		}
+		localization_key = MND_kalevala_1
+	}
+	text = {
+		trigger = {
+			country_exists = KLV
+			MANDO_currently_active_cubikahd_strategy = yes
+		}
+		localization_key = MND_kalevala_2
+	}
+}
+defined_text = {
+	name = MND_get_krownest_tt
+	text = {
+		trigger = {
+			not = {
+				country_exists = KWN
+			}
+		}
+		localization_key = MND_krownest_0
+	}
+	text = {
+		trigger = {
+			country_exists = KWN
+			not = {
+				MANDO_currently_active_cubikahd_strategy = yes
+			}
+		}
+		localization_key = MND_krownest_1
+	}
+	text = {
+		trigger = {
+			country_exists = KWN
+			MANDO_currently_active_cubikahd_strategy = yes
+		}
+		localization_key = MND_krownest_2
+	}
+}
+defined_text = {
+	name = MND_get_mandalore_tt
+	text = {
+		trigger = {
+			not = {
+				country_exists = MDP
+			}
+		}
+		localization_key = MND_mandalore_0
+	}
+	text = {
+		trigger = {
+			country_exists = MDP
+			not = {
+				MANDO_currently_active_cubikahd_strategy = yes
+			}
+		}
+		localization_key = MND_mandalore_1
+	}
+	text = {
+		trigger = {
+			country_exists = MDP
+			MANDO_currently_active_cubikahd_strategy = yes
+		}
+		localization_key = MND_mandalore_2
+	}
+}
+defined_text = {
+	name = MND_get_cubikahd_cost_color
+	text = {
+		trigger = {
+			has_political_power > 24.99
+			command_power > 24.99
+		}
+		localization_key = MND_shared_cubikahd_cost_text_yellow
+	}
+	text = {
+		trigger = {
+			or = {
+				has_political_power < 25
+				command_power < 25
+			}
+		}
+		localization_key = MND_shared_cubikahd_cost_text_red
+	}
+}
+defined_text = {
+	name = MND_give_proper_cubikahd_tooltip
+	text = {
+		trigger = {
+			MANDO_currently_active_cubikahd_strategy = yes
+		}
+		localization_key = MND_no_active_cubikahd
+	}
+	text = {
+		trigger = {
+			has_idea = MND_offensive_against_GRG
+		}
+		localization_key = MND_active_cubikahd_against_GRG
+	}
+	text = {
+		trigger = {
+			has_idea = MND_offensive_against_CRD
+		}
+		localization_key = MND_active_cubikahd_against_CRD
+	}
+	text = {
+		trigger = {
+			has_idea = MND_offensive_against_KLV
+		}
+		localization_key = MND_active_cubikahd_against_KLV
+	}
+	text = {
+		trigger = {
+			has_idea = MND_offensive_against_KWN
+		}
+		localization_key = MND_active_cubikahd_against_KWN
+	}
+	text = {
+		trigger = {
+			has_idea = MND_offensive_against_MDP
+		}
+		localization_key = MND_active_cubikahd_against_MDP
+	}
+	text = {
+		trigger = {
+			has_idea = MND_recovering_from_recent_offensive
+		}
+		localization_key = MND_recovering_from_offensive
+	}
+}
+
+defined_text = {
+	name = MANDO_recruitment_teams_cost_color
+	text = {
+		trigger = {
+			ROOT = {
+				has_political_power > 149.9
+			}
+		}
+		localization_key = MANDO_recruitment_teams_text_yellow
+	}
+	text = {
+		trigger = {
+			not = {
+				ROOT = {
+					has_political_power > 149.9
+				}
+			}
+		}
+		localization_key = MANDO_recruitment_teams_text_red
+	}
+}
+defined_text = {
+	name = MANDO_recruitment_teams_control
+	text = {
+		trigger = {
+			is_controlled_by = ROOT
+		}
+		localization_key = MANDO_yes
+	}
+	text = {
+		trigger = {
+			not = {
+				is_controlled_by = ROOT
+			}
+		}
+		localization_key = MANDO_no
+	}
+}
+defined_text = {
+	name = MANDO_recruitment_teams_time
+	text = {
+		trigger = {
+			not = {
+				has_state_flag = MANDO_recent_recruitment_teams
+			}
+		}
+		localization_key = MANDO_yes
+	}
+	text = {
+		trigger = {
+			has_state_flag = MANDO_recent_recruitment_teams
+		}
+		localization_key = MANDO_no
+	}
+}
+defined_text = {
+	name = MANDO_recruitment_teams_focus
+	text = {
+		trigger = {
+			has_completed_Focus = MANDO_deploy_recruitment_teams
+		}
+		localization_key = MANDO_yes
+	}
+	text = {
+		trigger = {
+			not = {
+				has_completed_Focus = MANDO_deploy_recruitment_teams
+			}
+		}
+		localization_key = MANDO_no
+	}
+}
+defined_text = {
+	name = MANDO_recruitment_percentage
+	text = {
+		trigger = {
+			is_core_of = ROOT
+		}
+		localization_key = MANDO_core_recruitable
+	}
+	text = {
+		trigger = {
+			not = {
+				is_core_of = ROOT
+			}
+		}
+		localization_key = MANDO_non_core_recruitable
+	}
+}
+defined_text = {
+	name = MANDO_send_infiltrators_cost_color
+	text = {
+		trigger = {
+			has_equipment = {
+				infantry_equipment > 1499
+			}
+		}
+		localization_key = MANDO_send_infiltrators_yellow
+	}
+	text = {
+		trigger = {
+			not = {
+				has_equipment = {
+					infantry_equipment > 1499
+				}
+			}
+		}
+		localization_key = MANDO_send_infiltrators_text_red
+	}
+}
+defined_text = {
+	name = MANDO_securing_the_frontier_focus
+	text = {
+		trigger = {
+			has_completed_Focus = MANDO_securing_the_frontier
+		}
+		localization_key = MANDO_yes
+	}
+	text = {
+		trigger = {
+			not = {
+				has_completed_Focus = MANDO_securing_the_frontier
+			}
+		}
+		localization_key = MANDO_no
+	}
+}
+defined_text = {
+	name = MANDO_securing_the_frontier_or_stoke_civil_wars_focus
+	text = {
+		trigger = {
+			or = {
+				has_completed_Focus = MANDO_securing_the_frontier
+				has_completed_Focus = MANDO_stoke_civil_wars
+			}
+		}
+		localization_key = MANDO_yes
+	}
+	text = {
+		trigger = {
+			not = {
+				has_completed_Focus = MANDO_securing_the_frontier
+				has_completed_Focus = MANDO_stoke_civil_wars
+			}
+		}
+		localization_key = MANDO_no
+	}
+}
+defined_text = {
+	name = MANDO_crusade_enemy_control
+	text = {
+		trigger = {
+			controller = {
+				has_war_with = ROOT
+			}
+		}
+		localization_key = MANDO_yes
+	}
+	text = {
+		trigger = {
+			not = {
+				controller = {
+					has_war_with = ROOT
+				}
+			}
+		}
+		localization_key = MANDO_no
+	}
+}
+defined_text = {
+	name = MANDO_send_infiltrators_time
+	text = {
+		trigger = {
+			not = {
+				has_state_flag = MANDO_recent_infiltrators
+			}
+		}
+		localization_key = MANDO_yes
+	}
+	text = {
+		trigger = {
+			has_state_flag = MANDO_recent_infiltrators
+		}
+		localization_key = MANDO_no
+	}
+}
+defined_text = {
+	name = MANDO_stoke_uprising_resistance
+	text = {
+		trigger = {
+			resistance > 50
+		}
+		localization_key = MANDO_yes
+	}
+	text = {
+		trigger = {
+			not = {
+				resistance > 50
+			}
+		}
+		localization_key = MANDO_no
+	}
+}
+defined_text = {
+	name = MANDO_stoke_uprising_time
+	text = {
+		trigger = {
+			not = {
+				has_state_flag = MANDO_recent_uprising
+			}
+		}
+		localization_key = MANDO_yes
+	}
+	text = {
+		trigger = {
+			has_state_flag = MANDO_recent_uprising
+		}
+		localization_key = MANDO_no
+	}
+}
+defined_text = {
+	name = MANDO_stoke_uprising_cost_color
+	text = {
+		trigger = {
+			ROOT = {
+				command_power > 99.9
+			}
+		}
+		localization_key = MANDO_stoke_uprising_text_yellow
+	}
+	text = {
+		trigger = {
+			not = {
+				ROOT = {
+					command_power > 99.9
+				}
+			}
+		}
+		localization_key = MANDO_stoke_uprising_text_red
+	}
+}
+defined_text = {
+	name = KWN_show_sabotage_days
+	text = {
+		trigger = {
+			has_country_flag = KWN_duchess_sabotaged
+		}
+		localization_key = KWN_sabotage_remaining_days
+	}
+	text = {
+		trigger = {
+			not = {
+				has_country_flag = KWN_duchess_sabotaged
+			}
+		}
+		localization_key = KWN_not_sabotaging
+	}
+}
+defined_text = {
+	name = KWN_show_protectorate_related_text
+	text = {
+		trigger = {
+			country_exists = MDP
+		}
+		localization_key = KWN_protectorate_related_text
+	}
+}

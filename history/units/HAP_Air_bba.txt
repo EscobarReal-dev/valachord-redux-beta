@@ -1,0 +1,38 @@
+air_wings = {
+	"Dragon Queen" = {
+		small_plane_airframe_1 = { owner = "HAP" version_name = "Miy'til Fighter" amount = 100 }
+	}
+	"Hapes" = {
+		small_plane_airframe_1 = { owner = "HAP" version_name = "Miy'til Fighter" amount = 100 }
+	}
+	"Andalia" = {
+		small_plane_airframe_1 = { owner = "HAP" version_name = "Miy'til Fighter" amount = 100 }
+	}
+	"Terephon" = {
+		small_plane_airframe_1 = { owner = "HAP" version_name = "Miy'til Fighter" amount = 100 }
+	}
+	"Vergill" = {
+		small_plane_airframe_1 = { owner = "HAP" version_name = "Miy'til Fighter" amount = 100 }
+	}
+	"Autumn Sentinel" = {
+		small_plane_airframe_1 = { owner = "HAP" version_name = "Miy'til Fighter" amount = 100 }
+	}
+	"Seneschal" = {
+		small_plane_airframe_1 = { owner = "HAP" version_name = "Miy'til Fighter" amount = 100 }
+	}
+	"Deserving Gem" = {
+		small_plane_airframe_1 = { owner = "HAP" version_name = "Miy'til Fighter" amount = 100 }
+	}
+	"Andal Guardian" = {
+		small_plane_airframe_1 = { owner = "HAP" version_name = "Miy'til Fighter" amount = 100 }
+	}
+	"Torrentweaver" = {
+		small_plane_airframe_1 = { owner = "HAP" version_name = "Miy'til Fighter" amount = 100 }
+	}
+	"Daphoros" = {
+		small_plane_airframe_1 = { owner = "HAP" version_name = "Miy'til Fighter" amount = 100 }
+	}
+	"Kendall" = {
+		small_plane_airframe_1 = { owner = "HAP" version_name = "Miy'til Fighter" amount = 100 }
+	}
+}

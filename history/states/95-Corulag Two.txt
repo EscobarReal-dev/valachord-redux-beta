@@ -1,0 +1,29 @@
+state={
+	id=95
+	name="STATE_95"
+	provinces={
+		59 237 312 510 612 654 1002 1268 1278 1287 1293 1301 
+	}
+	history = {
+		owner = EMP
+		add_core_of = EMP
+		buildings = {
+			infrastructure = 2
+			industrial_complex = 3
+			237 = {
+				naval_base = 2
+				coastal_bunker = 1
+			}
+		}
+		victory_points = { 237 5 }
+		victory_points = { 1268 1 }
+	}
+	resources = {
+		tungsten = 3
+		steel = 9
+		aluminium = 8
+	}
+	manpower=4782641
+	state_category = city
+	buildings_max_level_factor=1.000
+}

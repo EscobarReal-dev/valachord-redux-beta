@@ -1,0 +1,31 @@
+state={
+	id=199
+	name="STATE_199"
+	provinces={
+		12649 12650 12651 12653 12654 12655 12657 12658 
+	}
+	history = {
+		owner = PYK
+		add_core_of = PYK
+		buildings = {
+			infrastructure = 3
+			industrial_complex = 2
+			arms_factory = 2
+			air_base = 2
+
+			12650  = {
+				naval_base = 4
+			}
+
+		}
+	    victory_points = { 12650 25 }
+	}
+	resources = {
+		tungsten = 7
+		aluminium = 14
+		steel = 3
+	}
+	manpower=3243776
+	state_category = large_city
+	buildings_max_level_factor=1.000
+}

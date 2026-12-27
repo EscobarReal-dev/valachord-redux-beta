@@ -1,0 +1,39 @@
+spriteTypes = {	
+	
+	
+	spriteType = {
+		name = "GFX_rebel_haven"
+		textureFile = "gfx/interface/state_modifiers/rebel_haven.png"
+	}
+	
+	spriteType = {
+		name = "GFX_bustling_ecumenopolis"
+		textureFile = "gfx/interface/state_modifiers/bustling_ecumenopolis.png"
+	}
+	
+	spriteType = {
+		name = "GFX_dockyard_planet"
+		textureFile = "gfx/interface/state_modifiers/dockyard_planet.png"
+	}
+	
+	spriteType = {
+		name = "GFX_EMP_city_in_darkness"
+		textureFile = "gfx/interface/state_modifiers/EMP_city_in_darkness.png"
+	}
+	
+	spriteType = {
+		name = "GFX_HUT_criminal_underworld"
+		textureFile = "gfx/interface/state_modifiers/HUT_criminal_underworld.png"
+	}
+	
+	spriteType = {
+		name = "GFX_indigenous_resistance"
+		textureFile = "gfx/interface/state_modifiers/indigenous_resistance.png"
+	}
+	
+	spriteType = {
+		name = "GFX_industrial_sector"
+		textureFile = "gfx/interface/state_modifiers/industrial_sector.png"
+	}
+
+}

@@ -1,0 +1,13 @@
+imperial_gfx
+imperial_2d
+rebel_gfx
+rebel_2d
+galactic_gfx
+galactic_2d
+pyke_2d
+mon_calamari_2d
+wookiee_2d
+gran_2d
+mandalorian_2d
+mandalorian_gfx
+mimbanese_2d

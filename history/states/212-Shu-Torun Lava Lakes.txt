@@ -1,0 +1,18 @@
+state={
+	id=212
+	name="STATE_212"
+	provinces={
+		12773 12775 12778 12780 12785 12789 12796 12802 12812 
+	}
+	impassable = yes
+	history = {
+		owner = SHU
+		add_core_of = SHU
+		buildings = {
+			infrastructure = 1
+		}
+	}
+	manpower= 1324
+	state_category=wasteland
+	buildings_max_level_factor=1.000
+}

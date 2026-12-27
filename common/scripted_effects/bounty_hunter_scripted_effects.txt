@@ -1,0 +1,123 @@
+BHG_recall_all_bounty_hunters = {
+	if = {
+		limit = {
+			has_decision = hire_4lom
+		}
+		every_character = {
+			limit = {
+				or = {
+					is_character = BHG_4lom
+				}
+			}
+			set_nationality = BHG
+		}
+		clr_global_Flag = lom_hired
+		remove_decision = hire_4lom
+	}
+	if = {
+		limit = {
+			has_decision = hire_c21_highsinger
+		}
+		every_character = {
+			limit = {
+				is_character = BHG_c21
+			}
+			set_nationality = BHG
+		}
+		clr_global_Flag = c21_hired
+		remove_decision = hire_c21_highsinger
+	}
+	if = {
+		limit = {
+			has_decision = hire_fennec_shand
+		}
+		every_character = {
+			limit = {
+				is_character = BHG_fennec_shand
+			}
+			set_nationality = BHG
+		}
+		clr_global_Flag = fennec_hired
+		remove_decision = hire_fennec_shand
+	}
+	if = {
+		limit = {
+			has_decision = hire_latts_razzi
+		}
+		every_character = {
+			limit = {
+				is_character = BHG_latts_razzi
+			}
+			set_nationality = BHG
+		}
+		clr_global_Flag = razzi_hired
+		remove_decision = hire_latts_razzi
+	}
+	if = {
+		limit = {
+			has_decision = hire_embo
+		}
+		every_character = {
+			limit = {
+				is_character = BHG_embo
+			}
+			set_nationality = BHG
+		}
+		clr_global_Flag = embo_hired
+		remove_decision = hire_embo
+	}
+	if = {
+		limit = {
+			has_decision = hire_zuckuss
+		}
+		every_character = {
+			limit = {
+				is_character = BHG_zuckuss
+			}
+			set_nationality = BHG
+		}
+		clr_global_Flag = zuckuss_hired
+		remove_decision = hire_zuckuss
+	}
+	if = {
+		limit = {
+			has_decision = hire_bossk
+		}
+		every_character = {
+			limit = {
+				is_character = BHG_bossk
+			}
+			set_nationality = BHG
+		}
+		clr_global_Flag = bossk_hired
+		remove_decision = hire_bossk
+	}
+	if = {
+		limit = {
+			has_decision = hire_ig88
+		}
+		every_character = {
+			limit = {
+				is_character = BHG_ig88
+			}
+			set_nationality = BHG
+		}
+		clr_global_Flag = ig88_hired
+		remove_decision = hire_ig88
+	}
+	if = {
+		limit = {
+			has_decision = hire_boba_fett
+		}
+		every_character = {
+			limit = {
+				is_character = BHG_boba
+			}
+			set_nationality = BHG
+		}
+		clr_global_Flag = boba_hired
+		remove_decision = hire_boba_fett
+	}
+	clr_country_flag = BHG_any_bounty_hunter_hired
+}
+	

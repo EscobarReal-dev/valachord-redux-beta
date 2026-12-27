@@ -1,0 +1,18 @@
+state={
+	id=13
+	name="STATE_13"
+	provinces={
+		679 399 388 79 1553 1565 1572
+	}
+	history = {
+		owner = SUL
+		add_core_of = SUL
+		add_core_of = SLR
+		buildings = {
+			infrastructure = 1
+		}
+	}
+	manpower=125641
+	buildings_max_level_factor=1.000
+	state_category=metropolis
+	}

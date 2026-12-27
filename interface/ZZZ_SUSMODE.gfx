@@ -1,0 +1,18 @@
+spriteTypes = {
+	SpriteType = {
+		name = "GFX_portrait_sus_ram_fam"
+		texturefile = "gfx/leaders/Sus Mode/ram_fam.png"
+	}
+	SpriteType = {
+		name = "GFX_portrait_sus_but_in_the_end"
+		texturefile = "gfx/leaders/Sus Mode/BUT_IN_THE_END.png"
+	}
+	SpriteType = {
+		name = "GFX_portrait_sus_it_doesnt_even_matter"
+		texturefile = "gfx/leaders/Sus Mode/IT_DOESNT_EVEN_MATTER.png"
+	}
+	SpriteType = {
+		name = "GFX_portrait_sus_QUADANEETZA"
+		texturefile = "gfx/leaders/Sus Mode/HUT_Ben_Quadinaros.png"
+	}
+}

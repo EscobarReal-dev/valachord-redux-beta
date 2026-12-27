@@ -1,0 +1,3 @@
+
+graphical_culture = human_gfx
+graphical_culture_2d = human_2d

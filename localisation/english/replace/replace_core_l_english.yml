@@ -1,0 +1,17 @@
+﻿l_english:
+ PRECALC_NAVAL_DIST:0 "Precalculating Hyperspace Lanes"
+ LEADER_FUNCTION_NAVY_DESC:0 "Having a Fleet Hero assigned to a Fleet boosts the Task Forces in various areas depending on the Fleet Hero's skill."
+ LEET_OVERCAPACITY_DESCRIPTION:0 "Over capacity status of your fleet will reduce the fleet hero's effectiveness to $VALUE|%.0R$"
+ LEADER_ENDLESS_CAPACITY_DESC:0 "$NAME$ is a Major Hero and has no command limit."
+ 
+ AIRVIEW_DETAILS_CHANNEL_10:3 "Our speeders lost: $VAL|R1$"
+ AIRVIEW_DETAILS_CHANNEL_22:0 "Enemy speeders lost: $VAL|G1$"
+ SUPPLY_TRUCKS:0 "Supply Speeders"
+ SUPPLY_TRUCKS_DESC:2 "§YSupply Speeders§!\nCurrent Speeder Usage: $CURRENT_USAGE|H$\n"
+ SUPPLY_TRUCKS_DESC_DETAILED:1 "#TODO Speeders are used for delivering supply from supply hubs to armies."
+ TRUCKS:0 "Speeders"
+ LOGISTICS_CAPACITY_DETAILED_DESC:1 "Logistics Capacity represents how satisfied your supply lines are. If your country lacks the Trains or the Speeder Equipment needed for transferring all supply needs, your units will get reduced supply and will be affected by supply penalties."
+ SUPPLY_NODE_MOTORIZATION_PRIORITY:1 "§HMotorization Level§!\nSupply Hub Motorization uses speeders from the Stockpile, and extends the Hub's supply range and the amount of supply provided to provinces.\n§GClick§! to cycle through priorities."
+ 
+ Sunday:0 "Benduday"
+ 

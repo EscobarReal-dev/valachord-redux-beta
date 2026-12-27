@@ -1,0 +1,46 @@
+air_wings = {
+	117 = {
+		small_plane_airframe_2 =  {
+			owner = "MND" version_name = "PF-1 Fang" 
+			amount = 100
+		}
+		name = "Skull Squadron"
+		small_plane_airframe_2 =  {
+			owner = "MND" version_name = "PF-1 Fang" 
+			amount = 100
+		}
+		name = "Resurrector Squadron"
+		transport_plane_equipment_2 =  {
+			owner = "MND" 
+			amount = 100
+		}
+		name = "Jaw Squadron"
+		medium_plane_fighter_airframe_2 =  {
+			owner = "MND" version_name = "Firespray Pursuit Special" 
+			amount = 100
+		}
+		name = "Journeymen Squadron"
+	}
+}
+
+instant_effect = {
+	add_equipment_production = {
+		equipment = {
+			type = small_plane_airframe_2
+			creator = "MND"
+			version_name = "PF-1 Fang"
+		}
+		requested_factories = 1
+		progress = 0.1
+		efficiency = 50
+	}
+	add_equipment_production = {
+		equipment = {
+			type = transport_plane_equipment_2
+			creator = "MND"
+		}
+		requested_factories = 1
+		progress = 0.1
+		efficiency = 50
+	}
+}

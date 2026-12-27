@@ -1,0 +1,1730 @@
+﻿l_english:
+ KOT_infantry_equipment_0:0 "DC-15A Blaster Rifle"
+ KOT_infantry_equipment_0_short:0 "DC-15A Blaster Rifle"
+ KOT_infantry_equipment_1:0 "A280 Blaster Rifle"
+ KOT_infantry_equipment_1_short:0 "A280 Blaster Rifle"
+ KOT_infantry_equipment_2:0 "A310 Blaster Rifle"
+ KOT_infantry_equipment_2_short:0 "A310 Blaster Rifle"
+ KOT_infantry_equipment_3:0 "EL-16 Blaster Rifle"
+ KOT_infantry_equipment_3_short:0 "EL-16 Blaster Rifle"
+ 
+ KOT_infantry_at:0 "E60-R Rocket Launcher"
+ KOT_infantry_at2:0 "RPS-6 Rocket Launcher"
+ 
+ KOT_support_weapons:0 "EWHB-12 Heavy Repeating Blaster"
+ KOT_support_weapons2:0 "E-Web Heavy Repeating Blaster"
+ KOT_support_weapons3:0 "F-Web Heavy Repeating Blaster"
+ KOT_support_weapons4:0 "DF-90 Mortar and HOB Heavy Repeating Blaster"
+ 
+ KOT_mechanized_equipment_1:0 "Seraph-Class Urban-2 Landspeeder"
+ KOT_mechanized_equipment_1_short:0 "SC-U2 Landspeeder"
+ KOT_mechanized_equipment_2:0 "A-F5 Heavy Shuttle"
+ KOT_mechanized_equipment_2_short:0 "A-F5"
+ KOT_mechanized_equipment_3:0 "HTT-26 Heavy Troop Transport"
+ KOT_mechanized_equipment_3_short:0 "HTT-26"
+ 
+ KOT_amphibious_tank_equipment_1:0 "LAAT/atmo"
+ KOT_amphibious_tank_equipment_2:0 "UT-60A U-Wing"
+ KOT_amphibious_mechanized_equipment_1:0 "Low-Altitude Assault Transport/infantry Gunship"
+ KOT_amphibious_mechanized_equipment_1_short:0 "LAAT/i Gunship"
+ KOT_amphibious_mechanized_equipment_2:0 "MAAT"
+ KOT_amphibious_mechanized_equipment_2_short:0 "Multi-Altitude Assault Transport"
+ 
+ KOT_motorized_equipment_1:1 "V-35 Courier"
+ KOT_motorized_rocket_equipment_1:0 "V-35 Mobile Proton Torpedo Launcher"
+ KOT_motorized_rocket_equipment_1_short:0 "V-35 MPTL"
+ 
+ 
+ CRL_infantry_equipment_1:0 "Corellian Destroyer"
+ CRL_infantry_equipment_1_short:0 "Corellian Destroyer"
+ 
+ #
+ # Light Tanks
+ #
+ gw_tank_equipment:0 "V-25 Combat Speeder"
+ gw_tank_equipment_short:0 "V-25"
+ light_tank_equipment_1:0 "Seraph-Class Urban Landspeeder"
+ light_tank_equipment_1_short:0 "SC-U Landspeeder"
+ light_tank_equipment_2:0 "AAC-1 Speeder Tank"
+ light_tank_equipment_2_short:0 "AAC-1"
+ light_tank_equipment_3:0 "AAC-3 Speeder Tank"
+ light_tank_equipment_3_short:0 "AAC-3"
+ #NSB Variants
+ gwtank_chassis:0 "V-25 Combat Speeder"
+ gwtank_chassis_short:0 "V-25"
+ basic_light_tank_chassis:0 "Seraph-Class Urban Landspeeder"
+ basic_light_tank_chassis_short:0 "SC-U Landspeeder"
+ basic_light_tank_chassis_desc:0 "Technological advances have made the designs of the immediate post-war period effectively obsolete. The modern battlefield requires a new, clean design incorporating advances in metallurgy and interior layout."
+ improved_light_tank_chassis:0 "AAC-1 Speeder Tank"
+ improved_light_tank_chassis_short:0 "AAC-1"
+ improved_light_tank_chassis_desc:0 "A further iteration based on the experiences gained with previous light tanks, this chassis allows for better reliability and maintenance."
+ advanced_light_tank_chassis:0 "AAC-3 Speeder Tank"
+ advanced_light_tank_chassis_short:0 "AAC-3"
+ advanced_light_tank_chassis_desc:0 "With medium tanks increasingly taking center stage in the fight, light tanks have largely been relegated to supporting roles. A new chassis design is needed that takes the needs of these roles into account."
+ 
+ #
+ # Medium Tanks
+ #
+ medium_tank_equipment_1:0 "T1-A Hovertank"
+ medium_tank_equipment_1_short:0 "T1-A"
+ medium_tank_equipment_2:0 "T1-B Hovertank"
+ medium_tank_equipment_2_short:0 "T1-B"
+ medium_tank_equipment_3:0 "T3-C Hovertank"
+ medium_tank_equipment_3_short:0 "T3-C"
+ #NSB Variants
+ medium_tank_chassis_0:0 "V-25 Combat Speeder"
+ basic_medium_tank_chassis:0 "T1-A Hovertank"
+ basic_medium_tank_chassis_short:0 "T1-A"
+ basic_medium_tank_chassis_desc:0 "While light tanks have formed the backbone of mechanized formations in past years, it is becoming clear that their growth potential is nearly exhausted. In the future, we will need a bigger vehicle, which still retains a high level of mobility."
+ improved_medium_tank_chassis:0 "T1-B Hovertank"
+ improved_medium_tank_chassis_short:0 "T1-B"
+ improved_medium_tank_chassis_desc:0 "Building on the experiences of previous generation of medium tanks, it is clear that a new design with greater carrying capacity is needed to stay relevant."
+ advanced_medium_tank_chassis:0 "T3-C Hovertank"
+ advanced_medium_tank_chassis_short:0 "T3-C"
+ advanced_medium_tank_chassis_desc:0 "The rapid growth of weight in weapon systems and armor strength requires an even bigger chassis, creating a vehicle the size of earlier heavy tanks."
+ 
+ #
+ #Imperial Heavy Tanks
+ #
+ KOT_heavy_tank_equipment_1:0 "T2-B Repulsor Tank"
+ KOT_heavy_tank_equipment_1_short:0 "T2-B"
+ KOT_heavy_tank_equipment_2:0 "T3-H Hovertank"
+ KOT_heavy_tank_equipment_2_short:0 "T3-H"
+ KOT_heavy_tank_equipment_3:0 "T3-B Heavy Tank"
+ KOT_heavy_tank_equipment_3_short:0 "T3-B"
+ KOT_super_heavy_tank_equipment_1:0 "Garguantan Heavy Tank"
+ KOT_super_heavy_tank_equipment_1_short:0 "Gargantuan Tank"
+ #NSB Variants
+ basic_heavy_tank_chassis:0 "T2-B Repulsor Tank"
+ basic_heavy_tank_chassis_short:0 "T2-B"
+ basic_heavy_tank_chassis_desc:0 "A thorough analysis of the Great War has shown that there is a need for a heavy vehicle to break through the enemy trench line and open up the way for lighter forces to exploit the breakthrough. Such a vehicle should be heavily armed and well armored, but doesn't have to be very fast."
+ improved_heavy_tank_chassis:0 "T3-H Hovertank"
+ improved_heavy_tank_chassis_short:0 "T3-H"
+ improved_heavy_tank_chassis_desc:0 "While the nature of warfare has changed, there is still a place for a heavy vehicle with thick armor to create a breakthrough in the enemy lines, or to shore up defenses against an enemy attack."
+ advanced_heavy_tank_chassis:0 "T3-B Heavy Tank"
+ advanced_heavy_tank_chassis_short:0 "T3-B"
+ advanced_heavy_tank_chassis_desc:0 "With the advances in armor and firepower, a modern tank needs to carry thick armor and a large gun to be effective. This necessitates a large vehicle."
+ super_heavy_tank_chassis:0 "Freerunner Heavy Tank"
+ super_heavy_tank_chassis_short:0 "Freerunner Tank"
+ #
+ #Imperial Modern Tanks
+ #
+ modern_tank_equipment_1:1 "T4-B Heavy Tank"
+ modern_tank_equipment_1_short:1 "T4-B"
+ #NSB Variants
+ modern_tank_chassis:1 "T4-B Heavy Tank"
+ modern_tank_chassis_1_short:1 "T4-B"
+ modern_tank_chassis_desc:0 "A modernized chassis that borrows heavily from previous medium tanks, but puts a much bigger emphasis on speed and maneuverability, while also allowing for more armor and bigger guns than usually carried on medium tanks. The result is a vehicle that can fill a wide variety of roles."
+ main_battle_tank_chassis:0 "T4-B Heavy Tank" 
+ main_battle_tank_chassis_short:0 "T4-B" 
+ main_battle_tank_chassis_desc:0 "Experience has shown that the designs of light, medium, and heavy tank are converging more and more. heavy tanks have gotten more mobile, while light tanks are carrying heavier armament and armor to survive. there is therefore value in unifying all three designs into a single type, which will be a universal Main Battle Tank."
+ 
+ 
+ 
+ #Imperial Light Tank Artillery
+ KOT_light_tank_artillery_equipment_1:0 "Seraph-Class Urban Landspeeder Artillery"
+ KOT_light_tank_artillery_equipment_1_short:0 "SC-U Artillery"
+ KOT_light_tank_artillery_equipment_2:0 "AAC-1 Speeder Tank Artillery"
+ KOT_light_tank_artillery_equipment_2_short:0 "AAC-1 Artillery"
+ KOT_light_tank_artillery_equipment_3:0 "AAC-3 Speeder Tank Artillery"
+ KOT_light_tank_artillery_equipment_3_short:0 "AAC-3 Artillery"
+ #Imperial Light Tank Destroyers
+ KOT_light_tank_destroyer_equipment_3:0 "AAC-3 Speeder Tank Destroyer"
+ KOT_light_tank_destroyer_equipment_3_short:0 "AAC-3 Tank Destroyer"
+ KOT_light_tank_destroyer_equipment_1:0 "Seraph-Class Urban Landspeeder Tank Destroyer"
+ KOT_light_tank_destroyer_equipment_1_short:0 "SC-U Tank Destroyer"
+ KOT_light_tank_destroyer_equipment_2:0 "AAC-1 Speeder Tank Destroyer"
+ KOT_light_tank_destroyer_equipment_2_short:0 "AAC-1 Destroyer"
+ #Imperial Light Tank A.A.
+ KOT_light_tank_aa_equipment_1:0 "Seraph-Class Urban Landspeeder Anti-Aircraft"
+ KOT_light_tank_aa_equipment_1_short:0 "SC-U A.A."
+ KOT_light_tank_aa_equipment_2:0 "AAC-1 Speeder Tank Anti-Aircraft"
+ KOT_light_tank_aa_equipment_2_short:0 "AAC-1 A.A."
+ KOT_light_tank_aa_equipment_3:0 "AAC-3 Speeder Tank Anti-Aircraft"
+ KOT_light_tank_aa_equipment_3_short:0 "AAC-3 A.A."
+ 
+ 
+ 
+ #Imperial Medium Tank Artillery
+ KOT_medium_tank_artillery_equipment_1:0 "T1-A Hovertank Artillery"
+ KOT_medium_tank_artillery_equipment_1_short:0 "T1-A Artillery"
+ KOT_medium_tank_artillery_equipment_2:0 "T1-B Hovertank Artillery"
+ KOT_medium_tank_artillery_equipment_2_short:0 "T1-B Artillery"
+ KOT_medium_tank_artillery_equipment_3:0 "T3-C Hovertank Artillery"
+ KOT_medium_tank_artillery_equipment_3_short:0 "T3-C Artillery"
+ #Imperial Medium Tank Destroyers
+ KOT_medium_tank_destroyer_equipment_1:0 "T1-A Hovertank Destroyer"
+ KOT_medium_tank_destroyer_equipment_1_short:0 "T1-A Tank Destroyer"
+ KOT_medium_tank_destroyer_equipment_2:0 "T1-B Hovertank Artillery"
+ KOT_medium_tank_destroyer_equipment_2_short:0 "T1-B Tank Destroyer"
+ KOT_medium_tank_destroyer_equipment_3:0 "T3-C Hovertank Tank Destroyer"
+ KOT_medium_tank_destroyer_equipment_3_short:0 "T3-C Tank Destroyer"
+ #Imperial Medium Anti-Aircraft
+ KOT_medium_tank_aa_equipment_1:0 "T1-A Hovertank Anti-Aircraft"
+ KOT_medium_tank_aa_equipment_1_short:0 "T1-A A.A."
+ KOT_medium_tank_aa_equipment_2:0 "T1-B Hovertank Artillery"
+ KOT_medium_tank_aa_equipment_2_short:0 "T1-B A.A."
+ KOT_medium_tank_aa_equipment_3:0 "T3-C Hovertank Anti-Aircraft"
+ KOT_medium_tank_aa_equipment_3_short:0 "T3-C Occupier A.A."
+ 
+ 
+ 
+ #Imperial Super/Heavy Tank Artillery
+ KOT_heavy_tank_artillery_equipment_1:0 "T2-B Repulsor Tank Artillery"
+ KOT_heavy_tank_artillery_equipment_1_short:0 "T2-B Artillery"
+ KOT_heavy_tank_artillery_equipment_2:0 "T3-H Hovertank Artillery"
+ KOT_heavy_tank_artillery_equipment_2_short:0 "T3-H Artillery"
+ KOT_heavy_tank_artillery_equipment_3:0 "T3-B Heavy Tank Artillery"
+ KOT_heavy_tank_artillery_equipment_3_short:0 "T3-B Artillery"
+ KOT_super_heavy_tank_artillery_equipment_1:0 "Garguantan Heavy Tank Artillery"
+ KOT_super_heavy_tank_artillery_equipment_1_short:0 "Gargantuan Artillery"
+ #Imperial Super/Heavy Tank Destroyer
+ KOT_heavy_tank_destroyer_equipment_1:0 "T2-B Repulsor Tank Destroyer"
+ KOT_heavy_tank_destroyer_equipment_1_short:0 "T2-B Tank Destroyer"
+ KOT_heavy_tank_destroyer_equipment_2:0 "T3-H Hovertank Tank Destroyer"
+ KOT_heavy_tank_destroyer_equipment_2_short:0 "T3-H Tank Destroyer"
+ KOT_heavy_tank_destroyer_equipment_3:0 "T3-B Heavy Tank Destroyer"
+ KOT_heavy_tank_destroyer_equipment_3_short:0 "T3-B Tank Destroyer"
+ KOT_super_heavy_tank_destroyer_equipment_1:0 "Garguantan Heavy Tank Destroyer"
+ KOT_super_heavy_tank_destroyer_equipment_1_short:0 "Gargantuan Tank Destroyer"
+ #Imperial Super/Heavy Tank Anti-Aircraft
+ KOT_heavy_tank_aa_equipment_1:0 "T2-B Repulsor Tank Anti-Aircraft"
+ KOT_heavy_tank_aa_equipment_1_short:0 "T2-B A.A."
+ KOT_heavy_tank_aa_equipment_2:0 "T3-H Hovertank Anti-Aircraft"
+ KOT_heavy_tank_aa_equipment_2_short:0 "T3-H A.A."
+ KOT_heavy_tank_aa_equipment_3:0 "T3-B Heavy Tank Anti-Aircraft"
+ KOT_heavy_tank_aa_equipment_3_short:0 "T3-B A.A."
+ KOT_super_heavy_tank_aa_equipment_1:0 "Garguantan Heavy Tank Anti-Aircraft"
+ KOT_super_heavy_tank_aa_equipment_1_short:0 "Gargantuan A.A."
+ 
+ KOT_ship_hull_light_1:2 "Dornean-Class"
+ KOT_ship_hull_light_2:2 "DP20-Class"
+ CRL_ship_hull_light_2:2 "DP20-Class"
+ KOT_ship_hull_light_3:2 "CR90-Class"
+ KOT_ship_hull_light_4:2 "MC40A-Class"
+ 
+ KOT_ship_hull_cruiser_1:1 "Pelta-Class"
+ KOT_ship_hull_cruiser_2:1 "Dreadnought-Class"
+ KOT_ship_hull_cruiser_3:1 "Nebulon B-Class"
+ KOT_ship_hull_cruiser_4:1 "Dreadnought-Class"
+ 
+ KOT_ship_hull_heavy_1:1 "Venator-Class"
+ KOT_ship_hull_heavy_2:1 "MC75-Class"
+ KOT_ship_hull_heavy_3:1 "MC80 Liberty-Class"
+ KOT_ship_hull_heavy_4:1 "MC80 Home One-Class"
+ KOT_ship_hull_super_heavy_1:0 "Mediator-Class"
+ 
+ KOT_ship_hull_carrier_conversion_bb:1 "GR-75 Carrier Refit"
+ KOT_ship_hull_carrier_conversion_ca:1 "GR-75"
+ KOT_early_ship_hull_carrier:1 "GR-75 Medium Transport"
+ KOT_early_ship_hull_carrier_short:0 "GR-75 Transport"
+ KOT_ship_hull_carrier_1:1 "Neutron Star-Class"
+ KOT_ship_hull_carrier_2:1 "Quasar Fire-Class"
+ KOT_ship_hull_carrier_3:1 "Liberator-Class"
+ 
+ KOT_ship_hull_submarine_1:1 "YT-1300 Freighter"
+ KOT_ship_hull_submarine_2:1 "YT-2400 Freighter"
+ KOT_ship_hull_submarine_3:1 "YKL-37R Nova Courier"
+ KOT_ship_hull_submarine_4:1 "Rogue Shadow"
+ 
+ #Imperial Modern Tank Artillery
+ KOT_modern_tank_artillery_equipment_1:1 "Imperial Modern Tank"
+ KOT_modern_tank_artillery_equipment_1_short:1 "Imp. Mod. Tank"
+ #Imperial Modern Tank Destroyer
+ KOT_modern_tank_destroyer_equipment_1:1 "Imperial Modern Tank"
+ KOT_modern_tank_destroyer_equipment_1_short:1 "Imp. Mod. Tank"
+ #Impierla Modern Anti-Aircraft
+ KOT_modern_tank_aa_equipment_1:1 "Imperial Modern Tank"
+ KOT_modern_tank_aa_equipment_1_short:1 "Imp. Mod. Tank"
+ 
+ 
+ KOT_fighter_equipment_0_short:0 "Z-95 Headhunter"
+ KOT_fighter_equipment_1_short:0 "R-60 T-Wing"
+ KOT_fighter_equipment_2_short:0 "R-22 Spearhead"
+ KOT_fighter_equipment_3_short:0 "T-65B X-Wing"
+ KOT_jet_fighter_equipment_1_short:0 "RZ-1 A-Wing"
+ KOT_jet_fighter_equipment_2_short:0 "E-7 E-Wing"
+ KOT_fighter_equipment_0:0 "Z-95 Headhunter"
+ KOT_fighter_equipment_1:0 "R-60 T-Wing"
+ KOT_fighter_equipment_2:0 "R-22 Spearhead"
+ KOT_fighter_equipment_3:0 "T-65B X-Wing"
+ KOT_jet_fighter_equipment_1:0 "RZ-1 A-Wing"
+ KOT_jet_fighter_equipment_2:0 "E-7 E-Wing"
+ 
+ KOT_air_support_equipment_1_short:0 "R-55 Halfwing"
+ KOT_air_support_equipment_2_short:0 "R-22B Speartip"
+ KOT_air_support_equipment_3_short:0 "T-65C X-Wing"
+ KOT_air_support_equipment_1:0 "R-55 Ordnance Halfwing"
+ KOT_air_support_equipment_2:0 "R-22B Speartip"
+ KOT_air_support_equipment_3:0 "T-65C Strike X-Wing"
+ 
+ KOT_nav_bomber_equipment_1_short:0 "Z-95-2 Starstalker"
+ KOT_nav_bomber_equipment_2_short:0 "R-41 Starchaser"
+ KOT_nav_bomber_equipment_3_short:0 "R-45 Starskipper"
+ KOT_nav_bomber_equipment_1:0 "Z-95-2 Starstalker"
+ KOT_nav_bomber_equipment_2:0 "R-41 Starchaser"
+ KOT_nav_bomber_equipment_3:0 "R-45 Orbital Starskipper"
+ 
+ KOT_heavy_fighter_equipment_1_short:0 "ARC-170 Starfighter"
+ KOT_heavy_fighter_equipment_2_short:0 "ARC-170B Starfighter"
+ KOT_heavy_fighter_equipment_3_short:0 "A/SF-01 Crossfighter"
+ KOT_heavy_fighter_equipment_1:0 "ARC-170 Patrol Starfighter"
+ KOT_heavy_fighter_equipment_2:0 "ARC-170B Heavy Starfighter"
+ KOT_heavy_fighter_equipment_3:0 "A/SF-01 Defense Crossfighter"
+ 
+ KOT_tac_bomber_equipment_0_short:0 "BTL-B Y-Wing"
+ KOT_tac_bomber_equipment_1_short:0 "BTL-A4 Y-Wing"
+ KOT_tac_bomber_equipment_2_short:0 "B-6 Blade Wing"
+ KOT_tac_bomber_equipment_3_short:0 "A/SF-01 B-Wing"
+ KOT_jet_tac_bomber_equipment_1_short:0 "BTL-S4 K-Wing"
+ KOT_jet_tac_bomber_equipment_2_short:0 "BTL-S8 K-Wing"
+ KOT_tac_bomber_equipment_0:0 "BTL-B Y-Wing"
+ KOT_tac_bomber_equipment_1:0 "BTL-A4 Y-Wing"
+ KOT_tac_bomber_equipment_2:0 "B-6 Blade Wing"
+ KOT_tac_bomber_equipment_3:0 "A/SF-01 B-Wing"
+ KOT_jet_tac_bomber_equipment_1:0 "BTL-S4 Prototype K-Wing"
+ KOT_jet_tac_bomber_equipment_2:0 "BTL-S8 Assault K-Wing"
+ 
+ KOT_strat_bomber_equipment_1_short:0 "BTL-A6 Y-Wing"
+ KOT_strat_bomber_equipment_2_short:0 "X4 Gunship"
+ KOT_strat_bomber_equipment_3_short:0 "X5 Gunship"
+ KOT_jet_strat_bomber_equipment_1_short:0 "XG-1 Star Wing"
+ KOT_strat_bomber_equipment_1:0 "BTL-A6 Deepspace Y-Wing"
+ KOT_strat_bomber_equipment_2:0 "X4 Assault Gunship"
+ KOT_strat_bomber_equipment_3:0 "X5 Bombardment Gunship"
+ KOT_jet_strat_bomber_equipment_1:0 "XG-1 Star Wing"
+ 
+ KOT_scout_plane_equipment_1:0 "BTL-A4 Longprobe"
+ KOT_scout_plane_equipment_1_short:0 "BTL-A4 LP"
+ KOT_scout_plane_equipment_2:0 "BTL-A6 Longprobe"
+ KOT_scout_plane_equipment_2_short:0 "BTL-A6 LP"
+ 
+ KOT_transport_plane_equipment_1:0 "LAAT/i Attack Gunship"
+ KOT_transport_plane_equipment_1_short:0 "LAAT/i Gunship"
+ KOT_transport_plane_equipment_2:0 "BT-45D U-Wing"
+ KOT_transport_plane_equipment_2_short:0 "BT-45D U-Wing"
+ KOT_transport_plane_equipment_3:0 "UT-60D U-Wing"
+ KOT_transport_plane_equipment_3_short:0 "UT-60D U-Wing"
+ 
+ 
+ KOT_train_equipment_1:0 "15-5E Railspeeder"
+ KOT_train_equipment_2:0 "20-T Railcrawler Conveyex"
+ KOT_railway_gun_equipment_1:0 "Modified Railcrawler"
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ ALD_infantry_equipment_0:0 "DC-15A Blaster Rifle"
+ ALD_infantry_equipment_0_short:0 "DC-15A Blaster Rifle"
+ ALD_infantry_equipment_1:0 "A280 Blaster Rifle"
+ ALD_infantry_equipment_1_short:0 "A280 Blaster Rifle"
+ ALD_infantry_equipment_2:0 "A310 Blaster Rifle"
+ ALD_infantry_equipment_2_short:0 "A310 Blaster Rifle"
+ ALD_infantry_equipment_3:0 "EL-16 Blaster Rifle"
+ ALD_infantry_equipment_3_short:0 "EL-16 Blaster Rifle"
+ 
+ ALD_infantry_at:0 "E60-R Rocket Launcher"
+ ALD_infantry_at2:0 "RPS-6 Rocket Launcher"
+ 
+ ALD_support_weapons:0 "EWHB-12 Heavy Repeating Blaster"
+ ALD_support_weapons2:0 "E-Web Heavy Repeating Blaster"
+ ALD_support_weapons3:0 "F-Web Heavy Repeating Blaster"
+ ALD_support_weapons4:0 "DF-90 Mortar and HOB Heavy Repeating Blaster"
+ 
+ ALD_mechanized_equipment_1:0 "Seraph-Class Urban-2 Landspeeder"
+ ALD_mechanized_equipment_1_short:0 "SC-U2 Landspeeder"
+ ALD_mechanized_equipment_2:0 "A-F5 Heavy Shuttle"
+ ALD_mechanized_equipment_2_short:0 "A-F5"
+ ALD_mechanized_equipment_3:0 "HTT-26 Heavy Troop Transport"
+ ALD_mechanized_equipment_3_short:0 "HTT-26"
+ 
+ ALD_amphibious_tank_equipment_1:0 "LAAT/atmo"
+ ALD_amphibious_tank_equipment_2:0 "UT-60A U-Wing"
+ ALD_amphibious_mechanized_equipment_1:0 "Low-Altitude Assault Transport/infantry Gunship"
+ ALD_amphibious_mechanized_equipment_1_short:0 "LAAT/i Gunship"
+ ALD_amphibious_mechanized_equipment_2:0 "BT-45D U-Wing"
+ ALD_amphibious_mechanized_equipment_2_short:0 "BT-45D U-Wing"
+ 
+ ALD_motorized_equipment_1:1 "V-35 Courier"
+ ALD_motorized_rocket_equipment_1:0 "V-35 Mobile Proton Torpedo Launcher"
+ ALD_motorized_rocket_equipment_1_short:0 "V-35 MPTL"
+ 
+ ALD_gw_tank_equipment:0 "V-25 Combat Speeder"
+ ALD_gw_tank_equipment_short:0 "V-25"
+ ALD_light_tank_equipment_1:0 "Seraph-Class Urban Landspeeder"
+ ALD_light_tank_equipment_1_short:0 "SC-U Landspeeder"
+ ALD_light_tank_equipment_2:0 "AAC-1 Speeder Tank"
+ ALD_light_tank_equipment_2_short:0 "AAC-1"
+ ALD_light_tank_equipment_3:0 "AAC-3 Speeder Tank"
+ ALD_light_tank_equipment_3_short:0 "AAC-3"
+ #Imperial Medium Tanks
+ ALD_medium_tank_equipment_1:0 "T1-A Hovertank"
+ ALD_medium_tank_equipment_1_short:0 "T1-A"
+ ALD_medium_tank_equipment_2:0 "T1-B Hovertank"
+ ALD_medium_tank_equipment_2_short:0 "T1-B"
+ ALD_medium_tank_equipment_3:0 "T3-C Hovertank"
+ ALD_medium_tank_equipment_3_short:0 "T3-C"
+ #Imperial Heavy Tanks
+ ALD_heavy_tank_equipment_1:0 "T2-B Repulsor Tank"
+ ALD_heavy_tank_equipment_1_short:0 "T2-B"
+ ALD_heavy_tank_equipment_2:0 "T3-H Hovertank"
+ ALD_heavy_tank_equipment_2_short:0 "T3-H"
+ ALD_heavy_tank_equipment_3:0 "T3-B Heavy Tank"
+ ALD_heavy_tank_equipment_3_short:0 "T3-B"
+ ALD_super_heavy_tank_equipment_1:0 "Garguantan Heavy Tank"
+ ALD_super_heavy_tank_equipment_1_short:0 "Gargantuan Tank"
+ #Imperial Modern Tanks
+ ALD_modern_tank_equipment_1:1 "T4-B Heavy Tank"
+ ALD_modern_tank_equipment_1_short:1 "T4-B"
+ 
+ 
+ 
+ #Imperial Light Tank Artillery
+ ALD_light_tank_artillery_equipment_1:0 "Seraph-Class Urban Landspeeder Artillery"
+ ALD_light_tank_artillery_equipment_1_short:0 "SC-U Artillery"
+ ALD_light_tank_artillery_equipment_2:0 "AAC-1 Speeder Tank Artillery"
+ ALD_light_tank_artillery_equipment_2_short:0 "AAC-1 Artillery"
+ ALD_light_tank_artillery_equipment_3:0 "AAC-3 Speeder Tank Artillery"
+ ALD_light_tank_artillery_equipment_3_short:0 "AAC-3 Artillery"
+ #Imperial Light Tank Destroyers
+ ALD_light_tank_destroyer_equipment_3:0 "AAC-3 Speeder Tank Destroyer"
+ ALD_light_tank_destroyer_equipment_3_short:0 "AAC-3 Tank Destroyer"
+ ALD_light_tank_destroyer_equipment_1:0 "Seraph-Class Urban Landspeeder Tank Destroyer"
+ ALD_light_tank_destroyer_equipment_1_short:0 "SC-U Tank Destroyer"
+ ALD_light_tank_destroyer_equipment_2:0 "AAC-1 Speeder Tank Destroyer"
+ ALD_light_tank_destroyer_equipment_2_short:0 "AAC-1 Destroyer"
+ #Imperial Light Tank A.A.
+ ALD_light_tank_aa_equipment_1:0 "Seraph-Class Urban Landspeeder Anti-Aircraft"
+ ALD_light_tank_aa_equipment_1_short:0 "SC-U A.A."
+ ALD_light_tank_aa_equipment_2:0 "AAC-1 Speeder Tank Anti-Aircraft"
+ ALD_light_tank_aa_equipment_2_short:0 "AAC-1 A.A."
+ ALD_light_tank_aa_equipment_3:0 "AAC-3 Speeder Tank Anti-Aircraft"
+ ALD_light_tank_aa_equipment_3_short:0 "AAC-3 A.A."
+ 
+ 
+ 
+ #Imperial Medium Tank Artillery
+ ALD_medium_tank_artillery_equipment_1:0 "T1-A Hovertank Artillery"
+ ALD_medium_tank_artillery_equipment_1_short:0 "T1-A Artillery"
+ ALD_medium_tank_artillery_equipment_2:0 "T1-B Hovertank Artillery"
+ ALD_medium_tank_artillery_equipment_2_short:0 "T1-B Artillery"
+ ALD_medium_tank_artillery_equipment_3:0 "T3-C Hovertank Artillery"
+ ALD_medium_tank_artillery_equipment_3_short:0 "T3-C Artillery"
+ #Imperial Medium Tank Destroyers
+ ALD_medium_tank_destroyer_equipment_1:0 "T1-A Hovertank Destroyer"
+ ALD_medium_tank_destroyer_equipment_1_short:0 "T1-A Tank Destroyer"
+ ALD_medium_tank_destroyer_equipment_2:0 "T1-B Hovertank Artillery"
+ ALD_medium_tank_destroyer_equipment_2_short:0 "T1-B Tank Destroyer"
+ ALD_medium_tank_destroyer_equipment_3:0 "T3-C Hovertank Tank Destroyer"
+ ALD_medium_tank_destroyer_equipment_3_short:0 "T3-C Tank Destroyer"
+ #Imperial Medium Anti-Aircraft
+ ALD_medium_tank_aa_equipment_1:0 "T1-A Hovertank Anti-Aircraft"
+ ALD_medium_tank_aa_equipment_1_short:0 "T1-A A.A."
+ ALD_medium_tank_aa_equipment_2:0 "T1-B Hovertank Artillery"
+ ALD_medium_tank_aa_equipment_2_short:0 "T1-B A.A."
+ ALD_medium_tank_aa_equipment_3:0 "T3-C Hovertank Anti-Aircraft"
+ ALD_medium_tank_aa_equipment_3_short:0 "T3-C Occupier A.A."
+ 
+ 
+ 
+ #Imperial Super/Heavy Tank Artillery
+ ALD_heavy_tank_artillery_equipment_1:0 "T2-B Repulsor Tank Artillery"
+ ALD_heavy_tank_artillery_equipment_1_short:0 "T2-B Artillery"
+ ALD_heavy_tank_artillery_equipment_2:0 "T3-H Hovertank Artillery"
+ ALD_heavy_tank_artillery_equipment_2_short:0 "T3-H Artillery"
+ ALD_heavy_tank_artillery_equipment_3:0 "T3-B Heavy Tank Artillery"
+ ALD_heavy_tank_artillery_equipment_3_short:0 "T3-B Artillery"
+ ALD_super_heavy_tank_artillery_equipment_1:0 "Garguantan Heavy Tank Artillery"
+ ALD_super_heavy_tank_artillery_equipment_1_short:0 "Gargantuan Artillery"
+ #Imperial Super/Heavy Tank Destroyer
+ ALD_heavy_tank_destroyer_equipment_1:0 "T2-B Repulsor Tank Destroyer"
+ ALD_heavy_tank_destroyer_equipment_1_short:0 "T2-B Tank Destroyer"
+ ALD_heavy_tank_destroyer_equipment_2:0 "T3-H Hovertank Tank Destroyer"
+ ALD_heavy_tank_destroyer_equipment_2_short:0 "T3-H Tank Destroyer"
+ ALD_heavy_tank_destroyer_equipment_3:0 "T3-B Heavy Tank Destroyer"
+ ALD_heavy_tank_destroyer_equipment_3_short:0 "T3-B Tank Destroyer"
+ ALD_super_heavy_tank_destroyer_equipment_1:0 "Garguantan Heavy Tank Destroyer"
+ ALD_super_heavy_tank_destroyer_equipment_1_short:0 "Gargantuan Tank Destroyer"
+ #Imperial Super/Heavy Tank Anti-Aircraft
+ ALD_heavy_tank_aa_equipment_1:0 "T2-B Repulsor Tank Anti-Aircraft"
+ ALD_heavy_tank_aa_equipment_1_short:0 "T2-B A.A."
+ ALD_heavy_tank_aa_equipment_2:0 "T3-H Hovertank Anti-Aircraft"
+ ALD_heavy_tank_aa_equipment_2_short:0 "T3-H A.A."
+ ALD_heavy_tank_aa_equipment_3:0 "T3-B Heavy Tank Anti-Aircraft"
+ ALD_heavy_tank_aa_equipment_3_short:0 "T3-B A.A."
+ ALD_super_heavy_tank_aa_equipment_1:0 "Garguantan Heavy Tank Anti-Aircraft"
+ ALD_super_heavy_tank_aa_equipment_1_short:0 "Gargantuan A.A."
+ 
+ ALD_ship_hull_light_1:2 "Dornean-Class"
+ ALD_ship_hull_light_2:2 "Hammerhead-Class"
+ ALD_ship_hull_light_3:2 "CR90-Class"
+ ALD_ship_hull_light_4:2 "MC40A-Class"
+ 
+ ALD_ship_hull_cruiser_1:1 "Pelta-Class"
+ ALD_ship_hull_cruiser_2:1 "Dreadnought-Class"
+ ALD_ship_hull_cruiser_3:1 "Nebulon B-Class"
+ ALD_ship_hull_cruiser_4:1 "Dreadnought-Class"
+ 
+ ALD_ship_hull_heavy_1:1 "Venator-Class"
+ ALD_ship_hull_heavy_2:1 "MC75-Class"
+ ALD_ship_hull_heavy_3:1 "MC80 Liberty-Class"
+ ALD_ship_hull_heavy_4:1 "MC80 Home One-Class"
+ ALD_ship_hull_super_heavy_1:0 "Mediator-Class"
+ 
+ ALD_ship_hull_carrier_conversion_bb:1 "GR-75 Carrier Refit"
+ ALD_ship_hull_carrier_conversion_ca:1 "GR-75"
+ ALD_early_ship_hull_carrier:1 "GR-75 Medium Transport"
+ ALD_early_ship_hull_carrier_short:0 "GR-75 Transport"
+ ALD_ship_hull_carrier_1:1 "Neutron Star-Class"
+ ALD_ship_hull_carrier_2:1 "Quasar Fire-Class"
+ ALD_ship_hull_carrier_3:1 "Liberator-Class"
+ 
+ ALD_ship_hull_submarine_1:1 "YT-1300 Freighter"
+ ALD_ship_hull_submarine_2:1 "YT-2400 Freighter"
+ ALD_ship_hull_submarine_3:1 "VCX-100"
+ ALD_ship_hull_submarine_4:1 "YV-929 Freighter"
+ 
+ #Imperial Modern Tank Artillery
+ ALD_modern_tank_artillery_equipment_1:1 "Imperial Modern Tank"
+ ALD_modern_tank_artillery_equipment_1_short:1 "Imp. Mod. Tank"
+ #Imperial Modern Tank Destroyer
+ ALD_modern_tank_destroyer_equipment_1:1 "Imperial Modern Tank"
+ ALD_modern_tank_destroyer_equipment_1_short:1 "Imp. Mod. Tank"
+ #Impierla Modern Anti-Aircraft
+ ALD_modern_tank_aa_equipment_1:1 "Imperial Modern Tank"
+ ALD_modern_tank_aa_equipment_1_short:1 "Imp. Mod. Tank"
+ 
+ 
+ ALD_fighter_equipment_0_short:0 "Z-95 Headhunter"
+ ALD_fighter_equipment_1_short:0 "R-60 T-Wing"
+ ALD_fighter_equipment_2_short:0 "R-22 Spearhead"
+ ALD_fighter_equipment_3_short:0 "T-65B X-Wing"
+ ALD_jet_fighter_equipment_1_short:0 "RZ-1 A-Wing"
+ ALD_jet_fighter_equipment_2_short:0 "E-7 E-Wing"
+ ALD_fighter_equipment_0:0 "Z-95 Headhunter"
+ ALD_fighter_equipment_1:0 "R-60 T-Wing"
+ ALD_fighter_equipment_2:0 "R-22 Spearhead"
+ ALD_fighter_equipment_3:0 "T-65B X-Wing"
+ ALD_jet_fighter_equipment_1:0 "RZ-1 A-Wing"
+ ALD_jet_fighter_equipment_2:0 "E-7 E-Wing"
+ 
+ ALD_air_support_equipment_1_short:0 "R-55 Halfwing"
+ ALD_air_support_equipment_2_short:0 "R-22B Speartip"
+ ALD_air_support_equipment_3_short:0 "T-65C X-Wing"
+ ALD_air_support_equipment_1:0 "R-55 Ordnance Halfwing"
+ ALD_air_support_equipment_2:0 "R-22B Speartip"
+ ALD_air_support_equipment_3:0 "T-65C Strike X-Wing"
+ 
+ ALD_nav_bomber_equipment_1_short:0 "Z-95-2 Starstalker"
+ ALD_nav_bomber_equipment_2_short:0 "R-41 Starchaser"
+ ALD_nav_bomber_equipment_3_short:0 "R-45 Starskipper"
+ ALD_nav_bomber_equipment_1:0 "Z-95-2 Starstalker"
+ ALD_nav_bomber_equipment_2:0 "R-41 Starchaser"
+ ALD_nav_bomber_equipment_3:0 "R-45 Orbital Starskipper"
+ 
+ ALD_heavy_fighter_equipment_1_short:0 "ARC-170 Starfighter"
+ ALD_heavy_fighter_equipment_2_short:0 "ARC-170B Starfighter"
+ ALD_heavy_fighter_equipment_3_short:0 "A/SF-01 Crossfighter"
+ ALD_heavy_fighter_equipment_1:0 "ARC-170 Patrol Starfighter"
+ ALD_heavy_fighter_equipment_2:0 "ARC-170B Heavy Starfighter"
+ ALD_heavy_fighter_equipment_3:0 "A/SF-01 Defense Crossfighter"
+ 
+ ALD_tac_bomber_equipment_0_short:0 "BTL-B Y-Wing"
+ ALD_tac_bomber_equipment_1_short:0 "BTL-A4 Y-Wing"
+ ALD_tac_bomber_equipment_2_short:0 "B-6 Blade Wing"
+ ALD_tac_bomber_equipment_3_short:0 "A/SF-01 B-Wing"
+ ALD_jet_tac_bomber_equipment_1_short:0 "BTL-S4 K-Wing"
+ ALD_jet_tac_bomber_equipment_2_short:0 "BTL-S8 K-Wing"
+ ALD_tac_bomber_equipment_0:0 "BTL-B Y-Wing"
+ ALD_tac_bomber_equipment_1:0 "BTL-A4 Y-Wing"
+ ALD_tac_bomber_equipment_2:0 "B-6 Blade Wing"
+ ALD_tac_bomber_equipment_3:0 "A/SF-01 B-Wing"
+ ALD_jet_tac_bomber_equipment_1:0 "BTL-S4 Prototype K-Wing"
+ ALD_jet_tac_bomber_equipment_2:0 "BTL-S8 Assault K-Wing"
+ 
+ ALD_strat_bomber_equipment_1_short:0 "BTL-A6 Y-Wing"
+ ALD_strat_bomber_equipment_2_short:0 "X4 Gunship"
+ ALD_strat_bomber_equipment_3_short:0 "X5 Gunship"
+ ALD_jet_strat_bomber_equipment_1_short:0 "XG-1 Star Wing"
+ ALD_strat_bomber_equipment_1:0 "BTL-A6 Deepspace Y-Wing"
+ ALD_strat_bomber_equipment_2:0 "X4 Assault Gunship"
+ ALD_strat_bomber_equipment_3:0 "X5 Bombardment Gunship"
+ ALD_jet_strat_bomber_equipment_1:0 "XG-1 Star Wing"
+ 
+ ALD_scout_plane_equipment_1:0 "BTL-A4 Longprobe"
+ ALD_scout_plane_equipment_1_short:0 "BTL-A4 LP"
+ ALD_scout_plane_equipment_2:0 "BTL-A6 Longprobe"
+ ALD_scout_plane_equipment_2_short:0 "BTL-A6 LP"
+ 
+ ALD_transport_plane_equipment_1:0 "LAAT/i Attack Gunship"
+ ALD_transport_plane_equipment_1_short:0 "LAAT/i Gunship"
+ ALD_transport_plane_equipment_2:0 "BT-45D U-Wing"
+ ALD_transport_plane_equipment_2_short:0 "BT-45D U-Wing"
+ ALD_transport_plane_equipment_3:0 "UT-60D U-Wing"
+ ALD_transport_plane_equipment_3_short:0 "UT-60D U-Wing"
+ 
+ ALD_train_equipment_1:0 "15-5E Railspeeder"
+ ALD_train_equipment_2:0 "20-T Railcrawler Conveyex"
+ ALD_railway_gun_equipment_1:0 "Modified Railcrawler"
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ MAS_infantry_equipment_0:0 "DC-15A Blaster Rifle"
+ MAS_infantry_equipment_0_short:0 "DC-15A Blaster Rifle"
+ MAS_infantry_equipment_1:0 "A280 Blaster Rifle"
+ MAS_infantry_equipment_1_short:0 "A280 Blaster Rifle"
+ MAS_infantry_equipment_2:0 "A310 Blaster Rifle"
+ MAS_infantry_equipment_2_short:0 "A310 Blaster Rifle"
+ MAS_infantry_equipment_3:0 "EL-16 Blaster Rifle"
+ MAS_infantry_equipment_3_short:0 "EL-16 Blaster Rifle"
+ 
+ MAS_infantry_at:0 "E60-R Rocket Launcher"
+ MAS_infantry_at2:0 "RPS-6 Rocket Launcher"
+ 
+ MAS_support_weapons:0 "EWHB-12 Heavy Repeating Blaster"
+ MAS_support_weapons2:0 "E-Web Heavy Repeating Blaster"
+ MAS_support_weapons3:0 "F-Web Heavy Repeating Blaster"
+ MAS_support_weapons4:0 "DF-90 Mortar and HOB Heavy Repeating Blaster"
+ 
+ MAS_mechanized_equipment_1:0 "Seraph-Class Urban-2 Landspeeder"
+ MAS_mechanized_equipment_1_short:0 "SC-U2 Landspeeder"
+ MAS_mechanized_equipment_2:0 "A-F5 Heavy Shuttle"
+ MAS_mechanized_equipment_2_short:0 "A-F5"
+ MAS_mechanized_equipment_3:0 "HTT-26 Heavy Troop Transport"
+ MAS_mechanized_equipment_3_short:0 "HTT-26"
+ 
+ MAS_amphibious_tank_equipment_1:0 "LAAT/atmo"
+ MAS_amphibious_tank_equipment_2:0 "UT-60A U-Wing"
+ MAS_amphibious_mechanized_equipment_1:0 "Low-Altitude Assault Transport/infantry Gunship"
+ MAS_amphibious_mechanized_equipment_1_short:0 "LAAT/i Gunship"
+ MAS_amphibious_mechanized_equipment_2:0 "BT-45D U-Wing"
+ MAS_amphibious_mechanized_equipment_2_short:0 "BT-45D U-Wing"
+ 
+ MAS_motorized_equipment_1:1 "V-35 Courier"
+ MAS_motorized_rocket_equipment_1:0 "V-35 Mobile Proton Torpedo Launcher"
+ MAS_motorized_rocket_equipment_1_short:0 "V-35 MPTL"
+ 
+ MAS_gw_tank_equipment:0 "V-25 Combat Speeder"
+ MAS_gw_tank_equipment_short:0 "V-25"
+ MAS_light_tank_equipment_1:0 "Seraph-Class Urban Landspeeder"
+ MAS_light_tank_equipment_1_short:0 "SC-U Landspeeder"
+ MAS_light_tank_equipment_2:0 "AAC-1 Speeder Tank"
+ MAS_light_tank_equipment_2_short:0 "AAC-1"
+ MAS_light_tank_equipment_3:0 "AAC-3 Speeder Tank"
+ MAS_light_tank_equipment_3_short:0 "AAC-3"
+ #Imperial Medium Tanks
+ MAS_medium_tank_equipment_1:0 "T1-A Hovertank"
+ MAS_medium_tank_equipment_1_short:0 "T1-A"
+ MAS_medium_tank_equipment_2:0 "T1-B Hovertank"
+ MAS_medium_tank_equipment_2_short:0 "T1-B"
+ MAS_medium_tank_equipment_3:0 "T3-C Hovertank"
+ MAS_medium_tank_equipment_3_short:0 "T3-C"
+ #Imperial Heavy Tanks
+ MAS_heavy_tank_equipment_1:0 "T2-B Repulsor Tank"
+ MAS_heavy_tank_equipment_1_short:0 "T2-B"
+ MAS_heavy_tank_equipment_2:0 "T3-H Hovertank"
+ MAS_heavy_tank_equipment_2_short:0 "T3-H"
+ MAS_heavy_tank_equipment_3:0 "T3-B Heavy Tank"
+ MAS_heavy_tank_equipment_3_short:0 "T3-B"
+ MAS_super_heavy_tank_equipment_1:0 "Garguantan Heavy Tank"
+ MAS_super_heavy_tank_equipment_1_short:0 "Gargantuan Tank"
+ #Imperial Modern Tanks
+ MAS_modern_tank_equipment_1:1 "T4-B Heavy Tank"
+ MAS_modern_tank_equipment_1_short:1 "T4-B"
+ 
+ 
+ 
+ #Imperial Light Tank Artillery
+ MAS_light_tank_artillery_equipment_1:0 "Seraph-Class Urban Landspeeder Artillery"
+ MAS_light_tank_artillery_equipment_1_short:0 "SC-U Artillery"
+ MAS_light_tank_artillery_equipment_2:0 "AAC-1 Speeder Tank Artillery"
+ MAS_light_tank_artillery_equipment_2_short:0 "AAC-1 Artillery"
+ MAS_light_tank_artillery_equipment_3:0 "AAC-3 Speeder Tank Artillery"
+ MAS_light_tank_artillery_equipment_3_short:0 "AAC-3 Artillery"
+ #Imperial Light Tank Destroyers
+ MAS_light_tank_destroyer_equipment_3:0 "AAC-3 Speeder Tank Destroyer"
+ MAS_light_tank_destroyer_equipment_3_short:0 "AAC-3 Tank Destroyer"
+ MAS_light_tank_destroyer_equipment_1:0 "Seraph-Class Urban Landspeeder Tank Destroyer"
+ MAS_light_tank_destroyer_equipment_1_short:0 "SC-U Tank Destroyer"
+ MAS_light_tank_destroyer_equipment_2:0 "AAC-1 Speeder Tank Destroyer"
+ MAS_light_tank_destroyer_equipment_2_short:0 "AAC-1 Destroyer"
+ #Imperial Light Tank A.A.
+ MAS_light_tank_aa_equipment_1:0 "Seraph-Class Urban Landspeeder Anti-Aircraft"
+ MAS_light_tank_aa_equipment_1_short:0 "SC-U A.A."
+ MAS_light_tank_aa_equipment_2:0 "AAC-1 Speeder Tank Anti-Aircraft"
+ MAS_light_tank_aa_equipment_2_short:0 "AAC-1 A.A."
+ MAS_light_tank_aa_equipment_3:0 "AAC-3 Speeder Tank Anti-Aircraft"
+ MAS_light_tank_aa_equipment_3_short:0 "AAC-3 A.A."
+ 
+ 
+ 
+ #Imperial Medium Tank Artillery
+ MAS_medium_tank_artillery_equipment_1:0 "T1-A Hovertank Artillery"
+ MAS_medium_tank_artillery_equipment_1_short:0 "T1-A Artillery"
+ MAS_medium_tank_artillery_equipment_2:0 "T1-B Hovertank Artillery"
+ MAS_medium_tank_artillery_equipment_2_short:0 "T1-B Artillery"
+ MAS_medium_tank_artillery_equipment_3:0 "T3-C Hovertank Artillery"
+ MAS_medium_tank_artillery_equipment_3_short:0 "T3-C Artillery"
+ #Imperial Medium Tank Destroyers
+ MAS_medium_tank_destroyer_equipment_1:0 "T1-A Hovertank Destroyer"
+ MAS_medium_tank_destroyer_equipment_1_short:0 "T1-A Tank Destroyer"
+ MAS_medium_tank_destroyer_equipment_2:0 "T1-B Hovertank Artillery"
+ MAS_medium_tank_destroyer_equipment_2_short:0 "T1-B Tank Destroyer"
+ MAS_medium_tank_destroyer_equipment_3:0 "T3-C Hovertank Tank Destroyer"
+ MAS_medium_tank_destroyer_equipment_3_short:0 "T3-C Tank Destroyer"
+ #Imperial Medium Anti-Aircraft
+ MAS_medium_tank_aa_equipment_1:0 "T1-A Hovertank Anti-Aircraft"
+ MAS_medium_tank_aa_equipment_1_short:0 "T1-A A.A."
+ MAS_medium_tank_aa_equipment_2:0 "T1-B Hovertank Artillery"
+ MAS_medium_tank_aa_equipment_2_short:0 "T1-B A.A."
+ MAS_medium_tank_aa_equipment_3:0 "T3-C Hovertank Anti-Aircraft"
+ MAS_medium_tank_aa_equipment_3_short:0 "T3-C Occupier A.A."
+ 
+ 
+ 
+ #Imperial Super/Heavy Tank Artillery
+ MAS_heavy_tank_artillery_equipment_1:0 "T2-B Repulsor Tank Artillery"
+ MAS_heavy_tank_artillery_equipment_1_short:0 "T2-B Artillery"
+ MAS_heavy_tank_artillery_equipment_2:0 "T3-H Hovertank Artillery"
+ MAS_heavy_tank_artillery_equipment_2_short:0 "T3-H Artillery"
+ MAS_heavy_tank_artillery_equipment_3:0 "T3-B Heavy Tank Artillery"
+ MAS_heavy_tank_artillery_equipment_3_short:0 "T3-B Artillery"
+ MAS_super_heavy_tank_artillery_equipment_1:0 "Garguantan Heavy Tank Artillery"
+ MAS_super_heavy_tank_artillery_equipment_1_short:0 "Gargantuan Artillery"
+ #Imperial Super/Heavy Tank Destroyer
+ MAS_heavy_tank_destroyer_equipment_1:0 "T2-B Repulsor Tank Destroyer"
+ MAS_heavy_tank_destroyer_equipment_1_short:0 "T2-B Tank Destroyer"
+ MAS_heavy_tank_destroyer_equipment_2:0 "T3-H Hovertank Tank Destroyer"
+ MAS_heavy_tank_destroyer_equipment_2_short:0 "T3-H Tank Destroyer"
+ MAS_heavy_tank_destroyer_equipment_3:0 "T3-B Heavy Tank Destroyer"
+ MAS_heavy_tank_destroyer_equipment_3_short:0 "T3-B Tank Destroyer"
+ MAS_super_heavy_tank_destroyer_equipment_1:0 "Garguantan Heavy Tank Destroyer"
+ MAS_super_heavy_tank_destroyer_equipment_1_short:0 "Gargantuan Tank Destroyer"
+ #Imperial Super/Heavy Tank Anti-Aircraft
+ MAS_heavy_tank_aa_equipment_1:0 "T2-B Repulsor Tank Anti-Aircraft"
+ MAS_heavy_tank_aa_equipment_1_short:0 "T2-B A.A."
+ MAS_heavy_tank_aa_equipment_2:0 "T3-H Hovertank Anti-Aircraft"
+ MAS_heavy_tank_aa_equipment_2_short:0 "T3-H A.A."
+ MAS_heavy_tank_aa_equipment_3:0 "T3-B Heavy Tank Anti-Aircraft"
+ MAS_heavy_tank_aa_equipment_3_short:0 "T3-B A.A."
+ MAS_super_heavy_tank_aa_equipment_1:0 "Garguantan Heavy Tank Anti-Aircraft"
+ MAS_super_heavy_tank_aa_equipment_1_short:0 "Gargantuan A.A."
+ 
+ MAS_ship_hull_light_1:2 "Dornean-Class"
+ MAS_ship_hull_light_2:2 "Hammerhead-Class"
+ MAS_ship_hull_light_3:2 "CR90-Class"
+ MAS_ship_hull_light_4:2 "MC40A-Class"
+ 
+ MAS_ship_hull_cruiser_1:1 "Pelta-Class"
+ MAS_ship_hull_cruiser_2:1 "Dreadnought-Class"
+ MAS_ship_hull_cruiser_3:1 "Nebulon B-Class"
+ MAS_ship_hull_cruiser_4:1 "Dreadnought-Class"
+ 
+ MAS_ship_hull_heavy_1:1 "Venator-Class"
+ MAS_ship_hull_heavy_2:1 "MC75-Class"
+ MAS_ship_hull_heavy_3:1 "MC80 Liberty-Class"
+ MAS_ship_hull_heavy_4:1 "MC80 Home One-Class"
+ MAS_ship_hull_super_heavy_1:0 "Mediator-Class"
+ 
+ MAS_ship_hull_carrier_conversion_bb:1 "GR-75 Carrier Refit"
+ MAS_ship_hull_carrier_conversion_ca:1 "GR-75"
+ MAS_early_ship_hull_carrier:1 "GR-75 Medium Transport"
+ MAS_early_ship_hull_carrier_short:0 "GR-75 Transport"
+ MAS_ship_hull_carrier_1:1 "Neutron Star-Class"
+ MAS_ship_hull_carrier_2:1 "Quasar Fire-Class"
+ MAS_ship_hull_carrier_3:1 "Liberator-Class"
+ 
+ MAS_ship_hull_submarine_1:1 "YT-1300 Freighter"
+ MAS_ship_hull_submarine_2:1 "YT-2400 Freighter"
+ MAS_ship_hull_submarine_3:1 "VCX-100"
+ MAS_ship_hull_submarine_4:1 "YV-929 Freighter"
+ 
+ #Imperial Modern Tank Artillery
+ MAS_modern_tank_artillery_equipment_1:1 "Imperial Modern Tank"
+ MAS_modern_tank_artillery_equipment_1_short:1 "Imp. Mod. Tank"
+ #Imperial Modern Tank Destroyer
+ MAS_modern_tank_destroyer_equipment_1:1 "Imperial Modern Tank"
+ MAS_modern_tank_destroyer_equipment_1_short:1 "Imp. Mod. Tank"
+ #Impierla Modern Anti-Aircraft
+ MAS_modern_tank_aa_equipment_1:1 "Imperial Modern Tank"
+ MAS_modern_tank_aa_equipment_1_short:1 "Imp. Mod. Tank"
+ 
+ 
+ MAS_fighter_equipment_0_short:0 "Z-95 Headhunter"
+ MAS_fighter_equipment_1_short:0 "R-60 T-Wing"
+ MAS_fighter_equipment_2_short:0 "R-22 Spearhead"
+ MAS_fighter_equipment_3_short:0 "T-65B X-Wing"
+ MAS_jet_fighter_equipment_1_short:0 "RZ-1 A-Wing"
+ MAS_jet_fighter_equipment_2_short:0 "E-7 E-Wing"
+ MAS_fighter_equipment_0:0 "Z-95 Headhunter"
+ MAS_fighter_equipment_1:0 "R-60 T-Wing"
+ MAS_fighter_equipment_2:0 "R-22 Spearhead"
+ MAS_fighter_equipment_3:0 "T-65B X-Wing"
+ MAS_jet_fighter_equipment_1:0 "RZ-1 A-Wing"
+ MAS_jet_fighter_equipment_2:0 "E-7 E-Wing"
+ 
+ MAS_air_support_equipment_1_short:0 "R-55 Halfwing"
+ MAS_air_support_equipment_2_short:0 "R-22B Speartip"
+ MAS_air_support_equipment_3_short:0 "T-65C X-Wing"
+ MAS_air_support_equipment_1:0 "R-55 Ordnance Halfwing"
+ MAS_air_support_equipment_2:0 "R-22B Speartip"
+ MAS_air_support_equipment_3:0 "T-65C Strike X-Wing"
+ 
+ MAS_nav_bomber_equipment_1_short:0 "Z-95-2 Starstalker"
+ MAS_nav_bomber_equipment_2_short:0 "R-41 Starchaser"
+ MAS_nav_bomber_equipment_3_short:0 "R-45 Starskipper"
+ MAS_nav_bomber_equipment_1:0 "Z-95-2 Starstalker"
+ MAS_nav_bomber_equipment_2:0 "R-41 Starchaser"
+ MAS_nav_bomber_equipment_3:0 "R-45 Orbital Starskipper"
+ 
+ MAS_heavy_fighter_equipment_1_short:0 "ARC-170 Starfighter"
+ MAS_heavy_fighter_equipment_2_short:0 "ARC-170B Starfighter"
+ MAS_heavy_fighter_equipment_3_short:0 "A/SF-01 Crossfighter"
+ MAS_heavy_fighter_equipment_1:0 "ARC-170 Patrol Starfighter"
+ MAS_heavy_fighter_equipment_2:0 "ARC-170B Heavy Starfighter"
+ MAS_heavy_fighter_equipment_3:0 "A/SF-01 Defense Crossfighter"
+ 
+ MAS_tac_bomber_equipment_0_short:0 "BTL-B Y-Wing"
+ MAS_tac_bomber_equipment_1_short:0 "BTL-A4 Y-Wing"
+ MAS_tac_bomber_equipment_2_short:0 "B-6 Blade Wing"
+ MAS_tac_bomber_equipment_3_short:0 "A/SF-01 B-Wing"
+ MAS_jet_tac_bomber_equipment_1_short:0 "BTL-S4 K-Wing"
+ MAS_jet_tac_bomber_equipment_2_short:0 "BTL-S8 K-Wing"
+ MAS_tac_bomber_equipment_0:0 "BTL-B Y-Wing"
+ MAS_tac_bomber_equipment_1:0 "BTL-A4 Y-Wing"
+ MAS_tac_bomber_equipment_2:0 "B-6 Blade Wing"
+ MAS_tac_bomber_equipment_3:0 "A/SF-01 B-Wing"
+ MAS_jet_tac_bomber_equipment_1:0 "BTL-S4 Prototype K-Wing"
+ MAS_jet_tac_bomber_equipment_2:0 "BTL-S8 Assault K-Wing"
+ 
+ MAS_strat_bomber_equipment_1_short:0 "BTL-A6 Y-Wing"
+ MAS_strat_bomber_equipment_2_short:0 "X4 Gunship"
+ MAS_strat_bomber_equipment_3_short:0 "X5 Gunship"
+ MAS_jet_strat_bomber_equipment_1_short:0 "XG-1 Star Wing"
+ MAS_strat_bomber_equipment_1:0 "BTL-A6 Deepspace Y-Wing"
+ MAS_strat_bomber_equipment_2:0 "X4 Assault Gunship"
+ MAS_strat_bomber_equipment_3:0 "X5 Bombardment Gunship"
+ MAS_jet_strat_bomber_equipment_1:0 "XG-1 Star Wing"
+ 
+ MAS_scout_plane_equipment_1:0 "BTL-A4 Longprobe"
+ MAS_scout_plane_equipment_1_short:0 "BTL-A4 LP"
+ MAS_scout_plane_equipment_2:0 "BTL-A6 Longprobe"
+ MAS_scout_plane_equipment_2_short:0 "BTL-A6 LP"
+ 
+ MAS_transport_plane_equipment_1:0 "LAAT/i Attack Gunship"
+ MAS_transport_plane_equipment_1_short:0 "LAAT/i Gunship"
+ MAS_transport_plane_equipment_2:0 "BT-45D U-Wing"
+ MAS_transport_plane_equipment_2_short:0 "BT-45D U-Wing"
+ MAS_transport_plane_equipment_3:0 "UT-60D U-Wing"
+ MAS_transport_plane_equipment_3_short:0 "UT-60D U-Wing"
+ 
+ MAS_train_equipment_1:0 "15-5E Railspeeder"
+ MAS_train_equipment_2:0 "20-T Railcrawler Conveyex"
+ MAS_railway_gun_equipment_1:0 "Modified Railcrawler"
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ SPE_infantry_equipment_0:0 "DC-15A Blaster Rifle"
+ SPE_infantry_equipment_0_short:0 "DC-15A Blaster Rifle"
+ SPE_infantry_equipment_1:0 "A280 Blaster Rifle"
+ SPE_infantry_equipment_1_short:0 "A280 Blaster Rifle"
+ SPE_infantry_equipment_2:0 "A310 Blaster Rifle"
+ SPE_infantry_equipment_2_short:0 "A310 Blaster Rifle"
+ SPE_infantry_equipment_3:0 "EL-16 Blaster Rifle"
+ SPE_infantry_equipment_3_short:0 "EL-16 Blaster Rifle"
+ 
+ SPE_infantry_at:0 "E60-R Rocket Launcher"
+ SPE_infantry_at2:0 "RPS-6 Rocket Launcher"
+ 
+ SPE_support_weapons:0 "EWHB-12 Heavy Repeating Blaster"
+ SPE_support_weapons2:0 "E-Web Heavy Repeating Blaster"
+ SPE_support_weapons3:0 "F-Web Heavy Repeating Blaster"
+ SPE_support_weapons4:0 "DF-90 Mortar and HOB Heavy Repeating Blaster"
+ 
+ SPE_mechanized_equipment_1:0 "Seraph-Class Urban-2 Landspeeder"
+ SPE_mechanized_equipment_1_short:0 "SC-U2 Landspeeder"
+ SPE_mechanized_equipment_2:0 "A-F5 Heavy Shuttle"
+ SPE_mechanized_equipment_2_short:0 "A-F5"
+ SPE_mechanized_equipment_3:0 "HTT-26 Heavy Troop Transport"
+ SPE_mechanized_equipment_3_short:0 "HTT-26"
+ 
+ SPE_amphibious_tank_equipment_1:0 "LAAT/atmo"
+ SPE_amphibious_tank_equipment_2:0 "UT-60A U-Wing"
+ SPE_amphibious_mechanized_equipment_1:0 "Low-Altitude Assault Transport/infantry Gunship"
+ SPE_amphibious_mechanized_equipment_1_short:0 "LAAT/i Gunship"
+ SPE_amphibious_mechanized_equipment_2:0 "BT-45D U-Wing"
+ SPE_amphibious_mechanized_equipment_2_short:0 "BT-45D U-Wing"
+ 
+ SPE_motorized_equipment_1:1 "V-35 Courier"
+ SPE_motorized_rocket_equipment_1:0 "V-35 Mobile Proton Torpedo Launcher"
+ SPE_motorized_rocket_equipment_1_short:0 "V-35 MPTL"
+ 
+ SPE_gw_tank_equipment:0 "V-25 Combat Speeder"
+ SPE_gw_tank_equipment_short:0 "V-25"
+ SPE_light_tank_equipment_1:0 "Seraph-Class Urban Landspeeder"
+ SPE_light_tank_equipment_1_short:0 "SC-U Landspeeder"
+ SPE_light_tank_equipment_2:0 "AAC-1 Speeder Tank"
+ SPE_light_tank_equipment_2_short:0 "AAC-1"
+ SPE_light_tank_equipment_3:0 "AAC-3 Speeder Tank"
+ SPE_light_tank_equipment_3_short:0 "AAC-3"
+ #Imperial Medium Tanks
+ SPE_medium_tank_equipment_1:0 "T1-A Hovertank"
+ SPE_medium_tank_equipment_1_short:0 "T1-A"
+ SPE_medium_tank_equipment_2:0 "T1-B Hovertank"
+ SPE_medium_tank_equipment_2_short:0 "T1-B"
+ SPE_medium_tank_equipment_3:0 "T3-C Hovertank"
+ SPE_medium_tank_equipment_3_short:0 "T3-C"
+ #Imperial Heavy Tanks
+ SPE_heavy_tank_equipment_1:0 "T2-B Repulsor Tank"
+ SPE_heavy_tank_equipment_1_short:0 "T2-B"
+ SPE_heavy_tank_equipment_2:0 "T3-H Hovertank"
+ SPE_heavy_tank_equipment_2_short:0 "T3-H"
+ SPE_heavy_tank_equipment_3:0 "T3-B Heavy Tank"
+ SPE_heavy_tank_equipment_3_short:0 "T3-B"
+ SPE_super_heavy_tank_equipment_1:0 "Garguantan Heavy Tank"
+ SPE_super_heavy_tank_equipment_1_short:0 "Gargantuan Tank"
+ #Imperial Modern Tanks
+ SPE_modern_tank_equipment_1:1 "T4-B Heavy Tank"
+ SPE_modern_tank_equipment_1_short:1 "T4-B"
+ 
+ 
+ 
+ #Imperial Light Tank Artillery
+ SPE_light_tank_artillery_equipment_1:0 "Seraph-Class Urban Landspeeder Artillery"
+ SPE_light_tank_artillery_equipment_1_short:0 "SC-U Artillery"
+ SPE_light_tank_artillery_equipment_2:0 "AAC-1 Speeder Tank Artillery"
+ SPE_light_tank_artillery_equipment_2_short:0 "AAC-1 Artillery"
+ SPE_light_tank_artillery_equipment_3:0 "AAC-3 Speeder Tank Artillery"
+ SPE_light_tank_artillery_equipment_3_short:0 "AAC-3 Artillery"
+ #Imperial Light Tank Destroyers
+ SPE_light_tank_destroyer_equipment_3:0 "AAC-3 Speeder Tank Destroyer"
+ SPE_light_tank_destroyer_equipment_3_short:0 "AAC-3 Tank Destroyer"
+ SPE_light_tank_destroyer_equipment_1:0 "Seraph-Class Urban Landspeeder Tank Destroyer"
+ SPE_light_tank_destroyer_equipment_1_short:0 "SC-U Tank Destroyer"
+ SPE_light_tank_destroyer_equipment_2:0 "AAC-1 Speeder Tank Destroyer"
+ SPE_light_tank_destroyer_equipment_2_short:0 "AAC-1 Destroyer"
+ #Imperial Light Tank A.A.
+ SPE_light_tank_aa_equipment_1:0 "Seraph-Class Urban Landspeeder Anti-Aircraft"
+ SPE_light_tank_aa_equipment_1_short:0 "SC-U A.A."
+ SPE_light_tank_aa_equipment_2:0 "AAC-1 Speeder Tank Anti-Aircraft"
+ SPE_light_tank_aa_equipment_2_short:0 "AAC-1 A.A."
+ SPE_light_tank_aa_equipment_3:0 "AAC-3 Speeder Tank Anti-Aircraft"
+ SPE_light_tank_aa_equipment_3_short:0 "AAC-3 A.A."
+ 
+ 
+ 
+ #Imperial Medium Tank Artillery
+ SPE_medium_tank_artillery_equipment_1:0 "T1-A Hovertank Artillery"
+ SPE_medium_tank_artillery_equipment_1_short:0 "T1-A Artillery"
+ SPE_medium_tank_artillery_equipment_2:0 "T1-B Hovertank Artillery"
+ SPE_medium_tank_artillery_equipment_2_short:0 "T1-B Artillery"
+ SPE_medium_tank_artillery_equipment_3:0 "T3-C Hovertank Artillery"
+ SPE_medium_tank_artillery_equipment_3_short:0 "T3-C Artillery"
+ #Imperial Medium Tank Destroyers
+ SPE_medium_tank_destroyer_equipment_1:0 "T1-A Hovertank Destroyer"
+ SPE_medium_tank_destroyer_equipment_1_short:0 "T1-A Tank Destroyer"
+ SPE_medium_tank_destroyer_equipment_2:0 "T1-B Hovertank Artillery"
+ SPE_medium_tank_destroyer_equipment_2_short:0 "T1-B Tank Destroyer"
+ SPE_medium_tank_destroyer_equipment_3:0 "T3-C Hovertank Tank Destroyer"
+ SPE_medium_tank_destroyer_equipment_3_short:0 "T3-C Tank Destroyer"
+ #Imperial Medium Anti-Aircraft
+ SPE_medium_tank_aa_equipment_1:0 "T1-A Hovertank Anti-Aircraft"
+ SPE_medium_tank_aa_equipment_1_short:0 "T1-A A.A."
+ SPE_medium_tank_aa_equipment_2:0 "T1-B Hovertank Artillery"
+ SPE_medium_tank_aa_equipment_2_short:0 "T1-B A.A."
+ SPE_medium_tank_aa_equipment_3:0 "T3-C Hovertank Anti-Aircraft"
+ SPE_medium_tank_aa_equipment_3_short:0 "T3-C Occupier A.A."
+ 
+ 
+ 
+ #Imperial Super/Heavy Tank Artillery
+ SPE_heavy_tank_artillery_equipment_1:0 "T2-B Repulsor Tank Artillery"
+ SPE_heavy_tank_artillery_equipment_1_short:0 "T2-B Artillery"
+ SPE_heavy_tank_artillery_equipment_2:0 "T3-H Hovertank Artillery"
+ SPE_heavy_tank_artillery_equipment_2_short:0 "T3-H Artillery"
+ SPE_heavy_tank_artillery_equipment_3:0 "T3-B Heavy Tank Artillery"
+ SPE_heavy_tank_artillery_equipment_3_short:0 "T3-B Artillery"
+ SPE_super_heavy_tank_artillery_equipment_1:0 "Garguantan Heavy Tank Artillery"
+ SPE_super_heavy_tank_artillery_equipment_1_short:0 "Gargantuan Artillery"
+ #Imperial Super/Heavy Tank Destroyer
+ SPE_heavy_tank_destroyer_equipment_1:0 "T2-B Repulsor Tank Destroyer"
+ SPE_heavy_tank_destroyer_equipment_1_short:0 "T2-B Tank Destroyer"
+ SPE_heavy_tank_destroyer_equipment_2:0 "T3-H Hovertank Tank Destroyer"
+ SPE_heavy_tank_destroyer_equipment_2_short:0 "T3-H Tank Destroyer"
+ SPE_heavy_tank_destroyer_equipment_3:0 "T3-B Heavy Tank Destroyer"
+ SPE_heavy_tank_destroyer_equipment_3_short:0 "T3-B Tank Destroyer"
+ SPE_super_heavy_tank_destroyer_equipment_1:0 "Garguantan Heavy Tank Destroyer"
+ SPE_super_heavy_tank_destroyer_equipment_1_short:0 "Gargantuan Tank Destroyer"
+ #Imperial Super/Heavy Tank Anti-Aircraft
+ SPE_heavy_tank_aa_equipment_1:0 "T2-B Repulsor Tank Anti-Aircraft"
+ SPE_heavy_tank_aa_equipment_1_short:0 "T2-B A.A."
+ SPE_heavy_tank_aa_equipment_2:0 "T3-H Hovertank Anti-Aircraft"
+ SPE_heavy_tank_aa_equipment_2_short:0 "T3-H A.A."
+ SPE_heavy_tank_aa_equipment_3:0 "T3-B Heavy Tank Anti-Aircraft"
+ SPE_heavy_tank_aa_equipment_3_short:0 "T3-B A.A."
+ SPE_super_heavy_tank_aa_equipment_1:0 "Garguantan Heavy Tank Anti-Aircraft"
+ SPE_super_heavy_tank_aa_equipment_1_short:0 "Gargantuan A.A."
+ 
+ SPE_ship_hull_light_1:2 "Dornean-Class"
+ SPE_ship_hull_light_2:2 "Hammerhead-Class"
+ SPE_ship_hull_light_3:2 "CR90-Class"
+ SPE_ship_hull_light_4:2 "MC40A-Class"
+ 
+ SPE_ship_hull_cruiser_1:1 "Pelta-Class"
+ SPE_ship_hull_cruiser_2:1 "Dreadnought-Class"
+ SPE_ship_hull_cruiser_3:1 "Nebulon B-Class"
+ SPE_ship_hull_cruiser_4:1 "Dreadnought-Class"
+ 
+ SPE_ship_hull_heavy_1:1 "Venator-Class"
+ SPE_ship_hull_heavy_2:1 "MC75-Class"
+ SPE_ship_hull_heavy_3:1 "MC80 Liberty-Class"
+ SPE_ship_hull_heavy_4:1 "MC80 Home One-Class"
+ SPE_ship_hull_super_heavy_1:0 "Mediator-Class"
+ 
+ SPE_ship_hull_carrier_conversion_bb:1 "GR-75 Carrier Refit"
+ SPE_ship_hull_carrier_conversion_ca:1 "GR-75"
+ SPE_early_ship_hull_carrier:1 "GR-75 Medium Transport"
+ SPE_early_ship_hull_carrier_short:0 "GR-75 Transport"
+ SPE_ship_hull_carrier_1:1 "Neutron Star-Class"
+ SPE_ship_hull_carrier_2:1 "Quasar Fire-Class"
+ SPE_ship_hull_carrier_3:1 "Liberator-Class"
+ 
+ SPE_ship_hull_submarine_1:1 "YT-1300 Freighter"
+ SPE_ship_hull_submarine_2:1 "YT-2400 Freighter"
+ SPE_ship_hull_submarine_3:1 "VCX-100"
+ SPE_ship_hull_submarine_4:1 "YV-929 Freighter"
+ 
+ #Imperial Modern Tank Artillery
+ SPE_modern_tank_artillery_equipment_1:1 "Imperial Modern Tank"
+ SPE_modern_tank_artillery_equipment_1_short:1 "Imp. Mod. Tank"
+ #Imperial Modern Tank Destroyer
+ SPE_modern_tank_destroyer_equipment_1:1 "Imperial Modern Tank"
+ SPE_modern_tank_destroyer_equipment_1_short:1 "Imp. Mod. Tank"
+ #Impierla Modern Anti-Aircraft
+ SPE_modern_tank_aa_equipment_1:1 "Imperial Modern Tank"
+ SPE_modern_tank_aa_equipment_1_short:1 "Imp. Mod. Tank"
+ 
+ 
+ SPE_fighter_equipment_0_short:0 "Z-95 Headhunter"
+ SPE_fighter_equipment_1_short:0 "R-60 T-Wing"
+ SPE_fighter_equipment_2_short:0 "R-22 Spearhead"
+ SPE_fighter_equipment_3_short:0 "T-65B X-Wing"
+ SPE_jet_fighter_equipment_1_short:0 "RZ-1 A-Wing"
+ SPE_jet_fighter_equipment_2_short:0 "E-7 E-Wing"
+ SPE_fighter_equipment_0:0 "Z-95 Headhunter"
+ SPE_fighter_equipment_1:0 "R-60 T-Wing"
+ SPE_fighter_equipment_2:0 "R-22 Spearhead"
+ SPE_fighter_equipment_3:0 "T-65B X-Wing"
+ SPE_jet_fighter_equipment_1:0 "RZ-1 A-Wing"
+ SPE_jet_fighter_equipment_2:0 "E-7 E-Wing"
+ 
+ SPE_air_support_equipment_1_short:0 "R-55 Halfwing"
+ SPE_air_support_equipment_2_short:0 "R-22B Speartip"
+ SPE_air_support_equipment_3_short:0 "T-65C X-Wing"
+ SPE_air_support_equipment_1:0 "R-55 Ordnance Halfwing"
+ SPE_air_support_equipment_2:0 "R-22B Speartip"
+ SPE_air_support_equipment_3:0 "T-65C Strike X-Wing"
+ 
+ SPE_nav_bomber_equipment_1_short:0 "Z-95-2 Starstalker"
+ SPE_nav_bomber_equipment_2_short:0 "R-41 Starchaser"
+ SPE_nav_bomber_equipment_3_short:0 "R-45 Starskipper"
+ SPE_nav_bomber_equipment_1:0 "Z-95-2 Starstalker"
+ SPE_nav_bomber_equipment_2:0 "R-41 Starchaser"
+ SPE_nav_bomber_equipment_3:0 "R-45 Orbital Starskipper"
+ 
+ SPE_heavy_fighter_equipment_1_short:0 "ARC-170 Starfighter"
+ SPE_heavy_fighter_equipment_2_short:0 "ARC-170B Starfighter"
+ SPE_heavy_fighter_equipment_3_short:0 "A/SF-01 Crossfighter"
+ SPE_heavy_fighter_equipment_1:0 "ARC-170 Patrol Starfighter"
+ SPE_heavy_fighter_equipment_2:0 "ARC-170B Heavy Starfighter"
+ SPE_heavy_fighter_equipment_3:0 "A/SF-01 Defense Crossfighter"
+ 
+ SPE_tac_bomber_equipment_0_short:0 "BTL-B Y-Wing"
+ SPE_tac_bomber_equipment_1_short:0 "BTL-A4 Y-Wing"
+ SPE_tac_bomber_equipment_2_short:0 "B-6 Blade Wing"
+ SPE_tac_bomber_equipment_3_short:0 "A/SF-01 B-Wing"
+ SPE_jet_tac_bomber_equipment_1_short:0 "BTL-S4 K-Wing"
+ SPE_jet_tac_bomber_equipment_2_short:0 "BTL-S8 K-Wing"
+ SPE_tac_bomber_equipment_0:0 "BTL-B Y-Wing"
+ SPE_tac_bomber_equipment_1:0 "BTL-A4 Y-Wing"
+ SPE_tac_bomber_equipment_2:0 "B-6 Blade Wing"
+ SPE_tac_bomber_equipment_3:0 "A/SF-01 B-Wing"
+ SPE_jet_tac_bomber_equipment_1:0 "BTL-S4 Prototype K-Wing"
+ SPE_jet_tac_bomber_equipment_2:0 "BTL-S8 Assault K-Wing"
+ 
+ SPE_strat_bomber_equipment_1_short:0 "BTL-A6 Y-Wing"
+ SPE_strat_bomber_equipment_2_short:0 "X4 Gunship"
+ SPE_strat_bomber_equipment_3_short:0 "X5 Gunship"
+ SPE_jet_strat_bomber_equipment_1_short:0 "XG-1 Star Wing"
+ SPE_strat_bomber_equipment_1:0 "BTL-A6 Deepspace Y-Wing"
+ SPE_strat_bomber_equipment_2:0 "X4 Assault Gunship"
+ SPE_strat_bomber_equipment_3:0 "X5 Bombardment Gunship"
+ SPE_jet_strat_bomber_equipment_1:0 "XG-1 Star Wing"
+ 
+ SPE_scout_plane_equipment_1:0 "BTL-A4 Longprobe"
+ SPE_scout_plane_equipment_1_short:0 "BTL-A4 LP"
+ SPE_scout_plane_equipment_2:0 "BTL-A6 Longprobe"
+ SPE_scout_plane_equipment_2_short:0 "BTL-A6 LP"
+ 
+ SPE_transport_plane_equipment_1:0 "LAAT/i Attack Gunship"
+ SPE_transport_plane_equipment_1_short:0 "LAAT/i Gunship"
+ SPE_transport_plane_equipment_2:0 "BT-45D U-Wing"
+ SPE_transport_plane_equipment_2_short:0 "BT-45D U-Wing"
+ SPE_transport_plane_equipment_3:0 "UT-60D U-Wing"
+ SPE_transport_plane_equipment_3_short:0 "UT-60D U-Wing"
+ 
+ SPE_train_equipment_1:0 "15-5E Railspeeder"
+ SPE_train_equipment_2:0 "20-T Railcrawler Conveyex"
+ SPE_railway_gun_equipment_1:0 "Modified Railcrawler"
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ SLR_infantry_equipment_0:0 "DC-15A Blaster Rifle"
+ SLR_infantry_equipment_0_short:0 "DC-15A Blaster Rifle"
+ SLR_infantry_equipment_1:0 "A280 Blaster Rifle"
+ SLR_infantry_equipment_1_short:0 "A280 Blaster Rifle"
+ SLR_infantry_equipment_2:0 "A310 Blaster Rifle"
+ SLR_infantry_equipment_2_short:0 "A310 Blaster Rifle"
+ SLR_infantry_equipment_3:0 "EL-16 Blaster Rifle"
+ SLR_infantry_equipment_3_short:0 "EL-16 Blaster Rifle"
+ 
+ SLR_infantry_at:0 "E60-R Rocket Launcher"
+ SLR_infantry_at2:0 "RPS-6 Rocket Launcher"
+ 
+ SLR_support_weapons:0 "EWHB-12 Heavy Repeating Blaster"
+ SLR_support_weapons2:0 "E-Web Heavy Repeating Blaster"
+ SLR_support_weapons3:0 "F-Web Heavy Repeating Blaster"
+ SLR_support_weapons4:0 "DF-90 Mortar and HOB Heavy Repeating Blaster"
+ 
+ SLR_mechanized_equipment_1:0 "Seraph-Class Urban-2 Landspeeder"
+ SLR_mechanized_equipment_1_short:0 "SC-U2 Landspeeder"
+ SLR_mechanized_equipment_2:0 "A-F5 Heavy Shuttle"
+ SLR_mechanized_equipment_2_short:0 "A-F5"
+ SLR_mechanized_equipment_3:0 "HTT-26 Heavy Troop Transport"
+ SLR_mechanized_equipment_3_short:0 "HTT-26"
+ 
+ SLR_amphibious_tank_equipment_1:0 "LAAT/atmo"
+ SLR_amphibious_tank_equipment_2:0 "UT-60A U-Wing"
+ SLR_amphibious_mechanized_equipment_1:0 "Low-Altitude Assault Transport/infantry Gunship"
+ SLR_amphibious_mechanized_equipment_1_short:0 "LAAT/i Gunship"
+ SLR_amphibious_mechanized_equipment_2:0 "BT-45D U-Wing"
+ SLR_amphibious_mechanized_equipment_2_short:0 "BT-45D U-Wing"
+ 
+ SLR_motorized_equipment_1:1 "V-35 Courier"
+ SLR_motorized_rocket_equipment_1:0 "V-35 Mobile Proton Torpedo Launcher"
+ SLR_motorized_rocket_equipment_1_short:0 "V-35 MPTL"
+ 
+ SLR_gw_tank_equipment:0 "V-25 Combat Speeder"
+ SLR_gw_tank_equipment_short:0 "V-25"
+ SLR_light_tank_equipment_1:0 "Seraph-Class Urban Landspeeder"
+ SLR_light_tank_equipment_1_short:0 "SC-U Landspeeder"
+ SLR_light_tank_equipment_2:0 "AAC-1 Speeder Tank"
+ SLR_light_tank_equipment_2_short:0 "AAC-1"
+ SLR_light_tank_equipment_3:0 "AAC-3 Speeder Tank"
+ SLR_light_tank_equipment_3_short:0 "AAC-3"
+ #Imperial Medium Tanks
+ SLR_medium_tank_equipment_1:0 "T1-A Hovertank"
+ SLR_medium_tank_equipment_1_short:0 "T1-A"
+ SLR_medium_tank_equipment_2:0 "T1-B Hovertank"
+ SLR_medium_tank_equipment_2_short:0 "T1-B"
+ SLR_medium_tank_equipment_3:0 "T3-C Hovertank"
+ SLR_medium_tank_equipment_3_short:0 "T3-C"
+ #Imperial Heavy Tanks
+ SLR_heavy_tank_equipment_1:0 "T2-B Repulsor Tank"
+ SLR_heavy_tank_equipment_1_short:0 "T2-B"
+ SLR_heavy_tank_equipment_2:0 "T3-H Hovertank"
+ SLR_heavy_tank_equipment_2_short:0 "T3-H"
+ SLR_heavy_tank_equipment_3:0 "T3-B Heavy Tank"
+ SLR_heavy_tank_equipment_3_short:0 "T3-B"
+ SLR_super_heavy_tank_equipment_1:0 "Garguantan Heavy Tank"
+ SLR_super_heavy_tank_equipment_1_short:0 "Gargantuan Tank"
+ #Imperial Modern Tanks
+ SLR_modern_tank_equipment_1:1 "T4-B Heavy Tank"
+ SLR_modern_tank_equipment_1_short:1 "T4-B"
+ 
+ 
+ 
+ #Imperial Light Tank Artillery
+ SLR_light_tank_artillery_equipment_1:0 "Seraph-Class Urban Landspeeder Artillery"
+ SLR_light_tank_artillery_equipment_1_short:0 "SC-U Artillery"
+ SLR_light_tank_artillery_equipment_2:0 "AAC-1 Speeder Tank Artillery"
+ SLR_light_tank_artillery_equipment_2_short:0 "AAC-1 Artillery"
+ SLR_light_tank_artillery_equipment_3:0 "AAC-3 Speeder Tank Artillery"
+ SLR_light_tank_artillery_equipment_3_short:0 "AAC-3 Artillery"
+ #Imperial Light Tank Destroyers
+ SLR_light_tank_destroyer_equipment_3:0 "AAC-3 Speeder Tank Destroyer"
+ SLR_light_tank_destroyer_equipment_3_short:0 "AAC-3 Tank Destroyer"
+ SLR_light_tank_destroyer_equipment_1:0 "Seraph-Class Urban Landspeeder Tank Destroyer"
+ SLR_light_tank_destroyer_equipment_1_short:0 "SC-U Tank Destroyer"
+ SLR_light_tank_destroyer_equipment_2:0 "AAC-1 Speeder Tank Destroyer"
+ SLR_light_tank_destroyer_equipment_2_short:0 "AAC-1 Destroyer"
+ #Imperial Light Tank A.A.
+ SLR_light_tank_aa_equipment_1:0 "Seraph-Class Urban Landspeeder Anti-Aircraft"
+ SLR_light_tank_aa_equipment_1_short:0 "SC-U A.A."
+ SLR_light_tank_aa_equipment_2:0 "AAC-1 Speeder Tank Anti-Aircraft"
+ SLR_light_tank_aa_equipment_2_short:0 "AAC-1 A.A."
+ SLR_light_tank_aa_equipment_3:0 "AAC-3 Speeder Tank Anti-Aircraft"
+ SLR_light_tank_aa_equipment_3_short:0 "AAC-3 A.A."
+ 
+ 
+ 
+ #Imperial Medium Tank Artillery
+ SLR_medium_tank_artillery_equipment_1:0 "T1-A Hovertank Artillery"
+ SLR_medium_tank_artillery_equipment_1_short:0 "T1-A Artillery"
+ SLR_medium_tank_artillery_equipment_2:0 "T1-B Hovertank Artillery"
+ SLR_medium_tank_artillery_equipment_2_short:0 "T1-B Artillery"
+ SLR_medium_tank_artillery_equipment_3:0 "T3-C Hovertank Artillery"
+ SLR_medium_tank_artillery_equipment_3_short:0 "T3-C Artillery"
+ #Imperial Medium Tank Destroyers
+ SLR_medium_tank_destroyer_equipment_1:0 "T1-A Hovertank Destroyer"
+ SLR_medium_tank_destroyer_equipment_1_short:0 "T1-A Tank Destroyer"
+ SLR_medium_tank_destroyer_equipment_2:0 "T1-B Hovertank Artillery"
+ SLR_medium_tank_destroyer_equipment_2_short:0 "T1-B Tank Destroyer"
+ SLR_medium_tank_destroyer_equipment_3:0 "T3-C Hovertank Tank Destroyer"
+ SLR_medium_tank_destroyer_equipment_3_short:0 "T3-C Tank Destroyer"
+ #Imperial Medium Anti-Aircraft
+ SLR_medium_tank_aa_equipment_1:0 "T1-A Hovertank Anti-Aircraft"
+ SLR_medium_tank_aa_equipment_1_short:0 "T1-A A.A."
+ SLR_medium_tank_aa_equipment_2:0 "T1-B Hovertank Artillery"
+ SLR_medium_tank_aa_equipment_2_short:0 "T1-B A.A."
+ SLR_medium_tank_aa_equipment_3:0 "T3-C Hovertank Anti-Aircraft"
+ SLR_medium_tank_aa_equipment_3_short:0 "T3-C Occupier A.A."
+ 
+ 
+ 
+ #Imperial Super/Heavy Tank Artillery
+ SLR_heavy_tank_artillery_equipment_1:0 "T2-B Repulsor Tank Artillery"
+ SLR_heavy_tank_artillery_equipment_1_short:0 "T2-B Artillery"
+ SLR_heavy_tank_artillery_equipment_2:0 "T3-H Hovertank Artillery"
+ SLR_heavy_tank_artillery_equipment_2_short:0 "T3-H Artillery"
+ SLR_heavy_tank_artillery_equipment_3:0 "T3-B Heavy Tank Artillery"
+ SLR_heavy_tank_artillery_equipment_3_short:0 "T3-B Artillery"
+ SLR_super_heavy_tank_artillery_equipment_1:0 "Garguantan Heavy Tank Artillery"
+ SLR_super_heavy_tank_artillery_equipment_1_short:0 "Gargantuan Artillery"
+ #Imperial Super/Heavy Tank Destroyer
+ SLR_heavy_tank_destroyer_equipment_1:0 "T2-B Repulsor Tank Destroyer"
+ SLR_heavy_tank_destroyer_equipment_1_short:0 "T2-B Tank Destroyer"
+ SLR_heavy_tank_destroyer_equipment_2:0 "T3-H Hovertank Tank Destroyer"
+ SLR_heavy_tank_destroyer_equipment_2_short:0 "T3-H Tank Destroyer"
+ SLR_heavy_tank_destroyer_equipment_3:0 "T3-B Heavy Tank Destroyer"
+ SLR_heavy_tank_destroyer_equipment_3_short:0 "T3-B Tank Destroyer"
+ SLR_super_heavy_tank_destroyer_equipment_1:0 "Garguantan Heavy Tank Destroyer"
+ SLR_super_heavy_tank_destroyer_equipment_1_short:0 "Gargantuan Tank Destroyer"
+ #Imperial Super/Heavy Tank Anti-Aircraft
+ SLR_heavy_tank_aa_equipment_1:0 "T2-B Repulsor Tank Anti-Aircraft"
+ SLR_heavy_tank_aa_equipment_1_short:0 "T2-B A.A."
+ SLR_heavy_tank_aa_equipment_2:0 "T3-H Hovertank Anti-Aircraft"
+ SLR_heavy_tank_aa_equipment_2_short:0 "T3-H A.A."
+ SLR_heavy_tank_aa_equipment_3:0 "T3-B Heavy Tank Anti-Aircraft"
+ SLR_heavy_tank_aa_equipment_3_short:0 "T3-B A.A."
+ SLR_super_heavy_tank_aa_equipment_1:0 "Garguantan Heavy Tank Anti-Aircraft"
+ SLR_super_heavy_tank_aa_equipment_1_short:0 "Gargantuan A.A."
+ 
+ SLR_ship_hull_light_1:2 "Dornean-Class"
+ SLR_ship_hull_light_2:2 "Hammerhead-Class"
+ SLR_ship_hull_light_3:2 "CR90-Class"
+ SLR_ship_hull_light_4:2 "MC40A-Class"
+ 
+ SLR_ship_hull_cruiser_1:1 "Pelta-Class"
+ SLR_ship_hull_cruiser_2:1 "Dreadnought-Class"
+ SLR_ship_hull_cruiser_3:1 "Nebulon B-Class"
+ SLR_ship_hull_cruiser_4:1 "Dreadnought-Class"
+ 
+ SLR_ship_hull_heavy_1:1 "Venator-Class"
+ SLR_ship_hull_heavy_2:1 "MC75-Class"
+ SLR_ship_hull_heavy_3:1 "Dauntless-Class"
+ SLR_ship_hull_heavy_4:1 "MC80 Home One-Class"
+ SLR_ship_hull_super_heavy_1:0 "Mediator-Class"
+ 
+ SLR_ship_hull_carrier_conversion_bb:1 "GR-75 Carrier Refit"
+ SLR_ship_hull_carrier_conversion_ca:1 "GR-75"
+ SLR_early_ship_hull_carrier:1 "GR-75 Medium Transport"
+ SLR_early_ship_hull_carrier_short:0 "GR-75 Transport"
+ SLR_ship_hull_carrier_1:1 "Neutron Star-Class"
+ SLR_ship_hull_carrier_2:1 "Quasar Fire-Class"
+ SLR_ship_hull_carrier_3:1 "Liberator-Class"
+ 
+ SLR_ship_hull_submarine_1:1 "YT-1300 Freighter"
+ SLR_ship_hull_submarine_2:1 "YT-2400 Freighter"
+ SLR_ship_hull_submarine_3:1 "VCX-100"
+ SLR_ship_hull_submarine_4:1 "YV-929 Freighter"
+ 
+ #Imperial Modern Tank Artillery
+ SLR_modern_tank_artillery_equipment_1:1 "Imperial Modern Tank"
+ SLR_modern_tank_artillery_equipment_1_short:1 "Imp. Mod. Tank"
+ #Imperial Modern Tank Destroyer
+ SLR_modern_tank_destroyer_equipment_1:1 "Imperial Modern Tank"
+ SLR_modern_tank_destroyer_equipment_1_short:1 "Imp. Mod. Tank"
+ #Impierla Modern Anti-Aircraft
+ SLR_modern_tank_aa_equipment_1:1 "Imperial Modern Tank"
+ SLR_modern_tank_aa_equipment_1_short:1 "Imp. Mod. Tank"
+ 
+ SLR_fighter_equipment_0_short:0 "Z-95 Headhunter"
+ SLR_fighter_equipment_1_short:0 "R-60 T-Wing"
+ SLR_fighter_equipment_2_short:0 "R-22 Spearhead"
+ SLR_fighter_equipment_3_short:0 "T-65B X-Wing"
+ SLR_jet_fighter_equipment_1_short:0 "RZ-1 A-Wing"
+ SLR_jet_fighter_equipment_2_short:0 "E-7 E-Wing"
+ SLR_fighter_equipment_0:0 "Z-95 Headhunter"
+ SLR_fighter_equipment_1:0 "R-60 T-Wing"
+ SLR_fighter_equipment_2:0 "R-22 Spearhead"
+ SLR_fighter_equipment_3:0 "T-65B X-Wing"
+ SLR_jet_fighter_equipment_1:0 "RZ-1 A-Wing"
+ SLR_jet_fighter_equipment_2:0 "E-7 E-Wing"
+ 
+ SLR_air_support_equipment_1_short:0 "R-55 Halfwing"
+ SLR_air_support_equipment_2_short:0 "R-22B Speartip"
+ SLR_air_support_equipment_3_short:0 "T-65C X-Wing"
+ SLR_air_support_equipment_1:0 "R-55 Ordnance Halfwing"
+ SLR_air_support_equipment_2:0 "R-22B Speartip"
+ SLR_air_support_equipment_3:0 "T-65C Strike X-Wing"
+ 
+ SLR_nav_bomber_equipment_1_short:0 "Z-95-2 Starstalker"
+ SLR_nav_bomber_equipment_2_short:0 "R-41 Starchaser"
+ SLR_nav_bomber_equipment_3_short:0 "R-45 Starskipper"
+ SLR_nav_bomber_equipment_1:0 "Z-95-2 Starstalker"
+ SLR_nav_bomber_equipment_2:0 "R-41 Starchaser"
+ SLR_nav_bomber_equipment_3:0 "R-45 Orbital Starskipper"
+ 
+ SLR_heavy_fighter_equipment_1_short:0 "ARC-170 Starfighter"
+ SLR_heavy_fighter_equipment_2_short:0 "ARC-170B Starfighter"
+ SLR_heavy_fighter_equipment_3_short:0 "A/SF-01 Crossfighter"
+ SLR_heavy_fighter_equipment_1:0 "ARC-170 Patrol Starfighter"
+ SLR_heavy_fighter_equipment_2:0 "ARC-170B Heavy Starfighter"
+ SLR_heavy_fighter_equipment_3:0 "A/SF-01 Defense Crossfighter"
+ 
+ SLR_tac_bomber_equipment_0_short:0 "BTL-B Y-Wing"
+ SLR_tac_bomber_equipment_1_short:0 "BTL-A4 Y-Wing"
+ SLR_tac_bomber_equipment_2_short:0 "B-6 Blade Wing"
+ SLR_tac_bomber_equipment_3_short:0 "A/SF-01 B-Wing"
+ SLR_jet_tac_bomber_equipment_1_short:0 "BTL-S4 K-Wing"
+ SLR_jet_tac_bomber_equipment_2_short:0 "BTL-S8 K-Wing"
+ SLR_tac_bomber_equipment_0:0 "BTL-B Y-Wing"
+ SLR_tac_bomber_equipment_1:0 "BTL-A4 Y-Wing"
+ SLR_tac_bomber_equipment_2:0 "B-6 Blade Wing"
+ SLR_tac_bomber_equipment_3:0 "A/SF-01 B-Wing"
+ SLR_jet_tac_bomber_equipment_1:0 "BTL-S4 Prototype K-Wing"
+ SLR_jet_tac_bomber_equipment_2:0 "BTL-S8 Assault K-Wing"
+ 
+ SLR_strat_bomber_equipment_1_short:0 "BTL-A6 Y-Wing"
+ SLR_strat_bomber_equipment_2_short:0 "X4 Gunship"
+ SLR_strat_bomber_equipment_3_short:0 "X5 Gunship"
+ SLR_jet_strat_bomber_equipment_1_short:0 "XG-1 Star Wing"
+ SLR_strat_bomber_equipment_1:0 "BTL-A6 Deepspace Y-Wing"
+ SLR_strat_bomber_equipment_2:0 "X4 Assault Gunship"
+ SLR_strat_bomber_equipment_3:0 "X5 Bombardment Gunship"
+ SLR_jet_strat_bomber_equipment_1:0 "XG-1 Star Wing"
+ 
+ SLR_scout_plane_equipment_1:0 "BTL-A4 Longprobe"
+ SLR_scout_plane_equipment_1_short:0 "BTL-A4 LP"
+ SLR_scout_plane_equipment_2:0 "BTL-A6 Longprobe"
+ SLR_scout_plane_equipment_2_short:0 "BTL-A6 LP"
+ 
+ SLR_transport_plane_equipment_1:0 "LAAT/i Attack Gunship"
+ SLR_transport_plane_equipment_1_short:0 "LAAT/i Gunship"
+ SLR_transport_plane_equipment_2:0 "BT-45D U-Wing"
+ SLR_transport_plane_equipment_2_short:0 "BT-45D U-Wing"
+ SLR_transport_plane_equipment_3:0 "UT-60D U-Wing"
+ SLR_transport_plane_equipment_3_short:0 "UT-60D U-Wing"
+ 
+ SLR_train_equipment_1:0 "15-5E Railspeeder"
+ SLR_train_equipment_2:0 "20-T Railcrawler Conveyex"
+ SLR_railway_gun_equipment_1:0 "Modified Railcrawler"
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ MNR_infantry_equipment_0:0 "DC-15A Blaster Rifle"
+ MNR_infantry_equipment_0_short:0 "DC-15A Blaster Rifle"
+ MNR_infantry_equipment_1:0 "A280 Blaster Rifle"
+ MNR_infantry_equipment_1_short:0 "A280 Blaster Rifle"
+ MNR_infantry_equipment_2:0 "A310 Blaster Rifle"
+ MNR_infantry_equipment_2_short:0 "A310 Blaster Rifle"
+ MNR_infantry_equipment_3:0 "EL-16 Blaster Rifle"
+ MNR_infantry_equipment_3_short:0 "EL-16 Blaster Rifle"
+ 
+ MNR_infantry_at:0 "E60-R Rocket Launcher"
+ MNR_infantry_at2:0 "RPS-6 Rocket Launcher"
+ 
+ MNR_support_weapons:0 "EWHB-12 Heavy Repeating Blaster"
+ MNR_support_weapons2:0 "E-Web Heavy Repeating Blaster"
+ MNR_support_weapons3:0 "F-Web Heavy Repeating Blaster"
+ MNR_support_weapons4:0 "DF-90 Mortar and HOB Heavy Repeating Blaster"
+ 
+ MNR_mechanized_equipment_1:0 "Seraph-Class Urban-2 Landspeeder"
+ MNR_mechanized_equipment_1_short:0 "SC-U2 Landspeeder"
+ MNR_mechanized_equipment_2:0 "A-F5 Heavy Shuttle"
+ MNR_mechanized_equipment_2_short:0 "A-F5"
+ MNR_mechanized_equipment_3:0 "HTT-26 Heavy Troop Transport"
+ MNR_mechanized_equipment_3_short:0 "HTT-26"
+ 
+ MNR_amphibious_tank_equipment_1:0 "LAAT/atmo"
+ MNR_amphibious_tank_equipment_2:0 "UT-60A U-Wing"
+ MNR_amphibious_mechanized_equipment_1:0 "Low-Altitude Assault Transport/infantry Gunship"
+ MNR_amphibious_mechanized_equipment_1_short:0 "LAAT/i Gunship"
+ MNR_amphibious_mechanized_equipment_2:0 "BT-45D U-Wing"
+ MNR_amphibious_mechanized_equipment_2_short:0 "BT-45D U-Wing"
+ 
+ MNR_motorized_equipment_1:1 "V-35 Courier"
+ MNR_motorized_rocket_equipment_1:0 "V-35 Mobile Proton Torpedo Launcher"
+ MNR_motorized_rocket_equipment_1_short:0 "V-35 MPTL"
+ 
+ MNR_gw_tank_equipment:0 "V-25 Combat Speeder"
+ MNR_gw_tank_equipment_short:0 "V-25"
+ MNR_light_tank_equipment_1:0 "Seraph-Class Urban Landspeeder"
+ MNR_light_tank_equipment_1_short:0 "SC-U Landspeeder"
+ MNR_light_tank_equipment_2:0 "AAC-1 Speeder Tank"
+ MNR_light_tank_equipment_2_short:0 "AAC-1"
+ MNR_light_tank_equipment_3:0 "AAC-3 Speeder Tank"
+ MNR_light_tank_equipment_3_short:0 "AAC-3"
+ #Imperial Medium Tanks
+ MNR_medium_tank_equipment_1:0 "T1-A Hovertank"
+ MNR_medium_tank_equipment_1_short:0 "T1-A"
+ MNR_medium_tank_equipment_2:0 "T1-B Hovertank"
+ MNR_medium_tank_equipment_2_short:0 "T1-B"
+ MNR_medium_tank_equipment_3:0 "T3-C Hovertank"
+ MNR_medium_tank_equipment_3_short:0 "T3-C"
+ #Imperial Heavy Tanks
+ MNR_heavy_tank_equipment_1:0 "T2-B Repulsor Tank"
+ MNR_heavy_tank_equipment_1_short:0 "T2-B"
+ MNR_heavy_tank_equipment_2:0 "T3-H Hovertank"
+ MNR_heavy_tank_equipment_2_short:0 "T3-H"
+ MNR_heavy_tank_equipment_3:0 "T3-B Heavy Tank"
+ MNR_heavy_tank_equipment_3_short:0 "T3-B"
+ MNR_super_heavy_tank_equipment_1:0 "Garguantan Heavy Tank"
+ MNR_super_heavy_tank_equipment_1_short:0 "Gargantuan Tank"
+ #Imperial Modern Tanks
+ MNR_modern_tank_equipment_1:1 "T4-B Heavy Tank"
+ MNR_modern_tank_equipment_1_short:1 "T4-B"
+ 
+ 
+ 
+ #Imperial Light Tank Artillery
+ MNR_light_tank_artillery_equipment_1:0 "Seraph-Class Urban Landspeeder Artillery"
+ MNR_light_tank_artillery_equipment_1_short:0 "SC-U Artillery"
+ MNR_light_tank_artillery_equipment_2:0 "AAC-1 Speeder Tank Artillery"
+ MNR_light_tank_artillery_equipment_2_short:0 "AAC-1 Artillery"
+ MNR_light_tank_artillery_equipment_3:0 "AAC-3 Speeder Tank Artillery"
+ MNR_light_tank_artillery_equipment_3_short:0 "AAC-3 Artillery"
+ #Imperial Light Tank Destroyers
+ MNR_light_tank_destroyer_equipment_3:0 "AAC-3 Speeder Tank Destroyer"
+ MNR_light_tank_destroyer_equipment_3_short:0 "AAC-3 Tank Destroyer"
+ MNR_light_tank_destroyer_equipment_1:0 "Seraph-Class Urban Landspeeder Tank Destroyer"
+ MNR_light_tank_destroyer_equipment_1_short:0 "SC-U Tank Destroyer"
+ MNR_light_tank_destroyer_equipment_2:0 "AAC-1 Speeder Tank Destroyer"
+ MNR_light_tank_destroyer_equipment_2_short:0 "AAC-1 Destroyer"
+ #Imperial Light Tank A.A.
+ MNR_light_tank_aa_equipment_1:0 "Seraph-Class Urban Landspeeder Anti-Aircraft"
+ MNR_light_tank_aa_equipment_1_short:0 "SC-U A.A."
+ MNR_light_tank_aa_equipment_2:0 "AAC-1 Speeder Tank Anti-Aircraft"
+ MNR_light_tank_aa_equipment_2_short:0 "AAC-1 A.A."
+ MNR_light_tank_aa_equipment_3:0 "AAC-3 Speeder Tank Anti-Aircraft"
+ MNR_light_tank_aa_equipment_3_short:0 "AAC-3 A.A."
+ 
+ 
+ 
+ #Imperial Medium Tank Artillery
+ MNR_medium_tank_artillery_equipment_1:0 "T1-A Hovertank Artillery"
+ MNR_medium_tank_artillery_equipment_1_short:0 "T1-A Artillery"
+ MNR_medium_tank_artillery_equipment_2:0 "T1-B Hovertank Artillery"
+ MNR_medium_tank_artillery_equipment_2_short:0 "T1-B Artillery"
+ MNR_medium_tank_artillery_equipment_3:0 "T3-C Hovertank Artillery"
+ MNR_medium_tank_artillery_equipment_3_short:0 "T3-C Artillery"
+ #Imperial Medium Tank Destroyers
+ MNR_medium_tank_destroyer_equipment_1:0 "T1-A Hovertank Destroyer"
+ MNR_medium_tank_destroyer_equipment_1_short:0 "T1-A Tank Destroyer"
+ MNR_medium_tank_destroyer_equipment_2:0 "T1-B Hovertank Artillery"
+ MNR_medium_tank_destroyer_equipment_2_short:0 "T1-B Tank Destroyer"
+ MNR_medium_tank_destroyer_equipment_3:0 "T3-C Hovertank Tank Destroyer"
+ MNR_medium_tank_destroyer_equipment_3_short:0 "T3-C Tank Destroyer"
+ #Imperial Medium Anti-Aircraft
+ MNR_medium_tank_aa_equipment_1:0 "T1-A Hovertank Anti-Aircraft"
+ MNR_medium_tank_aa_equipment_1_short:0 "T1-A A.A."
+ MNR_medium_tank_aa_equipment_2:0 "T1-B Hovertank Artillery"
+ MNR_medium_tank_aa_equipment_2_short:0 "T1-B A.A."
+ MNR_medium_tank_aa_equipment_3:0 "T3-C Hovertank Anti-Aircraft"
+ MNR_medium_tank_aa_equipment_3_short:0 "T3-C Occupier A.A."
+ 
+ 
+ 
+ #Imperial Super/Heavy Tank Artillery
+ MNR_heavy_tank_artillery_equipment_1:0 "T2-B Repulsor Tank Artillery"
+ MNR_heavy_tank_artillery_equipment_1_short:0 "T2-B Artillery"
+ MNR_heavy_tank_artillery_equipment_2:0 "T3-H Hovertank Artillery"
+ MNR_heavy_tank_artillery_equipment_2_short:0 "T3-H Artillery"
+ MNR_heavy_tank_artillery_equipment_3:0 "T3-B Heavy Tank Artillery"
+ MNR_heavy_tank_artillery_equipment_3_short:0 "T3-B Artillery"
+ MNR_super_heavy_tank_artillery_equipment_1:0 "Garguantan Heavy Tank Artillery"
+ MNR_super_heavy_tank_artillery_equipment_1_short:0 "Gargantuan Artillery"
+ #Imperial Super/Heavy Tank Destroyer
+ MNR_heavy_tank_destroyer_equipment_1:0 "T2-B Repulsor Tank Destroyer"
+ MNR_heavy_tank_destroyer_equipment_1_short:0 "T2-B Tank Destroyer"
+ MNR_heavy_tank_destroyer_equipment_2:0 "T3-H Hovertank Tank Destroyer"
+ MNR_heavy_tank_destroyer_equipment_2_short:0 "T3-H Tank Destroyer"
+ MNR_heavy_tank_destroyer_equipment_3:0 "T3-B Heavy Tank Destroyer"
+ MNR_heavy_tank_destroyer_equipment_3_short:0 "T3-B Tank Destroyer"
+ MNR_super_heavy_tank_destroyer_equipment_1:0 "Garguantan Heavy Tank Destroyer"
+ MNR_super_heavy_tank_destroyer_equipment_1_short:0 "Gargantuan Tank Destroyer"
+ #Imperial Super/Heavy Tank Anti-Aircraft
+ MNR_heavy_tank_aa_equipment_1:0 "T2-B Repulsor Tank Anti-Aircraft"
+ MNR_heavy_tank_aa_equipment_1_short:0 "T2-B A.A."
+ MNR_heavy_tank_aa_equipment_2:0 "T3-H Hovertank Anti-Aircraft"
+ MNR_heavy_tank_aa_equipment_2_short:0 "T3-H A.A."
+ MNR_heavy_tank_aa_equipment_3:0 "T3-B Heavy Tank Anti-Aircraft"
+ MNR_heavy_tank_aa_equipment_3_short:0 "T3-B A.A."
+ MNR_super_heavy_tank_aa_equipment_1:0 "Garguantan Heavy Tank Anti-Aircraft"
+ MNR_super_heavy_tank_aa_equipment_1_short:0 "Gargantuan A.A."
+ 
+ MNR_ship_hull_light_1:2 "Dornean-Class"
+ MNR_ship_hull_light_2:2 "Hammerhead-Class"
+ MNR_ship_hull_light_3:2 "CR90-Class"
+ MNR_ship_hull_light_4:2 "MC40A-Class"
+ 
+ MNR_ship_hull_cruiser_1:1 "Pelta-Class"
+ MNR_ship_hull_cruiser_2:1 "Dreadnought-Class"
+ MNR_ship_hull_cruiser_3:1 "Nebulon B-Class"
+ MNR_ship_hull_cruiser_4:1 "Dreadnought-Class"
+ 
+ MNR_ship_hull_heavy_1:1 "Venator-Class"
+ MNR_ship_hull_heavy_2:1 "MC75-Class"
+ MNR_ship_hull_heavy_3:1 "MC80 Liberty-Class"
+ MNR_ship_hull_heavy_4:1 "MC80 Home One-Class"
+ MNR_ship_hull_super_heavy_1:0 "Mediator-Class"
+ 
+ MNR_ship_hull_carrier_conversion_bb:1 "GR-75 Carrier Refit"
+ MNR_ship_hull_carrier_conversion_ca:1 "GR-75"
+ MNR_early_ship_hull_carrier:1 "GR-75 Medium Transport"
+ MNR_early_ship_hull_carrier_short:0 "GR-75 Transport"
+ MNR_ship_hull_carrier_1:1 "Neutron Star-Class"
+ MNR_ship_hull_carrier_2:1 "Quasar Fire-Class"
+ MNR_ship_hull_carrier_3:1 "Liberator-Class"
+ 
+ MNR_ship_hull_submarine_1:1 "YT-1300 Freighter"
+ MNR_ship_hull_submarine_2:1 "YT-2400 Freighter"
+ MNR_ship_hull_submarine_3:1 "VCX-100"
+ MNR_ship_hull_submarine_4:1 "YV-929 Freighter"
+ 
+ #Imperial Modern Tank Artillery
+ MNR_modern_tank_artillery_equipment_1:1 "Imperial Modern Tank"
+ MNR_modern_tank_artillery_equipment_1_short:1 "Imp. Mod. Tank"
+ #Imperial Modern Tank Destroyer
+ MNR_modern_tank_destroyer_equipment_1:1 "Imperial Modern Tank"
+ MNR_modern_tank_destroyer_equipment_1_short:1 "Imp. Mod. Tank"
+ #Impierla Modern Anti-Aircraft
+ MNR_modern_tank_aa_equipment_1:1 "Imperial Modern Tank"
+ MNR_modern_tank_aa_equipment_1_short:1 "Imp. Mod. Tank"
+ 
+ MNR_fighter_equipment_0_short:0 "Z-95 Headhunter"
+ MNR_fighter_equipment_1_short:0 "R-60 T-Wing"
+ MNR_fighter_equipment_2_short:0 "R-22 Spearhead"
+ MNR_fighter_equipment_3_short:0 "T-65B X-Wing"
+ MNR_jet_fighter_equipment_1_short:0 "RZ-1 A-Wing"
+ MNR_jet_fighter_equipment_2_short:0 "E-7 E-Wing"
+ MNR_fighter_equipment_0:0 "Z-95 Headhunter"
+ MNR_fighter_equipment_1:0 "R-60 T-Wing"
+ MNR_fighter_equipment_2:0 "R-22 Spearhead"
+ MNR_fighter_equipment_3:0 "T-65B X-Wing"
+ MNR_jet_fighter_equipment_1:0 "RZ-1 A-Wing"
+ MNR_jet_fighter_equipment_2:0 "E-7 E-Wing"
+ 
+ MNR_air_support_equipment_1_short:0 "R-55 Halfwing"
+ MNR_air_support_equipment_2_short:0 "R-22B Speartip"
+ MNR_air_support_equipment_3_short:0 "T-65C X-Wing"
+ MNR_air_support_equipment_1:0 "R-55 Ordnance Halfwing"
+ MNR_air_support_equipment_2:0 "R-22B Speartip"
+ MNR_air_support_equipment_3:0 "T-65C Strike X-Wing"
+ 
+ MNR_nav_bomber_equipment_1_short:0 "Z-95-2 Starstalker"
+ MNR_nav_bomber_equipment_2_short:0 "R-41 Starchaser"
+ MNR_nav_bomber_equipment_3_short:0 "R-45 Starskipper"
+ MNR_nav_bomber_equipment_1:0 "Z-95-2 Starstalker"
+ MNR_nav_bomber_equipment_2:0 "R-41 Starchaser"
+ MNR_nav_bomber_equipment_3:0 "R-45 Orbital Starskipper"
+ 
+ MNR_heavy_fighter_equipment_1_short:0 "ARC-170 Starfighter"
+ MNR_heavy_fighter_equipment_2_short:0 "ARC-170B Starfighter"
+ MNR_heavy_fighter_equipment_3_short:0 "A/SF-01 Crossfighter"
+ MNR_heavy_fighter_equipment_1:0 "ARC-170 Patrol Starfighter"
+ MNR_heavy_fighter_equipment_2:0 "ARC-170B Heavy Starfighter"
+ MNR_heavy_fighter_equipment_3:0 "A/SF-01 Defense Crossfighter"
+ 
+ MNR_tac_bomber_equipment_0_short:0 "BTL-B Y-Wing"
+ MNR_tac_bomber_equipment_1_short:0 "BTL-A4 Y-Wing"
+ MNR_tac_bomber_equipment_2_short:0 "B-6 Blade Wing"
+ MNR_tac_bomber_equipment_3_short:0 "A/SF-01 B-Wing"
+ MNR_jet_tac_bomber_equipment_1_short:0 "BTL-S4 K-Wing"
+ MNR_jet_tac_bomber_equipment_2_short:0 "BTL-S8 K-Wing"
+ MNR_tac_bomber_equipment_0:0 "BTL-B Y-Wing"
+ MNR_tac_bomber_equipment_1:0 "BTL-A4 Y-Wing"
+ MNR_tac_bomber_equipment_2:0 "B-6 Blade Wing"
+ MNR_tac_bomber_equipment_3:0 "A/SF-01 B-Wing"
+ MNR_jet_tac_bomber_equipment_1:0 "BTL-S4 Prototype K-Wing"
+ MNR_jet_tac_bomber_equipment_2:0 "BTL-S8 Assault K-Wing"
+ 
+ MNR_strat_bomber_equipment_1_short:0 "BTL-A6 Y-Wing"
+ MNR_strat_bomber_equipment_2_short:0 "X4 Gunship"
+ MNR_strat_bomber_equipment_3_short:0 "X5 Gunship"
+ MNR_jet_strat_bomber_equipment_1_short:0 "XG-1 Star Wing"
+ MNR_strat_bomber_equipment_1:0 "BTL-A6 Deepspace Y-Wing"
+ MNR_strat_bomber_equipment_2:0 "X4 Assault Gunship"
+ MNR_strat_bomber_equipment_3:0 "X5 Bombardment Gunship"
+ MNR_jet_strat_bomber_equipment_1:0 "XG-1 Star Wing"
+ 
+ MNR_scout_plane_equipment_1:0 "BTL-A4 Longprobe"
+ MNR_scout_plane_equipment_1_short:0 "BTL-A4 LP"
+ MNR_scout_plane_equipment_2:0 "BTL-A6 Longprobe"
+ MNR_scout_plane_equipment_2_short:0 "BTL-A6 LP"
+ 
+ MNR_transport_plane_equipment_1:0 "LAAT/i Attack Gunship"
+ MNR_transport_plane_equipment_1_short:0 "LAAT/i Gunship"
+ MNR_transport_plane_equipment_2:0 "BT-45D U-Wing"
+ MNR_transport_plane_equipment_2_short:0 "BT-45D U-Wing"
+ MNR_transport_plane_equipment_3:0 "UT-60D U-Wing"
+ MNR_transport_plane_equipment_3_short:0 "UT-60D U-Wing"
+ 
+ MNR_train_equipment_1:0 "15-5E Railspeeder"
+ MNR_train_equipment_2:0 "20-T Railcrawler Conveyex"
+ MNR_railway_gun_equipment_1:0 "Modified Railcrawler"

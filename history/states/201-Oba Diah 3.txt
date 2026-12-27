@@ -1,0 +1,24 @@
+state={
+	id=201
+	name="STATE_201"
+	provinces={
+		12661 12664 12665 12671 12672 12676 12680 12686 12691 
+	}
+	history = {
+		owner = PYK
+		add_core_of = PYK
+		buildings = {
+			infrastructure = 2
+			industrial_complex = 1
+			}
+	}
+	resources = {
+		tungsten = 3
+		chromium = 2
+		aluminium = 11
+		steel = 4
+	}
+	manpower=243776
+	state_category = pastoral
+	buildings_max_level_factor=1.000
+}

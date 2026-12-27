@@ -1,0 +1,243 @@
+spriteTypes = {
+
+	# Portraits #
+	# If missing country specific portraits, the default will be used (without TAG at the front).
+	# If there is one that match the Ace name + surname, the one will be used.
+	# For example: GFX_POL_ace_Tomasz_Kowalczyk
+	# Else, the random from 0 and up will be used.
+	# Using _m_ and _f_ for male and female.
+
+	#####################################
+	######## Don't remove this ##########
+	#####################################
+	spriteType = {
+		name = "GFX_ace_none"
+		texturefile = "gfx/aces/ace_none.dds"
+	}
+	#####################################
+	#### No seriously - Leave it be! ####
+	#####################################
+
+
+	# Default #
+	spriteType = {
+		name = "GFX_ace_m_0"
+		texturefile = "gfx/aces/ace_m_0.dds"
+	}
+	spriteType = {
+		name = "GFX_ace_m_1"
+		texturefile = "gfx/aces/ace_m_1.dds"
+	}
+	spriteType = {
+		name = "GFX_ace_m_2"
+		texturefile = "gfx/aces/ace_m_2.dds"
+	}
+	spriteType = {
+		name = "GFX_ace_f_0"
+		texturefile = "gfx/aces/ace_f_0.dds"
+	}
+	spriteType = {
+		name = "GFX_ace_f_1"
+		texturefile = "gfx/aces/ace_f_1.dds"
+	}
+
+	############
+	# IMPERIAL #
+	############
+
+	spriteType = {
+		name = "GFX_imperial_2d_ace_m_0"
+		texturefile = "gfx/aces/imperial_ace_m_0.dds"
+	}
+	spriteType = {
+		name = "GFX_imperial_2d_ace_m_1"
+		texturefile = "gfx/aces/imperial_ace_m_1.dds"
+	}
+	spriteType = {
+		name = "GFX_imperial_2d_ace_m_2"
+		texturefile = "gfx/aces/imperial_ace_m_2.dds"
+	}
+	spriteType = {
+		name = "GFX_imperial_2d_ace_f_0"
+		texturefile = "gfx/aces/imperial_ace_f_0.dds"
+	}
+	spriteType = {
+		name = "GFX_imperial_2d_ace_f_1"
+		texturefile = "gfx/aces/imperial_ace_f_1.dds"
+	}
+	spriteType = {
+		name = "GFX_imperial_2d_ace_f_2"
+		texturefile = "gfx/aces/imperial_ace_f_2.dds"
+	}
+
+
+	spriteType = {
+		name = "GFX_EMP_ace_Jonus_Elstree"
+		texturefile = "gfx/aces/EMP_ace_jonus.dds"
+	}
+	spriteType = {
+		name = "GFX_EMP_ace_Arliz_Hadrassian"
+		texturefile = "gfx/aces/EMP_ace_arliz_hadrassian.dds"
+	}
+
+	### KAMINO ###
+
+	spriteType = {
+		name = "GFX_KAM_ace_Rexler_Brath"
+		texturefile = "gfx/aces/KAM_ace_rexler_brath.dds"
+	}
+
+	### OUTER RIM ###
+
+	spriteType = {
+		name = "GFX_ORA_ace_Tam_Blackstar"
+		texturefile = "gfx/aces/ORA_ace_tam_blackstar.dds"
+	}
+
+	### SCARIF ###
+
+	spriteType = {
+		name = "GFX_SCA_ace_Ausney_Jaine"
+		texturefile = "gfx/aces/SCA_ace_ausney_jaine.dds"
+	}	
+
+	### LOTHAL ###
+
+	spriteType = {
+		name = "GFX_LOT_ace_Valen_Rudor"
+		texturefile = "gfx/aces/LOT_ace_valen_rudor.dds"
+	}	
+
+	#############
+	### REBEL ###
+	#############
+
+	spriteType = {
+		name = "GFX_rebel_2d_ace_m_0"
+		texturefile = "gfx/aces/rebel_ace_m_0.dds"
+	}
+	spriteType = {
+		name = "GFX_rebel_2d_ace_m_1"
+		texturefile = "gfx/aces/rebel_ace_m_1.dds"
+	}
+	spriteType = {
+		name = "GFX_rebel_2d_ace_m_2"
+		texturefile = "gfx/aces/rebel_ace_m_2.dds"
+	}
+	spriteType = {
+		name = "GFX_rebel_2d_ace_f_0"
+		texturefile = "gfx/aces/rebel_ace_f_0.dds"
+	}
+	spriteType = {
+		name = "GFX_rebel_2d_ace_f_1"
+		texturefile = "gfx/aces/rebel_ace_f_1.dds"
+	}
+	
+	### KOTA ###
+
+	spriteType = {
+		name = "GFX_KOT_ace_Mikken_Rones"
+		texturefile = "gfx/aces/KOT_ace_mikken_rones.dds"
+	}
+	spriteType = {
+		name = "GFX_KOT_ace_Then_Gahmirs"
+		texturefile = "gfx/aces/KOT_ace_then_gahmirs.dds"
+	}	
+	spriteType = {
+		name = "GFX_KOT_ace_Montgomery_Starstalker"
+		texturefile = "gfx/aces/KOT_ace_montgomery_starstalker.dds"
+	}	
+
+	### MASSASSI ###
+
+	spriteType = {
+		name = "GFX_MAS_ace_Jon_Vander"
+		texturefile = "gfx/aces/MAS_ace_jon_vander.dds"
+	}
+	
+	spriteType = {
+		name = "GFX_MAS_ace_Biggs_Darklighter"
+		texturefile = "gfx/aces/REB_ace_biggs_darklighter.dds"
+	}
+
+	### ALDERAAN ###
+
+	spriteType = {
+		name = "GFX_ALD_ace_Evaan_Verlaine"
+		texturefile = "gfx/aces/ALD_ace_evaan_verlaine.dds"
+	}
+
+	### CORELLIA ###
+
+	spriteType = {
+		name = "GFX_CRL_ace_Chetso_Lotus"
+		texturefile = "gfx/aces/CRL_ace_chetso_lotus.dds"
+	}
+
+	### SPECTRES ###
+
+	spriteType = {
+		name = "GFX_SPE_ace_Mia_Dicer"
+		texturefile = "gfx/aces/SPE_ace_mia_dicer.dds"
+	}
+
+	### PARTISANS ###
+
+	spriteType = {
+		name = "GFX_PAR_ace_Xosad_Hozem"
+		texturefile = "gfx/aces/PAR_ace_xosad_hozem.dds"
+	}
+	spriteType = {
+		name = "GFX_PAR_ace_Jumblo_Cextron"
+		texturefile = "gfx/aces/PAR_ace_jumblo_cextron.dds"
+	}
+	spriteType = {
+		name = "GFX_PAR_ace_Bodhi_Rook"
+		texturefile = "gfx/aces/PAR_ace_bodhi_rook.dds"
+	}	
+
+	### REBEL ALLIANCE ###S
+	
+	spriteType = {
+		name = "GFX_ALD_ace_Gina_Moonsong"
+		texturefile = "gfx/aces/REB_ace_gina_moonsong.dds"
+	}
+	spriteType = {
+		name = "GFX_ALD_ace_Voort_saBinring"
+		texturefile = "gfx/aces/REB_ace_voort_sabinring.dds"
+	}
+	spriteType = {
+		name = "GFX_ALD_ace_Arvel_Crynyd"
+		texturefile = "gfx/aces/REB_ace_arvel_crynyd.dds"
+	}
+	spriteType = {
+		name = "GFX_ALD_ace_Tycho_Celchu"
+		texturefile = "gfx/aces/REB_ace_tycho_celchu.dds"
+	}
+	spriteType = {
+		name = "GFX_ALD_ace_Hohass_Ekwesh"
+		texturefile = "gfx/aces/REB_ace_hohass_ekwesh.dds"
+	}
+
+	###################
+	### Mandalorian ###
+	###################
+
+	spriteType = {
+		name = "GFX_mandalorian_2d_ace_m_0"
+		texturefile = "gfx/aces/mando_ace_m_0.dds"
+	}
+	spriteType = {
+		name = "GFX_mandalorian_2d_ace_m_1"
+		texturefile = "gfx/aces/mando_ace_m_1.dds"
+	}
+	spriteType = {
+		name = "GFX_mandalorian_2d_ace_f_0"
+		texturefile = "gfx/aces/mando_ace_f_0.dds"
+	}
+	spriteType = {
+		name = "GFX_mandalorian_2d_ace_f_1"
+		texturefile = "gfx/aces/mando_ace_f_1.dds"
+	}
+
+}

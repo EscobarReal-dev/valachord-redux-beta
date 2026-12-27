@@ -1,0 +1,23 @@
+state={
+	id=165
+	name="STATE_165"
+	provinces={
+		229 287 457 527 657 909 1505 1508 1511 1513 1516 1520 
+	}
+	history = {
+		owner = ORA
+		add_core_of = TET
+		buildings = {
+			infrastructure = 1
+			1520 = {
+				naval_base = 2
+				coastal_bunker = 1
+			}
+		}
+		victory_points = { 1520 10 }
+		victory_points = { 1511 5 }
+	}
+	manpower=875462
+	state_category=town
+	buildings_max_level_factor=1.000
+}

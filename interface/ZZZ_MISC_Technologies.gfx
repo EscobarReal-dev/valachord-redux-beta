@@ -1,0 +1,774 @@
+spriteTypes = {	
+
+########################
+# DEEP SPACE SHIPWORKS #
+########################
+
+
+### DSW DESTROYERS ###
+	
+	SpriteType = {	
+		name = "GFX_ZZZ_early_ship_hull_light_medium"
+		texturefile = "gfx/interface/technologies/C70.png"
+	}
+	SpriteType = {
+		name = "GFX_ZZZ_basic_ship_hull_light_medium"
+		texturefile = "gfx/interface/technologies/Hammerhead_Corvette.png"
+	}
+	SpriteType = {
+		name = "GFX_ZZZ_improved_ship_hull_light_medium"
+		texturefile = "gfx/interface/technologies/CR90.png"
+	}
+	SpriteType = {
+		name = "GFX_ZZZ_advanced_ship_hull_light_medium"
+		texturefile = "gfx/interface/technologies/Lancer.png"
+	}
+
+
+### IMPERIAL CRUISERS ###
+	
+	SpriteType = {
+		name = "GFX_ZZZ_early_ship_hull_cruiser_medium"
+		texturefile = "gfx/interface/technologies/Carrack.png"
+	}
+	SpriteType = {
+		name = "GFX_ZZZ_basic_ship_hull_cruiser_medium"
+		texturefile = "gfx/interface/technologies/Arquitens.png"
+	}
+	SpriteType = {
+		name = "GFX_ZZZ_improved_ship_hull_cruiser_medium"
+		texturefile = "gfx/interface/technologies/Bellicose.png"
+	}
+	SpriteType = {
+		name = "GFX_ZZZ_advanced_ship_hull_cruiser_medium"
+		texturefile = "gfx/interface/technologies/Quark_Star.png"
+	}
+	
+
+### IMPERIAL BATTLESHIPS ###
+
+	SpriteType = {	
+		name = "GFX_ZZZ_early_ship_hull_heavy_medium"
+		texturefile = "gfx/interface/technologies/Victory.png"
+	}
+	SpriteType = {	
+		name = "GFX_ZZZ_basic_ship_hull_heavy_medium"
+		texturefile = "gfx/interface/technologies/Dreadnought_Cruiser.png"
+	}
+	SpriteType = {	
+		name = "GFX_ZZZ_improved_ship_hull_heavy_medium"
+		texturefile = "gfx/interface/technologies/Rebel_One.png"
+	}
+	SpriteType = {	
+		name = "GFX_ZZZ_advanced_ship_hull_heavy_medium"
+		texturefile = "gfx/interface/technologies/Imperial_Two.png"
+	}
+	SpriteType = {
+		name = "GFX_ZZZ_ship_hull_super_heavy_medium"
+		texturefile = "gfx/interface/technologies/Allegiance.png"
+	}
+
+### IMPERIAL CARRIERS ###
+	
+	SpriteType = {	
+		name = "GFX_ZZZ_early_ship_hull_carrier_medium"
+		texturefile = "gfx/interface/technologies/Acclamator_Carrier.png"
+	}
+	SpriteType = {	
+		name = "GFX_ZZZ_basic_ship_hull_carrier_medium"
+		texturefile = "gfx/interface/technologies/Cr90.png"
+	}
+	SpriteType = {	
+		name = "GFX_interdictor"
+		texturefile = "gfx/interface/technologies/Interdictor.png"
+	}
+	
+	SpriteType = {	
+		name = "GFX_ZZZ_improved_ship_hull_carrier_medium"
+		texturefile = "gfx/interface/technologies/Redstarbird.png"
+	}
+	SpriteType = {	
+		name = "GFX_ZZZ_advanced_ship_hull_carrier_medium"
+		texturefile = "gfx/interface/technologies/Secutor.png"
+	}
+	
+### IMPERIAL SUBMARINES ###
+
+	SpriteType = {	
+		name = "GFX_ZZZ_early_ship_hull_submarine_medium"
+		texturefile = "gfx/interface/technologies/Gozanti_Freighter.png"
+	}
+	SpriteType = {	
+		name = "GFX_ZZZ_basic_ship_hull_submarine_medium"
+		texturefile = "gfx/interface/technologies/Raider_Corvette.png"
+	}
+	SpriteType = {	
+		name = "GFX_ZZZ_improved_ship_hull_submarine_medium"
+		texturefile = "gfx/interface/technologies/Allanar.png"
+	}
+	SpriteType = {	
+		name = "GFX_ZZZ_advanced_ship_hull_submarine_medium"
+		texturefile = "gfx/interface/technologies/VT49.png"
+	}
+### IMPERIAL INFANTRY EQUIPMENT ###
+	
+	SpriteType = {	
+		name = "GFX_ZZZ_infantry_weapons1_medium"
+		texturefile = "gfx/interface/technologies/emp_infantry_weapons1.png"
+	}
+	SpriteType = {	
+		name = "GFX_ZZZ_infantry_weapons_medium"
+		texturefile = "gfx/interface/technologies/emp_basic_equipment.png"
+	}
+	SpriteType = {	
+		name = "GFX_ZZZ_improved_infantry_weapons_medium"
+		texturefile = "gfx/interface/technologies/emp_improved_infantry_weapons.png"
+	}
+	SpriteType = {	
+		name = "GFX_ZZZ_advanced_infantry_weapons_medium"
+		texturefile = "gfx/interface/technologies/emp_advanced_infantry_weapons.png"
+	}
+	
+### IMPERIAL AMPHIBIOUS TANKS ###
+	
+	SpriteType = {	
+		name = "GFX_ZZZ_amphibious_mechanized_infantry_medium"
+		texturefile = "gfx/interface/technologies/LAAT.png"
+	}
+	SpriteType = {	
+		name = "GFX_ZZZ_infantry_weapons1_medium"
+		texturefile = "gfx/interface/technologies/emp_infantry_weapons1.png"
+	}
+	
+### IMPERIAL FIGHTER TECH ###
+
+	SpriteType = {	
+		name = "GFX_ZZZ_early_fighter_medium"
+		texturefile = "gfx/interface/technologies/V-Wing.png"
+	}
+	SpriteType = {	
+		name = "GFX_ZZZ_fighter1_medium"
+		texturefile = "gfx/interface/technologies/TIE_ln_Fighter.png"
+	}
+	SpriteType = {	
+		name = "GFX_ZZZ_fighter2_medium"
+		texturefile = "gfx/interface/technologies/TIE_in_Interceptor.png"
+	}
+	SpriteType = {	
+		name = "GFX_ZZZ_fighter3_medium"
+		texturefile = "gfx/interface/technologies/TIE_x1_Advanced.png"
+	}
+	SpriteType = {	
+		name = "GFX_ZZZ_jet_fighter1_medium"
+		texturefile = "gfx/interface/technologies/TIE_d_Defender.png"
+	}
+	SpriteType = {	
+		name = "GFX_ZZZ_jet_fighter2_medium"
+		texturefile = "gfx/interface/technologies/TIE_ph_Phantom.png"
+	}
+
+
+
+
+# ##########
+# # HAPANS #
+# ##########
+
+# ### IMPERIAL DESTROYERS ###
+	
+	#Hapan_Battle_dragon.png
+	#Hutt_Battlecruiser.png
+	#Heavily_Armed_Hutt_Battlecruiser.png
+	
+	# SpriteType = {	
+		# name = "GFX_imperial_2d_early_ship_hull_light_medium"
+		# texturefile = "gfx/interface/technologies/C70.png"
+	# }
+	# SpriteType = {
+		# name = "GFX_imperial_2d_basic_ship_hull_light_medium"
+		# texturefile = "gfx/interface/technologies/Broadside.png"
+	# }
+	# SpriteType = {
+		# name = "GFX_imperial_2d_improved_ship_hull_light_medium"
+		# texturefile = "gfx/interface/technologies/Vigil.png"
+	# }
+	# SpriteType = {
+		# name = "GFX_imperial_2d_advanced_ship_hull_light_medium"
+		# texturefile = "gfx/interface/technologies/Lancer.png"
+	# }
+
+
+# ### IMPERIAL CRUISERS ###
+	
+	# SpriteType = {
+		# name = "GFX_imperial_2d_early_ship_hull_cruiser_medium"
+		# texturefile = "gfx/interface/technologies/Carrack.png"
+	# }
+	# SpriteType = {
+		# name = "GFX_imperial_2d_basic_ship_hull_cruiser_medium"
+		# texturefile = "gfx/interface/technologies/Arquitens.png"
+	# }
+	# SpriteType = {
+		# name = "GFX_imperial_2d_ship_hull_cruiser_2_medium"
+		# texturefile = "gfx/interface/technologies/Arquitens.png"
+	# }
+	# SpriteType = {
+		# name = "GFX_imperial_2d_improved_ship_hull_cruiser_medium"
+		# texturefile = "gfx/interface/technologies/Gladiator.png"
+	# }
+	# SpriteType = {
+		# name = "GFX_ORA_improved_ship_hull_cruiser_medium"
+		# texturefile = "gfx/interface/technologies/Nebulon-EC_Henry.png"
+	# }
+	# SpriteType = {
+		# name = "GFX_imperial_2d_advanced_ship_hull_cruiser_medium"
+		# texturefile = "gfx/interface/technologies/Vindicator.png"
+	# }
+	
+
+# ### IMPERIAL BATTLESHIPS ###
+
+	# SpriteType = {	
+		# name = "GFX_imperial_2d_early_ship_hull_heavy_medium"
+		# texturefile = "gfx/interface/technologies/Victory.png"
+	# }
+	# SpriteType = {	
+		# name = "GFX_imperial_2d_basic_ship_hull_heavy_medium"
+		# texturefile = "gfx/interface/technologies/ImperialOne.png"
+	# }
+	# SpriteType = {	
+		# name = "GFX_imperial_2d_improved_ship_hull_heavy_medium"
+		# texturefile = "gfx/interface/technologies/Tector.png"
+	# }
+	# SpriteType = {	
+		# name = "GFX_imperial_2d_advanced_ship_hull_heavy_medium"
+		# texturefile = "gfx/interface/technologies/Imperial_Two.png"
+	# }
+	# SpriteType = {
+		# name = "GFX_imperial_2d_ship_hull_super_heavy_medium"
+		# texturefile = "gfx/interface/technologies/Allegiance.png"
+	# }
+
+# ### IMPERIAL CARRIERS ###
+	
+	# SpriteType = {	
+		# name = "GFX_imperial_2d_early_ship_hull_carrier_medium"
+		# texturefile = "gfx/interface/technologies/Acclamator_Carrier.png"
+	# }
+	# SpriteType = {	
+		# name = "GFX_imperial_2d_basic_ship_hull_carrier_medium"
+		# texturefile = "gfx/interface/technologies/Quasar.png"
+	# }
+	# SpriteType = {	
+		# name = "GFX_imperial_2d_improved_ship_hull_carrier_medium"
+		# texturefile = "gfx/interface/technologies/TonFalk.png"
+	# }
+	# SpriteType = {	
+		# name = "GFX_imperial_2d_advanced_ship_hull_carrier_medium"
+		# texturefile = "gfx/interface/technologies/Secutor.png"
+	# }
+	
+# ### IMPERIAL SUBMARINES ###
+
+	# SpriteType = {	
+		# name = "GFX_imperial_2d_early_ship_hull_submarine_medium"
+		# texturefile = "gfx/interface/technologies/Gozanti_Freighter.png"
+	# }
+	# SpriteType = {	
+		# name = "GFX_imperial_2d_basic_ship_hull_submarine_medium"
+		# texturefile = "gfx/interface/technologies/Raider_Corvette.png"
+	# }
+	# SpriteType = {	
+		# name = "GFX_imperial_2d_improved_ship_hull_submarine_medium"
+		# texturefile = "gfx/interface/technologies/Allanar.png"
+	# }
+	# SpriteType = {	
+		# name = "GFX_imperial_2d_advanced_ship_hull_submarine_medium"
+		# texturefile = "gfx/interface/technologies/VT49.png"
+	# }
+# ### IMPERIAL INFANTRY EQUIPMENT ###
+	
+	# SpriteType = {	
+		# name = "GFX_imperial_2d_infantry_weapons1_medium"
+		# texturefile = "gfx/interface/technologies/emp_infantry_weapons1.png"
+	# }
+	# SpriteType = {	
+		# name = "GFX_imperial_2d_infantry_weapons_medium"
+		# texturefile = "gfx/interface/technologies/emp_basic_equipment.png"
+	# }
+	# SpriteType = {	
+		# name = "GFX_imperial_2d_improved_infantry_weapons_medium"
+		# texturefile = "gfx/interface/technologies/emp_improved_infantry_weapons.png"
+	# }
+	# SpriteType = {	
+		# name = "GFX_imperial_2d_advanced_infantry_weapons_medium"
+		# texturefile = "gfx/interface/technologies/emp_advanced_infantry_weapons.png"
+	# }
+	
+# ### IMPERIAL AMPHIBIOUS TANKS ###
+	
+	# SpriteType = {	
+		# name = "GFX_imperial_2d_amphibious_mechanized_infantry_medium"
+		# texturefile = "gfx/interface/technologies/LAAT.png"
+	# }
+	# SpriteType = {	
+		# name = "GFX_imperial_2d_infantry_weapons1_medium"
+		# texturefile = "gfx/interface/technologies/emp_infantry_weapons1.png"
+	# }
+	
+# ### IMPERIAL FIGHTER TECH ###
+
+	# SpriteType = {	
+		# name = "GFX_imperial_2d_early_fighter_medium"
+		# texturefile = "gfx/interface/technologies/V-Wing.png"
+	# }
+	# SpriteType = {	
+		# name = "GFX_imperial_2d_fighter1_medium"
+		# texturefile = "gfx/interface/technologies/TIE_ln_Fighter.png"
+	# }
+	# SpriteType = {	
+		# name = "GFX_imperial_2d_fighter2_medium"
+		# texturefile = "gfx/interface/technologies/TIE_in_Interceptor.png"
+	# }
+	# SpriteType = {	
+		# name = "GFX_imperial_2d_fighter3_medium"
+		# texturefile = "gfx/interface/technologies/TIE_x1_Advanced.png"
+	# }
+	# SpriteType = {	
+		# name = "GFX_imperial_2d_jet_fighter1_medium"
+		# texturefile = "gfx/interface/technologies/TIE_d_Defender.png"
+	# }
+	# SpriteType = {	
+		# name = "GFX_imperial_2d_jet_fighter2_medium"
+		# texturefile = "gfx/interface/technologies/TIE_ph_Phantom.png"
+	# }
+	
+	# ### BBA ###
+	
+	# SpriteType = {
+		# name = "GFX_imperial_2d_iw_small_airframe_medium"
+		# texturefile = "gfx/interface/technologies/V-Wing.png"
+	# }
+
+	# SpriteType = {
+		# name = "GFX_imperial_2d_basic_small_airframe_medium"
+		# texturefile = "gfx/interface/technologies/TIE_ln_Fighter.png"
+	# }
+
+	# SpriteType = {
+		# name = "GFX_imperial_2d_improved_small_airframe_medium"
+		# texturefile = "gfx/interface/technologies/TIE_in_Interceptor.png"
+	# }
+
+	# SpriteType = {
+		# name = "GFX_imperial_2d_advanced_small_airframe_medium"
+		# texturefile = "gfx/interface/technologies/TIE_x1_Advanced.png"
+	# }
+
+	# SpriteType = {
+		# name = "GFX_imperial_2d_modern_small_airframe_medium"
+		# texturefile = "gfx/interface/technologies/TIE_d_Defender.png"
+	# }
+	
+	# SpriteType = {
+		# name = "GFX_imperial_2d_light_plane_1_medium"
+		# texturefile = "gfx/interface/technologies/TIE_x1_Advanced.png"
+	# }
+	# SpriteType = {
+		# name = "GFX_imperial_2d_light_plane_2_medium"
+		# texturefile = "gfx/interface/technologies/TIE_in_Interceptor.png"
+	# }
+	# SpriteType = {
+		# name = "GFX_imperial_2d_light_plane_3_medium"
+		# texturefile = "gfx/interface/technologies/TIE_ln_Fighter.png"
+	# }
+	# SpriteType = {
+		# name = "GFX_imperial_2d_light_plane_4_medium"
+		# texturefile = "gfx/interface/technologies/V-Wing.png"
+	# }
+	# SpriteType = {
+		# name = "GFX_imperial_2d_light_plane_5_medium"
+		# texturefile = "gfx/interface/technologies/TIE_d_Defender.png"
+	# }
+	
+	
+	
+	
+# ### IMPERIAL CAS TECH ###
+
+	# SpriteType = {	
+		# name = "GFX_imperial_2d_CAS1_medium"
+		# texturefile = "gfx/interface/technologies/TIE_sk_Striker.png"
+	# }
+	# SpriteType = {	
+		# name = "GFX_imperial_2d_CAS2_medium"
+		# texturefile = "gfx/interface/technologies/TIE_gt_Light_Bomber.png"
+	# }
+	# SpriteType = {	
+		# name = "GFX_imperial_2d_CAS3_medium"
+		# texturefile = "gfx/interface/technologies/TIE_ag_Aggressor.png"
+	# }
+	
+	# SpriteType = {
+		# name = "GFX_imperial_2d_iw_medium_airframe_medium"
+		# texturefile = "gfx/interface/technologies/ARC-170_Starfighter.png"
+	# }	
+	
+	# SpriteType = {
+		# name = "GFX_imperial_2d_basic_medium_airframe_medium"
+		# texturefile = "gfx/interface/technologies/Tie_Bomber.png"
+	# }		
+	
+	# SpriteType = {
+		# name = "GFX_imperial_2d_improved_medium_airframe_medium"
+		# texturefile = "gfx/interface/technologies/TIE_rb_Brute.png"
+	# }		
+	
+	# SpriteType = {
+		# name = "GFX_imperial_2d_advanced_medium_airframe_medium"
+		# texturefile = "gfx/interface/technologies/TIE_ad_Avenger.png"
+	# }	
+	# SpriteType = {
+		# name = "GFX_imperial_2d_modern_medium_airframe_medium"
+		# texturefile = "gfx/interface/technologies/TIE_hu_Hunter.png"
+	# }
+	
+	# SpriteType = {
+		# name = "GFX_imperial_2d_medium_plane_1_medium"
+		# texturefile = "gfx/interface/technologies/TIE_ad_Avenger.png"
+	# }
+	# SpriteType = {
+		# name = "GFX_imperial_2d_medium_plane_2_medium"
+		# texturefile = "gfx/interface/technologies/TIE_rb_Brute.png"
+	# }
+	# SpriteType = {
+		# name = "GFX_imperial_2d_medium_plane_3_medium"
+		# texturefile = "gfx/interface/technologies/Tie_Bomber.png"
+	# }
+	# SpriteType = {
+		# name = "GFX_imperial_2d_medium_plane_4_medium"
+		# texturefile = "gfx/interface/technologies/Tie_Bomber.png"
+	# }
+	# SpriteType = {
+		# name = "GFX_imperial_2d_medium_plane_5_medium"
+		# texturefile = "gfx/interface/technologies/TIE_hu_Hunter.png"
+	# }
+	
+# ### IMPERIAL NAVAL BOMBER TECH ###
+
+	# SpriteType = {
+		# name = "GFX_imperial_2d_naval_bomber1_medium"
+		# texturefile = "gfx/interface/technologies/ARC-170_Starfighter.png"
+	# }
+	# SpriteType = {
+		# name = "GFX_imperial_2d_naval_bomber2_medium"
+		# texturefile = "gfx/interface/technologies/Tie_Bomber.png"
+	# }
+	# SpriteType = {
+		# name = "GFX_imperial_2d_naval_bomber3_medium"
+		# texturefile = "gfx/interface/technologies/TIE_ca_Punisher.png"
+	# }
+
+# ### IMPERIAL HEAVY FIGHTERS ###
+
+	# SpriteType = {
+		# name = "GFX_imperial_2d_heavy_fighter1_medium"
+		# texturefile = "gfx/interface/technologies/TIE_rb_Brute.png"
+	# }
+	# SpriteType = {
+		# name = "GFX_imperial_2d_heavy_fighter2_medium"
+		# texturefile = "gfx/interface/technologies/TIE_ad_Avenger.png"
+	# }
+	# SpriteType = {
+		# name = "GFX_imperial_2d_heavy_fighter3_medium"
+		# texturefile = "gfx/interface/technologies/TIE_hu_Hunter.png"
+	# }
+
+# ### IMPERIAL TACTICAL BOMBERS ###
+
+	# SpriteType = {
+		# name = "GFX_imperial_2d_early_bomber_medium"
+		# texturefile = "gfx/interface/technologies/ARC-170_Starfighter.png"
+	# }
+	# SpriteType = {
+		# name = "GFX_imperial_2d_tactical_bomber1_medium"
+		# texturefile = "gfx/interface/technologies/TIE_gt_Light_Bomber.png"
+	# }
+	# SpriteType = {
+		# name = "GFX_imperial_2d_tactical_bomber2_medium"
+		# texturefile = "gfx/interface/technologies/Tie_Bomber.png"
+	# }
+	# SpriteType = {
+		# name = "GFX_imperial_2d_tactical_bomber3_medium"
+		# texturefile = "gfx/interface/technologies/Tie_Bomber.png"
+	# }
+	# SpriteType = {
+		# name = "GFX_imperial_2d_jet_tactical_bomber1_medium"
+		# texturefile = "gfx/interface/technologies/TIE_in_Interceptor.png"
+	# }
+	# SpriteType = {
+		# name = "GFX_imperial_2d_jet_tactical_bomber2_medium"
+		# texturefile = "gfx/interface/technologies/TIE_in_Interceptor.png"
+	# }
+	
+	# SpriteType = {
+		# name = "GFX_imperial_2d_strategic_bomber1_medium"
+		# texturefile = "gfx/interface/technologies/TIE_ca_Punisher.png"
+	# }
+	# SpriteType = {
+		# name = "GFX_imperial_2d_strategic_bomber2_medium"
+		# texturefile = "gfx/interface/technologies/XG-1.png"
+	# }
+	# SpriteType = {
+		# name = "GFX_imperial_2d_strategic_bomber3_medium"
+		# texturefile = "gfx/interface/technologies/X4_Gunship.png"
+	# }
+	# SpriteType = {
+		# name = "GFX_imperial_2d_jet_strategic_bomber1_medium"
+		# texturefile = "gfx/interface/technologies/tie_demolisher.png"
+	# }
+	# SpriteType = {
+		# name = "GFX_imperial_2d_scout_plane1_medium"
+		# texturefile = "gfx/interface/technologies/tie_scout.png"
+	# }
+	# SpriteType = {
+		# name = "GFX_imperial_2d_scout_plane2_medium"
+		# texturefile = "gfx/interface/technologies/tie_scout.png"
+	# }
+	
+	# SpriteType = {
+		# name = "GFX_imperial_2d_iw_large_airframe_medium"
+		# texturefile = "gfx/interface/technologies/TIE_gt_Light_Bomber.png"
+	# }	
+	
+	# SpriteType = {
+		# name = "GFX_imperial_2d_basic_large_airframe_medium"
+		# texturefile = "gfx/interface/technologies/XG-1.png"
+	# }		
+
+	# SpriteType = {
+		# name = "GFX_imperial_2d_improved_large_airframe_medium"
+		# texturefile = "gfx/interface/technologies/X4_Gunship.png"
+	# }
+	
+	# SpriteType = {
+		# name = "GFX_imperial_2d_advanced_large_airframe_medium"
+		# texturefile = "gfx/interface/technologies/X5.png"
+	# }
+
+	# SpriteType = {
+		# name = "GFX_imperial_2d_modern_large_airframe_medium"
+		# texturefile = "gfx/interface/technologies/tie_demolisher.png"
+	# }
+	
+	# SpriteType = {
+		# name = "GFX_imperial_2d_heavy_plane_1_medium"
+		# texturefile = "gfx/interface/technologies/X5.png"
+	# }
+	
+	# SpriteType = {
+		# name = "GFX_imperial_2d_heavy_plane_2_medium"
+		# texturefile = "gfx/interface/technologies/X4_Gunship.png"
+	# }
+	
+	# SpriteType = {
+		# name = "GFX_imperial_2d_heavy_plane_3_medium"
+		# texturefile = "gfx/interface/technologies/XG-1.png"
+	# }
+	
+	# SpriteType = {
+		# name = "GFX_imperial_2d_heavy_plane_4_medium"
+		# texturefile = "gfx/interface/technologies/TIE_gt_Light_Bomber.png"
+	# }
+	
+	# SpriteType = {
+		# name = "GFX_imperial_2d_heavy_plane_5_medium"
+		# texturefile = "gfx/interface/technologies/tie_demolisher.png"
+	# }
+	
+	# #### IMPERIAL TANKS ####
+	
+	# SpriteType = {
+		# name = "GFX_imperial_2d_gwtank_medium"
+		# texturefile = "gfx/interface/technologies/At_Rt.png"
+	# }
+	# SpriteType = {
+		# name = "GFX_imperial_2d_basic_light_tank_medium"
+		# texturefile = "gfx/interface/technologies/SCM-2.png"
+	# }
+	# SpriteType = {
+		# name = "GFX_imperial_2d_improved_light_tank_medium"
+		# texturefile = "gfx/interface/technologies/Mauler.png"
+	# }
+	# SpriteType = {
+		# name = "GFX_imperial_2d_advanced_light_tank_medium"
+		# texturefile = "gfx/interface/technologies/ATST.png"
+	# }
+	# SpriteType = {
+		# name = "GFX_imperial_2d_advanced_medium_tank_medium"
+		# texturefile = "gfx/interface/technologies/TX-225_Occupier.png"
+	# }
+	
+	# SpriteType = {
+		# name = "GFX_imperial_2d_improved_heavy_tank_medium"
+		# texturefile = "gfx/interface/technologies/HAVW_a-6.png"
+	# }
+	
+	# SpriteType = {
+		# name = "GFX_imperial_2d_super_heavy_tank_medium"
+		# texturefile = "gfx/interface/technologies/ATAT.png"
+	# }
+	# SpriteType = {
+		# name = "GFX_imperial_2d_amphibious_tank_medium"
+		# texturefile = "gfx/interface/technologies/LAAT.png"
+	# }
+	# SpriteType = {
+		# name = "GFX_imperial_2d_amphibious_tank_2_medium"
+		# texturefile = "gfx/interface/technologies/MAAT.png"
+	# }
+	
+	# SpriteType = {
+		# name = "GFX_imperial_2d_interwar_antiair_medium"
+		# texturefile = "gfx/interface/technologies/ATAA_1.png"
+	# }
+	# SpriteType = {
+		# name = "GFX_imperial_2d_amphibious_mechanized_infantry_2_medium"
+		# texturefile = "gfx/interface/technologies/DX9_stormtrooper_transport.png"
+	# }
+	# SpriteType = {
+		# name = "GFX_imperial_2d_basic_heavy_tank_medium"
+		# texturefile = "gfx/interface/technologies/ATTE.png"
+	# }
+	# SpriteType = {
+		# name = "GFX_imperial_2d_mechanised_infantry_medium"
+		# texturefile = "gfx/interface/technologies/K79-580.png"
+	# }
+	# SpriteType = {
+		# name = "GFX_imperial_2d_mechanised_infantry2_medium"
+		# texturefile = "gfx/interface/technologies/K79-S101.png"
+	# }
+	# SpriteType = {
+		# name = "GFX_imperial_2d_mechanised_infantry3_medium"
+		# texturefile = "gfx/interface/technologies/Imperial_CAT.png"
+	# }
+	# #SpriteType = {
+	# #	name = "GFX_imperial_2d_artillery_medium"
+	# ##	texturefile = "gfx/interface/technologies/SPMA.png"
+	# #}
+	# SpriteType = {
+		# name = "GFX_imperial_2d_artillery4_medium"
+		# texturefile = "gfx/interface/technologies/SPMA.png"
+	# }
+	# SpriteType = {
+		# name = "GFX_imperial_2d_artillery1_medium"
+		# texturefile = "gfx/interface/technologies/ATDT.png"
+	# }
+	# SpriteType = {
+		# name = "GFX_imperial_2d_antiair2_medium"
+		# texturefile = "gfx/interface/technologies/ATAA_2.png"
+	# }
+	# SpriteType = {
+		# name = "GFX_imperial_2d_antiair5_medium"
+		# texturefile = "gfx/interface/technologies/ATAA_3.png"
+	# }
+	
+	
+	
+	# #### NSB TANKS ####
+	
+	# SpriteType = {
+		# name = "GFX_imperial_2d_gwtank_chassis_medium"
+		# texturefile = "gfx/interface/technologies/At_Rt.png"
+	# }
+	# SpriteType = {
+		# name = "GFX_imperial_2d_basic_light_tank_chassis_medium"
+		# texturefile = "gfx/interface/technologies/SCM-2.png"
+	# }
+	# SpriteType = {
+		# name = "GFX_imperial_2d_improved_light_tank_chassis_medium"
+		# texturefile = "gfx/interface/technologies/Mauler.png"
+	# }
+	# SpriteType = {
+		# name = "GFX_imperial_2d_advanced_light_tank_chassis_medium"
+		# texturefile = "gfx/interface/technologies/ATST.png"
+	# }
+	# SpriteType = {
+		# name = "GFX_imperial_2d_basic_medium_tank_chassis_medium"
+		# texturefile = "gfx/interface/technologies/generic_medium_tank_chassis_1.dds"
+	# }
+	# SpriteType = {
+		# name = "GFX_imperial_2d_improved_medium_tank_chassis_medium"
+		# texturefile = "gfx/interface/technologies/generic_medium_tank_chassis_2.dds"
+	# }
+	# SpriteType = {
+		# name = "GFX_imperial_2d_advanced_medium_tank_chassis_medium"
+		# texturefile = "gfx/interface/technologies/TX-225_Occupier.png"
+	# }
+	# SpriteType = {
+		# name = "GFX_imperial_2d_basic_heavy_tank_chassis_medium"
+		# texturefile = "gfx/interface/technologies/ATTE.png"
+	# }
+	# SpriteType = {
+		# name = "GFX_imperial_2d_improved_heavy_tank_chassis_medium"
+		# texturefile = "gfx/interface/technologies/HAVW_a-6.png"
+	# }
+	# SpriteType = {
+		# name = "GFX_imperial_2d_advanced_heavy_tank_chassis_medium"
+		# texturefile = "gfx/interface/technologies/A9_Juggernaut.png"
+	# }
+	# SpriteType = {
+		# name = "GFX_imperial_2d_super_heavy_tank_chassis_medium"
+		# texturefile = "gfx/interface/technologies/ATAT.png"
+	# }
+	# SpriteType = {
+		# name = "GFX_imperial_2d_modern_tank_chassis_medium"
+		# texturefile = "gfx/interface/technologies/Tie_Crawler.png"
+	# }
+	# SpriteType = {
+		# name = "GFX_imperial_2d_main_battle_tank_chassis_medium"
+		# texturefile = "gfx/interface/technologies/Tie_Crawler.png"
+	# }
+	# SpriteType = {
+		# name = "GFX_imperial_2d_amphibious_tank_chassis_medium"
+		# texturefile = "gfx/interface/technologies/LAAT.png"
+	# }
+	# SpriteType = {
+		# name = "GFX_imperial_2d_light_tank_chassis_0_medium"
+		# texturefile = "gfx/interface/technologies/generic_inter_war_light_tank_chassis.dds"
+	# }
+	# SpriteType = {
+		# name = "GFX_imperial_2d_medium_tank_chassis_0_medium"
+		# texturefile = "gfx/interface/technologies/generic_inter_war_medium_tank_chassis.dds"
+	# }
+	# SpriteType = {
+		# name = "GFX_imperial_2d_heavy_tank_chassis_0_medium"
+		# texturefile = "gfx/interface/technologies/generic_inter_war_heavy_tank_chassis.dds"
+	# }
+	
+	# SpriteType = {
+		# name = "GFX_imperial_2d_armored_car1_medium"
+		# texturefile = "gfx/interface/technologies/TREXLER_906_ARMORED_MARAUDER_1.png"
+	# }
+	
+	# SpriteType = {
+		# name = "GFX_imperial_2d_armored_car2_medium"
+		# texturefile = "gfx/interface/technologies/TREXLER_906_ARMORED_MARAUDER_2.png"
+	# }
+	
+	# SpriteType = {
+		# name = "GFX_imperial_2d_armored_car3_medium"
+		# texturefile = "gfx/interface/technologies/TREXLER_906_ARMORED_MARAUDER_3.png"
+	# }
+	
+	
+	
+	SpriteType = {
+		name = "GFX_CHS_super_heavy_tank_medium"
+		texturefile = "gfx/interface/technologies/image-removebg-preview_-_2023-02-25T010651.564.png"
+	}
+	SpriteType = {
+		name = "GFX_CHS_super_heavy_tank_chassis_medium"
+		texturefile = "gfx/interface/technologies/image-removebg-preview_-_2023-02-25T010651.564.png"
+	}
+	
+}

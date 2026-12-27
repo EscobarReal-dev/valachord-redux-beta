@@ -1,0 +1,201 @@
+add_namespace = crd_focus_tree_events
+
+# idk what this should be called, "Event about Stronger Leadership" #
+
+country_event = {
+	id = crd_focus_tree_events.1
+	title = crd_focus_tree_events.1.t
+	desc = crd_focus_tree_events.1.d
+	picture = GFX_report_event_generic_planet_concordia
+	is_triggered_only = yes
+	fire_only_once = yes
+	option = { # The New Overlord
+		name = crd_focus_tree_events.1.a
+		complete_national_focus = CRD_the_new_overlord
+		ai_chance = {
+			base = 0
+			modifier = {
+				add = 20
+				has_game_rule = {
+					rule = CRD_ai_behavior
+					option = DEFAULT
+				}
+			}
+		}
+	}
+	option = { # Darth Maul
+		name = crd_focus_tree_events.1.b
+		complete_national_focus = CRD_the_darker_lord
+		ai_chance = {
+			base = 0
+			modifier = {
+				add = 20
+				has_game_rule = {
+					rule = CRD_ai_behavior
+					option = NEUTRAL_MAUL
+				}
+			}
+		}
+	}
+}
+
+# Hidden on Endor #
+country_event = {
+	id = crd_focus_tree_events.2
+	title = crd_focus_tree_events.2.t
+	desc = crd_focus_tree_events.2.d
+	picture = GFX_report_event_fang_fighter
+	is_triggered_only = yes
+	fire_only_once = yes
+	option = { 
+		name = crd_focus_tree_events.2.a
+		add_timed_idea = {
+			idea = CRD_endor_cell
+			days = 730
+		}
+		add_manpower = 4500
+		add_equipment_to_stockpile = {
+			type = transport_plane_equipment_2
+			amount = 40
+		}
+		if = {
+			limit = { has_dlc = "By Blood Alone" }
+			add_equipment_to_stockpile = {
+				type = small_plane_airframe_2
+				variant_name = "PF-1 Fang"
+				amount = 100
+			}
+		}
+		else = {
+			add_equipment_to_stockpile = {
+				type = fighter_equipment_2
+				amount = 100
+			}
+		}
+	}
+}
+
+# Sundari Prison Raid #
+country_event = {
+	id = crd_focus_tree_events.3
+	title = crd_focus_tree_events.3.t
+	desc = crd_focus_tree_events.3.d
+	picture = GFX_report_event_generic_planet_mandalore
+	is_triggered_only = yes
+	fire_only_once = yes
+	option = { #
+		name = crd_focus_tree_events.3.a
+		random_list = {
+			20 = {
+				MDP = {
+					random_unit_leader = {
+						add_timed_unit_leader_trait = {
+							trait = wounded
+							days = 120
+						}
+					}
+				}
+				add_manpower = 2500	
+			}
+			50 = {
+				add_political_power = 150
+			}
+			30 = {
+				add_manpower = 4500
+			}
+		}
+	}
+}
+
+# Return of Maul #
+country_event = {
+	id = crd_focus_tree_events.4
+	title = crd_focus_tree_events.4.t
+	desc = crd_focus_tree_events.4.d
+	picture = GFX_report_event_generic_industry
+	is_triggered_only = yes
+	fire_only_once = yes
+	option = {
+		name = crd_focus_tree_events.4.a
+		CRI = {
+			CRI_maul = {
+				set_nationality = CRD
+			}
+			add_country_leader_role = {
+				character = CRI_qira
+				promote_leader = yes
+				country_leader = {
+					ideology = crime_syndicate
+					desc = "POLITICS_QIRA_DESC"
+					traits = { }
+				}
+			}
+			set_cosmetic_tag = CRI_qira
+		}
+		add_country_leader_role = {
+			character = CRI_maul
+			promote_leader = yes
+			country_leader = {
+				ideology = neutrality_subtype
+				traits = { sith_lorde }
+			}
+		}
+		set_party_name = {
+			ideology = neutrality
+			long_name = CRD_maul_party_long
+			name = CRD_maul_party
+		}
+		set_country_flag = darksaber_secured
+	}
+}
+
+# Shadows of the Past #
+country_event = {
+	id = crd_focus_tree_events.5
+	title = crd_focus_tree_events.5.t
+	desc = crd_focus_tree_events.5.d
+	picture = GFX_report_event_generic_industry
+	is_triggered_only = yes
+	fire_only_once = yes
+	option = { # 
+		name = crd_focus_tree_events.5.a
+	}
+}
+
+# Duel w/ Rook Kast #
+country_event = {
+	id = crd_focus_tree_events.6
+	title = crd_focus_tree_events.6.t
+	desc = crd_focus_tree_events.6.d
+	picture = GFX_report_event_generic_darksaber2
+	is_triggered_only = yes
+	fire_only_once = yes
+	option = { # 
+		name = crd_focus_tree_events.6.a
+		custom_effect_tooltip = CRD_kast_duel_tt
+		hidden_effect = {
+			CRD_rook_kast = {
+				retire = yes
+			}
+		}
+		CRI_maul = {
+			add_timed_unit_leader_trait = {
+				trait = wounded
+				days = 90
+			}
+		}
+	}
+}
+
+# Mauls power #
+country_event = {
+	id = crd_focus_tree_events.7
+	title = crd_focus_tree_events.7.t
+	desc = crd_focus_tree_events.7.d
+	picture = GFX_report_event_generic_darksaber
+	is_triggered_only = yes
+	fire_only_once = yes
+	option = { # 
+		name = crd_focus_tree_events.7.a
+	}
+}

@@ -1,0 +1,611 @@
+ALD_unit_production = {
+
+	allowed = { original_tag = ALD }
+	
+	enable = {
+		always = yes
+	}
+	abort = {
+		always = no
+	}
+	
+	#Air unit factors
+	ai_strategy = {
+		type = unit_ratio
+		id = fighter
+		value = 80
+	}
+	
+	ai_strategy = {
+		type = unit_ratio
+		id = cas
+		value = 20
+	}
+	
+	ai_strategy = {
+		type = unit_ratio
+		id = tactical_bomber
+		value = 0
+	}
+	
+	ai_strategy = {
+		type = unit_ratio
+		id = strategic_bomber
+		value = 0
+	}
+	
+	ai_strategy = {
+		type = unit_ratio
+		id = naval_bomber
+		value = 0
+	}	
+	
+	ai_strategy = {
+		type = equipment_production_factor
+		id = fighter
+		value = 90
+	}
+	
+	ai_strategy = {
+		type = equipment_production_factor
+		id = infantry
+		value = 20
+	}
+	
+	ai_strategy = {
+		type = equipment_production_factor
+		id = artillery
+		value = 10
+	}
+	
+	ai_strategy = {
+		type = equipment_production_factor
+		id = armor
+		value = 25
+	}
+
+	ai_strategy = {
+		type = equipment_production_factor
+		id = cas
+		value = 10
+	}
+
+	ai_strategy = {
+		type = equipment_production_factor
+		id = tactical_bomber
+		value = -15
+	}
+
+	ai_strategy = {
+		type = equipment_production_factor
+		id = naval_bomber
+		value = 10
+	}
+}
+
+ALD_normal_ship_production = {
+	allowed = { original_tag = ALD }
+	
+	enable = {
+		NOT = {
+			has_completed_focus = ALD_develop_first_fleet
+		}
+	}
+	abort = {
+		has_completed_focus = ALD_develop_first_fleet
+	}
+	
+	# Naval unit factors
+	ai_strategy = {
+		type = role_ratio
+		id = naval_capital_bb
+		value = -20
+	}ai_strategy = {
+		type = role_ratio
+		id = naval_capital_bc
+		value = -20
+	}
+
+
+
+	ai_strategy = {
+		type = role_ratio
+		id = naval_submarine
+		value = 5
+	}
+
+	ai_strategy = {
+		type = role_ratio
+		id = naval_screen
+		value = 10
+	}
+
+	ai_strategy = {
+		type = role_ratio
+		id = naval_escort
+		value = 15
+	}
+
+	ai_strategy = {
+		type = role_ratio
+		id = naval_cruiser_light
+		value = 10
+	}
+
+	ai_strategy = {
+		type = role_ratio
+		id = naval_cruiser_heavy
+		value = -15
+	}
+
+	ai_strategy = {
+		type = role_ratio
+		id = naval_mine_sweeper
+		value = 10
+	}
+
+	ai_strategy = {
+		type = role_ratio
+		id = naval_mine_layer
+		value = 5
+	}
+}
+
+ALD_neglected_ship_production = {
+	allowed = { original_tag = ALD }
+	
+	enable = {
+		has_completed_focus = ALD_develop_first_fleet
+	}
+	abort = {
+		NOT = {
+			has_completed_focus = ALD_develop_first_fleet
+		}
+		
+	}
+	
+	# Naval unit factors
+	ai_strategy = {
+		type = role_ratio
+		id = naval_capital_bb
+		value = -100
+	}
+	ai_strategy = {
+		type = role_ratio
+		id = naval_capital_bc
+		value = -100
+	}
+
+
+
+	ai_strategy = {
+		type = role_ratio
+		id = naval_submarine
+		value = -100
+	}
+
+	ai_strategy = {
+		type = role_ratio
+		id = naval_screen
+		value = -100
+	}
+
+	ai_strategy = {
+		type = role_ratio
+		id = naval_escort
+		value = -100
+	}
+
+	ai_strategy = {
+		type = role_ratio
+		id = naval_cruiser_light
+		value = -100
+	}
+
+	ai_strategy = {
+		type = role_ratio
+		id = naval_cruiser_heavy
+		value = -100
+	}
+
+	ai_strategy = {
+		type = role_ratio
+		id = naval_mine_sweeper
+		value = -100
+	}
+
+	ai_strategy = {
+		type = role_ratio
+		id = naval_mine_layer
+		value = -100
+	}
+}
+
+ALD_build_troops = {
+	allowed = { original_tag = ALD }
+	
+	enable = {
+		ALD = {
+			OR = {
+				num_divisions < 150
+				manpower_per_military_factory > 1125
+			}
+			NOT = { has_idea = neglected_military }
+		}
+	}
+	abort = {
+		ALD = {
+			OR = {
+				num_divisions > 150
+				manpower_per_military_factory < 1125
+			}
+			NOT = { has_idea = neglected_military }
+		}
+	}
+	
+	ai_strategy = {
+		type = role_ratio
+		id = infantry
+		value = 50
+	}
+	ai_strategy = {
+		type = role_ratio
+		id = armor
+		value = 10
+	}
+	ai_strategy = {
+		type = role_ratio
+		id = marines
+		value = 20
+	}
+}
+
+ALD_stop_build_troops = {
+	allowed = { original_tag = ALD }
+	
+	enable = {
+		ALD = {
+			OR = {
+				num_divisions > 150
+				manpower_per_military_factory < 1125
+			}
+			has_idea = steadfast_pacifism
+		}
+	}
+	abort = {
+		ALD = {
+			OR = {
+				num_divisions < 150
+				manpower_per_military_factory > 1125
+			}
+			has_idea = steadfast_pacifism
+		}
+	}
+	
+	ai_strategy = {
+		type = role_ratio
+		id = infantry
+		value = -250
+	}
+}
+
+##### BEFRIEND REBEL CELLS #####
+
+ALD_befriend_mimban = {
+	allowed = { original_tag = ALD }
+	
+	enable = {
+		country_exists = MIM
+	}
+	
+	abort = {
+		OR = {
+			NOT = { country_exists = MIM }
+			has_war_with = MIM
+			MIM = {
+				OR = { is_subject_of = EMP is_subject_of = ORA }
+			}
+		}
+	}
+	
+	ai_strategy = {
+		type = befriend
+		id = MIM
+		value = 200
+	}
+	ai_strategy = {
+		type = support
+		id = MIM
+		value = 100
+	}
+}
+
+
+ALD_befriend_massassi = {
+	allowed = { original_tag = ALD }
+	
+	enable = {
+		country_exists = MAS
+	}
+	
+	abort = {
+		OR = {
+			NOT = { country_exists = MAS }
+			has_war_with = MAS
+			MAS = {
+				is_subject_of = EMP
+			}
+		}
+	}
+	
+	ai_strategy = {
+		type = befriend
+		id = MAS
+		value = 200
+	}
+	ai_strategy = {
+		type = support
+		id = MAS
+		value = 100
+	}
+}
+
+ALD_befriend_kashyyyk = {
+	allowed = { original_tag = ALD }
+	
+	enable = {
+		country_exists = KAR
+	}
+	
+	abort = {
+		OR = {
+			NOT = { country_exists = KAR }
+			has_war_with = KAR
+			KAR = {
+				is_subject_of = EMP
+			}
+		}
+	}
+	
+	ai_strategy = {
+		type = befriend
+		id = KAR
+		value = 200
+	}
+	ai_strategy = {
+		type = support
+		id = KAR
+		value = 100
+	}
+}
+
+ALD_befriend_kota = {
+	allowed = { original_tag = ALD }
+	
+	enable = {
+		country_exists = KOT
+	}
+	
+	abort = {
+		OR = {
+			NOT = { country_exists = KOT }
+			has_war_with = KOT
+			KOT = {
+				is_subject_of = EMP
+			}
+		}
+	}
+	
+	ai_strategy = {
+		type = befriend
+		id = KOT
+		value = 200
+	}
+	ai_strategy = {
+		type = support
+		id = KOT
+		value = 100
+	}
+}
+
+ALD_befriend_virgillia = {
+	allowed = { original_tag = ALD }
+	
+	enable = {
+		country_exists = VIR
+	}
+	
+	abort = {
+		OR = {
+			NOT = { country_exists = VIR }
+			has_war_with = VIR
+			VIR = {
+				is_subject_of = EMP
+			}
+		}
+		
+	}
+	
+	ai_strategy = {
+		type = befriend
+		id = VIR
+		value = 200
+	}
+	ai_strategy = {
+		type = support
+		id = VIR
+		value = 100
+	}
+}
+
+ALD_befriend_corellia = {
+	allowed = { original_tag = ALD }
+	
+	enable = {
+		country_exists = CRL
+	}
+	
+	abort = {
+		OR = {
+			NOT = { country_exists = CRL }
+			has_war_with = CRL
+			CRL = {
+				is_subject_of = EMP
+			}
+		}
+	}
+	
+	ai_strategy = {
+		type = befriend
+		id = CRL
+		value = 200
+	}
+	ai_strategy = {
+		type = support
+		id = CRL
+		value = 100
+	}
+}
+
+ALD_befriend_lok = {
+	allowed = { original_tag = ALD }
+	
+	enable = {
+		country_exists = LOK
+	}
+	
+	abort = {
+		OR = {
+			NOT = { country_exists = LOK }
+			has_war_with = LOK
+			LOK = {
+				is_subject_of = EMP
+			}
+		}
+	}
+	
+	ai_strategy = {
+		type = befriend
+		id = LOK
+		value = 200
+	}
+	ai_strategy = {
+		type = support
+		id = LOK
+		value = 100
+	}
+}
+
+ALD_befriend_ryloth = {
+	allowed = { original_tag = ALD }
+	
+	enable = {
+		country_exists = RYL
+	}
+	
+	abort = {
+		OR = {
+			NOT = { country_exists = RYL }
+			has_war_with = RYL
+			RYL = {
+				is_subject_of = EMP
+			}
+		}
+	}
+	
+	ai_strategy = {
+		type = befriend
+		id = RYL
+		value = 200
+	}
+	ai_strategy = {
+		type = support
+		id = RYL
+		value = 100
+	}
+}
+
+ALD_befriend_naboo = {
+	allowed = { original_tag = ALD }
+	
+	enable = {
+		country_exists = NAB
+		NAB = { 
+			exists = yes
+			NOT = { has_government = imperial }
+		}
+	}
+	
+	abort = {
+		OR = {
+			NOT = { country_exists = NAB }
+			has_war_with = NAB
+			RYL = {
+				is_subject_of = NAB
+			}
+		}
+	}
+	
+	ai_strategy = {
+		type = befriend
+		id = NAB
+		value = 200
+	}
+	ai_strategy = {
+		type = support
+		id = NAB
+		value = 100
+	}
+}
+
+ALD_prepare_vs_empire = {
+	allowed = { original_tag = ALD }
+	
+	enable = {
+		EMP = { 
+			exists = yes
+			has_government = imperial
+		}
+	}
+	
+	abort = {
+		OR = {
+			NOT = { country_exists = EMP }
+			NOT = { EMP = { has_government = imperial } }
+			has_war_with = EMP
+		}
+	}
+	
+	ai_strategy = {
+		type = prepare_for_war
+		id = EMP
+		value = 100
+	}
+}
+
+ALD_contain_empire = {
+	allowed = { original_tag = ALD }
+	
+	enable = {
+		EMP = { 
+			exists = yes
+			has_government = imperial
+		}
+		ALD = {
+			has_completed_focus = ALD_form_alliance
+		}
+	}
+	
+	abort = {
+		OR = {
+			NOT = { country_exists = EMP }
+			NOT = { EMP = { has_government = imperial } }
+		}
+	}
+	
+	ai_strategy = {
+		type = contain
+		id = EMP
+		value = 100
+	}
+}

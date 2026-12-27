@@ -1,0 +1,164 @@
+units = {
+	fleet = {
+		name = "Alderaan Royal Navy"
+		naval_base = 726
+		task_force = {
+			name = "Alderaan Defense Fleet"
+			location = 726
+			
+			ship = {
+				name = "Aerie"
+				definition = battle_cruiser
+				equipment = {
+					ship_hull_light_carrier = {
+						amount = 1
+						owner = ALD
+						version_name = "GR-75 Carrier"
+					}
+				}
+			}
+			ship = {
+				name = "Venture"
+				definition = battle_cruiser
+				equipment = {
+					ship_hull_light_carrier = {
+						amount = 1
+						owner = ALD
+						version_name = "GR-75 Carrier"
+					}
+				}
+			}
+			ship = {
+				name = "Stronghold"
+				definition = battle_cruiser
+				equipment = {
+					ship_hull_light_carrier = {
+						amount = 1
+						owner = ALD
+						version_name = "Quasar Fire-Class"
+					}
+				}
+			}
+			ship = {
+				name = "Intrepid"
+				definition = battle_cruiser
+				equipment = {
+					ship_hull_light_carrier = {
+						amount = 1
+						owner = ALD
+						version_name = "Quasar Fire-Class"
+					}
+				}
+			}
+			ship = {
+				name = "Hope of Aldera"
+				definition = heavy_cruiser
+				equipment = {
+					ship_hull_cruiser_2 = {
+						amount = 1
+						owner = ALD
+						version_name = "Dreadnought Class"
+					}
+				}
+			}
+			ship = {
+				name = "Godspeed"
+				definition = destroyer
+				equipment = {
+					ship_hull_light_2 = {
+						amount = 1
+						owner = ALD
+						version_name = "Hammerhead Class"
+					}
+				}
+			}
+			ship = {
+				name = "Lady Organa"
+				definition = destroyer
+				equipment = {
+					ship_hull_light_2 = {
+						amount = 1
+						owner = ALD
+						version_name = "Hammerhead Class"
+					}
+				}
+			}
+			ship = {
+				name = "Crevasse Valor"
+				definition = destroyer
+				equipment = {
+					ship_hull_light_2 = {
+						amount = 1
+						owner = ALD
+						version_name = "Hammerhead Class"
+					}
+				}
+			}
+			ship = {
+				name = "Hopeful Spirit"
+				definition = destroyer
+				equipment = {
+					ship_hull_light_2 = {
+						amount = 1
+						owner = ALD
+						version_name = "Hammerhead Class"
+					}
+				}
+			}
+		}
+	}
+	
+	fleet = {
+		name = "Alderaan Cell Network"
+		naval_base = 1596
+		
+		task_force = {
+			name = "Bothan Patrol Group"
+			location = 1391
+			
+			ship = {
+				name = "Sentinel III"
+				definition = submarine
+				equipment = {
+					ship_hull_submarine_2 = {
+						amount = 1
+						owner = ALD
+						version_name = "YT-2400 Freighter"
+					}
+				}
+			}
+			
+			ship = {
+				name = "Ruk'sei"
+				definition = destroyer
+				equipment = {
+					ship_hull_light_1 = {
+						amount = 1
+						owner = ALD
+						version_name = "Dornean Class"
+					}
+				}
+			}
+			
+			ship = {
+				name = "Arist'zikri"
+				definition = destroyer
+				equipment = {
+					ship_hull_light_1 = {
+						amount = 1
+						owner = ALD
+						version_name = "Dornean Class"
+					}
+				}
+			}
+			
+			
+			
+		}
+		
+		
+	}
+	
+	
+	
+}

@@ -1,0 +1,28 @@
+spriteTypes = {
+
+	spriteType = {
+		name = "GFX_intelligence_agency_logo_emp"
+		texturefile = "gfx/interface/operatives/agencies/agency_logo_emp.png"
+		noOfFrames = 2
+	}
+	spriteType = {
+		name = "GFX_intelligence_agency_logo_rebel"
+		texturefile = "gfx/interface/operatives/agencies/agency_logo_rebel.png"
+		noOfFrames = 2
+	}
+	spriteType = {
+		name = "GFX_intelligence_agency_logo_kota"
+		texturefile = "gfx/interface/operatives/agencies/agency_logo_kota.png"
+		noOfFrames = 2
+	}
+	spriteType = {
+		name = "GFX_intelligence_agency_logo_hapes"
+		texturefile = "gfx/interface/operatives/agencies/agency_logo_hapes.png"
+		noOfFrames = 2
+	}
+	spriteType = {
+		name = "GFX_intelligence_agency_logo_cham"
+		texturefile = "gfx/interface/operatives/agencies/agency_logo_cham.png"
+		noOfFrames = 2
+	}		
+}

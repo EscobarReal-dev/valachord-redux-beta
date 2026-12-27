@@ -1,0 +1,16 @@
+on_actions = {
+	on_annex = {
+		effect = {
+			if = {
+				limit = {
+					FROM = {
+						has_country_flag = BHG_any_bounty_hunter_hired
+					}
+				}
+				FROM = {
+					BHG_recall_all_bounty_hunters = yes
+				}
+			}
+		}
+	}
+}

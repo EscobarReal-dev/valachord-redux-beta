@@ -1,0 +1,78 @@
+
+continent = {
+	name = deep_core
+	scientist = {
+		female = {
+			"GFX_portrait_generic_europe_female_01"
+		}
+		male = {
+			"GFX_portrait_generic_europe_female_01"
+		}
+	}
+}
+continent = {
+	name = galactic_core
+	scientist = {
+		female = {
+			"GFX_portrait_generic_europe_female_01"
+		}
+		male = {
+			"GFX_portrait_generic_europe_female_01"
+		}
+	}
+}
+continent = {
+	name = colonies
+	scientist = {
+		female = {
+			"GFX_portrait_generic_europe_female_01"
+		}
+		male = {
+			"GFX_portrait_generic_europe_female_01"
+		}
+	}
+}
+continent = {
+	name = inner_rim
+	scientist = {
+		female = {
+			"GFX_portrait_generic_europe_female_01"
+		}
+		male = {
+			"GFX_portrait_generic_europe_female_01"
+		}
+	}
+}
+continent = {
+	name = expansion_region
+	scientist = {
+		female = {
+			"GFX_portrait_generic_europe_female_01"
+		}
+		male = {
+			"GFX_portrait_generic_europe_female_01"
+		}
+	}
+}
+continent = {
+	name = mid_rim
+	scientist = {
+		female = {
+			"GFX_portrait_generic_europe_female_01"
+		}
+		male = {
+			"GFX_portrait_generic_europe_female_01"
+		}
+	}
+}
+continent = {
+	name = outer_rim
+	scientist = {
+		female = {
+			"GFX_portrait_generic_europe_female_01"
+		}
+		male = {
+			"GFX_portrait_generic_europe_female_01"
+		}
+	}
+}

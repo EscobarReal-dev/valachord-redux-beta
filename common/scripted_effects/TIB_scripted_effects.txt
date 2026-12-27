@@ -1,0 +1,51 @@
+TIB_upgrade_kalikeedan = {
+	custom_effect_tooltip = TIB_upgrade_kalikeedan_tt
+	add_to_variable = {
+		tib_var_marsheem_cost = -50
+	}
+	add_to_variable = {
+		tib_var_dockyard_overclocking = 0.05
+	}
+	hidden_effect = {
+		every_state = {
+			limit = {
+				OR = {
+					state = 256
+				}
+			}
+			if = {
+				limit = {
+					has_state_category = tiny_space_station
+				}
+				set_state_category = minor_space_station
+			}
+			else_if = {
+				limit = {
+					has_state_category = minor_space_station
+				}
+				set_state_category = medium_space_station
+			}
+			else_if = {
+				limit = {
+					has_state_category = medium_space_station
+				}
+				set_state_category = major_space_station
+			}
+			else_if = {
+				limit = {
+					has_state_category = major_space_station
+				}
+				set_state_category = huge_space_station
+			}
+		}
+	}
+	if = {
+		limit = {
+			256 = {
+				has_state_category = major_space_station
+			}
+		}
+		custom_effect_tooltip = TIB_upgrade_kalikeedan_final_tt
+	}
+	custom_effect_tooltip = generic_skip_one_line_tt
+}

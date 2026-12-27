@@ -1,0 +1,642 @@
+characters = {	
+	MND_fenn_rau = {
+		name = "Fenn Rau"
+		country_leader = {
+			ideology = neutrality_subtype
+			traits = { }		
+			desc = POLITICS_RAU_DESC
+		}
+		field_marshal = {
+			traits = { land_clonewars_veteran naval_invader organizer fast_planner beskar_officer skull_leader }
+			skill = 3
+			attack_skill = 3
+			defense_skill = 2
+			planning_skill = 3
+			logistics_skill = 2
+			visible = {
+				NOT = { has_country_flag = MANDO_MND_shysa_path }
+			}
+		}
+		advisor = {
+			slot = air_chief
+			idea_token = MND_fenn_rau_idea
+			ledger = air
+			cost = 200
+			allowed = {
+				original_tag = MND
+			}
+			traits = {
+				air_chief_ground_support_3
+			}
+			ai_will_do = {
+				factor = 3.000
+			}
+		}
+		portraits = {
+			civilian = {
+				large = "gfx/leaders/MND/Fenn_Rau.png"
+				small = "gfx/interface/ideas/MND/Minister_Fenn_Rau.png"
+			}
+		}
+	}
+	MND_fenn_shysa = {
+		name = "Fenn Shysa"
+		country_leader = {
+			ideology = neutrality_subtype
+			traits = { MND_the_new_protector }		
+			desc = POLITICS_SHYSA_DESC
+		}
+		corps_commander = {
+			traits = { trait_reckless commando desert_fox urban_assault_specialist adaptable beskar_officer }
+			skill = 3
+			attack_skill = 3
+			defense_skill = 3
+			planning_skill = 2
+			logistics_skill = 2
+		}
+		advisor = {
+			slot = political_advisor
+			idea_token = MND_fenn_shysa_idea
+			ledger = army
+			cost = 150
+			allowed = {
+				original_tag = MND
+			}
+			traits = {
+				MANDO_galant_republican
+			}
+			available = {
+				NOT = {
+					has_country_leader = {
+						character = MND_fenn_shysa
+					}
+				}
+			}
+			ai_will_do = {
+				factor = 5.000
+			}
+		}
+		portraits = {
+			civilian = {
+				large = "gfx/leaders/MND/fenn_shysa.png"
+				small = "gfx/interface/ideas/MND/Minister_FennShysa.png"
+			}
+		}
+	}
+	MND_mij_gilamar = {
+		name = "Mij Gilamar"
+		corps_commander = {
+			traits = { old_guard commando organizer paratroopers land_clonewars_veteran jetpack_specialist cuyvaldar_sergeant }
+			skill = 2
+			attack_skill = 3
+			defense_skill = 2
+			planning_skill = 4
+			logistics_skill = 2
+		}
+		advisor = {
+			slot = high_command
+			idea_token = MND_mij_gilamar_idea
+			ledger = army
+			cost = 100
+			allowed = {
+				original_tag = MND
+			}
+			traits = {
+				army_regrouping_2
+			}
+			ai_will_do = {
+				factor = 5.000
+			}
+		}
+		portraits = {
+			civilian = {
+				large = "gfx/leaders/MND/Mij_Gilamar.png"
+				small = "gfx/interface/ideas/MND/Minister_Mij.png"
+			}
+		}
+	}
+	MND_wade_tayhaai = {
+		name = "Wad'e Tay'haai"
+		corps_commander = {
+			traits = { infantry_leader media_personality land_clonewars_veteran besbev cuyvaldar_sergeant }
+			skill = 2
+			attack_skill = 2
+			defense_skill = 2
+			planning_skill = 2
+			logistics_skill = 4
+		}
+		advisor = {
+			slot = high_command
+			idea_token = MND_mij_gilamar_idea
+			ledger = army
+			cost = 100
+			allowed = {
+				original_tag = MND
+			}
+			traits = {
+				wade_fifer
+			}
+			ai_will_do = {
+				factor = 4.000
+			}
+		}
+		portraits = {
+			civilian = {
+				large = "gfx/leaders/MND/Wad_e_Tay_haai.png"
+				small = "gfx/interface/ideas/MND/Minister_Wade.png"
+			}
+		}
+	}
+	MND_joy_rekkoff = {
+		name = "Joy Rekkoff"	
+		navy_leader = {
+			traits = { air_controller emp_commander }
+			skill = 1
+			attack_skill = 2
+			defense_skill = 1
+			maneuvering_skill = 2
+			coordination_skill = 1
+		}
+		advisor = {
+			slot = navy_chief
+			idea_token = MND_joy_rekkoff_idea
+			ledger = navy
+			cost = 50
+			allowed = {
+				original_tag = MND
+			}
+			traits = {
+				navy_chief_commerce_raiding_1
+			}
+			ai_will_do = {
+				factor = 2.000
+			}
+		}
+		portraits = {
+			army = {
+				large = "gfx/leaders/MND/joy_rekkoff.png"
+				small = "gfx/interface/ideas/MND/Minister_Rekkoff.png"
+			}
+		}
+	}
+	MND_cort_davin = {
+		name = "Cort Davin"
+		corps_commander = {
+			traits = { old_guard organizer career_officer land_clonewars_veteran cuyvaldar_sergeant }
+			skill = 2
+			attack_skill = 1
+			defense_skill = 2
+			planning_skill = 3
+			logistics_skill = 2
+		}
+		advisor = {
+			slot = political_advisor
+			idea_token = MND_cort_davin_idea
+			ledger = army
+			cost = 150
+			allowed = {
+				original_tag = MND
+			}
+			traits = {
+				respected_constable
+			}
+			ai_will_do = {
+				factor = 4.000
+			}
+		}
+		portraits = {
+			civilian = {
+				large = "gfx/leaders/MND/Cort_Davin.png"
+				small = "gfx/interface/ideas/MND/Minister_Cort.png"
+			}
+		}
+	}
+	MND_tobbi_dala = {
+		name = "Tobbi Dala"
+		corps_commander = {
+			traits = { trait_reckless commando urban_assault_specialist land_clonewars_veteran beskar_officer }
+			skill = 2
+			attack_skill = 3
+			defense_skill = 3
+			planning_skill = 2
+			logistics_skill = 2
+			visible = {
+				has_country_flag = MND_tobbi_dala_unlocked
+			}
+		}
+		advisor = {
+			slot = high_command
+			idea_token = MND_tobbi_dala_idea
+			ledger = army
+			cost = 100
+			allowed = {
+				original_tag = MND
+			}
+			available = {
+				has_country_flag = MND_tobbi_dala_unlocked
+			}
+			traits = {
+				mandalorian_legionary
+			}
+			ai_will_do = {
+				factor = 25.000
+			}
+		}
+		portraits = {
+			civilian = {
+				large = "gfx/leaders/MND/Tobbi_Dala.png"
+				small = "gfx/interface/ideas/MND/Minister_Tobbi.png"
+			}
+		}
+	}
+	MND_purton = {
+		name = "Purton Tal"
+		corps_commander = {
+			traits = { harsh_leader politically_connected urban_assault_specialist }
+			skill = 1
+			attack_skill = 1
+			defense_skill = 1
+			planning_skill = 1
+			logistics_skill = 2
+		}
+		advisor = {
+			slot = political_advisor
+			idea_token = MND_purton_idea
+			ledger = civilian
+			cost = 150
+			allowed = {
+				original_tag = MND
+			}
+			traits = {
+				MANDO_vindictive
+			}
+			ai_will_do = {
+				factor = 3.000
+			}
+		}
+		portraits = {
+			civilian = {
+				large = "gfx/leaders/MND/Purton.png"
+				small = "gfx/interface/ideas/MND/Minister_Purton.png"
+			}
+		}
+	}
+	MND_suvar_detta = {
+		name = "Suvar Detta"
+		navy_leader = {
+			traits = { blockade_runner emp_commander }
+			skill = 2
+			attack_skill = 2
+			defense_skill = 1
+			maneuvering_skill = 2
+			coordination_skill = 2
+		}
+		advisor = {
+			slot = navy_chief
+			idea_token = MND_suvar_detta_idea
+			ledger = navy
+			cost = 50
+			allowed = {
+				original_tag = MND
+			}
+			traits = {
+				navy_chief_maneuver_1
+			}
+			ai_will_do = {
+				factor = 3.000
+			}
+		}
+		portraits = {
+			army = {
+				large = "gfx/leaders/MND/Suvar_Detta.png"
+				small = "gfx/interface/ideas/MND/Minister_Suvar.png"
+
+			}
+		}
+	}
+	MND_walon_vau = {
+		name = "Walon Vau"
+		corps_commander = {
+			traits = { land_clonewars_veteran organizer skilled_staffer infantry_leader ambusher cuyvaldar_sergeant }
+			skill = 2
+			attack_skill = 2
+			defense_skill = 2
+			logistics_skill = 2
+			planning_skill = 2
+			visible = {
+				has_country_flag = MND_new_commands
+			}
+		}
+		advisor = {
+			slot = political_advisor
+			idea_token = MND_walon_vau_advisor
+			ledger = civilian
+			cost = 150
+			allowed = {
+				original_tag = MND
+			}
+			available = {
+				has_country_flag = MND_new_commands
+			}
+			traits = {
+				MANDO_noble_burocrat
+			}
+			ai_will_do = {
+				factor = 7.000
+			}
+		}
+		portraits = {
+			civilian = {
+				large = "gfx/leaders/MND/Walon_Vau.png"
+				small = "gfx/interface/ideas/MND/Minister_Walon.png"
+			}
+		}
+	}
+	MND_venku_skirata = {
+		name = "Venku Skirata"
+		advisor = {
+			slot = high_command
+			idea_token = MND_venku_skirata_advisor
+			ledger = army
+			cost = 50
+			allowed = {
+				original_tag = MND
+			}
+			traits = {
+				army_infantry_1
+			}
+			ai_will_do = {
+				factor = 8.000
+			}
+		}
+		corps_commander = {
+			traits = { trait_cautious trickster expert_improviser ranger force_sensitive }
+			skill = 2
+			attack_skill = 2
+			defense_skill = 2
+			logistics_skill = 3
+			planning_skill = 2
+		}
+		portraits = {
+			civilian = {
+				large = "gfx/leaders/MND/Venku_Skirata.png"
+				small = "gfx/interface/ideas/MND/Minister_Venku.png"
+			}
+		}
+	}
+	MND_kal_skirata = {
+		name = "Kal Skirata"
+		corps_commander = {
+			traits = { land_clonewars_veteran old_guard war_hero infantry_leader infantry_expert cuyvaldar_sergeant }
+			skill = 3
+			attack_skill = 4
+			defense_skill = 3
+			planning_skill = 4
+			logistics_skill = 2
+			visible = {
+				has_country_flag = MND_rally_the_journeymen_heros_unlocked
+			}
+		}
+		advisor = {
+			slot = army_chief
+			idea_token = MND_kal_skirata_advisor
+			ledger = army
+			cost = 200
+			allowed = {
+				original_tag = MND
+			}
+			available = {
+				has_country_flag = MND_rally_the_journeymen_heros_unlocked
+			}
+			traits = {
+				army_chief_drill_3
+			}
+			ai_will_do = {
+				factor = 8.000
+			}
+		}
+		portraits = {
+			civilian = {
+				large = "gfx/leaders/MND/Kal_Skirata.png"
+				small = "gfx/interface/ideas/MND/Minister_Skirata.png"
+			}
+		}
+	}
+	MND_niner_skirata = {
+		name = "Niner Skirata"
+		corps_commander = {
+			traits = { commando urban_assault_specialist land_clonewars_veteran }
+			skill = 2
+			attack_skill = 2
+			defense_skill = 2
+			planning_skill = 2
+			logistics_skill = 2
+			visible = {
+				has_country_flag = MND_niner_skirata_unlocked
+			}
+		}
+		advisor = {
+			slot = high_command
+			idea_token = MND_niner_skirata_advisor
+			ledger = army
+			cost = 200
+			allowed = {
+				original_tag = MND
+			}
+			available = {
+				has_country_flag = MND_niner_skirata_unlocked
+			}
+			traits = {
+				army_commando_3
+			}
+			ai_will_do = {
+				factor = 8.000
+			}
+		}
+		portraits = {
+			civilian = {
+				large = "gfx/leaders/MND/Niner_Skirata.png"
+				small = "gfx/interface/ideas/MND/Minister_Niner.png"
+			}
+		}
+	}
+	MND_llats_ward = {
+		name = "Llats Ward"
+		corps_commander = {
+			traits = { land_clonewars_veteran old_guard war_hero trait_engineer fortress_buster cuyvaldar_sergeant jetpack_specialist }
+			skill = 3
+			attack_skill = 2
+			defense_skill = 3
+			planning_skill = 3
+			logistics_skill = 3
+			visible = {
+				has_country_flag = MND_new_commands
+			}
+		}
+		advisor = {
+			slot = political_advisor
+			idea_token = MND_llats_ward_advisor
+			ledger = civilian
+			cost = 150
+			allowed = {
+				original_tag = MND
+			}
+			available = {
+				has_country_flag = MND_new_commands
+			}
+			traits = {
+				mandalorian_of_old
+			}
+			ai_will_do = {
+				factor = 8.000
+			}
+		}
+		portraits = {
+			civilian = {
+				large = "gfx/leaders/MND/Llats_Ward.png"
+				small = "gfx/interface/ideas/MND/Minister_Llats.png"
+			}
+		}
+	}
+	MND_R3PO = {
+		name = "R-3PO"
+		advisor = {
+			slot = political_advisor
+			idea_token = MND_R3P0_advisor
+			ledger = civilian
+			cost = 150
+			allowed = {
+				original_tag = MND
+			}
+			traits = {
+				droid_trait
+			}
+			ai_will_do = {
+				factor = 1.000
+			}
+		}
+		portraits = {
+			civilian = {
+				small = "gfx/interface/ideas/Minister_3PO-2.png"
+			}
+		}
+	}
+	MND_ruusaan_bralor = {
+		name = "Ruusaan Bralor" #marcille came up with this one to fill the gaps
+		gender = female
+		advisor = {
+			slot = theorist
+			idea_token = MND_ruusaan_bralor_idea
+			ledger = army
+			cost = 100
+			allowed = {
+				original_tag = MND
+			}
+			traits = {
+				military_theorist
+			}
+			ai_will_do = {
+				factor = 10.000
+			}
+		}
+		portraits = {
+			civilian = {
+				small = "gfx/interface/ideas//GENERICS/Minister_MandalorianMND1.png"
+			}
+		}
+	}
+	MND_corbro_cikartan = {
+		name = "Corbro Cikartan" #marcille came up with this one to fill the gaps
+		advisor = {
+			slot = theorist
+			idea_token = MND_corbro_cikartan_idea
+			ledger = navy
+			cost = 100
+			allowed = {
+				original_tag = MND
+			}
+			traits = {
+				naval_theorist
+			}
+			ai_will_do = {
+				factor = 10.000
+			}
+		}
+		portraits = {
+			civilian = {
+				small = "gfx/interface/ideas//GENERICS/Minister_MandalorianMND2.png"
+			}
+		}
+	}
+	MND_teuro_mekket = {
+		name = "Teuro Mekket" #marcille came up with this one to fill the gaps
+		advisor = {
+			slot = theorist
+			idea_token = MND_teuro_mekket_idea
+			ledger = air
+			cost = 100
+			allowed = {
+				original_tag = MND
+			}
+			traits = {
+				air_warfare_theorist
+			}
+			ai_will_do = {
+				factor = 10.000
+			}
+		}
+		portraits = {
+			civilian = {
+				small = "gfx/interface/ideas//GENERICS/Minister_MandalorianMND2.png"
+			}
+		}
+	}
+	MND_elli_reevar = {
+		name = "Elli Reevar" #marcille came up with this one to fill the gaps
+		gender = female
+		advisor = {
+			slot = army_chief
+			idea_token = MND_elli_reevar_idea
+			ledger = army
+			cost = 100
+			allowed = {
+				original_tag = MND
+			}
+			traits = {
+				army_chief_maneuver_2
+			}
+			ai_will_do = {
+				factor = 10.000
+			}
+		}
+		portraits = {
+			civilian = {
+				small = "gfx/interface/ideas//GENERICS/Minister_MandalorianMND1.png"
+			}
+		}
+	}
+	MND_mav_cadoruso = {
+		name = "Mav Cadoruso" #marcille came up with this one to fill the gaps
+		gender = female
+		advisor = {
+			slot = air_chief
+			idea_token = MND_mav_cadoruso_idea
+			ledger = air
+			cost = 50
+			allowed = {
+				original_tag = MND
+			}
+			traits = {
+				air_chief_reform_1
+			}
+			ai_will_do = {
+				factor = 10.000
+			}
+		}
+		portraits = {
+			civilian = {
+				small = "gfx/interface/ideas//GENERICS/Minister_MandalorianMND1.png"
+			}
+		}
+	}
+}

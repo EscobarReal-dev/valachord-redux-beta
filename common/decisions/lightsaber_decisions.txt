@@ -1,0 +1,109 @@
+lightsaber_decision_cat = {
+	lightsaber_seek_blade = {
+		
+		cost = 100
+		
+		days_re_enable = 30
+		
+		icon = GFX_decision_category_jedi
+		
+		allowed = {
+		}
+		
+		visible = {
+			NOT = {
+				has_country_flag = lightsaber_mission
+				has_global_flag = any_lightsaber_mission
+			}
+		}
+		
+		ai_will_do = {
+			base = 10
+		}
+		
+		highlight_states = {
+			highlight_state_targets = {
+				state = 68
+			}
+		}
+		
+		complete_effect = {
+			custom_effect_tooltip = ilum_pilgrimage
+			hidden_effect = {
+				ROOT = {
+					random_unit_leader = {
+						limit = {
+							has_character_flag = completed_feat
+							NOT = {
+								OR = {
+									has_trait = blue_lightsaber
+									has_trait = green_lightsaber
+									has_trait = magenta_lightsaber
+									has_trait = yellow_lightsaber
+									has_trait = darksaber
+									has_trait = red_lightsaber
+								}
+							}
+						}
+						set_character_flag = lightsaber_pilgrim
+						set_nationality = ZZZ
+					}
+					set_country_flag = lightsaber_mission
+				}
+			}
+			set_global_flag = any_lightsaber_mission
+		}
+	}
+	lightsaber_seeking_blade = {
+		
+		icon = GFX_decision_category_jedi
+		
+		activation = {
+			has_country_flag = lightsaber_mission
+		}
+		available = {
+			always = no
+		}
+		cancel_trigger = {
+		}
+		days_mission_timeout = 60
+		selectable_mission = no
+		complete_effect = {
+		}
+		timeout_effect = {
+			hidden_effect = {
+				ZZZ = {
+					random_unit_leader = {
+						limit = {
+							has_character_flag = lightsaber_pilgrim
+						}
+						random_list = {
+							1 = {
+								add_unit_leader_trait = blue_lightsaber
+							}
+							1 = {
+								add_unit_leader_trait = green_lightsaber
+							}
+							1 = {
+								add_unit_leader_trait = magenta_lightsaber
+							}
+							1 = {
+								add_unit_leader_trait = yellow_lightsaber
+							}
+						}
+						remove_unit_leader_trait = force_sensitive
+						add_unit_leader_trait = padawan
+						clr_character_flag = lightsaber_pilgrim
+						clr_character_flag = completed_feat
+						set_nationality = ROOT
+					}
+				}
+				ROOT = {
+					clr_country_flag = lightsaber_mission
+					country_event = lightsaber_pilgrimage.1
+				}
+				clr_global_flag = any_lightsaber_mission
+			}
+		}
+	}
+}

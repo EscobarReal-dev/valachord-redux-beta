@@ -1,0 +1,557 @@
+add_namespace = partisan_network
+
+#Choosing Cell Hidden Event
+country_event = {
+	id = partisan_network.1
+	title = partisan_network.1.t
+	desc = partisan_network.1.d
+	picture = GFX_event_valachord_event_17
+	
+	is_triggered_only = yes
+	hidden = yes
+
+	option = {
+		name = partisan_network.1.a
+		random_list = {
+			1 = {
+				country_event = partisan_network.2
+			}
+			1 = {
+				country_event = partisan_network.3
+			}
+			1 = {
+				country_event = partisan_network.4
+			}
+		}
+	}
+}
+
+#Maya Pei Brigade Proposes Mission
+country_event = {
+	id = partisan_network.2
+	title = partisan_network.2.t
+	desc = partisan_network.2.d
+	picture = GFX_event_valachord_event_17
+	
+	is_triggered_only = yes
+	
+	immediate = {
+		hidden_effect = {
+			random_list = {
+				1 = {
+					set_country_flag = cell_wants_guns
+				}
+				1 = {
+					set_country_flag = cell_wants_fighters
+				}
+				1 = {
+					set_country_flag = cell_wants_mission_help
+				}
+				1 = {
+					set_country_flag = cell_wants_disappearing
+				}
+				1 = {
+					set_country_flag = cell_wants_training
+				}
+			}
+			random_list = {
+				10 = {
+				}
+				5 = {
+					set_country_flag = cell_is_tricking
+				}
+				2 = {
+					set_country_flag = cell_is_bait
+				}
+			}
+		}
+	}
+	
+	#Accept
+	option = {
+		name = partisan_network.2.a
+		trigger = {
+			NOT = {
+				OR = {
+					AND = {
+						has_country_flag = cell_is_tricking
+						PAR_bor_gullet = {
+							is_hired_as_advisor = yes
+						}
+					}
+					AND = {
+						has_country_flag = cell_is_bait
+						PAR_luthen_rael = {
+							is_hired_as_advisor = yes
+						}
+					}
+				}
+			}
+		}
+		if = {
+			limit = {
+				has_country_flag = cell_wants_guns
+			}
+			custom_effect_tooltip = cell_guns_tt
+			activate_decision = PAR_cell_provide_guns
+		}
+		if = {
+			limit = {
+				has_country_flag = cell_wants_fighters
+			}
+			custom_effect_tooltip = cell_fighters_tt
+			activate_decision = PAR_cell_provide_fighters
+		}
+		if = {
+			limit = {
+				has_country_flag = cell_wants_mission_help
+			}
+			custom_effect_tooltip = cell_mission_tt
+			activate_decision = PAR_cell_provide_mission_help
+		}
+		if = {
+			limit = {
+				has_country_flag = cell_wants_disappearing
+			}
+			custom_effect_tooltip = cell_vanishing_tt
+			activate_decision = PAR_cell_provide_vanishing
+		}
+		if = {
+			limit = {
+				has_country_flag = cell_wants_training
+			}
+			custom_effect_tooltip = cell_training_tt
+			activate_decision = PAR_cell_provide_training
+		}
+		set_country_flag = network_mission_active
+		set_country_flag = maya_pei_mission
+	}
+	#Decline
+	option = {
+		name = partisan_network.2.b
+		trigger = {
+			NOT = {
+				OR = {
+					AND = {
+						has_country_flag = cell_is_tricking
+						PAR_bor_gullet = {
+							is_hired_as_advisor = yes
+						}
+					}
+					AND = {
+						has_country_flag = cell_is_bait
+						PAR_luthen_rael = {
+							is_hired_as_advisor = yes
+						}
+					}
+				}
+			}
+		}
+		clr_country_flag = network_mission_active
+		clr_country_flag = cell_wants_guns
+		clr_country_flag = cell_wants_fighters
+		clr_country_flag = cell_wants_mission_help
+		clr_country_flag = cell_wants_disappearing
+		clr_country_flag = cell_wants_training
+		clr_country_flag = cell_is_tricking
+		clr_country_flag = cell_is_bait
+	}
+	
+	#Bor Gullet Trap
+	option = {
+		name = partisan_network.2.c
+		trigger = {
+			has_country_flag = cell_is_tricking
+			PAR_bor_gullet = {
+				is_hired_as_advisor = yes
+			}
+		}
+		custom_effect_tooltip = bor_gullet_trap_tt
+		army_experience = 10
+		add_political_power = 25
+		clr_country_flag = network_mission_active
+		clr_country_flag = cell_wants_guns
+		clr_country_flag = cell_wants_fighters
+		clr_country_flag = cell_wants_mission_help
+		clr_country_flag = cell_wants_disappearing
+		clr_country_flag = cell_wants_training
+		clr_country_flag = cell_is_tricking
+		clr_country_flag = cell_is_bait
+	}
+	
+	#Luthen Trap
+	option = {
+		name = partisan_network.2.e
+		trigger = {
+			has_country_flag = cell_is_bait
+			PAR_luthen_rael = {
+				is_hired_as_advisor = yes
+			}
+		}
+		custom_effect_tooltip = luthen_rael_trap_tt
+		army_experience = 10
+		add_political_power = 25
+		clr_country_flag = network_mission_active
+		clr_country_flag = cell_wants_guns
+		clr_country_flag = cell_wants_fighters
+		clr_country_flag = cell_wants_mission_help
+		clr_country_flag = cell_wants_disappearing
+		clr_country_flag = cell_wants_training
+		clr_country_flag = cell_is_tricking
+		clr_country_flag = cell_is_bait
+	}
+}
+
+#Wookie Underground Proposes Mission
+country_event = {
+	id = partisan_network.3
+	title = partisan_network.3.t
+	desc = partisan_network.3.d
+	picture = GFX_event_valachord_event_17
+	
+	is_triggered_only = yes
+	
+	immediate = {
+		hidden_effect = {
+			random_list = {
+				1 = {
+					set_country_flag = cell_wants_guns
+				}
+				1 = {
+					set_country_flag = cell_wants_fighters
+				}
+				1 = {
+					set_country_flag = cell_wants_mission_help
+				}
+				1 = {
+					set_country_flag = cell_wants_disappearing
+				}
+				1 = {
+					set_country_flag = cell_wants_training
+				}
+			}
+			random_list = {
+				10 = {
+				}
+				0 = {
+					set_country_flag = cell_is_tricking
+				}
+				4 = {
+					set_country_flag = cell_is_bait
+				}
+			}
+		}
+	}
+	
+	#Accept
+	option = {
+		name = partisan_network.2.a
+		trigger = {
+			NOT = {
+				OR = {
+					AND = {
+						has_country_flag = cell_is_tricking
+						PAR_bor_gullet = {
+							is_hired_as_advisor = yes
+						}
+					}
+					AND = {
+						has_country_flag = cell_is_bait
+						PAR_luthen_rael = {
+							is_hired_as_advisor = yes
+						}
+					}
+				}
+			}
+		}
+		if = {
+			limit = {
+				has_country_flag = cell_wants_guns
+			}
+			custom_effect_tooltip = cell_guns_tt
+			activate_decision = PAR_cell_provide_guns
+		}
+		if = {
+			limit = {
+				has_country_flag = cell_wants_fighters
+			}
+			custom_effect_tooltip = cell_fighters_tt
+			activate_decision = PAR_cell_provide_fighters
+		}
+		if = {
+			limit = {
+				has_country_flag = cell_wants_mission_help
+			}
+			custom_effect_tooltip = cell_mission_tt
+			activate_decision = PAR_cell_provide_mission_help
+		}
+		if = {
+			limit = {
+				has_country_flag = cell_wants_disappearing
+			}
+			custom_effect_tooltip = cell_vanishing_tt
+			activate_decision = PAR_cell_provide_vanishing
+		}
+		if = {
+			limit = {
+				has_country_flag = cell_wants_training
+			}
+			custom_effect_tooltip = cell_training_tt
+			activate_decision = PAR_cell_provide_training
+		}
+		set_country_flag = network_mission_active
+		set_country_flag = wookie_underground_mission
+	}
+	#Decline
+	option = {
+		name = partisan_network.2.b
+		trigger = {
+			NOT = {
+				OR = {
+					AND = {
+						has_country_flag = cell_is_tricking
+						PAR_bor_gullet = {
+							is_hired_as_advisor = yes
+						}
+					}
+					AND = {
+						has_country_flag = cell_is_bait
+						PAR_luthen_rael = {
+							is_hired_as_advisor = yes
+						}
+					}
+				}
+			}
+		}
+		clr_country_flag = network_mission_active
+		clr_country_flag = cell_wants_guns
+		clr_country_flag = cell_wants_fighters
+		clr_country_flag = cell_wants_mission_help
+		clr_country_flag = cell_wants_disappearing
+		clr_country_flag = cell_wants_training
+		clr_country_flag = cell_is_tricking
+		clr_country_flag = cell_is_bait
+	}
+	
+	#Bor Gullet Trap
+	option = {
+		name = partisan_network.2.c
+		trigger = {
+			has_country_flag = cell_is_tricking
+			PAR_bor_gullet = {
+				is_hired_as_advisor = yes
+			}
+		}
+		custom_effect_tooltip = bor_gullet_trap_tt
+		army_experience = 10
+		add_political_power = 25
+		clr_country_flag = network_mission_active
+		clr_country_flag = cell_wants_guns
+		clr_country_flag = cell_wants_fighters
+		clr_country_flag = cell_wants_mission_help
+		clr_country_flag = cell_wants_disappearing
+		clr_country_flag = cell_wants_training
+		clr_country_flag = cell_is_tricking
+		clr_country_flag = cell_is_bait
+	}
+	
+	#Luthen Trap
+	option = {
+		name = partisan_network.2.e
+		trigger = {
+			has_country_flag = cell_is_bait
+			PAR_luthen_rael = {
+				is_hired_as_advisor = yes
+			}
+		}
+		custom_effect_tooltip = luthen_rael_trap_tt
+		army_experience = 10
+		add_political_power = 25
+		clr_country_flag = network_mission_active
+		clr_country_flag = cell_wants_guns
+		clr_country_flag = cell_wants_fighters
+		clr_country_flag = cell_wants_mission_help
+		clr_country_flag = cell_wants_disappearing
+		clr_country_flag = cell_wants_training
+		clr_country_flag = cell_is_tricking
+		clr_country_flag = cell_is_bait
+	}
+}
+
+#Phoenix Squadron Proposes Mission
+country_event = {
+	id = partisan_network.4
+	title = partisan_network.4.t
+	desc = partisan_network.4.d
+	picture = GFX_event_valachord_event_17
+	
+	is_triggered_only = yes
+	
+	immediate = {
+		hidden_effect = {
+			random_list = {
+				1 = {
+					set_country_flag = cell_wants_guns
+				}
+				1 = {
+					set_country_flag = cell_wants_fighters
+				}
+				1 = {
+					set_country_flag = cell_wants_mission_help
+				}
+				0 = {
+					set_country_flag = cell_wants_disappearing
+				}
+				1 = {
+					set_country_flag = cell_wants_training
+				}
+			}
+			random_list = {
+				10 = {
+				}
+				0 = {
+					set_country_flag = cell_is_tricking
+				}
+				4 = {
+					set_country_flag = cell_is_bait
+				}
+			}
+		}
+	}
+	
+	#Accept
+	option = {
+		name = partisan_network.2.a
+		trigger = {
+			NOT = {
+				OR = {
+					AND = {
+						has_country_flag = cell_is_tricking
+						PAR_bor_gullet = {
+							is_hired_as_advisor = yes
+						}
+					}
+					AND = {
+						has_country_flag = cell_is_bait
+						PAR_luthen_rael = {
+							is_hired_as_advisor = yes
+						}
+					}
+				}
+			}
+		}
+		if = {
+			limit = {
+				has_country_flag = cell_wants_guns
+			}
+			custom_effect_tooltip = cell_guns_tt
+			activate_decision = PAR_cell_provide_guns
+		}
+		if = {
+			limit = {
+				has_country_flag = cell_wants_fighters
+			}
+			custom_effect_tooltip = cell_fighters_tt
+			activate_decision = PAR_cell_provide_fighters
+		}
+		if = {
+			limit = {
+				has_country_flag = cell_wants_mission_help
+			}
+			custom_effect_tooltip = cell_mission_tt
+			activate_decision = PAR_cell_provide_mission_help
+		}
+		if = {
+			limit = {
+				has_country_flag = cell_wants_disappearing
+			}
+			custom_effect_tooltip = cell_vanishing_tt
+			activate_decision = PAR_cell_provide_vanishing
+		}
+		if = {
+			limit = {
+				has_country_flag = cell_wants_training
+			}
+			custom_effect_tooltip = cell_training_tt
+			activate_decision = PAR_cell_provide_training
+		}
+		set_country_flag = network_mission_active
+		set_country_flag = phoenix_squadron_mission
+	}
+	#Decline
+	option = {
+		name = partisan_network.2.b
+		trigger = {
+			NOT = {
+				OR = {
+					AND = {
+						has_country_flag = cell_is_tricking
+						PAR_bor_gullet = {
+							is_hired_as_advisor = yes
+						}
+					}
+					AND = {
+						has_country_flag = cell_is_bait
+						PAR_luthen_rael = {
+							is_hired_as_advisor = yes
+						}
+					}
+				}
+			}
+		}
+		clr_country_flag = network_mission_active
+		clr_country_flag = cell_wants_guns
+		clr_country_flag = cell_wants_fighters
+		clr_country_flag = cell_wants_mission_help
+		clr_country_flag = cell_wants_disappearing
+		clr_country_flag = cell_wants_training
+		clr_country_flag = cell_is_tricking
+		clr_country_flag = cell_is_bait
+	}
+	
+	#Bor Gullet Trap
+	option = {
+		name = partisan_network.2.c
+		trigger = {
+			has_country_flag = cell_is_tricking
+			PAR_bor_gullet = {
+				is_hired_as_advisor = yes
+			}
+		}
+		custom_effect_tooltip = bor_gullet_trap_tt
+		army_experience = 10
+		add_political_power = 25
+		clr_country_flag = network_mission_active
+		clr_country_flag = cell_wants_guns
+		clr_country_flag = cell_wants_fighters
+		clr_country_flag = cell_wants_mission_help
+		clr_country_flag = cell_wants_disappearing
+		clr_country_flag = cell_wants_training
+		clr_country_flag = cell_is_tricking
+		clr_country_flag = cell_is_bait
+	}
+	
+	#Luthen Trap
+	option = {
+		name = partisan_network.2.e
+		trigger = {
+			has_country_flag = cell_is_bait
+			PAR_luthen_rael = {
+				is_hired_as_advisor = yes
+			}
+		}
+		custom_effect_tooltip = luthen_rael_trap_tt
+		army_experience = 10
+		add_political_power = 25
+		clr_country_flag = network_mission_active
+		clr_country_flag = cell_wants_guns
+		clr_country_flag = cell_wants_fighters
+		clr_country_flag = cell_wants_mission_help
+		clr_country_flag = cell_wants_disappearing
+		clr_country_flag = cell_wants_training
+		clr_country_flag = cell_is_tricking
+		clr_country_flag = cell_is_bait
+	}
+}
+
+

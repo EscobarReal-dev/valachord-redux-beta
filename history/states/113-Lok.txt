@@ -1,0 +1,31 @@
+state={
+	id=113
+	name="STATE_113"
+	provinces={
+		162 398 616 645 960 1512 1524 
+	}
+	resources = {
+		steel = 12
+		aluminium = 10
+		chromium = 1
+	}
+	history = {
+		owner = LOK
+		add_core_of = LOK
+		add_claim_by = ORA
+		buildings = {
+			infrastructure = 3
+			arms_factory = 1
+			industrial_complex = 1
+			1512 = {
+				naval_base = 4
+				coastal_bunker = 3
+			}
+		}
+		victory_points = { 1512 15 }
+		victory_points = { 1524 10 }
+	}
+	manpower=348743
+	state_category=large_town
+	buildings_max_level_factor=1.000
+}

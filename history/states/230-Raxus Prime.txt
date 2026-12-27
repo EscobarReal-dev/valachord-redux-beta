@@ -1,0 +1,34 @@
+state={
+	id=230
+	name="STATE_230"
+	
+		resources = {
+		steel = 15
+		}
+		
+	history={
+		owner = ORA
+		add_core_of = THG
+		buildings = {
+			infrastructure = 1
+			industrial_complex = 2
+
+			12959 = {
+				naval_base = 1
+			}
+
+		}
+
+		victory_points = {
+			12957 1
+		}
+
+	}
+	provinces={
+		12943 12959 12957 12958 12956 12955 12962
+	}
+	manpower=29001
+	state_category=town
+	buildings_max_level_factor=1.000
+	local_supplies=0.000
+}

@@ -1,0 +1,32 @@
+state={
+	id=153
+	name="STATE_153"
+	provinces={
+		22 44 278 361 532 561 740 974 1256 1258 1263 1272 1277 1282 
+	}
+	history = {
+	owner = KAE
+	add_core_of = KAE
+		buildings = {
+			infrastructure = 1
+			1256 = {
+				naval_base = 2
+				coastal_bunker = 1
+			}
+			
+			1258 = {
+				naval_base = 2
+				coastal_bunker = 1
+			}
+		}
+		victory_points = { 1256 5 }
+		victory_points = { 44 3 }
+		victory_points = { 1258 5 }
+	}
+	resources = {
+		rubber = 10
+	}
+	manpower=784513
+	state_category=large_town
+	buildings_max_level_factor=1.000
+}

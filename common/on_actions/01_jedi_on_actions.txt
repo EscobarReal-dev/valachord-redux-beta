@@ -1,0 +1,47 @@
+on_actions = {
+	on_army_leader_won_combat = {
+		effect = {
+			if = {
+				limit = {
+					set_temp_variable = { chance = 0.001 }
+					set_temp_variable = { factor = 1.0 }
+					multiply_temp_variable = { chance = factor }
+					check_variable = { random < chance }
+					has_trait = force_sensitive
+					NOT = { has_trait = recent_feat }
+					NOT = { has_character_flag = completed_feat }
+				}
+				add_timed_unit_leader_trait = {
+					trait = recent_feat
+					days = 90
+				}
+				set_character_flag = completed_feat
+				unit_leader_event = { id = jedi_feat.1 }
+			}
+		}
+	}
+	on_army_leader_won_combat = {
+		effect = {
+			if = {
+				limit = {
+					set_temp_variable = { chance = 0.001 }
+					set_temp_variable = { factor = 1.0 }
+					multiply_temp_variable = { chance = factor }
+					check_variable = { random < chance }
+					OR = {
+						has_trait = padawan
+						has_trait = knight
+						has_trait = master
+						has_trait = grand_master
+					}
+					NOT = { has_trait = recent_feat }
+				}
+				add_timed_unit_leader_trait = {
+					trait = recent_feat
+					days = 90
+				}
+				unit_leader_event = { id = jedi_feat.1 }
+			}
+		}
+	}
+}

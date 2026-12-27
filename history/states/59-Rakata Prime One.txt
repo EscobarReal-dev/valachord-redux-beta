@@ -1,0 +1,26 @@
+
+state={
+	id=59
+	name="STATE_59"
+	provinces={
+		57 82 180 208 213 225 346 355 390 411 450 464 634 676 702 772 901 907 913 933 1418 1428 1431 1436 1461 1473 
+	}
+	history = {
+		owner = WIL
+		add_core_of = WIL
+		buildings = {
+			infrastructure = 2
+			industrial_complex = 1
+			arms_factory = 1
+			dockyard = 1
+			1431 = {
+				naval_base = 1
+			}
+		}
+		victory_points = { 180 10 }
+		victory_points = { 1431 1 }
+	}
+	manpower=2778341
+	state_category = town
+	buildings_max_level_factor=1.000
+}

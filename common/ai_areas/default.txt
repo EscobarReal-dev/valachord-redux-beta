@@ -1,0 +1,104 @@
+areas = {
+
+    coruscant = {
+		strategic_regions = {
+            5
+            6
+            7
+        }
+    }
+	
+	coruscant_orbit = {
+		strategic_regions = {
+			136
+			137
+		}
+	}
+	
+	mimban = {
+		strategic_regions = {
+			24
+			25
+		}
+	}
+	
+	kuat = {
+		strategic_regions = {
+			8
+			9
+			10
+			11
+		}
+	}
+	
+	core_orbits = {
+		strategic_regions = {
+			137
+			136
+			152
+			138
+			446
+			154
+		}
+	}
+	
+	mandalore_sector = {
+		strategic_regions = {
+			495
+			496
+			244
+			497
+			498
+			181
+		}
+	}
+
+	deep_core = {
+		continents = { 
+			deep_core
+		}
+	}
+
+	galactic_core = {
+
+		continents = { 
+			galactic_core 
+		}
+	}
+
+	colonies = {
+
+		continents = { 
+			colonies 
+		}
+	}
+
+	inner_rim = {
+
+		continents = { 
+			inner_rim 
+		}		
+	}
+
+	expansion_region = {
+
+		continents = { 
+			expansion_region 
+		}
+	}
+
+	mid_rim = {
+
+		continents = { 
+			mid_rim 
+		}
+	}
+	
+	outer_rim = {
+		
+		continents = {
+			outer_rim
+		}
+	}
+	
+}

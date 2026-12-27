@@ -1,0 +1,306 @@
+ideas = {
+
+	country = {
+		
+		KLV_nite_owl_warriors = {
+			name = KLV_nite_owl_warriors
+			
+			picture = nite_owl_warriors
+		
+			allowed = {
+				
+			}
+			
+			allowed_civil_war = {
+				
+			}
+			
+			removal_cost = -1
+			
+			modifier = {
+				special_forces_cap = 0.25
+				special_forces_no_supply_grace = 72
+				special_forces_attack_factor = 0.1
+				special_forces_defence_factor = 0.1
+				weekly_manpower = 100
+			}
+		}
+		
+		KLV_kryzes_defiance = {
+			name = KLV_kryzes_defiance
+			
+			picture = kryzes_defiance
+		
+			allowed = {
+				
+			}
+			
+			allowed_civil_war = {
+				
+			}
+			
+			removal_cost = -1
+			
+			modifier = {
+				political_power_factor = -0.15
+				stability_factor = -0.05
+			}
+		}
+		
+		KLV_pacifist_allies = {
+			name = KLV_pacifist_allies
+			
+			picture = mnd_pacifist_allies
+		
+			allowed = {
+				
+			}
+			
+			allowed_civil_war = {
+				
+			}
+			
+			removal_cost = -1
+			
+			modifier = {
+				war_support_factor = -0.1
+				political_power_factor = 0.15
+				monthly_population = 0.1
+				local_resources_factor = 0.1
+				research_speed_factor = 0.05
+			}
+		}
+		
+		KLV_deathwatch_holdouts = {
+			name = KLV_deathwatch_holdouts
+			
+			picture = death_watch_symbol
+		
+			allowed = {
+				
+			}
+			
+			allowed_civil_war = {
+				
+			}
+			
+			removal_cost = -1
+			
+			modifier = {
+				conscription = 0.02
+				equipment_capture_factor = 0.1
+				experience_gain_army_factor = 0.2
+			}
+		}
+		
+		KLV_mandalores_treasures = {
+			name = KLV_mandalores_treasures
+			
+			picture = beskar_pile
+		
+			allowed = {
+				
+			}
+			
+			allowed_civil_war = {
+				
+			}
+			
+			removal_cost = -1
+			
+			modifier = {
+				production_speed_buildings_factor = 0.1
+				global_building_slots = 1
+				industrial_capacity_factory = 0.1
+				industrial_capacity_dockyard = 0.1
+			}
+		}
+		
+		KLV_kryze_loyalists = {
+			name = KLV_kryze_loyalists
+			
+			picture = kryze_loyalists
+		
+			allowed = {
+				
+			}
+			
+			allowed_civil_war = {
+				
+			}
+			
+			removal_cost = -1
+			
+			modifier = {
+				weekly_manpower = -200
+				max_command_power = -15
+			}
+		}
+		
+		KLV_defector_influx = {
+			name = KLV_defector_influx
+			
+			picture = mandalorian_journeymen
+		
+			allowed = {
+				
+			}
+			
+			allowed_civil_war = {
+				
+			}
+			
+			removal_cost = -1
+			
+			modifier = {
+				weekly_manpower = 800
+				experience_gain_army = 0.1
+			}
+		}
+		
+		KLV_tanos_assistance = {
+			name = KLV_tanos_assistance
+			
+			picture = fulcrum_intelligence
+		
+			allowed = {
+				
+			}
+			
+			allowed_civil_war = {
+				
+			}
+			
+			removal_cost = -1
+			
+			modifier = {
+				intel_network_gain_factor = 0.2
+				max_command_power = 25
+				recon_factor = 0.15
+				recon_factor_while_entrenched = 0.15
+				land_night_attack = 0.3
+			}
+		}
+		
+		KLV_darksaber_reclamation = {
+			name = KLV_darksaber_reclamation
+			
+			picture = darksaber
+		
+			allowed = {
+				
+			}
+			
+			allowed_civil_war = {
+				
+			}
+			
+			removal_cost = -1
+			
+			modifier = {
+				political_power_factor = 0.15
+				stability_factor = 0.15
+				war_support_factor = 0.3
+				army_morale_factor = 0.25
+				initiative_factor = 0.25
+			}
+		}
+		
+		KLV_push_for_krownest = {
+			name = KLV_push_for_krownest
+			
+			#picture = 
+		
+			allowed = {
+				
+			}
+			
+			allowed_civil_war = {
+				
+			}
+			
+			removal_cost = -1
+			
+			modifier = {
+				
+			}
+		}
+		
+		KLV_kryze_autarky = {
+			name = KLV_kryze_autarky
+			
+			picture = mandalorian_hammers
+		
+			allowed = {
+				
+			}
+			
+			allowed_civil_war = {
+				
+			}
+			
+			removal_cost = -1
+			
+			modifier = {
+				research_speed_factor = 0.15
+				stability_factor = 0.15
+				army_core_defence_factor = 0.2
+			}
+		}
+		
+		KLV_republic_nostalgia = {
+			name = KLV_republic_nostalgia
+			
+			picture = republic_nostalgia
+		
+			allowed = {
+				
+			}
+			
+			allowed_civil_war = {
+				
+			}
+			
+			removal_cost = -1
+			
+			rule = {
+				can_send_volunteers = yes
+			}
+			
+			modifier = {
+				war_support_factor = 0.15
+				send_volunteer_factor = 0.5
+				army_attack_factor = 0.1
+				army_speed_factor = 0.1
+				republican_drift = 0.03
+				republican_acceptance = 50
+			}
+		}
+		
+		KLV_succession_upheld = {
+			name = KLV_succession_upheld
+			
+			picture = send_volunteers
+		
+			allowed = {
+				
+			}
+			
+			allowed_civil_war = {
+				
+			}
+			
+			removal_cost = -1
+			
+			modifier = {
+				army_morale_factor = 0.15
+				army_core_defence_factor = 0.2
+				political_power_factor = 0.15
+				command_power_gain_mult = 0.15
+				special_forces_cap = 0.5
+			}
+		}
+		
+	}
+
+}

@@ -1,0 +1,31 @@
+state={
+	id=169
+	name="STATE_169"
+	provinces={
+		19 230 395 1588 1590 
+	}
+	history = {
+		owner = VIE
+		add_core_of = VIE
+		add_core_of = VIR
+		buildings = {
+			infrastructure = 2
+			arms_factory = 1
+			industrial_complex = 1
+			1588 = {
+				naval_base = 3
+				coastal_bunker = 2
+				bunker = 5
+			}
+			
+			1590 = {
+				bunker = 3
+			}
+		}
+		victory_points = { 1588 15 }
+		victory_points = { 1590 5 }
+	}
+	manpower=1248965
+	state_category=city
+	buildings_max_level_factor=1.000
+}

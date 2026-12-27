@@ -1,0 +1,30 @@
+state={
+	id=218
+	name="STATE_218"
+	provinces={
+		12854 12855 12856 12858 12859 12860 12862 12863 
+	}
+	history = {
+		owner = CSA
+		add_core_of = CSA
+		buildings = {
+			infrastructure = 3
+			industrial_complex = 3
+			arms_factory = 1
+			dockyard = 2
+			12854 = {
+				naval_base = 4
+				coastal_bunker = 1
+			}
+		}
+		victory_points = { 12854 15 }
+	}
+	resources = {
+		chromium = 9
+		aluminium = 20
+		steel = 26
+	}
+	manpower=3865353
+	state_category=Large_city
+	buildings_max_level_factor=1.000
+}

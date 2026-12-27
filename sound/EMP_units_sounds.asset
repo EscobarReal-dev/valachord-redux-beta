@@ -1,0 +1,54 @@
+sound =
+{
+	name = "tie_idle_01"
+	file = "emp/EMP_planes/EMP_tie_idle_01.WAV"
+	volume = 0.5
+}
+sound =
+{
+	name = "tie_idle_02"
+	file = "emp/EMP_planes/EMP_tie_idle_02.WAV"
+	volume = 0.5
+}
+sound =
+{
+	name = "tie_idle_03"
+	file = "emp/EMP_planes/EMP_tie_idle_03.WAV"
+	volume = 0.5
+}
+sound =
+{
+	name = "tie_idle_04"
+	file = "emp/EMP_planes/EMP_tie_idle_04.WAV"
+	volume = 0.5
+}
+sound =
+{
+	name = "tie_fire_01"
+	file = "emp/EMP_planes/EMP_tie_fire_01.WAV"
+}
+sound =
+{
+	name = "tie_fire_02"
+	file = "emp/EMP_planes/EMP_tie_fire_02.WAV"
+}
+sound =
+{
+	name = "EMP_tie_crash_01"
+	file = "emp/EMP_planes/EMP_tie_crash_01.WAV"
+}
+sound =
+{
+	name = "EMP_tie_crash_02"
+	file = "emp/EMP_planes/EMP_tie_crash_02.WAV"
+}
+sound =
+{
+	name = "EMP_tie_crash_03"
+	file = "emp/EMP_planes/EMP_tie_crash_03.WAV"
+}
+sound =
+{
+	name = "EMP_tie_crash_04"
+	file = "emp/EMP_planes/EMP_tie_crash_04.WAV"
+}

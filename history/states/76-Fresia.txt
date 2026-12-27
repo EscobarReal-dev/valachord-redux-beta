@@ -1,0 +1,30 @@
+state={
+	id=76
+	name="STATE_76"
+	provinces={
+		61 123 126 128 314 350 810 1051 1372 1385 
+	}
+	history = {
+		owner = EMP
+		add_core_of = EMP
+		buildings = {
+			infrastructure = 3
+			air_base = 1
+			radar_station = 1
+			industrial_complex = 3
+			126 = {
+				naval_base = 2
+				coastal_bunker = 1
+			}
+			1372 = {
+				naval_base = 1
+			}
+		}
+		victory_points = { 126 5 }
+		victory_points = { 1372 1 }
+		victory_points = { 1385 1 }
+	}
+	manpower=486126
+	state_category=city
+	buildings_max_level_factor=1.000
+}

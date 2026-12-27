@@ -1,0 +1,1236 @@
+focus_tree = {
+	id = outer_rim_authority 
+	
+	country = {
+		factor = 0
+		
+		modifier = {
+			add = 10
+			OR = {
+				tag = ORA
+			}
+		}
+	}
+	
+	continuous_focus_position = { x = 50 y = 2000 }
+
+     focus = {
+		id = The_empire_subjects
+		icon = GFX_goal_oath_to_emperor
+		x = 10
+		y = 0
+		cost = 8
+		search_filters = { FOCUS_FILTER_POLITICAL }
+		
+		ai_will_do = {
+			factor = 1
+		}	
+
+		completion_reward = {
+			add_political_power = 75
+			
+reverse_add_opinion_modifier = {
+				target = EMP
+				modifier = oath_reaffirmed
+			}
+		}
+	}
+	focus = {
+		id = Clamp_down_on_alien_businesses
+		icon = GFX_goal_imperial_regulars_flag_2
+		x = 0
+		y = 2
+		cost = 8
+		relative_position_id = The_empire_subjects
+		search_filters = { FOCUS_FILTER_INDUSTRY }
+		prerequisite = { focus = The_empire_subjects } 
+
+		completion_reward = {
+			random_owned_controlled_state = {
+				limit = {
+					impassable = no
+				}
+	add_extra_state_shared_building_slots = 4
+        add_building_construction = {
+            type = industrial_complex
+            level = 4
+            instant_build = yes
+			}
+		}
+	}
+}
+	focus = {
+		id = Nationalize_Onderon
+		icon = GFX_goal_generic_joint_chiefs_table
+		x = 1
+		y = 1
+		cost = 8
+		relative_position_id = Clamp_down_on_alien_businesses
+		search_filters = { FOCUS_FILTER_INDUSTRY  }
+		prerequisite = { focus = Clamp_down_on_alien_businesses } 
+
+		completion_reward = {
+             191 = {
+        add_extra_state_shared_building_slots = 2
+        add_building_construction = {
+            type = arms_factory
+            level = 2
+            instant_build = yes
+		}
+            }
+             190 = {
+        add_extra_state_shared_building_slots = 2
+        add_building_construction = {
+            type = industrial_complex
+            level = 2
+            instant_build = yes
+                }
+            }
+      } 
+
+	}
+focus = {
+		id = Develop_The_Rim
+		icon = GFX_goal_generic_joint_chiefs_table
+		x = -1
+		y = 1
+		cost = 8
+		relative_position_id = Clamp_down_on_alien_businesses
+		search_filters = { FOCUS_FILTER_INDUSTRY  }
+		prerequisite = { focus = Clamp_down_on_alien_businesses } 
+
+		completion_reward = { 
+                       add_resource = {
+				type = rubber
+				amount = 30
+				state = 153
+			}
+			# a borracha de Trandoshia vai para a Outer Rim enquanto o dono for subordinado dela
+			153 = {
+				owner = {
+					if = {
+						limit = { is_subject_of = ORA }
+						give_resource_rights = { receiver = ORA state = 153 resources = { rubber } }
+					}
+				}
+			}
+			add_resource = {
+				type = oil
+				amount = 16
+				state = 114
+                        }
+                       add_resource = {
+				type = aluminium
+				amount = 12
+				state = 112
+                       }
+	  }
+
+}
+focus = {
+		id = Annex_The_Maw
+		icon = GFX_goal_generic_joint_chiefs_table
+		x = 0
+		y = 2
+		cost = 8
+		relative_position_id = Clamp_down_on_alien_businesses
+		search_filters = { FOCUS_FILTER_RESEARCH  }
+		prerequisite = { focus = Clamp_down_on_alien_businesses }
+                       
+		prerequisite = { focus = Nationalize_Onderon }
+                
+		prerequisite = { focus = Develop_The_Rim } 
+
+		completion_reward = {
+			add_research_slot = 1
+			# The Maw: instalacao naval
+			12 = {
+				add_core_of = ORA
+				transfer_state_to = ORA
+				add_building_construction = {
+					type = naval_facility
+					province = 795
+					level = 1
+					instant_build = yes
+				}
+			}
+			# Onderon (Iziz): instalacao de aviacao
+			191 = {
+				add_building_construction = {
+					type = air_facility
+					province = 12709
+					level = 1
+					instant_build = yes
+				}
+			}
+		}
+	}
+###################################### Kaine/Tarkin PATH ################################
+	focus = {
+		id = Reinforce_the_tarkin_doctrine
+		icon = GFX_goal_generic_joint_chiefs_table
+		x = 7
+		y = 1
+		cost = 8
+		search_filters = { FOCUS_FILTER_POLITICAL }
+		prerequisite = { focus = The_empire_subjects }
+		mutually_exclusive = { focus = ORA_appoint_zsinj }
+		available = {
+			custom_trigger_tooltip = {
+				tooltip = ORA_needs_mimban_victory_tt
+				has_country_flag = ORA_mimban_victory
+			}
+		}
+		completion_reward = {
+			add_ideas = Tarkin_DoctrineORA1
+			# Eriadu passa para a Outer Rim
+			26 = {
+				add_core_of = ORA
+				if = {
+					limit = {
+						NOT = { is_owned_by = ORA }
+						owner = { NOT = { has_war_with = ORA } }
+					}
+					transfer_state_to = ORA
+				}
+				# instalacao de pesquisa terrestre
+				add_building_construction = {
+					type = land_facility
+					province = 807
+					level = 1
+					instant_build = yes
+				}
+			}
+		}
+	}
+	focus = {
+		id = Creating_The_Base_of_a_imperial_army
+		icon = GFX_goal_generic_imperial_officer_salute
+		x = 4
+		y = 2
+		cost = 8
+		search_filters = { FOCUS_FILTER_ARMY_XP }
+		prerequisite = { focus = Reinforce_the_tarkin_doctrine }
+		completion_reward = {
+			add_ideas = ORA_imperial_army_base
+			army_experience = 100
+			add_doctrine_cost_reduction = {
+				name = ORA_imperial_army_doctrine
+				cost_reduction = 0.5
+				uses = 1
+				category = land_doctrine
+			}
+		}
+	}
+	focus = {
+		id = Outer_Rim_modernization_Program
+		icon = GFX_goal_industry_empire_logo
+		x = 6
+		y = 2
+		cost = 8
+		search_filters = { FOCUS_FILTER_INDUSTRY }
+		prerequisite = { focus = Reinforce_the_tarkin_doctrine }
+		completion_reward = {
+			# +2 de infraestrutura em 3 estados diferentes com core da ORA
+			random_owned_controlled_state = {
+				limit = {
+					is_core_of = ORA
+					infrastructure < 4
+					NOT = { has_state_flag = ORA_modernized_state }
+				}
+				set_state_flag = ORA_modernized_state
+				add_building_construction = {
+					type = infrastructure
+					level = 2
+					instant_build = yes
+				}
+			}
+			random_owned_controlled_state = {
+				limit = {
+					is_core_of = ORA
+					infrastructure < 4
+					NOT = { has_state_flag = ORA_modernized_state }
+				}
+				set_state_flag = ORA_modernized_state
+				add_building_construction = {
+					type = infrastructure
+					level = 2
+					instant_build = yes
+				}
+			}
+			random_owned_controlled_state = {
+				limit = {
+					is_core_of = ORA
+					infrastructure < 4
+					NOT = { has_state_flag = ORA_modernized_state }
+				}
+				set_state_flag = ORA_modernized_state
+				add_building_construction = {
+					type = infrastructure
+					level = 2
+					instant_build = yes
+				}
+			}
+			add_tech_bonus = {
+				name = ORA_excavation_bonus
+				bonus = 1.0
+				uses = 2
+				category = excavation_tech
+			}
+			# radar em Onderon (Iziz)
+			191 = {
+				add_building_construction = {
+					type = radar_station
+					level = 1
+					instant_build = yes
+				}
+			}
+		}
+	}
+	focus = {
+		id = Seize_Rothana
+		icon = GFX_goal_generic_joint_chiefs_table
+		x = 8
+		y = 2
+		cost = 8
+		search_filters = { FOCUS_FILTER_INDUSTRY }
+		prerequisite = { focus = Reinforce_the_tarkin_doctrine }
+		completion_reward = {  
+         52 = {
+         add_core_of = ORA
+
+         add_extra_state_shared_building_slots = 2
+         add_building_construction = {
+            type = industrial_complex
+            level = 2
+            instant_build = yes
+                }
+
+         add_extra_state_shared_building_slots = 2
+         add_building_construction = {
+            type = dockyard
+            level = 2
+            instant_build = yes
+                }
+         
+         transfer_state_to = ORA
+             }
+                      
+	  }
+	}
+	focus = {
+		id = Procure_Support_Weapons
+		icon = GFX_goal_fund_weapon_innovations
+		x = 3
+		y = 3
+		cost = 8
+		search_filters = { FOCUS_FILTER_RESEARCH }
+		prerequisite = { focus = Creating_The_Base_of_a_imperial_army }
+		completion_reward = {
+			add_tech_bonus = {
+				name = ORA_infantry_weapons_bonus
+				bonus = 1.0
+				uses = 1
+				category = infantry_weapons
+			}
+			add_tech_bonus = {
+				name = ORA_artillery_bonus
+				bonus = 1.0
+				uses = 1
+				category = artillery
+			}
+		}
+	}
+	focus = {
+		id = Replace_outdated_armor
+		icon = GFX_goal_generic_tx_occupier_tank
+		x = 5
+		y = 3
+		cost = 8
+		search_filters = { FOCUS_FILTER_RESEARCH }
+		prerequisite = { focus = Creating_The_Base_of_a_imperial_army }
+		prerequisite = { focus = Outer_Rim_modernization_Program }
+		completion_reward = {
+			add_tech_bonus = {
+				name = ORA_armor_bonus
+				bonus = 1.0
+				uses = 2
+				category = armor
+			}
+		}
+	}
+	focus = {
+		id = Work_with_ISB
+		icon = GFX_goal_isb_symbol
+		x = 7
+		y = 3
+		cost = 8
+		search_filters = { FOCUS_FILTER_STABILITY }
+		prerequisite = { focus = Reinforce_the_tarkin_doctrine }
+		completion_reward = {
+			if = {
+				limit = {
+					has_dlc = "La Resistance"
+					NOT = { has_intelligence_agency = yes }
+				}
+				create_intelligence_agency = {
+					name = "Imperial Security Bureau"
+					icon = GFX_intelligence_agency_logo_emp
+				}
+			}
+			add_ideas = ORA_isb_cooperation
+		}
+	}
+	focus = {
+		id = ORA_expeditionary_corps
+		icon = GFX_goal_generic_stormtroopers1
+		x = 4
+		y = 4
+		cost = 8
+		search_filters = { FOCUS_FILTER_ARMY_XP }
+		prerequisite = { focus = Procure_Support_Weapons }
+		prerequisite = { focus = Replace_outdated_armor }
+		completion_reward = {
+			add_ideas = ORA_expeditionary_corps_idea
+		}
+	}
+	focus = {
+		id = ORA_raid_rebel_workshops
+		icon = GFX_goal_underground_weapon_fabricators
+		x = 6
+		y = 4
+		cost = 8
+		search_filters = { FOCUS_FILTER_INDUSTRY }
+		prerequisite = { focus = Outer_Rim_modernization_Program }
+		prerequisite = { focus = Work_with_ISB }
+		completion_reward = {
+			# 2 fabricas civis e 2 militares, cada uma em um estado aleatorio com core da ORA
+			random_owned_controlled_state = {
+				limit = { is_core_of = ORA }
+				add_extra_state_shared_building_slots = 1
+				add_building_construction = {
+					type = industrial_complex
+					level = 1
+					instant_build = yes
+				}
+			}
+			random_owned_controlled_state = {
+				limit = { is_core_of = ORA }
+				add_extra_state_shared_building_slots = 1
+				add_building_construction = {
+					type = industrial_complex
+					level = 1
+					instant_build = yes
+				}
+			}
+			random_owned_controlled_state = {
+				limit = { is_core_of = ORA }
+				add_extra_state_shared_building_slots = 1
+				add_building_construction = {
+					type = arms_factory
+					level = 1
+					instant_build = yes
+				}
+			}
+			random_owned_controlled_state = {
+				limit = { is_core_of = ORA }
+				add_extra_state_shared_building_slots = 1
+				add_building_construction = {
+					type = arms_factory
+					level = 1
+					instant_build = yes
+				}
+			}
+		}
+	}
+	focus = {
+		id = ORA_expand_naval_facilities
+		icon = GFX_goal_generic_dockyard
+		x = 8
+		y = 4
+		cost = 8
+		search_filters = { FOCUS_FILTER_INDUSTRY }
+		prerequisite = { focus = Seize_Rothana }
+		completion_reward = {
+			# Eriadu
+			26 = {
+				add_extra_state_shared_building_slots = 4
+				add_building_construction = {
+					type = industrial_complex
+					level = 4
+					instant_build = yes
+				}
+			}
+		}
+	}
+	focus = {
+		id = ORA_recruit_core_officers
+		icon = GFX_goal_imperial_officer_datapad
+		x = 2
+		y = 5
+		cost = 8
+		search_filters = { FOCUS_FILTER_MANPOWER }
+		prerequisite = { focus = ORA_expeditionary_corps }
+		mutually_exclusive = { focus = ORA_enlist_alien_mercenaries }
+		completion_reward = {
+			add_manpower = 200000
+			add_ideas = ORA_core_recruits
+		}
+	}
+	focus = {
+		id = ORA_enlist_alien_mercenaries
+		icon = GFX_goal_warriors_for_hire_grg
+		x = 4
+		y = 5
+		cost = 8
+		search_filters = { FOCUS_FILTER_MANPOWER }
+		prerequisite = { focus = ORA_expeditionary_corps }
+		mutually_exclusive = { focus = ORA_recruit_core_officers focus = ORA_enslave_non_humans }
+		completion_reward = {
+			add_manpower = 100000
+			if = {
+				limit = { has_idea = alien_population }
+				swap_ideas = {
+					remove_idea = alien_population
+					add_idea = ORA_alien_population_enlisted
+				}
+			}
+		}
+	}
+	focus = {
+		id = ORA_hire_trandoshan_hunters
+		icon = GFX_goal_bounty_hunters
+		x = 5
+		y = 6
+		cost = 8
+		search_filters = { FOCUS_FILTER_MANPOWER }
+		prerequisite = { focus = ORA_enlist_alien_mercenaries }
+		completion_reward = {
+			set_technology = { trandoshan_hunters = 1 popup = no }
+			hidden_effect = {
+				if = {
+					limit = { has_template = "Trandoshan Hunters" }
+					set_division_template_lock = { division_template = "Trandoshan Hunters" is_locked = no }
+				}
+			}
+			custom_effect_tooltip = ORA_trandoshan_hunters_tt
+		}
+	}
+	focus = {
+		id = ORA_cruiser_academy
+		icon = GFX_goal_kuat_deal
+		x = 6
+		y = 5
+		cost = 8
+		search_filters = { FOCUS_FILTER_NAVY_XP }
+		prerequisite = { focus = ORA_raid_rebel_workshops }
+		prerequisite = { focus = ORA_expand_naval_facilities }
+		completion_reward = {
+			# 2 estaleiros (so em estado com costa) e 2 fabricas militares, sorteados entre os cores da ORA
+			random_owned_controlled_state = {
+				limit = {
+					is_core_of = ORA
+					is_coastal = yes
+				}
+				add_extra_state_shared_building_slots = 1
+				add_building_construction = {
+					type = dockyard
+					level = 1
+					instant_build = yes
+				}
+			}
+			random_owned_controlled_state = {
+				limit = {
+					is_core_of = ORA
+					is_coastal = yes
+				}
+				add_extra_state_shared_building_slots = 1
+				add_building_construction = {
+					type = dockyard
+					level = 1
+					instant_build = yes
+				}
+			}
+			random_owned_controlled_state = {
+				limit = { is_core_of = ORA }
+				add_extra_state_shared_building_slots = 1
+				add_building_construction = {
+					type = arms_factory
+					level = 1
+					instant_build = yes
+				}
+			}
+			random_owned_controlled_state = {
+				limit = { is_core_of = ORA }
+				add_extra_state_shared_building_slots = 1
+				add_building_construction = {
+					type = arms_factory
+					level = 1
+					instant_build = yes
+				}
+			}
+		}
+	}
+	focus = {
+		id = ORA_enslave_non_humans
+		icon = GFX_goal_slave_labor
+		x = 0
+		y = 6
+		cost = 8
+		search_filters = { FOCUS_FILTER_INDUSTRY }
+		prerequisite = { focus = ORA_recruit_core_officers }
+		mutually_exclusive = { focus = ORA_enlist_alien_mercenaries }
+		completion_reward = {
+			add_ideas = ORA_enslaved_non_humans
+		}
+	}
+	focus = {
+		id = ORA_impending_doom
+		icon = GFX_goal_expand_tarkin_doctrine
+		x = 3
+		y = 7
+		cost = 8
+		search_filters = { FOCUS_FILTER_WAR_SUPPORT }
+		prerequisite = { focus = ORA_recruit_core_officers focus = ORA_enlist_alien_mercenaries }
+		prerequisite = { focus = ORA_cruiser_academy }
+		completion_reward = {
+		}
+	}
+###################################### Zsinj PATH ################################
+	focus = {
+		id = ORA_appoint_zsinj
+		icon = GFX_goal_large_navy
+		x = 17
+		y = 1
+		cost = 8
+		search_filters = { FOCUS_FILTER_POLITICAL }
+		prerequisite = { focus = The_empire_subjects }
+		mutually_exclusive = { focus = Reinforce_the_tarkin_doctrine }
+		available = {
+			custom_trigger_tooltip = {
+				tooltip = ORA_needs_mimban_disaster_tt
+				has_country_flag = ORA_mimban_disaster
+			}
+		}
+		completion_reward = {
+		}
+	}
+	focus = {
+		id = ORA_reorganize_army
+		icon = GFX_goal_generals_army
+		x = 14
+		y = 2
+		cost = 8
+		search_filters = { FOCUS_FILTER_ARMY_XP }
+		prerequisite = { focus = ORA_appoint_zsinj }
+		completion_reward = {
+		}
+	}
+	focus = {
+		id = ORA_officer_renewal
+		icon = GFX_goal_imperial_officer
+		x = 13
+		y = 3
+		cost = 8
+		search_filters = { FOCUS_FILTER_ARMY_XP }
+		prerequisite = { focus = ORA_reorganize_army }
+		completion_reward = {
+		}
+	}
+	focus = {
+		id = ORA_establish_trooper_corps
+		icon = GFX_goal_stormtrooper_training_programs
+		x = 15
+		y = 3
+		cost = 8
+		search_filters = { FOCUS_FILTER_ARMY_XP }
+		prerequisite = { focus = ORA_reorganize_army }
+		completion_reward = {
+		}
+	}
+	focus = {
+		id = ORA_promote_current_leaders
+		icon = GFX_goal_reward_competance
+		x = 17
+		y = 3
+		cost = 8
+		search_filters = { FOCUS_FILTER_POLITICAL }
+		prerequisite = { focus = ORA_reorganize_army }
+		completion_reward = {
+		}
+	}
+	focus = {
+		id = ORA_corporate_walkers
+		icon = GFX_goal_generic_at_st
+		x = 13
+		y = 4
+		cost = 8
+		search_filters = { FOCUS_FILTER_RESEARCH }
+		prerequisite = { focus = ORA_officer_renewal }
+		completion_reward = {
+		}
+	}
+	focus = {
+		id = ORA_new_trooper_corps
+		icon = GFX_goal_generic_stormtrooper_finest
+		x = 15
+		y = 4
+		cost = 8
+		search_filters = { FOCUS_FILTER_ARMY_XP }
+		prerequisite = { focus = ORA_establish_trooper_corps }
+		completion_reward = {
+		}
+	}
+	focus = {
+		id = ORA_officer_academy
+		icon = GFX_goal_new_generation_officers
+		x = 17
+		y = 4
+		cost = 8
+		search_filters = { FOCUS_FILTER_ARMY_XP }
+		prerequisite = { focus = ORA_promote_current_leaders focus = ORA_establish_trooper_corps }
+		completion_reward = {
+		}
+	}
+	focus = {
+		id = ORA_advanced_artillery
+		icon = GFX_goal_generic_artillery_spma
+		x = 12
+		y = 5
+		cost = 8
+		search_filters = { FOCUS_FILTER_RESEARCH }
+		prerequisite = { focus = ORA_corporate_walkers }
+		completion_reward = {
+		}
+	}
+	focus = {
+		id = ORA_corps_secondary_roles
+		icon = GFX_goal_anti_insurgents_stormtrooper
+		x = 15
+		y = 5
+		cost = 8
+		search_filters = { FOCUS_FILTER_RESEARCH }
+		prerequisite = { focus = ORA_new_trooper_corps }
+		completion_reward = {
+		}
+	}
+	focus = {
+		id = ORA_clone_instructors
+		icon = GFX_goal_p1_clone_helmet
+		x = 17
+		y = 5
+		cost = 8
+		search_filters = { FOCUS_FILTER_ARMY_XP }
+		prerequisite = { focus = ORA_officer_academy }
+		completion_reward = {
+		}
+	}
+	focus = {
+		id = ORA_steal_tank_blueprints
+		icon = GFX_goal_steal_an_isd
+		x = 14
+		y = 6
+		cost = 8
+		search_filters = { FOCUS_FILTER_RESEARCH }
+		prerequisite = { focus = ORA_establish_trooper_corps focus = ORA_promote_current_leaders }
+		completion_reward = {
+		}
+	}
+	focus = {
+		id = ORA_raptor_commandos
+		icon = GFX_goal_supercommando_training
+		x = 16
+		y = 6
+		cost = 8
+		search_filters = { FOCUS_FILTER_ARMY_XP }
+		prerequisite = { focus = ORA_corps_secondary_roles }
+		prerequisite = { focus = ORA_clone_instructors }
+		completion_reward = {
+		}
+	}
+	focus = {
+		id = ORA_black_market
+		icon = GFX_goal_generic_credits
+		x = 21
+		y = 2
+		cost = 8
+		search_filters = { FOCUS_FILTER_INDUSTRY }
+		prerequisite = { focus = ORA_appoint_zsinj }
+		completion_reward = {
+		}
+	}
+	focus = {
+		id = ORA_work_with_black_sun
+		icon = GFX_goal_black_sun_connections
+		x = 19
+		y = 3
+		cost = 8
+		search_filters = { FOCUS_FILTER_POLITICAL }
+		prerequisite = { focus = ORA_black_market }
+		completion_reward = {
+		}
+	}
+	focus = {
+		id = ORA_launder_money
+		icon = GFX_goal_imperial_credits_handshake
+		x = 21
+		y = 3
+		cost = 8
+		search_filters = { FOCUS_FILTER_INDUSTRY }
+		prerequisite = { focus = ORA_black_market }
+		completion_reward = {
+		}
+	}
+	focus = {
+		id = ORA_cooperate_pykes
+		icon = GFX_goal_kessel_miner
+		x = 23
+		y = 3
+		cost = 8
+		search_filters = { FOCUS_FILTER_POLITICAL }
+		prerequisite = { focus = ORA_black_market }
+		completion_reward = {
+		}
+	}
+	focus = {
+		id = ORA_protect_syndicates
+		icon = GFX_goal_gobi_smuggling
+		x = 20
+		y = 4
+		cost = 8
+		search_filters = { FOCUS_FILTER_INDUSTRY }
+		prerequisite = { focus = ORA_black_market }
+		completion_reward = {
+		}
+	}
+	focus = {
+		id = ORA_enforce_the_law
+		icon = GFX_goal_cleaning_galaxy_of_crime
+		x = 22
+		y = 4
+		cost = 8
+		search_filters = { FOCUS_FILTER_STABILITY }
+		prerequisite = { focus = ORA_work_with_black_sun focus = ORA_launder_money focus = ORA_cooperate_pykes }
+		completion_reward = {
+		}
+	}
+	focus = {
+		id = ORA_black_market_trade
+		icon = GFX_goal_imperial_holding_scheme
+		x = 20
+		y = 5
+		cost = 8
+		search_filters = { FOCUS_FILTER_INDUSTRY }
+		prerequisite = { focus = ORA_protect_syndicates }
+		completion_reward = {
+		}
+	}
+	focus = {
+		id = ORA_slicer_crews
+		icon = GFX_goal_information_warfare
+		x = 22
+		y = 5
+		cost = 8
+		search_filters = { FOCUS_FILTER_RESEARCH }
+		prerequisite = { focus = ORA_enforce_the_law }
+		completion_reward = {
+		}
+	}
+	focus = {
+		id = ORA_trade_routes
+		icon = GFX_goal_supply_empire
+		x = 23
+		y = 6
+		cost = 8
+		search_filters = { FOCUS_FILTER_INDUSTRY }
+		prerequisite = { focus = ORA_cooperate_pykes }
+		prerequisite = { focus = ORA_enforce_the_law }
+		completion_reward = {
+		}
+	}
+	focus = {
+		id = ORA_crime_connections
+		icon = GFX_goal_luthen_spy_network
+		x = 22
+		y = 8
+		cost = 8
+		search_filters = { FOCUS_FILTER_POLITICAL }
+		prerequisite = { focus = ORA_slicer_crews }
+		completion_reward = {
+		}
+	}
+	focus = {
+		id = ORA_criminal_syndicates_deal
+		icon = GFX_goal_underground_recruitment
+		x = 19
+		y = 8
+		cost = 8
+		search_filters = { FOCUS_FILTER_MANPOWER }
+		prerequisite = { focus = ORA_officer_academy }
+		prerequisite = { focus = ORA_corps_secondary_roles }
+		completion_reward = {
+		}
+	}
+	focus = {
+		id = ORA_battlefield_reactions
+		icon = GFX_goal_combat_analysis_division
+		x = 25
+		y = 2
+		cost = 8
+		search_filters = { FOCUS_FILTER_NAVY_XP }
+		prerequisite = { focus = ORA_appoint_zsinj }
+		completion_reward = {
+		}
+	}
+	focus = {
+		id = ORA_reorganize_navy
+		icon = GFX_goal_reorganize_navy
+		x = 28
+		y = 2
+		cost = 8
+		search_filters = { FOCUS_FILTER_NAVY_XP }
+		prerequisite = { focus = ORA_appoint_zsinj }
+		completion_reward = {
+		}
+	}
+	focus = {
+		id = ORA_train_non_humans
+		icon = GFX_goal_deal_with_segregation
+		x = 25
+		y = 3
+		cost = 8
+		search_filters = { FOCUS_FILTER_MANPOWER }
+		prerequisite = { focus = ORA_reorganize_navy }
+		prerequisite = { focus = ORA_battlefield_reactions }
+		completion_reward = {
+		}
+	}
+	focus = {
+		id = ORA_freedom_of_empire
+		icon = GFX_goal_propaganda_and_recruitment
+		x = 27
+		y = 3
+		cost = 8
+		search_filters = { FOCUS_FILTER_WAR_SUPPORT }
+		prerequisite = { focus = ORA_reorganize_navy }
+		completion_reward = {
+		}
+	}
+	focus = {
+		id = ORA_mass_production_destroyers
+		icon = GFX_goal_generic_isd_1
+		x = 29
+		y = 3
+		cost = 8
+		search_filters = { FOCUS_FILTER_INDUSTRY }
+		prerequisite = { focus = ORA_reorganize_navy }
+		mutually_exclusive = { focus = ORA_funding_destroyers }
+		completion_reward = {
+		}
+	}
+	focus = {
+		id = ORA_funding_destroyers
+		icon = GFX_goal_kuat_deal
+		x = 31
+		y = 3
+		cost = 8
+		search_filters = { FOCUS_FILTER_INDUSTRY }
+		prerequisite = { focus = ORA_reorganize_navy }
+		mutually_exclusive = { focus = ORA_mass_production_destroyers }
+		completion_reward = {
+		}
+	}
+	focus = {
+		id = ORA_auxiliary_crews
+		icon = GFX_goal_mass_recruitment_drive
+		x = 24
+		y = 4
+		cost = 8
+		search_filters = { FOCUS_FILTER_MANPOWER }
+		prerequisite = { focus = ORA_train_non_humans }
+		mutually_exclusive = { focus = ORA_prison_volunteers }
+		completion_reward = {
+		}
+	}
+	focus = {
+		id = ORA_prison_volunteers
+		icon = GFX_goal_imprision_mandalorians
+		x = 26
+		y = 4
+		cost = 8
+		search_filters = { FOCUS_FILTER_MANPOWER }
+		prerequisite = { focus = ORA_train_non_humans }
+		mutually_exclusive = { focus = ORA_auxiliary_crews }
+		completion_reward = {
+		}
+	}
+	focus = {
+		id = ORA_professional_crewmen
+		icon = GFX_goal_generic_imperial_battle_officer
+		x = 25
+		y = 5
+		cost = 8
+		search_filters = { FOCUS_FILTER_NAVY_XP }
+		prerequisite = { focus = ORA_auxiliary_crews focus = ORA_prison_volunteers }
+		completion_reward = {
+		}
+	}
+	focus = {
+		id = ORA_battlefield_exercises
+		icon = GFX_goal_tie_advanced_x1
+		x = 25
+		y = 6
+		cost = 8
+		search_filters = { FOCUS_FILTER_NAVY_XP }
+		prerequisite = { focus = ORA_professional_crewmen }
+		completion_reward = {
+		}
+	}
+	focus = {
+		id = ORA_cult_of_personality
+		icon = GFX_goal_propaganda_and_recruitment_efforts
+		x = 28
+		y = 5
+		cost = 8
+		search_filters = { FOCUS_FILTER_STABILITY }
+		prerequisite = { focus = ORA_freedom_of_empire }
+		completion_reward = {
+		}
+	}
+	focus = {
+		id = ORA_aggressor_destroyer
+		icon = GFX_goal_generic_ISD2
+		x = 30
+		y = 5
+		cost = 8
+		search_filters = { FOCUS_FILTER_NAVY_XP }
+		prerequisite = { focus = ORA_funding_destroyers }
+		completion_reward = {
+		}
+	}
+	focus = {
+		id = ORA_tie_raptor
+		icon = GFX_goal_fund_tie_defences
+		x = 32
+		y = 5
+		cost = 8
+		search_filters = { FOCUS_FILTER_AIR_XP }
+		prerequisite = { focus = ORA_funding_destroyers }
+		completion_reward = {
+		}
+	}
+	focus = {
+		id = ORA_oaths_to_zsinj
+		icon = GFX_goal_oath_to_emperor
+		x = 27
+		y = 6
+		cost = 8
+		search_filters = { FOCUS_FILTER_STABILITY }
+		prerequisite = { focus = ORA_cult_of_personality }
+		completion_reward = {
+		}
+	}
+	focus = {
+		id = ORA_promote_loyal_officers
+		icon = GFX_goal_promote_isb_officers
+		x = 29
+		y = 6
+		cost = 8
+		search_filters = { FOCUS_FILTER_NAVY_XP }
+		prerequisite = { focus = ORA_cult_of_personality }
+		completion_reward = {
+		}
+	}
+	focus = {
+		id = ORA_zsinj_ascends
+		icon = GFX_goal_imperial_offense
+		x = 28
+		y = 8
+		cost = 8
+		search_filters = { FOCUS_FILTER_POLITICAL }
+		prerequisite = { focus = ORA_oaths_to_zsinj }
+		prerequisite = { focus = ORA_promote_loyal_officers }
+		completion_reward = {
+		}
+	}
+	focus = {
+		id = ORA_zsinj_empire
+		icon = GFX_goal_new_sith_empire
+		x = 22
+		y = 10
+		cost = 8
+		search_filters = { FOCUS_FILTER_POLITICAL }
+		prerequisite = { focus = ORA_criminal_syndicates_deal }
+		prerequisite = { focus = ORA_crime_connections }
+		prerequisite = { focus = ORA_zsinj_ascends }
+		completion_reward = {
+		}
+	}
+	focus = {
+		id = ORA_inspect_higher_ranks
+		icon = GFX_goal_promote_isb_officers
+		x = 19
+		y = 11
+		cost = 8
+		search_filters = { FOCUS_FILTER_STABILITY }
+		prerequisite = { focus = ORA_zsinj_empire }
+		completion_reward = {
+		}
+	}
+	focus = {
+		id = ORA_retain_disloyal
+		icon = GFX_goal_bribe_rival_officers
+		x = 18
+		y = 12
+		cost = 8
+		search_filters = { FOCUS_FILTER_STABILITY }
+		prerequisite = { focus = ORA_inspect_higher_ranks }
+		mutually_exclusive = { focus = ORA_purge_disloyal }
+		completion_reward = {
+		}
+	}
+	focus = {
+		id = ORA_purge_disloyal
+		icon = GFX_goal_seek_warriors_death
+		x = 20
+		y = 12
+		cost = 8
+		search_filters = { FOCUS_FILTER_STABILITY }
+		prerequisite = { focus = ORA_inspect_higher_ranks }
+		mutually_exclusive = { focus = ORA_retain_disloyal }
+		completion_reward = {
+		}
+	}
+	focus = {
+		id = ORA_new_imperial_army
+		icon = GFX_goal_army_of_shadows
+		x = 19
+		y = 13
+		cost = 8
+		search_filters = { FOCUS_FILTER_ARMY_XP }
+		prerequisite = { focus = ORA_retain_disloyal focus = ORA_purge_disloyal }
+		completion_reward = {
+		}
+	}
+	focus = {
+		id = ORA_expand_special_forces
+		icon = GFX_goal_stormtrooper_armor
+		x = 16
+		y = 14
+		cost = 8
+		search_filters = { FOCUS_FILTER_ARMY_XP }
+		prerequisite = { focus = ORA_new_imperial_army }
+		completion_reward = {
+		}
+	}
+	focus = {
+		id = ORA_medium_tank_research
+		icon = GFX_goal_empire_dispatch_armor
+		x = 18
+		y = 14
+		cost = 8
+		search_filters = { FOCUS_FILTER_RESEARCH }
+		prerequisite = { focus = ORA_new_imperial_army }
+		completion_reward = {
+		}
+	}
+	focus = {
+		id = ORA_new_generation
+		icon = GFX_goal_alderaan_infantry_academy
+		x = 20
+		y = 14
+		cost = 8
+		search_filters = { FOCUS_FILTER_ARMY_XP }
+		prerequisite = { focus = ORA_purge_disloyal }
+		completion_reward = {
+		}
+	}
+	focus = {
+		id = ORA_mass_infantry_equipment
+		icon = GFX_goal_generic_military_factory1
+		x = 19
+		y = 15
+		cost = 8
+		search_filters = { FOCUS_FILTER_INDUSTRY }
+		prerequisite = { focus = ORA_new_imperial_army }
+		completion_reward = {
+		}
+	}
+	focus = {
+		id = ORA_ultimatum_csa
+		icon = GFX_goal_press_the_imperial_garrison
+		x = 22
+		y = 11
+		cost = 8
+		search_filters = { FOCUS_FILTER_ANNEXATION }
+		prerequisite = { focus = ORA_zsinj_empire }
+		completion_reward = {
+		}
+	}
+	focus = {
+		id = ORA_eliminate_black_sun
+		icon = GFX_goal_war_black_sun
+		x = 22
+		y = 12
+		cost = 8
+		search_filters = { FOCUS_FILTER_ANNEXATION }
+		prerequisite = { focus = ORA_ultimatum_csa }
+		completion_reward = {
+		}
+	}
+	focus = {
+		id = ORA_occupy_pykes
+		icon = GFX_goal_kessel_miner
+		x = 22
+		y = 13
+		cost = 8
+		search_filters = { FOCUS_FILTER_ANNEXATION }
+		prerequisite = { focus = ORA_eliminate_black_sun }
+		completion_reward = {
+		}
+	}
+	focus = {
+		id = ORA_end_hutt_cartel
+		icon = GFX_goal_march_legions_onwards
+		x = 22
+		y = 14
+		cost = 8
+		search_filters = { FOCUS_FILTER_ANNEXATION }
+		prerequisite = { focus = ORA_occupy_pykes }
+		completion_reward = {
+		}
+	}
+	focus = {
+		id = ORA_mass_mobilization
+		icon = GFX_goal_mass_recruitment_drive
+		x = 25
+		y = 11
+		cost = 8
+		search_filters = { FOCUS_FILTER_MANPOWER }
+		prerequisite = { focus = ORA_zsinj_empire }
+		completion_reward = {
+		}
+	}
+	focus = {
+		id = ORA_consolidate_power
+		icon = GFX_goal_storm_governor_palace
+		x = 24
+		y = 12
+		cost = 8
+		search_filters = { FOCUS_FILTER_STABILITY }
+		prerequisite = { focus = ORA_mass_mobilization }
+		completion_reward = {
+		}
+	}
+	focus = {
+		id = ORA_mass_recruitment
+		icon = GFX_goal_jeosyn_recruiting
+		x = 26
+		y = 12
+		cost = 8
+		search_filters = { FOCUS_FILTER_MANPOWER }
+		prerequisite = { focus = ORA_mass_mobilization }
+		completion_reward = {
+		}
+	}
+}

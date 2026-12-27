@@ -1,0 +1,51 @@
+on_actions = {
+	on_daily_MIM = {
+		effect = {
+			# ORA expulsa do planeta: derrota imediata
+			if = {
+				limit = {
+					MIM = {
+						has_war_with = ORA
+						has_full_control_of_state = 146
+						has_full_control_of_state = 147
+					}
+					ORA = { NOT = { has_country_flag = ORA_mimban_resolved } }
+				}
+				ORA = { country_event = { id = ora_mimban.2 } }
+			}
+			if = {
+				limit = {
+					MIM = {
+						controls_state = 146
+						controls_state = 147
+						NOT = { has_country_flag = countdown_began }
+						has_war_with = EMP
+						NOT = { has_war_with = ORA }
+					}
+				}
+				MIM = {
+					set_country_flag = countdown_began
+				}
+			}
+			if = {
+				limit = {
+					MIM = {
+						OR = {
+							NOT = { controls_state = 146 }
+							NOT = { controls_state = 147 }
+						}
+					}
+				}
+				if = {
+					limit = {
+						MIM = {
+							has_country_flag = countdown_began
+						}
+					}
+					clr_country_flag = countdown_began
+					remove_mission = MIM_emp_withdraw
+				}
+			}
+		}
+	}
+}

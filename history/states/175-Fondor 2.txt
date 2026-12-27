@@ -1,0 +1,25 @@
+state={
+	id=175
+	name="STATE_175"
+	provinces={
+		12558 12566 12570 12572 12576 12580 12586 12588 12594 
+	}
+	history = {
+		owner = EMP
+		add_core_of = EMP
+		buildings = {
+			infrastructure = 3
+			dockyard = 4
+			air_base = 3
+			12576 = {
+				naval_base = 5
+				coastal_bunker = 4
+			}
+		}
+		victory_points = { 12576 20 }
+		add_dynamic_modifier = { modifier = dockyard_planet }
+	}
+	manpower=14122676
+	state_category=metropolis
+	buildings_max_level_factor=1.000
+}

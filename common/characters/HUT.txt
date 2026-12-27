@@ -1,0 +1,591 @@
+characters = {
+	HUT_hutt_council = {
+		name = "Hutt Council"
+		country_leader = {
+			ideology = crime_syndicate
+			traits = { budhilas_chamber five_voices }
+			
+			desc = POLITICS_HUTT_COUNCIL_DESC
+		}
+		portraits = {
+			civilian = {
+				large = "gfx/leaders/HUT/Hutt_Portrait.png"
+			}
+		}
+	}	
+	HUT_marlo = {
+		name = "Marlo Qunalaac Corlior"
+		advisor = {
+			slot = political_advisor
+			idea_token = HUT_marlo_advisor
+			ledger = civilian
+			cost = 200
+			allowed = {
+				original_tag = HUT
+			}
+			traits = {
+				champion_of_slavery
+			}
+			ai_will_do = {
+				factor = 5.000
+			}
+		}
+		portraits = {
+			civilian = {
+				large = "gfx/leaders/HUT/Marlo.png"
+				small = "gfx/interface/ideas/HUT/Minister_Marlo.png"
+			}
+		}
+	}	
+	HUT_jabba_the_hutt = {
+		name = "Jabba Desilijic Tiure"
+		advisor = {
+			slot = political_advisor
+			idea_token = HUT_jabba_the_hutt_advisor
+			ledger = civilian
+			cost = 250
+			allowed = {
+				original_tag = HUT
+			}
+			traits = {
+				perfervid_slugggard
+			}
+			ai_will_do = {
+				factor = 25.000
+			}
+		}
+		portraits = {
+			army = {
+				small = "gfx/interface/ideas/DKJ/Minister_Jabba.png"
+			}
+		}
+	}
+	HUT_vedo = {
+		name = "Vedo Anjiliac Atirue"
+		advisor = {
+			slot = political_advisor
+			idea_token = HUT_vedo_advisor
+			ledger = civilian
+			cost = 150
+			allowed = {
+				original_tag = HUT
+			}
+			traits = {
+				cowardly_exploiter
+			}
+			ai_will_do = {
+				factor = 3.000
+			}
+		}
+		portraits = {
+			civilian = {
+				small = "gfx/interface/ideas/HUT/Minister_HuttJabba.png"
+			}
+		}
+	}
+
+	HUT_popara = {
+		name = "Popara Anjiliac Diresto"
+		advisor = {
+			slot = political_advisor
+			idea_token = HUT_popara_advisor
+			ledger = civilian
+			cost = 150
+			allowed = {
+				original_tag = HUT
+			}
+			traits = {
+				captain_of_industry
+			}
+			ai_will_do = {
+				factor = 3.000
+			}
+		}
+		portraits = {
+			civilian = {
+				small = "gfx/interface/ideas/HUT/Minister_Popara.png"
+			}
+		}
+	}
+	HUT_aruk = {
+		name = "Aruk Besadii Aora"
+		advisor = {
+			slot = political_advisor
+			idea_token = HUT_aruk_advisor
+			ledger = civilian
+			cost = 200
+			allowed = {
+				original_tag = HUT
+			}
+			traits = {
+				taciturn_servant
+			}
+			ai_will_do = {
+				factor = 3.000
+			}
+		}
+		portraits = {
+			civilian = {
+				small = "gfx/interface/ideas/BKJ/Minister_Aruk.png"
+			}
+		}
+	}
+	HUT_durga = {
+		name = "Durga Besadii Aora"
+		advisor = {
+			slot = political_advisor
+			idea_token = HUT_durga_advisor
+			ledger = civilian
+			cost = 150
+			allowed = {
+				original_tag = HUT
+			}
+			traits = {
+				prodigal_son
+			}
+			ai_will_do = {
+				factor = 5.000
+			}
+		}
+		portraits = {
+			civilian = {
+				small = "gfx/interface/ideas/HUT/Minister_Durga.png"
+			}
+		}
+	}
+	HUT_dengar = {
+		name = "Dengar"
+		corps_commander = {
+			traits = { bounty_hunter ranger commando trait_reckless old_guard }
+			skill = 4
+			attack_skill = 5
+			defense_skill = 2
+			planning_skill = 3
+			logistics_skill = 1
+		}
+		advisor = {
+			slot = high_command
+			idea_token = HUT_dengar_advisor
+			ledger = army
+			cost = 150
+			allowed = {
+				original_tag = HUT
+			}
+			traits = {
+				army_artillery_2
+			}
+			ai_will_do = {
+				factor = 10.000
+			}
+		}
+		portraits = {
+			army = {
+				large = "gfx/leaders/HUT/Dengar.png"
+				small = "gfx/interface/ideas/HUT/Minister_Dengar.png"
+			}
+		}
+	}
+	HUT_krrsantan = {
+		name = "Krrsantan"
+		corps_commander = {
+			traits = { bounty_hunter jungle_rat trait_reckless }
+			skill = 3
+			attack_skill = 4
+			defense_skill = 2
+			planning_skill = 1
+			logistics_skill = 1
+		}
+		advisor = {
+			slot = high_command
+			idea_token = HUT_krrsantan_advisor
+			ledger = army
+			cost = 150
+			allowed = {
+				original_tag = HUT
+			}
+			traits = {
+				hired_gun
+			}
+			ai_will_do = {
+				factor = 5.000
+			}
+		}
+		portraits = {
+			army = {
+				large = "gfx/leaders/HUT/Krrsantan.png"
+				small = "gfx/interface/ideas/HUT/Minister_Krrsantan.png"
+			}
+		}
+	}
+	HUT_launcu = {
+		name = "Launcu"
+		corps_commander = {
+			traits = { engineer_officer }
+			skill = 1
+			attack_skill = 1
+			defense_skill = 1
+			planning_skill = 1
+			logistics_skill = 2
+		}
+		advisor = {
+			slot = high_command
+			idea_token = HUT_launcu_idea
+			ledger = army
+			cost = 150
+				allowed = {
+					original_tag = HUT
+				}
+				traits = {
+					army_logistics_1
+				}
+				ai_will_do = {
+					factor = 1.000
+				}
+		}
+		portraits = {
+			army = {
+				large = "gfx/leaders/HUT/Launcu.png"
+				small = "gfx/interface/ideas/HUT/Minister_Launcu.png"
+			}
+		}
+	}
+	HUT_talbot = {
+		name = "Talbot"
+		navy_leader = {
+			traits = { aviation_enthusiast }
+			skill = 1
+			attack_skill = 1
+			defense_skill = 1
+			maneuvering_skill = 2
+			coordination_skill = 1
+		}
+		advisor = {
+			slot = high_command
+			idea_token = HUT_talbot_idea
+			ledger = navy
+			cost = 150
+				allowed = {
+					original_tag = HUT
+				}
+				traits = {
+					navy_anti_submarine_1
+				}
+				ai_will_do = {
+					factor = 1.000
+				}
+		}
+		portraits = {
+			army = {
+				large = "gfx/leaders/HUT/Talbot.png"
+				small = "gfx/interface/ideas/HUT/Minister_Talbot.png"
+			}
+		}
+	}
+	HUT_ree_yees = {
+		name = "Ree-Yees"
+		corps_commander = {
+			traits = {  }
+			skill = 1
+			attack_skill = 1
+			defense_skill = 1
+			planning_skill = 1
+			logistics_skill = 1
+		}
+		portraits = {
+			army = {
+				large = GFX_portrait_Generic_Gran_Scum_1
+				small = GFX_idea_Generic_Gran_Scum_1
+			}
+		}
+	}
+	HUT_jool = {
+		name = "Queen Jool"
+		advisor = {
+			slot = political_advisor
+			idea_token = HUT_jool_advisor
+			ledger = civilian
+			cost = 100
+			allowed = {
+				original_tag = HUT
+			}
+			traits = {
+				secret_sniffer
+			}
+			ai_will_do = {
+				factor = 3.000
+			}
+		}
+		portraits = {
+			civilian = {
+				small = "gfx/interface/ideas/HUT/Minister_Jool.png"
+			}
+		}
+	}
+	HUT_parrul_the_hutt = {
+		name = "Parrul Bareesh Lamaloo"
+		advisor = {
+			slot = political_advisor
+			idea_token = HUT_parrul_the_hutt_advisor
+			ledger = civilian
+			cost = 150
+			allowed = {
+				original_tag = HUT
+			}
+			traits = {
+				ideological_crusader
+			}
+			ai_will_do = {
+				factor = 1.000
+			}
+		}
+		country_leader = {
+			ideology = republican_subtype
+			traits = { }
+			
+			desc = POLITICS_PARRUL_HUTT_DESC
+		}
+		portraits = {
+			civilian = {
+				large = "gfx/leaders/HUT/Hutt_Parrul.png"
+				small = "gfx/interface/ideas/HUT/Minister_HuttParrul.png"
+			}
+		}
+	}
+	HUT_gorga = {
+		name = "Gorga Desilijic Aarrpo"
+		advisor = {
+			slot = political_advisor
+			idea_token = HUT_gorga_advisor
+			ledger = civilian
+			cost = 200
+			allowed = {
+				original_tag = HUT
+			}
+			traits = {
+				gang_accountant
+			}
+			ai_will_do = {
+				factor = 30.000
+			}
+		}
+		portraits = {
+			civilian = {
+				small = "gfx/interface/ideas/HUT/Minister_Gorga.png"
+			}
+		}
+	}
+	HUT_scorsese_the_hutt = {
+		name = "Scorsezche Sicilliac Urdosh"
+		advisor = {
+			slot = political_advisor
+			idea_token = HUT_scorsese_the_hutt_advisor
+			ledger = civilian
+			cost = 150
+			allowed = {
+				original_tag = HUT
+			}
+			traits = {
+				propaganda_expert
+			}
+			ai_will_do = {
+				factor = 3.000
+			}
+		}
+		country_leader = {
+			ideology = radical_subtype
+			traits = { }
+			
+			desc = POLITICS_SCORSESE_HUTT_DESC
+		}
+		portraits = {
+			civilian = {
+				large = "gfx/leaders/HUT/Hutt_Scorsese.png"
+				small = "gfx/interface/ideas/HUT/Minister_Scorsese.png"
+			}
+		}
+	}
+	HUT_rodger_the_hutt = {
+		name = "Rogder Anjiliac Stevi"
+		advisor = {
+			slot = political_advisor
+			idea_token = HUT_rodger_the_hutt_advisor
+			ledger = civilian
+			cost = 150
+			allowed = {
+				original_tag = HUT
+			}
+			traits = {
+				backroom_backstabber
+			}
+			ai_will_do = {
+				factor = 1.000
+			}
+		}
+		portraits = {
+			army = {
+				small = "gfx/interface/ideas/HUT/Minister_HuttBlue.png"
+			}
+			civilian = {
+				large = "gfx/leaders/HUT/Rodger.png"
+			}
+		}
+	}
+	HUT_swegon_the_hutt = {
+		name = "Swegon Besadii Titi"
+		advisor = {
+			slot = air_chief
+			idea_token = HUT_swegon_the_hutt_advisor
+			ledger = air
+			cost = 150
+			allowed = {
+				original_tag = HUT
+			}
+			traits = {
+				air_chief_reform_1
+			}
+			ai_will_do = {
+				factor = 1.000
+			}
+		}
+		portraits = {
+			army = {
+				small = "gfx/interface/ideas/HUT/Minister_HuttSwegon.png"
+			}
+		}
+	}
+	HUT_rochmoor_the_hutt = {
+		name = "Rochmoor Desilijic Ubaka"
+		advisor = {
+			slot = navy_chief
+			idea_token = HUT_rochmoor_the_hutt_advisor
+			ledger = navy
+			cost = 150
+			allowed = {
+				original_tag = HUT
+			}
+			traits = {
+				navy_chief_reform_1
+			}
+			ai_will_do = {
+				factor = 1.000
+			}
+		}
+		portraits = {
+			navy = {
+				small="gfx/interface/ideas/HUT/Minister_HuttRochmoor.png"
+			}
+		}
+	}
+	HUT_bekin_the_hutt = {
+		name = "Bekin Gnuda Varga"
+		advisor = {
+			slot = theorist
+			idea_token = HUT_bekin_the_hutt_advisor
+			ledger = air
+			cost = 150
+			allowed = {
+				original_tag = HUT
+			}
+			traits = {
+				air_warfare_theorist
+			}
+			ai_will_do = {
+				factor = 1.000
+			}
+		}
+		portraits = {
+			navy = {
+				small = "gfx/interface/ideas/HUT/Minister_HuttBekin.png"
+			}
+		}
+	}
+	HUT_graballa_the_hutt = {
+		name = "Graballa Desilijic Tiure"
+		advisor = {
+			slot = political_advisor
+			idea_token = HUT_graballa_the_hutt_advisor
+			ledger = civilian
+			cost = 150
+			allowed = {
+				original_tag = HUT
+			}
+			traits = {
+				smooth_talking_charmer
+			}
+			ai_will_do = {
+				factor = 1.000
+			}
+		}
+		portraits = {
+			civilian = {
+				small = "gfx/interface/ideas/HUT/Minister_HuttGraballa.png"
+			}
+		}
+	}
+	HUT_pizza_the_hutt = {
+		name = "Pizza Sicilliac Saucigi"
+		advisor = {
+			slot = political_advisor
+			idea_token = HUT_pizza_the_hutt_advisor
+			ledger = civilian
+			cost = 150
+			allowed = {
+				original_tag = HUT
+			}
+			traits = {
+				dealbroker
+			}
+			ai_will_do = {
+				factor = 0.020
+			}
+		}
+		portraits = {
+			army = {
+				small = "gfx/interface/ideas/HUT/Minister_HuttPizza.png"
+			}
+			civilian = {
+				large = "gfx/leaders/HUT/Pizza.png"
+			}
+		}
+	}
+	#HUT_orko = {
+	#	name = "Orko"
+	#	advisor = {
+	#		slot = politcal
+	#		idea_token = HUT_orko_advisor
+	#		ledger = civilian
+	#		cost = 150
+	#		allowed = {
+	#			original_tag = HUT
+	#		}
+	#		traits = {
+	#			iron_lazar
+	#		}
+	#	}
+	#	portraits = {
+	#		civilian = {
+	#			small = "gfx/interface/ideas/HUT/Minister_HuttJabba.png"
+	#		}
+	#	}
+	#}
+	#HUT_golga = {
+	#	name = "Golga Besadii Fir"
+	#	advisor = {
+	#		slot = navy_chief
+	#		idea_token = HUT_golga_advisor
+	#		ledger = navy
+	#		cost = 150
+	#		allowed = {
+	#			original_tag = HUT
+	#		}
+	#		traits = {
+	#			accomplished_tactician
+	#		}
+	#	}
+	#	portraits = {
+	#		civilian = {
+	#			small = "gfx/interface/ideas/HUT/Minister_HuttJabba.png"
+	#		}
+	#	}
+	#}
+}

@@ -1,0 +1,421 @@
+### Names generation for aces ###
+# Surnames can be male/female dependent or general. Fe. in Polish some surnames has different endings depending on the gender.
+# Names and Surnames are randomly picked and will sometimes repeat, but will never repeat in combinations for example there will never be generated another "John Smith".
+# Assigning the callsign is random - may be assigned or not. If we use the callsign, it will never be assigned to anyone again. Callsigns are not obligatory to script.
+# Picking up a gender is random, and is influenced by the amount of names scripted.
+
+default = {
+	male = {
+		names = {
+			Ackli Ackmena Adam Nia Agtor Aidarro Aigorn Airen Ak Zef Jowir Arno Woff Baboo Bakishan Rakir Barbo Barak Tekil Conil Camelle Nizuc Beedo Alduq Triggo Jano Bip Booma Bohmer Dannar Annileen Jabe Chonar Kazen Happer Geordi Sharad Mentis Ribbo Quagga Dorak Mat Raivan Rautog Jorund Sude Mat Ysho Ubed Crix Nevar Zutmore Zutton
+		}
+	}
+	female = {
+		names = {
+			Allura Amee Anatta Melnea Om Elly Belina Berri Matilda Melina Swilla Deehan Elana Lana Armanda Eyleen Arjon Keura Sharina Escara Garsa Yarna Liselle Helen Rellra
+		}
+	}
+	surnames = {
+		Aip Allaran Aneofo Antyll Ar'Lensa Arnthout Arrison Aryon Askol Aynat Bafka B'tar Baladdok Balu Banai Carniss Cuthus Demknot Denari Derrick Det Diath Dionisio Dreddon Edu Empor Erkwil Farlion Fe'li Gargan Gart Gault Harn Hett Hise Ilran Istee Jee Jaxson Kaitoova Kalliday Kiloka Nace Nard Nex Nysad Pace Pelhane Pylokam Redd Righim Rho Rutnar Varta Valton Venne Verata Yarrow Zteht
+	}
+	callsigns = { "Masquerade" "Dispatcher" "Pioneer" "Quarren Conqueror" "Carnage" "Titan" "Avenger" "Impulse" "Intruder" "Light Observer" }
+}
+
+EMP = {
+	male = {
+		names = {
+			Agral Ahr Almudin Alozen Annance Armen Ardan Atali Barcel Baz Bolvan Brawk Caln Casido Cecius Danos Denner Dezon Dicken Dillwit Drolan Eistern Endicott Endo Esture Kern Flankar Freylon Gar Geffen Geroni Gherant Gorr Gorrister Gradd Gregg Grolt Gulin Gunham Habadon Habbel Hal Harsis Hast Heirorius Hend Hotise Idel Jams Jaratt Harlov Jelon Jendon Jonus Ganem Tian Dav Kenkirk Titus Klito Kroger Landau Lomar Lorrir Garl Nymos Malka Mianda Leonis Nemet Bane Barrow Nile Gilad Perrin Prat Pyparr Udrai Uland Yorr Ellian Zenoc Zhanks
+		}
+	}
+	female = {
+		names = {
+			Nath Arvira Jeela Karyn Anya Jyala Lin Elia Llona Margoet Nanda Lila Ro Berisse Bolla Desanne
+		}
+	}
+	surnames = {
+		Aabe Alico Alvak Arandis Armenauth Arranda Bachenkall Barlin Baylo Bircher Bjalin Boship Bragheer Brebtin Brenn Broog Broosh Brytok Cauley Cheno Childsen Colclazure Colzet Dezon Dobbatek Doruggan Dox Durasha Frant Eron Fallon Fentaugh Foravis Gatharard Goss Graw Greef Grey Grove Halloor Hask Haydenn Hercho Hrakness Jarnek Kahi Kane Kee Keize Kepzen Kraas Lopaki Lykan Lyle Makken Marinith Millavec Mithel Nasz Nervi Nyklas Oberhaur Ollender Osgoode Paret Petothel Preartes Rendrake Renence Riten Sai Sconn Seah Seedia Sinkko Skylow Sorn Talberenina Valent Vanto Vekkian Veit Woldar Zahra Zaletta Zataire Zarfane
+	}
+	callsigns = {
+		"Alpha Two" "Alpha Five" "Bravo Two" "Bravo Five" "Beta Six" "Beta Two" "Dark Three" "Dark Five" "Epsilon Leader" "Epsilon Five" "Shadow Two" "Shadow Seven" "Obsidian Leader" "Obsidian Two" "Saber Leader" "Saber Four" "Saber Six" "Theta Three" "Theta Thirteen" "Titan Leader" "Titan Four"
+	}
+}
+ORA = {
+	male = {
+		names = {
+			Agral Ahr Almudin Alozen Annance Armen Ardan Atali Barcel Baz Bolvan Brawk Caln Casido Cecius Danos Denner Dezon Dicken Dillwit Drolan Eistern Endicott Endo Esture Kern Flankar Freylon Gar Geffen Geroni Gherant Gorr Gorrister Gradd Gregg Grolt Gulin Gunham Habadon Habbel Hal Harsis Hast Heirorius Hend Hotise Idel Jams Jaratt Harlov Jelon Jendon Jonus Ganem Tian Dav Kenkirk Titus Klito Kroger Landau Lomar Lorrir Garl Nymos Malka Mianda Leonis Nemet Bane Barrow Nile Gilad Perrin Prat Pyparr Udrai Uland Yorr Ellian Zenoc Zhanks
+		}
+	}
+	female = {
+		names = {
+			Nath Arvira Jeela Karyn Anya Jyala Lin Elia Llona Margoet Nanda Lila Ro Berisse Bolla Desanne
+		}
+	}
+	surnames = {
+		Aabe Alico Alvak Arandis Armenauth Arranda Bachenkall Barlin Baylo Bircher Bjalin Boship Bragheer Brebtin Brenn Broog Broosh Brytok Cauley Cheno Childsen Colclazure Colzet Dezon Dobbatek Doruggan Dox Durasha Frant Eron Fallon Fentaugh Foravis Gatharard Goss Graw Greef Grey Grove Halloor Hask Haydenn Hercho Hrakness Jarnek Kahi Kane Kee Keize Kepzen Kraas Lopaki Lykan Lyle Makken Marinith Millavec Mithel Nasz Nervi Nyklas Oberhaur Ollender Osgoode Paret Petothel Preartes Rendrake Renence Riten Sai Sconn Seah Seedia Sinkko Skylow Sorn Talberenina Valent Vanto Vekkian Veit Woldar Zahra Zaletta Zataire Zarfane
+	}
+	callsigns = {
+		"Alpha Two" "Alpha Five" "Bravo Two" "Bravo Five" "Beta Six" "Beta Two" "Dark Three" "Dark Five" "Epsilon Leader" "Epsilon Five" "Shadow Two" "Shadow Seven" "Obsidian Leader" "Obsidian Two" "Saber Leader" "Saber Four" "Saber Six" "Theta Three" "Theta Thirteen" "Titan Leader" "Titan Four"
+	}
+}
+FED = {
+	male = {
+		names = {
+			Agral Ahr Almudin Alozen Annance Armen Ardan Atali Barcel Baz Bolvan Brawk Caln Casido Cecius Danos Denner Dezon Dicken Dillwit Drolan Eistern Endicott Endo Esture Kern Flankar Freylon Gar Geffen Geroni Gherant Gorr Gorrister Gradd Gregg Grolt Gulin Gunham Habadon Habbel Hal Harsis Hast Heirorius Hend Hotise Idel Jams Jaratt Harlov Jelon Jendon Jonus Ganem Tian Dav Kenkirk Titus Klito Kroger Landau Lomar Lorrir Garl Nymos Malka Mianda Leonis Nemet Bane Barrow Nile Gilad Perrin Prat Pyparr Udrai Uland Yorr Ellian Zenoc Zhanks
+		}
+	}
+	female = {
+		names = {
+			Nath Arvira Jeela Karyn Anya Jyala Lin Elia Llona Margoet Nanda Lila Ro Berisse Bolla Desanne
+		}
+	}
+	surnames = {
+		Aabe Alico Alvak Arandis Armenauth Arranda Bachenkall Barlin Baylo Bircher Bjalin Boship Bragheer Brebtin Brenn Broog Broosh Brytok Cauley Cheno Childsen Colclazure Colzet Dezon Dobbatek Doruggan Dox Durasha Frant Eron Fallon Fentaugh Foravis Gatharard Goss Graw Greef Grey Grove Halloor Hask Haydenn Hercho Hrakness Jarnek Kahi Kane Kee Keize Kepzen Kraas Lopaki Lykan Lyle Makken Marinith Millavec Mithel Nasz Nervi Nyklas Oberhaur Ollender Osgoode Paret Petothel Preartes Rendrake Renence Riten Sai Sconn Seah Seedia Sinkko Skylow Sorn Talberenina Valent Vanto Vekkian Veit Woldar Zahra Zaletta Zataire Zarfane
+	}
+	callsigns = {
+		"Alpha Two" "Alpha Five" "Bravo Two" "Bravo Five" "Beta Six" "Beta Two" "Dark Three" "Dark Five" "Epsilon Leader" "Epsilon Five" "Shadow Two" "Shadow Seven" "Obsidian Leader" "Obsidian Two" "Saber Leader" "Saber Four" "Saber Six" "Theta Three" "Theta Thirteen" "Titan Leader" "Titan Four"
+	}
+}
+KAE = {
+	male = {
+		names = {
+			Agral Ahr Almudin Alozen Annance Armen Ardan Atali Barcel Baz Bolvan Brawk Caln Casido Cecius Danos Denner Dezon Dicken Dillwit Drolan Eistern Endicott Endo Esture Kern Flankar Freylon Gar Geffen Geroni Gherant Gorr Gorrister Gradd Gregg Grolt Gulin Gunham Habadon Habbel Hal Harsis Hast Heirorius Hend Hotise Idel Jams Jaratt Harlov Jelon Jendon Jonus Ganem Tian Dav Kenkirk Titus Klito Kroger Landau Lomar Lorrir Garl Nymos Malka Mianda Leonis Nemet Bane Barrow Nile Gilad Perrin Prat Pyparr Udrai Uland Yorr Ellian Zenoc Zhanks
+		}
+	}
+	female = {
+		names = {
+			Nath Arvira Jeela Karyn Anya Jyala Lin Elia Llona Margoet Nanda Lila Ro Berisse Bolla Desanne
+		}
+	}
+	surnames = {
+		Aabe Alico Alvak Arandis Armenauth Arranda Bachenkall Barlin Baylo Bircher Bjalin Boship Bragheer Brebtin Brenn Broog Broosh Brytok Cauley Cheno Childsen Colclazure Colzet Dezon Dobbatek Doruggan Dox Durasha Frant Eron Fallon Fentaugh Foravis Gatharard Goss Graw Greef Grey Grove Halloor Hask Haydenn Hercho Hrakness Jarnek Kahi Kane Kee Keize Kepzen Kraas Lopaki Lykan Lyle Makken Marinith Millavec Mithel Nasz Nervi Nyklas Oberhaur Ollender Osgoode Paret Petothel Preartes Rendrake Renence Riten Sai Sconn Seah Seedia Sinkko Skylow Sorn Talberenina Valent Vanto Vekkian Veit Woldar Zahra Zaletta Zataire Zarfane
+	}
+	callsigns = {
+		"Alpha Two" "Alpha Five" "Bravo Two" "Bravo Five" "Beta Six" "Beta Two" "Dark Three" "Dark Five" "Epsilon Leader" "Epsilon Five" "Shadow Two" "Shadow Seven" "Obsidian Leader" "Obsidian Two" "Saber Leader" "Saber Four" "Saber Six" "Theta Three" "Theta Thirteen" "Titan Leader" "Titan Four"
+	}
+}
+KAM = {
+	male = {
+		names = {
+			Agral Ahr Almudin Alozen Annance Armen Ardan Atali Barcel Baz Bolvan Brawk Caln Casido Cecius Danos Denner Dezon Dicken Dillwit Drolan Eistern Endicott Endo Esture Kern Flankar Freylon Gar Geffen Geroni Gherant Gorr Gorrister Gradd Gregg Grolt Gulin Gunham Habadon Habbel Hal Harsis Hast Heirorius Hend Hotise Idel Jams Jaratt Harlov Jelon Jendon Jonus Ganem Tian Dav Kenkirk Titus Klito Kroger Landau Lomar Lorrir Garl Nymos Malka Mianda Leonis Nemet Bane Barrow Nile Gilad Perrin Prat Pyparr Udrai Uland Yorr Ellian Zenoc Zhanks
+		}
+	}
+	female = {
+		names = {
+			Nath Arvira Jeela Karyn Anya Jyala Lin Elia Llona Margoet Nanda Lila Ro Berisse Bolla Desanne
+		}
+	}
+	surnames = {
+		Aabe Alico Alvak Arandis Armenauth Arranda Bachenkall Barlin Baylo Bircher Bjalin Boship Bragheer Brebtin Brenn Broog Broosh Brytok Cauley Cheno Childsen Colclazure Colzet Dezon Dobbatek Doruggan Dox Durasha Frant Eron Fallon Fentaugh Foravis Gatharard Goss Graw Greef Grey Grove Halloor Hask Haydenn Hercho Hrakness Jarnek Kahi Kane Kee Keize Kepzen Kraas Lopaki Lykan Lyle Makken Marinith Millavec Mithel Nasz Nervi Nyklas Oberhaur Ollender Osgoode Paret Petothel Preartes Rendrake Renence Riten Sai Sconn Seah Seedia Sinkko Skylow Sorn Talberenina Valent Vanto Vekkian Veit Woldar Zahra Zaletta Zataire Zarfane
+	}
+	callsigns = {
+		"Alpha Two" "Alpha Five" "Bravo Two" "Bravo Five" "Beta Six" "Beta Two" "Dark Three" "Dark Five" "Epsilon Leader" "Epsilon Five" "Shadow Two" "Shadow Seven" "Obsidian Leader" "Obsidian Two" "Saber Leader" "Saber Four" "Saber Six" "Theta Three" "Theta Thirteen" "Titan Leader" "Titan Four"
+	}
+}
+LOT = {
+	male = {
+		names = {
+			Agral Ahr Almudin Alozen Annance Armen Ardan Atali Barcel Baz Bolvan Brawk Caln Casido Cecius Danos Denner Dezon Dicken Dillwit Drolan Eistern Endicott Endo Esture Kern Flankar Freylon Gar Geffen Geroni Gherant Gorr Gorrister Gradd Gregg Grolt Gulin Gunham Habadon Habbel Hal Harsis Hast Heirorius Hend Hotise Idel Jams Jaratt Harlov Jelon Jendon Jonus Ganem Tian Dav Kenkirk Titus Klito Kroger Landau Lomar Lorrir Garl Nymos Malka Mianda Leonis Nemet Bane Barrow Nile Gilad Perrin Prat Pyparr Udrai Uland Yorr Ellian Zenoc Zhanks
+		}
+	}
+	female = {
+		names = {
+			Nath Arvira Jeela Karyn Anya Jyala Lin Elia Llona Margoet Nanda Lila Ro Berisse Bolla Desanne
+		}
+	}
+	surnames = {
+		Aabe Alico Alvak Arandis Armenauth Arranda Bachenkall Barlin Baylo Bircher Bjalin Boship Bragheer Brebtin Brenn Broog Broosh Brytok Cauley Cheno Childsen Colclazure Colzet Dezon Dobbatek Doruggan Dox Durasha Frant Eron Fallon Fentaugh Foravis Gatharard Goss Graw Greef Grey Grove Halloor Hask Haydenn Hercho Hrakness Jarnek Kahi Kane Kee Keize Kepzen Kraas Lopaki Lykan Lyle Makken Marinith Millavec Mithel Nasz Nervi Nyklas Oberhaur Ollender Osgoode Paret Petothel Preartes Rendrake Renence Riten Sai Sconn Seah Seedia Sinkko Skylow Sorn Talberenina Valent Vanto Vekkian Veit Woldar Zahra Zaletta Zataire Zarfane
+	}
+	callsigns = {
+		"Alpha Two" "Alpha Five" "Bravo Two" "Bravo Five" "Beta Six" "Beta Two" "Dark Three" "Dark Five" "Epsilon Leader" "Epsilon Five" "Shadow Two" "Shadow Seven" "Obsidian Leader" "Obsidian Two" "Saber Leader" "Saber Four" "Saber Six" "Theta Three" "Theta Thirteen" "Titan Leader" "Titan Four"
+	}
+}
+MDP = {
+	male = {
+		names = {
+			Agral Ahr Almudin Alozen Annance Armen Ardan Atali Barcel Baz Bolvan Brawk Caln Casido Cecius Danos Denner Dezon Dicken Dillwit Drolan Eistern Endicott Endo Esture Kern Flankar Freylon Gar Geffen Geroni Gherant Gorr Gorrister Gradd Gregg Grolt Gulin Gunham Habadon Habbel Hal Harsis Hast Heirorius Hend Hotise Idel Jams Jaratt Harlov Jelon Jendon Jonus Ganem Tian Dav Kenkirk Titus Klito Kroger Landau Lomar Lorrir Garl Nymos Malka Mianda Leonis Nemet Bane Barrow Nile Gilad Perrin Prat Pyparr Udrai Uland Yorr Ellian Zenoc Zhanks
+		}
+	}
+	female = {
+		names = {
+			Nath Arvira Jeela Karyn Anya Jyala Lin Elia Llona Margoet Nanda Lila Ro Berisse Bolla Desanne
+		}
+	}
+	surnames = {
+		Aabe Alico Alvak Arandis Armenauth Arranda Bachenkall Barlin Baylo Bircher Bjalin Boship Bragheer Brebtin Brenn Broog Broosh Brytok Cauley Cheno Childsen Colclazure Colzet Dezon Dobbatek Doruggan Dox Durasha Frant Eron Fallon Fentaugh Foravis Gatharard Goss Graw Greef Grey Grove Halloor Hask Haydenn Hercho Hrakness Jarnek Kahi Kane Kee Keize Kepzen Kraas Lopaki Lykan Lyle Makken Marinith Millavec Mithel Nasz Nervi Nyklas Oberhaur Ollender Osgoode Paret Petothel Preartes Rendrake Renence Riten Sai Sconn Seah Seedia Sinkko Skylow Sorn Talberenina Valent Vanto Vekkian Veit Woldar Zahra Zaletta Zataire Zarfane
+	}
+	callsigns = {
+		"Alpha Two" "Alpha Five" "Bravo Two" "Bravo Five" "Beta Six" "Beta Two" "Dark Three" "Dark Five" "Epsilon Leader" "Epsilon Five" "Shadow Two" "Shadow Seven" "Obsidian Leader" "Obsidian Two" "Saber Leader" "Saber Four" "Saber Six" "Theta Three" "Theta Thirteen" "Titan Leader" "Titan Four"
+	}
+}
+SCA = {
+	male = {
+		names = {
+			Agral Ahr Almudin Alozen Annance Armen Ardan Atali Barcel Baz Bolvan Brawk Caln Casido Cecius Danos Denner Dezon Dicken Dillwit Drolan Eistern Endicott Endo Esture Kern Flankar Freylon Gar Geffen Geroni Gherant Gorr Gorrister Gradd Gregg Grolt Gulin Gunham Habadon Habbel Hal Harsis Hast Heirorius Hend Hotise Idel Jams Jaratt Harlov Jelon Jendon Jonus Ganem Tian Dav Kenkirk Titus Klito Kroger Landau Lomar Lorrir Garl Nymos Malka Mianda Leonis Nemet Bane Barrow Nile Gilad Perrin Prat Pyparr Udrai Uland Yorr Ellian Zenoc Zhanks
+		}
+	}
+	female = {
+		names = {
+			Nath Arvira Jeela Karyn Anya Jyala Lin Elia Llona Margoet Nanda Lila Ro Berisse Bolla Desanne
+		}
+	}
+	surnames = {
+		Aabe Alico Alvak Arandis Armenauth Arranda Bachenkall Barlin Baylo Bircher Bjalin Boship Bragheer Brebtin Brenn Broog Broosh Brytok Cauley Cheno Childsen Colclazure Colzet Dezon Dobbatek Doruggan Dox Durasha Frant Eron Fallon Fentaugh Foravis Gatharard Goss Graw Greef Grey Grove Halloor Hask Haydenn Hercho Hrakness Jarnek Kahi Kane Kee Keize Kepzen Kraas Lopaki Lykan Lyle Makken Marinith Millavec Mithel Nasz Nervi Nyklas Oberhaur Ollender Osgoode Paret Petothel Preartes Rendrake Renence Riten Sai Sconn Seah Seedia Sinkko Skylow Sorn Talberenina Valent Vanto Vekkian Veit Woldar Zahra Zaletta Zataire Zarfane
+	}
+	callsigns = {
+		"Alpha Two" "Alpha Five" "Bravo Two" "Bravo Five" "Beta Six" "Beta Two" "Dark Three" "Dark Five" "Epsilon Leader" "Epsilon Five" "Shadow Two" "Shadow Seven" "Obsidian Leader" "Obsidian Two" "Saber Leader" "Saber Four" "Saber Six" "Theta Three" "Theta Thirteen" "Titan Leader" "Titan Four"
+	}
+}
+
+ALD = {
+	male = {
+		names = {
+			Altman Astred Beckar Barpotomous Bini Blevon Micha Kip Osto Bel Crowley Crimmins Darpik Dessin Devlin Downey Drexsler Eedan Elemack Fenris Finnilus Jarad Turland Andros Bret Caleb Bren Bob Arhul Thom Daino Tigran Noan Wolff Farion Kent Wesk Seljin Evram Lance Lefix Lesilk Losca Juri Yanus Kavel Kem Montrasword Voren Romas Res Ran Nidifer Nord Olvog Onassi Judder Panno Jace Parton Pertarn Hill Vayde Tamizander Rogor Loci Detta Taidu Kelkon Wyron Scohen Scodo Alebry Kenki Pashna Mart Arik Andrephan Jarvis Talnar Palo Caf Junas Dhas Verks Vrinko Morts Hov Haril
+		}
+	}
+	female = {
+		names = {
+			Nela Raxa Briessen Beryl Natalie Shanda Jyn Dara Kondra Kira Lawra Nioma Jennica Belyssa Anna Deena Shara Yosena Myra
+		}
+	}
+	
+	surnames = {
+		Amarith Argus Arseli B'wek Beatonn Pierce Binn Blount Borsen Bremen Brit Chiffonage Colmar Corr Credal Darktrin Darr Deke Deven Dok Elrad Eso Evon Farr Feralo Felens Freila Frein Gastin Genko Gion Glek Glidamir Godalhi Goloc Gospic Greymark Grot Hack Hanson Hareel Harvist Hextrophon Hudd Hyx Jamiro Jeraddi Kalena Kalos Kindar Kingal Kit'pay Kuric Lar Larte Rovey Maru Melams Melikan Monnon Na'al Navander Nels Niall Obota Page Paol Pierce Planchet Purpura Quellium Rey Rondel Roran Ronsen Rotan Sairgon Seertay Sergar Serper Shi'lou Shoma Stormcaller Talcon Torbul Tule Werl Windell
+	}
+	callsigns = {
+		"Amber Leader" "Amber Four" "Amber Seven" "Blue Two" "Blue Three" "Blue Ten" "Cyan Leader" "Cyan Two" "Green Five" "Pink Leader" "Pink Eight" "Indigo Three" "Indigo Eleven" "Magenta Leader" "Magenta Two" "Teal Leader" "Violet Two"
+	}
+}
+KOT = {
+	male = {
+		names = {
+			Altman Astred Beckar Barpotomous Bini Blevon Micha Kip Osto Bel Crowley Crimmins Darpik Dessin Devlin Downey Drexsler Eedan Elemack Fenris Finnilus Jarad Turland Andros Bret Caleb Bren Bob Arhul Thom Daino Tigran Noan Wolff Farion Kent Wesk Seljin Evram Lance Lefix Lesilk Losca Juri Yanus Kavel Kem Montrasword Voren Romas Res Ran Nidifer Nord Olvog Onassi Judder Panno Jace Parton Pertarn Hill Vayde Tamizander Rogor Loci Detta Taidu Kelkon Wyron Scohen Scodo Alebry Kenki Pashna Mart Arik Andrephan Jarvis Talnar Palo Caf Junas Dhas Verks Vrinko Morts Hov Haril
+		}
+	}
+	female = {
+		names = {
+			Nela Raxa Briessen Beryl Natalie Shanda Jyn Dara Kondra Kira Lawra Nioma Jennica Belyssa Anna Deena Shara Yosena Myra
+		}
+	}
+	
+	surnames = {
+		Amarith Argus Arseli B'wek Beatonn Pierce Binn Blount Borsen Bremen Brit Chiffonage Colmar Corr Credal Darktrin Darr Deke Deven Dok Elrad Eso Evon Farr Feralo Felens Freila Frein Gastin Genko Gion Glek Glidamir Godalhi Goloc Gospic Greymark Grot Hack Hanson Hareel Harvist Hextrophon Hudd Hyx Jamiro Jeraddi Kalena Kalos Kindar Kingal Kit'pay Kuric Lar Larte Rovey Maru Melams Melikan Monnon Na'al Navander Nels Niall Obota Page Paol Pierce Planchet Purpura Quellium Rey Rondel Roran Ronsen Rotan Sairgon Seertay Sergar Serper Shi'lou Shoma Stormcaller Talcon Torbul Tule Werl Windell
+	}
+	callsigns = {
+		"Amber Leader" "Amber Four" "Amber Seven" "Blue Two" "Blue Three" "Blue Ten" "Cyan Leader" "Cyan Two" "Green Five" "Pink Leader" "Pink Eight" "Indigo Three" "Indigo Eleven" "Magenta Leader" "Magenta Two" "Teal Leader" "Violet Two"
+	}
+}
+MAS = {
+	male = {
+		names = {
+			Altman Astred Beckar Barpotomous Bini Blevon Micha Kip Osto Bel Crowley Crimmins Darpik Dessin Devlin Downey Drexsler Eedan Elemack Fenris Finnilus Jarad Turland Andros Bret Caleb Bren Bob Arhul Thom Daino Tigran Noan Wolff Farion Kent Wesk Seljin Evram Lance Lefix Lesilk Losca Juri Yanus Kavel Kem Montrasword Voren Romas Res Ran Nidifer Nord Olvog Onassi Judder Panno Jace Parton Pertarn Hill Vayde Tamizander Rogor Loci Detta Taidu Kelkon Wyron Scohen Scodo Alebry Kenki Pashna Mart Arik Andrephan Jarvis Talnar Palo Caf Junas Dhas Verks Vrinko Morts Hov Haril
+		}
+	}
+	female = {
+		names = {
+			Nela Raxa Briessen Beryl Natalie Shanda Jyn Dara Kondra Kira Lawra Nioma Jennica Belyssa Anna Deena Shara Yosena Myra
+		}
+	}
+	
+	surnames = {
+		Amarith Argus Arseli B'wek Beatonn Pierce Binn Blount Borsen Bremen Brit Chiffonage Colmar Corr Credal Darktrin Darr Deke Deven Dok Elrad Eso Evon Farr Feralo Felens Freila Frein Gastin Genko Gion Glek Glidamir Godalhi Goloc Gospic Greymark Grot Hack Hanson Hareel Harvist Hextrophon Hudd Hyx Jamiro Jeraddi Kalena Kalos Kindar Kingal Kit'pay Kuric Lar Larte Rovey Maru Melams Melikan Monnon Na'al Navander Nels Niall Obota Page Paol Pierce Planchet Purpura Quellium Rey Rondel Roran Ronsen Rotan Sairgon Seertay Sergar Serper Shi'lou Shoma Stormcaller Talcon Torbul Tule Werl Windell
+	}
+	callsigns = {
+		"Amber Leader" "Amber Four" "Amber Seven" "Blue Two" "Blue Three" "Blue Ten" "Cyan Leader" "Cyan Two" "Green Five" "Pink Leader" "Pink Eight" "Indigo Three" "Indigo Eleven" "Magenta Leader" "Magenta Two" "Teal Leader" "Violet Two"
+	}
+}
+SPE = {
+	male = {
+		names = {
+			Altman Astred Beckar Barpotomous Bini Blevon Micha Kip Osto Bel Crowley Crimmins Darpik Dessin Devlin Downey Drexsler Eedan Elemack Fenris Finnilus Jarad Turland Andros Bret Caleb Bren Bob Arhul Thom Daino Tigran Noan Wolff Farion Kent Wesk Seljin Evram Lance Lefix Lesilk Losca Juri Yanus Kavel Kem Montrasword Voren Romas Res Ran Nidifer Nord Olvog Onassi Judder Panno Jace Parton Pertarn Hill Vayde Tamizander Rogor Loci Detta Taidu Kelkon Wyron Scohen Scodo Alebry Kenki Pashna Mart Arik Andrephan Jarvis Talnar Palo Caf Junas Dhas Verks Vrinko Morts Hov Haril
+		}
+	}
+	female = {
+		names = {
+			Nela Raxa Briessen Beryl Natalie Shanda Jyn Dara Kondra Kira Lawra Nioma Jennica Belyssa Anna Deena Shara Yosena Myra
+		}
+	}
+	
+	surnames = {
+		Amarith Argus Arseli B'wek Beatonn Pierce Binn Blount Borsen Bremen Brit Chiffonage Colmar Corr Credal Darktrin Darr Deke Deven Dok Elrad Eso Evon Farr Feralo Felens Freila Frein Gastin Genko Gion Glek Glidamir Godalhi Goloc Gospic Greymark Grot Hack Hanson Hareel Harvist Hextrophon Hudd Hyx Jamiro Jeraddi Kalena Kalos Kindar Kingal Kit'pay Kuric Lar Larte Rovey Maru Melams Melikan Monnon Na'al Navander Nels Niall Obota Page Paol Pierce Planchet Purpura Quellium Rey Rondel Roran Ronsen Rotan Sairgon Seertay Sergar Serper Shi'lou Shoma Stormcaller Talcon Torbul Tule Werl Windell
+	}
+	callsigns = {
+		"Phoenix Two" "Phoenix Five" "Phoenix Six" "Amber Leader" "Amber Four" "Amber Seven" "Blue Two" "Blue Three" "Blue Ten" "Cyan Leader" "Cyan Two" "Green Five" "Pink Leader" "Pink Eight" "Indigo Three" "Indigo Eleven" "Magenta Leader" "Magenta Two" "Teal Leader" "Violet Two"
+	}
+}
+CHA = {
+	male = {
+		names = {
+			Altman Astred Beckar Barpotomous Bini Blevon Micha Kip Osto Bel Crowley Crimmins Darpik Dessin Devlin Downey Drexsler Eedan Elemack Fenris Finnilus Jarad Turland Andros Bret Caleb Bren Bob Arhul Thom Daino Tigran Noan Wolff Farion Kent Wesk Seljin Evram Lance Lefix Lesilk Losca Juri Yanus Kavel Kem Montrasword Voren Romas Res Ran Nidifer Nord Olvog Onassi Judder Panno Jace Parton Pertarn Hill Vayde Tamizander Rogor Loci Detta Taidu Kelkon Wyron Scohen Scodo Alebry Kenki Pashna Mart Arik Andrephan Jarvis Talnar Palo Caf Junas Dhas Verks Vrinko Morts Hov Haril
+		}
+	}
+	female = {
+		names = {
+			Nela Raxa Briessen Beryl Natalie Shanda Jyn Dara Kondra Kira Lawra Nioma Jennica Belyssa Anna Deena Shara Yosena Myra
+		}
+	}
+	
+	surnames = {
+		Amarith Argus Arseli B'wek Beatonn Pierce Binn Blount Borsen Bremen Brit Chiffonage Colmar Corr Credal Darktrin Darr Deke Deven Dok Elrad Eso Evon Farr Feralo Felens Freila Frein Gastin Genko Gion Glek Glidamir Godalhi Goloc Gospic Greymark Grot Hack Hanson Hareel Harvist Hextrophon Hudd Hyx Jamiro Jeraddi Kalena Kalos Kindar Kingal Kit'pay Kuric Lar Larte Rovey Maru Melams Melikan Monnon Na'al Navander Nels Niall Obota Page Paol Pierce Planchet Purpura Quellium Rey Rondel Roran Ronsen Rotan Sairgon Seertay Sergar Serper Shi'lou Shoma Stormcaller Talcon Torbul Tule Werl Windell
+	}
+	callsigns = {
+		"Amber Leader" "Amber Four" "Amber Seven" "Blue Two" "Blue Three" "Blue Ten" "Cyan Leader" "Cyan Two" "Green Five" "Pink Leader" "Pink Eight" "Indigo Three" "Indigo Eleven" "Magenta Leader" "Magenta Two" "Teal Leader" "Violet Two"
+	}
+}
+
+MON = {
+	male = {
+		names = {
+			Jhurth Luant Sus Ghamben Packoas Peshnerl Fulduth Jheettob Sheelkphundlirn Lilbrullok Vrier Croob Drek Insuab Fuaphil Qaelkphuass Poggral Yituh Fajionqern Vcackoaklorl Gruam Trunt Crerl Crikki Ualtaass Brallush Qomckeec Fejiel Indlikkiln Kroeklareh Qass Vriln Qiec Kroodrirth Ozeln Fubik Jhaldios Mxuldab Vraendindorn Trexelpil 
+		}
+	}
+	female = {
+		names = {
+			Buh Vren Yo Je Lidha Venme Nhehni Mikma Chikyukyia Afwofwin Vro Hi Fu Ye Delmul Kliashim Cuflue Mhosa Leenduhhe Rofware 
+		}
+	}
+	
+	surnames = { 
+		Kuhdu Kiakbipak	Gaher Pel Egbuhb Modriptusch Mupiaxx Groumbibess Hombell Sen Greembaxz Pileerrisch Goobbor Kukk Uaptuss Ithrulki Jokbuhd Ilodleehb Kurbe Pa Atha Budurrusch Tabras Huxz Gamde Bairgul Haguyaxz Sebbidlass Duhox Vrihd Vakbax Lulwelweehb Oupoxz Ghosch Riddihb Kimbenals Olkar Ingickdiss Bunik We Dekbo Jelgelbub Wartu Pek Vrouckbahd Gusplumdu Wooptals Elgebubb Hamdan Pesch Niambix Wuarirgu Oscisch Neehb Brosplebb Kodliptiss Esplo Neckbaagbib Attoxx Sals
+	}
+}
+MNR = {
+	male = {
+		names = {
+			Jhurth Luant Sus Ghamben Packoas Peshnerl Fulduth Jheettob Sheelkphundlirn Lilbrullok Vrier Croob Drek Insuab Fuaphil Qaelkphuass Poggral Yituh Fajionqern Vcackoaklorl Gruam Trunt Crerl Crikki Ualtaass Brallush Qomckeec Fejiel Indlikkiln Kroeklareh Qass Vriln Qiec Kroodrirth Ozeln Fubik Jhaldios Mxuldab Vraendindorn Trexelpil 
+		}
+	}
+	female = {
+		names = {
+			Buh Vren Yo Je Lidha Venme Nhehni Mikma Chikyukyia Afwofwin Vro Hi Fu Ye Delmul Kliashim Cuflue Mhosa Leenduhhe Rofware 
+		}
+	}
+	
+	surnames = { 
+		Kuhdu Kiakbipak	Gaher Pel Egbuhb Modriptusch Mupiaxx Groumbibess Hombell Sen Greembaxz Pileerrisch Goobbor Kukk Uaptuss Ithrulki Jokbuhd Ilodleehb Kurbe Pa Atha Budurrusch Tabras Huxz Gamde Bairgul Haguyaxz Sebbidlass Duhox Vrihd Vakbax Lulwelweehb Oupoxz Ghosch Riddihb Kimbenals Olkar Ingickdiss Bunik We Dekbo Jelgelbub Wartu Pek Vrouckbahd Gusplumdu Wooptals Elgebubb Hamdan Pesch Niambix Wuarirgu Oscisch Neehb Brosplebb Kodliptiss Esplo Neckbaagbib Attoxx Sals
+	}
+}
+
+KAR = {
+	male = {
+		names = {
+			Snrrorl Wrirrr Erfyysch Logi Kuthrraoakk Krurrfhaarffouv Grrirwuthii Krrullerdeo Haozziffioedayynk Tvrusnyyywriaatchiv Zehrr Chrihrr Frajjil Drigren Rralpe Grrworkunchuhrr Orkkerrfha Chrethkennywl Erdolponhuhn Engierrfaco Guch Wrrikkk Snrleggevv Elnut Khorot Eofrioervydrrl Zhiewwavgell Snrlechosha Aaakchippolwiyywr Gwaaappusshonnihr Kkut Rraw Wotche Sputhrriwl Kiyyrcam Steghoompol Whighrofydrr Speshorluw Mrandolmairvooa Wrriyarwowhhrurrra Krrsidrrl Drlushk Mrelnan Chrelgho Lerlaysh Mauggusnash Khiandesto Snrryaccuntudrrl Whiyartiimoomnech Irffiiwhrupewl Dirl Whaaakk Liyawwekkk Hretcenk Wiarvak Khinliyarcho Mujiwbo Oznooamniyy Uansikcharwarrr Blurrwaortalpii Spuck Siard Snrowhrem Isaodrrl Kkuwin Wrebbukkya Cyiwrarce Ortowboookk Butwikkilouwn Naaazzobbochi Rhioewn Wrrlaaakkk Drrlettest Zuunnidrr Trramcerm Krazneeesshich Dondawdewl Chruurdrahri Snrlasnulnolrreerd Durfhordrooalghrekkk Ceonk Blal Eeznat Vruwwurl Iaarde Jibreterk Bliaarrwelrru Wrhuppurtest Krrathaowdoggliwl Olghaaangemasch Grull Grrwyyyl Orchew Krrsilghrirm Wotuss Feeoshtuwwich Gouccirfeurk Chrubramnaikkk Hostulpoffidrrl Neeemyywhritwuusch Khowk Freusch Iyasiiwr Vrouardayc Blithudrrl Tvriyitwiyarm Drrlyanchivgiyydrrl Whorrreeobrovv Rhelrritchatboss Drleboterffyikkk Ziedrr Tock Manneuc Rhaompa Drorwa Gokusshioehr Stampaiwwis Ooonchuwhhriss Etcoalghucherd Snrrayndondautchonch Vrokk Ferd Gwordirm Tralar Chrimi Vrarffovgayyc Snrluccoalliaack Bliercaghurm Fuhutwamcarr Inchyyndaoarodrr
+		}
+	}
+	female = {
+		names = {
+			Rhestae Ieklignh Naavvash Waaaghik Brurcodde Feumenbayrl Fraerglaakku Rhaaawullyotme Kraagehenmi Wiarralmoolnock Bungienh Cuhbe Whraemmoognh Omnaagnh Rraahbyyklew Brialroddi Brorrsolgagnh Onglocumba Pungletmayywaack Droorrranbistiekk Wrrywk Wredrrl Kayyaaarm Tvrruwdih Krrsiggo Mommeelaa Zobrusihrr Kreonlaoanlevv Ihigrellarl Feuwbavgensoac Cinmaegnh Gaabhirr Kruachoonh Idarrl Roonbianglia Rhrethnayyhli Waanchoroll Tahammalmum Bruhbokaylnyy Khayklookikkyo
+		}
+	}
+	
+	surnames = { 
+		""
+	}
+}
+
+HUT = {
+	names = {
+		Boudha Gouda Chud Chudda Mark Filooni Dunka Hipter Gummo Bajooki Rayus Calcutar Azzim Vedo Mika Popara Zonnos Prello Tirello Zietta Vago Borvo Brolla Buggine Manju Mardoc Loddu Lagra Kukul Moosh Offra Smebba Drixo Glorzo Glotha Ribba Qibbu Harra Sonnos Shizu Shala Sapaaga Rokey Rarsk Graballa Weedo Griffi
+	}
+	
+	surnames = { 
+		Desilijic Anjiliac Besadii Nem'ro Fa'athra Illip Kajidier Kaltemmic Thokka Bareesh Nasirii Nokko Odominic Qulappa Qunaalac Gejalli Gnuda Gorensla Faljozic Ramesh Shell Hu'un Hetilic Inijic Trinivii Urdosh Utoradii Jahibakti Jallissi Jhank'shel Jiramma Vosadii Vijilakii Vermilic Vanderijar 
+	}
+}
+
+RYL = {
+	male = {
+		names = {
+			Alask Boc Bril Byt Cazne Chom Cotan Darap Elav Firith Glie Guzerre Haly Hid Ilar Jela Jer Karawn Kopecz Lonay Nabat Nat Nawara Nerra Nuro Olm Pol Ree Reess Rol Silais Siolo Skawn Tol Tott Valsil Vuren Warat Yuned Zelada
+		}
+	}
+	female = {
+		names = {
+			Aayla Ann Aola Ayy Daesha Dia Gida Giza Jiljoo Koyi Lyn Nima Numa Oola Palakwi Pampy Poy Seela Seku Shakka Shiri Sienn Sinya Supisy Tann Teeubo Xiaan
+		}
+	}
+	
+	surnames = { 
+		Amersu Anu Blankuna Blen Bondara Dira Distombe Doneeta Dura Eyan Fenn Freykaa Gella Han Jab Kairn Kluub Komad Kru Luroon Me Mobok Nilim Olan Olgkru Passik Rackus Racor Rar Rha Secura Shala Sivron Smoo Tar Tarkona Teksa Tiatkin Toqema Torr Tualin Una Valla Ven Vida Vrei Waran Ziveri
+	}
+}
+
+MND = {
+	male = {
+		names = {
+			Aran Atin Cabur Ceran Coyate Denaar Drace Garo Gavid Gra'tua Ijaat Iviin Jaon Kad Kal Kando Kotak Korar Kudan Maan Majyc Mar Narser Nau'ur Parjai Ranov Ruus Ruusaar Teuro Tor Vikar Troya Nam Fenn Jango Khomo Vorten Eskol Mij Hedarr Corbro Bask Tanik Jaing Tosk Dirk
+		}
+	}
+	female = {
+		names = {
+			Ashla Atii Cina Dina Vhonte Gra'tia Jynna Laara Maana Maji Mar'e Mav Meshura Mira Mirja Nari Parja Rav Reda Ruusaan Sarad Senaara Sera Talysa Tera Valsi Vanda Vera
+		}
+	}
+	surnames = {
+		Tal Fett Ajak Ard Brak Bralor Bretu Cadera Cadoruso Carid Chorn Cikartan Dar'manda Davran Den Denko Djenn Dochek Drai Feresyl Ferro Gorr Harvast Hokan Inor Jusik Karr Kelborn Kelke Khazlan Kol Kolla Korik Kregg Krey Kris Kusp Kyne Lor'kor Mekket Morri Onyo Quade Ramar Rauhut Sunn T'arch Ullodin
+	}
+}
+
+KLV = {
+	male = {
+		names = {
+			Korkie Aran Atin Cabur Ceran Coyate Denaar Drace Garo Gavid Gra'tua Ijaat Iviin Jaon Kad Kal Kando Kotak Korar Kudan Maan Majyc Mar Narser Nau'ur Parjai Ranov Ruus Ruusaar Teuro Tor Vikar Troya Nam Fenn Jango Khomo Vorten Eskol Mij Hedarr Corbro Bask Tanik Jaing Tosk Dirk
+		}
+	}
+	female = {
+		names = {
+			Satine Ashla Atii Cina Dina Vhonte Gra'tia Jynna Laara Maana Maji Mar'e Mav Meshura Mira Mirja Nari Parja Rav Reda Ruusaan Sarad Senaara Sera Talysa Tera Valsi Vanda Vera
+		}
+	}
+	surnames = {
+		Ajak Ard Brak Bralor Bretu Cadera Cadoruso Carid Chorn Cikartan Dar'manda Davran Den Denko Djenn Dochek Drai Feresyl Ferro Gorr Harvast Hokan Inor Jusik Karr Kelborn Kelke Khazlan Kol Kolla Korik Kregg Krey Kris Kusp Kyne Lor'kor Mekket Morri Onyo Quade Ramar Rauhut Sunn T'arch Ullodin
+	}
+}
+
+CRD = {
+	male = {
+		names = {
+			Pre Aran Atin Cabur Ceran Coyate Denaar Drace Garo Gavid Gra'tua Ijaat Iviin Jaon Kad Kal Kando Kotak Korar Kudan Maan Majyc Mar Narser Nau'ur Parjai Ranov Ruus Ruusaar Teuro Tor Vikar Troya Nam Fenn Jango Khomo Vorten Eskol Mij Hedarr Corbro Bask Tanik Jaing Tosk Dirk
+		}
+	}
+	female = {
+		names = {
+			Ashla Atii Cina Dina Vhonte Gra'tia Jynna Laara Maana Maji Mar'e Mav Meshura Mira Mirja Nari Parja Rav Reda Ruusaan Sarad Senaara Sera Talysa Tera Valsi Vanda Vera
+		}
+	}
+	surnames = {
+		Viszla Ajak Ard Brak Bralor Bretu Cadera Cadoruso Carid Chorn Cikartan Dar'manda Davran Den Denko Djenn Dochek Drai Feresyl Ferro Gorr Harvast Hokan Inor Jusik Karr Kelborn Kelke Khazlan Kol Kolla Korik Kregg Krey Kris Kusp Kyne Lor'kor Mekket Morri Onyo Quade Ramar Rauhut Sunn T'arch Ullodin
+	}
+}
+
+KWN = {
+	male = {
+		names = {
+			Aran Atin Cabur Ceran Coyate Denaar Drace Garo Gavid Gra'tua Ijaat Iviin Jaon Kad Kal Kando Kotak Korar Kudan Maan Majyc Mar Narser Nau'ur Parjai Ranov Ruus Ruusaar Teuro Tor Vikar Troya Nam Fenn Jango Khomo Vorten Eskol Mij Hedarr Corbro Bask Tanik Jaing Tosk Dirk
+		}
+	}
+	female = {
+		names = {
+			Satine Ashla Atii Cina Dina Vhonte Gra'tia Jynna Laara Maana Maji Mar'e Mav Meshura Mira Mirja Nari Parja Rav Reda Ruusaan Sarad Senaara Sera Talysa Tera Valsi Vanda Vera
+		}
+	}
+	surnames = {
+		Ajak Ard Brak Bralor Bretu Cadera Cadoruso Carid Chorn Cikartan Dar'manda Davran Den Denko Djenn Dochek Drai Feresyl Ferro Gorr Harvast Hokan Inor Jusik Karr Kelborn Kelke Khazlan Kol Kolla Korik Kregg Krey Kris Kusp Kyne Lor'kor Mekket Morri Onyo Quade Ramar Rauhut Sunn T'arch Ullodin
+	}
+}
+
+GRG = {
+	male = {
+		names = {
+			Miltin Aran Atin Cabur Ceran Coyate Denaar Drace Garo Gavid Gra'tua Ijaat Iviin Jaon Kad Kal Kando Kotak Korar Kudan Maan Majyc Mar Narser Nau'ur Parjai Ranov Ruus Ruusaar Teuro Tor Vikar Troya Nam Fenn Jango Khomo Vorten Eskol Mij Hedarr Corbro Bask Tanik Jaing Tosk Dirk
+		}
+	}
+	female = {
+		names = {
+			Ashla Atii Cina Dina Vhonte Gra'tia Jynna Laara Maana Maji Mar'e Mav Meshura Mira Mirja Nari Parja Rav Reda Ruusaan Sarad Senaara Sera Talysa Tera Valsi Vanda Vera
+		}
+	}
+	surnames = {
+		Hetikles Ajak Ard Brak Bralor Bretu Cadera Cadoruso Carid Chorn Cikartan Dar'manda Davran Den Denko Djenn Dochek Drai Feresyl Ferro Gorr Harvast Hokan Inor Jusik Karr Kelborn Kelke Khazlan Kol Kolla Korik Kregg Krey Kris Kusp Kyne Lor'kor Mekket Morri Onyo Quade Ramar Rauhut Sunn T'arch Ullodin
+	}
+}
+

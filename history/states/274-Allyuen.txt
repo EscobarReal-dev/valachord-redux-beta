@@ -1,0 +1,35 @@
+state={
+	id=274
+	name="STATE_274"
+	state_category = city
+	resources = { 
+		chromium = 26
+	 }
+
+	history = {
+		owner = SUL
+		buildings = {
+			infrastructure = 3
+			industrial_complex = 2
+			arms_factory = 1
+			13366 = { 
+				naval_base = 3
+				supply_node = 1
+			}
+
+		}
+
+		victory_points = { 13366 10 }
+		victory_points = { 13372 1 }
+		victory_points = { 13379 1 }
+		victory_points = { 13367 5 }
+
+
+	}
+
+	provinces={
+		13366	13367	13368	13369	13370	13371	13372	13373	13374	13375	13376	13377	13378	13379	13380	13381	}
+	manpower=215688
+	buildings_max_level_factor=1.000
+	local_supplies=4.000
+}

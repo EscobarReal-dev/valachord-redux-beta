@@ -1,0 +1,17 @@
+on_actions = {
+	on_daily_MON = {
+		effect = {
+			if = {
+				limit = {
+					MON = {
+						has_civil_war = no
+						has_idea = collapse_of_command
+					}
+				}
+				MON = {
+					remove_ideas = collapse_of_command
+				}
+			}
+		}
+	}
+}

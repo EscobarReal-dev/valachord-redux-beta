@@ -1,0 +1,8 @@
+spriteTypes = {
+	spriteType = {
+		name = "GFX_gui_valalever"
+		texturefile = "gfx/interface/decisions/scripted_ui_buttons/valalever.dds"
+		legacy_lazy_load = no
+		noOfFrames = 2
+	}
+}

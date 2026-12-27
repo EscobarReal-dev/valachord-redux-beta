@@ -1,0 +1,353 @@
+ideas = {
+
+	country = {
+
+		MND_journeymann_protectors = {
+			allowed = {
+				always = no
+			}
+			picture = journeyman_protectors
+			removal_cost = -1
+			modifier = {
+				required_garrison_factor = -0.2
+				resistance_activity = -0.2
+				army_core_defence_factor = 0.15
+				training_time_factor = -0.15
+				experience_gain_army_factor = 0.1
+				justify_war_goal_time = 0.3
+				weekly_manpower = 150
+			}
+		}
+
+		MND_skull_squadron_veterans = {
+			allowed = {
+				always = no
+			}
+			picture = skull_squadron_veterans
+			removal_cost = -1
+			modifier = {
+				air_accidents_factor = -0.2
+				air_ace_generation_chance_factor = 0.5
+				air_agility_factor = 0.2
+				air_attack_factor = 0.15
+				air_defence_factor = 0.15
+				air_mission_efficiency = 0.15
+			}
+		}
+
+		MND_skull_squadron_veterans_1 = {
+			name = MND_skull_squadron_veterans
+			allowed = {
+				always = no
+			}
+			picture = skull_squadron_veterans
+			removal_cost = -1
+			modifier = {
+				air_accidents_factor = -0.2
+				air_ace_generation_chance_factor = 0.5
+				air_agility_factor = 0.25
+				air_attack_factor = 0.2
+				air_defence_factor = 0.2
+				air_mission_efficiency = 0.15
+			}
+		}
+
+		MND_imperial_camptives = {
+			allowed = {
+				always = no
+			}
+			picture = imperial_captives
+			removal_cost = -1
+			modifier = {
+				intel_from_combat_factor = 0.25
+				max_command_power = 25
+				command_power_gain_mult = 0.25
+				army_infantry_attack_factor = 0.1
+				army_speed_factor = 0.1
+			}
+		}
+
+		MND_clone_wars_veterans = {
+			allowed = {
+				always = no
+			}
+			picture = clone_wars_veterans
+			removal_cost = -1
+			modifier = {
+				weekly_manpower = 1500
+				training_time_army_factor = -0.15
+			}
+		}
+
+		MND_gauntlet_vanguard = {
+			allowed = {
+				always = no
+			}
+			picture = gauntlet_vanguard
+			removal_cost = -1
+			modifier = {
+				naval_invasion_prep_speed = 0.5
+				amphibious_invasion = 0.25
+				naval_invasion_capacity = 10
+				screening_without_screens = 0.3
+			}
+		}
+
+		MND_kalbuirs_commandos = {
+			allowed = {
+				always = no
+			}
+			picture = kal_skiratas_helmet
+			removal_cost = -1
+			modifier = {
+				special_forces_cap = 0.5
+				transport_capacity = -0.5
+				pocket_penalty = -0.3
+				land_night_attack = 0.15
+				army_speed_factor = 0.2
+			}
+		}
+
+		MND_resurrector_squadron = {
+			allowed = {
+				always = no
+			}
+			picture = resurrector_squadron
+			removal_cost = -1
+			modifier = {
+				air_ace_generation_chance_factor = 0.3
+				air_agility_factor = 0.2
+				air_attack_factor = 0.2
+				air_defence_factor = 0.2
+			}
+		}
+
+		MND_resurrector_squadron_1 = {
+			allowed = {
+				always = no
+			}
+			picture = resurrector_squadron
+			removal_cost = -1
+			modifier = {
+				air_ace_generation_chance_factor = 0.35
+				air_agility_factor = 0.25
+				air_attack_factor = 0.25
+				air_defence_factor = 0.25
+			}
+		}
+
+		MND_protector_raids = {
+			allowed = {
+				always = no
+			}
+			picture = send_volunteers
+			removal_cost = -1
+			modifier = {
+				repair_speed_factor = -0.3
+				supply_factor = -0.1
+			}
+		}
+		MND_protectors_rhetoric = {
+			allowed = {
+				always = no
+			}
+			picture = generic_holonet_speech
+			removal_cost = -1
+			modifier = {
+				stability_weekly_factor = -0.1
+				war_support_weekly_factor = -0.1
+				drift_defence_factor = -0.5
+				republican_drift = 0.01
+			}
+		}
+		MND_mando_cabure = {
+			allowed = {
+				always = no
+			}
+			picture = mando_cabure
+			removal_cost = -1
+			modifier = {
+				max_command_power = 50
+				conscription = 0.01
+				recon_factor = 0.15
+			}
+		}
+		MND_rau_cuyval_dar_spirit = {
+			allowed = {
+				always = no
+			}
+			picture = cuyval_dar_spirit
+			removal_cost = -1
+			modifier = {
+				training_time_army_factor = -0.5
+				army_morale_factor = 0.2
+				army_org_regain = 0.2
+				dig_in_speed_factor = 0.15
+				air_superiority_bonus_in_combat = 0.15
+			}
+		}
+		MND_skirata_cuyval_dar_spirit = {
+			allowed = {
+				always = no
+			}
+			picture = cuyval_dar_spirit
+			removal_cost = -1
+			modifier = {
+				training_time_army_factor = -0.5
+				army_morale_factor = 0.2
+				army_org_regain = 0.2
+				dig_in_speed_factor = 0.15
+				army_infantry_attack_factor = 0.15
+			}
+		}
+		MND_fett_cuyval_dar_spirit = {
+			allowed = {
+				always = no
+			}
+			picture = cuyval_dar_spirit
+			removal_cost = -1
+			modifier = {
+				training_time_army_factor = -0.5
+				army_morale_factor = 0.2
+				army_org_regain = 0.2
+				dig_in_speed_factor = 0.15
+				army_speed_factor = 0.15
+			}
+		}
+		MND_mandalorian_protectors = {
+			allowed = {
+				always = no
+			}
+			picture = mandalorian_warriors
+			removal_cost = -1
+			modifier = {
+				army_morale_factor = 0.15
+				army_core_defence_factor = 0.2
+				political_power_factor = 0.15
+				command_power_gain_mult = 0.15
+				special_forces_cap = 0.5
+			}
+		}
+		MND_offensive_against_MDP = {
+			allowed = {
+				always = no
+			}
+			cancel = {
+				not = {
+					country_exists = MDP
+				}
+			}
+			picture = planet_mandalore
+			removal_cost = -1
+			targeted_modifier = {
+				tag = MDP
+				attack_bonus_against = 0.2
+			}
+			on_remove = {
+				add_timed_idea = {
+					idea = MND_recovering_from_recent_offensive
+					days = 30
+				}
+			}
+		}
+		MND_offensive_against_KWN = {
+			allowed = {
+				always = no
+			}
+			cancel = {
+				not = {
+					country_exists = KWN
+				}
+			}
+			picture = planet_krownest
+			removal_cost = -1
+			targeted_modifier = {
+				tag = KWN
+				attack_bonus_against = 0.2
+			}
+			on_remove = {
+				add_timed_idea = {
+					idea = MND_recovering_from_recent_offensive
+					days = 30
+				}
+			}
+		}
+		MND_offensive_against_KLV = {
+			allowed = {
+				always = no
+			}
+			cancel = {
+				not = {
+					country_exists = KLV
+				}
+			}
+			picture = planet_kalevala
+			removal_cost = -1
+			targeted_modifier = {
+				tag = KLV
+				attack_bonus_against = 0.2
+			}
+			on_remove = {
+				add_timed_idea = {
+					idea = MND_recovering_from_recent_offensive
+					days = 30
+				}
+			}
+		}
+		MND_offensive_against_CRD = {
+			allowed = {
+				always = no
+			}
+			cancel = {
+				not = {
+					country_exists = CRD
+				}
+			}
+			picture = planet_concordia
+			removal_cost = -1
+			targeted_modifier = {
+				tag = CRD
+				attack_bonus_against = 0.2
+			}
+			on_remove = {
+				add_timed_idea = {
+					idea = MND_recovering_from_recent_offensive
+					days = 30
+				}
+			}
+		}
+		MND_offensive_against_GRG = {
+			allowed = {
+				always = no
+			}
+			cancel = {
+				not = {
+					country_exists = GRG
+				}
+			}
+			picture = planet_gargon
+			removal_cost = -1
+			targeted_modifier = {
+				tag = GRG
+				attack_bonus_against = 0.2
+			}
+			on_remove = {
+				add_timed_idea = {
+					idea = MND_recovering_from_recent_offensive
+					days = 30
+				}
+			}
+		}
+		MND_recovering_from_recent_offensive = {
+			allowed = {
+				always = no
+			}
+			picture = mandalorian_warriors
+			removal_cost = -1
+			modifier = {
+				army_attack_factor = -0.05
+			}
+		}
+	}
+
+}

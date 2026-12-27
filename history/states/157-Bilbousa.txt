@@ -1,0 +1,32 @@
+state={
+	id=157
+	name="STATE_157"
+	provinces={
+		173 183 275 323 359 572 733 850 1007 1067 1454 
+	}
+	resources = {
+		aluminium = 16
+		tungsten = 4
+	}
+	history = {
+		owner = HUT
+		add_core_of = HUT
+		buildings = {
+			infrastructure = 2
+			industrial_complex = 3
+			arms_factory = 1
+			dockyard = 1
+			air_base = 1
+
+			572 = {
+				naval_base = 3
+				coastal_bunker = 2
+			}
+		}
+		victory_points = { 572 15 }
+		victory_points = { 1454 5 }
+	}
+	manpower=23487448
+	state_category=city
+	buildings_max_level_factor=1.000
+}

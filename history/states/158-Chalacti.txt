@@ -1,0 +1,31 @@
+state={
+	id=158
+	name="STATE_158"
+	provinces={
+		292 471 512 562 802 1011 1050 1309 1312 1317 1319 1326 
+	}
+	resources = {
+		steel = 20
+		aluminium = 26
+		tungsten = 4
+		chromium = 2
+	}
+	history = {
+		add_core_of = AKJ
+		owner = AKJ
+		buildings = {
+			infrastructure = 2
+			arms_factory = 1
+			industrial_complex = 1
+			air_base = 1
+			802 = {
+				naval_base = 2
+				coastal_bunker = 1
+			}
+		}
+		victory_points = { 802 5 }
+	}
+	manpower=657156
+	state_category=city
+	buildings_max_level_factor=1.000
+}

@@ -1,0 +1,41 @@
+ideas = {
+
+	country = {
+		spice_monopoly = {
+			allowed = {
+				always = no
+			}
+			
+			allowed_civil_war = {
+				always = no
+			}
+			
+			removal_cost = -1
+			
+			picture = spice_monopoly
+			
+			modifier = {
+				consumer_goods_factor = -0.1
+			}
+		}
+		
+		pyke_syndicate = {
+			allowed = {
+				always = no
+			}
+			
+			allowed_civil_war = {
+				always = no
+			}
+			
+			removal_cost = -1
+			
+			picture = pyke_syndicate
+			
+			modifier = {
+				trade_opinion_factor = 0.25
+				political_power_gain = 0.1
+			}
+		}
+	}
+}

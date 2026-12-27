@@ -1,0 +1,537 @@
+characters = {	
+	KAM_lizral_cottrill = {
+		name = "Lizral Cottrill"
+		gender = female
+		country_leader = {
+			ideology = imperial_subtype
+			traits = { imperial_science_officer }		
+			desc = POLITICS_LIZRAL_DESC
+		}
+		navy_leader = {
+			traits = { politically_connected blockade_runner fly_swatter emp_commander }
+			skill = 2
+			attack_skill = 1
+			defense_skill = 2
+			maneuvering_skill = 2
+			coordination_skill = 3
+		}
+		advisor = {
+			slot = navy_chief
+			idea_token = KAM_lizral_cottrill_advisor
+			ledger = navy
+			cost = 150
+				allowed = {
+
+				}
+				traits = {
+					navy_chief_maneuver_2
+				}
+				ai_will_do = {
+					factor = 50.000
+				}
+		}
+		portraits = {
+			navy = {
+				small = "gfx/interface/ideas/KAM/Minister_Clairo.png"
+				large = "gfx/leaders/KAM/Clario.png"
+			}
+		}
+	}
+	KAM_cody = {
+		field_marshal = {
+			traits = { infantry_leader organizer career_officer land_clonewars_veteran }
+			skill = 3
+			attack_skill = 2
+			defense_skill = 3
+			planning_skill = 2
+			logistics_skill = 2
+		}
+		advisor = {
+			slot = army_chief
+			idea_token = KAM_cody_advisor
+			ledger = army
+			cost = 150
+			allowed = {
+				original_tag = KAM
+			}
+			traits = {
+				army_chief_defensive_2
+			}
+			ai_will_do = {
+				factor = 2.000
+			}
+		}
+		name = "CC-2244"
+		portraits = {
+			army = {
+				large = "gfx/leaders/KAM/Commander_Cody.png"
+				small = "gfx/interface/ideas/KAM/Minister_Cody.png"
+			}
+		}
+	}
+	KAM_arlan = {
+		name = "CC-2008"
+		corps_commander = {
+			traits = { land_clonewars_veteran harsh_leader }
+			skill = 2
+			attack_skill = 2
+			defense_skill = 2
+			planning_skill = 3
+			logistics_skill = 2
+		}
+		advisor = {
+			slot = army_chief
+			idea_token = KAM_arlan_advisor
+			ledger = army
+			cost = 150
+			allowed = {
+				original_tag = KAM
+			}
+			traits = {
+				army_chief_drill_1
+			}
+			ai_will_do = {
+				factor = 1.000
+			}
+		}
+		portraits = {
+			army = {
+				large = "gfx/leaders/KAM/Arlan.png"
+				small = "gfx/interface/ideas/KAM/Minister_Arlan.png"
+			}
+		}
+	}
+	KAM_alam_touler = {
+		name = "Alam Touler"
+		navy_leader = {
+			traits = { emp_commodore caustic_personality }
+			skill = 2
+			attack_skill = 1
+			defense_skill = 2
+			maneuvering_skill = 1
+			coordination_skill = 2
+		}
+		advisor = {
+			slot = high_command
+			idea_token = KAM_alam_touler_advisor
+			ledger = navy
+			cost = 150
+			allowed = {
+				original_tag = KAM
+			}
+			traits = {
+				navy_fleet_logistics_2
+			}
+			ai_will_do = {
+				factor = 5.000
+			}
+		}
+		portraits = {
+			army = {
+				large = "gfx/leaders/KAM/Alam_Touler.png"
+				small = "gfx/interface/ideas/KAM/Minister_Touler.png"
+			}
+		}
+	}
+	KAM_chavvid_datche = {
+		name = "Chavvid Datche"
+		navy_leader = {
+			traits = { battleship_adherent tarkinist_officer craven navy_clonewars_veteran emp_commodore }
+			skill = 1
+			attack_skill = 1
+			defense_skill = 1
+			maneuvering_skill = 2
+			coordination_skill = 1
+		}
+		advisor = {
+			slot = high_command
+			idea_token = KAM_chavvid_datche_advisor
+			ledger = navy
+			cost = 150
+			allowed = {
+				original_tag = KAM
+			}
+			traits = {
+				by_the_book_officer
+			}
+			ai_will_do = {
+				factor = 2.000
+			}
+		}
+		portraits = {
+			army = {
+				large = "gfx/leaders/KAM/Chavvid_Datche.png"
+				small = "gfx/interface/ideas/KAM/Minister_Datche.png"
+			}
+		}
+	}
+	KAM_Y3PO = {
+		name = "Y-3PO"
+		advisor = {
+			slot = political_advisor
+			idea_token = KAM_Y3P0_advisor
+			ledger = civilian
+			cost = 150
+			allowed = {
+				original_tag = KAM
+			}
+			traits = {
+				droid_trait
+			}
+			ai_will_do = {
+				factor = 2.000
+			}
+		}
+		portraits = {
+			civilian = {
+				small = "gfx/interface/ideas/Minister_3PO-8.png"
+			}
+		}
+	}
+	
+	KAM_nala_se = {
+		name = "Nala Se"
+		advisor = {
+			slot = political_advisor
+			idea_token = KAM_nala_se_advisor
+			ledger = civilian
+			cost = 150
+			allowed = {
+				original_tag = KAM
+			}
+			traits = {
+				technocrat
+			}
+			ai_will_do = {
+				factor = 1.000
+			}
+		}
+		portraits = {
+			civilian = {
+				small = "gfx/interface/ideas/KAM/Minister_NalaSe.png"
+			}
+		}
+	}
+	KAM_lama_su = {
+		name = "Lama Su"
+		advisor = {
+			slot = political_advisor
+			idea_token = KAM_lama_su_advisor
+			ledger = civilian
+			cost = 150
+			allowed = {
+				original_tag = KAM
+			}
+			traits = {
+				eager_collaborator
+			}
+			ai_will_do = {
+				factor = 1.000
+			}
+		}
+		portraits = {
+			civilian = {
+				small = "gfx/interface/ideas/KAM/Minister_LamaSu.png"
+			}
+		}
+	}
+	KAM_taun_we = {
+		name = "Taun We"
+		advisor = {
+			slot = political_advisor
+			idea_token = KAM_taun_we_advisor
+			ledger = civilian
+			cost = 150
+			allowed = {
+				original_tag = KAM
+			}
+			traits = {
+				smooth_talking_charmer
+			}
+			ai_will_do = {
+				factor = 1.000
+			}
+		}
+		portraits = {
+			civilian = {
+				small = "gfx/interface/ideas/KAM/Minister_Kaminoan1.png"
+			}
+		}
+	}
+	KAM_ko_sai = {
+		name = "Ko Sai"
+		advisor = {
+			slot = political_advisor
+			idea_token = KAM_ko_sai_advisor
+			ledger = civilian
+			cost = 150
+			allowed = {
+				original_tag = KAM
+			}
+			traits = {
+				fortification_engineer
+			}
+			ai_will_do = {
+				factor = 2.000
+			}
+		}
+		portraits = {
+			civilian = {
+				small="gfx/interface/ideas/KAM/Minister_Kaminoan2.png"
+			}
+		}
+	}
+	KAM_daymont_javand = {
+		name = "Daymont Javand"
+		advisor = {
+			slot = political_advisor
+			idea_token = KAM_daymont_javand_advisor
+			ledger = civilian
+			cost = 150
+			allowed = {
+				original_tag = KAM
+			}
+			traits = {
+				war_industrialist
+			}
+			ai_will_do = {
+				factor = 1.000
+			}
+		}
+		portraits = {
+			civilian = {
+				small="gfx/interface/ideas/Minister_ISBOfficer1.png"
+			}
+		}
+	}
+	KAM_varlo_honall = {
+		name = "Varlo Honall"
+		advisor = {
+			slot = air_chief
+			idea_token = KAM_varlo_honall_advisor
+			ledger = air
+			cost = 150
+			allowed = {
+				original_tag = KAM
+			}
+			traits = {
+				air_chief_ground_support_2
+			}
+			ai_will_do = {
+				factor = 1.000
+			}
+		}
+		portraits = {
+			civilian = {
+				small="gfx/interface/ideas/Minister_Generic_Imp_3.png"
+			}
+		}
+	}
+	KAM_gil = {
+		name = "NA-341"
+		advisor = {
+			slot = air_chief
+			idea_token = KAM_gil_advisor
+			ledger = air
+			cost = 150
+			allowed = {
+				original_tag = KAM
+			}
+			traits = {
+				air_chief_all_weather_2
+			}
+			ai_will_do = {
+				factor = 1.000
+			}
+		}
+		portraits = {
+			civilian = {
+				small="gfx/interface/ideas/Minister_Generic_Tie_Pilot.png"
+			}
+		}
+	}
+	KAM_deng = {
+		name = "TK-1221"
+		advisor = {
+			slot = army_chief
+			idea_token = KAM_deng_advisor
+			ledger = army
+			cost = 150
+			allowed = {
+				original_tag = KAM
+			}
+			traits = {
+				army_chief_planning_1
+			}
+			ai_will_do = {
+				factor = 1.000
+			}
+		}
+		portraits = {
+			civilian = {
+				small="gfx/interface/ideas/Minister_Generic_Stormtrooper_1.png"
+			}
+		}
+	}
+	KAM_cran = {
+		name = "TK-3012"
+		advisor = {
+			slot = high_command
+			idea_token = KAM_cran_advisor
+			ledger = army
+			cost = 150
+			allowed = {
+				original_tag = KAM
+			}
+			traits = {
+				army_logistics_1
+			}
+			ai_will_do = {
+				factor = 1.000
+			}
+		}
+		portraits = {
+			civilian = {
+				small="gfx/interface/ideas/Minister_Generic_Stormtrooper_1.png"
+			}
+		}
+	}
+	KAM_rhugo_berav = {
+		advisor = {
+			slot = theorist
+			idea_token = KAM_rhugo_berav_advisor
+			ledger = army
+			cost = 150
+				allowed = {
+					original_tag = KAM
+				}
+				traits = {
+					military_theorist
+				}
+				ai_will_do = {
+					factor = 2.000
+				}
+		}
+		name = "Rhugo Berav"
+		portraits = {
+			army = {
+				small = "gfx/interface/ideas/Minister_Generic_Imp_7.png"
+			}
+		}
+	}
+	KAM_jaa = {
+		advisor = {
+			slot = theorist
+			idea_token = KAM_jaa_advisor
+			ledger = air
+			cost = 150
+				allowed = {
+					original_tag = KAM
+				}
+				traits = {
+					air_warfare_theorist
+				}
+				ai_will_do = {
+					factor = 1.000
+				}
+		}
+		name = "NA-452"
+		portraits = {
+			army = {
+				small = "gfx/interface/ideas/Minister_Generic_Tie_Pilot.png"
+			}
+		}
+	}
+	KAM_hoan_thamme = {
+		advisor = {
+			slot = theorist
+			idea_token = KAM_hoan_thamme_advisor
+			ledger = navy
+			cost = 150
+				allowed = {
+					original_tag = KAM
+				}
+				traits = {
+					naval_theorist
+				}
+				ai_will_do = {
+					factor = 1.000
+				}
+		}
+		name = "Hoan Thamme"
+		portraits = {
+			army = {
+				small = "gfx/interface/ideas/Minister_Generic_Imp_8.png"
+			}
+		}
+	}
+	KAM_dredar_tillie = {
+		advisor = {
+			slot = navy_chief
+			idea_token = KAM_dredar_tillie_advisor
+			ledger = navy
+			cost = 150
+				allowed = {
+					original_tag = KAM
+				}
+				traits = {
+					navy_chief_commerce_raiding_1
+				}
+				ai_will_do = {
+					factor = 1.000
+				}
+		}
+		name = "Dredar Tillie"
+		portraits = {
+			army = {
+				small = "gfx/interface/ideas/Minister_Generic_Imp_Fem_1.png"
+			}
+		}
+	}
+	KAM_vinor_berenk = {
+		advisor = {
+			slot = high_command
+			idea_token = KAM_vinor_berenk_advisor
+			ledger = navy
+			cost = 150
+				allowed = {
+					original_tag = KAM
+				}
+				traits = {
+					navy_fleet_logistics_1
+				}
+				ai_will_do = {
+					factor = 1.000
+				}
+		}
+		name = "Vinor Berenk"
+		portraits = {
+			army = {
+				small = "gfx/interface/ideas/Minister_Generic_Imp_4.png"
+			}
+		}
+	}
+	KAM_linon_delste = {
+		advisor = {
+			slot = high_command
+			idea_token = KAM_linon_delste_advisor
+			ledger = army
+			cost = 150
+				allowed = {
+					original_tag = KAM
+				}
+				traits = {
+					army_regrouping_2
+				}
+				ai_will_do = {
+					factor = 1.000
+				}
+		}
+		name = "Linon Delste"
+		portraits = {
+			army = {
+				small = "gfx/interface/ideas/Minister_Generic_Imp_7.png"
+			}
+		}
+	}
+}

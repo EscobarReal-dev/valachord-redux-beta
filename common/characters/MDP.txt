@@ -1,0 +1,509 @@
+characters = {	
+	MDP_gar_saxon = {
+		name = "Gar Saxon"
+		country_leader = {
+			ideology = imperial_subtype
+			traits = { unpopular_viceroy_gar }		
+			desc = POLITICS_SAXON_DESC
+		}
+		field_marshal = {
+			traits = { land_clonewars_veteran old_guard harsh_leader trait_reckless jetpack_specialist supercommando }
+			skill = 2
+			attack_skill = 3
+			defense_skill = 2
+			planning_skill = 1
+			logistics_skill = 1
+		}
+		advisor = {
+			slot = army_chief
+			idea_token = MDP_gar_saxon_idea
+			ledger = army
+			cost = 150
+				allowed = {
+					original_tag = MDP
+				}
+				traits = {
+					army_chief_entrenchment_2
+				}
+				ai_will_do = {
+					factor = 10.000
+				}
+		}
+		portraits = {
+			civilian = {
+				large = "gfx/leaders/MDP/Gar_Saxon.png"
+				small = "gfx/interface/ideas/MDP/Minister_Gar.png"
+			}
+		}
+	}
+	MDP_tiber_saxon = {
+		name = "Tiber Saxon"
+		corps_commander = {
+			traits = { career_officer politically_connected jetpack_specialist supercommando }
+			skill = 2
+			attack_skill = 2
+			defense_skill = 3
+			planning_skill = 3
+			logistics_skill = 2
+		}
+		advisor = {
+			slot = army_chief
+			idea_token = MDP_tiber_saxon_idea
+			ledger = army
+			cost = 150
+				allowed = {
+					original_tag = MDP
+				}
+				traits = {
+					army_chief_reform_2
+				}
+				ai_will_do = {
+					factor = 3.000
+				}
+		}
+		portraits = {
+			civilian = {
+				large = "gfx/leaders/MDP/Tiber_Saxon.png"
+				small = "gfx/interface/ideas/MDP/Minister_Tiber.png"
+			}
+		}
+	}
+	MDP_terrinald_screed = {
+		name = "Terrinald Screed"
+		navy_leader = {
+			traits = { battleship_adherent gentlemanly navy_career_officer superior_tactician navy_clonewars_vet emp_admiral }
+			skill = 3
+			attack_skill = 3
+			defense_skill = 2
+			maneuvering_skill = 1
+			coordination_skill = 2
+		}
+		advisor = {
+			slot = navy_chief
+			idea_token = MDP_terrinald_screed_idea
+			ledger = navy
+			cost = 150
+				allowed = {
+					original_tag = MDP
+				}
+				traits = {
+					navy_chief_commerce_raiding_3
+				}
+				ai_will_do = {
+					factor = 5.000
+				}
+		}
+		portraits = {
+			navy = {
+				large = "gfx/leaders/MDP/Screed.png"
+				small = "gfx/interface/ideas/MDP/Minister_Screed.png"
+			}
+		}
+	}
+	MDP_hark = {
+		name = "Hark Ha'rangir"
+		corps_commander = {
+			traits = { trait_cautious infantry_leader supercommando ambusher desert_fox }
+			skill = 2
+			attack_skill = 3
+			defense_skill = 2
+			planning_skill = 3
+			logistics_skill = 1
+		}
+		advisor = {
+			slot = high_command
+			idea_token = MDP_hark_idea
+			ledger = army
+			cost = 150
+				allowed = {
+					original_tag = MDP
+				}
+				available = {
+					has_completed_focus = MDP_promote_old_comrades
+				}
+				traits = {
+					army_infantry_2
+				}
+				ai_will_do = {
+					factor = 3.000
+				}
+		}
+		portraits = {
+			army = {
+				large = "gfx/leaders/MDP/Hark.png"
+				small = "gfx/interface/ideas/MDP/Minister_Hark.png"
+			}
+		}
+	} 
+	MDP_tristan_wren = {
+		name = "Tristan Wren"
+		corps_commander = {
+			traits = { organizer ranger supercommando career_officer  }
+			skill = 2
+			attack_skill = 2
+			defense_skill = 2
+			planning_skill = 2
+			logistics_skill = 1
+		}
+		advisor = {
+			slot = high_command
+			idea_token = MDP_tristan_wren_idea
+			ledger = army
+			cost = 150
+				allowed = {
+					original_tag = MDP
+				}
+				available = {
+					
+				}
+				traits = {
+					army_regrouping_1
+				}
+				ai_will_do = {
+					factor = 5.000
+				}
+		}
+		portraits = {
+			army = {
+				large = "gfx/leaders/MDP/tristan_wren.png"
+				small = "gfx/interface/ideas/MDP/Minister_Tristan.png"
+			}
+		}
+	} 
+	MDP_isabet_reau = {
+		name = "Isabet Reau"
+		gender = female
+		corps_commander = {
+			traits = { trait_reckless commando urban_assault_specialist land_clonewars_veteran cuyvaldar_sergeant }
+			skill = 2
+			attack_skill = 2
+			defense_skill = 2
+			planning_skill = 2
+			logistics_skill = 1
+		}
+		advisor = {
+			slot = high_command
+			idea_token = MDP_isabet_reau_idea
+			ledger = army
+			cost = 150
+				allowed = {
+					original_tag = MDP
+				}
+				available = {
+					
+				}
+				traits = {
+					army_commando_2
+				}
+				ai_will_do = {
+					factor = 6.000
+				}
+		}
+		portraits = {
+			army = {
+				large = "gfx/leaders/MDP/Isabet_Reau.png"
+				small = "gfx/interface/ideas/MDP/Minister_Isabet.png"
+			}
+		}
+	} 
+	MDP_swart_swifto = {
+		name = "Swart Swifto"
+		corps_commander = {
+			traits = { harsh_leader cavalry_leader old_guard cuyvaldar_sergeant }
+			skill = 2
+			attack_skill = 2
+			defense_skill = 1
+			planning_skill = 1
+			logistics_skill = 2
+		}
+		advisor = {
+			slot = high_command
+			idea_token = MDP_swart_swifto_idea
+			ledger = army
+			cost = 150
+				allowed = {
+					original_tag = MDP
+				}
+				traits = {
+					army_cavalry_1
+				}
+				ai_will_do = {
+					factor = 2.000
+				}
+		}
+		portraits = {
+			civilian = {
+				large = "gfx/leaders/MDP/Swart_Swifto.png"
+				small = "gfx/interface/ideas/MDP/Minister_Swifto.png"
+			}
+		}
+	}
+	MDP_jarkyc_oyubaat = {
+		name = "Jarkyc Oyu'baat"
+		corps_commander = {
+			traits = { trait_reckless desert_fox trickster expert_improviser }
+			skill = 1
+			attack_skill = 2
+			defense_skill = 1
+			planning_skill = 2
+			logistics_skill = 3
+		}
+		advisor = {
+			slot = high_command
+			idea_token = MDP_jarkyc_oyubaat_idea
+			ledger = army
+			cost = 150
+				allowed = {
+					original_tag = MDP
+				}
+				traits = {
+					army_logistics_1
+				}
+				ai_will_do = {
+					factor = 2.000
+				}
+		}
+		portraits = {
+			civilian = {
+				large = "gfx/leaders/MDP/Jarkyc_Oyubaat.png"
+				small = "gfx/interface/ideas/MDP/Minister_Jarkyc.png"
+			}
+		}
+	}
+	MDP_hayar_oyubaat = {
+		name = "Hayar Oyu'baat"
+		navy_leader = {
+			traits = { seawolf emp_commander }
+			skill = 1
+			attack_skill = 1
+			defense_skill = 2
+			maneuvering_skill = 1
+			coordination_skill = 2
+		}
+		advisor = {
+			slot = high_command
+			idea_token = MDP_hayar_oyubaat_idea
+			ledger = navy
+			cost = 150
+				allowed = {
+					original_tag = MDP
+				}
+				traits = {
+					navy_anti_submarine_1
+				}
+				ai_will_do = {
+					factor = 2.000
+				}
+		}
+		portraits = {
+			civilian = {
+				large = "gfx/leaders/MDP/Hayar_Oyubaat.png"
+				small = "gfx/interface/ideas/MDP/Minister_Hayar.png"
+			}
+		}
+	}
+	MDP_kilnstrider = {
+		name = "Kilnstrider"
+		navy_leader = {
+			traits = { flight_deck_manager fighter_director bold air_controller emp_admiral }
+			skill = 3
+			attack_skill = 3
+			defense_skill = 1
+			maneuvering_skill = 4
+			coordination_skill = 2
+		}
+		advisor = {
+			slot = air_chief
+			idea_token = MDP_kilnstrider_advisor
+			ledger = air
+			cost = 150
+			allowed = {
+				original_tag = MDP
+			}
+			traits = {
+				air_chief_safety_2
+			}
+			ai_will_do = {
+				factor = 4.000
+			}
+		}
+		portraits = {
+			navy = {
+				large = "gfx/leaders/MDP/Kilnstrider.png"
+				small = "gfx/interface/ideas/MDP/Minister_Kilnstrider.png"
+			}
+		}
+	}
+	MDP_K3M4 = {
+		name = "K-3M4"
+		advisor = {
+			slot = navy_chief
+			idea_token = MDP_K3M4_advisor
+			cost = 150
+			allowed = {
+				original_tag = MDP
+			}
+			available = {
+				has_completed_focus = MDP_imperial_droid_analysts
+			}
+			traits = {
+				navy_chief_maneuver_1
+			}
+			ai_will_do = {
+				factor = 1.000
+			}
+		}
+		navy_leader = {
+			skill = 3
+			attack_skill = 3
+			defense_skill = 2
+			maneuvering_skill = 3
+			coordination_skill = 1
+			visible = {
+				has_completed_focus = MDP_imperial_droid_analysts
+			}
+		}
+		portraits = {
+			navy = {
+				small = "gfx/interface/ideas/GENERICS/Minister_KXDroid.png"
+				large = "gfx/leaders/EMP/KXDroid.png"
+			}
+		}
+	}
+	MDP_anaximand_holt = {
+		name = "Anaximand Holt"
+		advisor = {
+			slot = political_advisor
+			idea_token = MDP_anaximand_holt_advisor
+			ledger = civilian
+			allowed = {
+				original_tag = MDP
+			}
+			traits = {
+				baron_of_terror
+			}
+			available = {
+				has_completed_focus = MDP_deploy_loyle_officers
+			}
+			ai_will_do = {
+				factor = 5.000
+			}
+		}
+		portraits = {
+			civilian = {
+				large = "gfx/leaders/MDP/Anaximand_Holt.png"
+				small = "gfx/interface/ideas/MDP/Minister_Anaximand.png"
+			}
+		}
+	}
+	MDP_baliar_syne = {
+		name = "Baliar Syne"
+		advisor = {
+			slot = political_advisor
+			idea_token = MDP_baliar_syne_advisor
+			ledger = civilian
+			allowed = {
+				original_tag = MDP
+			}
+			traits = {
+				fortification_armchair_general
+			}
+			available = {
+				has_completed_focus = MDP_deploy_loyle_officers
+			}
+			ai_will_do = {
+				factor = 4.000
+			}
+		}
+		portraits = {
+			civilian = {
+				large = "gfx/leaders/MDP/Baliar_Syne.png"
+				small = "gfx/interface/ideas/MDP/Minister_Syne.png"
+			}
+		}
+	}
+	MDP_moff_gideon = {
+		name = "Gideon"
+		advisor = {
+			slot = political_advisor
+			idea_token = MDP_moff_gideon_advisor
+			ledger = army
+			allowed = {
+				original_tag = MDP
+			}
+			traits = {
+				technocrat
+			}
+			available = {
+				has_completed_focus = MDP_deploy_loyle_officers
+			}
+			ai_will_do = {
+				factor = 1.000
+			}
+		}
+		portraits = {
+			civilian = {
+				large = "gfx/leaders/MDP/Moff_Gideon.png"
+				small = "gfx/interface/ideas/MDP/Minister_Gideon.png"
+			}
+		}
+	}
+	MDP_DTF16 = {
+		name = "DT-F16"
+		gender = female
+		advisor = {
+			slot = high_command
+			idea_token = MDP_DTF16_advisor
+			ledger = army
+			allowed = {
+				original_tag = MDP
+			}
+			traits = {
+				army_commando_3
+			}
+			available = {
+				has_completed_focus = MDP_deploy_loyle_officers
+			}
+			ai_will_do = {
+				factor = 5.000
+			}
+		}
+		portraits = {
+			navy = {
+				small = "gfx/interface/ideas/SCA/Minister_Death_Trooper.png"
+				large = "gfx/leaders/MDP/Death_Trooper.png"
+			}
+		}
+	}
+	MDP_Y3PO = {
+		name = "Y-3PO"
+		advisor = {
+			slot = political_advisor
+			idea_token = MDP_Y3P0_advisor
+			ledger = civilian
+			cost = 150
+			allowed = {
+				original_tag = MDP
+			}
+			traits = {
+				droid_trait
+			}
+			ai_will_do = {
+				factor = 0.500
+			}
+		}
+		portraits = {
+			civilian = {
+				small = "gfx/interface/ideas/Minister_3PO-8.png"
+			}
+		}
+	}
+	MDP_broken_leadership = {
+		name = "Broken Leadership"
+		portraits = {
+			civilian = {
+				large = "gfx/leaders/MDP/Broken_Leadership.png"
+			}
+		}
+	}
+}

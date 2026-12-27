@@ -1,0 +1,34 @@
+state={
+	id=232
+	name="STATE_232"
+
+	state_category = metropolis
+
+		resources = {
+		aluminium = 30
+		steel = 5
+		}
+
+	history={
+		owner = ORA
+		add_core_of = THG
+
+		buildings = {
+			infrastructure = 4
+			industrial_complex = 1
+			arms_factory = 4
+
+		}
+
+		victory_points = {
+			12971 15
+		}
+
+	}
+	provinces={
+		12961 12971 12974 12963 12964 12970 12965 12966 12967
+	}
+	manpower=1269817
+	buildings_max_level_factor=1.000
+	local_supplies=0.000
+}

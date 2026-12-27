@@ -1,0 +1,757 @@
+add_namespace = alderaan
+
+country_event = {
+	id = alderaan.1
+	title = alderaan.1.t
+	desc = alderaan.1.d
+	picture = GFX_event_valachord_event_17
+	
+	is_triggered_only = yes
+	
+	option = {
+		trigger = {
+			NOT = {
+				OR = {
+					tag = KAR
+					#tag = CRL
+					tag = RYL
+				}
+			}
+		}
+		name = alderaan.1.a
+		
+		if = {
+			limit = {
+				tag = VIR
+				has_war = yes
+			}
+			ALD = {
+				add_to_war = {
+					targeted_alliance = VIR
+					enemy = VIE
+					hostility_reason = asked_to_join
+				}
+			}
+		}
+		
+		every_state = {
+			limit = {
+				is_core_of = PREV
+			}
+			add_core_of = ALD
+		}
+		
+		ALD = {
+			annex_country = {
+				target = PREV
+				transfer_troops = yes
+			}
+			country_event = {
+				id = alderaan.2
+			}
+		}
+		THIS = {
+			every_unit_leader = {
+				set_nationality = ALD
+				#set_nationality = {
+				#	target_country = ALD
+				#	character = PREV
+				#}
+			}
+		}
+		if = {
+			limit = {
+				tag = CHA
+			}
+			CHA_mon_mothma = {
+				set_nationality = ALD
+			}
+		}
+		if = {
+			limit = {
+				tag = MAS
+			}
+			MAS_nower_jebel = {
+				set_nationality = ALD
+			}
+		}
+		
+		if = {
+			limit = {
+				is_ai = no
+			}
+			ALD = {
+				change_tag_from = THIS
+			}
+		}
+		ai_chance = {
+			base = 100
+			modifier = {
+				factor = 0
+				tag = KOT
+			}
+		}
+	}
+	option = {
+		name = alderaan.1.b
+		#for debugging with rebel tree
+		if = {
+			limit = {
+				ALD = { is_faction_leader = no }
+			}
+			ALD = { create_faction = "The Alliance to Restore the Republic" }
+		}
+		if = {
+			limit = {
+				tag = CHA
+			}
+			CHA_mon_mothma = {
+				set_nationality = ALD
+			}
+		}
+		ALD = {
+			add_to_faction = ROOT
+			add_ai_strategy = {
+				type = befriend
+				id = ROOT
+				value = 200
+			}
+			add_ai_strategy = {
+				type = alliance
+				id = ROOT
+				value = 200
+			}
+			country_event = {
+				id = alderaan.3
+			}
+		}
+		add_ai_strategy = {
+			type = befriend
+			id = ALD
+			value = 200
+		}
+		add_ai_strategy = {
+			type = alliance
+			id = ALD
+			value = 200
+		}
+		ai_chance = {
+			base = 1
+			modifier = {
+				factor = 100
+				tag = KOT
+			}
+		}
+	}
+	option = {
+		name = alderaan.1.c
+		trigger = {
+			NOT = {
+				OR = {
+					tag = CHA
+				}
+			}
+		}
+		
+		reverse_add_opinion_modifier = {
+			target = ALD
+			modifier = large_decrease
+		}
+		ALD = {
+			country_event = {
+				id = alderaan.4
+			}
+		}
+		ai_chance = {
+			base = 0
+		}
+	}
+}
+
+country_event = {
+	id = alderaan.2
+	title = alderaan.2.t
+	desc = alderaan.2.d
+	picture = GFX_event_valachord_event_17
+	
+	is_triggered_only = yes
+	
+	option = {
+		name = alderaan.2.a
+	}
+}
+
+country_event = {
+	id = alderaan.3
+	title = alderaan.3.t
+	desc = alderaan.3.d
+	picture = GFX_event_valachord_event_17
+	
+	is_triggered_only = yes
+	
+	option = {
+		name = alderaan.3.a
+	}
+}
+
+country_event = {
+	id = alderaan.4
+	title = alderaan.4.t
+	desc = alderaan.4.d
+	picture = GFX_event_valachord_event_17
+	
+	is_triggered_only = yes
+	
+	option = {
+		name = alderaan.4.a
+	}
+}
+
+country_event = {
+	id = alderaan.5
+	title = alderaan.5.t
+	desc = alderaan.5.d
+	picture = GFX_event_valachord_event_17
+	
+	is_triggered_only = yes
+	
+	option = {
+		name = alderaan.5.a
+	}
+}
+
+news_event = {
+	id = alderaan.6
+	title = alderaan.6.t
+	desc = alderaan.6.d
+	picture = GFX_event_princess_on_lothal
+	
+	is_triggered_only = yes
+	
+	option = {
+		name = alderaan.6.a
+	}
+}
+
+country_event = {
+	id = alderaan.7
+	title = alderaan.7.t
+	desc = alderaan.7.d
+	picture = GFX_report_event_rebel_meeting
+	
+	is_triggered_only = yes
+	
+	#Yes
+	option = {
+		name = alderaan.7.a
+		MAS = {		
+			reverse_add_opinion_modifier = {
+				target = ALD
+				modifier = medium_increase
+			}
+			retire_country_leader = yes
+			add_country_leader_role = {
+				character = MAS_massassi_council
+				promote_leader = yes
+				country_leader = {
+					ideology = republican_subtype
+					traits = {  }
+				}
+			}
+			custom_effect_tooltip = mas_loses_dodonna_tt
+		}
+		hidden_effect = {
+			ALD = {
+				country_event = {
+					id = alderaan.8
+				}
+			}
+			MAS = {
+				set_nationality = {
+					target_country = ALD
+					character = MAS_jan_dodonna
+				}
+				
+				add_ai_strategy = {
+					type = befriend
+					id = ALD
+					value = 200
+				}
+				add_ai_strategy = {
+					type = alliance
+					id = ALD
+					value = 200
+				}
+			}
+		}
+		
+		ai_chance = {
+			factor = 1
+		}
+	}
+	
+	#No
+	option = {
+		name = alderaan.7.b
+		MAS = {			
+			reverse_add_opinion_modifier = {
+				target = ALD
+				modifier = large_decrease
+			}
+		}
+		hidden_effect = {
+			ALD = {
+				country_event = {
+					id = alderaan.9
+				}
+			}
+		}
+		ai_chance = {
+			factor = 1
+		}
+	}
+}
+#Request Jan Dodonna - Success!
+country_event = {
+	id = alderaan.8
+	title = alderaan.8.t
+	desc = alderaan.8.d
+	picture = GFX_report_event_jan_dodonna
+	
+	is_triggered_only = yes
+	
+	#Yes
+	option = {
+		name = alderaan.8.a
+		activate_advisor = MAS_jan_dodonna_advisor
+		add_to_faction = MAS
+	}
+}
+#Request Jan Dodonna - Denied!
+country_event = {
+	id = alderaan.9
+	title = alderaan.9.t
+	desc = alderaan.9.d
+	picture = GFX_report_event_rebel_meeting
+	
+	is_triggered_only = yes
+	
+	#Yes
+	option = {
+		name = alderaan.9.a
+		ALD = {
+			add_advisor_role = {
+				character = ALD_raddus
+				activate = yes
+				advisor = {
+					slot = navy_chief
+					cost = 150
+					idea_token = ALD_raddus_advisor
+					traits = {
+						the_hammer
+					}
+				}
+			}
+			hidden_effect = {
+				activate_advisor = ALD_raddus_advisor
+			}
+		}
+	}
+}
+#Raddus
+country_event = {
+	id = alderaan.10
+	title = alderaan.10.t
+	desc = alderaan.10.d
+	picture = GFX_event_valachord_admiral_raddus_join
+	
+	is_triggered_only = yes
+	
+	#Yes
+	option = {
+		name = alderaan.10.a
+		ALD = {
+			add_advisor_role = {
+				character = ALD_raddus
+				activate = yes
+				advisor = {
+					slot = navy_chief
+					cost = 150
+					idea_token = ALD_raddus_advisor
+					traits = {
+						the_hammer
+					}
+				}
+			}
+		}
+	}
+}
+
+#Audience with Saw
+country_event = {
+	id = alderaan.11
+	title = alderaan.11.t
+	desc = alderaan.11.d
+	picture = GFX_event_valachord_meeting_with_saw
+	
+	is_triggered_only = yes
+	
+	#Embrace
+	option = {
+		name = alderaan.11.a
+		complete_national_focus = ALD_embrace_partisans_methods
+		set_country_flag = partisans_embraced
+	}
+	#Condemn
+	option = {
+		name = alderaan.11.b
+		complete_national_focus = ALD_condemn_radicals
+		set_country_flag = partisans_condemned
+	}
+}
+#Partisans event
+country_event = {
+	id = alderaan.12
+	title = alderaan.12.t
+	desc = alderaan.12.d
+	picture = GFX_event_valachord_meeting_with_saw
+	
+	is_triggered_only = yes
+	
+	#Yes
+	option = {
+		name = alderaan.12.a
+	}
+}
+#Embrace or Condemn return event
+country_event = {
+	id = alderaan.13
+	title = alderaan.13.t
+	desc = alderaan.13.d
+	picture = GFX_event_valachord_meeting_with_saw
+	
+	is_triggered_only = yes
+	
+	#Embrace
+	option = {
+		name = alderaan.13.a
+		complete_national_focus = ALD_embrace_partisans_methods
+		set_country_flag = partisans_embraced
+	}
+	#Condemn
+	option = {
+		name = alderaan.13.b
+		complete_national_focus = ALD_condemn_radicals
+		set_country_flag = partisans_condemned
+	}
+}
+#Swap Neglected Military or remove it?
+country_event = {
+	id = alderaan.14
+	title = alderaan.14.t
+	desc = alderaan.14.d
+	picture = GFX_report_event_rebel_meeting
+	
+	is_triggered_only = yes
+	
+	#Swap
+	option = {
+		name = alderaan.14.a
+		swap_ideas = {
+			remove_idea = neglected_military
+			add_idea = only_the_best
+		}
+	}
+	#Remove
+	option = {
+		name = alderaan.14.b
+		remove_ideas = neglected_military
+	}
+}
+
+#Confront Imperial Senate
+country_event = {
+	id = alderaan.15
+	title = alderaan.15.t
+	desc = alderaan.15.d
+	picture = GFX_report_event_generic_imperial_senate
+	
+	is_triggered_only = yes
+	
+	option = {
+		name = alderaan.15.a
+		hidden_effect = {
+			EMP = {
+				country_event = {
+					id = alderaan.16
+					days = 3
+				}
+			}
+		}
+	}
+}
+#Imperial Event
+country_event = {
+	id = alderaan.16
+	title = alderaan.16.t
+	desc = alderaan.16.d
+	picture = GFX_generic_senate
+	
+	is_triggered_only = yes
+	
+	#Cover It Up
+	option = {
+		name = alderaan.16.a
+		add_political_power = -150
+		add_power_balance_value = {
+			id = EMP_power_balance
+			value = -0.05
+		}
+		hidden_effect = {
+			ALD = {
+				country_event = {
+					id = alderaan.17
+					days = 3
+				}
+			}
+		}
+	}
+	
+	#Do Nothing
+	option = {
+		name = alderaan.16.b
+		add_power_balance_value = {
+			id = EMP_power_balance
+			value = -0.35
+		}
+		add_stability = -0.10
+		hidden_effect = {
+			EMP = {
+				country_event = {
+					id = alderaan.18
+					days = 3
+				}
+			}
+			news_event = {
+				id = valachord.13
+				days = 3
+			}
+		}
+	}
+}
+#Alderaan Return Event (Covered Up)
+country_event = {
+	id = alderaan.17
+	title = alderaan.17.t
+	desc = alderaan.17.d
+	picture = GFX_report_event_generic_imperial_senate
+	
+	is_triggered_only = yes
+	
+	option = {
+		name = alderaan.17.a
+	}
+}
+#Alderaan Return Event (Success)
+country_event = {
+	id = alderaan.18
+	title = alderaan.18.t
+	desc = alderaan.18.d
+	picture = GFX_report_event_generic_imperial_senate
+	
+	is_triggered_only = yes
+	
+	option = {
+		name = alderaan.18.a
+	}
+}
+
+#Envoy to Mon Cala
+country_event = {
+	id = alderaan.19
+	title = alderaan.19.t
+	desc = alderaan.19.d
+	picture = GFX_report_event_rebel_meeting
+	
+	is_triggered_only = yes
+	
+	option = {
+		name = alderaan.19.a
+		hidden_effect = {
+			ALD = {
+				country_event = {
+					id = alderaan.20
+					days = 3
+					random_days = 7
+				}
+			}
+		}
+	}
+}
+#Negotiations Successful
+country_event = {
+	id = alderaan.20
+	title = alderaan.20.t
+	desc = alderaan.20.d
+	picture = GFX_event_valachord_event_17
+	
+	is_triggered_only = yes
+	
+	#Hero
+	option = {
+		name = alderaan.20.a
+		set_global_flag = mon_cala_ship_thing
+		hidden_effect = {
+			if = {
+				limit = {
+					NOT = { has_tech = basic_ship_hull_heavy }
+				}
+				create_equipment_variant = {
+					name = "MC75 Star Cruiser"
+					type = ship_hull_heavy_2
+					allow_without_tech = yes
+					name_group = ALD_BB_MONCALA
+					parent_version = 0
+					modules = {
+						fixed_ship_battery_slot = ship_heavy_battery_2
+						fixed_ship_anti_air_slot = ship_anti_air_2
+						fixed_ship_fire_control_system_slot = ship_fire_control_system_2
+						fixed_ship_radar_slot = ship_radar_2
+						fixed_ship_engine_slot = heavy_ship_engine_2
+						fixed_ship_secondaries_slot = dp_ship_secondaries_1
+						fixed_ship_armor_slot = ship_armor_bb_2
+						front_1_custom_slot = ship_anti_air_2
+						mid_1_custom_slot = ship_airplane_launcher_1
+						mid_2_custom_slot = ship_airplane_launcher_1
+						rear_1_custom_slot = ship_heavy_battery_2
+					}
+				}
+			}
+			else = {
+				create_equipment_variant = {
+					name = "MC75 Star Cruiser"
+					type = ship_hull_heavy_2
+					name_group = ALD_BB_MONCALA
+					parent_version = 0
+					modules = {
+						fixed_ship_battery_slot = ship_heavy_battery_2
+						fixed_ship_anti_air_slot = ship_anti_air_2
+						fixed_ship_fire_control_system_slot = ship_fire_control_system_2
+						fixed_ship_radar_slot = ship_radar_2
+						fixed_ship_engine_slot = heavy_ship_engine_2
+						fixed_ship_secondaries_slot = dp_ship_secondaries_1
+						fixed_ship_armor_slot = ship_armor_bb_2
+						front_1_custom_slot = ship_anti_air_2
+						mid_1_custom_slot = ship_airplane_launcher_1
+						mid_2_custom_slot = ship_airplane_launcher_1
+						rear_1_custom_slot = ship_heavy_battery_2
+					}
+				}
+			}
+		}
+	}
+}
+
+#Destruction of Alderaan
+country_event = {
+	id = alderaan.21
+	hidden = yes
+	
+	is_triggered_only = yes
+	
+	immediate = {
+		random_list = {
+			25 = {
+				
+			}
+			75 = {
+				set_country_flag = ald_raymus_dieded
+			}
+		}
+		random_list = {
+			15 = {
+				
+			}
+			85 = {
+				set_country_flag = bail_organa_dieded
+			}
+		}
+		ALD = {
+			country_event = {
+				id = alderaan.22
+			}
+		}
+	}
+	
+	#Hero
+	option = {
+		name = alderaan.21.a
+		
+		
+	}
+}
+
+#Destruction of Alderaan
+country_event = {
+	id = alderaan.22
+	title = alderaan.22.t
+	desc = alderaan.22.d
+	picture = GFX_report_event_alderaan_kaboom
+	
+	is_triggered_only = yes
+	
+	#Hero
+	option = {
+		name = alderaan.22.a
+		
+		custom_effect_tooltip = ald_generics_die_tt
+		hidden_effect = {
+			retire_character = ALD_Cariso_Smadis
+			retire_character = ALD_Leland_Chee
+			retire_character = ALD_Toshma_Jefkin
+		}
+		if = {
+			limit = {
+				has_country_flag = ald_raymus_dieded
+			}
+			custom_effect_tooltip = raymus_antilles_dies_tt
+			hidden_effect = {
+				retire_character = ALD_Raymus_Antilles
+			}
+		}
+		if = {
+			limit = {
+				has_country_flag = bail_organa_dieded
+			}
+			retire_character = ALD_Bail_Organa
+			
+			if = {
+				limit = {
+					OR = {
+						NOT = { has_completed_focus = REB_establish_provisional_council }
+						has_completed_focus = REB_bail_organa_of_ald
+					}
+				}
+				add_country_leader_role = {
+					character = ALD_leia_organa
+					promote_leader = yes
+					country_leader = {
+						ideology = republican_subtype
+						desc = "POLITICS_LEIA_DESC"
+						traits = { inexperienced_monarch }
+					}
+				}
+			}
+			
+			hidden_effect = {
+				mark_focus_tree_layout_dirty = yes
+				if = {
+					limit = {
+						has_completed_focus = REB_bail_organa_of_ald
+					}
+					unlock_national_focus = REB_leia_organa_of_ald
+				}
+			}
+		}
+	}
+}

@@ -1,0 +1,32 @@
+division_template = {
+	name = "Royal Division"
+	#division_names_group = DOR_INF_01
+
+	regiments = {
+		infantry = { x = 0 y = 0 }
+		infantry = { x = 0 y = 1 }
+		infantry = { x = 0 y = 2 }
+		infantry = { x = 1 y = 0 }
+		infantry = { x = 1 y = 1 }
+	}
+}
+
+units = {
+
+	division= {
+		name = "King's Own Infantry Division"
+		location = 12758 # Abaht
+		division_template = "Royal Division"
+		start_experience_factor = 0.8
+		start_equipment_factor = 1.0
+	}	
+	
+	division= {
+		name = "Independent Guard Division"
+		location = 12757 # Eastern Dornea
+		division_template = "Royal Division"
+		start_experience_factor = 0.8
+		start_equipment_factor = 1.0
+	}	
+	
+}

@@ -1,0 +1,20 @@
+state={
+	id=46
+	name="STATE_46"
+	provinces={
+		75 515 568 902 906 1558 1571 
+	}
+	history = {
+		owner = SCA
+		buildings = {
+			infrastructure = 1
+			902 = {
+				naval_base = 1
+			}
+		}
+		victory_points = { 902 5 }
+	}
+	manpower=1
+	state_category=wasteland
+	buildings_max_level_factor=1.000
+}

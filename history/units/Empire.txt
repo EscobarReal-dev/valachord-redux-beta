@@ -1,0 +1,508 @@
+division_template = {
+	name = "Royal Guard"
+	division_names_group = EMP_ROY_01
+
+	regiments = {
+		infantry = { x = 0 y = 0 }
+		infantry = { x = 0 y = 1 }
+		infantry = { x = 0 y = 2 }
+		infantry = { x = 1 y = 0 }
+		infantry = { x = 1 y = 1 }
+		infantry = { x = 1 y = 2 }
+		infantry = { x = 2 y = 0 }
+		infantry = { x = 2 y = 1 }
+	}
+}
+division_template = {
+	name = "Imperial Police"
+	division_names_group = EMP_POL_01
+
+	regiments = {
+		cavalry = { x = 0 y = 0 }
+		cavalry = { x = 0 y = 1 }
+		cavalry = { x = 0 y = 2 }
+		cavalry = { x = 1 y = 0 }
+	}
+	support = {
+		military_police = { x = 0 y = 0 }
+	}
+}
+division_template = {
+	name = "Wet-Weather Legion"
+	division_names_group = EMP_SPE_02
+
+	regiments = {
+		swamptrooper = { x = 0 y = 0 }
+		infantry = { x = 0 y = 1 }
+		swamptrooper = { x = 0 y = 2 }
+		infantry = { x = 1 y = 0 }
+		swamptrooper = { x = 1 y = 1 }
+		infantry = { x = 1 y = 2 }
+		swamptrooper = { x = 2 y = 0 }
+		infantry = { x = 2 y = 1 }
+		swamptrooper = { x = 2 y = 2 }
+	}
+}
+#division_template = {
+#	name = "Underworld Police"
+#	division_names_group = EMP_ARM_01
+#	
+#	is_locked = yes
+#
+#	regiments = {
+#		cavalry = { x = 0 y = 0 }
+#		cavalry = { x = 0 y = 1 }
+#	}
+#	support = {
+#		military_police = { x = 0 y = 0 }
+#		underworld_logistics = { x = 0 y = 1}
+#	}
+#}
+division_template = {
+	name = "Palace Guard"
+	division_names_group = EMP_ROY_01
+
+	regiments = {
+		infantry = { x = 0 y = 0 }
+		infantry = { x = 0 y = 1 }
+		infantry = { x = 0 y = 2 }
+		infantry = { x = 1 y = 0 }
+		infantry = { x = 1 y = 1 }
+		infantry = { x = 1 y = 2 }
+	}
+}
+division_template = {
+	name = "Stormtrooper Legion"
+	division_names_group = EMP_ARM_01
+
+	regiments = {
+		stormtrooper = { x = 0 y = 0 }
+		stormtrooper = { x = 0 y = 1 }
+		stormtrooper = { x = 0 y = 2 }
+		stormtrooper = { x = 1 y = 0 }
+		stormtrooper = { x = 1 y = 1 }
+		stormtrooper = { x = 1 y = 2 }
+		stormtrooper = { x = 2 y = 0 }
+		stormtrooper = { x = 2 y = 1 }
+		stormtrooper = { x = 2 y = 2 }
+	}
+	support = {
+		engineer = { x = 0 y = 0}
+	}
+}
+division_template = {
+	name = "Imperial Regular"
+	division_names_group = EMP_ARM_02
+
+	regiments = {
+		infantry = { x = 0 y = 0 }
+		infantry = { x = 0 y = 1 }
+		infantry = { x = 0 y = 2 }
+		infantry = { x = 1 y = 0 }
+		infantry = { x = 1 y = 1 }
+		infantry = { x = 1 y = 2 }
+		infantry = { x = 2 y = 0 }
+		infantry = { x = 2 y = 1 }
+		infantry = { x = 2 y = 2 }
+	}
+	support = {
+		engineer = { x = 0 y = 0}
+	}
+}
+division_template = {
+	name = "Imperial Garrison"
+	division_names_group = EMP_ARM_03
+
+	regiments = {
+		infantry = { x = 0 y = 0 }
+		infantry = { x = 0 y = 1 }
+		infantry = { x = 0 y = 2 }
+		infantry = { x = 1 y = 0 }
+	}
+}
+division_template = {
+	name = "Stormtrooper Garrison"
+	division_names_group = EMP_ARM_04
+
+	regiments = {
+		stormtrooper = { x = 0 y = 0 }
+		stormtrooper = { x = 0 y = 1 }
+		stormtrooper = { x = 0 y = 2 }
+		stormtrooper = { x = 1 y = 0 }
+	}
+	support = {
+		military_police = { x = 0 y = 0}
+	}
+}
+units = {
+	division= {	# "1era División del Ejaculate"
+		name = "Palpatine's Personal Guards"
+		location = 196 # Aldera City
+		division_template = "Royal Guard"
+		start_experience_factor = 0.1
+		start_equipment_factor = 1.0
+	}
+	division= {	# "1era División del Ejaculate"
+		name = "Palpatine's Reserve Guards"
+		location = 196 # Aldera City
+		division_template = "Royal Guard"
+		start_experience_factor = 0.1
+		start_equipment_factor = 1.0
+	}
+	division= {	# "1era División del Ejaculate"
+		division_name = {
+				is_name_ordered = yes
+				name_order = 1
+		}
+		location = 196 # Aldera City
+		division_template = "Imperial Police"
+		start_experience_factor = 0.1
+		start_equipment_factor = 1.0
+	}
+	division= {	# "1era División del Ejaculate"
+		division_name = {
+				is_name_ordered = yes
+				name_order = 1
+		}
+		location = 383 # Aldera City
+		division_template = "Imperial Police"
+		start_experience_factor = 0.1
+		start_equipment_factor = 1.0
+	}
+	division= {	# "1era División del Ejaculate"
+		division_name = {
+				is_name_ordered = yes
+				name_order = 1
+		}
+		location = 1289 # Aldera City
+		division_template = "Imperial Police"
+		start_experience_factor = 0.1
+		start_equipment_factor = 1.0
+	}
+	division= {
+		division_name = {
+				is_name_ordered = yes
+				name_order = 1
+		}
+		location = 68 # Aldera City
+		division_template = "Imperial Police"
+		start_experience_factor = 0.1
+		start_equipment_factor = 1.0
+	}
+	
+	division= {
+		name = "501st Stormtrooper Legion"
+		location = 1232 # Aldera City
+		division_template = "Stormtrooper Legion"
+		start_experience_factor = 0.3
+		start_equipment_factor = 1.0
+	}
+	division= {
+		division_name = {
+				is_name_ordered = yes
+				name_order = 9
+		}
+		location = 252 # Aldera City
+		division_template = "Stormtrooper Legion"
+		start_experience_factor = 0.1
+		start_equipment_factor = 1.0
+	}
+	division= {
+		division_name = {
+				is_name_ordered = yes
+				name_order = 2
+		}
+		location = 1213 # Aldera City
+		division_template = "Stormtrooper Legion"
+		start_experience_factor = 0.1
+		start_equipment_factor = 1.0
+	}
+	division= {
+		division_name = {
+				is_name_ordered = yes
+				name_order = 12
+		}
+		location = 725 # Aldera City
+		division_template = "Stormtrooper Legion"
+		start_experience_factor = 0.1
+		start_equipment_factor = 1.0
+	}
+	division= {
+		division_name = {
+				is_name_ordered = yes
+				name_order = 23
+		}
+		location = 371 # Aldera City
+		division_template = "Stormtrooper Legion"
+		start_experience_factor = 0.1
+		start_equipment_factor = 1.0
+	}
+	division= {
+		division_name = {
+				is_name_ordered = yes
+				name_order = 2
+		}
+		location = 868 # Aldera City
+		division_template = "Imperial Regular"
+		start_experience_factor = 0.1
+		start_equipment_factor = 1.0
+	}
+	division= {
+		division_name = {
+				is_name_ordered = yes
+				name_order = 4
+		}
+		location = 410 # Aldera City
+		division_template = "Imperial Regular"
+		start_experience_factor = 0.1
+		start_equipment_factor = 1.0
+	}
+	division= {
+		division_name = {
+				is_name_ordered = yes
+				name_order = 27
+		}
+		location = 1128 # Aldera City
+		division_template = "Imperial Regular"
+		start_experience_factor = 0.1
+		start_equipment_factor = 1.0
+	}
+	division= {
+		division_name = {
+				is_name_ordered = yes
+				name_order = 2
+		}
+		location = 1451 # Aldera City
+		division_template = "Imperial Regular"
+		start_experience_factor = 0.1
+		start_equipment_factor = 1.0
+	}
+	division= {
+		division_name = {
+				is_name_ordered = yes
+				name_order = 37
+		}
+		location = 283 # Aldera City
+		division_template = "Stormtrooper Legion"
+		start_experience_factor = 0.1
+		start_equipment_factor = 1.0
+	}
+	division= {
+		division_name = {
+				is_name_ordered = yes
+				name_order = 22
+		}
+		location = 1531 # Aldera City
+		division_template = "Stormtrooper Legion"
+		start_experience_factor = 0.1
+		start_equipment_factor = 1.0
+	}
+	division= {
+		name = "38th (Chasin City) Stormtrooper Garrison"
+		location = 1502 # Aldera City
+		division_template = "Stormtrooper Garrison"
+		start_experience_factor = 0.1
+		start_equipment_factor = 1.0
+	}
+	division= {
+		name = "59th Rangetrooper Garrison"
+		location = 474 # Aldera City
+		division_template = "Stormtrooper Garrison"
+		start_experience_factor = 0.1
+		start_equipment_factor = 1.0
+	}
+	division= {
+		name = "67th (Carida City) Imperial Garrison"
+		location = 1305 # Aldera City
+		division_template = "Imperial Garrison"
+		start_experience_factor = 0.1
+		start_equipment_factor = 1.0
+	}
+	division= {
+		name = "82nd Stormtrooper Garrison"
+		location = 1266 # Aldera City
+		division_template = "Stormtrooper Garrison"
+		start_experience_factor = 0.1
+		start_equipment_factor = 1.0
+	}
+	division= {
+		name = "181st Imperial Garrison"
+		location = 413 # Aldera City
+		division_template = "Imperial Garrison"
+		start_experience_factor = 0.1
+		start_equipment_factor = 1.0
+	}
+	division= {
+		name = "98th Imperial Garrison"
+		location = 1184 # Aldera City
+		division_template = "Imperial Garrison"
+		start_experience_factor = 0.1
+		start_equipment_factor = 0.9
+	}
+	division= {
+		name = "33rd (Aleen) Imperial Garrison"
+		location = 451 # Aldera City
+		division_template = "Imperial Garrison"
+		start_experience_factor = 0.1
+		start_equipment_factor = 1.0
+	}
+	division= {
+		name = "48th (Jygat) Stormtrooper Garrison"
+		location = 1117 # Aldera City
+		division_template = "Stormtrooper Garrison"
+		start_experience_factor = 0.1
+		start_equipment_factor = 1.0
+	}
+	division= {
+		name = "9th (Harnaidan) Stormtrooper Garrison"
+		location = 54 # Aldera City
+		division_template = "Stormtrooper Garrison"
+		start_experience_factor = 0.1
+		start_equipment_factor = 1.0
+	}
+	division= {
+		name = "111th (Vangelis) Stormtrooper Garrison"
+		location = 587 # Aldera City
+		division_template = "Stormtrooper Garrison"
+		start_experience_factor = 0.1
+		start_equipment_factor = 1.0
+	}
+	division= {
+		name = "91st (Muunilist) Stormtrooper Garrison"
+		location = 1094 # Aldera City
+		division_template = "Stormtrooper Garrison"
+		start_experience_factor = 0.1
+		start_equipment_factor = 1.0
+	}
+	division= {
+		name = "8th (Syko) Imperial Garrison"
+		location = 126 # Aldera City
+		division_template = "Imperial Garrison"
+		start_experience_factor = 0.1
+		start_equipment_factor = 1.0
+	}
+	division= {
+		name = "10th (Hajibar) Imperial Garrison"
+		location = 291 # Aldera City
+		division_template = "Imperial Garrison"
+		start_experience_factor = 0.1
+		start_equipment_factor = 1.0
+	}
+	division= {
+		name = "132nd (Emperor's Fist) Stormtrooper Legion"
+		location = 1480 # Aldera City
+		division_template = "Stormtrooper Legion"
+		start_experience_factor = 0.1
+		start_equipment_factor = 1.0
+	}
+	division= {
+		name = "36th (Desert Rat) Imperial Garrison"
+		location = 1464 # Aldera City
+		division_template = "Imperial Garrison"
+		start_experience_factor = 0.1
+		start_equipment_factor = 0.68
+	}
+	division= {
+		name = "13th (Vader's Hellcats) Lavatrooper Garrison"
+		location = 655 # Aldera City
+		division_template = "Stormtrooper Garrison"
+		start_experience_factor = 0.1
+		start_equipment_factor = 1.0
+	}
+	division= {
+		name = "23rd (Fralideja) Lavatrooper Garrison"
+		location = 493 # Aldera City
+		division_template = "Stormtrooper Garrison"
+		start_experience_factor = 0.1
+		start_equipment_factor = 0.82
+	}
+	division= {
+		name = "73rd (Pau City) Stormtrooper Garrison"
+		location = 834 # Aldera City
+		division_template = "Stormtrooper Garrison"
+		start_experience_factor = 0.1
+		start_equipment_factor = 1.0
+	}
+	division= {
+		name = "103rd (Utapau) Imperial Garrison"
+		location = 172 # Aldera City
+		division_template = "Imperial Garrison"
+		start_experience_factor = 0.1
+		start_equipment_factor = 1.0
+	}
+	division= {
+		name = "107th Imperial Garrison"
+		location = 1633 # Aldera City
+		division_template = "Imperial Garrison"
+		start_experience_factor = 0.1
+		start_equipment_factor = 1.0
+	}
+	division= {
+		name = "53rd (Taleucama) Imperial Garrison"
+		location = 898 # Aldera City
+		division_template = "Imperial Garrison"
+		start_experience_factor = 0.1
+		start_equipment_factor = 1.0
+	}
+	division= {
+		name = "41st (Choal) Stormtrooper Garrison"
+		location = 212 # Aldera City
+		division_template = "Stormtrooper Garrison"
+		start_experience_factor = 0.1
+		start_equipment_factor = 0.98
+	}
+	division= {
+		name = "89th Imperial Garrison"
+		location = 440 # Aldera City
+		division_template = "Imperial Garrison"
+		start_experience_factor = 0.1
+		start_equipment_factor = 0.87
+	}
+	division= {
+		name = "171st (Jailbreak) Stormtrooper Garrison"
+		location = 566 # Aldera City
+		division_template = "Stormtrooper Garrison"
+		start_experience_factor = 0.1
+		start_equipment_factor = 1.0
+	}
+	division= {
+		name = "59th Rangetrooper Garrison"
+		location = 474 # Aldera City
+		division_template = "Stormtrooper Garrison"
+		start_experience_factor = 0.1
+		start_equipment_factor = 1.0
+	}
+}
+
+instant_effect = {
+
+	add_equipment_production = {
+		equipment = {
+			type = infantry_equipment_1
+			creator = "EMP"
+		}
+		requested_factories = 3
+		progress = 0.1
+		efficiency = 50
+	}
+	
+	add_equipment_production = {
+		equipment = {
+			type = train_equipment_1
+			creator = "EMP"
+		}
+		requested_factories = 1
+		progress = 0.1
+		efficiency = 50
+	}
+	
+	add_equipment_production = {
+		equipment = {
+			type = support_equipment_1
+			creator = "EMP"
+		}
+		requested_factories = 1
+		progress = 0.1
+		efficiency = 50
+	}
+}

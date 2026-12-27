@@ -1,0 +1,36 @@
+state={
+	id=108
+	name="STATE_108"
+	provinces={
+		5 11 160 224 267 571 764 957 1030 1222 1238 1244 
+	}
+	resources = {
+		steel = 20
+		aluminium = 12
+		chromium = 2
+	}
+	history = {
+		owner = CHA
+		add_core_of = CHA
+		buildings = {
+			infrastructure = 3
+			industrial_complex = 2
+			arms_factory = 2
+			dockyard = 1
+			1030 = {
+				naval_base = 4
+				coastal_bunker = 3
+			}
+			11 = {
+				naval_base = 3
+				coastal_bunker = 2
+			}
+		}
+		victory_points = { 1030 20 }
+		victory_points = { 11 15 }
+		victory_points = { 764 5 }
+	}
+	manpower=24784235
+	state_category=metropolis
+	buildings_max_level_factor=1.000
+}

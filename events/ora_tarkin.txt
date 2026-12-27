@@ -1,0 +1,105 @@
+add_namespace = ora_tarkin
+
+# Disparado pelo foco EMP_rule_by_fear: a Outer Rim decide o destino do Tarkin
+country_event = {
+	id = ora_tarkin.1
+	title = ora_tarkin.1.t
+	desc = ora_tarkin.1.d
+	picture = GFX_report_event_generic_two_imperials
+
+	is_triggered_only = yes
+	fire_only_once = yes
+
+	# mandar o Tarkin para o Imperio
+	option = {
+		name = ora_tarkin.1.a
+		custom_effect_tooltip = ORA_send_tarkin_tt
+		if = {
+			limit = { NOT = { has_country_flag = ORA_mimban_disaster } }
+			custom_effect_tooltip = ORA_kaine_leads_tt
+		}
+		hidden_effect = {
+			retire_character = ORA_wilhuff_tarkin
+			if = {
+				limit = { NOT = { has_country_flag = ORA_mimban_disaster } }
+				add_country_leader_role = {
+					character = ORA_ardus_kaine
+					promote_leader = yes
+					country_leader = {
+						ideology = tarkin_doctrine
+						traits = {  }
+					}
+				}
+			}
+			EMP = {
+				promote_character = EMP_wilhuff_tarkin
+				country_event = { id = ora_tarkin.2 }
+			}
+		}
+		ai_chance = {
+			factor = 3
+		}
+	}
+
+	# ficar com o Tarkin: o Krennic assume o Imperio
+	option = {
+		name = ora_tarkin.1.b
+		custom_effect_tooltip = ORA_keep_tarkin_tt
+		hidden_effect = {
+			if = {
+				limit = { country_exists = SCA }
+				SCA = {
+					retire_character = SCA_orson_krennic
+					promote_character = SCA_bevel_lemelisk
+				}
+			}
+			EMP = {
+				set_country_flag = EMP_krennic_appointed
+				if = {
+					limit = { has_idea = EMP_director_krennic_advisor }
+					deactivate_advisor = EMP_director_krennic_advisor
+				}
+				promote_character = EMP_director_krennic
+				country_event = { id = ora_tarkin.3 }
+			}
+		}
+		ai_chance = {
+			factor = 1
+			# no historico a IA sempre manda o Tarkin
+			modifier = {
+				factor = 0
+				is_historical_focus_on = yes
+			}
+		}
+	}
+}
+
+# Aviso ao Imperio: o Tarkin veio
+country_event = {
+	id = ora_tarkin.2
+	title = ora_tarkin.2.t
+	desc = ora_tarkin.2.d
+	picture = GFX_report_event_generic_coruscant
+
+	is_triggered_only = yes
+	fire_only_once = yes
+
+	option = {
+		name = ora_tarkin.2.a
+	}
+}
+
+# Aviso ao Imperio: o Tarkin ficou, Krennic assume
+country_event = {
+	id = ora_tarkin.3
+	title = ora_tarkin.3.t
+	desc = ora_tarkin.3.d
+	picture = GFX_report_event_generic_coruscant
+
+	is_triggered_only = yes
+	fire_only_once = yes
+
+	option = {
+		name = ora_tarkin.3.a
+	}
+}

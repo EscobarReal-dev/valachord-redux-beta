@@ -1,0 +1,45 @@
+soundeffect = {
+	name = tie_idle
+	falloff = "falloff_airplane_light"
+	loop = yes
+	random_sound_when_looping = no
+	sounds = {
+		sound = tie_idle_01
+		sound = tie_idle_02
+		sound = tie_idle_03
+		sound = tie_idle_04
+	}
+	max_audible = 5
+	max_audible_behaviour = fail
+	volume_random_offset = { -0.05 0.08}
+	is3d = yes
+	volume = 0.8
+}
+soundeffect = {
+	name = tie_fire
+	falloff = "falloff_100"
+	sounds = {
+		sound = tie_fire_01
+		sound = tie_fire_02
+	} 
+	max_audible = 5
+	max_audible_behaviour = fail
+	volume_random_offset = { -0.05 0.05}
+	is3d = yes
+	volume = 0.5
+}
+soundeffect = {
+	name = tie_crash
+	falloff = "falloff_100"
+	sounds = {
+		sound = EMP_tie_crash_01
+		sound = EMP_tie_crash_02
+		sound = EMP_tie_crash_03
+		sound = EMP_tie_crash_04
+	} 
+	max_audible = 3
+	max_audible_behaviour = fail
+	playbackrate_random_offset = { -2.0 2.0 }
+	is3d = yes
+	volume = 0.45
+}

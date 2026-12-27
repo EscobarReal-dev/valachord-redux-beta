@@ -1,0 +1,1842 @@
+characters = {
+	EMP_sheev_palpatine = {
+		name = "Sheev Palpatine"
+		portraits = {
+			civilian = {
+				large = "gfx/leaders/EMP/Sheev_Palpatine.png"
+				small = GFX_idea_sheev_palpatine
+			}
+		}
+		country_leader = {
+			desc = "POLITICS_EMPEROR_DESC"
+			ideology = imperial_subtype
+			traits = { the_emperor }
+		}
+	}
+	EMP_darth_vader = {
+		name = "Darth Vader"
+		field_marshal = {
+			traits = { harsh_leader trait_reckless invader infantry_leader sith land_clonewars_veteran red_lightsaber }
+			skill = 5
+			attack_skill = 4
+			defense_skill = 4
+			planning_skill = 3
+			logistics_skill = 3
+		}
+		advisor = {
+			slot = army_chief
+			idea_token = EMP_darth_vader_advisor
+			ledger = army
+			cost = 250
+				allowed = {
+					tag = EMP
+				}
+				traits = {
+					sith_lorde_advisor
+				}
+				ai_will_do = {
+					factor = 1.000
+				}
+		}
+		portraits = {
+			army = {
+				small="gfx/interface/ideas/EMP/Minister_DarthVader.png"
+				large="gfx/leaders/EMP/Darth_Vader.png"
+			}
+		}
+	}
+	
+	EMP_wilhuff_tarkin = {
+		name = "Wilhuff Tarkin"
+		advisor = {
+			slot = political_advisor
+			idea_token = EMP_wilhuff_tarkin_advisor
+			ledger = civilian
+			cost = 150
+				allowed = {
+					original_tag = EMP
+				}
+				traits = {
+					autocratic_imperialist
+				}
+				available = {
+					NOT = {
+						has_country_leader = {
+							character = EMP_wilhuff_tarkin
+						}
+					}
+				}
+				visible = {
+					NOT = {
+						has_country_leader = {
+							character = EMP_wilhuff_tarkin
+						}
+					}
+				}
+				ai_will_do = {
+					factor = 25.000
+				}
+		}
+		country_leader = {
+			ideology = tarkin_doctrine
+			traits = { autocratic_imperialist }
+			
+			desc = "POLITICS_TARKIN_DESC"
+		}
+		portraits = {
+			navy = {
+				small="gfx/interface/ideas/EMP/Minister_Tarkin.png"
+			}
+			civilian = {
+				large = "gfx/leaders/EMP/Wilhuff_Tarkin.png"
+			}
+		}
+	}
+	
+	EMP_cassio_tagge = {
+		name = "Cassio Tagge"
+		corps_commander = {
+			traits = { politically_connected career_officer inflexible_strategist skilled_staffer }
+			skill = 4
+			attack_skill = 2
+			defense_skill = 3
+			planning_skill = 4
+			logistics_skill = 3
+		}
+		advisor = {
+			slot = army_chief
+			idea_token = EMP_cassio_tagge_advisor
+			ledger = army
+			cost = 150
+				allowed = {
+					original_tag = EMP
+				}
+				traits = {
+					army_chief_offensive_3
+				}
+				ai_will_do = {
+					factor = 1.000
+				}
+		}
+		portraits = {
+			army = {
+				small = "gfx/interface/ideas/EMP/Minister_Tagge.png"
+				large = "gfx/leaders/EMP/Cassio_Tagge.png"
+			}
+		}
+	}
+	
+	EMP_thrawn = {
+		name = "Thrawn"
+		country_leader = {
+			ideology = imperial_subtype
+			traits = { autocratic_imperialist }
+			
+			desc = POLITICS_THRAWN_DESC
+		}
+		navy_leader = {
+			traits = { superior_tactician navy_career_officer gunnery_expert emp_commodore }
+			skill = 5
+			attack_skill = 4
+			defense_skill = 3
+			maneuvering_skill = 4
+			coordination_skill = 4
+			legacy_id = 1
+		}
+		advisor = {
+			slot = navy_chief
+			idea_token = EMP_thrawn
+			ledger = navy
+			cost = 250
+				allowed = {
+					original_tag = EMP
+				}
+				available = {
+					NOT = { has_character_flag = EMP_thrawn_space_whales }
+				}
+				traits = {
+					accomplished_tactician
+				}
+				ai_will_do = {
+					factor = 1.000
+				}
+		}
+		portraits = {
+			navy = {
+				large = "gfx/leaders/EMP/Thrawn.png"
+				small = "gfx/interface/ideas/EMP/Minister_Thrawn.png"
+			}
+			civilian = {
+				large = "gfx/leaders/EMP/Thrawn_Grand_Admiral.png"
+			}
+		}
+	}
+	
+	EMP_demetrius_zaarin = {
+		name = "Demetrius Zaarin"
+		navy_leader = {
+			traits = { superior_tactician aviation_enthusiast emp_grand_admiral }
+			skill = 4
+			attack_skill = 4
+			defense_skill = 4
+			maneuvering_skill = 3
+			coordination_skill = 3
+		}
+		advisor = {
+			slot = air_chief
+			idea_token = EMP_demetrius_zaarin_advisor
+			ledger = navy
+			cost = 150
+				allowed = {
+					original_tag = EMP
+				}
+				traits = {
+					master_fighter_architect
+				}
+				ai_will_do = {
+					factor = 1.000
+				}
+		}
+		portraits = {
+			navy = {
+				small = "gfx/interface/ideas/EMP/Minister_Zaarin.png"
+				large = "gfx/leaders/EMP/demetrius_zaarin.png"
+			}
+		}
+	}
+
+	EMP_martio_batch = {
+		name = "Martio Batch"
+		navy_leader = {
+			traits = { politically_connected craven air_controller aviation_enthusiast emp_grand_admiral }
+			skill = 2
+			attack_skill = 1
+			defense_skill = 2
+			maneuvering_skill = 2
+			coordination_skill = 1
+			visible = {
+				has_completed_focus = EMP_project_stygium
+			}
+		}
+		advisor = {
+			slot = air_chief
+			idea_token = EMP_martio_batch_advisor
+			ledger = air
+			cost = 150
+				allowed = {
+					original_tag = EMP
+				}
+				traits = {
+					the_invisible_admiral
+				}
+				available = {
+					has_completed_focus = EMP_project_stygium
+				}
+				ai_will_do = {
+					factor = 3.000
+				}
+		}
+		portraits = {
+			navy = {
+				small = "gfx/interface/ideas/EMP/Minister_Martio.png"
+				large = "gfx/leaders/EMP/Martio_Batch.png"
+			}
+		}
+	}
+	
+	EMP_osvald_teshik = {
+		name = "Osvald Teshik"
+		navy_leader = {
+			traits = { gentlemanly naval_lineage superior_tactician defender_of_the_core emp_grand_admiral }
+			skill = 4
+			attack_skill = 3
+			defense_skill = 4
+			maneuvering_skill = 2
+			coordination_skill = 3
+		}
+		advisor = {
+			slot = high_command
+			idea_token = EMP_osvald_teshik
+			ledger = navy
+			cost = 150
+				allowed = {
+					original_tag = EMP
+				}
+				traits = {
+					lord_protector_of_the_core
+				}
+				ai_will_do = {
+					factor = 8.000
+				}
+		}
+		portraits = {
+			navy = {
+				large = "gfx/leaders/EMP/Osvald_Teshik.png"
+				small = "gfx/interface/ideas/EMP/Minister_DefenderOfTheCore.png"
+			}
+		}
+	}
+
+	#look at this ruffian!
+	EMP_rufaan_tigellinus  = {
+		name = "Rufaan Tigellinus"
+		navy_leader = {
+			traits = { navy_media_personality politically_connected spotter caustic_personality emp_grand_admiral }
+			skill = 4
+			attack_skill = 4
+			defense_skill = 3
+			maneuvering_skill = 4
+			coordination_skill = 3
+		}
+		advisor = {
+			slot = political_advisor
+			idea_token = EMP_rufaan_tigellinus
+			allowed = {
+				original_tag = EMP
+			}
+			traits = {
+				uniformed_aristocrat
+			}
+			ai_will_do = {
+				factor = 4
+			}
+		}
+		portraits = {
+			navy = {
+				large = "gfx/leaders/EMP/Rufaan_Tigellinus.png"
+				small = "gfx/interface/ideas/EMP/Minister_Tigellinus.png"
+			}
+		}
+	}
+	
+	EMP_pellaeon = {
+		name = "Gilad Pellaeon"
+		navy_leader = {
+			traits = { career_officer old_guard_navy navy_clonewars_veteran emp_captain }
+			skill = 3
+			attack_skill = 3
+			defense_skill = 3
+			maneuvering_skill = 2
+			coordination_skill = 4
+		}
+		advisor = {
+			slot = navy_chief
+			idea_token = EMP_pellaeon_advisor
+			ledger = navy
+			cost = 150
+				allowed = {
+					original_tag = EMP
+				}
+				traits = {
+					navy_chief_maneuver_3
+				}
+				ai_will_do = {
+					factor = 1.000
+				}
+		}
+		portraits = {
+			navy = {
+				small = "gfx/interface/ideas/EMP/Minister_Pellaeon.png"
+				large = "gfx/leaders/EMP/Gilad_Pellaeon.png"
+			}
+		}
+	}
+	
+	EMP_director_krennic = {
+		name = "Orson Krennic"
+		country_leader = {
+			ideology = technocracy
+			traits = { imperial_architect }		
+			desc = POLITICS_KRENNIC_DESC
+		}
+		advisor = {
+			slot = political_advisor
+			idea_token = EMP_director_krennic_advisor
+			ledger = civilian
+			cost = 150
+				available = {
+					NOT = {
+						has_country_leader = {
+							character = EMP_director_krennic
+						}
+					}
+					OR = {
+						ROOT = {
+							owns_state = 167
+						}
+						any_country = {
+							owns_state = 167
+							is_subject_of = ROOT
+						}
+					}
+					has_completed_focus = EMP_directors_command
+				}
+				traits = {
+					imperial_architect
+				}
+				ai_will_do = {
+					factor = 10.000
+				}
+		}
+		portraits = {
+			civilian = {
+				large = "gfx/leaders/EMP/Orson_Krennic.png"
+				small = "gfx/interface/ideas/EMP/Minister_Orson_Krennic.png"
+			}
+		}
+	}
+
+	EMP_galen_erso = {
+		name = "Galen Erso"
+		advisor = {
+			slot = theorist
+			idea_token = EMP_galen_erso_advisor
+			ledger = civilian
+			cost = 150
+				allowed = {
+					original_tag = EMP
+				}
+				available = {
+					OR = {
+						ROOT = {
+							owns_state = 167
+						}
+						any_country = {
+							owns_state = 167
+							is_subject_of = ROOT
+						}
+					}
+					NOT = { has_country_flag = galen_captured_or_killed }
+					has_completed_focus = EMP_project_celestial_power
+				}
+				traits = {
+					crystallographer
+				}
+				ai_will_do = {
+					factor = 1.000
+				}
+		}
+		portraits = {
+			army = {
+				small = "gfx/interface/ideas/EMP/Minister_Galen.png"
+			}
+		}
+	}
+
+	EMP_kendal_ozzel = {
+		name = "Kendal Ozzel"
+		navy_leader = {
+			traits = { battleship_adherent craven navy_clonewars_veteran politically_connected emp_commodore }
+			skill = 2
+			attack_skill = 2
+			defense_skill = 2
+			maneuvering_skill = 1
+			coordination_skill = 1
+		}
+		advisor = {
+			slot = high_command
+			idea_token = EMP_kendal_ozzel_advisor
+			ledger = navy
+			cost = 150
+				allowed = {
+					original_tag = EMP
+				}
+				traits = {
+					by_the_book_officer
+				}
+				ai_will_do = {
+					factor = 2.000
+				}
+		}
+		portraits = {
+			navy = {
+				small = "gfx/interface/ideas/EMP/Minister_Ozzel.png"
+				large = "gfx/leaders/EMP/Kendal_Ozzel.png"
+			}
+		}
+	}
+	
+	EMP_blitzer_hassk = {
+		name = "Blitzer Harrsk"
+		navy_leader = {
+			traits = { superior_tactician battleship_adherent ironside navy_career_officer emp_captain }
+			skill = 3
+			attack_skill = 3
+			defense_skill = 2
+			maneuvering_skill = 2
+			coordination_skill = 3
+		}
+		advisor = {
+			slot = navy_chief
+			idea_token = EMP_blitzer_hassk_advisor
+			ledger = navy
+			cost = 150
+				allowed = {
+					original_tag = EMP
+				}
+				traits = {
+					navy_amphibious_assault_2
+				}
+				ai_will_do = {
+					factor = 1.000
+				}
+		}
+		portraits = {
+			navy = {
+				small = "gfx/interface/ideas/EMP/Minister_Harssk1.png"
+				large = "gfx/leaders/EMP/Blitzer_Harssk.png"
+			}
+		}
+	}
+
+	EMP_treuten_teradoc = {
+		name = "Treuten Teradoc"
+		navy_leader = {
+			traits = { naval_lineage fleet_protector navy_career_officer emp_captain }
+			skill = 3
+			attack_skill = 3
+			defense_skill = 2
+			maneuvering_skill = 3
+			coordination_skill = 2
+		}
+		advisor = {
+			slot = high_command
+			idea_token = EMP_treuten_teradoc_advisor
+			ledger = navy
+			cost = 150
+				allowed = {
+					original_tag = EMP
+				}
+				traits = {
+					navy_screen_2
+				}
+				ai_will_do = {
+					factor = 4.000
+				}
+		}
+		portraits = {
+			navy = {
+				small = "gfx/interface/ideas/EMP/Minister_Treuten.png"
+				large = "gfx/leaders/EMP/Treuten_Teradoc.png"
+			}
+		}
+	}
+
+	EMP_octavian_grant = {
+		name = "Octavian Grant"
+		navy_leader = {
+			traits = { fleet_protector ironside safety_first craven emp_grand_admiral }
+			skill = 4
+			attack_skill = 3
+			defense_skill = 2
+			maneuvering_skill = 2
+			coordination_skill = 3
+		}
+		advisor = {
+			slot = navy_chief
+			idea_token = EMP_octavian_grant_advisor
+			ledger = navy
+			cost = 150
+				allowed = {
+					original_tag = EMP
+				}
+				traits = {
+					navy_chief_decisive_battle_3
+				}
+				ai_will_do = {
+					factor = 1.000
+				}
+		}
+		portraits = {
+			navy = {
+				small = "gfx/interface/ideas/EMP/Minister_Octavian.png"
+				large = "gfx/leaders/EMP/Octavian_Grant.png"
+			}
+		}
+	}
+	
+	EMP_rae_sloane = {
+		name = "Rae Sloane"
+		gender = female
+		navy_leader = {
+			traits = { navy_career_officer bold emp_captain }
+			skill = 3
+			attack_skill = 2
+			defense_skill = 2
+			maneuvering_skill = 3
+			coordination_skill = 3
+		}
+		advisor = {
+			slot = high_command
+			idea_token = EMP_rae_sloane_advisor
+			ledger = navy
+			cost = 150
+				allowed = {
+					original_tag = EMP
+				}
+				traits = {
+					cunning_career_officer
+				}
+				ai_will_do = {
+					factor = 3.000
+				}
+		}
+		portraits = {
+			navy = {
+				small = "gfx/interface/ideas/EMP/Minister_Sloane.png"
+				large = "gfx/leaders/EMP/Rae_Sloane.png"
+			}
+		}
+	}
+	
+	EMP_garrick_versio = {
+		name = "Garrick Versio"
+		navy_leader = {
+			traits = { navy_career_officer navy_clonewars_veteran emp_commodore }
+			skill = 2
+			attack_skill = 2
+			defense_skill = 2
+			maneuvering_skill = 1
+			coordination_skill = 1
+			visible = {
+				has_completed_focus = EMP_inferno_squad
+			}
+		}
+		advisor = {
+			slot = political_advisor
+			idea_token = EMP_garrick_versio_advisor
+			ledger = civilian
+			cost = 150
+				allowed = {
+					original_tag = EMP
+				}
+				available = {
+					has_completed_focus = EMP_inferno_squad
+				}
+				traits = {
+					inferno_squad_architect
+				}
+				ai_will_do = {
+					factor = 1.000
+				}
+		}
+		portraits = { 
+			navy = {
+				large = "gfx/leaders/EMP/Garrick_Versio.png"
+			}
+			civilian = {
+				small = "gfx/interface/ideas/EMP/Minister_Versio.png"
+			}
+		}
+	}
+	
+	EMP_pter_thanas = {
+		name = "Pter Thanas"
+		navy_leader = {
+			traits = { rebel_sympathizer destroyer_leader silent_hunter emp_commodore }
+			skill = 2
+			attack_skill = 2
+			defense_skill = 2
+			maneuvering_skill = 1
+			coordination_skill = 1
+		}
+		advisor = {
+			slot = high_command
+			idea_token = EMP_pter_thanas_advisor
+			ledger = navy
+			cost = 150
+				allowed = {
+					original_tag = EMP
+				}
+				traits = {
+					navy_screen_3
+				}
+				ai_will_do = {
+					factor = 3.000
+				}
+		}
+		portraits = {
+			navy = {
+				large = "gfx/leaders/EMP/Pter_Thanas.png"
+				small = "gfx/interface/ideas/EMP/Minister_Pter.png"
+			}
+		}
+	}
+	
+	EMP_tiaan_jerjerrod = {
+		name = "Tiaan Jerjerrod"
+		advisor = {
+			slot = political_advisor
+			idea_token = EMP_tiaan_jerjerrod_advisor
+			ledger = civilian
+			cost = 150
+				allowed = {
+					original_tag = EMP
+				}
+				available = {
+					has_completed_focus = EMP_revive_project_stardust
+				}				
+				traits = {
+					imperial_architect
+				}
+				ai_will_do = {
+					factor = 1.000
+				}
+				visible = {
+					has_completed_focus = EMP_revive_project_stardust
+				}
+		}
+		portraits = {
+			civilian = {
+				small = "gfx/interface/ideas/EMP/Minister_Jerjerrod.png"
+			}
+		}
+	}
+	
+	EMP_nils_tenant = {
+		name = "Nils Tenant"
+		navy_leader = {
+			traits = { navy_clonewars_veteran tarkinist_officer emp_admiral }
+			skill = 3
+			attack_skill = 2
+			defense_skill = 1
+			maneuvering_skill = 2
+			coordination_skill = 3
+		}
+		advisor = {
+			slot = high_command
+			idea_token = EMP_nils_tenant_advisor
+			ledger = navy
+			cost = 150
+				allowed = {
+					original_tag = EMP
+				}
+				traits = {
+					navy_naval_air_defense_2
+				}
+				ai_will_do = {
+					factor = 2.000
+				}
+		}
+		portraits = {
+			army = {
+				large = "gfx/leaders/EMP/Nils_Tenant.png"
+				small = "gfx/interface/ideas/EMP/Minister_Nilstenant.png"
+			}
+		}
+	}
+	
+	EMP_conan_antonio_motti = {
+		name = "Conan Antonio Motti"
+		navy_leader = {
+			traits = { naval_lineage politically_connected tarkinist_officer emp_admiral }
+			skill = 4
+			attack_skill = 3
+			defense_skill = 2
+			maneuvering_skill = 2
+			coordination_skill = 3
+		}
+		advisor = {
+			slot = high_command
+			idea_token = EMP_conan_antonio_motti_advisor
+			ledger = navy
+			cost = 150
+				allowed = {
+					original_tag = EMP
+				}
+				traits = {
+					admiraltys_star
+				}
+				ai_will_do = {
+					factor = 7.000
+				}
+		}
+		portraits = {
+			navy = {
+				small = "gfx/interface/ideas/EMP/Minister_Motti.png"
+				large = "gfx/leaders/EMP/Conan_Antonio_Motti.png"
+			}
+		}
+	}
+	
+	EMP_wullf_yularen = {
+		name = "Wullf Yularen"
+		country_leader = {
+			ideology = imperial_subtype
+			traits = { resolute_wullf }
+			
+			desc = POLITICS_YULAREN_DESC
+		}
+		advisor = {
+			slot = political_advisor
+			idea_token = EMP_wullf_yularen_advisor
+			ledger = military
+			cost = 150
+				allowed = {
+					original_tag = EMP
+				}
+				traits = {
+					resolute_wullf_advisor
+				}
+				available = {
+					NOT = {
+						has_country_leader = {
+							character = EMP_wullf_yularen
+						}
+					}
+				}
+				visible = {
+					NOT = {
+						has_country_leader = {
+							character = EMP_wullf_yularen
+						}
+					}
+				}
+				ai_will_do = {
+					factor = 1.000
+				}
+		}
+		portraits = {
+			army = {
+				small = "gfx/interface/ideas/EMP/Minister_Yularen.png"
+			}
+			civilian = {
+				large = "gfx/leaders/EMP/Wullf_Yularen.png"
+			}
+		}
+	}
+	
+	EMP_firmus_piett = {
+		name = "Firmus Piett"
+		navy_leader = {
+			traits = { caustic_personality gentlemanly emp_captain }
+			skill = 4
+			attack_skill = 2
+			defense_skill = 4
+			maneuvering_skill = 4
+			coordination_skill = 3
+		}
+		advisor = {
+			slot = navy_chief
+			idea_token = EMP_firmus_piett_advisor
+			ledger = navy
+			cost = 150
+				allowed = {
+					original_tag = EMP
+				}
+				traits = {
+					navy_chief_reform_2
+				}
+				ai_will_do = {
+					factor = 1.000
+				}
+		}
+		portraits = {
+			navy = {
+				large = "gfx/leaders/EMP/Firmus_Piett.png"
+				small = "gfx/interface/ideas/EMP/Minister_Piett.png"
+			}
+		}
+	}
+	
+	EMP_siward_cass = {
+		name = "Siward Cass"
+		corps_commander = {
+			traits = { infantry_officer trait_cautious old_guard tarkinist_officer }
+			skill = 2
+			attack_skill = 2
+			defense_skill = 2
+			planning_skill = 2
+			logistics_skill = 2
+		}
+		advisor = {
+			slot = army_chief
+			idea_token = EMP_siward_cass_advisor
+			ledger = army
+			cost = 150
+				allowed = {
+					original_tag = EMP
+				}
+				traits = {
+					army_chief_planning_1
+				}
+				ai_will_do = {
+					factor = 1.000
+				}
+		}
+		portraits = {
+			army = {
+				large = "gfx/leaders/EMP/Siward_Cass.png"
+				small = "gfx/interface/ideas/EMP/Minister_Cass.png"
+			}
+		}
+	}
+	
+	EMP_Malcor_Brashin = {
+		name = "Malcor Brashin"
+		corps_commander = {
+			traits = { tarkinist_officer land_clonewars_veteran engineer_officer old_guard }
+			skill = 2
+			attack_skill = 2
+			defense_skill = 3
+			planning_skill = 2
+			logistics_skill = 2
+		}
+		advisor = {
+			slot = army_chief
+			idea_token = EMP_malchor_brashin_advisor
+			ledger = army
+			
+				allowed = {
+					tag = EMP
+				}
+				traits = {
+					army_chief_entrenchment_2
+				}
+				ai_will_do = {
+					factor = 1.000
+				}
+		}
+		portraits = {
+			army = {
+				large = "gfx/leaders/EMP/Malcor_Brashin.png"
+				small = "gfx/interface/ideas/EMP/Minister_Brashin.png"
+			}
+		}
+	}
+	
+	EMP_lorth_needa = {
+		name = "Lorth Needa"
+		#navy_leader = {
+		#	traits = { politically_connected emp_commander }
+		#	skill = 2
+		#	attack_skill = 3
+		#	defense_skill = 2
+		#	maneuvering_skill = 2
+		#	coordination_skill = 3
+		#}
+		portraits = {
+			navy = {
+				large = "gfx/leaders/EMP/Lorth_Needa.png"
+				small = "gfx/interface/ideas/EMP/Minister_Needa.png"
+			}
+		}
+	}
+	
+	EMP_maximillian_veers = {
+		name = "Maximillian Veers"
+		corps_commander = {
+			traits = { armor_officer panzer_leader career_officer tarkinist_officer naval_invader }
+			skill = 3
+			attack_skill = 3
+			defense_skill = 1
+			planning_skill = 2
+			logistics_skill = 2
+		}
+		advisor = {
+			slot = high_command
+			idea_token = EMP_maximillian_veers_advisor
+			ledger = army
+			cost = 150
+				allowed = {
+					original_tag = EMP
+				}
+				traits = {
+					army_armored_3
+				}
+				ai_will_do = {
+					factor = 15.000
+				}
+		}
+		portraits = {
+			army = {
+				large = "gfx/leaders/EMP/Maximilian_Veers.png"
+				small = "gfx/interface/ideas/EMP/Minister_Veers.png"
+			}
+		}
+	}
+
+	EMP_freja_covell = {
+		name = "Freja Covell"
+		corps_commander = {
+			traits = { armor_officer engineer_officer career_officer }
+			skill = 2
+			attack_skill = 2
+			defense_skill = 1
+			planning_skill = 2
+			logistics_skill = 2
+		}
+		portraits = {
+			army = {
+				large = "gfx/leaders/EMP/Freja_Covell.png"
+				small = "gfx/interface/ideas/EMP/Minister_Freja.png"
+			}
+		}
+	}
+	
+	EMP_moradmin_bast = {
+		name = "Moradmin Bast"
+		corps_commander = {
+			traits = { trait_cautious organizer tarkinist_officer }
+			skill = 3
+			attack_skill = 3
+			defense_skill = 1
+			planning_skill = 2
+			logistics_skill = 2
+		}
+		advisor=  {
+			slot = army_chief
+			idea_token = EMP_moradmin_bast_advisor
+			ledger = army
+			cost = 150
+				allowed = {
+					original_tag = EMP
+				}
+				traits = {
+					army_chief_maneuver_2
+				}
+				ai_will_do = {
+					factor = 1.000
+				}
+		}
+		portraits = {
+			army = {
+				large = "gfx/leaders/EMP/Moradmin_Bast.png"
+				small = "gfx/interface/ideas/EMP/Minister_Bast.png"
+			}
+		}
+	}
+
+	EMP_titus_klev = {
+		name = "Titus Klev"
+		#corps_commander = {
+		#	traits = { career_officer skilled_staffer tarkinist_officer }
+		#	skill = 2
+		#	attack_skill = 2
+		#	defense_skill = 2
+		#	planning_skill = 3
+		#	logistics_skill = 2
+		#}
+		advisor=  {
+			slot = high_command
+			idea_token = EMP_titus_klev_advisor
+			ledger = army
+			cost = 150
+				allowed = {
+					original_tag = EMP
+				}
+				traits = {
+					army_regrouping_1
+				}
+				ai_will_do = {
+					factor = 1.000
+				}
+		}
+		portraits = {
+			army = {
+				large = "gfx/leaders/EMP/Titus_Klev.png"
+				small = "gfx/interface/ideas/EMP/Minister_Klev.png"
+			}
+		}
+	}
+	
+	EMP_mas_amedda = {
+		name = "Mas Amedda"
+		advisor = {
+			slot = political_advisor
+			idea_token = EMP_moff_gideon
+			ledger = army
+				allowed = {
+					original_tag = EMP
+				}
+				traits = {
+					grand_vizier
+				}
+				available = {
+					
+				}
+				ai_will_do = {
+					factor = 1.000
+				}
+		}
+		portraits = {
+			civilian = {
+				small = "gfx/interface/ideas/EMP/Minister_Mashole.png"
+			}
+		}
+	}
+
+	EMP_dorja = {
+		name = "Dorja"
+		#navy_leader = {
+		#	traits = { craven caustic_personality naval_lineage emp_commander }
+		#	skill = 2
+		#	attack_skill = 2
+		#	defense_skill = 1
+		#	maneuvering_skill = 3
+		#	coordination_skill = 3
+		#}
+		portraits = {
+			navy = {
+				large = "gfx/leaders/EMP/Dorja.png"
+				small = "gfx/interface/ideas/EMP/Minister_Dorja.png"
+			}
+		}
+	}
+	
+	EMP_jhared_montferrat = {
+		name = "Jhared Montferrat"
+		navy_leader = {
+			traits = { navy_career_officer caustic_personality ironside cuts_corners emp_commander }
+			skill = 3
+			attack_skill = 3
+			defense_skill = 1
+			maneuvering_skill = 2
+			coordination_skill = 2
+		}
+		portraits = {
+			navy = {
+				large = "gfx/leaders/EMP/Jhared_Montferrat.png"
+				small = "gfx/interface/ideas/EMP/Minister_Montferrat.png"
+			}
+		}
+	}
+	
+	EMP_brendol_hux = {
+		name = "Brendol Hux"
+		corps_commander = {
+			traits = { tarkinist_officer }
+			skill = 1
+			attack_skill = 1
+			defense_skill = 1
+			planning_skill = 1
+			logistics_skill = 1
+		}
+		portraits = {
+			navy = {
+				large = "gfx/leaders/EMP/Brendol_Hux.png"
+				small = "gfx/interface/ideas/EMP/Minister_Hux.png"
+			}
+		}
+	}
+	
+	EMP_grand_inquisitor = {
+		name = "Grand Inquisitor"
+		corps_commander = {
+			traits = { harsh_leader organizer red_lightsaber politically_connected sith }
+			skill = 3
+			attack_skill = 3
+			defense_skill = 2
+			planning_skill = 3
+			logistics_skill = 2
+			visible = {
+				has_completed_focus = EMP_results_of_project_harvester
+			}
+		}	
+		advisor=  {
+			slot = army_chief
+			idea_token = EMP_grand_inquisitor_advisor
+			ledger = army
+			cost = 150
+				allowed = {
+					original_tag = EMP
+				}
+				available = {
+					has_completed_focus = EMP_results_of_project_harvester
+				}
+				traits = {
+					grand_inquisitor
+				}
+				ai_will_do = {
+					factor = 6.000
+				}
+		}
+		portraits = {
+			army = {
+				large = "gfx/leaders/EMP/Grand_Inquisitor.png"
+				small = "gfx/interface/ideas/EMP/Minister_Grand_Inquisitor.png"
+			}
+		}
+	}
+	
+	EMP_kanchar = {
+		name = "Kanchar"
+		corps_commander = {
+			traits = { tarkinist_officer harsh_leader infantry_officer }
+			skill = 2
+			attack_skill = 1
+			defense_skill = 2
+			planning_skill = 2
+			logistics_skill = 1
+		}
+		advisor=  {
+			slot = high_command
+			idea_token = EMP_kanchar_advisor
+			ledger = army
+			cost = 150
+				allowed = {
+					original_tag = EMP
+				}
+				traits = {
+					army_concealment_1
+				}
+				ai_will_do = {
+					factor = 3.000
+				}
+		}
+		portraits = {
+			navy = {
+				large = "gfx/leaders/EMP/Kan_named_Char.png"
+				small = "gfx/interface/ideas/EMP/Minister_Finguh.png"
+			}
+		}
+	}
+	
+	EMP_crix_madine = {
+		name = "Crix Madine"
+		corps_commander = {
+			traits = { commando infantry_officer rebel_sympathizer }
+			skill = 3
+			attack_skill = 3
+			defense_skill = 2
+			planning_skill = 4
+			logistics_skill = 2
+		}
+		advisor = {
+			slot = high_command
+			idea_token = EMP_crix_madine_advisor
+			ledger = army
+			cost = 150
+				allowed = {
+					original_tag = EMP
+				}
+				traits = {
+					army_commando_3
+				}
+				ai_will_do = {
+					factor = 4.000
+				}
+		}
+		portraits = {
+			army = {
+				small = "gfx/interface/ideas/EMP/Minister_Crix.png"
+				large = "gfx/leaders/EMP/Crix_Madine.png"
+			}
+		}
+	}
+	
+	EMP_trech_molock = {
+		name = "Trech Molock"
+		corps_commander = {
+			traits = { cavalry_officer politically_connected tarkinist_officer }
+			skill = 2
+			attack_skill = 2
+			defense_skill = 2
+			planning_skill = 3
+			logistics_skill = 1
+		}
+		advisor = {
+			slot = army_chief
+			idea_token = EMP_trech_molock_advisor
+			ledger = army
+				allowed = {
+					original_tag = EMP
+				}
+				traits = {
+					army_chief_organizational_1
+				}
+				ai_will_do = {
+					factor = 1.000
+				}
+		}
+		portraits = {
+			army = {
+				small = "gfx/interface/ideas/EMP/Minister_Molock.png"
+				large = "gfx/leaders/EMP/Trech_Molock.png"
+			}
+		}
+	}
+	
+	EMP_tessala_corvae = {
+		name = "Tessala Corvae"
+		corps_commander = {
+			traits = { armor_officer combined_arms_expert harsh_leader }
+			skill = 2
+			attack_skill = 2
+			defense_skill = 2
+			planning_skill = 2
+			logistics_skill = 1
+		}
+		advisor = {
+			slot = high_command
+			idea_token = EMP_tessala_corvae_advisor
+			ledger = army
+			cost = 150
+				allowed = {
+					original_tag = EMP
+				}
+				traits = {
+					army_CombinedArms_2
+				}
+				ai_will_do = {
+					factor = 3.000
+				}
+		}
+		portraits = {
+			army = {
+				small = "gfx/interface/ideas/EMP/Minister_Tessala.png"
+				large = "gfx/leaders/EMP/Tessala_Corvae.png"
+			}
+		}
+	}
+	
+	EMP_rom_mohc = {
+		name = "Rom Mohc"
+		corps_commander = {
+			traits = { old_guard land_clonewars_veteran politically_connected }
+			skill = 3
+			attack_skill = 3
+			defense_skill = 3
+			planning_skill = 2
+			logistics_skill = 1
+		}
+		advisor = {
+			slot = high_command
+			idea_token = EMP_rom_mohc_advisor
+			ledger = army
+			cost = 150
+				allowed = {
+					original_tag = EMP
+				}
+				available = {
+					has_completed_focus = EMP_project_umbra_legion
+				}
+				traits = {
+					dark_trooper_architect
+				}
+				ai_will_do = {
+					factor = 5.000
+				}
+		}
+		portraits = {
+			army = {
+				small = "gfx/interface/ideas/EMP/Minister_Rohm.png"
+				large = "gfx/leaders/EMP/Rohm_Moc.png"
+			}
+		}
+	}
+
+	EMP_paltr_carvin = {
+		name = "Paltr Carvin"
+		#corps_commander = {
+		#	traits = { politically_connected career_officer tarkinist_officer }
+		#	skill = 2
+		#	attack_skill = 1
+		#	defense_skill = 2
+		#	planning_skill = 2
+		#	logistics_skill = 1
+		#}
+		advisor = {
+			slot = political_advisor
+			idea_token = EMP_paltr_carvin_advisor
+			ledger = army
+			cost = 150
+				allowed = {
+					original_tag = EMP
+				}
+				traits = {
+					political_manipulator
+				}
+				ai_will_do = {
+					factor = 1.000
+				}
+		}
+		portraits = {
+			army = {
+				small = "gfx/interface/ideas/EMP/Minister_Paltr.png"
+				large = "gfx/leaders/EMP/Paltr_Carvin.png"
+			}
+		}
+	}
+
+	EMP_evir_derricote = {
+		name = "Evir Derricote"
+		#corps_commander = {
+		#	traits = { politically_connected engineer_officer tarkinist_officer }
+		#	skill = 2
+		#	attack_skill = 1
+		#	defense_skill = 1
+		#	planning_skill = 2
+		#	logistics_skill = 2
+		#}
+		advisor = {
+			slot = political_advisor
+			idea_token = EMP_evir_derricote_advisor
+			ledger = army
+			cost = 150
+				allowed = {
+					original_tag = EMP
+				}
+				traits = {
+					portly_genetic_engineer
+				}
+				ai_will_do = {
+					factor = 1.000
+				}
+		}
+		portraits = {
+			army = {
+				small = "gfx/interface/ideas/EMP/Minister_Chili.png"
+				large = "gfx/leaders/EMP/evir_derricote.png"
+			}
+		}
+	}
+	
+
+	EMP_gonkatine = {
+		name = "Gonkatine"
+		advisor = {
+			slot = political_advisor
+			idea_token = EMP_Gonkatine_advisor
+			ledger = civilian
+			cost = 25
+			allowed = {
+				original_tag = EMP
+			}
+			traits = {
+				gonkatine
+			}
+		}
+		portraits = {
+			civilian = {
+				small = "gfx/interface/ideas/EMP/Minister_Gonkatine.png"
+			}
+		}
+	}
+	
+	EMP_ysanne_isard = {
+		name = "Ysanne Isard"
+		gender = female
+		advisor = {
+			slot = political_advisor
+			idea_token = EMP_ysanne_isard_advisor
+			ledger = army
+			allowed = {
+				original_tag = EMP
+			}
+			available = {
+				has_country_flag = isard_patricide
+			}
+			traits = {
+				director_of_imp_intelligence
+			}
+			visible = {
+				has_country_flag = isard_patricide
+			}
+		}
+		portraits = {
+			civilian = {
+				large = "gfx/leaders/EMP/Ysanne Isard.png"
+				small = "gfx/interface/ideas/EMP/Minister_Ysanne.png"
+			}
+		}
+	}
+	EMP_armand_isard = {
+		name = "Armand Isard"
+		advisor = {
+			slot = political_advisor
+			idea_token = EMP_armand_isard_advisor
+			ledger = army
+			allowed = {
+				original_tag = EMP
+			}
+			traits = {
+				shadow_director
+			}
+			available = {
+				NOT = {
+					has_country_flag = isard_patricide
+				}
+			}
+		}
+		portraits = {
+			civilian = {
+				large = "gfx/leaders/EMP/Armand_Isard.png"
+				small = "gfx/interface/ideas/EMP/Minister_Armand.png"
+			}
+		}
+	}
+	EMP_ars_dangor = {
+		name = "Ars Dangor"
+		advisor = {
+			slot = political_advisor
+			idea_token = EMP_ars_dangor_advisor
+			ledger = civilian
+			cost = 200
+			allowed = {
+				original_tag = EMP
+			}
+			traits = {
+				emperors_voice
+			}
+			available = {
+				has_completed_focus = EMP_ars_dangor
+			}
+		}
+		portraits = {
+			civilian = {
+				large = "gfx/leaders/EMP/Ars_Dangnor.png"
+				small = "gfx/interface/ideas/EMP/Minister_Ars_Dangor.png"
+			}
+		}
+	}
+	EMP_sate_pestage = {
+		name = "Sate Pestage"
+		advisor = {
+			slot = political_advisor
+			idea_token = EMP_sate_pestage_advisor
+			ledger = civilian
+			cost = 200
+			allowed = {
+				original_tag = EMP
+			}
+			traits = {
+				taciturn_servant
+			}
+			available = {
+				
+			}
+		}
+		portraits = {
+			civilian = {
+				large = "gfx/leaders/EMP/Sate_Prestage.png"
+				small = "gfx/interface/ideas/EMP/Minister_Sate_Prestage.png"
+			}
+		}
+	}
+	EMP_sim_aloo = {
+		name = "Sim Aloo"
+		advisor = {
+			slot = political_advisor
+			idea_token = EMP_sim_aloo_advisor
+			ledger = civilian
+			allowed = {
+				original_tag = EMP
+			}
+			traits = {
+				captain_of_industry
+			}
+		}
+		portraits = {
+			civilian = {
+				small = "gfx/interface/ideas/EMP/Minister_Aloo.png"
+			}
+		}
+	}
+	EMP_kren_blista = {
+		name = "Kren Blista-Vanee"
+		advisor = {
+			slot = political_advisor
+			idea_token = EMP_kren_blista_advisor
+			ledger = civilian
+			allowed = {
+				original_tag = EMP
+			}
+			traits = {
+				national_propagandist
+			}
+		}
+		portraits = {
+			civilian = {
+				small = "gfx/interface/ideas/EMP/Minister_Blista-Vanee.png"
+			}
+		}
+	}
+	EMP_janus_greejatus = {
+		name = "Janus Greejatus"
+		advisor = {
+			slot = political_advisor
+			idea_token = EMP_janus_greejatus_advisor
+			ledger = civilian
+			cost = 200
+			allowed = {
+				original_tag = EMP
+			}
+			traits = {
+				xenophobic_thug
+			}
+		}
+		portraits = {
+			civilian = {
+				small = "gfx/interface/ideas/EMP/Minister_Greejatus.png"
+			}
+		}
+	}
+	EMP_giddean_danu = {
+		name = "Giddean Danu"
+		advisor = {
+			slot = political_advisor
+			idea_token = EMP_giddean_danu_advisor
+			ledger = civilian
+			allowed = {
+				original_tag = EMP
+			}
+			traits = {
+				kuat_representative
+			}
+			available = {
+				
+			}
+		}
+		portraits = {
+			civilian = {
+				small = "gfx/interface/ideas/EMP/Minister_Giddean_Danu.png"
+			}
+		}
+	}
+	EMP_sly_moore = {
+		name = "Sly Moore"
+		gender = female
+		advisor = {
+			slot = political_advisor
+			idea_token = EMP_sly_moore_advisor
+			ledger = civilian
+			allowed = {
+				original_tag = EMP
+			}
+			traits = {
+				princess_of_terror
+			}
+			available = {
+				has_completed_focus = EMP_sly_moore_focus
+			}
+		}
+		portraits = {
+			civilian = {
+				small="gfx/interface/ideas/EMP/Minister_Sly_Moore.png"
+			}
+		}
+	}
+	EMP_bin_essada = {
+		name = "Bin Essada"
+		advisor = {
+			slot = political_advisor
+			idea_token = EMP_bin_essada_advisor
+			ledger = civilian
+			cost = 150
+			allowed = {
+				original_tag = EMP
+			}
+			traits = {
+				cowardly_exploiter
+			}
+		}
+		portraits = {
+			civilian = {
+				large = "gfx/leaders/EMP/Bin_Essada.png"
+				small = "gfx/interface/ideas/EMP/Minister_Bin.png"
+			}
+		}
+	}
+	EMP_iden_versio = {
+		name = "Iden Versio"
+		gender = female
+		portraits = {
+			army = {
+				large = "gfx/leaders/EMP/Iden_Versio.png"
+				small = "gfx/interface/ideas/EMP/Minister_Iden.png"
+			}
+		}
+	}
+	
+	#######################################
+	####### 	GENERIC	ADVISORS	#######
+	#######################################
+
+	EMP_R2Q5 = {
+		name = "R2-Q5"
+		advisor = {
+			slot = air_chief
+			idea_token = EMP_R2Q5_advisor
+			ledger = air
+			cost = 150
+			allowed = {
+				original_tag = EMP
+			}
+			traits = {
+				air_chief_safety_2
+			}
+		}
+		portraits = {
+			civilian = {
+				small = "gfx/interface/ideas/Minister_R2Q5.png"
+			}
+		}
+	}
+
+	EMP_k3r8 = {
+		name = "K-3R8"
+		advisor = {
+			slot = political_advisor
+			idea_token = EMP_k3r8
+			ledger = military
+				allowed = {
+					original_tag = EMP
+				}
+				traits = {
+					incognito
+				}
+				available = {
+					
+				}
+				ai_will_do = {
+					factor = 1.000
+				}
+		}
+		country_leader = {
+			ideology = imperial_subtype
+			traits = {  }
+			
+			desc = POLITICS_K3R8_DESC
+		}
+		portraits = {
+			army = {
+				small = "gfx/interface/ideas/EMP_idea_advisor_generic1.png"
+			}
+			civilian = {
+				large = "gfx/leaders/EMP/KXDroid.png"
+			}
+		}
+	}
+
+	EMP_grell_panib = {
+		name = "Grell Panib"
+		portraits = {
+			navy = {
+				large = "gfx/leaders/EMP/Generic_Imperial_1.png"
+				small = "gfx/interface/ideas/Minister_Generic_Imp_1.png"
+			}
+		}
+	}
+
+	EMP_orron_typhe = {
+		name = "Orron Typhe"
+		advisor = {
+			slot = theorist
+			idea_token = EMP_orron_typhe_advisor
+			ledger = air
+			cost = 150
+				allowed = {
+					original_tag = EMP
+				}
+				traits = {
+					air_warfare_theorist
+				}
+				ai_will_do = {
+					factor = 1.000
+				}
+		}
+		portraits = {
+			army = {
+				small = "gfx/interface/ideas/Minister_ISBOfficer1.png"
+			}
+		}
+	}
+
+	EMP_sion_haruss = {
+		name = "Sion Haruss"
+		advisor = {
+			slot = theorist
+			idea_token = EMP_sion_haruss_advisor
+			ledger = army
+			cost = 150
+				allowed = {
+					original_tag = EMP
+				}
+				traits = {
+					military_theorist
+				}
+				ai_will_do = {
+					factor = 1.000
+				}
+		}
+		portraits = {
+			army = {
+				small="gfx/interface/ideas/Minister_Generic_Imp_6.png"
+			}
+		}
+	}
+
+	EMP_cerra_baize = {
+		name = "Cerra Baize"
+		gender = female
+		advisor = {
+			slot = theorist
+			idea_token = EMP_cerra_baize_advisor
+			ledger = navy
+			cost = 150
+				allowed = {
+					original_tag = EMP
+				}
+				traits = {
+					naval_theorist
+				}
+				ai_will_do = {
+					factor = 1.000
+				}
+		}
+		portraits = {
+			army = {
+				small = "gfx/interface/ideas/Minister_Generic_Imp_Fem_1.png"
+			}
+		}
+	}
+	
+	EMP_baron_of_empire = {
+		name = "Baron of the Empire"
+		advisor = {
+			slot = air_chief
+			idea_token = EMP_baron_of_empire_advisor
+			ledger = air
+			cost = 150
+				allowed = {
+					original_tag = EMP
+				}
+				traits = {
+					air_air_superiority_2
+				}
+				ai_will_do = {
+					factor = 1.000
+				}
+		}
+		portraits = {
+			army = {
+				small = "gfx/interface/ideas/Minister_Baron.png"
+			}
+		}
+	}
+	
+	EMP_hugo_tane = {
+		name = "Hugo Tane"
+		advisor = {
+			slot = air_chief
+			idea_token = EMP_hugo_tane_advisor
+			ledger = air
+			cost = 150
+				allowed = {
+					original_tag = EMP
+				}
+				traits = {
+					air_chief_ground_support_1
+				}
+				ai_will_do = {
+					factor = 1.000
+				}
+		}
+		portraits = {
+			army = {
+				small = "gfx/interface/ideas/Minister_Generic_Imp_8.png"
+			}
+		}
+	}
+}

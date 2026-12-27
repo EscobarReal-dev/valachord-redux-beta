@@ -1,0 +1,89 @@
+HAP_DD_HISTORICAL = {
+	name = "Hapan Corvettes"
+	
+	for_countries = { HAP }
+	
+	type = ship
+	ship_types = { ship_hull_light destroyer }
+	
+	fallback_name = "Corvette %s"
+	
+	unique = {
+		"Alparas" "Acthorn" "Apex" "Arboray" "Arbozoic" "Assari" "Arallute" "Bachani" "Bota" "Baccy" "Bannak" "Banyak"
+		"Barren" "Barmooth" "Batiki" "Bimizi" "Centaurea" "Commelina" "Cambylictus" "Cassius" "Ch'hala" "Chinar" "Conifer"
+		"Damsel" "Dart" "Donar" "D'larah" "Dalloralla" "Dieuw" "Dbergo" "Dola" "Ebon" "Elrit" "Everlily" "Gorsa" "Haneli"
+		"Jacinder" "Jaqhad" "Johto" "Katella" "Kelari" "Koboh" "Korin" "Kubari" "Ladalum" "Lorchad" "Malreaux" "Marina Rung"
+		"Masla" "Mycosia" "N'Omis" "Nannarium" "Nathema" "Needle" "Nightbloomer" "Orakny" "Palomella" "Queen's Heart"
+		"Rigelian Iris" "River Rose" "Rominaria" "Rurylis" "Sachi" "Sasalea" "Selabbian" "Sficca" "Shimsa" "Snowbloom"
+		"Starflower" "Tellanadan" "Uneti" "Velanie" "Vormur" "Wadla" "Xinda" "Zeilla" "Ziminder" "Zinthorn" "Zaela"
+	}
+}
+HAP_C_HISTORICAL = {
+	name = "Hapan Frigates"
+	
+	for_countries = { HAP }
+	
+	type = ship
+	ship_types = { ship_hull_cruiser light_cruiser heavy_cruiser }
+	
+	fallback_name = "Frigate %s"
+	
+	unique = {
+		"Aeroxite" "Agrinium" "Aurodium" "Bandorium" "Barabbian" "Beryllius" "Bondite" "Ciridium" "Codoran" "Colat"
+		"Corundum" "Crodium" "Cubirian" "Desh" "Erkinite" "Frasium" "Fravisite" "Haysian" "Hollinium" "Inoxium" "Kiirium"
+		"Midilithe" "Mullinine" "Mythra" "Neuranium" "Nyix" "Nykkalt" "Orichalc" "Osmiridium" "Pyronium" "Promethium"
+		"Sarrassian" "Silvian" "Songsteel" "Terenthium" "Vandinite" "Vonium" "Xonolite"
+	}
+}
+
+HAP_BB_HISTORICAL = {
+	name = "Hapan Battle Dragons"
+	
+	for_countries = { HAP }
+	
+	type = ship
+	ship_types = { ship_hull_heavy battleship battle_cruiser }
+	
+	fallback_name = "Battle Dragon %s"
+	
+	unique = {
+		"Arabanth" "Archais" "Calfa" "Chosper" "Dreena" "Ediorung" "Gallinore" "Harterra" "Jodaka" "K'Farri" "Kavan" "Ket"
+		"Lemmi" "Luuhar" "Maires" "Millinar" "Qogo" "Rainboh" "Reboam" "Relephon" "Rynmar" "Selab" "Shedu Maad" "Sivoria"
+		"Stalsinek" "Thrakia" "Uluq"
+	}
+}
+
+HAP_CV_HISTORICAL = {
+	name = "Hapan Carriers"
+	
+	for_countries = { HAP }
+	
+	type = ship
+	ship_types = { ship_hull_carrier carrier }
+	
+	fallback_name = "Carrier %s"
+	
+	unique = {
+		"Star Home" "Queen Mother" "Lorell Legacy" "Blue Fountain" "Smiling Mist"
+	}
+}
+
+HAP_SS_HISTORICAL = {
+	name = "Hapan Privateers"
+	
+	for_countries = { HAP }
+	
+	type = ship
+	ship_types = { ship_hull_submarine submarine }
+	
+	fallback_name = "Freighter %s"
+	
+	unique = {
+		"Ace of Staves" "Ark Angel" "Asaari Wind" "Aurel Moon" "Best Chance" "Bottom Line" "Bountiful Hunter" "Broken Horn"
+		"Cold Front" "Cones of Silence" "Conque" "Dhoro's Sorrow" "Enigma Catalyst" "Erratic Orbit" "Orion Ferret" "First Light"
+		"Fleeting" "Fortune" "Galactic Princess" "Grim Devourer" "Insatiable Worrt" "Kasmiri" "King's Ransom" "Lamprey Longstar"
+		"Lathien Leth" "Laughing Mairan" "Longshot" "Lucky Despot" "Lucky Star" "Merchant One" "Merkel" "Meryx" "Nova Whisper"
+		"Ormni" "Panop" "Parsec Pedanter" "Penumbra" "Pure Sabaac" "Razorshark" "Siroto" "Splendour" "Talon's Wing" "Trailblazer"
+		"Vermillion" "Whisper" "Windswept"
+	}
+}

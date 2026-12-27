@@ -1,0 +1,56 @@
+spriteTypes = {
+	SpriteType = {
+		name = "GFX_goal_idm_research_logo"
+		texturefile = "gfx/interface/goals/IDM_Research_Logo.png"
+	}
+	SpriteType = {
+		name = "GFX_goal_delian_mors_bust"
+		texturefile = "gfx/interface/goals/Delian_Mors_Bust.png"
+	}
+	SpriteType = {
+		name = "GFX_goal_gobi_smuggler_crackdown"
+		texturefile = "gfx/interface/goals/Gobi_Smuggler_Crackdown.png"
+	}
+	SpriteType = {
+		name = "GFX_goal_anti_insurgents_stormtrooper"
+		texturefile = "gfx/interface/goals/Anti_Insurgents_Stormtrooper.png"
+	}
+	SpriteType = {
+		name = "GFX_goal_tie_advanced_x1"
+		texturefile = "gfx/interface/goals/tie_advanced_x1.png"
+	}
+	SpriteType = {
+		name = "GFX_goal_preox_morlana_hq"
+		texturefile = "gfx/interface/goals/preox_morlana_hq.png"
+	}
+	SpriteType = {
+		name = "GFX_goal_galus_sector_protectorate"
+		texturefile = "gfx/interface/goals/ryloth_focus_two.png"
+	}
+	SpriteType = {
+		name = "GFX_goal_rye_prioritize_home_defense"
+		texturefile = "gfx/interface/goals/ryloth_focus_one.png"
+	}
+
+	### spirits ###
+
+	spriteType = {
+		name = "GFX_idea_ryloth_non_native_population"
+		texturefile = "gfx/interface/ideas/RYE/ryloth_non_native_population.png"
+	}
+	spriteType = {
+		name = "GFX_idea_hutt_corruption"
+		texturefile = "gfx/interface/ideas/RYE/Hutt_Corruption.png"
+	}
+	spriteType = {
+		name = "GFX_idea_orn_free_taa_bust"
+		texturefile = "gfx/interface/ideas/RYE/Bust_Orn_Free_Taa.png"
+	}
+
+	### BOP ###
+
+	SpriteType = {
+		name = "GFX_bop_valataa"
+		texturefile = "gfx/interface/bop/valabop_OmFree.png"
+	}
+}

@@ -1,0 +1,23 @@
+spriteTypes = {
+	SpriteType = {
+		name = "GFX_goal_generic_n1"
+		texturefile = "gfx/interface/goals/Generic_N1_Starfighter.png"
+	}
+	SpriteType = {
+		name = "GFX_goal_generic_gian_speeder"
+		texturefile = "gfx/interface/goals/Generic_Gian_Speeder.png"
+	}
+
+	### spirits ###
+
+	spriteType = {
+		name = "GFX_idea_naboo_royal_security"
+		texturefile = "gfx/interface/ideas/NAB/Naboo_Officer_Cap.png"
+	}
+	spriteType = {
+		name = "GFX_idea_naboo_monarchy"
+		texturefile = "gfx/interface/ideas/NAB/House_of_Naboo.png"
+	}
+
+	### BOP ###
+}

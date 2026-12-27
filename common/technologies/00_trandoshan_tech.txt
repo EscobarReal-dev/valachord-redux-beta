@@ -1,0 +1,10 @@
+# marcador invisivel: so libera o batalhao, nao aparece na pesquisa
+technologies = {
+	trandoshan_hunters = {
+		allow = {
+			always = no
+		}
+
+		enable_subunits = { trandoshan_hunter }
+	}
+}

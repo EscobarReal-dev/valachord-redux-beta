@@ -1,0 +1,653 @@
+characters = {
+	KOT_rahm_kota = {
+		name = "Rahm Kota"
+		country_leader = {
+			ideology = jedi_order
+			traits = { jedi_knight KOT_opposed_to_cloning_0 }
+			desc = POLITICS_RAHM_DESC
+		}
+		field_marshal = {
+			traits = { infantry_officer land_clonewars_veteran trait_reckless militia_general master green_lightsaber }
+			skill = 5
+			attack_skill = 5
+			defense_skill = 3
+			planning_skill = 3
+			logistics_skill = 5
+		}
+		advisor = {
+			slot = army_chief
+			idea_token = KOT_rahm_kota_idea
+			ledger = army
+			cost = 200
+			allowed = {
+				original_tag = KOT
+			}
+			traits = {
+				blind_man_and_a_fool
+			}
+			ai_will_do = {
+				factor = 15.000
+			}
+		}
+		portraits = {
+			civilian = {
+				large = "gfx/leaders/KOT/Rahm_Kota.png"
+				small = "gfx/interface/ideas/KOT/Minister_Rahm_Kota.png"
+			}
+		}
+	}
+
+	KOT_shack = {
+		name = "Shack"
+		navy_leader = {
+			traits = { navy_media_personality aviation_enthusiast fleet_protector emp_captain }
+			skill = 3
+			attack_skill = 5
+			defense_skill = 2
+			maneuvering_skill = 3
+			coordination_skill = 4
+		}
+		advisor = {
+			slot = navy_chief
+			idea_token = KOT_shack
+			ledger = navy
+			cost = 200
+				allowed = {
+					original_tag = KOT
+				}
+				traits = {
+					navy_chief_decisive_battle_3
+				}
+				ai_will_do = {
+					factor = 10.000
+				}
+		}
+		portraits = {
+			army = {
+				small = "gfx/interface/ideas/KOT/Minister_Shack.png"
+				large = "gfx/leaders/KOT/Captain_Shack.png"
+			}
+		}
+	}
+	
+	KOT_juno_eclipse = {
+		name = "Juno Eclipse"
+		gender = female
+		navy_leader = {
+			traits = { aviation_enthusiast blockade_runner seawolf fly_swatter bold emp_commander }
+			skill = 2
+			attack_skill = 2
+			defense_skill = 1
+			maneuvering_skill = 3
+			coordination_skill = 3
+		}
+		advisor = {
+			slot = high_command
+			idea_token = KOT_juno_eclipse_idea
+			ledger = navy
+			cost = 100
+				allowed = {
+					original_tag = KOT
+				}
+				traits = {
+					navy_submarine_2
+				}
+				ai_will_do = {
+					factor = 5.000
+				}
+		}
+		portraits = {
+			army = {
+				large = "gfx/leaders/KOT/Juno_Eclipse.png"
+				small = "gfx/interface/ideas/KOT/Minister_Juno.png"
+			}
+		}
+	}
+
+	ALD_blackthorn = {
+		name = "Baladron Holt"
+		corps_commander = {
+			traits = { war_hero commando organizer land_clonewars_veteran blackthorn }
+			skill = 3
+			attack_skill = 3
+			defense_skill = 3
+			planning_skill = 3
+			logistics_skill = 2
+			visible = {
+				has_country_flag = baladron_holt_recruited
+			}
+		}
+		advisor = {
+			slot = high_command
+			idea_token = ALD_blackthorn_advisor
+			ledger = army
+			cost = 200
+			traits = {
+				army_infantry_3
+			}
+			available = {
+				has_completed_focus = kot_one_rebellion
+			}
+			ai_will_do = {
+				factor = 8.000
+			}
+		}
+		portraits = {
+			army = {
+				large = "gfx/leaders/KOT/Baladron_Blackthorn_Holt.png"
+				small = "gfx/interface/ideas/KOT/Minister_Blackthorn.png"
+			}
+		}
+	}
+
+	KOT_maris_bellitt_sern = {
+		name = "Maris Bellitt-Sern"		
+		gender = female		
+		corps_commander = {
+			traits = { career_officer armor_officer panzer_leader combined_arms_expert militia_lieutenant skilled_staffer }
+			skill = 2
+			attack_skill = 3
+			defense_skill = 4
+			planning_skill = 3
+			logistics_skill = 2
+		}
+		advisor = {
+			slot = political_advisor
+			idea_token = KOT_maris_bellitt_sern
+			ledger = civilian
+			cost = 150
+				allowed = {
+					original_tag = KOT
+				}
+				traits = {
+					fortification_engineer
+				}
+				ai_will_do = {
+					factor = 5.000
+				}
+		}
+		portraits = {
+			army = {
+				large = "gfx/leaders/KOT/Maris_Bellitt-Sern.png"
+				small = "gfx/interface/ideas/KOT/Minister_Bellitt_Sern.png"
+			}
+		}
+	}
+	
+	KOT_lurch_spinstral = {
+		name = "Lurch Spinstral"
+		corps_commander = {
+			traits = { engineer_officer trait_engineer fortress_buster trait_cautious }
+			skill = 1
+			attack_skill = 1
+			defense_skill = 3
+			planning_skill = 3
+			logistics_skill = 2
+		}
+		advisor = {
+			slot = high_command
+			idea_token = KOT_lurch_spinstral_idea
+			ledger = army
+			cost = 100
+				allowed = {
+					original_tag = KOT
+				}
+				traits = {
+					army_logistics_2
+				}
+				ai_will_do = {
+					factor = 3.000
+				}
+		}
+		portraits = {
+			army = {
+				large = "gfx/leaders/KOT/Lurch_Spinstral.png"
+				small = "gfx/interface/ideas/KOT/Minister_Lurch.png"
+			}
+		}
+	}
+
+	KOT_irin_gervite = {
+		name = "Irin Gervite"
+		corps_commander = {
+			traits = { war_hero militia_lieutenant jetpack_specialist infantry_leader land_clonewars_veteran }
+			skill = 2
+			attack_skill = 3
+			defense_skill = 2
+			planning_skill = 1
+			logistics_skill = 2
+		}
+		advisor = {
+			slot = high_command
+			idea_token = KOT_irin_gervite_idea
+			ledger = army
+			cost = 50
+				allowed = {
+					original_tag = KOT
+				}
+				traits = {
+					army_drill_1
+				}
+				ai_will_do = {
+					factor = 3.000
+				}
+		}
+		portraits = {
+			army = {
+				large = "gfx/leaders/KOT/Irin_Gervite.png"
+				small = "gfx/interface/ideas/KOT/Minister_Gervite.png"
+			}
+		}
+	}
+
+	KOT_kc_1229 = {
+		name = "KC-1229"
+		corps_commander = {
+			traits = { clone_officer skilled_staffer infantry_leader }
+			skill = 1
+			attack_skill = 3
+			defense_skill = 3
+			planning_skill = 4
+			logistics_skill = 3
+			visible = {
+				has_country_flag = KOT_clone_commander_recruited
+			}
+		}
+		advisor = {
+			slot = high_command
+			idea_token = KOT_kc_1229_idea
+			ledger = army
+			cost = 100
+				allowed = {
+				}
+				visible = {
+					has_country_flag = KOT_clone_commander_recruited
+				}
+				traits = {
+					army_drill_2
+				}
+				ai_will_do = {
+					factor = 3.000
+				}
+		}
+		portraits = {
+			army = {
+				large = "gfx/leaders/KOT/Clone_Trooper.png"
+				small = "gfx/interface/ideas/KOT/Minister_Clone_Trooper.png"
+			}
+		}
+	}
+
+	DSW_halliot_sern = {
+		name = "Halliot Sern"
+		navy_leader = {
+			traits = { navy_clonewars_veteran separatist_sympathizer gentlemanly bold emp_commodore }
+			skill = 4
+			attack_skill = 5
+			defense_skill = 4
+			maneuvering_skill = 5
+			coordination_skill = 3
+			visible = {
+				has_country_flag = halliot_sern_recruited
+			}
+		}
+		advisor = {
+			slot = navy_chief
+			idea_token = DSW_halliot_sern_advisor
+			ledger = navy
+			cost = 200
+				traits = {
+					navy_chief_commerce_raiding_3
+				}
+				available = {
+					has_country_flag = halliot_sern_recruited
+				}
+				ai_will_do = {
+					factor = 10.000
+				}
+		}
+		portraits = {
+			navy = {
+				large = "gfx/leaders/DSW/halliot_sern.png"
+				small = "gfx/interface/ideas/DSW/Minister_Halliot_Sern.png"
+			}
+		}
+	}
+	KOT_afyon = {
+		name = "Afyon"		
+		advisor = {
+			slot = high_command
+			idea_token = KOT_afyon_idea
+			ledger = navy
+			cost = 200
+				traits = {
+					navy_screen_3
+				}
+				available = {
+					has_completed_focus = kot_hunt_for_ships
+				}
+				ai_will_do = {
+					factor = 4.000
+				}
+		}
+		portraits = {
+			army = {
+				large = "gfx/leaders/KOT/Afyon.png"
+				small = "gfx/interface/ideas/KOT/Minister_Afyon.png"
+			}
+		}
+	}
+	
+	### ADVISOR CHARACTERS ###
+
+	KOT_proxy = {
+		name = "PROXY"		
+		advisor = {
+			slot = political_advisor
+			idea_token = KOT_proxy_advisor
+			ledger = civilian
+			cost = 150
+				allowed = {
+					original_tag = KOT
+				}
+				traits = {
+					proxy_trait
+				}
+				ai_will_do = {
+					factor = 20.000
+				}
+		}
+		portraits = {
+			civilian = {
+				small = "gfx/interface/ideas/KOT/Minister_Proxy.png"
+			}
+		}
+	}
+
+	KOT_luthen_rael = {
+		name = "Axis"
+		advisor = {
+			slot = political_advisor
+			idea_token = KOT_luthen_rael
+			ledger = civilian
+			cost = 150
+				allowed = {
+					OR = {
+						original_tag = KOT
+					}
+				}
+				traits = {
+					luthen_supplier
+				}
+				ai_will_do = {
+					factor = 10.000
+				}
+		}	
+		portraits = {
+			army = {
+				small = "gfx/interface/ideas/ALD/Minister_Luthen.png"
+			}
+		}
+	}	
+
+	KOT_r2_ge = {
+		name = "R2-DPPR"
+		advisor = {
+			slot = air_chief
+			idea_token = KOT_r2_ge_advisor
+			ledger = air
+			cost = 50
+				traits = {
+					air_chief_safety_1
+				}
+				ai_will_do = {
+					factor = 3.000
+				}
+		}
+		portraits = {
+			civilian = {
+				small = "gfx/interface/ideas/KOT/Minister_R2GE.png"
+			}
+		}
+	}
+	
+	### GENERIC ADVISORS ###
+
+	KOT_fel_dernful = {
+		name = "Fel Dernful"
+		advisor = {
+			slot = high_command
+			idea_token = KOT_fel_dernful
+			ledger = army
+			cost = 50
+			allowed = {
+				original_tag = KOT
+			}
+			traits = {
+				army_regrouping_1
+			}
+		}
+		portraits = {
+			army = {
+				small = "gfx/interface/ideas/Minister_KotaM.png"
+			}
+		}
+	}
+	KOT_bleys_vane = {
+		name = "Bleys Vane"
+		advisor = {
+			slot = political_advisor
+			idea_token = KOT_bleys_vane_advisor
+			ledger = civilian
+			cost = 150
+			allowed = {
+				original_tag = KOT
+			}
+			traits = {
+				smooth_talking_charmer
+			}
+			ai_will_do = {
+				factor = 1.000
+			}
+		}
+		portraits = {
+			civilian = {
+				small = "gfx/interface/ideas/Minister_Generic4.png"
+			}
+		}
+	}
+	KOT_odon_dara = {
+		name = "Odon Dara"
+		advisor = {
+			slot = air_chief
+			idea_token = KOT_odon_dara_advisor
+			ledger = air
+			cost = 100
+			allowed = {
+				original_tag = KOT
+			}
+			traits = {
+				smuggler_advisor
+			}
+		}
+		portraits = {
+			civilian = {
+				small = "gfx/interface/ideas/Minister_Rebel Generic1.png"
+			}
+		}
+	}
+	KOT_cori_tillian = {
+		name = "Cori Tillian"
+		gender = female
+		advisor = {
+			slot = political_advisor
+			idea_token = KOT_cori_tillian_advisor
+			ledger = military
+			cost = 150
+			allowed = {
+				original_tag = KOT
+			}
+			traits = {
+				double_agent
+			}
+			ai_will_do = {
+				factor = 1.000
+			}
+		}
+		portraits = {
+			civilian = {
+				small = "gfx/interface/ideas/Minister_Generic5.png"
+			}
+		}
+	}
+	KOT_maro_bibblie = {
+		name = "Maro Bibblie"
+		advisor = {
+			slot = theorist
+			idea_token = KOT_maro_bibblie_advisor
+			ledger = navy
+			cost = 100
+				allowed = {
+					original_tag = KOT
+				}
+				traits = {
+					naval_theorist
+				}
+				ai_will_do = {
+					factor = 1.000
+				}
+		}
+		portraits = {
+			army = {
+				small = "gfx/interface/ideas/Minister_Generic_Rebel_3_Urban.png"
+			}
+		}
+	}
+	KOT_kuna_typho = {
+		name = "Kuna Typho"
+		advisor = {
+			slot = theorist
+			idea_token = KOT_kuna_typho_advisor
+			ledger = army
+			cost = 100
+				allowed = {
+					original_tag = KOT
+				}
+				traits = {
+					military_theorist
+				}
+				ai_will_do = {
+					factor = 1.000
+				}
+		}
+		portraits = {
+			army = {
+				small="gfx/interface/ideas/Minister_Generic_Rebel_1.png"
+			}
+		}
+	}
+
+	KOT_corr_felian = {
+		name = "Corr Felian"
+		advisor = {
+			slot = theorist
+			idea_token = KOT_corr_felian_advisor
+			ledger = air
+			cost = 100
+				allowed = {
+					original_tag = KOT
+				}
+				traits = {
+					air_warfare_theorist
+				}
+				ai_will_do = {
+					factor = 1.000
+				}
+		}
+		portraits = {
+			army = {
+				small = "gfx/interface/ideas/Minister_Generic_Rebel_Pilot_1.png"
+			}
+		}
+	}
+
+	### RECRUITABLES ###
+
+	KOT_bebel_beneric = {
+		name = "Bevel Bandaran"
+		advisor = {
+			slot = political_advisor
+			idea_token = KOT_bebel_beneric_advisor
+			ledger = civilian
+			cost = 150
+				allowed = {
+					original_tag = KOT
+				}
+				traits = {
+					quartermaster_general
+				}
+				available = {
+					has_completed_focus = kot_bebel_beneric_focus
+				}
+				ai_will_do = {
+					factor = 4.000
+				}
+		}
+		portraits = {
+			army = {
+				large = "gfx/leaders/KOT/bevel_bandaran.png"
+				small = "gfx/interface/ideas/KOT/Minister_Bevel_Bandaran.png"
+			}
+		}
+	}
+
+	KOT_rachi_sitra = {
+		name = "Rachi Sitra"
+		advisor = {
+			slot = political_advisor
+			idea_token = KOT_rachi_sitra_advisor
+			ledger = civilian
+			cost = 150
+				
+				traits = {
+					jedi_archaeologist
+				}
+				available = {
+					has_country_flag = KOT_archaelogist_hiding_flag
+				}
+				#visibile = {
+				#	has_completed_focus = kot_rebel_saboteur_program
+				#}
+				ai_will_do = {
+					factor = 4.000
+				}
+		}
+		corps_commander = {
+			traits = { knight magenta_lightsaber }
+			skill = 3
+			attack_skill = 2
+			defense_skill = 4
+			planning_skill = 3
+			logistics_skill = 3
+			visible = {
+				has_country_flag = KOT_archaelogist_hiding_flag
+			}
+		}
+		portraits = {
+			army = {
+				small = "gfx/interface/ideas/KOT/Minister_Rachi.png"
+				large = "gfx/leaders/KOT/Rachi_Sitra.png"
+			}
+		}
+	}
+
+	KOT_maris_brood = {
+		name = "Maris Brood"
+		portraits = {
+			army = {
+				small = "gfx/interface/ideas/KOT/Minister_Brood.png"
+				large = "gfx/leaders/KOT/Maris_Brood.png"
+			}
+		}
+	}
+}

@@ -1,0 +1,72 @@
+NAB_befriend_alderaan = {
+	allowed = { original_tag = NAB }
+	
+	enable = {
+		country_exists = ALD
+		NAB = { 
+			exists = yes
+			has_government = republican
+		}
+	}
+	
+	abort = {
+		OR = {
+			NOT = { country_exists = ALD }
+			has_war_with = ALD
+			ALD = {
+				is_subject_of = EMP
+			}
+			NAB = {
+				exists = yes
+				has_government = imperial
+			}
+		}
+	}
+	
+	ai_strategy = {
+		type = befriend
+		id = ALD
+		value = 200
+	}
+}
+
+NAB_assist_alderaan = {
+	allowed = { original_tag = NAB }
+	
+	enable = {
+		country_exists = ALD
+		NAB = { 
+			exists = yes
+			has_government = republican
+		}
+	}
+	
+	abort = {
+		OR = {
+			NOT = { country_exists = ALD }
+			has_war_with = ALD
+			ALD = {
+				is_subject_of = EMP
+			}
+			NAB = {
+				exists = yes
+				has_government = imperial
+			}
+		}
+	}
+	
+	ai_strategy = {
+		type = send_lend_lease_desire
+		id = ALD
+		value = 100
+	}
+	ai_strategy = {
+		type = send_volunteers_desire
+		id = ALD
+		value = 100
+	}
+	ai_strategy = {
+		type = garrison
+		value = 20
+	}
+}

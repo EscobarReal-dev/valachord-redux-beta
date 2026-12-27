@@ -1,0 +1,12 @@
+﻿units = {
+	##### NAVAL UNITS #####
+	fleet = {
+		name = "Larkhess"			
+		naval_base = 6395 # Clydebank
+		task_force = {
+			name = "Larkhess"
+			location = 1447 # Clydebank
+			ship = { name = "Larkhess" definition = heavy_cruiser equipment = { ship_hull_cruiser_3 = { amount = 1 owner = KOT version_name = "Larkhess" } } }
+		}
+	}
+}

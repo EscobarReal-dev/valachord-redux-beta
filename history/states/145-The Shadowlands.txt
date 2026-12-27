@@ -1,0 +1,41 @@
+state={
+	id=145
+	name="STATE_145"
+	provinces={
+		65 106 279 290 318 699 712 1034 1243 1251 1255 1257 1265 1274 
+	}
+	resources = {
+		rubber = 3
+		aluminium = 1
+		steel = 4
+	}
+	history = {
+		owner = KAR
+		add_core_of = KAR
+		buildings = {
+			infrastructure = 1
+			arms_factory = 3
+			industrial_complex = 2
+			1251 = {
+				bunker = 3
+			}
+			279 = {
+				bunker = 1
+			}
+			106 = {
+				bunker = 1
+			}
+			1274 = {
+				bunker = 1
+			}
+			1255 = {
+				bunker = 1
+			}
+		}
+		victory_points = { 1251 5 }
+		victory_points = { 1034 1 }
+	}
+	manpower=784000
+	state_category=city
+	buildings_max_level_factor=1.000
+}

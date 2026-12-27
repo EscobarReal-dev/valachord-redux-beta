@@ -1,0 +1,110 @@
+#####################
+
+###  ##  #  # # #  ## 
+ #  #  # ## # # # #   
+ #  #### # ## ##   #  
+ #  #  # #  # # #   # 
+ #  #  # #  # # # ## 
+
+ ####################
+ 
+ 
+
+#####################
+
+ ## #  # ### ###   ## 
+#   #  #  #  #  # #   
+ #  ####  #  ###   #  
+  # #  #  #  #      # 
+##  #  # ### #    ##  
+ 
+#####################
+
+CHS_chiss_dockyards = {
+	name = chiss_dockyards
+	include = generic_task_force_ship_organization
+	icon = GFX_idea_chiss_dockyards
+	
+	allowed = {
+		OR = {
+			original_tag = CHS
+			original_tag = EMP
+		}
+	}
+	
+	visible = {
+		FROM = {
+			if = {
+				limit = {		
+					original_tag = EMP
+				}
+				has_completed_focus = EMP_integrate_chiss_tech
+			}
+		}
+	}
+
+	available = {
+		# When in a Foreign MIO, countries need to be at peace with original country
+		IF = {
+			limit = {
+				FROM = { NOT = { original_tag = CHS } }
+			}
+			FROM = { NOT = { has_war_with = CHS } }
+		}
+	}
+}
+
+###########################
+
+###  #    ##  #  # ###  ## 
+#  # #   #  # ## # #   #   
+###  #   #### # ## ##   #  
+#    #   #  # #  # #     # 
+#    ### #  # #  # ### ##  
+
+###########################
+
+CHS_chiss_dockyards_planes = {
+	name = chiss_dockyards
+	include = generic_general_aircraft_organization
+	icon = GFX_idea_chiss_dockyards
+	
+	allowed = {
+		OR = {
+			original_tag = CHS
+			original_tag = EMP
+		}
+	}
+	
+	visible = {
+		FROM = {
+			if = {
+				limit = {
+					original_tag = EMP
+				}
+				has_completed_focus = EMP_integrate_chiss_tech
+			}
+		}		
+	}
+
+	available = {
+		# When in a Foreign MIO, countries need to be at peace with original country
+		IF = {
+			limit = {
+				FROM = { NOT = { original_tag = CHS } }
+			}
+			FROM = { NOT = { has_war_with = CHS } }
+		}
+	}
+}
+
+################################### 
+
+#   #  ##  ### ### ###  ### ### #   
+## ## #  #  #  #   #  #  #  #   #   
+# # # ####  #  ##  ###   #  ##  #   
+#   # #  #  #  #   #  #  #  #   #   
+#   # #  #  #  ### #  # ### ### ### 
+
+
+###################################

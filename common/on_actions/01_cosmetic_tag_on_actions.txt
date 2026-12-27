@@ -1,0 +1,81 @@
+on_actions = {
+	on_puppet = {
+		effect = {
+			if = {
+				limit = {
+					OR = {
+						original_tag = MDP
+						original_tag = MND
+					}
+					NOT = {
+						has_cosmetic_tag = MDP_EMP
+					}
+					FROM = {
+						original_tag = EMP
+						has_government = imperial
+					}
+				}
+				set_cosmetic_tag = MDP_EMP
+			}
+		}
+	}
+	on_release_as_puppet = {
+		effect = {
+			if = {
+				limit = {
+					OR = {
+						original_tag = MDP
+						original_tag = MND
+					}
+					NOT = {
+						has_cosmetic_tag = MDP_EMP
+					}
+					FROM = {
+						original_tag = EMP
+						has_government = imperial
+					}
+				}
+				set_cosmetic_tag = MDP_EMP
+			}
+		}
+	}
+	on_ruling_party_change = {
+		effect = {
+			if = {
+				limit = {
+					has_government = imperial
+				}
+				if = {
+					limit = {
+						OR = {
+							original_tag = MDP
+							original_tag = MND
+						}
+						is_subject_of = EMP
+						NOT = {
+							has_cosmetic_tag = MDP_EMP
+						}
+					}
+					set_cosmetic_tag = MDP_EMP
+				}
+			}	
+			if = {
+				limit = {
+					NOT = {
+						has_government = imperial
+					}
+				}
+				if = {
+					limit = {
+						OR = {
+							original_tag = MDP
+							original_tag = MND
+						}
+						has_cosmetic_tag = MDP_EMP
+					}
+					drop_cosmetic_tag = yes
+				}
+			}	
+		}
+	}
+}	

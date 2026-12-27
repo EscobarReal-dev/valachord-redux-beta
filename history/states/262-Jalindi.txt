@@ -1,0 +1,24 @@
+state = {
+	id = 262
+	name = "STATE_262"
+	provinces = {
+		13248	13249	13250	13251	13252	13253	13254	13255	13256
+	}
+	resources = {
+		
+	}
+	history = {
+		owner = WIL
+		buildings = {
+			radar_station = 2
+			13253 = {
+				naval_base = 1
+				bunker = 1
+			}
+		}
+		victory_points = { 13253 1 }
+	}
+	manpower = 60214
+	state_category=rural
+	buildings_max_level_factor = 1.000
+}

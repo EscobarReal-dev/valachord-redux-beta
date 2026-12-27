@@ -1,0 +1,28 @@
+state={
+	id=62
+	name="STATE_62"
+	provinces={
+		205 596 716 758 824 934 1456 1463 1471 1479 1482 
+	}
+	resources = {
+		chromium = 28
+		steel = 8
+	}
+	history = {
+		owner = PAR
+		add_core_of = PAR
+		buildings = {
+			infrastructure = 2
+			industrial_complex = 1
+			dockyard = 1
+			1456 = {
+				naval_base = 1
+			}
+		}
+		victory_points = { 1456 5 }
+		victory_points = { 205 1 }
+	}
+	manpower=14
+	state_category = rural
+	buildings_max_level_factor=1.000
+}

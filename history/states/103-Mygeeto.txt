@@ -1,0 +1,25 @@
+state={
+	id=103
+	name="STATE_103"
+	provinces={
+		305 320 321 329 353 409 574 687 786 908 1049 1095 1096 1103 1107 1108 1110 1111 1113 1115 1116 1117 1119 1121 
+	}
+	resources = {
+		steel = 22
+	}
+	history = {
+		owner = EMP
+		buildings = {
+			infrastructure = 2
+			industrial_complex = 2
+			1117 = {
+				naval_base = 3
+				coastal_bunker = 2
+			}
+		}
+		victory_points = { 1117 5 }
+	}
+	manpower=621447
+	state_category=city
+	buildings_max_level_factor=1.000
+}

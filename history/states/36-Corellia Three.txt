@@ -1,0 +1,27 @@
+state={
+	id=36
+	name="STATE_36"
+	provinces={
+		127 257 283 770 798 966 1501 1504 1509 
+	}
+	history = {
+		owner = EMP
+		add_core_of = CRL
+		add_core_of = EMP
+		buildings = {
+			infrastructure = 2
+			dockyard = 2
+			798 = {
+				naval_base = 1
+			}
+		}
+		victory_points = { 283 1 }
+	}
+	resources = {
+		steel = 7
+		aluminium = 6
+	}
+	manpower=3294333
+	state_category=city
+	buildings_max_level_factor=1.000
+}

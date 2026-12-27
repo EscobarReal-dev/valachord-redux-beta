@@ -1,0 +1,584 @@
+capital = 91
+
+oob = "Alderaan"
+if = {
+	limit = { NOT = { has_dlc = "By Blood Alone" } }
+	set_air_oob = "Alderaan_Air"
+}
+
+set_country_flag = rebel_nation
+
+#for debugging with rebel trees
+#set_cosmetic_tag = REB_alliance
+
+set_politics = {
+	ruling_party = republican
+	last_election = "992.3.5"
+	election_frequency = 48
+	elections_allowed = yes
+}
+
+set_popularities = {
+	republican = 70
+	neutrality = 30
+}
+
+set_convoys = 132
+
+set_research_slots = 3
+
+set_stability = 0.75
+set_war_support = 0.14
+
+#disable resistance by rebel planets on alderaan
+every_state = {
+	limit = {
+		is_core_of = BOT
+	}
+	force_disable_resistance = {
+		occupier = ALD
+		occupied = BOT
+	}
+}
+every_state = {
+	limit = {
+		is_core_of = SUL
+	}
+	force_disable_resistance = {
+		occupier = ALD
+		occupied = SLR
+	}
+}
+every_state = {
+	limit = {
+		is_core_of = MON
+	}
+	force_disable_resistance = {
+		occupier = ALD
+		occupied = MNR
+	}
+}
+every_state = {
+	limit = {
+		is_core_of = DRO
+	}
+	force_disable_resistance = {
+		occupier = ALD
+		occupied = DRO
+	}
+}
+every_state = {
+	limit = {
+		is_core_of = CRL
+	}
+	force_disable_resistance = {
+		occupier = ALD
+		occupied = CRL
+	}
+}
+
+diplomatic_relation = {
+	country = CHA
+	relation = non_aggression_pact
+}
+
+set_technology = {
+	infantry_weapons = 1
+	infantry_weapons1 = 1
+	tech_trucks = 1
+	gw_artillery = 1
+	interwar_antiair = 1
+	tech_recon = 1
+	tech_support = 1		
+	tech_engineers = 1
+	basic_train = 1
+	bicycle_infantry = 1
+	
+	#air
+}
+if = {
+	limit = { has_dlc = "By Blood Alone" }
+		set_technology = {
+			aa_lmg = 1
+			aa_cannon_1 = 1
+			engines_1 = 1
+			engines_2 = 1
+			early_bombs = 1
+			aircraft_construction = 1
+			iw_small_airframe = 2
+			basic_small_airframe = 1
+			improved_small_airframe = 1
+			iw_medium_airframe = 1
+			basic_medium_airframe = 1
+			iw_large_airframe = 1
+			air_torpedoe_1 = 1
+			photo_reconnaisance = 1
+			bba_early_transport_plane = 1
+		}
+}
+if = {
+	limit = {
+		NOT = { has_dlc = "No Step Back" }
+	}
+	set_technology = {
+		gwtank = 1
+	}
+}
+if = {
+	limit = {
+		has_dlc = "No Step Back"
+	}
+	set_technology = {
+		gwtank_chassis = 1
+		engine_tech_1 = 1
+	}
+}
+
+if = {
+	limit = {
+		has_dlc = "Man the Guns"
+	}
+	set_naval_oob = "Alderaan_MTG_Navy"
+	set_technology = {		
+		basic_naval_mines = 1
+		submarine_mine_laying = 1
+		early_ship_hull_light = 1
+		basic_ship_hull_light = 1
+		early_ship_hull_submarine = 1
+		basic_ship_hull_submarine = 1
+		early_ship_hull_cruiser = 1
+		basic_ship_hull_cruiser = 1
+		basic_battery = 1
+		basic_dp_light_battery = 1
+		basic_cruiser_armor_scheme = 1
+		basic_torpedo = 1
+		basic_depth_charges = 1
+		basic_fire_control_system = 1
+		coastal_defense_ships = 1
+		mtg_transport = 1
+		light_carrier_conversion_tech = 1
+	}
+
+	create_equipment_variant = {
+		name = "GR-75 Carrier"
+		type = ship_hull_light_carrier
+		model = "REB_carrier_entity"
+		name_group = ALD_CV_HISTORICAL
+		allow_without_tech = yes
+		parent_version = 0
+		modules = {
+			fixed_ship_battery_slot = ship_light_medium_battery_1
+			fixed_ship_anti_air_slot = ship_anti_air_2
+			fixed_ship_fire_control_system_slot = empty
+			fixed_ship_radar_slot = empty
+			fixed_ship_engine_slot = cruiser_ship_engine_1
+			fixed_ship_secondaries_slot = ship_secondaries_1
+			fixed_ship_armor_slot = ship_armor_cruiser_2
+			front_1_custom_slot = empty
+			mid_1_custom_slot = capital_ship_hangar
+			mid_2_custom_slot = capital_ship_hangar
+			rear_1_custom_slot = empty
+		}
+	}
+	create_equipment_variant = {
+		name = "Quasar Fire-Class"
+		type = ship_hull_light_carrier
+		name_group = ALD_CV_HISTORICAL
+		model = "REB_carrier_1_entity"
+		allow_without_tech = yes
+		parent_version = 0
+		modules = {
+			fixed_ship_battery_slot = ship_light_medium_battery_1
+			fixed_ship_anti_air_slot = ship_anti_air_2
+			fixed_ship_fire_control_system_slot = empty
+			fixed_ship_radar_slot = empty
+			fixed_ship_engine_slot = cruiser_ship_engine_1
+			fixed_ship_secondaries_slot = ship_secondaries_1
+			fixed_ship_armor_slot = ship_armor_cruiser_2
+			front_1_custom_slot = empty
+			mid_1_custom_slot = capital_ship_hangar
+			mid_2_custom_slot = capital_ship_hangar
+			rear_1_custom_slot = empty
+		}
+	}
+	else = {
+		#set_naval_oob = "Alderaan_Navy_Legacy"
+		set_technology = {
+			early_destroyer = 1
+			basic_destroyer = 1
+			early_light_cruiser = 1
+			early_submarine = 1
+			basic_submarine = 1
+			transport = 1
+		}
+	}
+}
+
+
+add_ideas = {
+	disarmed_nation
+	resistance_cell
+	alderaanean_monarchy
+	steadfast_pacifism
+	neglected_military
+	hidden_base
+}
+
+recruit_character = ALD_bail_organa
+
+#starting characters
+recruit_character = ALD_carlist_rieekan
+recruit_character = ALD_antoc_merrick
+recruit_character = ALD_evaan_verlaine
+recruit_character = ALD_raymus_antilles
+recruit_character = ALD_3PO
+recruit_character = ALD_R2D2
+recruit_character = ALD_leia_organa
+recruit_character = ALD_airen_cracken
+recruit_character = ALD_winter_celchu
+recruit_character = ALD_vasp_vaspar
+recruit_character = ALD_tynnra_pamlo
+recruit_character = ALD_vanden_willard
+recruit_character = ALD_walex_blissex
+recruit_character = ALD_trep_reskan
+recruit_character = BOT_borsk_feylya
+recruit_character = ALD_cor_radao
+recruit_character = ALD_halomar_corros
+
+#generic advisors
+recruit_character = ALD_leland_chee
+recruit_character = ALD_lorn_tillis
+recruit_character = ALD_bleys_vane
+recruit_character = ALD_reymet_aleds
+recruit_character = ALD_valsi_corrik
+
+#alderaan unlockables
+recruit_character = ALD_gial_ackbar
+recruit_character = ALD_raddus
+#recruit_character = ALD_genkal
+#recruit_character = ALD_shollan
+
+#rebel conucil stuff
+recruit_character = ALD_provisional_council
+
+#rebel tree unlockables
+recruit_character = REB_chewcocka
+recruit_character = REB_ham_solo
+recruit_character = REB_luke_skywalker
+recruit_character = REB_kenobi
+#recruit_character = REB_ace_azZAMeen
+recruit_character = REB_voon_massa
+recruit_character = REB_wedgie_antilles
+recruit_character = REB_quarrie
+recruit_character = REB_drusil_bephorin
+recruit_character = REB_huoba_neva
+recruit_character = REB_everi_chalis
+recruit_character = REB_micha_evon
+recruit_character = REB_hazram_namir
+recruit_character = REB_kyle_katarn
+recruit_character = REB_adar_tallon
+recruit_character = SUL_sian_tevv
+recruit_character = REB_ahsoka_tano
+
+#reb decision characters
+recruit_character = REB_shriv_suurgav
+recruit_character = REB_akul_witig
+recruit_character = REB_adazian_liebke
+recruit_character = REB_willham_burke
+recruit_character = REB_judder_page
+recruit_character = REB_bren_derlin
+
+add_ace = {
+	name = "Evaan"
+	surname = "Verlaine"
+	callsign = "Gold Three"
+	type = bomber_unique
+	is_female = yes
+}
+
+
+set_country_flag = has_hammerhead_design
+if = {
+	limit = { has_dlc = "Man the Guns" }
+	create_equipment_variant = {
+		name = "Hammerhead Class"
+		type = ship_hull_light_2
+		name_group = ALD_DD_HISTORICAL
+		parent_version = 0
+		model="REB_destroyer_0_entity"
+		modules = {
+			fixed_ship_battery_slot = ship_light_battery_2
+			fixed_ship_anti_air_slot = ship_anti_air_1
+			fixed_ship_fire_control_system_slot = ship_fire_control_system_0
+			fixed_ship_radar_slot = ship_sonar_1
+			fixed_ship_engine_slot = light_ship_engine_2
+			fixed_ship_torpedo_slot = ship_torpedo_1
+			mid_1_custom_slot = ship_torpedo_1
+			rear_1_custom_slot = ship_depth_charge_1
+		}
+	}
+	create_equipment_variant = {
+		name = "Dreadnought Class"
+		type = ship_hull_cruiser_2
+		name_group = ALD_DD_HISTORICAL
+		parent_version = 0
+		modules = {
+			fixed_ship_battery_slot = ship_medium_battery_1
+			fixed_ship_fire_control_system_slot = ship_fire_control_system_0
+			fixed_ship_radar_slot = empty
+			fixed_ship_engine_slot = cruiser_ship_engine_1
+			fixed_ship_armor_slot = ship_armor_cruiser_1
+			fixed_ship_secondaries_slot = dp_ship_secondaries_1
+			mid_1_custom_slot = ship_torpedo_1
+			mid_2_custom_slot = empty
+			rear_1_custom_slot = empty
+		}
+	}
+	
+	create_equipment_variant = {
+		name = "MC40A Class"
+		type = ship_hull_light_4
+		parent_version = 0
+		modules = {
+			fixed_ship_battery_slot = ship_light_battery_2
+			fixed_ship_anti_air_slot = ship_anti_air_1
+			fixed_ship_fire_control_system_slot = ship_fire_control_system_0
+			fixed_ship_radar_slot = ship_sonar_1
+			fixed_ship_engine_slot = light_ship_engine_2
+			fixed_ship_torpedo_slot = ship_torpedo_1
+			mid_1_custom_slot = ship_torpedo_1
+			rear_1_custom_slot = ship_depth_charge_1
+		}
+	}
+	create_equipment_variant = {
+		name = "MC75 Class"
+		type = ship_hull_heavy_2
+		model = "REB_battleship_0_entity"
+		parent_version = 0
+		modules = {
+			fixed_ship_battery_slot = ship_heavy_battery_2
+			fixed_ship_anti_air_slot = ship_anti_air_2
+			fixed_ship_fire_control_system_slot = ship_fire_control_system_2
+			fixed_ship_radar_slot = ship_radar_2
+			fixed_ship_engine_slot = heavy_ship_engine_2
+			fixed_ship_secondaries_slot = dp_ship_secondaries_1
+			fixed_ship_armor_slot = ship_armor_bb_2
+			front_1_custom_slot = ship_anti_air_2
+			mid_1_custom_slot = ship_airplane_launcher_1
+			mid_2_custom_slot = ship_airplane_launcher_1
+			rear_1_custom_slot = ship_heavy_battery_2
+		}
+	}
+	create_equipment_variant = {
+		name = "MC80b Class"
+		type = ship_hull_heavy_3
+		parent_version = 0
+		modules = {
+			fixed_ship_battery_slot = ship_heavy_battery_3
+			fixed_ship_anti_air_slot = ship_anti_air_3
+			fixed_ship_fire_control_system_slot = ship_fire_control_system_3
+			fixed_ship_radar_slot = ship_radar_3
+			fixed_ship_engine_slot = heavy_ship_engine_3
+			fixed_ship_secondaries_slot = dp_ship_secondaries_2
+			fixed_ship_armor_slot = ship_armor_bb_1
+			front_1_custom_slot = ship_anti_air_3
+			mid_1_custom_slot = ship_airplane_launcher_2
+			mid_2_custom_slot = ship_airplane_launcher_2
+			rear_1_custom_slot = ship_heavy_battery_3
+		}
+	}
+	create_equipment_variant = {
+		name = "MC80 Class"
+		type = ship_hull_heavy_4
+		parent_version = 0
+		modules = {
+			fixed_ship_battery_slot = ship_heavy_battery_3
+			fixed_ship_anti_air_slot = ship_anti_air_2
+			fixed_ship_fire_control_system_slot = ship_fire_control_system_2
+			fixed_ship_radar_slot = ship_radar_2
+			fixed_ship_engine_slot = heavy_ship_engine_4
+			fixed_ship_secondaries_slot = dp_ship_secondaries_1
+			fixed_ship_armor_slot = ship_armor_bb_2
+			front_1_custom_slot = empty
+			mid_1_custom_slot = ship_airplane_launcher_1
+			mid_2_custom_slot = ship_airplane_launcher_1
+			rear_1_custom_slot = ship_heavy_battery_3
+		}
+	}
+
+	create_equipment_variant = {
+		name = "YT-2400 Freighter"
+		type = ship_hull_submarine_2
+		name_group = ALD_SS_HISTORICAL
+		parent_version = 0
+		modules = {
+			fixed_ship_torpedo_slot = ship_torpedo_sub_1
+			fixed_ship_engine_slot = sub_ship_engine_2
+			rear_1_custom_slot = ship_torpedo_sub_1
+		}	
+	}
+
+	create_equipment_variant = {
+		name = "YT-1300 Freighter"
+		type = ship_hull_submarine_1
+		name_group = ALD_SS_HISTORICAL
+		parent_version = 0
+		modules = {
+			fixed_ship_torpedo_slot = ship_torpedo_sub_1
+			fixed_ship_engine_slot = sub_ship_engine_1
+			rear_1_custom_slot = empty
+		}	
+	}
+
+	create_equipment_variant = {
+		name = "Dornean Class"
+		type = ship_hull_light_1
+		name_group = ALD_DD_HISTORICAL
+		parent_version = 0
+		modules = {
+			fixed_ship_battery_slot = ship_light_battery_1
+			fixed_ship_anti_air_slot = ship_anti_air_1
+			fixed_ship_fire_control_system_slot = empty
+			fixed_ship_radar_slot = empty
+			fixed_ship_engine_slot = light_ship_engine_1
+			fixed_ship_torpedo_slot = empty
+			mid_1_custom_slot = empty
+			rear_1_custom_slot = empty
+		}
+	}
+		
+}
+
+if = {
+	limit = {
+		has_dlc = "By Blood Alone"
+	}
+	create_equipment_variant = {
+		name = "Z-95 Headhunter" #also covers Gloster Gauntlet, Hawker Demon
+		type = small_plane_airframe_0
+		modules = {
+			fixed_main_weapon_slot = light_mg_2x
+			engine_type_slot = engine_1_1x
+			special_type_slot_1 = empty
+		}
+	}
+
+       	create_equipment_variant = {
+				     name = "T-65B X-WING"
+				     type = small_plane_airframe_2
+				     allow_without_tech = yes 
+						modules = {
+							fixed_main_weapon_slot = light_mg_2x
+							fixed_auxiliary_weapon_slot_1 = aircraft_cannon_1_2x
+							engine_type_slot = engine_3_1x
+							special_type_slot_1 = drop_tanks
+							special_type_slot_2 = Medium_deflector_shields
+							special_type_slot_3 = armor_plate_small #astromech
+						}
+                                     icon = "GFX_rebel_2d_fighter3_medium"
+					}
+
+	create_equipment_variant = {
+		name = "LAAT/i" 
+		type = small_plane_cas_airframe_0
+		modules = {
+			fixed_main_weapon_slot = bomb_locks
+			engine_type_slot = engine_1_1x
+			special_type_slot_1 = empty
+		}
+		obsolete = yes
+	}
+	create_equipment_variant = {
+		name = "ARC-170 Starfighter" 
+		type = small_plane_naval_bomber_airframe_0
+		modules = {
+			fixed_main_weapon_slot = torpedo_mounting
+			engine_type_slot = engine_1_1x
+			special_type_slot_1 = empty
+		}
+	}
+	create_equipment_variant = {
+		name = "ARC-170 Starfighter" 
+		type = medium_plane_airframe_0
+		modules = {
+			fixed_main_weapon_slot = medium_bomb_bay
+			engine_type_slot = engine_1_2x
+			special_type_slot_1 = empty
+		}
+	}
+}
+
+if = {
+	limit = {
+		has_dlc = "La Resistance"
+	}
+	create_operative_leader = {
+		name = "Winter Retrac"
+		GFX = "gfx/leaders/ALD/Winter_Celchu.png"
+		traits = { operative_escape_artist }
+		bypass_recruitment = no
+		available_to_spy_master = no
+		nationalities = { ALD EMP }
+	}
+	create_operative_leader = {
+		name = "Koth Melan"
+		GFX = "gfx/leaders/ALD/Koth_Melan_Operative.png"
+		traits = { operative_safe_cracker operative_infiltrator }
+		bypass_recruitment = no
+		available_to_spy_master = yes
+		nationalities = { ALD BOT }
+	}
+}
+
+# avioes com designer
+if = {
+	limit = { has_dlc = "By Blood Alone" }
+	set_air_oob = "Alderaan_Air_bba"
+	set_technology = {
+		aa_lmg = 1
+		engines_1 = 1
+		iw_small_airframe = 1
+		basic_small_airframe = 1
+		early_bombs = 1
+		air_torpedoe_1 = 1
+		iw_medium_airframe = 1
+		bba_early_transport_plane = 1
+		iw_large_airframe = 1
+		engines_2 = 1
+		survivability_studies = 1
+	}
+	create_equipment_variant = {
+		name = "A-wing"
+		type = small_plane_airframe_1
+		allow_without_tech = yes
+		modules = {
+			fixed_main_weapon_slot = light_mg_4x
+			engine_type_slot = engine_2_1x
+			special_type_slot_1 = armor_plate_small
+			special_type_slot_2 = self_sealing_fuel_tanks_small
+		}
+		icon = "GFX_jet_fighter_equipment_1_medium"
+	}
+	create_equipment_variant = {
+		name = "BTL-A6 Deepspace Y-Wing"
+		type = large_plane_airframe_0
+		allow_without_tech = yes
+		modules = {
+			fixed_main_weapon_slot = large_bomb_bay
+			engine_type_slot = engine_1_4x
+			special_type_slot_1 = empty
+		}
+	}
+}
+if = {
+	limit = { NOT = { has_dlc = "By Blood Alone" } }
+	set_technology = {
+		early_fighter = 1
+		fighter1 = 1
+		CAS1 = 1
+		naval_bomber1 = 1
+		early_bomber = 1
+		early_transport_plane = 1
+		strategic_bomber1 = 1
+	}
+}

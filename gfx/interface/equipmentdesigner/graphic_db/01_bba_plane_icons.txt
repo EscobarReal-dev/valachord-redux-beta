@@ -1,0 +1,1304 @@
+default = {
+	small_plane_airframe = {
+		pool = {
+			weight = 0.9
+			icons = { 
+				
+			}
+			models= {
+				REB_light_plane_0_entity
+			}
+		}
+	}
+	cv_small_plane_airframe = {
+		pool = {
+			weight = 0.9
+			icons = { 
+				
+			}
+			models= {
+				REB_light_plane_0_entity
+			}
+		}
+	}
+}
+
+##############
+### EMPIRE ###
+##############
+EMP = {
+	small_plane_airframe = {
+		pool = {
+			weight = 0.9
+			icons = {
+				
+			}
+			models= {
+				"EMP_jet_plane_entity"
+				"EMP_light_plane_3_entity"
+				"EMP_light_plane_2_entity"
+				"EMP_light_plane_1_entity"
+			 }
+		}
+	}
+	cv_small_plane_airframe = {
+		pool = {
+			weight = 0.9
+			icons = {
+				
+			}
+			models= {
+				"EMP_jet_plane_entity"
+				"EMP_light_plane_3_entity"
+				"EMP_light_plane_2_entity"
+				"EMP_light_plane_1_entity"
+			 }
+		}
+	}
+	medium_plane_airframe = {
+		pool = {
+			weight = 0.9
+			icons = {
+				
+			}
+			models= {
+				"EMP_medium_plane_3_entity"
+				"EMP_medium_plane_2_entity"
+				"EMP_medium_plane_1_entity"
+			}
+		}
+	}
+	large_plane_airframe = {
+		pool = {
+			weight = 0.9
+			icons = {
+				
+			}
+			models= {
+				"EMP_heavy_plane_entity"
+				"EMP_light_plane_1_entity"
+			}
+		}
+	}
+}
+SUL = {
+	small_plane_airframe = {
+		pool = {
+			weight = 0.9
+			icons = {
+				
+			}
+			models= {
+				"EMP_jet_plane_entity"
+				"EMP_light_plane_3_entity"
+				"EMP_light_plane_2_entity"
+				"EMP_light_plane_1_entity"
+			 }
+		}
+	}
+	cv_small_plane_airframe = {
+		pool = {
+			weight = 0.9
+			icons = {
+				
+			}
+			models= {
+				"EMP_jet_plane_entity"
+				"EMP_light_plane_3_entity"
+				"EMP_light_plane_2_entity"
+				"EMP_light_plane_1_entity"
+			 }
+		}
+	}
+	medium_plane_airframe = {
+		pool = {
+			weight = 0.9
+			icons = {
+				
+			}
+			models= {
+				"EMP_medium_plane_3_entity"
+				"EMP_medium_plane_2_entity"
+				"EMP_medium_plane_1_entity"
+			}
+		}
+	}
+	large_plane_airframe = {
+		pool = {
+			weight = 0.9
+			icons = {
+				
+			}
+			models= {
+				"EMP_heavy_plane_entity"
+				"EMP_light_plane_1_entity"
+			}
+		}
+	}
+}
+ORA = {
+	small_plane_airframe = {
+		pool = {
+			weight = 0.9
+			icons = {
+				
+			}
+			models= {
+				"EMP_jet_plane_entity"
+				"EMP_light_plane_3_entity"
+				"EMP_light_plane_2_entity"
+				"EMP_light_plane_1_entity"
+			 }
+		}
+	}
+	cv_small_plane_airframe = {
+		pool = {
+			weight = 0.9
+			icons = {
+				
+			}
+			models= {
+				"EMP_jet_plane_entity"
+				"EMP_light_plane_3_entity"
+				"EMP_light_plane_2_entity"
+				"EMP_light_plane_1_entity"
+			 }
+		}
+	}
+	medium_plane_airframe = {
+		pool = {
+			weight = 0.9
+			icons = {
+				
+			}
+			models= {
+				"EMP_medium_plane_3_entity"
+				"EMP_medium_plane_2_entity"
+				"EMP_medium_plane_1_entity"
+			}
+		}
+	}
+	large_plane_airframe = {
+		pool = {
+			weight = 0.9
+			icons = {
+				
+			}
+			models= {
+				"EMP_heavy_plane_entity"
+				"EMP_light_plane_1_entity"
+			}
+		}
+	}
+}
+LOT = {
+	small_plane_airframe = {
+		pool = {
+			weight = 0.9
+			icons = {
+				
+			}
+			models= {
+				"EMP_jet_plane_entity"
+				"EMP_light_plane_3_entity"
+				"EMP_light_plane_2_entity"
+				"EMP_light_plane_1_entity"
+			 }
+		}
+	}
+	cv_small_plane_airframe = {
+		pool = {
+			weight = 0.9
+			icons = {
+				
+			}
+			models= {
+				"EMP_jet_plane_entity"
+				"EMP_light_plane_3_entity"
+				"EMP_light_plane_2_entity"
+				"EMP_light_plane_1_entity"
+			 }
+		}
+	}
+	medium_plane_airframe = {
+		pool = {
+			weight = 0.9
+			icons = {
+				
+			}
+			models= {
+				"EMP_medium_plane_3_entity"
+				"EMP_medium_plane_2_entity"
+				"EMP_medium_plane_1_entity"
+			}
+		}
+	}
+	large_plane_airframe = {
+		pool = {
+			weight = 0.9
+			icons = {
+				
+			}
+			models= {
+				"EMP_heavy_plane_entity"
+				"EMP_light_plane_1_entity"
+			}
+		}
+	}
+}
+MDP = {
+	small_plane_airframe = {
+		pool = {
+			weight = 0.9
+			icons = {
+				
+			}
+			models= {
+				"EMP_jet_plane_entity"
+				"EMP_light_plane_3_entity"
+				"EMP_light_plane_2_entity"
+				"EMP_light_plane_1_entity"
+				
+				"MND_light_plane_entity" #fang
+			 }
+		}
+	}
+	cv_small_plane_airframe = {
+		pool = {
+			weight = 0.9
+			icons = {
+				
+			}
+			models= {
+				"EMP_jet_plane_entity"
+				"EMP_light_plane_3_entity"
+				"EMP_light_plane_2_entity"
+				"EMP_light_plane_1_entity"
+			 }
+		}
+	}
+	medium_plane_airframe = {
+		pool = {
+			weight = 0.9
+			icons = {
+				
+			}
+			models= {
+				"EMP_medium_plane_3_entity"
+				"EMP_medium_plane_2_entity"
+				"EMP_medium_plane_1_entity"
+			}
+		}
+	}
+	large_plane_airframe = {
+		pool = {
+			weight = 0.9
+			icons = {
+				
+			}
+			models= {
+				"EMP_heavy_plane_entity"
+				"EMP_light_plane_1_entity"
+			}
+		}
+	}
+}
+KAE = {
+	small_plane_airframe = {
+		pool = {
+			weight = 0.9
+			icons = {
+				
+			}
+			models= {
+				"EMP_jet_plane_entity"
+				"EMP_light_plane_3_entity"
+				"EMP_light_plane_2_entity"
+				"EMP_light_plane_1_entity"
+			 }
+		}
+	}
+	cv_small_plane_airframe = {
+		pool = {
+			weight = 0.9
+			icons = {
+				
+			}
+			models= {
+				"EMP_jet_plane_entity"
+				"EMP_light_plane_3_entity"
+				"EMP_light_plane_2_entity"
+				"EMP_light_plane_1_entity"
+			 }
+		}
+	}
+	medium_plane_airframe = {
+		pool = {
+			weight = 0.9
+			icons = {
+				
+			}
+			models= {
+				"EMP_medium_plane_3_entity"
+				"EMP_medium_plane_2_entity"
+				"EMP_medium_plane_1_entity"
+			}
+		}
+	}
+	large_plane_airframe = {
+		pool = {
+			weight = 0.9
+			icons = {
+				
+			}
+			models= {
+				"EMP_heavy_plane_entity"
+				"EMP_light_plane_1_entity"
+			}
+		}
+	}
+}
+RYE = {
+	small_plane_airframe = {
+		pool = {
+			weight = 0.9
+			icons = {
+				
+			}
+			models= {
+				"EMP_jet_plane_entity"
+				"EMP_light_plane_3_entity"
+				"EMP_light_plane_2_entity"
+				"EMP_light_plane_1_entity"
+			 }
+		}
+	}
+	cv_small_plane_airframe = {
+		pool = {
+			weight = 0.9
+			icons = {
+				
+			}
+			models= {
+				"EMP_jet_plane_entity"
+				"EMP_light_plane_3_entity"
+				"EMP_light_plane_2_entity"
+				"EMP_light_plane_1_entity"
+			 }
+		}
+	}
+	medium_plane_airframe = {
+		pool = {
+			weight = 0.9
+			icons = {
+				
+			}
+			models= {
+				"EMP_medium_plane_3_entity"
+				"EMP_medium_plane_2_entity"
+				"EMP_medium_plane_1_entity"
+			}
+		}
+	}
+	large_plane_airframe = {
+		pool = {
+			weight = 0.9
+			icons = {
+				
+			}
+			models= {
+				"EMP_heavy_plane_entity"
+				"EMP_light_plane_1_entity"
+			}
+		}
+	}
+}
+SCA = {
+	small_plane_airframe = {
+		pool = {
+			weight = 0.9
+			icons = {
+				
+			}
+			models= {
+				"EMP_jet_plane_entity"
+				"EMP_light_plane_3_entity"
+				"EMP_light_plane_2_entity"
+				"EMP_light_plane_1_entity"
+			 }
+		}
+	}
+	cv_small_plane_airframe = {
+		pool = {
+			weight = 0.9
+			icons = {
+				
+			}
+			models= {
+				"EMP_jet_plane_entity"
+				"EMP_light_plane_3_entity"
+				"EMP_light_plane_2_entity"
+				"EMP_light_plane_1_entity"
+			 }
+		}
+	}
+	medium_plane_airframe = {
+		pool = {
+			weight = 0.9
+			icons = {
+				
+			}
+			models= {
+				"EMP_medium_plane_3_entity"
+				"EMP_medium_plane_2_entity"
+				"EMP_medium_plane_1_entity"
+			}
+		}
+	}
+	large_plane_airframe = {
+		pool = {
+			weight = 0.9
+			icons = {
+				
+			}
+			models= {
+				"EMP_heavy_plane_entity"
+				"EMP_light_plane_1_entity"
+			}
+		}
+	}
+}
+KAM = {
+	small_plane_airframe = {
+		pool = {
+			weight = 0.9
+			icons = {
+				
+			}
+			models= {
+				"EMP_jet_plane_entity"
+				"EMP_light_plane_3_entity"
+				"EMP_light_plane_2_entity"
+				"EMP_light_plane_1_entity"
+			 }
+		}
+	}
+	cv_small_plane_airframe = {
+		pool = {
+			weight = 0.9
+			icons = {
+				
+			}
+			models= {
+				"EMP_jet_plane_entity"
+				"EMP_light_plane_3_entity"
+				"EMP_light_plane_2_entity"
+				"EMP_light_plane_1_entity"
+			 }
+		}
+	}
+	medium_plane_airframe = {
+		pool = {
+			weight = 0.9
+			icons = {
+				
+			}
+			models= {
+				"EMP_medium_plane_3_entity"
+				"EMP_medium_plane_2_entity"
+				"EMP_medium_plane_1_entity"
+			}
+		}
+	}
+	large_plane_airframe = {
+		pool = {
+			weight = 0.9
+			icons = {
+				
+			}
+			models= {
+				"EMP_heavy_plane_entity"
+				"EMP_light_plane_1_entity"
+			}
+		}
+	}
+}
+MON = {
+	small_plane_airframe = {
+		pool = {
+			weight = 0.9
+			icons = {
+				
+			}
+			models= {
+				"EMP_jet_plane_entity"
+				"EMP_light_plane_3_entity"
+				"EMP_light_plane_2_entity"
+				"EMP_light_plane_1_entity"
+			 }
+		}
+	}
+	cv_small_plane_airframe = {
+		pool = {
+			weight = 0.9
+			icons = {
+				
+			}
+			models= {
+				"EMP_jet_plane_entity"
+				"EMP_light_plane_3_entity"
+				"EMP_light_plane_2_entity"
+				"EMP_light_plane_1_entity"
+			 }
+		}
+	}
+	medium_plane_airframe = {
+		pool = {
+			weight = 0.9
+			icons = {
+				
+			}
+			models= {
+				"EMP_medium_plane_3_entity"
+				"EMP_medium_plane_2_entity"
+				"EMP_medium_plane_1_entity"
+			}
+		}
+	}
+	large_plane_airframe = {
+		pool = {
+			weight = 0.9
+			icons = {
+				
+			}
+			models= {
+				"EMP_heavy_plane_entity"
+				"EMP_light_plane_1_entity"
+			}
+		}
+	}
+}
+
+##############
+### REBELS ###
+##############
+ALD = {
+	small_plane_airframe = {
+		pool = {
+			weight = 0.9
+			icons = {
+				
+			}
+			models= {
+				REB_jet_plane_entity
+				REB_light_plane_entity
+				REB_light_plane_2_entity
+				REB_light_plane_0_entity
+			}
+		}
+	}
+	cv_small_plane_airframe = {
+		pool = {
+			weight = 0.9
+			icons = {
+				
+			}
+			models= {
+				REB_jet_plane_entity
+				REB_light_plane_entity
+				REB_light_plane_2_entity
+				REB_light_plane_0_entity
+			}
+		}
+	}
+	medium_plane_airframe = {
+		pool = {
+			weight = 0.9
+			icons = {
+				
+			}
+			models= {
+				REB_medium_plane_entity
+			}
+		}
+	}
+	large_plane_airframe = {
+		pool = {
+			weight = 0.9
+			icons = {
+				
+			}
+			models= {
+				REB_heavy_plane_2_entity
+				REB_heavy_plane_entity
+			}
+		}
+	}
+}
+KOT = {
+	small_plane_airframe = {
+		pool = {
+			weight = 0.9
+			icons = {
+				
+			}
+			models= {
+				REB_jet_plane_entity
+				REB_light_plane_entity
+				REB_light_plane_2_entity
+				REB_light_plane_0_entity
+			}
+		}
+	}
+	cv_small_plane_airframe = {
+		pool = {
+			weight = 0.9
+			icons = {
+				
+			}
+			models= {
+				REB_jet_plane_entity
+				REB_light_plane_entity
+				REB_light_plane_2_entity
+				REB_light_plane_0_entity
+			}
+		}
+	}
+	medium_plane_airframe = {
+		pool = {
+			weight = 0.9
+			icons = {
+				
+			}
+			models= {
+				REB_medium_plane_entity
+			}
+		}
+	}
+	large_plane_airframe = {
+		pool = {
+			weight = 0.9
+			icons = {
+				
+			}
+			models= {
+				REB_heavy_plane_2_entity
+				REB_heavy_plane_entity
+			}
+		}
+	}
+}
+SPE = {
+	small_plane_airframe = {
+		pool = {
+			weight = 0.9
+			icons = {
+				
+			}
+			models= {
+				REB_jet_plane_entity
+				REB_light_plane_entity
+				REB_light_plane_2_entity
+				REB_light_plane_0_entity
+			}
+		}
+	}
+	cv_small_plane_airframe = {
+		pool = {
+			weight = 0.9
+			icons = {
+				
+			}
+			models= {
+				REB_jet_plane_entity
+				REB_light_plane_entity
+				REB_light_plane_2_entity
+				REB_light_plane_0_entity
+			}
+		}
+	}
+	medium_plane_airframe = {
+		pool = {
+			weight = 0.9
+			icons = {
+				
+			}
+			models= {
+				REB_medium_plane_entity
+			}
+		}
+	}
+	large_plane_airframe = {
+		pool = {
+			weight = 0.9
+			icons = {
+				
+			}
+			models= {
+				REB_heavy_plane_2_entity
+				REB_heavy_plane_entity
+			}
+		}
+	}
+}
+MAS = {
+	small_plane_airframe = {
+		pool = {
+			weight = 0.9
+			icons = {
+				
+			}
+			models= {
+				REB_jet_plane_entity
+				REB_light_plane_entity
+				REB_light_plane_2_entity
+				REB_light_plane_0_entity
+			}
+		}
+	}
+	cv_small_plane_airframe = {
+		pool = {
+			weight = 0.9
+			icons = {
+				
+			}
+			models= {
+				REB_jet_plane_entity
+				REB_light_plane_entity
+				REB_light_plane_2_entity
+				REB_light_plane_0_entity
+			}
+		}
+	}
+	medium_plane_airframe = {
+		pool = {
+			weight = 0.9
+			icons = {
+				
+			}
+			models= {
+				REB_medium_plane_entity
+			}
+		}
+	}
+	large_plane_airframe = {
+		pool = {
+			weight = 0.9
+			icons = {
+				
+			}
+			models= {
+				REB_heavy_plane_2_entity
+				REB_heavy_plane_entity
+			}
+		}
+	}
+}
+PAR = {
+	small_plane_airframe = {
+		pool = {
+			weight = 0.9
+			icons = {
+				
+			}
+			models= {
+				REB_jet_plane_entity
+				REB_light_plane_entity
+				REB_light_plane_2_entity
+				REB_light_plane_0_entity
+			}
+		}
+	}
+	cv_small_plane_airframe = {
+		pool = {
+			weight = 0.9
+			icons = {
+				
+			}
+			models= {
+				REB_jet_plane_entity
+				REB_light_plane_entity
+				REB_light_plane_2_entity
+				REB_light_plane_0_entity
+			}
+		}
+	}
+	medium_plane_airframe = {
+		pool = {
+			weight = 0.9
+			icons = {
+				
+			}
+			models= {
+				REB_medium_plane_entity
+			}
+		}
+	}
+	large_plane_airframe = {
+		pool = {
+			weight = 0.9
+			icons = {
+				
+			}
+			models= {
+				REB_heavy_plane_2_entity
+				REB_heavy_plane_entity
+			}
+		}
+	}
+}
+CHA = {
+	small_plane_airframe = {
+		pool = {
+			weight = 0.9
+			icons = {
+				
+			}
+			models= {
+				REB_jet_plane_entity
+				REB_light_plane_entity
+				REB_light_plane_2_entity
+				REB_light_plane_0_entity
+			}
+		}
+	}
+	cv_small_plane_airframe = {
+		pool = {
+			weight = 0.9
+			icons = {
+				
+			}
+			models= {
+				REB_jet_plane_entity
+				REB_light_plane_entity
+				REB_light_plane_2_entity
+				REB_light_plane_0_entity
+			}
+		}
+	}
+	medium_plane_airframe = {
+		pool = {
+			weight = 0.9
+			icons = {
+				
+			}
+			models= {
+				REB_medium_plane_entity
+			}
+		}
+	}
+	large_plane_airframe = {
+		pool = {
+			weight = 0.9
+			icons = {
+				
+			}
+			models= {
+				REB_heavy_plane_2_entity
+				REB_heavy_plane_entity
+			}
+		}
+	}
+}
+LOK = {
+	small_plane_airframe = {
+		pool = {
+			weight = 0.9
+			icons = {
+				
+			}
+			models= {
+				REB_jet_plane_entity
+				REB_light_plane_entity
+				REB_light_plane_2_entity
+				REB_light_plane_0_entity
+			}
+		}
+	}
+	cv_small_plane_airframe = {
+		pool = {
+			weight = 0.9
+			icons = {
+				
+			}
+			models= {
+				REB_jet_plane_entity
+				REB_light_plane_entity
+				REB_light_plane_2_entity
+				REB_light_plane_0_entity
+			}
+		}
+	}
+	medium_plane_airframe = {
+		pool = {
+			weight = 0.9
+			icons = {
+				
+			}
+			models= {
+				REB_medium_plane_entity
+			}
+		}
+	}
+	large_plane_airframe = {
+		pool = {
+			weight = 0.9
+			icons = {
+				
+			}
+			models= {
+				REB_heavy_plane_2_entity
+				REB_heavy_plane_entity
+			}
+		}
+	}
+}
+RYL = {
+	small_plane_airframe = {
+		pool = {
+			weight = 0.9
+			icons = {
+				
+			}
+			models= {
+				REB_jet_plane_entity
+				REB_light_plane_entity
+				REB_light_plane_2_entity
+				REB_light_plane_0_entity
+			}
+		}
+	}
+	cv_small_plane_airframe = {
+		pool = {
+			weight = 0.9
+			icons = {
+				
+			}
+			models= {
+				REB_jet_plane_entity
+				REB_light_plane_entity
+				REB_light_plane_2_entity
+				REB_light_plane_0_entity
+			}
+		}
+	}
+	medium_plane_airframe = {
+		pool = {
+			weight = 0.9
+			icons = {
+				
+			}
+			models= {
+				REB_medium_plane_entity
+			}
+		}
+	}
+	large_plane_airframe = {
+		pool = {
+			weight = 0.9
+			icons = {
+				
+			}
+			models= {
+				REB_heavy_plane_2_entity
+				REB_heavy_plane_entity
+			}
+		}
+	}
+}
+RYL = {
+	small_plane_airframe = {
+		pool = {
+			weight = 0.9
+			icons = {
+				
+			}
+			models= {
+				REB_jet_plane_entity
+				REB_light_plane_entity
+				REB_light_plane_2_entity
+				REB_light_plane_0_entity
+			}
+		}
+	}
+	cv_small_plane_airframe = {
+		pool = {
+			weight = 0.9
+			icons = {
+				
+			}
+			models= {
+				REB_jet_plane_entity
+				REB_light_plane_entity
+				REB_light_plane_2_entity
+				REB_light_plane_0_entity
+			}
+		}
+	}
+	medium_plane_airframe = {
+		pool = {
+			weight = 0.9
+			icons = {
+				
+			}
+			models= {
+				REB_medium_plane_entity
+			}
+		}
+	}
+	large_plane_airframe = {
+		pool = {
+			weight = 0.9
+			icons = {
+				
+			}
+			models= {
+				REB_heavy_plane_2_entity
+				REB_heavy_plane_entity
+			}
+		}
+	}
+}
+CLR = {
+	small_plane_airframe = {
+		pool = {
+			weight = 0.9
+			icons = {
+				
+			}
+			models= {
+				REB_jet_plane_entity
+				REB_light_plane_entity
+				REB_light_plane_2_entity
+				REB_light_plane_0_entity
+			}
+		}
+	}
+	cv_small_plane_airframe = {
+		pool = {
+			weight = 0.9
+			icons = {
+				
+			}
+			models= {
+				REB_jet_plane_entity
+				REB_light_plane_entity
+				REB_light_plane_2_entity
+				REB_light_plane_0_entity
+			}
+		}
+	}
+	medium_plane_airframe = {
+		pool = {
+			weight = 0.9
+			icons = {
+				
+			}
+			models= {
+				REB_medium_plane_entity
+			}
+		}
+	}
+	large_plane_airframe = {
+		pool = {
+			weight = 0.9
+			icons = {
+				
+			}
+			models= {
+				REB_heavy_plane_2_entity
+				REB_heavy_plane_entity
+			}
+		}
+	}
+}
+NAB = {
+	small_plane_airframe = {
+		pool = {
+			weight = 0.9
+			icons = {
+				
+			}
+			models= {
+				REB_jet_plane_entity
+				REB_light_plane_entity
+				REB_light_plane_2_entity
+				REB_light_plane_0_entity
+			}
+		}
+	}
+	cv_small_plane_airframe = {
+		pool = {
+			weight = 0.9
+			icons = {
+				
+			}
+			models= {
+				REB_jet_plane_entity
+				REB_light_plane_entity
+				REB_light_plane_2_entity
+				REB_light_plane_0_entity
+			}
+		}
+	}
+	medium_plane_airframe = {
+		pool = {
+			weight = 0.9
+			icons = {
+				
+			}
+			models= {
+				REB_medium_plane_entity
+			}
+		}
+	}
+	large_plane_airframe = {
+		pool = {
+			weight = 0.9
+			icons = {
+				
+			}
+			models= {
+				REB_heavy_plane_2_entity
+				REB_heavy_plane_entity
+			}
+		}
+	}
+}
+SLR = {
+	small_plane_airframe = {
+		pool = {
+			weight = 0.9
+			icons = {
+				
+			}
+			models= {
+				REB_jet_plane_entity
+				REB_light_plane_entity
+				REB_light_plane_2_entity
+				REB_light_plane_0_entity
+			}
+		}
+	}
+	cv_small_plane_airframe = {
+		pool = {
+			weight = 0.9
+			icons = {
+				
+			}
+			models= {
+				REB_jet_plane_entity
+				REB_light_plane_entity
+				REB_light_plane_2_entity
+				REB_light_plane_0_entity
+			}
+		}
+	}
+	medium_plane_airframe = {
+		pool = {
+			weight = 0.9
+			icons = {
+				
+			}
+			models= {
+				REB_medium_plane_entity
+			}
+		}
+	}
+	large_plane_airframe = {
+		pool = {
+			weight = 0.9
+			icons = {
+				
+			}
+			models= {
+				REB_heavy_plane_2_entity
+				REB_heavy_plane_entity
+			}
+		}
+	}
+}
+MNR = {
+	small_plane_airframe = {
+		pool = {
+			weight = 0.9
+			icons = {
+				
+			}
+			models= {
+				REB_jet_plane_entity
+				REB_light_plane_entity
+				REB_light_plane_2_entity
+				REB_light_plane_0_entity
+			}
+		}
+	}
+	cv_small_plane_airframe = {
+		pool = {
+			weight = 0.9
+			icons = {
+				
+			}
+			models= {
+				REB_jet_plane_entity
+				REB_light_plane_entity
+				REB_light_plane_2_entity
+				REB_light_plane_0_entity
+			}
+		}
+	}
+	medium_plane_airframe = {
+		pool = {
+			weight = 0.9
+			icons = {
+				
+			}
+			models= {
+				REB_medium_plane_entity
+			}
+		}
+	}
+	large_plane_airframe = {
+		pool = {
+			weight = 0.9
+			icons = {
+				
+			}
+			models= {
+				REB_heavy_plane_2_entity
+				REB_heavy_plane_entity
+			}
+		}
+	}
+}
+
+#################
+### MANDALORE ###
+#################
+MND = {
+	small_plane_airframe = {
+		pool = {
+			weight = 0.9
+			icons = {
+				
+			}
+			models= {
+				"MND_light_plane_entity"
+			}
+		}
+	}
+}
+
+MDP = {
+	small_plane_airframe = {
+		pool = {
+			weight = 0.9
+			icons = {
+				
+			}
+			models= {
+				"MND_light_plane_entity"
+			}
+		}
+	}
+}

@@ -1,0 +1,168 @@
+﻿l_english: 
+
+# Focus #
+CRD_defeated_and_exiled: "Defeated and Exiled"
+CRD_defeated_and_exiled_desc: "Our history does not look kindly on losers. We stood against the collaborationist Duchess and the entire Republic and paid the price for our defeat. Yet our watch is not yet through. Mandalore must be saved from foreign influence and itself."
+CRD_moon_entrenchments: "Moon Entrenchments"
+CRD_moon_entrenchments_desc: "The rocky surface of Concordia is a natural deterrent against any invaders, leaving the capital of Concord City a soft underbelly. We should protect the city itself against any potential invaders."
+CRD_workshop_servtiude: "Workshop Servitude"
+CRD_workshop_servtiude_desc: "Those too weak to fight won't be forgotten in our crusade of liberation. Anyone who can't hold a blaster will hold a hydrospanner, by their own will or otherwise."
+CRD_mend_broken_spirits: "Mend Broken Spirits"
+CRD_mend_broken_spirits_desc: "The Mandalorians of old once made the galaxy tremble before them, yet nowadays nobody would tremble before the shattered remains of Death Watch. If we want to stand a chance against the foreign occupiers, we must remind our warriors just what they're fighting for."
+CRD_mend_broken_spirits_tt:0 "Remove §Y$CRD_unequivocally_defeated$§! in §Y365§! day(s)."
+CRD_siege_deficiencies: "Siege Deficiencies"
+CRD_siege_deficiencies_desc: "Any veteran would remember the Mandalorian civil war, the years of sieges and infiltration, and the one final siege of our entire planet. The ability to bring down Sundari's dome on the traitors' heads would make the upcoming war different."
+CRD_blaster_zealotry: "Blaster Zealotry"
+CRD_blaster_zealotry_desc: "This is my blaster. There are many like it, but this one is mine. My blaster is my best friend. It is my life. I must master it as I must master my life."
+CRD_horned_squadrons: "Horned Squadrons"
+CRD_horned_squadrons_desc: "While Horn Squadron may be among the most feared air squadrons in the sector, one squadron can only do so much. We should expand our hangars and train aspiring pilots in their ways."
+CRD_fresh_blood: "Fresh Blood"
+CRD_fresh_blood_desc: "The young men and women of Concordia grew up hearing tales of the legendary exploits of Death Watch and Mandalorians of old. Predictably, they want to join us... but you must prove yourself before you can wear the horns."
+CRD_throes_of_history: "Throes of History"
+CRD_throes_of_history_desc: "Despite the pathetic, isolationist state of our militia hidden away on the moon, history continues to crawl forward. Whether we wish for it to or not, history will come knocking eventually. How shall we respond?"
+
+CRD_the_new_overlord: "The New Overlord"
+CRD_the_new_overlord_desc: "Rook Kast has stood against Jedi, the Republic, Clones, and her traitorous brethren. She witnessed the §RKyr'tsad§! movement be taken advantage of and driven to near extinction by Maul and other halfwits within the movement. Only one person has the cunning and strength to see this through to the end.\n\nOnce, our people were warriors. §RThat is our struggle."
+CRD_closing_old_wounds: "Closing Old Wounds"
+CRD_closing_old_wounds_desc: "Despite the near extinction of our ideals, many true believers turned their backs on us after Maul's takeover. Reaching out to these loyalists with apologies and proof of our dedication to the cause may win them over."
+CRD_closing_old_wounds_heros_unlocked:0 "Has completed focus §Y$CRD_closing_old_wounds$§!"
+CRD_bureaucrat_assassinations: "Bureaucrat Assassinations"
+CRD_bureaucrat_assassinations_desc: "The Duchess's pacifistic ways led to Mandalore's politicians being weak and relying on their position for security. It's time to show our people just how weak their leaders are."
+CRD_mission_to_endor: "Mission to Endor"
+CRD_mission_to_endor_desc: "While many survivors of Death Watch escaped to Concordia, there still exists a large missing chunk that remains unaccounted for. Of them, the Bloodguard's disappearance is one mystery we'd most like to resolve. Recently, a signal matching encoding that the Bloodguard previously used was discovered coming from the moon of Endor. Perhaps the mystery will have its conclusion..."
+CRD_second_invasion: "Second Invasion"
+CRD_second_invasion_desc: "The first takeover of Mandalore was only made possible by a fleet made up of elements from the criminal underworld. While they lack the honor we hold so dearly, taking advantage of criminal elements isn't something Mandalorians are strangers to."
+CRD_long_live_the_watch: "Long Live the Watch"
+CRD_long_live_the_watch_desc: "May the word be carried from the mouths of our loyalists and true believers to the disheartened masses: Death Watch has returned. Mandalorians eager to prove themselves and fight for a better life will flock to our cause."
+CRD_the_bloodguard: "The Bloodguard"
+CRD_the_bloodguard_desc: "Of those recovered from Endor, the previously missing elite forces of Death Watch were the highest-ranking and de facto leaders of the cell. While the Wraith and Ghost units were practically annihilated, the Bloodguard veterans were immediately ready to return to the fight. While their numbers may have shrunk since the Clone Wars, their bloodlust has not."
+CRD_sundari_prison_raid: "Sundari Prison Raid"
+CRD_sundari_prison_raid_desc: "Thousands of Death Watch loyalists remain on Mandalore. While most are buried or of no use to us, the young sympathizers and low-ranking veterans imprisoned in Sundari are ready to fight."
+CRD_the_krytsad_reborn: "The Kyr'sad Reborn"
+CRD_the_krytsad_reborn_desc: "The Mandalorian people are waking up. Our cause has warriors flocking to us in numbers unseen since before the Clone Wars, and the bureaucrat killings have made the politicians that sold our people out frozen with fear.\N\N§RTor Vizsla's dream shall be reality. Mandalore will rise again."
+
+CRD_the_darker_lord: "The Darker Lord"
+CRD_the_darker_lord_desc: "Pathetic.\N\NMandalorian warriors have brought the galaxy to heel in the past, yet now they fear what lies beyond their own moon. Such fear can be used to forge something greater than their fallen empire, something they could never dream of..."
+CRD_lightsaber_diplomacy: "Lightsaber Diplomacy"
+CRD_lightsaber_diplomacy_desc: "Maul's existence is one of whispers and rumors to the galaxy, yet the time to change that rapidly approaches. Those in the Mandalorian sector shall learn how a §RSith Lord§! conducts business with those beneath him."
+CRD_wrangle_crimson_dawn: "Wrangle Crimson Dawn"
+CRD_wrangle_crimson_dawn_desc: "Maul's criminal empire was a useful stepping stone, but they've outlived their usefulness to him. His contacts inside the fractured syndicate will only serve to shatter them further. It's time to bring Dathomir back under his control fully."
+CRD_schemes_in_dark: "Schemes in the Dark"
+CRD_schemes_in_dark_desc: "Mandalorians are a proud people... many know of Maul's deceit. Without a legitimizing force behind him, he'd never be taken seriously as the ruler of Mandalore's people."
+CRD_collective_memories: "Collective Memories"
+CRD_collective_memories_desc: "The Five Syndicates was a rather loose alliance of gangsters and other scum of the galaxy, yet Maul's connections with the syndicates remain even after the collapse of the alliance. Perhaps he can curry favor with them..."
+CRD_rally_criminal_elements: "Rally Criminal Elements"
+CRD_rally_criminal_elements_desc: "Crimson Dawn's destruction was purely business to us. Some of the... economically ambitious members of Maul's syndicate acknowledge this. For them, there is a place beside him in the new galaxy."
+CRD_challenger_among_rivals: "Challenger Among Rivals"
+CRD_challenger_among_rivals_desc: "The clans that make up Death Watch have practically sworn their undying loyalty to Maul yet again. His rapid domination and broad ambitions are matched by no other within our organization, and he's well aware of it. His dominance is unquestioned by all... \N\NExcept one."
+CRD_the_dawn_fleet: "The Dawn Fleet"
+CRD_the_dawn_fleet_desc: "The fleet of Crimson Dawn terrorized the Outer Rim Territories for years under Maul. After our destruction of the syndicate's control over Dathomir, most of the surviving fleet fled into deep space. However, now a group of such survivors has reached out to us, offering to renew their loyalties to Maul."
+CRD_the_bygone_apprentice: "The Bygone Apprentice"
+CRD_the_bygone_apprentice_desc: "Cast aside and left for dead by those he served before, Maul's legacy is one of defeat and failure. Yet his ambition and undying resolve refuse this outcome. The galaxy shall tremble before our might. \N\N§RMaul's name shall never be forgotten by the galaxy."
+
+CRD_under_the_shrieking: "Under the Shrieking Hawk"
+CRD_under_the_shrieking_desc: "Each member of Death Watch knows our symbol of the Jai'galaar, a representation of Mandalore's past and our commitment to defending the way of our people. To fight under it is a blessing."
+CRD_the_strongest_now_rule: "The Strongest Now Rule"
+CRD_the_strongest_now_rule_desc: "Despite our enemies' pathetic attempts to stand in our way, we will go down in history as the saviors of Mandalore. Pacifists, collaborators, bureaucrats... they will all learn to bow before us. The galaxy shall tremble at our name once again."
+
+
+# Ideas #
+CRD_preying_assassins: "Preying Assassins"
+CRD_preying_assassins_desc: "Discontent with our rule has taken a violent form. What started as occasional incidents in rural regions has become a global problem. Politicians and governors, Imperial or Mandalorian, are being attacked by lone wolf insurgents. Despite our best efforts to defend them, the attacks show no signs of stopping. Perhaps this campaign will pass with time, but it may be a sign of problems to come..."
+
+CRD_endor_cell: "Endor Cell"
+CRD_endor_cell_desc: "Hundreds upon hundreds of war-hardened veterans, glory-hungry youths, and cautious loyalists from the moon of Endor and surrounding sectors flood our capital. While Concordia isn't a comfortable home, the return of so many experienced veterans and believers has been seen as the true reunification of Death Watch ideologically. Despite our precarious position, the waves of warriors arriving have led to a reinvigorated lust for warfare."
+
+CRD_bloodguard_spirit: "Bloodguard"
+CRD_bloodguard_desc: "Adorned in crimson armor said to be painted in the blood spilled from their battles, the Bloodguard stand among the most elite units in Death Watch's forces. With new members joining to fill the ranks of those lost during the Clone Wars and interwar years, the Bloodguard shall be the bulwark of Mandalore against any foe."
+
+CRD_kyrstad_reborn: "Kyr'sad Reborn"
+CRD_kyrstad_reborn_desc: "Against all odds, the destruction and betrayal of our brave warriors during the Clone Wars wasn't the end of our fight. Under the noble leadership of Clan Kast, Death Watch has united the last true believers of Mandalore's honorable ways. Those who once looked down on us as traitors now flock to our banners as the true saviors of Mandalore. Our people's future now lies in our hands; we must make Mandalorians a proud people once again."
+
+CRD_mauls_shadow: "Maul's Shadow"
+CRD_mauls_shadow_desc: "Rumors spread across the sector like wildfire; shaken survivors of raids on far-off moons speak of a horned figure brandishing a crimson blade leading warriors in helmets adorned with horns. Once-brave Mandalorian soldiers shiver in fear at the thought of facing a tyrant from Mandalore's past. Despite his disappearance and hopeful death after the Clone Wars, the sightings and reports of Maul's return make some believe his ghost has returned...\N\NYet, ghosts do not cast shadows."
+
+CRD_crippled_leadership: "Crippled Leadership"
+CRD_crippled_leadership_desc: "Maul's departure and subsequent betrayal of us has fractured the tenuous grip we had over the syndicate. Our focus must be put toward maintaining the integrity of our current holdings before we can consider looking outward."
+
+CRD_crimson_dawn_recruits: "Crimson Dawn Recruits"
+CRD_crimson_dawn_recruits_desc: "Despite their status as criminal outsiders to Mandalore, the thugs loyal to Maul have found themselves out of a job and in need of a new flag to fight under. Even though they may only be in it for the money, Crimson Dawn shall again serve as a stepping stone to Maul's ambitions."
+
+CRD_lost_apprentice: "Lost Apprentice"
+CRD_lost_apprentice_desc: "Maul's many defeats and betrayals have left him scarred physically, yet more hungry and ambitious for power than ever before. Our legions bow to the Sith Lord and dutifully carry out his bidding; his visions for the future shall be made a reality. All those that cast Maul aside shall only be able to look on in fear as he surpasses them in power and greatness."
+
+CRD_only_the_strongest: "Only the Strongest"
+CRD_only_the_strongest_desc: "Mandalore's unification under [CRD.GetLeader]'s leadership was nothing short of a miracle for our cause. The people's denial of pacifism and democracy is evident in the endless graves of traitors and foreign invaders we leave in our wake. Mandalore will never again be under the control of weak-willed duchesses or appointed viceroys."
+# Decisions and Categories #
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+# Custom Effect Tooltips #
+CRD_collective_memories_unit_tt:0 "Grants a §Y6 Irregular Infantry Battalion§! §YDivision Template§! and creates §Ythree divisions§! of this §YTemplate§!.\nGrants a §Y6 Infantry Battalion§! with §Yone Recon Company Division Template§! and creates §Ytwo divisions§! of this §YTemplate§!."
+CRD_fresh_blood_reward_tt:0 "Grants a §Y5 Irregular Infantry Battalion§! §YDivision Template§! and creates §Yfour divisions§! of this §YTemplate§!."
+CRD_bloodguard_reward_tt:0 "Grants a §Y6 Beskar Commando Battalion§! §YDivision Template§! and creates §Yone division§! of this §YTemplate§!."
+CRD_sundari_raid_reward_tt:0 "injuring a §RGround Hero§! of [MDP.GetNameWithFlag]"
+mandalore_formed:0 "Has united §8Mandalore§!"
+CRD_dawn_fleet_reward_tt:0 "A §YDreadnought Cruiser§! and escorting ships will be repatriated from [CRI.GetNameWithFlag]"
+CRD_kast_duel_tt:0 "§YRook Kast§! is killed."
+CRD_shrieking_hawk_reward_tt:0 "Grants a §Y6 Beskar Commando Battalion§! with §Yone Recon Company Division Template§! and creates §Ythree divisions§! of this §YTemplate§!."
+
+
+# Events #
+crd_focus_tree_events.1.t: "The Path Forward"
+crd_focus_tree_events.1.d: "While not yet official, Saxon's operations against Concord Dawn are the first shots of another Mandalorian Civil War. The last affair had been near fatal for Death Watch. If we are to not only survive another but be victorious, a leader with supreme self-confidence is required. Rook Kast had previously taken up the mantle when others had been slain or scattered, and she has faithfully held our watch together for over a decade. Yet some still yearn for the horned helmets and the Dark Lord's return. Who shall it be?"
+crd_focus_tree_events.1.a: "Kast shall continue to lead."
+crd_focus_tree_events.1.b: "There is only one option... Maul."
+
+crd_focus_tree_events.2.t: "Hidden on Endor"
+crd_focus_tree_events.2.d: "A scouting party arrived on Endor, acting on several leads pointing to Death Watch sympathizers who had taken refuge in the system. After some trekking in the jungle, our scouts located a bunker along the forest moon's equator. The inhabitants were overjoyed to see us. Many of them wore armor that hadn't received maintenance since the Clone Wars. This wasn't even the finest news: in a nearby nebula, they had hidden a substantial fleet of starfighters. They will set course for Concordia immediately."
+crd_focus_tree_events.2.a: "Excellent!"
+
+crd_focus_tree_events.3.t: "Sundari Prison Raid"
+crd_focus_tree_events.3.d: "Any high-profile members of Death Watch who were captured by the Empire either defected from the cause or lost their heads. Despite this, the lesser members imprisoned in the Clone Wars or thereafter have largely been forgotten about in the sprawling prison networks on Mandalore's surface. Launching an attack against these facilities could yield us desperately needed warriors. Failing this, we might at least prove ourselves capable of slipping the blockade or of hurting the honor of the Imperial garrison."
+crd_focus_tree_events.3.a: "Launch the raid!"
+
+crd_focus_tree_events.4.t: "Return of Maul"
+crd_focus_tree_events.4.d: "News of our old loyalties was carried to nearby Dathomir, where Lord Maul has long awaited his return to power. Crimson Dawn was simple busywork for the Sith. Aboard a Gauntlet transport crewed by old loyalists, he left Dathomir and arrived on Concordia with the Darksaber in hand. The Death Watch has returned at last."
+crd_focus_tree_events.4.a: "Long live Maul!"
+
+crd_focus_tree_events.5.t: "Shadows of the Past"
+crd_focus_tree_events.5.d: "Many rumors have circulated through the Mandalore system of late. Though most are insignificant to our ears, one remains ever so troubling. The renegade Sith Lord, Darth Maul, is alive. His command of the Crimson Dawn syndicate was no fabrication of propagandists. Worse, he has abandoned his criminal holdings in favor of reassembling the defeated Death Watch on Concordia. Maul's ambitions can only be set on one place: Mandalore. Only time can tell if he shall succeed."
+crd_focus_tree_events.5.a: "Let the Mandalorians bleed."
+
+crd_focus_tree_events.6.t: "The Duel"
+crd_focus_tree_events.6.d: "At muster fields outside of Concord City, Lord Maul secured the loyalty of Rook Kast's last allies. With the warriors of Death Watch firmly on his side, the need for compromise has ended. Kast's resistance was pitifully futile. Even with a full Mandalorian arsenal, she was unable to withstand the Darksaber. Maul received minor damage to his cybernetic legs before beheading the unfaithful warrior."
+crd_focus_tree_events.6.a: "It had to be done."
+
+
+# Country Flags #
+
+
+
+# Leader Traits #
+CRD_overlord_0: "Overlord"
+CRD_overlord_1: "Overlord"
+CRD_overlord_desc:0 "Awesome"
+CRD_unifier: "Unifier"

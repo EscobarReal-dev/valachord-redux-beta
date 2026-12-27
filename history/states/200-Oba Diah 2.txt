@@ -1,0 +1,27 @@
+state={
+	id=200
+	name="STATE_200"
+	provinces={
+		12662 12663 12669 12679 12681 12690 
+	}
+	history = {
+		owner = PYK
+		add_core_of = PYK
+		buildings = {
+			infrastructure = 2
+			industrial_complex = 1
+			12681  = {
+				naval_base = 4
+			}
+		}
+	    victory_points = { 12681 15 }
+	}
+	resources = {
+		tungsten = 10
+		steel = 5
+		aluminium = 6
+	}
+	manpower=643776
+	state_category = pastoral
+	buildings_max_level_factor=1.000
+}

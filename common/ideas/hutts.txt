@@ -1,0 +1,131 @@
+ideas = {
+
+	country = {
+		HUT_cooperation_with_empire = {
+			allowed = {
+				always = no
+			}
+			
+			allowed_civil_war = {
+				always = no
+			}
+			
+			removal_cost = -1
+			
+			picture = cooperation_with_empire
+			
+			modifier = {
+				political_power_factor = 0.05
+				stability_factor = 0.1
+			}
+		}
+
+		HUT_boontana_hutta = {
+			allowed = {
+				always = no
+			}
+			
+			allowed_civil_war = {
+				always = yes
+			}
+			
+			removal_cost = -1
+			
+			picture = boontana_hutta
+			
+			modifier = {
+				surrender_limit = 0.98
+				political_power_factor = -0.20
+				conscription_factor = 0.10
+				political_advisor_cost_factor = -0.10
+				trade_opinion_factor = 0.05
+				faction_trade_opinion_factor = 1
+			}
+		}
+
+		HUT_primeval_fleet = {
+			allowed = {
+				always = no
+			}
+			
+			allowed_civil_war = {
+				always = yes
+			}
+			
+			removal_cost = -1
+			
+			picture = primeval_fleet
+			
+			modifier = {
+				production_speed_naval_base_factor = -0.50
+				naval_accidents_chance = 0.35
+				naval_detection = -0.35
+				naval_coordination = -0.15
+				naval_retreat_chance = -0.25
+			}
+		}
+
+		BKJ_prosperous_centuries = {
+			allowed = {
+				always = no
+			}
+			
+			allowed_civil_war = {
+				always = no
+			}
+			
+			removal_cost = -1
+			
+			picture = prosperous_centuries
+			
+			modifier = {
+				stability_factor = 0.1
+				local_resources_factor = 0.1
+				production_speed_buildings_factor = 0.05
+				trade_opinion_factor = 0.25						
+			}
+		}
+
+		DKJ_decadent_traditions = {
+			allowed = {
+				always = no
+			}
+			
+			allowed_civil_war = {
+				always = yes
+			}
+			
+			removal_cost = -1
+			
+			picture = decadent_traditions
+			
+			modifier = {
+				stability_factor = 0.05
+				political_power_gain = -0.15
+				consumer_goods_factor = 0.25
+			}
+		}
+		
+		hutt_cartel = {
+			allowed = {
+				always = no
+			}
+			
+			allowed_civil_war = {
+				always = no
+			}
+			
+			removal_cost = -1
+			
+			picture = hutt_cartel
+			
+			modifier = {
+				trade_opinion_factor = 0.25
+				political_power_gain = 0.1
+				ai_get_ally_desire_factor = -1000
+				ai_join_ally_desire_factor = -1000
+				join_faction_tension = 0.75
+			}
+		}
+	}
+}

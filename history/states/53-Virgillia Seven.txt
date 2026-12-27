@@ -1,0 +1,32 @@
+
+state={
+	id=53
+	name="STATE_53"
+	provinces={
+		236 380 548 635 1586 1591 
+	}
+	history = {
+		owner = VIR
+		add_core_of = VIR
+		add_core_of = VIE
+		buildings = {
+			infrastructure = 2
+			arms_factory = 2
+			industrial_complex = 1
+			1591 = {
+				naval_base = 3
+				coastal_bunker = 2
+				bunker = 5
+			}
+			
+			635 = {
+				bunker = 3
+			}
+		}
+		victory_points = { 1591 15 }
+		victory_points = { 635 5 }
+	}
+	manpower=658742
+	state_category = large_town
+	buildings_max_level_factor=1.000
+}

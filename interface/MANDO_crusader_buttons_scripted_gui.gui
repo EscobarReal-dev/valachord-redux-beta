@@ -1,0 +1,39 @@
+@HOL_BUTTONS_MAIN_Y = 150
+@RIFLEMEN_TEXT_X = 10
+@RIFLEMEN_TEXT_Y = 0
+guiTypes = {
+
+	containerWindowType = {
+		name = "MANDO_crusade_ui_window"
+		position = { x = 462 y = 20 }
+		size = { width = 100% height= 230 }
+		iconType = {
+			name ="crusade_bg"
+			spriteType = "GFX_MANDO_crusade_buttons_bg"
+			position = { x=0 y=0 }
+		}
+		buttonType = {
+			name ="MANDO_recruitment_teams_button"
+			spriteType = "GFX_MANDO_recruitment_teams_button"
+			clicksound = click_ok
+			pdx_tooltip = MANDO_recruitment_teams_button_tt
+			position = { x=7	 y=22 }
+		}
+		buttonType = {
+			name ="MANDO_send_infiltrators_button"
+			spriteType = "GFX_MANDO_send_infiltrators"
+			clicksound = click_ok
+			pdx_tooltip = MANDO_send_infiltrators_button_tt
+			position = { x=7	 y=58 }
+		}
+		buttonType = {
+			name ="MANDO_stoke_uprising_button"
+			spriteType = "GFX_MANDO_stoke_uprising"
+			clicksound = click_ok
+			pdx_tooltip = MANDO_stoke_uprising_button_tt
+			position = { x=7	 y=94 }
+		}
+		
+	}
+
+}

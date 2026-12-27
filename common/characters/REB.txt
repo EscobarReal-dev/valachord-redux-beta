@@ -1,0 +1,290 @@
+characters = {	
+	REB_chewcocka = {
+		name = "Chewbacca"
+		portraits = {
+			army = {
+				large = "gfx/leaders/REB/Chacca.png"
+				small = "gfx/interface/ideas/REB/Minister_Chewbacca.png"
+			}
+		}
+	}
+	
+	REB_ham_solo = {
+		name = "Han Solo"
+		portraits = {
+			army = {
+				large = "gfx/leaders/REB/Han_Solo.png"
+				small = "gfx/interface/ideas/REB/Minister_Han.png"
+			}
+		}
+	}
+	
+	REB_luke_skywalker = {
+		name = "Luke Skywalker"
+		portraits = {
+			army = {
+				large = "gfx/leaders/REB/Luke_Skywalker.png"
+				small = "gfx/interface/ideas/REB/Minister_LukeSkywalker.png"
+			}
+		}
+	}
+	
+	REB_kenobi = {
+		name = "Obi-Wan Kenobi"
+		portraits = {
+			army = {
+				large = "gfx/leaders/REB/Kenobert.png"
+				small = "gfx/interface/ideas/REB/Minister_Kenobi.png"
+			}
+		}
+	}
+	
+	#Starts in Azzameen Station
+	REB_ace_azZAMeen={
+		name="Ace Azzameen"
+		portraits = {
+			army = {
+				large = "gfx/leaders/REB/Ace_Azzameen.png"
+				small = "gfx/interface/ideas/REB/Minister_Azzameen.png"
+			}
+		}
+		navy_leader = {
+			traits = { seawolf }
+			skill = 3
+			attack_skill = 4
+			defense_skill = 2
+			maneuvering_skill = 3
+			coordination_skill = 4
+		}
+	}
+	
+	REB_voon_massa = {
+		name = "Voon Massa"
+		portraits = {
+			army = {
+				large = "gfx/leaders/REB/Voon_Massa.png"
+				small = "gfx/interface/ideas/REB/Minister_Voon.png"
+			}
+		}
+	}
+
+	REB_huoba_neva = {
+		name = "Huoba Neva"
+		gender = female
+		portraits = {
+			navy = {
+				large = "gfx/leaders/REB/Huoba_Neva.png"
+				small = "gfx/interface/ideas/REB/Minister_Neva.png"
+			}
+		}
+	}
+	
+	REB_wedgie_antilles = {
+		name = "Wedge Antilles"
+		portraits = {
+			army = {
+				large = "gfx/leaders/REB/Wedge_Antilles.png"
+				small = "gfx/interface/ideas/REB/Minister_Wedge.png"
+			}
+		}
+	}
+	
+	REB_cassian_andor = {
+		name = "Cassian Andor"
+		portraits = {
+			army = {
+				large = "gfx/leaders/REB/Andor.png"
+				small = "gfx/interface/ideas/REB/Minister_Andor.png"
+			}
+		}
+	}
+	REB_quarrie = {
+		name = "Quarrie"
+		portraits = {
+			army = {
+				small = "gfx/interface/ideas/REB/Minister_Quarrie.png"
+			}
+		}
+	}
+	REB_drusil_bephorin = {
+		name = "Drusil Bephorin"
+		portraits = {
+			army = {
+				small = "gfx/interface/ideas/REB/Minister_Drusil_Bephorin.png"
+			}
+		}
+	}
+	REB_shriv_suurgav = {
+		name = "Shriv Suurgav"
+		portraits = {
+			army = {
+				large = "gfx/leaders/REB/Shriv.png"
+				small = "gfx/interface/ideas/REB/Minister_Shriv.png"
+			}
+		}
+	}
+	REB_adazian_liebke = {
+		name = "Adazian Liebke"
+		portraits = {
+			army = {
+				large = "gfx/leaders/REB/Adazian_Liebke.png"
+				small = "gfx/interface/ideas/REB/Minister_Liebke.png"
+			}
+		}
+	}
+	REB_akul_witig = {
+		name = "Akul Witig"
+		portraits = {
+			army = {
+				large = "gfx/leaders/REB/Akul_Witig.png"
+				small = "gfx/interface/ideas/REB/Minister_Akul.png"
+			}
+		}
+	}
+	REB_bren_derlin = {
+		name = "Bren Derlin"
+		portraits = {
+			army = {
+				large = "gfx/leaders/REB/Bren_Derlin.png"
+				small = "gfx/interface/ideas/REB/Minister_Derlin.png"
+			}
+		}
+	}
+	REB_judder_page = {
+		name = "Judder Page"
+		portraits = {
+			army = {
+				large = "gfx/leaders/REB/Judder_Page.png"
+				small = "gfx/interface/ideas/REB/Minister_Judder.png"
+			}
+		}
+	}
+	REB_everi_chalis = {
+		name = "Everi Chalis"
+		gender = female
+		portraits = {
+			army = {
+				large = "gfx/leaders/REB/everi_chalis.png"
+				small = "gfx/interface/ideas/REB/Minister_Chalis.png"
+			}
+		}
+		advisor = {
+			slot = political_advisor
+			idea_token = REB_everi_chalis_advisor
+			ledger = civilian
+			cost = 150
+			allowed = {
+				original_tag = ALD
+			}
+			visible = {
+				has_completed_focus = REB_bribe_frontier_governors
+				NOT = { has_character_flag = unavailable }
+			}
+			traits = {
+				princess_of_terror
+			}
+			ai_will_do = {
+				factor = 1.000
+			}
+		}
+	}
+	REB_hazram_namir = {
+		name = "Hazram Namir"
+		portraits = {
+			army = {
+				large = "gfx/leaders/REB/hazram_namir.png"
+				small = "gfx/interface/ideas/REB/Minister_Hazram.png"
+			}
+		}
+		corps_commander= {
+			skill = 2
+			attack_skill = 3
+			defense_skill = 2
+			planning_skill = 3
+			logistics_skill = 3
+			traits = { harsh_leader infantry_officer }
+			visible = {
+				has_completed_focus = REB_rally_the_61st
+				NOT = { has_character_flag = unavailable }
+			}
+		}
+	}
+	REB_micha_evon = {
+		name = "Micha Evon"
+		portraits = {
+			army = {
+				large = "gfx/leaders/REB/micha_evon.png"
+				small = "gfx/interface/ideas/REB/Minister_Micha.png"
+			}
+		}
+		corps_commander= {
+			skill = 3
+			attack_skill = 2
+			defense_skill = 2
+			planning_skill = 2
+			logistics_skill = 2
+			traits = {  }
+			visible = {
+				has_completed_focus = REB_rally_the_61st
+				NOT = { has_character_flag = unavailable }
+			}
+		}
+	}
+	REB_kyle_katarn = {
+		name = "Kyle Katarn"
+		portraits = {
+			army = {
+				large = "gfx/leaders/REB/Kyle_Katarn.png"
+				small = "gfx/interface/ideas/REB/Minister_Katarn.png"
+			}
+		}
+	}
+	REB_adar_tallon = {
+		name = "Adar Tallon"
+		portraits = {
+			army = {
+				large = "gfx/leaders/REB/Adar_Tallon.png"
+				small = "gfx/interface/ideas/REB/Minister_Tallon.png"
+			}
+		}
+	}
+	SUL_sian_tevv = {
+		name = "Sian Tevv"
+		portraits = {
+			army = {
+				large = "gfx/leaders/REB/Sian_Tevv.png"
+				small = "gfx/interface/ideas/SUL/Minister_sian_tevv.png"
+			}
+		}
+	}
+	REB_ahsoka_tano = {
+		name = "Ahsoka Tano"
+		gender = female
+		portraits = {
+			army = {
+				large = "gfx/leaders/REB/Ahsoka.png"
+				small = "gfx/interface/ideas/REB/Minister_Ahsoka.png"
+			}
+		}
+	}
+	REB_willham_burke = {
+		name = "Willham Burke"
+		navy_leader = {
+			traits = { air_controller emp_captain }
+			skill = 1
+			attack_skill = 1
+			defense_skill = 1
+			maneuvering_skill = 1
+			coordination_skill = 1
+			visible = {
+				has_country_flag = remember_alderaan
+			}
+		}
+		portraits = {
+			army = {
+				large = "gfx/leaders/REB/Willem_Burke.png"
+				small = "gfx/interface/ideas/REB/Minister_Willem_Burke.png"
+			}
+		}
+	}
+}

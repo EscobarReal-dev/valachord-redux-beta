@@ -1,0 +1,14 @@
+﻿air_wings = {
+	167 = {
+		fighter_equipment_1 = {
+			owner = "SCA" 
+			amount = 68
+		}
+		name = "Shore Squadron"
+		air_support_equipment_1 = {
+			owner = "SCA" 
+			amount = 100
+		}
+		name = "Omicron Squadron"
+	}
+}

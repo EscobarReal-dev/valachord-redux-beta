@@ -1,0 +1,95 @@
+division_template = {
+	name = "Wookie Militia Band"
+
+	regiments = {
+		militia = { x = 0 y = 0 }
+		militia = { x = 0 y = 1 }
+		militia = { x = 0 y = 2 }
+		militia = { x = 1 y = 0 }
+		militia = { x = 1 y = 1 }
+		militia = { x = 1 y = 2 }
+	}
+}
+division_template = {
+	name = "Wookie Warrior Clan"
+
+	regiments = {
+		wookiee_infantry = { x = 0 y = 0 }
+		wookiee_infantry = { x = 0 y = 1 }
+		wookiee_infantry = { x = 0 y = 2 }
+		wookiee_infantry = { x = 1 y = 0 }
+		wookiee_infantry = { x = 1 y = 1 }
+		wookiee_infantry = { x = 1 y = 2 }
+		wookiee_infantry = { x = 2 y = 0 }
+		wookiee_infantry = { x = 2 y = 1 }
+		wookiee_infantry = { x = 2 y = 2 }
+	}
+}
+
+units = {
+
+	division= {
+		name = "Tarfful Warrior Guard"
+		location = 1251 # Gotal Camp
+		division_template = "Wookie Warrior Clan"
+		start_experience_factor = 0.8
+		start_equipment_factor = 1.0
+	}
+
+	division= {
+		name = "Gkrur Warrior Guard"
+		location = 106 # Western Shadowlands
+		division_template = "Wookie Warrior Clan"
+		start_experience_factor = 0.8
+		start_equipment_factor = 1.0
+	}
+	
+	division= {
+		name = "Kaapauku Warrior Guard"
+		location = 279 # Northern Shadowlands
+		division_template = "Wookie Warrior Clan"
+		start_experience_factor = 0.2
+		start_equipment_factor = 0.7
+	}
+	
+	division= {
+		name = "Addik Band"
+		location = 699 # Shadowlands
+		division_template = "Wookie Militia Band"
+		start_experience_factor = 0.2
+		start_equipment_factor = 0.7
+	}
+	
+	division= {
+		name = "Bacca Band"
+		location = 290 # Shadowlands
+		division_template = "Wookie Militia Band"
+		start_experience_factor = 0.2
+		start_equipment_factor = 0.7
+	}
+	
+	division= {
+		name = "Kazza Band"
+		location = 1034 # Shadowlands
+		division_template = "Wookie Militia Band"
+		start_experience_factor = 0.2
+		start_equipment_factor = 0.7
+	}
+	
+	division= {
+		name = "Tharr Band"
+		location = 1265 # Shadowlands
+		division_template = "Wookie Militia Band"
+		start_experience_factor = 0.2
+		start_equipment_factor = 0.7
+	}
+
+	division= {
+		name = "Drrl Band"
+		location = 65 # Shadowlands
+		division_template = "Wookie Militia Band"
+		start_experience_factor = 0.2
+		start_equipment_factor = 0.7
+	}
+
+}

@@ -1,0 +1,36 @@
+#########################################################################
+# OPINION MODIFIERS
+##########################################################################
+# value
+# min_trust
+# max_trust
+# decay
+# months/years/days = timer
+# trade = yes/no
+
+opinion_modifiers = {
+	MANDO_the_shadow_of_maul = {
+		value = -70
+	}
+	MANDO_rival_clan = {
+		value = -25
+	}
+	MANDO_partners_in_crime = {
+		value = 25
+	}
+	MANDO_usurpers = {
+		value = -100
+	}
+	MANDO_allies_in_name_only = {
+		value = -10
+	}
+	MANDO_kryze_disruption = {
+		value = -25
+	}
+	GRG_job_completed = {
+		value = 40
+	}
+	VALA_friendship = {
+		value = 40
+	}
+}	

@@ -1,0 +1,49 @@
+PAR_shaking_the_pursuit_category = {
+	icon = GFX_Decision_Category_Icon_Probe_Droid
+	picture =  GFX_decision_category_turbolaser_tower
+	allowed = {
+		original_tag = PAR
+	}
+	priority = 199
+	visible = {
+		has_country_flag = PAR_shaking_the_pursuit_active
+	}
+}
+
+PAR_partisan_network_category = {
+	icon = GFX_Decision_Category_Icon_Datapad
+	picture =  GFX_decision_category_imperial_starpath_unit
+	allowed = {
+		original_tag = PAR
+	}
+	priority = 199
+	visible = {
+		has_completed_focus = PAR_the_spellhaus_raid
+	}
+	visible_when_empty = yes
+}
+
+PAR_jedha_insurgency_category = {
+	icon = GFX_decision_generic_civil_support
+	picture = GFX_decision_cat_turbolaser_tower
+	allowed = {
+		original_tag = PAR
+	}
+	priority = 199
+	visible = {
+		always = no
+	}
+}
+
+PAR_shipyards_reactivation_category = {
+	icon = GFX_Decision_Category_Icon_Dockyard
+	picture = GFX_decision_category_ship_salvage_picture
+	allowed = {
+		original_tag = PAR
+	}
+	priority = 199
+	visible = {
+		has_completed_focus = PAR_reach_for_shipyards
+		controls_state = 15
+	}
+}

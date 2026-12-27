@@ -1,0 +1,224 @@
+characters = {
+	BHG_boba = {
+		name = "Boba Fett"
+		corps_commander = {
+			traits = { bounty_hunter trait_reckless commando trait_engineer }
+			skill = 5
+			attack_skill = 4
+			defense_skill = 2
+			planning_skill = 4
+			logistics_skill = 2
+		}
+		portraits = {
+			army = {
+				large = "gfx/leaders/Bounty_Hunters/Boba_Fett.png"
+				small = "gfx/interface/ideas/Bounty_Hunters/Minister_Boba.png"
+			}
+		}
+	}
+	BHG_bossk = {
+		name = "Bossk"
+		corps_commander = {
+			traits = { bounty_hunter trait_reckless jungle_rat }
+			skill = 4
+			attack_skill = 6
+			defense_skill = 3
+			planning_skill = 2
+			logistics_skill = 1
+		}
+		portraits = {
+			army = {
+				large = "gfx/leaders/Bounty_Hunters/Bossk.png"
+				small = "gfx/interface/ideas/Bounty_Hunters/Minister_Bossk.png"
+			}
+		}
+	}
+	BHG_latts_razzi = {
+		name = "Latts Razzi"
+		corps_commander = {
+			traits = { bounty_hunter grappling_boa commando skirmisher }
+			skill = 2
+			attack_skill = 4
+			defense_skill = 2
+			planning_skill = 4
+			logistics_skill = 1
+		}
+		portraits = {
+			army = {
+				large = "gfx/leaders/Bounty_Hunters/Latts_Razzi.png"
+				small = "gfx/interface/ideas/Bounty_Hunters/Minister_Razzi.png"
+			}
+		}
+	}
+	BHG_embo = {
+		name = "Embo"
+		corps_commander = {
+			traits = { bounty_hunter trait_reckless trait_mountaineer }
+			skill = 3
+			attack_skill = 3
+			defense_skill = 1
+			planning_skill = 3
+			logistics_skill = 2
+		}
+		portraits = {
+			army = {
+				large = "gfx/leaders/Bounty_Hunters/Embo1.png"
+				small = "gfx/interface/ideas/Bounty_Hunters/Minister_Embo.png"
+			}
+		}
+	}
+	BHG_ig88 = {
+		name = "IG-88B"
+		corps_commander = {
+			traits = { bounty_hunter bold trait_engineer combat_droid }
+			skill = 3
+			attack_skill = 6
+			defense_skill = 1
+			planning_skill = 3
+			logistics_skill = 1
+		}
+		portraits = {
+			army = {
+				large = "gfx/leaders/Bounty_Hunters/IG88.png"
+				small = "gfx/interface/ideas/Bounty_Hunters/Minister_IG88.png"
+			}
+		}
+	}
+	BHG_zuckuss = {
+		name = "Zuckuss"
+		corps_commander = {
+			traits = { bounty_hunter trait_reckless trickster }
+			skill = 4
+			attack_skill = 2
+			defense_skill = 5
+			planning_skill = 2
+			logistics_skill = 3 
+		}
+		portraits = {
+			army = {
+				large = "gfx/leaders/Bounty_Hunters/Zuckuss.png"
+				small = "gfx/interface/ideas/Bounty_Hunters/Minister_Zuckuss.png"
+			}
+		}
+	}
+	BHG_fennec_shand = {
+		name = "Fennec Shand"
+		corps_commander = {
+			traits = { bounty_hunter trait_cautious desert_fox urban_assault_specialist adaptable }
+			skill = 2
+			attack_skill = 3
+			defense_skill = 3
+			planning_skill = 4
+			logistics_skill = 2
+		}
+		portraits = {
+			army = {
+				large = "gfx/leaders/Bounty_Hunters/Fennec_Shand.png"
+				small = "gfx/interface/ideas/Bounty_Hunters/Minister_Fennec.png"
+			}
+		}
+	}
+	BHG_4lom = {
+		name = "4-LOM"
+		corps_commander = {
+			traits = { bounty_hunter bold organizer combat_droid }
+			skill = 2
+			attack_skill = 2
+			defense_skill = 3
+			planning_skill = 5
+			logistics_skill = 2
+		}
+		portraits = {
+			army = {
+				large = "gfx/leaders/Bounty_Hunters/4LOM.png"
+				small = "gfx/interface/ideas/Bounty_Hunters/Minister_4LOM.png"
+			}
+		}
+	}
+	BHG_c21 = {
+		name = "C-21 Highsinger"
+		corps_commander = {
+			traits = { bounty_hunter combat_droid adaptable }
+			skill = 2
+			attack_skill = 3
+			defense_skill = 1
+			planning_skill = 2
+			logistics_skill = 3
+		}
+		portraits = {
+			army = {
+				large = "gfx/leaders/Bounty_Hunters/C21_Highsinger.png"
+				small = "gfx/interface/ideas/Bounty_Hunters/Minister_C21.png"
+			}
+		}
+	}
+	BHG_diranan = {
+		name = "Diranan"
+		corps_commander = {
+			traits = { bounty_hunter trait_reckless }
+			skill = 2
+			attack_skill = 4
+			defense_skill = 2
+			planning_skill = 2
+			logistics_skill = 3
+		}
+		portraits = {
+			army = {
+				large = "gfx/leaders/Bounty_Hunters/Diranan1.png"
+				small = "gfx/interface/ideas/Bounty_Hunters/Minister_Diranan.png"
+			}
+		}
+	}
+	
+	#Partisan Bounty Hunters
+	BHG_nik_hepho = {
+		name = "Nik Hepho"
+		corps_commander = {
+			traits = { bounty_hunter ranger trait_cautious }
+			skill = 1
+			attack_skill = 2
+			defense_skill = 1
+			planning_skill = 1
+			logistics_skill = 2
+			visible = {
+				if = {
+					limit = {
+						tag = PAR
+					}
+					has_country_flag = has_bounty_hunters
+				}
+			}
+		}
+		portraits = {
+			army = {
+				large = "gfx/leaders/Bounty_Hunters/Nik_Hepho.png"
+				small = "gfx/interface/ideas/Bounty_Hunters/Minister_Nik.png"
+			}
+		}
+	}
+	BHG_tam_posla = {
+		name = "Tam Posla"
+		corps_commander = {
+			traits = { bounty_hunter harsh_leader career_officer urban_assault_specialist }
+			skill = 2
+			attack_skill = 2
+			defense_skill = 2
+			planning_skill = 3
+			logistics_skill = 2
+			visible = {
+				if = {
+					limit = {
+						tag = PAR
+					}
+					has_country_flag = has_bounty_hunters
+				}
+			}
+		}
+		portraits = {
+			army = {
+				large = "gfx/leaders/Bounty_Hunters/Tam_Posla.png"
+				small = "gfx/interface/ideas/Bounty_Hunters/Minister_Tam.png"
+			}
+		}
+	}
+}

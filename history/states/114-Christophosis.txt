@@ -1,0 +1,37 @@
+state={
+	id=114
+	name="STATE_114"
+	provinces={
+		29 97 342 351 427 500 630 755 1430 1434 
+	}
+	resources = {
+		chromium = 65
+	}
+	history = {
+		owner = ORA
+		add_core_of = ORA
+		buildings = {
+			infrastructure = 3
+			arms_factory = 2
+			industrial_complex = 2
+			755 = {
+				naval_base = 4
+				coastal_bunker = 3
+			}
+			29 = {
+				naval_base = 2
+			}
+			97 = {
+				naval_base = 2
+			}
+			air_base = 3
+		}
+		add_dynamic_modifier = { modifier = developed_trade_world_christophsis }
+		victory_points = { 755 15 }
+		victory_points = { 1430 10 }
+		victory_points = { 29 5 }
+	}
+	manpower=42684512
+	state_category=metropolis
+	buildings_max_level_factor=1.000
+}

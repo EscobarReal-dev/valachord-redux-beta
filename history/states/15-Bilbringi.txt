@@ -1,0 +1,22 @@
+state={
+	id=15
+	name="STATE_15"
+	provinces={
+		204 1017 1213 
+	}
+	history = {
+		owner = EMP
+		add_core_of = EMP
+		buildings = {
+			infrastructure = 2
+			dockyard = 2
+			1213 = {
+				naval_base = 2
+			}
+		}
+		victory_points = { 1213 1 }
+	}
+	manpower=1371
+	state_category = tiny_space_station #was town
+	buildings_max_level_factor=1.000
+}

@@ -1,0 +1,62 @@
+﻿capital = 14
+
+#oob = "Alderaan"
+
+set_politics = {
+	ruling_party = neutrality
+	elections_allowed = no
+}
+
+set_popularities = {
+	neutrality = 40
+	radical = 30
+	imperial = 30
+}
+
+set_convoys = 27
+
+set_research_slots = 2
+
+set_stability = 0.75
+set_war_support = 0.26
+
+set_technology = {
+	infantry_weapons = 1
+	gw_artillery = 1
+	interwar_antiair = 1
+	tech_recon = 1
+	tech_support = 1		
+	tech_engineers = 1
+	basic_naval_mines = 1
+	submarine_mine_laying = 1
+	early_ship_hull_light = 1
+	basic_ship_hull_light = 1
+	early_ship_hull_submarine = 1
+	basic_ship_hull_submarine = 1
+	early_ship_hull_cruiser = 1
+	basic_battery = 1
+	basic_dp_light_battery = 1
+	basic_cruiser_armor_scheme = 1
+	basic_torpedo = 1
+	basic_depth_charges = 1
+	coastal_defense_ships = 1
+	mtg_transport = 1
+	basic_train = 1
+}
+
+
+add_ideas = {
+	disarmed_nation
+	free_trade
+	neutral_nation
+	BSP_tibanna_rich
+}
+
+#recruit_character = BSP_dominic_raynor
+recruit_character = BSP_lando_calrissian
+recruit_character = BSP_parliament_of_guilds
+recruit_character = BSP_exex
+recruit_character = BSP_e3po
+recruit_character = BSP_kydd_jersii
+recruit_character = BSP_dikki_crickens
+recruit_character = BSP_lobot

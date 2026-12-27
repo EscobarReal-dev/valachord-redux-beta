@@ -1,0 +1,3131 @@
+focus_tree = {
+	id = kota_militia 
+	
+	country = {
+		factor = 0
+		
+		modifier = {
+			add = 20
+			tag = KOT
+		}
+	}
+	
+	continuous_focus_position = { x = 50 y = 2150 }
+	
+    focus = {
+		id = station_keeping
+		icon = GFX_goal_station_keeping
+		x = 4
+		y = 0
+		cost = 8
+		search_filters = { FOCUS_FILTER_POLITICAL }
+
+		completion_reward = {
+			add_political_power = 150
+		}
+	}
+	focus = {
+		id = kot_one_rebellion
+		icon = GFX_goal_luthen_scout
+		relative_position_id = station_keeping
+		prerequisite = { focus = station_keeping }
+		x = -2
+		y = 1
+		cost = 8
+		search_filters = {  }
+
+		completion_reward = {
+			show_unit_leaders_tooltip = ALD_blackthorn
+			set_country_flag = baladron_holt_recruited
+			custom_effect_tooltip = generic_skip_one_line_tt
+			custom_effect_tooltip = available_military_high_command
+			show_ideas_tooltip = ALD_blackthorn_advisor
+			custom_effect_tooltip = generic_skip_one_line_tt
+			hidden_effect = {
+				create_ship = {
+					type = ship_hull_submarine_2
+					equipment_variant = "YT-2400 Freighter"
+					creator = ALD
+					name = "Black Krakana"
+				}
+			}
+			custom_effect_tooltip = black_krakana_tt
+			every_army_leader = {
+				gain_xp = 200
+			}
+			every_country_division = {
+				add_divisional_commander_xp = 100
+			}
+		}
+	}
+	focus = {
+		id = kot_rishi
+		icon = GFX_goal_cornered_on_rishi
+		relative_position_id = station_keeping
+		prerequisite = { focus = station_keeping }
+		x = 0
+		y = 1
+		cost = 8
+		search_filters = {  }
+
+		completion_reward = {
+			148 = {
+				add_building_construction = {
+					type = bunker
+					level = 2
+					instant_build = yes
+					province = 1447
+				}
+				add_building_construction = {
+					type = coastal_bunker
+					level = 2
+					instant_build = yes
+					province = 1447
+				}
+			}
+		}
+	}
+	focus = {
+		id = kot_allies_along_rim
+		icon = GFX_goal_toast
+		relative_position_id = station_keeping
+		prerequisite = { focus = station_keeping }
+		x = 2
+		y = 1
+		cost = 8
+		search_filters = { FOCUS_FILTER_POLITICAL }
+
+		completion_reward = {
+			unlock_decision_category_tooltip = allies_along_rim_decisions
+		}
+	}
+	
+	focus = {
+		id = kot_deal_with_nym
+		icon = GFX_goal_generic_havoc_fighter
+		relative_position_id = station_keeping
+		prerequisite = { focus = kot_one_rebellion }
+		x = -3
+		y = 2
+		cost = 8
+		search_filters = { FOCUS_FILTER_POLITICAL }
+
+		completion_reward = {
+			LOK = {
+				country_event = {
+					id = kota.5
+					days = 3
+				}
+			}
+		}
+	}
+	
+	focus = {
+		id = kot_hunt_for_ships
+		icon = GFX_goal_sidewinder
+		relative_position_id = station_keeping
+		prerequisite = { focus = kot_one_rebellion }
+		x = -1
+		y = 2
+		cost = 8
+		#search_filters = {  }
+
+		completion_reward = {
+			hidden_effect = {
+				create_ship = {
+					type = ship_hull_cruiser_4
+					equipment_variant = "Quark Star Class"
+					creator = ZZZ
+					name = "Sidewinder"
+				}
+				set_country_flag = halliot_sern_recruited
+				add_naval_commander_role = {
+					character = KOT_afyon
+					traits = { navy_clonewars_veteran cruiser_captain fly_swatter }
+					skill = 2
+					attack_skill = 2
+					defense_skill = 4
+					maneuvering_skill = 3
+					coordination_skill = 2
+				}
+			}
+			custom_effect_tooltip = halliot_sern_reward_tt
+		}
+	}
+	
+	focus = {
+		id = kot_stoke_freedom_fighters
+		icon = GFX_goal_rothana_strike_on_rothana
+		relative_position_id = station_keeping
+		prerequisite = { focus = kot_allies_along_rim }
+		x = 1
+		y = 2
+		cost = 8
+		search_filters = { FOCUS_FILTER_POLITICAL }
+
+		completion_reward = {
+			unlock_decision_tooltip = { 
+				decision = KOT_rothana_shipyard_raid
+				show_effect_tooltip = yes
+			}
+		}
+	}
+	
+	focus = {
+		id = kot_fuel_mimban
+		icon = GFX_goal_nar_shaddaa_attack
+		relative_position_id = station_keeping
+		prerequisite = { focus = kot_allies_along_rim }
+		x = 3
+		y = 2
+		cost = 8
+		search_filters = { FOCUS_FILTER_POLITICAL }
+
+		completion_reward = {
+			unlock_decision_tooltip = {
+				decision = KOT_nar_shadaa_factory_raid
+				show_effect_tooltip = yes
+			}
+		}
+	}
+	
+	focus = {
+		id = kot_seek_out_armco
+		icon = GFX_goal_seek_armco_lobbyists
+		relative_position_id = station_keeping
+		prerequisite = { focus = kot_deal_with_nym }
+		prerequisite = { focus = kot_hunt_for_ships }
+		x = -2
+		y = 3
+		cost = 8
+		search_filters = { FOCUS_FILTER_POLITICAL FOCUS_FILTER_INDUSTRY }
+
+		completion_reward = {
+			set_global_flag = KOT_armco_recruited
+			custom_effect_tooltip = KOT_armco_recruitment_tt
+			add_ace = {
+				name = "Then"
+				surname = "Gahmirs"
+				callsign = "Expee"
+				type = fighter_unique
+			}
+		}
+	}
+	
+	focus = {
+		id = kot_establish_self_sufficiency
+		icon = GFX_goal_industry_rebel_logo
+		relative_position_id = station_keeping
+		prerequisite = { focus = kot_rishi }
+		x = 0
+		y = 3
+		cost = 10
+		search_filters = { FOCUS_FILTER_INDUSTRY }
+
+		completion_reward = {
+			148 = {
+				add_extra_state_shared_building_slots = 3
+				add_building_construction = {
+					type = industrial_complex
+					level = 1
+					instant_build = yes
+				}
+				add_building_construction = {
+					type = arms_factory
+					level = 1
+					instant_build = yes
+				}
+			}
+			195 = {
+				add_extra_state_shared_building_slots = 6
+				add_building_construction = {
+					type = industrial_complex
+					level = 3
+					instant_build = yes
+				}
+				add_building_construction = {
+					type = arms_factory
+					level = 1
+					instant_build = yes
+				}
+			}
+			
+		}
+	}
+	
+	focus = {
+		id = kot_rein_in_local_cells
+		icon = GFX_goal_rein_in_local_cells
+		relative_position_id = station_keeping
+		prerequisite = { focus = kot_stoke_freedom_fighters }
+		prerequisite = { focus = kot_fuel_mimban }
+		x = 2
+		y = 3
+		cost = 8
+		search_filters = { FOCUS_FILTER_POLITICAL }
+
+		completion_reward = {
+			country_event = kota.63
+			every_country = {
+				limit = {
+					OR = {
+						original_tag = MIM
+						original_tag = RYL
+						original_tag = TIB
+						original_tag = LOK
+					}
+					exists = yes
+				}
+				add_ideas = rein_in_local_cells_idea
+			}
+		}
+	}
+	
+	focus = {
+		id = kot_secure_organa_support
+		icon = GFX_goal_secure_organa_support
+		relative_position_id = station_keeping
+		prerequisite = { focus = kot_seek_out_armco }
+		prerequisite = { focus = kot_establish_self_sufficiency }
+		prerequisite = { focus = kot_rein_in_local_cells }
+		x = 0
+		y = 4
+		cost = 8
+		search_filters = { FOCUS_FILTER_RESEARCH FOCUS_FILTER_POLITICAL }
+
+		completion_reward = {
+			hidden_effect = {
+				ALD = {
+					country_event = { 
+						id = kota.1
+					}
+					
+				}
+				country_event = { 
+					id = kota.2
+				}
+			}
+			custom_effect_tooltip = kota_negotiations_with_alderaan
+			add_research_slot = 1
+		}
+	}
+	
+	focus = {
+		id = kot_lone_jedi
+		icon = GFX_goal_councils_lone_jedi
+		relative_position_id = station_keeping
+		prerequisite = { focus = kot_secure_organa_support }
+		mutually_exclusive = { focus = kot_remnants_of_republic }
+		x = -4
+		y = 5
+		cost = 8
+		search_filters = { FOCUS_FILTER_POLITICAL }
+		
+		available = {
+			custom_trigger_tooltip = {
+				tooltip = VALA_focus_completed_through_event_tt
+				always = no
+			}
+		}
+		
+		ai_will_do = {
+			base = 0
+			modifier = {
+				add = 20
+				has_game_rule = {
+					rule = KOT_ai_behavior
+					option = DEFAULT
+				}
+			}
+		}
+		
+		completion_reward = {
+			add_ideas = the_lone_jedi
+			ALD = {
+				add_to_faction = KOT
+			}
+			unlock_decision_category_tooltip = KOT_raiding_decisions
+		}
+	}
+
+	focus = {
+		id = kot_fulcrum_integration
+		icon = GFX_goal_organas_network
+		relative_position_id = station_keeping
+		prerequisite = { focus = kot_lone_jedi }
+		x = -4
+		y = 6
+		cost = 5
+		#search_filters = {  }
+		
+		available = {
+			
+		}
+
+		completion_reward = {
+			if = {
+				limit = { has_dlc = "La Resistance" }
+				add_ideas = fulcrum_intelligence
+			}
+			if = {
+				limit = { NOT = { has_dlc = "La Resistance" } }
+				add_ideas = fulcrum_intelligence_BASE_GAME
+			}
+		}
+	}
+
+	focus = {
+		id = kot_rebel_saboteur_program
+		icon = GFX_goal_beacon_of_the_order
+		relative_position_id = station_keeping
+		prerequisite = { focus = kot_lone_jedi }
+		x = -6
+		y = 6
+		cost = 5
+		#search_filters = {  }
+		
+		available = {
+
+		}
+
+		completion_reward = {
+			unlock_decision_category_tooltip = search_for_survivors
+		}
+	}
+
+	focus = {
+		id = kot_hutt_the_dark_lord
+		icon = GFX_goal_hunt_the_dark_lord
+		relative_position_id = station_keeping
+		prerequisite = { focus = kot_rebel_saboteur_program }
+		x = -7
+		y = 7
+		cost = 5
+		#search_filters = {  }
+		
+		completion_reward = {
+			add_to_variable = {
+				kot_var_commandos_total = 250
+				tooltip = KOT_train_commandos_tt
+			}
+		}
+	}
+
+	focus = {
+		id = kot_strike_team_assembly
+		icon = GFX_goal_generic_rebel_tactical_screen
+		relative_position_id = station_keeping
+		prerequisite = { focus = kot_hutt_the_dark_lord }
+		x = -8
+		y = 8
+		cost = 4
+		#search_filters = {  }
+		
+		available = {
+			OR = {
+				AND = {
+					has_equipment = {
+						infantry_equipment > 999
+					}
+					has_equipment = {
+						support_equipment > 299
+					}
+				}
+				AND = {
+					has_equipment = {
+						amphibious_tank_chassis > 149
+					}
+					has_equipment = {
+						infantry_equipment > 499
+					}
+				}
+				AND = {
+					has_equipment = {
+						medium_tank_chassis > 199
+					}
+					has_equipment = {
+						infantry_equipment > 499
+					}
+				}
+			}
+		}
+
+		completion_reward = {
+			country_event = {
+				id = kota.34
+				days = 3
+			}
+			#unlock_decision_category_tooltip = milita_raiding_decisions ###not implemented currently
+		}
+	}
+
+	focus = {
+		id = kot_scout_mustafar_castle
+		icon = GFX_goal_scout_mustafar_castle
+		relative_position_id = station_keeping
+		prerequisite = { focus = kot_hutt_the_dark_lord }
+		x = -6
+		y = 8
+		cost = 4
+		#search_filters = {  }
+
+		completion_reward = {
+			country_event = {
+				id = kota.35
+				days = 3
+			}
+		}
+	}
+
+	focus = {
+		id = kot_operation_lightfall
+		icon = GFX_goal_operation_lightfall
+		relative_position_id = station_keeping
+		prerequisite = { focus = kot_strike_team_assembly }
+		prerequisite = { focus = kot_scout_mustafar_castle }
+		x = -7
+		y = 9
+		cost = 8
+		#search_filters = {  }
+		
+		available = {
+			has_country_flag = strike_team_assembled
+			has_country_flag = mustafar_scouted
+		}
+
+		completion_reward = {
+			custom_effect_tooltip = operation_lightfall_tt
+		}
+	}
+	
+	focus = {
+		id = kot_remnants_of_republic
+		icon = GFX_goal_remnants_of_the_republic
+		relative_position_id = station_keeping
+		prerequisite = { focus = kot_secure_organa_support }
+		mutually_exclusive = { focus = kot_lone_jedi }
+		x = 4
+		y = 5
+		cost = 8
+		search_filters = { FOCUS_FILTER_STABILITY }
+		
+		available = {
+			custom_trigger_tooltip = {
+				tooltip = VALA_focus_completed_through_event_tt
+				always = no
+			}
+		}
+
+		ai_will_do = {
+			base = 0
+			modifier = {
+				add = 20
+				has_game_rule = {
+					rule = KOT_ai_behavior
+					option = REPUBLICAN_COMMONWEALTH
+				}
+			}
+		}
+
+		completion_reward = {
+			set_cosmetic_tag = KOT_republic_remnants
+			add_ideas = remnants_of_republic
+			set_major = yes
+		}
+	}
+	
+	focus = {
+		id = kot_bolster_support_fleet
+		icon = GFX_goal_generic_cr90
+		relative_position_id = station_keeping
+		prerequisite = { focus = kot_lone_jedi }
+		x = -2
+		y = 6
+		cost = 5
+		search_filters = { FOCUS_FILTER_NAVY_XP }
+
+		completion_reward = {
+			navy_experience = 25
+			create_equipment_variant = {
+				name = "Samaritan"
+				type = ship_hull_cruiser_3
+				parent_version = 0
+				modules = {
+					fixed_ship_battery_slot = ship_light_medium_battery_2
+					fixed_ship_anti_air_slot = ship_anti_air_1
+					fixed_ship_fire_control_system_slot = ship_fire_control_system_1
+					fixed_ship_radar_slot = empty
+					fixed_ship_engine_slot = cruiser_ship_engine_2
+					fixed_ship_armor_slot = ship_armor_cruiser_1
+					front_1_custom_slot = ship_anti_air_1
+					mid_1_custom_slot = empty
+					mid_2_custom_slot = dp_ship_secondaries_1
+					rear_1_custom_slot = ship_light_medium_battery_2
+					rear_2_custom_slot = ship_anti_air_1
+				}
+			}
+			
+			create_equipment_variant = {
+				name = "Quacta/Stifling"
+				type = ship_hull_light_2
+				parent_version = 0
+				modules = {
+					fixed_ship_battery_slot = ship_light_battery_2
+					fixed_ship_anti_air_slot = ship_anti_air_1
+					fixed_ship_fire_control_system_slot = ship_fire_control_system_0
+					fixed_ship_radar_slot = ship_sonar_1
+					fixed_ship_engine_slot = light_ship_engine_2
+					fixed_ship_torpedo_slot = ship_torpedo_1
+					mid_1_custom_slot = ship_torpedo_1
+					rear_1_custom_slot = ship_depth_charge_1
+				}
+			}
+			hidden_effect = {
+				load_oob = KOT_bolster_support
+			}
+		}
+	}
+	
+	focus = {
+		id = kot_organa_enforcer
+		icon = GFX_goal_kota_soldier_dude
+		relative_position_id = station_keeping
+		prerequisite = { focus = kot_rothana_vote }
+		x = -4
+		y = 8
+		cost = 8
+		search_filters = { FOCUS_FILTER_ARMY_XP FOCUS_FILTER_INDUSTRY }
+
+		completion_reward = {
+			148 = {
+				add_extra_state_shared_building_slots = 2
+				add_building_construction = {
+					type = industrial_complex
+					level = 1
+					instant_build = yes
+				}
+				add_building_construction = {
+					type = arms_factory
+					level = 1
+					instant_build = yes
+				}
+			}
+			195 = {
+				add_extra_state_shared_building_slots = 3
+				add_building_construction = {
+					type = industrial_complex
+					level = 1
+					instant_build = yes
+				}
+				add_building_construction = {
+					type = arms_factory
+					level = 1
+					instant_build = yes
+				}
+			}
+			add_tech_bonus = {
+				uses = 1
+				ahead_reduction = 2
+				category = infantry_weapons
+			}
+			army_experience = 50
+		}
+	}
+	
+	focus = {
+		id = kot_contact_antarian_rangers
+		icon = GFX_goal_antarian_rangers
+		relative_position_id = station_keeping
+		prerequisite = { focus = kot_organa_enforcer }
+		x = -5
+		y = 9
+		cost = 6
+		search_filters = { FOCUS_FILTER_MANPOWER }
+		
+		complete_tooltip = {
+			
+		}
+
+		completion_reward = {
+			custom_effect_tooltip = antarian_ranger_tt
+			every_army_leader = {
+				gain_xp = 150
+			}
+			random_army_leader = {
+				limit = {
+					NOT = {
+						has_trait = naval_invader
+						OR = {
+							is_character = KOT_rahm_kota
+						}
+					}
+				}
+				add_unit_leader_trait = naval_invader
+			}
+			random_army_leader = {
+				limit = {
+					NOT = {
+						has_trait = ranger
+						OR = {
+							is_character = KOT_rahm_kota
+						}
+					}
+				}
+				add_unit_leader_trait = ranger
+			}
+			army_experience = 25
+			hidden_effect = {
+				division_template = {
+					name = "Antarian Rangers"
+					division_names_group = KOT_MIL_01
+					#override_model = MON_infantry_entity
+					is_locked = yes
+					division_cap = 5
+					force_allow_recruiting = yes
+
+					regiments = {
+						antarian_ranger = { x = 0 y = 0 }
+						antarian_ranger = { x = 0 y = 1 }
+						antarian_ranger = { x = 0 y = 2 }
+						antarian_ranger = { x = 1 y = 0 }
+						antarian_ranger = { x = 1 y = 1 }
+						antarian_ranger = { x = 1 y = 2 }
+						antarian_ranger = { x = 1 y = 3 }
+						antarian_ranger = { x = 2 y = 0 }
+						antarian_ranger = { x = 2 y = 1 }
+						antarian_ranger = { x = 2 y = 2 }
+					}
+					support = {
+						engineer = { x = 0 y = 0 }
+						recon = { x = 0 y = 1 }
+					}
+				}
+			}
+			hidden_effect = {
+				random_owned_controlled_state = {
+					prioritize = { 148 }
+					create_unit = { division = "name = \"1st 'Unpurged' Ranger Group\" division_template = \"Antarian Rangers\" start_experience_factor = 1.0"  owner = KOT }
+					create_unit = { division = "name = \"2nd 'Free Antar' Ranger Group\" division_template = \"Antarian Rangers\" start_experience_factor = 1.0"  owner = KOT }
+					create_unit = { division = "name = \"3rd 'Lordslayer' Ranger Group\" division_template = \"Antarian Rangers\" start_experience_factor = 1.0"  owner = KOT }
+				}
+			}
+		}
+	}
+
+	focus = {
+		id = kot_alderaan_naval_engineers
+		icon = GFX_goal_alderaan_naval_engineers
+		relative_position_id = station_keeping
+		prerequisite = { focus = kot_organa_enforcer }
+		prerequisite = { focus = kot_lobby_for_cala_cruisers }
+		x = -3
+		y = 9
+		cost = 6
+		search_filters = { FOCUS_FILTER_INDUSTRY FOCUS_FILTER_RESEARCH }
+		
+
+		completion_reward = {
+			if = {
+				limit = { has_dlc = "Together for Victory" }
+				add_to_tech_sharing_group = rebel_research
+			}
+			add_timed_idea = {
+				idea = alderaanian_naval_engineers
+				days = 730
+			}
+			BUILD_FACTORIES_DOCKYARD_1_DECMOD = yes
+			BUILD_FACTORIES_DOCKYARD_1_DECMOD = yes
+			BUILD_FACTORIES_DOCKYARD_1_DECMOD = yes
+		}
+	}
+	
+	focus = {
+		id = kot_local_strategy
+		icon = GFX_goal_local_strategy
+		relative_position_id = station_keeping
+		prerequisite = { focus = kot_lone_jedi focus = kot_remnants_of_republic }
+		x = 0
+		y = 6
+		cost = 4
+		#search_filters = {  }
+		
+
+		completion_reward = {
+			MAA = {
+				add_ideas = rein_in_local_cells_idea
+			}
+		}
+	}
+
+	focus = {
+		id = kot_manaan_dance
+		icon = GFX_goal_the_manaan_dance
+		relative_position_id = station_keeping
+		prerequisite = { focus = kot_local_strategy }
+		x = 0
+		y = 7
+		cost = 5
+		#search_filters = {  }
+		
+
+		completion_reward = {
+			add_state_claim = 223
+			add_state_claim = 224
+			add_state_claim = 225
+			add_state_claim = 226
+			add_state_claim = 227
+			add_state_claim = 221
+			add_state_claim = 222
+			
+			country_event = {
+				id = kota.49
+				days = 3
+			}
+		}
+	}
+
+	focus = {
+		id = kot_selkath_popular_uprising
+		icon = GFX_goal_selkath_popular_uprising
+		relative_position_id = station_keeping
+		prerequisite = { focus = kot_manaan_dance }
+		x = 0
+		y = 8
+		cost = 6
+		search_filters = { FOCUS_FILTER_POLITICAL }
+		
+
+		completion_reward = {
+			country_event = {
+				id = kota.50
+				days = 5
+			}
+			custom_effect_tooltip = manaan_dance_tt
+		}
+	}
+
+	focus = {
+		id = kot_audience_prince_isolder
+		icon = GFX_goal_befriend_hapans
+		relative_position_id = station_keeping
+		prerequisite = { focus = kot_selkath_popular_uprising }
+		x = -1
+		y = 9
+		cost = 7
+		#search_filters = {  }
+		
+
+		completion_reward = {
+			country_event = {
+				id = kota.41
+				days = 9
+			}
+		}
+	}
+
+	focus = {
+		id = kot_gunrunning_mimban
+		icon = GFX_goal_befriend_mimban
+		relative_position_id = station_keeping
+		prerequisite = { focus = kot_selkath_popular_uprising }
+		x = 1
+		y = 9
+		cost = 7
+		#search_filters = {  }
+		
+
+		completion_reward = {
+			if = {
+				limit = {
+					MIM = {
+						exists = yes
+						is_subject = no
+					}
+				}
+				MIM = {
+					country_event = {
+						id = kota.38
+						days = 3
+					}
+				}
+			}
+			if = {
+				limit = {
+					MIM = {
+						exists = no
+					}
+				}
+				147 = {
+					add_resistance = 30
+				}
+			}
+			if = {
+				limit = {
+					MIM = {
+						OR = { is_subject_of = EMP is_subject_of = ORA }
+					}
+				}
+				MIM = {
+					add_equipment_to_stockpile = {
+						type = infantry_equipment
+						amount = 2000
+						producer = EMP
+					}
+				}
+			}
+		}
+	}
+
+	focus = {
+		id = kot_kamino_strategy
+		icon = GFX_goal_kamino_strategy
+		relative_position_id = station_keeping
+		prerequisite = { focus = kot_audience_prince_isolder }
+		prerequisite = { focus = kot_gunrunning_mimban }
+		x = 0
+		y = 10
+		cost = 8
+		search_filters = { FOCUS_FILTER_ARMY_XP FOCUS_FILTER_POLITICAL }
+
+		completion_reward = {
+			every_state = {
+				limit = {
+					or = {
+						state = 149
+						state = 150
+						state = 151
+						state = 152
+						state = 220
+						state = 221
+						state = 222
+					}
+				}
+				add_claim_by = KOT
+			}
+			army_experience = 20
+			add_political_power = 50
+			unlock_decision_category_tooltip = the_kamino_strategy
+		}
+	}
+	
+	focus = {
+		id = kot_establish_lessu_senate
+		icon = GFX_goal_establish_lessu_senate
+		relative_position_id = station_keeping
+		prerequisite = { focus = kot_summon_delegates }
+		x = 4
+		y = 8
+		cost = 8
+		search_filters = { FOCUS_FILTER_POLITICAL FOCUS_FILTER_MANPOWER }
+
+		completion_reward = {
+			custom_effect_tooltip = kot_reward_members_tt
+			every_state = {
+				limit = {
+					is_controlled_by_ROOT_or_subject = yes
+					impassable = no
+				}
+				add_state_modifier = {
+					modifier = {
+						non_core_manpower = 0.15
+						local_supplies = 0.15
+						local_resources = 0.15
+						army_speed_factor_for_controller = 0.1
+						max_fuel_building = 500
+						local_building_slots = 1
+					}
+				}
+			}
+		}
+	}
+	
+	focus = {
+		id = kot_emergency_defense_measures
+		icon = GFX_goal_generic_bunker_giant_ass_gun
+		relative_position_id = station_keeping
+		prerequisite = { focus = kot_establish_lessu_senate }
+		prerequisite = { focus = kot_rally_expeditionaries }
+		x = 3
+		y = 9
+		cost = 6
+		search_filters = { FOCUS_FILTER_INDUSTRY }
+
+		completion_reward = {
+			BUILD_FACTORIES_MILITARY_1_DECMOD = yes
+			BUILD_FACTORIES_MILITARY_1_DECMOD = yes
+			hidden_effect = {
+				every_owned_state = {
+					limit = {
+						is_owned_by = ROOT
+					}
+					add_building_construction = {
+						type = bunker
+						level = 1
+						instant_build = yes
+						province = {
+							limit_to_victory_point > 5
+						}
+					}
+					add_building_construction = {
+						type = bunker
+						level = 1
+						instant_build = yes
+						province = {
+							limit_to_naval_base = yes
+						}
+					}
+					add_building_construction = {
+						type = bunker
+						level = 1
+						instant_build = yes
+						province = {
+							limit_to_victory_point > 5
+						}
+					}
+					add_building_construction = {
+						type = bunker
+						level = 1
+						instant_build = yes
+						province = {
+							limit_to_naval_base = yes
+						}
+					}
+				}			
+			}
+			custom_effect_tooltip = emergency_defence_measures_tt
+			
+		}
+	}
+	
+	focus = {
+		id = kot_lobby_for_cala_cruisers
+		icon = GFX_goal_first_rebel_fleet
+		relative_position_id = station_keeping
+		prerequisite = { focus = kot_bolster_support_fleet }
+		x = -2
+		y = 7
+		cost = 7
+		search_filters = { FOCUS_FILTER_INDUSTRY }
+		
+		bypass = {
+			has_global_flag = mon_cala_uprising
+			or = {
+				has_war_with = MNR
+				not = {
+					country_exists = MNR
+				}
+			}
+		}
+		
+		available = {
+			country_exists = MNR
+			not = {
+				has_war_with = MNR
+			}
+		}
+		
+		completion_reward = {
+			KOT_order_mon_cala_ship = yes
+			custom_effect_tooltip = kot_lobby_for_cala_cruiser_tt
+			custom_effect_tooltip = generic_skip_one_line_tt
+			custom_effect_tooltip = available_mio_tt
+			show_mio_tooltip = ALD_mon_calamari_shipyards
+		}
+		
+	}
+	
+	focus = {
+		id = kot_rothana_vote
+		icon = GFX_goal_rothana_vote
+		relative_position_id = station_keeping
+		prerequisite = { focus = kot_fulcrum_integration }
+		prerequisite = { focus = kot_rebel_saboteur_program }
+		x = -4
+		y = 7
+		cost = 7
+		search_filters = { FOCUS_FILTER_ANNEXATION }
+	
+		completion_reward = {
+			52 = {
+				add_claim_by = KOT
+				add_core_of = KOT
+			}
+			custom_effect_tooltip = rothana_acclamator_tt
+			hidden_effect = {
+				if = {
+					limit = {
+						check_variable = {
+							var = kot_var_commandos_total
+							value = 500
+							compare = greater_than_or_equals
+						}
+					}
+					create_ship = {
+						type = ship_hull_heavy_1
+						equipment_variant = "Liberation Class"
+						creator = KOT
+						name = "Bulwark of Rothana"
+					}
+					add_to_variable = {
+						kot_var_commandos_total = -75
+						tooltip = KOT_train_commandos_tt
+					}
+				}
+			}
+		}
+	}
+	
+	focus = {
+		id = kot_deploy_ocean_probes
+		icon = GFX_goal_probin
+		relative_position_id = station_keeping
+		prerequisite = { focus = kot_kamino_strategy }
+		x = 0
+		y = 11
+		cost = 3
+		#search_filters = {  }
+
+		completion_reward = {
+			unlock_decision_tooltip = KOT_space_planning
+			unlock_decision_tooltip = KOT_space_spotting_planning
+			
+		}
+	}
+	
+	focus = {
+		id = kot_summon_delegates
+		icon = GFX_goal_galaxy_patriots
+		relative_position_id = station_keeping
+		prerequisite = { focus = kot_haven_galactic_dissidents }
+		prerequisite = { focus = kot_political_manuevering }
+
+		x = 4
+		y = 7
+		cost = 7
+		search_filters = { FOCUS_FILTER_ANNEXATION FOCUS_FILTER_POLITICAL }
+
+		completion_reward = {
+			hidden_effect = {
+				DRO = {
+					DRO_jenssar_sobilles = {
+						set_nationality = KOT
+					}
+				}
+				ROD = {
+					ROD_navik = {
+						set_nationality = KOT
+					}
+				}
+			}
+			add_ideas = council_of_worlds1
+			custom_effect_tooltip = council_of_worlds_tt
+			custom_effect_tooltip = kot_galaxy_patriots_tt
+		}
+	}
+	
+	focus = {
+		id = kot_invite_revenants
+		icon = GFX_goal_generic_arc170
+		relative_position_id = station_keeping
+		prerequisite = { focus = kot_remnants_of_republic }
+		x = 2
+		y = 6
+		cost = 5
+		#search_filters = {  }
+		
+		completion_reward = {
+			add_ace = {
+				name = "Mikken"
+				surname = "Rones"
+				callsign = "Dane Leader"
+				type = support_good
+			}
+			if = {
+				limit = { has_dlc = "By Blood Alone" }
+				add_equipment_to_stockpile = {
+					type = small_plane_airframe_1
+					variant_name = "A-wing"
+					amount = 100
+					producer = KOT
+				}
+			}
+			else = {
+				add_equipment_to_stockpile = {
+					type = fighter_equipment_1
+					amount = 100
+					producer = KOT
+				}
+			}
+			if = {
+				limit = { has_dlc = "By Blood Alone" }
+				add_equipment_to_stockpile = {
+					type = small_plane_cas_airframe_1
+					variant_name = "R-55 Ordinance Halfwing"
+					amount = 100
+					producer = KOT
+				}
+			}
+			else = {
+				add_equipment_to_stockpile = {
+					type = air_support_equipment_1
+					amount = 100
+					producer = KOT
+				}
+			}
+		}
+	}
+
+	focus = {
+		id = kot_haven_galactic_dissidents
+		icon = GFX_goal_generic_senate_pod
+		relative_position_id = station_keeping
+		prerequisite = { focus = kot_remnants_of_republic }
+		x = 4
+		y = 6
+		cost = 5
+		search_filters = { FOCUS_FILTER_POLITICAL }
+		
+
+		completion_reward = {
+			country_event = kotas_militia.1
+		}
+	}
+
+	focus = {
+		id = kot_political_manuevering
+		icon = GFX_goal_align_wavering_stars
+		relative_position_id = station_keeping
+		prerequisite = { focus = kot_remnants_of_republic }
+		x = 6
+		y = 6
+		cost = 5
+		search_filters = { FOCUS_FILTER_POLITICAL }
+		
+		available = {
+			if = {
+				limit = {
+					has_country_flag = kota_kamino_commonwealth_flag
+				}
+				custom_trigger_tooltip = {
+					tooltip = kamino_occupied_tt
+					has_full_control_of_state = 149
+					has_full_control_of_state = 151
+					has_full_control_of_state = 150
+					has_full_control_of_state = 220
+				}
+			}
+			else_if = {
+				limit = {
+					has_country_flag = kota_ryloth_commonwealth_flag
+				}
+				custom_trigger_tooltip = {
+					tooltip = ryloth_liberated_tt
+					has_full_control_of_state = 49
+					has_full_control_of_state = 48
+					has_full_control_of_state = 244
+					has_full_control_of_state = 245
+					has_full_control_of_state = 47
+				}
+			}
+			else = {
+				custom_trigger_tooltip = {
+					tooltip = liberate_a_got_dang_planet_tt
+					always = no
+				}
+			}
+		}
+
+		completion_reward = {
+			add_political_power = 150
+			unlock_decision_category_tooltip = commonwealth_senate_decisions
+			set_country_flag = kot_can_establish_sectors
+			custom_effect_tooltip = kot_can_establish_sectors_tt
+		}
+	}
+
+	focus = {
+		id = kot_pantora_delegation
+		icon = GFX_goal_generic_senator1
+		relative_position_id = station_keeping
+		prerequisite = { focus = kot_political_manuevering }
+		x = 7
+		y = 7
+		cost = 8
+		search_filters = { FOCUS_FILTER_MANPOWER FOCUS_FILTER_POLITICAL }
+		
+		available = {
+			num_subjects > 1
+		}
+		
+		completion_reward = {
+			set_rule = {
+				can_create_factions = yes
+			}
+			unlock_decision_tooltip = {
+				decision = KOT_declare_a_quorum
+				show_effect_tooltip = yes
+			}
+		}
+	}
+
+	focus = {
+		id = kot_outer_rim_trade_authority
+		icon = GFX_goal_bff1_bulk_freighters
+		relative_position_id = station_keeping
+		prerequisite = { focus = kot_pantora_delegation }
+		x = 6
+		y = 8
+		cost = 8
+		#search_filters = {  }
+		
+
+		completion_reward = {
+			add_equipment_to_stockpile = {
+				type = convoy
+				amount = 80
+				producer = KOT
+			}
+			custom_effect_tooltip = new_shipping_conduct_tt
+			hidden_effect = {
+				capital_scope = {
+					random_list = {
+						1 = {
+							add_resource = {
+								type = oil
+								amount = 15
+							}
+						}
+						1 = {
+							add_resource = {
+								type = steel
+								amount = 15
+							}
+						}
+						1 = {
+							add_resource = {
+								type = tungsten
+								amount = 15
+							}
+						}
+						1 = {
+							add_resource = {
+								type = chromium
+								amount = 15
+							}
+						}
+					}
+				}
+				every_subject_country = {
+					add_equipment_to_stockpile = {
+						type = convoy
+						amount = 80
+						producer = KOT
+					}
+					capital_scope = {
+						random_list = {
+							1 = {
+								add_resource = {
+									type = oil
+									amount = 15
+								}
+							}
+							1 = {
+								add_resource = {
+									type = steel
+									amount = 15
+								}
+							}
+							1 = {
+								add_resource = {
+									type = tungsten
+									amount = 15
+								}
+							}
+							1 = {
+								add_resource = {
+									type = chromium
+									amount = 15
+								}
+							}
+						}
+					}
+				}
+			}
+		}
+	}
+
+	focus = {
+		id = kot_incite_corporate_unrest
+		icon = GFX_goal_generic_rebel_infantry
+		relative_position_id = station_keeping
+		prerequisite = { focus = kot_pantora_delegation }
+		x = 8
+		y = 8
+		cost = 8
+		search_filters = { FOCUS_FILTER_MANPOWER }
+		
+
+		completion_reward = {
+			army_experience = 30
+			custom_effect_tooltip = reform_local_garrisons_tt
+			hidden_effect = {
+				every_subject_country = {
+					division_template = {
+						name = "Planetary Garrison"
+
+						regiments = {
+							militia = { x = 0 y = 0 }
+							militia = { x = 0 y = 1 }
+							militia = { x = 0 y = 2 }
+						}
+					}
+					capital_scope = {
+						create_unit = {
+							division = "name = \"Defense Brigade\" division_template = \"Planetary Garrison\" state_experience_factor = 0.3 start_equipment_factor = 1"
+							owner = PREV
+							count = 1
+						}
+					}
+				}
+				every_state = {
+					limit = {
+						is_controlled_by_ROOT_or_subject = yes
+					}
+					create_unit = {
+						division = "division_template = \"Planetary Garrison\" state_experience_factor = 0.3 start_equipment_factor = 1"
+						owner = PREV
+						count = 1
+					}
+				}
+			}
+		}
+	}
+
+	focus = {
+		id = kot_provisional_capital
+		icon = GFX_goal_generic_dreadnought_fleet
+		relative_position_id = station_keeping
+		prerequisite = { focus = kot_incite_corporate_unrest }
+		prerequisite = { focus = kot_outer_rim_trade_authority }
+		x = 7
+		y = 9
+		cost = 8
+		search_filters = { FOCUS_FILTER_NAVY_XP }
+		
+		available = {
+		}
+		
+
+		completion_reward = {
+			navy_experience = 30
+			custom_effect_tooltip = unite_sector_fleets_tt
+			hidden_effect = {
+				create_ship = {
+					type = ship_hull_cruiser_2
+					equipment_variant = "Dreadnought Class"
+					creator = ALD
+					name = "Citizen's Sword"
+				}
+				create_ship = {
+					type = ship_hull_cruiser_2
+					equipment_variant = "Dreadnought Class"
+					creator = ALD
+					name = "Republic's Shield"
+				}
+				create_ship = {
+					type = ship_hull_cruiser_2
+					equipment_variant = "Dreadnought Class"
+					creator = ALD
+					name = "Commonwealth's Spear"
+				}
+				every_subject_country = {
+					create_ship = {
+						type = ship_hull_cruiser_2
+						equipment_variant = "Dreadnought Class"
+						creator = ALD
+						name = "Sector Flagship"
+					}
+				}
+			}
+		}
+	}
+
+	focus = {
+		id = kot_rally_expeditionaries
+		icon = GFX_goal_elite_milita_men
+		relative_position_id = station_keeping
+		prerequisite = { focus = kot_invite_revenants }
+		x = 2
+		y = 7
+		cost = 7
+		search_filters = { FOCUS_FILTER_MANPOWER }
+
+		completion_reward = {
+			custom_effect_tooltip = KOT_rally_expeditionaries
+			
+			hidden_effect = {
+				division_template = {
+					name = "Mon Cala Legions"
+					division_names_group = KOT_MIL_01
+					override_model = MON_infantry_entity
+					is_locked = yes
+
+					regiments = {
+						marine = { x = 0 y = 0 }
+						marine = { x = 0 y = 1 }
+						marine = { x = 0 y = 2 }
+						marine = { x = 1 y = 0 }
+						marine = { x = 1 y = 1 }
+						marine = { x = 1 y = 2 }
+						marine = { x = 1 y = 1 }
+					}
+					support = {
+						engineer = { x = 0 y = 0 }
+						recon = { x = 0 y = 1 }
+						artillery = { x = 0 y = 2 }
+					}
+				}
+				division_template = {
+					name = "Foreign Expeditionaries"
+					division_names_group = KOT_MIL_01
+					is_locked = yes
+
+					regiments = {
+						infantry = { x = 0 y = 0 }
+						infantry = { x = 0 y = 1 }
+						infantry = { x = 0 y = 2 }
+						infantry = { x = 1 y = 0 }
+						infantry = { x = 1 y = 1 }
+						infantry = { x = 1 y = 2 }
+						infantry = { x = 0 y = 0 }
+					}
+					support = {
+						engineer = { x = 0 y = 0 }
+						recon = { x = 0 y = 1 }
+						artillery = { x = 0 y = 2 }
+					}
+				}
+				148 = {
+					create_unit = { division = "name = \"1st Mon Cala 'Banneret' Legion\" division_template = \"Mon Cala Legions\" start_experience_factor = 1.0"  owner = KOT }
+					create_unit = { division = "name = \"2nd Mon Cala 'Kokad' Legion\" division_template = \"Mon Cala Legions\" start_experience_factor = 1.0"  owner = KOT }
+					create_unit = { division = "name = \"Rodian 'Karstag' Expeditionary Force\" division_template = \"Foreign Expeditionaries\" start_experience_factor = 1.0"  owner = KOT }
+					create_unit = { division = "name = \"Sullustan 'Fireborne' Expeditionary Force\" division_template = \"Foreign Expeditionaries\" start_experience_factor = 1.0"  owner = KOT }
+					create_unit = { division = "name = \"Twi'lek 'Battledance' Expeditionary Force\" division_template = \"Foreign Expeditionaries\" start_experience_factor = 1.0"  owner = KOT }
+				}
+				
+			}
+		}
+		
+		
+	}
+
+	focus = {
+		id = kot_vanguard_of_the_alliance
+		icon = GFX_goal_vanguard_of_alliance
+		relative_position_id = station_keeping
+		prerequisite = { focus = kot_alderaan_naval_engineers }
+		prerequisite = { focus = kot_contact_antarian_rangers }
+		x = -4
+		y = 10
+		cost = 8
+		search_filters = { FOCUS_FILTER_POLITICAL FOCUS_FILTER_MANPOWER }
+
+		completion_reward = {
+			add_ideas = vanguard_of_the_alliance
+			set_major = yes
+			hidden_effect = {
+				division_template = {
+					name = "Alderaanian Legions"
+					division_names_group = KOT_MIL_01
+					override_model = rebel_gfx_infantry_entity
+					is_locked = yes
+
+					regiments = {
+						infantry = { x = 0 y = 0 }
+						infantry = { x = 0 y = 1 }
+						infantry = { x = 0 y = 2 }
+						infantry = { x = 1 y = 0 }
+						infantry = { x = 1 y = 1 }
+						infantry = { x = 1 y = 2 }
+						infantry = { x = 0 y = 0 }
+					}
+					support = {
+						engineer = { x = 0 y = 0 }
+						recon = { x = 0 y = 1 }
+						artillery = { x = 0 y = 2 }
+					}
+				}
+				148 = {
+					create_unit = { division = "name = \"1st Alderaanian '' Legion\" division_template = \"Alderaanian Legions\" start_experience_factor = 1.0"  owner = KOT }
+					create_unit = { division = "name = \"2nd Alderaanian '' Legion\" division_template = \"Alderaanian Legions\" start_experience_factor = 1.0"  owner = KOT }
+				}
+				mark_focus_tree_layout_dirty = yes
+			}
+		}
+	}
+
+	focus = {
+		id = kot_alliance_manufacturing
+		icon = GFX_goal_generic_af5_motorized
+		relative_position_id = station_keeping
+		prerequisite = { focus = kot_alderaan_naval_engineers }
+		x = -2
+		y = 10
+		cost = 8
+		search_filters = { FOCUS_FILTER_INDUSTRY }
+		
+
+		completion_reward = {
+			BUILD_FACTORIES_CIVILIAN_1_DECMOD = yes
+			BUILD_FACTORIES_CIVILIAN_1_DECMOD = yes
+			BUILD_FACTORIES_CIVILIAN_1_DECMOD = yes
+			BUILD_FACTORIES_CIVILIAN_1_DECMOD = yes
+			BUILD_FACTORIES_MILITARY_1_DECMOD = yes
+			BUILD_FACTORIES_MILITARY_1_DECMOD = yes
+			BUILD_FACTORIES_MILITARY_1_DECMOD = yes
+		}
+	}
+
+	
+	focus = {
+		id = kot_frontier_new_republic
+		icon = GFX_goal_frontier_new_republic
+		relative_position_id = station_keeping
+		prerequisite = { focus = kot_vanguard_of_the_alliance }
+		x = -4
+		y = 11
+		cost = 8
+		search_filters = { FOCUS_FILTER_POLITICAL }
+		
+		available = {
+			custom_trigger_tooltip = {
+				tooltip = new_republic_formed_tt
+				ALD = { has_cosmetic_tag = ALD_new_republic }
+			}
+		}
+
+		completion_reward = {
+			set_cosmetic_tag = KOT_expansionary_command
+			
+			if = {
+				limit = {
+					has_character = DSW_halliot_sern
+				}
+				country_event = {
+					id = kota.36
+					days = 3
+				}
+			}
+			if = {
+				limit = {
+					NOT = { has_character = DSW_halliot_sern }
+				}
+				country_event = {
+					id = kota.37
+					days = 3
+				}
+			}
+		}
+	}
+	
+	focus = {
+		id = kot_sabotage_shield_generator
+		icon = GFX_goal_sabotage_shield_gen
+		relative_position_id = station_keeping
+		prerequisite = { focus = kot_kamino_strategy }
+		x = 2
+		y = 11
+		cost = 3
+		#search_filters = {  }
+
+		completion_reward = {
+			150 = {
+				damage_building = {
+					type = arms_factory
+					damage = 1
+				}
+			}
+			151 = {
+				damage_building = {
+					type = industrial_complex
+					damage = 1
+				}
+				damage_building = {
+					type = coastal_bunker
+					damage = 1
+					province = 1490
+				}
+			}
+		}
+	}
+
+	focus = {
+		id = kot_pinpoint_landing_zones
+		icon = GFX_goal_pinpoint_landing_zones
+		relative_position_id = station_keeping
+		prerequisite = { focus = kot_kamino_strategy }
+		x = -2
+		y = 11
+		cost = 3
+		search_filters = { FOCUS_FILTER_POLITICAL }
+
+		completion_reward = {
+			country_event = {
+				id = kota.42
+				days = 4
+			}
+		}
+	}
+	
+	focus = {
+		id = kot_militia_to_army
+		icon = GFX_goal_militia_member_1
+		relative_position_id = station_keeping
+		prerequisite = { focus = kot_establish_lessu_senate }
+		x = 5
+		y = 9
+		cost = 6
+		search_filters = {  }
+
+		completion_reward = {
+			army_experience = 50
+			add_war_support = 0.05
+			
+			add_timed_idea = {
+				idea = army_training
+				days = 180
+			}
+		}
+	}
+
+	focus = {
+		id = kot_republic_shipworks
+		icon = GFX_goal_generic_pelta
+		relative_position_id = station_keeping
+		prerequisite = { focus = kot_emergency_defense_measures }
+		x = 2
+		y = 10
+		cost = 8
+		search_filters = { FOCUS_FILTER_INDUSTRY }
+		
+
+		completion_reward = {
+			BUILD_FACTORIES_DOCKYARD_1_DECMOD = yes
+			BUILD_FACTORIES_DOCKYARD_1_DECMOD = yes
+			BUILD_FACTORIES_DOCKYARD_1_DECMOD = yes
+		}
+	}
+
+	focus = {
+		id = kot_freedom_for_the_rim
+		icon = GFX_goal_galactic_liberation_scheme
+		relative_position_id = station_keeping
+		prerequisite = { focus = kot_militia_to_army }
+		prerequisite = { focus = kot_emergency_defense_measures }
+		x = 4
+		y = 10
+		cost = 8
+		search_filters = { FOCUS_FILTER_INDUSTRY }
+		
+
+		completion_reward = {
+			BUILD_FACTORIES_MILITARY_1_DECMOD = yes
+			BUILD_FACTORIES_MILITARY_1_DECMOD = yes
+			BUILD_FACTORIES_MILITARY_1_DECMOD = yes
+		}
+	}
+
+	focus = {
+		id = kot_surrendering_the_post
+		icon = GFX_goal_surrendering_the_post
+		relative_position_id = station_keeping
+		prerequisite = { focus = kot_freedom_for_the_rim }
+		x = 4
+		y = 11
+		cost = 8
+		search_filters = { FOCUS_FILTER_POLITICAL }
+		
+		available = {
+			OR = {
+				has_country_flag = ryloth_political_situation
+				has_country_flag = cloning_facilities_are_straight_up_online
+			}
+		}
+
+		completion_reward = {
+			country_event = kotas_militia.10
+		}
+	}
+	
+	focus = {
+		id = kot_second_battle_of_kamino
+		icon = GFX_goal_second_battle_of_kamino
+		relative_position_id = station_keeping
+		prerequisite = { focus = kot_pinpoint_landing_zones }
+		prerequisite = { focus = kot_sabotage_shield_generator }
+		prerequisite = { focus = kot_deploy_ocean_probes }
+		x = 0
+		y = 12
+		cost = 8
+		search_filters = { FOCUS_FILTER_ANNEXATION }
+		
+		available = {
+			if = {
+				limit = {
+					is_ai = no
+				}
+				custom_trigger_tooltip = {
+					tooltip = KOT_kamino_strategy_progress_60_tt
+					check_variable = {
+						KOT_kamino_strategy_progress_total > 59.99
+					}
+				}
+			}
+		}
+
+		completion_reward = {
+			hidden_effect = {
+				EMP = {
+					remove_from_faction = KAM
+					set_autonomy = {
+						target = KAM
+						autonomy_state = autonomy_free
+						end_wars = yes
+						end_civil_wars = no
+					}
+				}
+				KAM = {
+					add_timed_idea = {
+						idea = communications_blackout
+						days = 180
+					}
+				}
+				if = {
+					limit = {
+						has_country_flag = derrem_picked
+					}
+					set_province_controller = 1490
+					151 = {
+						create_unit = {
+							division = "division_template = \"Shore Party\"start_experience_factor = 0.3 start_equipment_factor = 1"
+							owner = ROOT
+							prioritize_location = 1490
+							count = 2
+						}
+					}
+				}
+				if = {
+					limit = {
+						has_country_flag = vosa_picked
+					}
+					set_province_controller = 12264
+					150 = {
+						create_unit = {
+							division = "division_template = \"Shore Party\"start_experience_factor = 0.3 start_equipment_factor = 1"
+							owner = ROOT
+							prioritize_location = 12264
+							count = 2
+						}
+					}
+				}
+				if = {
+					limit = {
+						has_country_flag = timira_picked
+					}
+					set_province_controller = 11348
+					150 = {
+						create_unit = {
+							division = "division_template = \"Shore Party\"start_experience_factor = 0.3 start_equipment_factor = 1"
+							owner = ROOT
+							prioritize_location = 11348
+							count = 2
+						}
+					}
+				}
+			}
+			declare_war_on = {
+				target = KAM
+				type = take_claimed_state
+				generator = { 152 222 221 151 220 149 150 }
+			}
+			custom_effect_tooltip = kamino_comms_blackout
+			add_timed_idea = {
+				idea = KOT_prepared_invasion
+				days = 90
+			}
+			hidden_effect = {
+				if = {
+					limit = {
+						has_country_flag = KOT_naval_planning_flag
+					}
+					add_timed_idea = {
+						idea = KAM_naval_invasion_planning
+						days = 90
+					}
+				}
+				if = {
+					limit = {
+						has_country_flag = KOT_ocean_combat_planning_flag
+					}
+					add_timed_idea = {
+						idea = KAM_ocean_combat_planning
+						days = 90
+					}
+				}
+				if = {
+					limit = {
+						has_country_flag = KOT_urban_warfare_planning_flag
+					}
+					add_timed_idea = {
+						idea = KAM_urban_warfare_planning
+						days = 90
+					}
+				}
+				if = {
+					limit = {
+						has_country_flag = KOT_space_planning_flag
+					}
+					add_timed_idea = {
+						idea = KAM_space_planning
+						days = 90
+					}
+				}
+				if = {
+					limit = {
+						has_country_flag = KOT_space_spotting_planning_flag
+					}
+					add_timed_idea = {
+						idea = KAM_space_spotting
+						days = 90
+					}
+				}
+			}
+			#KAM = {
+			#	start_civil_war = {
+			#		ideology = democratic
+			#		ruling_party = democratic
+			#		size = 0.5
+			#		keep_political_party_members = yes
+			#	}
+			#}
+		}
+	}
+
+	focus = {
+		id = kot_provoke_tatooine_conflict
+		icon = GFX_goal_generic_border_conflict
+		relative_position_id = station_keeping
+		prerequisite = { focus = kot_second_battle_of_kamino }
+		mutually_exclusive = { focus = kot_depots_on_savareen }
+		x = -1
+		y = 13
+		cost = 4
+		search_filters = {  }
+
+		completion_reward = {
+			43 = {
+				transfer_state_to = KOT
+			}
+			DKJ = {
+				create_wargoal = {
+					type = take_core_state
+					target = KOT
+					generator = { 43 }
+				}
+			}
+		}
+	}
+
+	focus = {
+		id = kot_depots_on_savareen
+		icon = GFX_goal_secure_rhydonium
+		relative_position_id = station_keeping
+		prerequisite = { focus = kot_second_battle_of_kamino }
+		mutually_exclusive = { focus = kot_provoke_tatooine_conflict }
+		x = 1
+		y = 13
+		cost = 4
+		search_filters = {  }
+
+		completion_reward = {
+			if = {
+				limit = {
+					CLR = {
+						exists = yes
+						is_subject = no
+					}
+				}
+				CLR = {
+					country_event = {
+						id = kota.43
+						days = 3
+					}
+				}
+			}
+			if = {
+				limit = {
+					CLR = {
+						OR = {
+							exists = no
+							is_subject = yes
+						}
+						NOT = {
+							is_subject_of = KOT
+						}
+					}
+				}
+				add_state_claim = 187
+				187 = {
+					owner = {
+						KOT = {
+							create_wargoal = {
+								type = take_claimed_state
+								target = PREV
+								generator = { 187 }
+							}
+						}
+					}
+				}
+			}
+		}
+	}
+	
+	focus = {
+		id = kot_final_bastion_of_republic
+		icon = GFX_goal_final_bastion_of_republic
+		relative_position_id = station_keeping
+		prerequisite = { focus = kot_depots_on_savareen focus = kot_provoke_tatooine_conflict }
+		x = 0
+		y = 14
+		cost = 10
+		search_filters = { FOCUS_FILTER_STABILITY }
+
+		completion_reward = {
+			if = {
+				limit = {
+					has_completed_focus = kot_remnants_of_republic
+				}
+				swap_ideas = {
+					remove_idea = remnants_of_republic
+					add_idea = last_bastion_of_republic
+				}
+			}
+			else = {
+				add_ideas = last_bastion_of_republic
+			}
+			if = {
+				limit = {
+					NOT = {
+						has_war_with = EMP
+					}
+				}
+				declare_war_on = {
+					target = EMP
+					type = topple_government
+				}
+			}
+		}
+	}
+	
+	focus = {
+		id = kot_generals_army
+		icon = GFX_goal_generals_army
+		#prerequisite = { focus = kot_summon_delegates }
+		x = 15
+		y = 0
+		cost = 8
+		search_filters = { FOCUS_FILTER_ARMY_XP }
+
+		completion_reward = {
+			army_experience = 30
+			add_ideas = generals_army
+		}
+	}
+	
+	focus = {
+		id = kot_improvised_repulsorcraft
+		icon = GFX_goal_generic_t2b
+		prerequisite = { focus = kot_generals_army }
+		relative_position_id = kot_generals_army
+		x = -4
+		y = 1
+		cost = 8
+		search_filters = { FOCUS_FILTER_RESEARCH }
+
+		completion_reward = {
+			add_tech_bonus = {
+				bonus = 1
+				uses = 2
+				category = cat_light_armor
+			}
+		}
+	}
+	
+	focus = {
+		id = kot_salvage_old_turbolasers
+		icon = GFX_goal_salvage_old_turbolasers
+		prerequisite = { focus = kot_generals_army }
+		relative_position_id = kot_generals_army
+		x = -2
+		y = 1
+		cost = 8
+		search_filters = { FOCUS_FILTER_RESEARCH }
+
+		completion_reward = {
+			add_tech_bonus = {
+				bonus = 1
+				uses = 1
+				category = cat_anti_tank
+			}
+			add_tech_bonus = {
+				bonus = 1
+				uses = 1
+				category = cat_anti_air
+			}
+		}
+	}
+	
+	focus = {
+		id = kot_acquire_rishi_stockpiles
+		icon = GFX_goal_generic_e11_crate
+		prerequisite = { focus = kot_generals_army }
+		relative_position_id = kot_generals_army
+		x = 0
+		y = 1
+		cost = 8
+		search_filters = { FOCUS_FILTER_RESEARCH }
+
+		completion_reward = {
+			add_tech_bonus = {
+				bonus = 1
+				uses = 2
+				category = electronics
+			}
+			add_equipment_to_stockpile = {
+				type = infantry_equipment
+				amount = 1500
+				producer = EMP
+			}
+			add_equipment_to_stockpile = {
+				type = support_equipment
+				amount = 1000
+				producer = EMP
+			}
+			add_equipment_to_stockpile = {
+				type = anti_air_equipment
+				amount = 250
+				producer = EMP
+			}
+			add_equipment_to_stockpile = {
+				type = artillery_equipment
+				amount = 250
+				producer = EMP
+			}
+		}
+	}
+	
+	focus = {
+		id = kot_supplemental_firepower
+		icon = GFX_goal_aacock1
+		prerequisite = { focus = kot_generals_army }
+		relative_position_id = kot_generals_army
+		x = 2
+		y = 1
+		cost = 8
+		search_filters = { FOCUS_FILTER_RESEARCH }
+
+		completion_reward = {
+			add_tech_bonus = {
+				bonus = 1
+				uses = 1
+				category = artillery
+			}
+		}
+	}
+
+	focus = {
+		id = kot_adopting_rishi_network
+		icon = GFX_goal_kota_rishi_network_icon
+		prerequisite = { focus = kot_supplemental_firepower }
+		relative_position_id = kot_generals_army
+		x = 2
+		y = 3
+		cost = 3
+		search_filters = { FOCUS_FILTER_POLITICAL }
+
+		bypass = {
+			has_intelligence_agency = yes
+		}
+		
+		completion_reward = {
+			if = {
+				limit = { has_dlc = "La Resistance" }
+				create_intelligence_agency = {
+					name = "Rishi Network"
+					icon = GFX_intelligence_agency_logo_kota
+				}
+				else = {
+					add_ideas = {
+						rebel_intelligence_BASE_GAME
+					}
+				}
+			}
+		}
+	}
+	
+	focus = {
+		id = kot_form_tactical_command
+		icon = GFX_goal_alderaan_infantry_academy
+		prerequisite = { focus = kot_generals_army }
+		relative_position_id = kot_generals_army
+		x = 4
+		y = 1
+		cost = 5
+		search_filters = { FOCUS_FILTER_ARMY_XP FOCUS_FILTER_NAVY_XP }
+
+		completion_reward = {
+			add_command_power = 25
+			navy_experience = 25
+			army_experience = 25
+		}
+	}
+	
+	focus = {
+		id = kot_an_armored_militia
+		icon = GFX_goal_an_armored_rebel
+		prerequisite = { focus = kot_improvised_repulsorcraft }
+		prerequisite = { focus = kot_salvage_old_turbolasers }
+		relative_position_id = kot_generals_army
+		x = -3
+		y = 2
+		cost = 8
+		search_filters = { FOCUS_FILTER_RESEARCH }
+
+		completion_reward = {
+			add_tech_bonus = {
+				bonus = 1
+				uses = 1
+				category = cat_medium_armor
+			}
+		}
+	}
+	
+	focus = {
+		id = kot_infantry_drilling
+		icon = GFX_goal_alderaan_infantry_guy
+		prerequisite = { focus = kot_acquire_rishi_stockpiles }
+		
+		relative_position_id = kot_generals_army
+		x = -1
+		y = 2
+		cost = 8
+		search_filters = { FOCUS_FILTER_ARMY_XP }
+
+		completion_reward = {
+			army_experience = 20
+		}
+	}
+
+	focus = {
+		id = kot_speedertruck_regiments
+		icon = GFX_goal_generic_af5_motorized
+		prerequisite = { focus = kot_acquire_rishi_stockpiles }
+		
+		relative_position_id = kot_generals_army
+		x = 1
+		y = 2
+		cost = 8
+		search_filters = {  }
+
+		completion_reward = {
+			add_tech_bonus = {
+				name = kot_speedertruck_regiments
+				bonus = 1.0
+				uses = 2
+				category = motorized_equipment
+				category = support_tech
+			}
+		}
+	}
+	
+	focus = {
+		id = kot_bebel_beneric_focus
+		icon = GFX_goal_bebel_beneric
+		prerequisite = { focus = kot_form_tactical_command }
+		
+		relative_position_id = kot_generals_army
+		x = 4
+		y = 2
+		cost = 3
+		search_filters = { FOCUS_FILTER_ARMY_XP }
+
+		completion_reward = {
+			add_corps_commander_role = {
+				character = KOT_bebel_beneric
+				skill = 3
+				attack_skill = 3
+				defense_skill = 2
+				planning_skill = 2
+				logistics_skill = 3
+				traits = { old_guard }
+			}
+			
+		}
+	}
+	
+	focus = {
+		id = kot_call_old_vets
+		icon = GFX_idea_call_up_old_vets
+		prerequisite = { focus = kot_infantry_drilling }
+		prerequisite = { focus = kot_speedertruck_regiments }
+		
+		relative_position_id = kot_generals_army
+		x = 0
+		y = 3
+		cost = 8
+		search_filters = { FOCUS_FILTER_MANPOWER }
+
+		completion_reward = {
+			add_manpower = 10000
+			148 = {
+				create_unit = { division = "name = \"Veteran Siege Group\" division_template = \"Militia Group\" start_experience_factor = 1.0"  owner = KOT }
+			}
+		}
+	}
+	
+	focus = {
+		id = kot_bulwark_around_liberation
+		icon = GFX_goal_one_fleet_one_rebellion
+		x = 25
+		y = 0
+		cost = 5
+		search_filters = { FOCUS_FILTER_NAVY_XP }
+
+		completion_reward = {
+			add_ideas = bulwark_around_liberation
+			navy_experience = 25
+		}
+	}
+
+	focus = {
+		id = kot_black_market_deals
+		icon = GFX_goal_imperial_credits_handshake
+		prerequisite = { focus = kot_bulwark_around_liberation }
+		x = 21
+		y = 1
+		cost = 5
+		search_filters = { FOCUS_FILTER_NAVY_XP }
+
+		completion_reward = {
+			navy_experience = 25
+		}
+	}
+
+	focus = {
+		id = kot_purchase_peltas
+		icon = GFX_goal_purchase_peltas
+		prerequisite = { focus = kot_bulwark_around_liberation }
+		x = 23
+		y = 1
+		cost = 5
+		search_filters = {  }
+
+		completion_reward = {
+			custom_effect_tooltip = kot_purchase_peltas_tooltip
+			hidden_effect = {
+				create_equipment_variant = {
+					name = "Enforcer-class Pelta"
+					type = ship_hull_cruiser_1
+					name_group = KOT_DD_HISTORICAL
+					model="REB_light_cruiser_0_entity"
+					parent_version = 0
+					modules = {
+						fixed_ship_battery_slot = ship_light_medium_battery_1
+						fixed_ship_anti_air_slot = ship_anti_air_2
+						fixed_ship_fire_control_system_slot = ship_fire_control_system_0
+						fixed_ship_radar_slot = empty
+						fixed_ship_engine_slot = cruiser_ship_engine_2
+						fixed_ship_armor_slot = ship_armor_cruiser_1
+						front_1_custom_slot = empty
+						mid_1_custom_slot = ship_torpedo_1
+						mid_2_custom_slot = ship_airplane_launcher_1
+						rear_1_custom_slot = ship_light_medium_battery_2
+					}
+					obsolete = yes
+				}
+				create_ship = {
+					type = ship_hull_cruiser_1
+					equipment_variant = "Enforcer-class Pelta"
+					model="REB_light_cruiser_0_entity"
+					creator = ROOT
+					name = "Justiciar"
+				}
+				create_ship = {
+					type = ship_hull_cruiser_1
+					equipment_variant = "Enforcer-class Pelta"
+					model="REB_light_cruiser_0_entity"
+					creator = ROOT
+					name = "Democracy"
+				}
+			}
+		}
+	}
+
+	focus = {
+		id = kot_repair_ukios_dockyard
+		icon = GFX_goal_generic_dockyard
+		prerequisite = { focus = kot_bulwark_around_liberation }
+
+		relative_position_id = kot_bulwark_around_liberation
+		x = 0
+		y = 1
+		cost = 7
+		search_filters = {  }
+		
+		available = {
+			controls_state = 195
+		}
+		completion_reward = {
+			every_state = {
+				limit = {
+					state = 195
+				}
+				BUILD_FACTORIES_DOCKYARD_2_STATE_DECMOD = yes
+			}
+		}
+	}
+
+	focus = {
+		id = kot_retrofitted_freighters
+		icon = GFX_goal_generic_vcx_100
+		prerequisite = { focus = kot_purchase_peltas }
+		x = 22
+		y = 2
+		cost = 6
+		search_filters = { FOCUS_FILTER_NAVY_XP FOCUS_FILTER_RESEARCH }
+
+		completion_reward = {
+			navy_experience = 15
+			if = {
+				limit = {
+					has_dlc = "Man the Guns"
+				}
+				add_tech_bonus = {
+					name = kot_retrofitted_freighters
+					bonus = 0.5
+					ahead_reduction = 2
+					uses = 2
+					category = asw_tech
+				}	
+			}
+		}
+	}
+
+	focus = {
+		id = kot_fleet_outriders
+		icon = GFX_goal_generic_rogue_shadow
+		prerequisite = { focus = kot_purchase_peltas }
+		prerequisite = { focus = kot_repair_ukios_dockyard }
+		x = 24
+		y = 2
+		cost = 6
+		search_filters = { FOCUS_FILTER_NAVY_XP }
+	
+		bypass = {
+		
+			RYL = {
+				exists = no
+			}
+		
+		}
+		
+		available = {
+			RYL = { has_completed_focus = ryl_purchase_old_ships }
+		}
+
+		completion_reward = {
+			navy_experience = 10
+			hidden_effect = {
+				create_equipment_variant = {
+					name = "YT-1300"
+					type = ship_hull_submarine_1
+					obsolete = yes
+					modules = {
+						fixed_ship_torpedo_slot = ship_torpedo_sub_1
+						fixed_ship_engine_slot = sub_ship_engine_1
+					}
+				}
+			}
+			create_ship = {
+				type = ship_hull_submarine_1
+				equipment_variant = "YT-1300"
+				creator = RYL
+			}
+			create_ship = {
+				type = ship_hull_submarine_1
+				equipment_variant = "YT-1300"
+				creator = RYL
+			}
+		}
+	}
+
+	focus = {
+		id = kot_purchase_hammerheads
+		icon = GFX_goal_generic_datapad
+		prerequisite = { focus = kot_retrofitted_freighters }
+		prerequisite = { focus = kot_fleet_outriders }
+		x = 23
+		y = 3
+		cost = 5
+		search_filters = {  }
+
+		completion_reward = {
+			custom_effect_tooltip = kot_hammerhead_purchase
+			if = {
+				limit = { has_dlc = "Man the Guns" }
+				hidden_effect = {
+					create_ship = {
+						type = ship_hull_light_2
+						equipment_variant = "Hammerhead Class"
+						creator = ALD
+					}
+					create_ship = {
+						type = ship_hull_light_2
+						equipment_variant = "Hammerhead Class"
+						creator = ALD
+					}
+					create_ship = {
+						type = ship_hull_light_2
+						equipment_variant = "Hammerhead Class"
+						creator = ALD
+					}
+					create_ship = {
+						type = ship_hull_light_2
+						equipment_variant = "Hammerhead Class"
+						creator = ALD
+					}
+				}
+			}
+		}
+	}
+		
+	focus = {
+		id = kot_fighter_command
+		icon = GFX_goal_fighter_command
+		prerequisite = { focus = kot_bulwark_around_liberation }
+		
+		relative_position_id = kot_bulwark_around_liberation
+		x = 2
+		y = 1
+		cost = 8
+		search_filters = { FOCUS_FILTER_AIR_XP }
+
+		completion_reward = {
+			air_experience = 50
+		}
+	}
+
+	focus = {
+		id = kot_independent_bomber_wings
+		icon = GFX_goal_y_wing
+		prerequisite = { focus = kot_fighter_command }
+		mutually_exclusive = { focus = kot_snubfighters_and_interceptors }
+
+		relative_position_id = kot_bulwark_around_liberation
+		x = 1
+		y = 2
+		cost = 8
+		search_filters = { FOCUS_FILTER_RESEARCH FOCUS_FILTER_AIR_XP }
+
+		completion_reward = {
+			if = {
+				limit = {
+					NOT = { has_dlc = "By Blood Alone" }
+				}
+				air_experience = 15
+				add_tech_bonus = {
+					name = kot_independent_bomber_wings
+					bonus = 1.0
+					uses = 2
+					category = cat_strategic_bomber
+					category = tactical_bomber
+				}
+			}
+			else_if = {
+				limit = {
+					has_dlc = "By Blood Alone"
+				}
+				air_experience = 15
+				add_tech_bonus = {
+					name = kot_independent_bomber_wings
+					bonus = 1.0
+					uses = 1
+					category = cat_strategic_bomber
+					category = tactical_bomber
+				}
+				add_doctrine_cost_reduction = {
+					name = kot_independent_bomber_wings #land_doc_bonus
+					cost_reduction = 0.5
+					uses = 1
+					category = air_doctrine
+				}
+			}
+		}
+	}
+
+	focus = {
+		id = kot_snubfighters_and_interceptors
+		icon = GFX_goal_x_wing
+		prerequisite = { focus = kot_fighter_command }
+		mutually_exclusive = { focus = kot_independent_bomber_wings }
+
+		relative_position_id = kot_bulwark_around_liberation
+		x = 3
+		y = 2
+		cost = 8
+		search_filters = { FOCUS_FILTER_RESEARCH }
+
+		completion_reward = {
+			add_tech_bonus = {
+				bonus = 0.50
+				uses = 2
+				category = light_fighter
+			}
+		}
+	}
+
+	focus = {
+		id = kot_second_steergard_raid
+		icon = GFX_goal_mobile_hangers
+		prerequisite = { focus = kot_snubfighters_and_interceptors focus = kot_independent_bomber_wings }
+	
+		relative_position_id = kot_bulwark_around_liberation
+		x = 2
+		y = 3
+		cost = 8
+		search_filters = {  }
+
+		completion_reward = {
+			air_experience = 50
+			if = {
+				limit = { has_dlc = "By Blood Alone" }
+				add_equipment_to_stockpile = {
+					type = small_plane_airframe_1
+					variant_name = "A-wing"
+					amount = 200
+					producer = KOT
+				}
+			}
+			else = {
+				add_equipment_to_stockpile = {
+					type = fighter_equipment_1
+					amount = 200
+					producer = KOT
+				}
+			}
+		}
+	}
+
+	focus = {
+		id = kot_first_rebel_fleet
+		icon = GFX_goal_kota_first_fleet
+		prerequisite = { focus = kot_second_steergard_raid }
+		prerequisite = { focus = kot_purchase_hammerheads }
+		x = 25
+		y = 4
+		cost = 8
+		search_filters = { FOCUS_FILTER_NAVY_XP }
+
+		completion_reward = {
+			#add_ideas = kot_first_rebel_fleet_idea
+			navy_experience = 25
+		}
+	}
+	
+	############
+	# RIM TREE #
+	############
+	
+	focus = {
+		id = kot_rebuilding_rim
+		icon = GFX_goal_rebuilding_the_rim
+		x = 35
+		y = 0
+		cost = 2
+		search_filters = { FOCUS_FILTER_STABILITY }
+		
+		available = {
+			has_completed_focus = kot_local_strategy
+		}
+		
+		completion_reward = {
+			add_political_power = 50
+			add_stability = 0.05
+		}
+	}
+	
+	focus = {
+		id = kot_planetary_survey_division
+		icon = GFX_goal_generic_datapad
+		x = -5
+		y = 1
+		cost = 8
+		search_filters = {  }
+		
+		prerequisite = { focus = kot_rebuilding_rim }
+		relative_position_id = kot_rebuilding_rim
+
+		completion_reward = {
+			add_ideas = {
+				planetary_survey_division
+			}
+		}
+	}
+	
+	focus = {
+		id = kot_recycling_kamino
+		icon = GFX_goal_generic_hands_together
+		x = -3
+		y = 1
+		cost = 8
+		search_filters = { FOCUS_FILTER_MANPOWER FOCUS_FILTER_INDUSTRY }
+		
+		available = {
+			controls_state = 149
+			controls_state = 150
+			controls_state = 151
+			controls_state = 152
+			controls_state = 220
+			controls_state = 221
+			controls_state = 222
+		}
+		
+		prerequisite = { focus = kot_rebuilding_rim }
+		relative_position_id = kot_rebuilding_rim
+
+		completion_reward = {
+			every_state = {
+				limit = {
+					or = {
+						state = 149
+						state = 150
+						state = 151
+						state = 152
+						state = 220
+						state = 221
+						state = 222
+					}
+				}
+				add_manpower = 3000
+				BUILD_FACTORIES_CIVILIAN_1_STATE_DECMOD = yes
+				hidden_effect = {
+					remove_claim_by = KOT
+				}
+			}
+		}
+	}
+	
+	focus = {
+		id = kot_foothold_rothana
+		icon = GFX_goal_rothana_foothold
+		x = -1
+		y = 1
+		cost = 8
+		search_filters = { FOCUS_FILTER_MANPOWER FOCUS_FILTER_INDUSTRY }
+		
+		available = {
+			controls_state = 52
+		}
+		
+		prerequisite = { focus = kot_rebuilding_rim }
+		relative_position_id = kot_rebuilding_rim
+
+		completion_reward = {
+			52 = {
+				add_extra_state_shared_building_slots = 4
+				add_core_of = KOT
+			}
+		}
+	}
+	
+	focus = {
+		id = kot_ukio_development
+		icon = GFX_goal_industry_wrench1
+		x = 1
+		y = 1
+		cost = 8
+		search_filters = { FOCUS_FILTER_INDUSTRY }
+		
+		available = {
+			controls_state = 195
+		}
+		
+		prerequisite = { focus = kot_rebuilding_rim }
+		relative_position_id = kot_rebuilding_rim
+
+		completion_reward = {
+			every_state = {
+				limit = {
+					or = {
+						state = 195
+					}
+				}
+				BUILD_FACTORIES_MILITARY_2_STATE_DECMOD = yes
+			}
+		}
+	}
+	
+	focus = {
+		id = kot_manaan_surface_industry
+		icon = GFX_goal_industry_factory1
+		x = 3
+		y = 1
+		cost = 10
+		search_filters = { FOCUS_FILTER_INDUSTRY }
+		
+		available = {
+			OR = {
+				MAA = {
+					all_core_state = {
+						is_fully_controlled_by = KOT
+					}
+				}
+				MAA = {
+					is_puppet_of = KOT
+				}
+			}
+		}
+		
+		prerequisite = { focus = kot_rebuilding_rim }
+		relative_position_id = kot_rebuilding_rim
+
+		completion_reward = {
+			random_owned_Controlled_state = {
+				limit = {
+					OR = {
+						state = 227
+						state = 226
+						state = 225
+						state = 224
+						state = 223
+					}
+				}
+				BUILD_FACTORIES_CIVILIAN_1_STATE_DECMOD = yes
+			}
+			random_owned_Controlled_state = {
+				limit = {
+					OR = {
+						state = 227
+						state = 226
+						state = 225
+						state = 224
+						state = 223
+					}
+				}
+				BUILD_FACTORIES_CIVILIAN_1_STATE_DECMOD = yes
+			}
+			random_owned_Controlled_state = {
+				limit = {
+					OR = {
+						state = 227
+						state = 226
+						state = 225
+						state = 224
+						state = 223
+					}
+				}
+				BUILD_FACTORIES_MILITARY_1_STATE_DECMOD = yes
+			}
+			random_owned_Controlled_state = {
+				limit = {
+					OR = {
+						state = 227
+						state = 226
+						state = 225
+						state = 224
+						state = 223
+					}
+				}
+				BUILD_FACTORIES_MILITARY_1_STATE_DECMOD = yes
+			}
+		}
+	}
+	
+	focus = {
+		id = kot_kaminoan_migration_project
+		icon = GFX_goal_kaminoan_migration_project
+		x = -4
+		y = 2
+		cost = 16
+		search_filters = { FOCUS_FILTER_MANPOWER FOCUS_FILTER_POLITICAL }
+		
+		prerequisite = { focus = kot_recycling_kamino }
+		relative_position_id = kot_rebuilding_rim
+		
+		available = {
+			custom_trigger_tooltip = {
+				tooltip  = kamino_migration_tt
+				has_country_flag = kota_kamino_commonwealth_flag
+				controls_state = 149
+				controls_state = 150
+				controls_state = 151
+				controls_state = 152
+				controls_state = 220
+				controls_state = 221
+				controls_state = 222
+			}
+		}
+
+		completion_reward = {
+			149 = { add_extra_state_shared_building_slots = 2 }
+			
+			add_stability = 0.1
+			every_state = {
+				limit = {
+					or = {
+						state = 149
+						state = 150
+						state = 151
+						state = 152
+						state = 220
+						state = 221
+						state = 222
+					}
+				}
+				add_manpower = 7500
+			}
+			
+		}
+	}
+	
+	focus = {
+		id = kot_rothana_ships
+		icon = GFX_goal_rothana_shipyards
+		x = -2
+		y = 2
+		cost = 8
+		search_filters = { FOCUS_FILTER_INDUSTRY }
+		
+		available = {
+			controls_state = 52
+		}
+		
+		prerequisite = { focus = kot_foothold_rothana }
+		mutually_exclusive = { focus = kot_rothana_factories }
+		relative_position_id = kot_rebuilding_rim
+
+		completion_reward = {
+			every_state = {
+				limit = {
+					state = 52
+				}
+				BUILD_FACTORIES_DOCKYARD_3_STATE_DECMOD = yes
+			}
+		}
+	}
+	
+	focus = {
+		id = kot_rothana_factories
+		icon = GFX_goal_rothana_factories
+		x = 0
+		y = 2
+		cost = 8
+		search_filters = { FOCUS_FILTER_INDUSTRY }
+		
+		available = {
+			controls_state = 52
+		}
+		
+		prerequisite = { focus = kot_foothold_rothana }
+		mutually_exclusive = { focus = kot_rothana_ships }
+		relative_position_id = kot_rebuilding_rim
+
+		completion_reward = {
+			52 = {
+				add_extra_state_shared_building_slots = 3
+				add_building_construction = {
+					type = arms_factory
+					level = 2
+					instant_build = yes
+				}
+				add_building_construction = {
+					type = industrial_complex
+					level = 1
+					instant_build = yes
+				}
+			}
+		}
+	}
+	
+	focus = {
+		id = kot_hire_shipbuilders
+		icon = GFX_goal_generic_dockyard
+		x = -1
+		y = 3
+		cost = 4
+		search_filters = { FOCUS_FILTER_INDUSTRY }
+		
+		available = {
+			controls_state = 52
+		}
+		
+		prerequisite = { focus = kot_rothana_factories focus = kot_rothana_ships }
+		relative_position_id = kot_rebuilding_rim
+		
+		available = {
+			
+		}
+
+		completion_reward = {
+			remove_ideas = {
+				understaffed_naval_production
+			}
+		}
+	}
+	
+	focus = {
+		id = kot_kamino_simulation_training
+		icon = GFX_goal_kota_militia_helmet
+		x = -1
+		y = 1
+		cost = 8
+		prerequisite = { focus = kot_kaminoan_migration_project}
+		mutually_exclusive = { focus = kot_revitalise_cloning_facilities}
+		search_filters = { FOCUS_FILTER_RESEARCH }
+		relative_position_id = kot_kaminoan_migration_project
+		
+		available = {
+		}
+		
+		available = {
+			
+		}
+
+		completion_reward = {
+			every_country_division = {
+				add_divisional_commander_xp = 100
+			}
+			add_ideas = kaminoan_simulators_idea
+		}
+	}
+	
+	focus = {
+		id = kot_revitalise_cloning_facilities
+		icon = GFX_goal_p1_clone_helmet
+		x = 1
+		y = 1
+		cost = 8
+		prerequisite = { focus = kot_kaminoan_migration_project }
+		mutually_exclusive = { focus = kot_kamino_simulation_training}
+		search_filters = { FOCUS_FILTER_RESEARCH }
+		relative_position_id = kot_kaminoan_migration_project
+		
+		available = {
+		}
+		
+		available = {
+			
+		}
+
+		completion_reward = {
+			hidden_effect = {
+				add_ideas = KOT_limited_cloning
+			}
+			custom_effect_tooltip = cloning_facilities_straight_up_turned_on_tt
+			if = {
+				limit = {
+					KOT_rahm_kota = {
+						is_country_leader = yes
+					}
+				}
+				set_country_flag = cloning_facilities_are_straight_up_online
+				custom_effect_tooltip = rahm_kota_straight_up_angry_tt
+				add_ideas = kota_hates_cloning
+				custom_effect_tooltip = rahm_kota_straight_up_angry_pt2_tt
+			}
+			division_template = {
+				name = "Clone Legion"
+		
+				is_locked = yes
+			
+				division_names_group = KOT_CLO_divs
+
+				regiments = {
+					clonetrooper = { x = 0 y = 0 }
+					clonetrooper = { x = 0 y = 1 }
+					clonetrooper = { x = 0 y = 2 }
+					clonetrooper = { x = 0 y = 3 }
+					#
+					clonetrooper = { x = 1 y = 0 }
+					clonetrooper = { x = 1 y = 1 }
+					clonetrooper = { x = 1 y = 2 }
+					clonetrooper = { x = 1 y = 3 }
+					#
+					clonetrooper = { x = 2 y = 0 }
+					clonetrooper = { x = 2 y = 1 }
+					clonetrooper = { x = 2 y = 2 }
+					clonetrooper = { x = 2 y = 3 }
+				}
+			}
+			set_variable = { KOT_let_me_out_of_the_valajail = 1 }
+			set_variable = { KOT_cloning_effects_display_variable = 5 }
+		}
+	}
+	
+	focus = {
+		id = kot_kaminoan_researchers
+		icon = GFX_goal_enlist_kamino_scientists
+		x = -4
+		y = 4
+		cost = 8
+		prerequisite = { focus = kot_revitalise_cloning_facilities focus = kot_kamino_simulation_training }
+		search_filters = { FOCUS_FILTER_RESEARCH }
+		relative_position_id = kot_rebuilding_rim
+
+		completion_reward = {
+			add_research_slot = 1
+			add_tech_bonus = {
+				bonus = 0.5
+				uses = 1
+				category = infantry_weapons
+			}
+			add_tech_bonus = {
+				bonus = 0.5
+				uses = 1
+				category = air_equipment
+			}
+			add_tech_bonus = {
+				bonus = 0.5
+				uses = 1
+				category = naval_equipment
+			}
+		}
+	}
+	
+	focus = {
+		id = kot_ending_the_crisis
+		icon = GFX_goal_generic_datapad
+		x = -1
+		y = 4
+		cost = 8
+		search_filters = { FOCUS_FILTER_MANPOWER FOCUS_FILTER_ANNEXATION }
+		
+		prerequisite = { focus = kot_hire_shipbuilders }
+		available = {
+			OR = {
+				has_completed_focus = kot_remnants_of_republic
+				has_completed_focus = kot_lone_jedi
+			}
+		}
+		relative_position_id = kot_rebuilding_rim
+
+		completion_reward = {
+			remove_ideas = {
+				underqualified_research_personnel
+			}
+			custom_effect_tooltip = generic_skip_one_line_tt
+			add_ideas = kota_endured_the_tyranny
+			add_manpower = 10000
+		}
+	}
+}

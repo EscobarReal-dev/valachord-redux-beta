@@ -1,0 +1,44 @@
+lightsaber_decision_cat = {
+	icon = GFX_Decision_Category_Icon_Kyber
+	picture = GFX_decision_category_temple
+	allowed = {
+	}
+	available = {
+		any_unit_leader = {
+			OR = {
+				has_character_flag = completed_feat
+			}
+			NOT = {
+				OR = {
+					has_trait = blue_lightsaber
+					has_trait = green_lightsaber
+					has_trait = yellow_lightsaber
+					has_trait = magenta_lightsaber
+					has_trait = red_lightsaber
+					has_trait = darksaber
+				}
+			}
+		}
+		NOT = {
+			has_country_flag = lightsaber_mission
+			has_global_flag = any_lightsaber_mission
+		}
+	}
+	priority = 10
+	visible = {
+		any_unit_leader = {
+			has_trait = force_sensitive
+			NOT = {
+				OR = {
+					has_trait = blue_lightsaber
+					has_trait = green_lightsaber
+					has_trait = yellow_lightsaber
+					has_trait = magenta_lightsaber
+					has_trait = red_lightsaber
+					has_trait = darksaber
+				}
+			}
+		}
+	}
+	visible_when_empty = yes
+}

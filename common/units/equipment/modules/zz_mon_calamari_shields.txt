@@ -1,0 +1,29 @@
+# mesmos numeros do ship_armor_shbb, mas com custo +15%; liberado so pela tech mon_calamari_shields_tech
+equipment_modules = {
+	ship_armor_mon_calamari_shields = {
+		abbreviation = "smc"
+		category = ship_heavy_armor
+		gfx = ship_armor_thick_3
+		
+		multiply_stats = {
+			build_cost_ic = 0.15
+			naval_speed = -0.12
+			max_strength = 0.1
+		}
+		build_cost_resources = {
+			steel = 2
+			chromium = 1
+		}
+		add_stats = {
+			armor_value = 55
+			naval_torpedo_enemy_critical_chance_factor = -0.25
+			naval_torpedo_damage_reduction_factor = 0.25
+		}
+		dismantle_cost_ic = 820
+		can_convert_from = {
+			module_category = ship_heavy_armor
+			convert_cost_ic = 820
+		}
+		
+	}
+}

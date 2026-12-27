@@ -1,0 +1,21 @@
+state={
+	id=125
+	name="STATE_125"
+	provinces={
+		27 255 357 413 617 724 1233 1236 1239 1247 1253 
+	}
+	history = {
+		owner = ORA
+		buildings = {
+			infrastructure = 2
+			413 = {
+				naval_base = 3
+				coastal_bunker = 2
+			}
+		}
+		victory_points = { 413 5 }
+	}
+	manpower=4327
+	state_category=enclave
+	buildings_max_level_factor=1.000
+}

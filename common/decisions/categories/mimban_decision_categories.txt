@@ -1,0 +1,19 @@
+imperial_withdrawal = {
+	
+	icon = GFX_Decision_Category_Icon_ISD
+	picture = GFX_decision_category_kamino_strategy
+	priority = 10
+	allowed = {
+		OR = {
+			tag = MIM
+			tag = EMP
+			tag = ORA
+			tag = RYL
+		}
+	}
+	visible = {
+		MIM = {
+			has_country_flag = countdown_began
+		}
+	}
+}

@@ -1,0 +1,89 @@
+﻿l_english:
+ #focuses
+
+ RYE_lesbian_moff:0 "The Hedonistic Moff"
+ RYE_cooperation_with_the_hutts:0 "Cooperation with the Hutts"
+ RYE_cooperation_with_the_hutts_desc:0 "Moff Mors has a long-standing relationship with the Hutt Cartel, and our dealings with the Hutts are beneficial to both parties. Although dealing with the Cartel is forbidden by the Grand Moff, the agreements have bolstered the strength of the Protectorate."
+ RYE_doonium_mine_investments:0 "Backing the Doonium Mines"
+ RYE_doonium_mine_investments_desc:0 "The Doonium deposits scattered across Ryloth have been essential to the power behind the Lessu Regime. To fulfill the Emperor's production quotas, we must always back the mines, no matter the cost."
+ RYE_appeal_to_grand_moff:0 "Appealing to the Grand Moff"
+ RYE_appeal_to_grand_moff_desc:0 "Grand Moff Tarkin has always been a faithful ally to the regime in Lessu. Following the Tarkin Doctrine grants us significant benefits, even if they are temporary."
+ RYE_equatorial_communications_hub:0 "Equatorial Communications Hub"
+ RYE_equatorial_communications_hub_desc:0 "The Equatorial Communications Hub handles all comms on Ryloth. This one satellite relay station offers us the perfect location to train officers in logistics and signals."
+ RYE_preserving_the_peace:0 "Compromise and Consequences"
+ RYE_preserving_the_peace_desc:0 "Ever since relations crumbled with Cham Syndulla, the stability of the regime has lessened. Compromises must be made to save face with the Twi'leks and to preserve the peace with Syndulla's Freedom Fighters."
+ RYE_crack_down_on_workers:0 "Bargain with Workers' Unions"
+ RYE_crack_down_on_workers_desc:0 "A vast majority of the Twi'leks in Lessu are employed by the Imperial Doonium Mines surrounding the city. Striking a bargain with their unions will gain us favor amongst the people."
+ RYE_christophsis_mining_investors:0 "Christoph Sector Mining Guilds"
+ RYE_christophsis_mining_investors_desc:0 "Ryloth is a resource-rich world, and the doonium is plentiful all across the planet. This resource is vital to the production of Imperial Star Destroyers, which means there are plenty of wealthy Imperialists we can coerce into depositing credits into our economy."
+ RYE_idm_research_grant:0 "IDM Research Grant"
+ RYE_idm_research_grant_desc:0 "Submitting a grant request to the Imperial Department of Military Research would prove advantageous to the modernization of our stationed garrison, and we can reap the rewards of an IDM Researcher here on Ryloth."
+ RYE_satisfy_the_sultan_of_moog:0 "Satisfying the Sultan"
+ RYE_satisfy_the_sultan_of_moog_desc:0 "The Sultan of Moog has long been a thorn in the regime's grasp over the Moog Shogai sector of Ryloth. With trouble brewing in Rhovari and Kala'uun, satisfying the Sultan would bring him into the fold."
+ RYE_smuggler_crackdown:0 "Ending the Smugglers' Runs"
+ RYE_smuggler_crackdown_desc:0 "Smugglers have been dealing with resistance cells in Rhpvaro for far too long. This directly undermines our long-term goals for Ryloth. This must cease to secure the Emperor's interests."
+ RYE_pay_off_traders:0 "Pay Opportunistic Traders Off"
+ RYE_lessu_stormtrooper_batallions:0 "Anti-Insurgent Stormtrooper Batallions"
+ RYE_selling_doonium_mines_output:0 "Foreign Privatization of Mines"
+ RYE_selling_doonium_mines_output_desc:0 "Allowing for the privatization of mines by upstanding citizens of the Empire will reduce how far we must stretch our credits to fund them, providing us a new level of stability, resource growth, and manpower to be deployed at other stations."
+ RYE_prioritize_home_defense:0 "Preserving the Protectorate"
+ RYE_galus_sector_protectorate:0 "Pacifying the Galus Sector"
+ RYE_rylothian_starfighter_modifications:0 "Finalize Prototype Starfighters"
+ RYE_crush_the_empires_foes:0 "Indiscriminate War Against Anti-Imperials"
+ #eating scarif bits
+ RYE_lessu_stormtrooper_academy:0 "Lessu Stormtrooper Academy"
+ RYE_education_imperial_warfare:0 "Imperial Military Academic Centers"
+ RYE_itt_deployment_strategies:0 "ITT Deployment Strategies"
+ RYE_support_divisions:0 "Support Divisions"
+ RYE_youth_training_program:0 "Lessu Academy Youth Program"
+ RYE_artillery_focused_support:0 "Artillery Focused Support"
+ RYE_troop_weapon_shipments:0 "Weapon Shipments for Troopers"
+ RYE_all_terrain_walker_support:0 "All Terrain Walker Support"
+ RYE_dispatch_atat:0 "Request the Dispatch of AT-ATs"
+ RYE_domestic_military_complex:0 "Domestic Military Complex"
+ RYE_galus_sector_defense_fleet:0 "Galus Sector Defense Fleet"
+ RYE_repair_local_dockyard:0 "Refurbishing the Dockyards"
+ RYE_cruiser_effort:0 "Cruiser Modernization Effort"
+ RYE_lessons_of_trade_interdiciton:0 "Lessons of Trade Interdiction"
+ RYE_the_liberator:0 "The Liberator"
+ RYE_arquiten_class_reinforcements:0 "Arquiten Class Reinforcements"
+ RYE_light_fighter_defense:0 "Light Fighter Defense"
+ RYE_orbital_patrol_fleet:0 "Orbital Patrol Fleet"
+ RYE_follow_tarkin_doctorine:0 "Following the Tarkin Doctrine"
+ RYE_indiscriminate_warfare:0 "Indiscriminate Warfare Against Rebellions"
+ RYE_reappoint_mors:0 "Re-Appointing Mors"
+ RYE_bolster_the_stormtrooper_battalions:0 "Bolster the Stormtroopers"
+ RYE_securing_ferrix:0 "Securing Eastern Morlana"
+ RYE_securing_preox_morlana:0 "Securing Preox Morlana"
+ RYE_hutt_corruption:0 "Hutt Corruption"
+ RYE_non_native_population:0 "Non-Native Population"
+ RYE_non_native_population_ii:0 "Twi'lek Auxiliaries"
+ RYE_doonium_mine_quotas:0 "Doonium Mine Quotas"
+ RYE_doonium_mine_quotas_ii:0 "Privatized Doonium Mine"
+ #Focus descriptions
+ 
+ #Decisions and Categories
+ 
+ #Custom effect tooltips
+ satisfy_the_sultan_of_moog:0 "Appeasing §YSultan Moogai Khan§! secures his clan's support for our regime!"
+ smuggler_crackdown:0 "Ends the smuggler operation on Ryloth and blocks (§Y[RYL.GetNameWithFlag]§!) the Freedom Fighters' §YSmuggling Decisions§!"
+ buy_rye_ships:0 "In exchange for further privatization of the Doonium mines, (§Y[HUT.GetNameWithFlag]§!) and (§Y[EMP.GetNameWithFlag]§!) will be incentivized to bolster (§Y[RYE.GetNameWithFlag]§!)'s hold on Ryloth "
+ rye_rylothian_starfighters:0 "(§Y[EMP.GetNameWithFlag]§!) has seen fit to allow Rylothian engineers to fabricate prototype §YTIE fighters§!. Upon completion, a fleet of TIEs will be delivered along with the plans to continue fabricating more."
+ idm_researcher_support:0 "A research grant from the §YImperial Department of Military Research§! has brought us an armaments expert: §YTol Sivron§!!"
+ #Trigger Tooltips
+
+ #Focus Filters
+
+ #Balance of Power
+
+ #Custom Decision Costs
+ 
+ #Events
+ ryloth.16.t:0 "Ryloth Asks for Ferrix"
+ ryloth.17.t:0 "Ryloth Asks for Morlana"
+ ryloth.18.t:0 "Palpatine Says Yes"
+ ryloth.19.t:0 "Palpatine Says No"
+ #World Tension
+
+ #Bounty Hunter System
+ 

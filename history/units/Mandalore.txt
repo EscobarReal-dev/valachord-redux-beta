@@ -1,0 +1,177 @@
+division_template = {
+	name = "Stormtrooper Legion"
+
+	regiments = {
+		stormtrooper = { x = 0 y = 0 }
+		stormtrooper = { x = 0 y = 1 }
+		stormtrooper = { x = 0 y = 2 }
+		stormtrooper = { x = 1 y = 0 }
+		stormtrooper = { x = 1 y = 1 }
+		stormtrooper = { x = 1 y = 2 }
+		stormtrooper = { x = 2 y = 0 }
+	}
+	support = {
+		engineer = { x = 0 y = 0}
+	}
+	is_locked = yes
+}
+division_template = {
+	name = "Supercommando Legion"
+
+	regiments = {
+		super_commando = { x = 0 y = 0 }
+		super_commando = { x = 0 y = 1 }
+		super_commando = { x = 0 y = 2 }
+		super_commando = { x = 1 y = 0 }
+		super_commando = { x = 1 y = 1 }
+		super_commando = { x = 1 y = 2 }
+	}
+	support = {
+		engineer = { x = 0 y = 0}
+	}
+}
+division_template = {
+	name = "Security Brigade"
+
+	regiments = {
+		infantry = { x = 0 y = 0 }
+		infantry = { x = 0 y = 1 }
+		infantry = { x = 0 y = 2 }
+		infantry = { x = 1 y = 0 }
+		infantry = { x = 1 y = 1 }
+		infantry = { x = 1 y = 2 }
+	}
+}
+division_template = {
+	name = "Police Group"
+
+	regiments = {
+		militia = { x = 0 y = 0 }
+		militia = { x = 0 y = 1 }
+		militia = { x = 0 y = 2 }
+		militia = { x = 1 y = 0 }
+		militia = { x = 1 y = 1 }
+	}
+}
+units = {
+	division= {
+		name = "822nd Stormtrooper Legion"
+		location = 1140
+		division_template = "Stormtrooper Legion"
+		start_experience_factor = 0.8
+		start_equipment_factor = 1.0
+	}
+	division= {
+		name = "Sundari Security Brigade"
+		location = 1140
+		division_template = "Security Brigade"
+		start_experience_factor = 0.3
+		start_equipment_factor = 1.0
+	}
+	division= {
+		name = "Enceri Security Brigade"
+		location = 662
+		division_template = "Security Brigade"
+		start_experience_factor = 0.3
+		start_equipment_factor = 1.0
+	}
+	division= {
+		name = "Bralsin Security Brigade"
+		location = 190
+		division_template = "Security Brigade"
+		start_experience_factor = 0.3
+		start_equipment_factor = 1.0
+	}
+	division= {
+		name = "Norg Bral Security Brigade"
+		location = 338
+		division_template = "Security Brigade"
+		start_experience_factor = 0.3
+		start_equipment_factor = 1.0
+	}
+	division= {
+		name = "Saxon Commando Legion"
+		location = 338
+		division_template = "Supercommando Legion"
+		start_experience_factor = 0.75
+		start_equipment_factor = 1.0
+	}
+	division= {
+		name = "Shuror Security Brigade"
+		location = 444
+		division_template = "Security Brigade"
+		start_experience_factor = 0.3
+		start_equipment_factor = 1.0
+	}
+	division= {
+		name = "Keldabe Security Brigade"
+		location = 675
+		division_template = "Security Brigade"
+		start_experience_factor = 0.3
+		start_equipment_factor = 1.0
+	}
+	division= {
+		name = "Ronion Security Brigade"
+		location = 1026
+		division_template = "Security Brigade"
+		start_experience_factor = 0.3
+		start_equipment_factor = 1.0
+	}
+	division= {
+		name = "Railcrawler Inspector Group"
+		location = 1148
+		division_template = "Police Group"
+		start_experience_factor = 0.1
+		start_equipment_factor = 0.5
+	}
+	division= {
+		name = "Railcrawler Inspector Group"
+		location = 1148
+		division_template = "Police Group"
+		start_experience_factor = 0.1
+		start_equipment_factor = 0.5
+	}
+	division= {
+		name = "Bralsin Lawmen Group"
+		location = 190
+		division_template = "Police Group"
+		start_experience_factor = 0.1
+		start_equipment_factor = 0.5
+	}
+	division= {
+		name = "Lower Patrol Group"
+		location = 190
+		division_template = "Police Group"
+		start_experience_factor = 0.1
+		start_equipment_factor = 0.5
+	}
+	division= {
+		name = "Upper Patrol Group"
+		location = 334
+		division_template = "Police Group"
+		start_experience_factor = 0.1
+		start_equipment_factor = 0.5
+	}
+}
+
+instant_effect = {
+	add_equipment_production = {
+		equipment = {
+			type = infantry_equipment_0
+			creator = "MDP"
+		}
+		requested_factories = 2
+		progress = 0.1
+		efficiency = 50
+	}
+	
+	add_equipment_production = {
+		equipment = {
+			type = support_equipment_1
+			creator = "MDP"
+		}
+		requested_factories = 1
+		progress = 0.1
+		efficiency = 50
+	}
+}

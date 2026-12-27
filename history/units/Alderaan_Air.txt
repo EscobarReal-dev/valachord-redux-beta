@@ -1,0 +1,14 @@
+air_wings = {
+	91 = {
+		fighter_equipment_1 =  {
+			owner = "ALD" 
+			amount = 100
+		}
+		name = "Royal Security Squadron"
+		strat_bomber_equipment_1 =  {
+			owner = "ALD" 
+			amount = 100
+		}
+		name = "Interdiction Squadron"
+	}
+}

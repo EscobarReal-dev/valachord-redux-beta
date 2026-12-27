@@ -1,0 +1,1318 @@
+ideas = {
+	
+	country = {
+		hidden_base = {
+			allowed = {
+				always = no
+			}
+			
+			allowed_civil_war = {
+				always = no
+			}
+			
+			removal_cost = -1
+			
+			picture = hidden_base
+			
+			modifier = {
+				custom_modifier_tooltip = hidden_base_tt
+			}
+		}
+		#Mon Mothma Ideas START
+		REB_rebllion_from_within = {
+			name = REB_rebllion_from_within
+		
+			allowed = {
+				always = no
+			}
+			
+			allowed_civil_war = {
+				always = no
+			}
+			
+			removal_cost = -1
+			
+			picture = local_population_law
+			
+			modifier = {
+				political_power_factor = 0.1
+				stability_factor = 0.05
+			}
+			
+		}
+		REB_alliance_sabotuers = {
+			name = REB_alliance_sabotuers
+		
+			allowed = {
+				always = no
+			}
+			
+			allowed_civil_war = {
+				always = no
+			}
+			
+			removal_cost = -1
+			
+			picture = local_population_law
+			
+			modifier = {
+				special_forces_cap = 0.1
+			}
+			
+		}
+		REB_alliance_sabotuers_ii = {
+			name = REB_alliance_sabotuers
+		
+			allowed = {
+				always = no
+			}
+			
+			allowed_civil_war = {
+				always = no
+			}
+			
+			removal_cost = -1
+			
+			picture = local_population_law
+			
+			modifier = {
+				special_forces_cap = 0.1
+				decryption_factor = 0.1
+			}
+		}
+		REB_alliance_sabotuers_ii_lar = {
+			name = REB_alliance_sabotuers
+		
+			allowed = {
+				always = no
+			}
+			
+			allowed_civil_war = {
+				always = no
+			}
+			
+			removal_cost = -1
+			
+			picture = local_population_law
+			
+			modifier = {
+				special_forces_cap = 0.1
+				civilian_intel_factor = 0.05
+				army_intel_factor = 0.05
+				navy_intel_factor = 0.05
+			}
+		}
+		REB_alliance_support_council = {
+			name = REB_alliance_support_council
+		
+			allowed = {
+				always = no
+			}
+			
+			allowed_civil_war = {
+				always = no
+			}
+			
+			removal_cost = -1
+			
+			picture = senate_laurel
+			
+			modifier = {
+				attrition = -0.1
+			}
+			equipment_bonus = {
+				support_equipment = {
+					build_cost_ic = -0.1 instant = yes
+				}
+			}
+		}
+		REB_alliance_support_council_ii = {
+			name = REB_alliance_support_council
+		
+			allowed = {
+				always = no
+			}
+			
+			allowed_civil_war = {
+				always = no
+			}
+			
+			removal_cost = -1
+			
+			picture = senate_laurel
+			
+			modifier = {
+				attrition = -0.1
+				supply_factor = 0.2
+				supply_consumption_factor = -0.2
+			}
+			equipment_bonus = {
+				support_equipment = {
+					build_cost_ic = -0.1 instant = yes
+				}
+			}
+		}
+		REB_cultivating_a_rebellion = {
+			name = REB_cultivating_a_rebellion
+		
+			allowed = {
+				always = no
+			}
+			
+			allowed_civil_war = {
+				always = no
+			}
+			
+			removal_cost = -1
+			
+			picture = local_population_law
+			
+			modifier = {
+				political_power_factor = 0.1
+				stability_factor = 0.05
+				intel_network_gain_factor = 0.1
+				intel_from_operatives_factor = 0.1
+			}
+		}
+		REB_bothan_spies = {
+			name = REB_bothan_spies
+		
+			allowed = {
+				always = no
+			}
+			
+			allowed_civil_war = {
+				always = no
+			}
+			
+			removal_cost = -1
+			
+			picture = bothan_spies
+			
+			modifier = {
+				decryption_factor = 0.25
+			}
+		}
+		REB_bothan_spies_lar = {
+			name = REB_bothan_spies
+		
+			allowed = {
+				always = no
+			}
+			
+			allowed_civil_war = {
+				always = no
+			}
+			
+			removal_cost = -1
+			
+			picture = bothan_spies
+			
+			modifier = {
+				navy_intel_factor = 0.25
+				decryption_power_factor = 0.25
+				intel_network_gain_factor = 0.25
+			}
+		}
+		REB_the_alliance_fleet = {
+			name = REB_the_alliance_fleet
+		
+			allowed = {
+				always = no
+			}
+			
+			allowed_civil_war = {
+				always = no
+			}
+			
+			removal_cost = -1
+			
+			picture = local_population_law
+			
+			modifier = {
+				navy_carrier_air_agility_factor = 0.1
+				navy_carrier_air_attack_factor = 0.1
+				navy_carrier_air_targetting_factor = 0.1
+				navy_max_range_factor = 0.1
+				naval_morale_factor = 0.1
+			}
+		}
+		#Mon Mothma Ideas END
+		
+		#Organa START
+		REB_expanding_the_movement = {
+			name = REB_expanding_the_movement
+		
+			allowed = {
+				always = no
+			}
+			
+			allowed_civil_war = {
+				always = no
+			}
+			
+			removal_cost = -1
+			
+			picture = rebel_ring
+			
+			modifier = {
+				foreign_subversive_activites = -0.25
+				subversive_activites_upkeep = -0.5
+			}
+		}
+		
+		REB_duro_volunteers = {
+			name = REB_duro_volunteers
+		
+			allowed = {
+				always = no
+			}
+			
+			allowed_civil_war = {
+				always = no
+			}
+			
+			removal_cost = -1
+			
+			picture = duro_volunteers
+			
+			modifier = {
+				air_ace_generation_chance_factor = 0.25
+			}
+		}
+		
+		REB_propaganda_and_recruitment_efforts = {
+			name = REB_expanding_the_movement
+		
+			allowed = {
+				always = no
+			}
+			
+			allowed_civil_war = {
+				always = no
+			}
+			
+			removal_cost = -1
+			
+			picture = local_population_law
+			
+			modifier = {
+				foreign_subversive_activites = -0.25
+				subversive_activites_upkeep = -0.5
+				war_support_factor = 0.05
+				weekly_manpower = 500
+			}
+		}
+		
+		REB_insurgent_networks = {
+			name = REB_expanding_the_movement
+		
+			allowed = {
+				always = no
+			}
+			
+			allowed_civil_war = {
+				always = no
+			}
+			
+			removal_cost = -1
+			
+			picture = rebel_insurgents
+			
+			modifier = {
+				foreign_subversive_activites = -0.25
+				subversive_activites_upkeep = -0.5
+				war_support_factor = 0.05
+				weekly_manpower = 500
+				resistance_growth_on_our_occupied_states = 0.25
+				resistance_damage_to_garrison_on_our_occupied_states = 0.25
+			}
+		}
+		
+		REB_liberation_call_idea = {
+			name = REB_liberation_call
+		
+			allowed = {
+				always = no
+			}
+			
+			allowed_civil_war = {
+				always = no
+			}
+			
+			removal_cost = -1
+			
+			picture = local_population_law
+			
+			modifier = {
+				resistance_growth_on_our_occupied_states = 0.5
+			}
+		}
+		
+		REB_materiel_aquisitions = {
+			name = REB_materiel_aquisitions
+		
+			allowed = {
+				always = no
+			}
+			
+			allowed_civil_war = {
+				always = no
+			}
+			
+			removal_cost = -1
+			
+			picture = steal_imperial_crates
+			
+			modifier = {
+				fuel_gain_factor = 0.2
+				local_resources_factor = 0.2
+			}
+		}
+		REB_the_alliance_army = {
+			name = REB_the_alliance_army
+		
+			allowed = {
+				always = no
+			}
+			
+			allowed_civil_war = {
+				always = no
+			}
+			
+			removal_cost = -1
+			
+			picture = the_alliance_army
+			
+			modifier = {
+				army_speed_factor = 0.1
+				cas_damage_reduction = 0.1
+				pocket_penalty = -0.1
+				coordination_bonus = 0.1
+				army_morale_factor = 0.1
+			}
+		}
+		#Organa END
+		
+		rebel_intelligence_BASE_GAME = {
+			allowed = {
+				always = no
+			}
+			
+			allowed_civil_war = {
+				always = no
+			}
+			
+			removal_cost = -1
+			
+			picture = rebel_intelligence_logo
+			
+			modifier = {
+				decryption = 2
+				encryption = 2
+			}
+		}
+		
+		rebel_manpower_debuff = {
+			allowed = {
+				always = no
+			}
+			
+			allowed_civil_war = {
+				always = no
+			}
+			
+			removal_cost = -1
+			
+			picture = rebel_officer_salute
+			
+			modifier = {
+				conscription_factor = -0.85
+			}
+		}
+		
+		send_volunteers_idea = {
+			allowed = {
+				always = no
+			}
+			
+			allowed_civil_war = {
+				always = no
+			}
+			
+			removal_cost = -1
+			
+			picture = send_volunteers
+			
+			rule = {
+				can_send_volunteers = yes
+			}
+			
+			modifier = {
+				send_volunteer_size = 4
+				send_volunteer_divisions_required = -0.9
+				send_volunteers_tension = -0.9
+			}
+		}
+		
+		bluurgalry = {
+			allowed = {
+				always = no
+			}
+			
+			allowed_civil_war = {
+				always = no
+			}
+			
+			removal_cost = -1
+			
+			picture = ryloth_freedom_fighters
+			
+			modifier = {
+				cavalry_attack_factor = 0.1
+				cavalry_defence_factor = 0.1
+			}
+		}
+		
+		low_legitimacy = {
+			allowed = {
+				always = no
+			}
+			
+			allowed_civil_war = {
+				always = no
+			}
+			
+			removal_cost = -1
+			
+			picture = reb_legitimacy_low
+			
+			modifier = {
+				political_power_factor = -0.20
+				stability_factor = -0.5
+				improve_relations_maintain_cost_factor = 0.10
+				opinion_gain_monthly_factor = -0.2
+				research_speed_factor = -0.15
+				command_power_gain_mult = -0.2
+			}
+		}
+		
+		low_legitimacy_ii = {
+			allowed = {
+				always = no
+			}
+			
+			allowed_civil_war = {
+				always = no
+			}
+			
+			name = low_legitimacy
+			
+			removal_cost = -1
+			
+			picture = reb_legitimacy_low
+			
+			modifier = {
+				political_power_factor = -0.20
+				stability_factor = -0.5
+				opinion_gain_monthly_factor = -0.2
+				research_speed_factor = -0.15
+				command_power_gain_mult = -0.2
+			}
+		}
+		
+		low_legitimacy_iii_i = {
+			allowed = {
+				always = no
+			}
+			
+			allowed_civil_war = {
+				always = no
+			}
+			
+			name = low_legitimacy
+			
+			removal_cost = -1
+			
+			picture = reb_legitimacy_low
+			
+			modifier = {
+				political_power_factor = -0.20
+				stability_factor = -0.5
+				opinion_gain_monthly_factor = -0.2
+				research_speed_factor = -0.05
+				command_power_gain_mult = -0.2
+			}
+		}
+		
+		low_legitimacy_iii_ii = {
+			allowed = {
+				always = no
+			}
+			
+			allowed_civil_war = {
+				always = no
+			}
+			
+			name = low_legitimacy
+			
+			removal_cost = -1
+			
+			picture = reb_legitimacy_med
+			
+			modifier = {
+				political_power_factor = -0.20
+				stability_factor = -0.3
+				opinion_gain_monthly_factor = -0.2
+				research_speed_factor = -0.05
+				command_power_gain_mult = -0.2
+			}
+		}
+		
+		low_legitimacy_iv_i = {
+			allowed = {
+				always = no
+			}
+			
+			allowed_civil_war = {
+				always = no
+			}
+			
+			name = low_legitimacy
+			
+			removal_cost = -1
+			
+			picture = reb_legitimacy_low
+			
+			modifier = {
+				political_power_factor = -0.20
+				stability_factor = -0.3
+				opinion_gain_monthly_factor = -0.2
+				research_speed_factor = -0.15
+				command_power_gain_mult = -0.2
+			}
+		}
+		
+		low_legitimacy_v_i = {
+			allowed = {
+				always = no
+			}
+			
+			allowed_civil_war = {
+				always = no
+			}
+			
+			name = low_legitimacy
+			
+			removal_cost = -1
+			
+			picture = reb_legitimacy_med
+			
+			modifier = {
+				political_power_factor = -0.20
+				stability_factor = -0.3
+				opinion_gain_monthly_factor = -0.1
+				research_speed_factor = -0.05
+				command_power_gain_mult = -0.1
+			}
+		}
+		
+		low_legitimacy_v_ii = {
+			allowed = {
+				always = no
+			}
+			
+			allowed_civil_war = {
+				always = no
+			}
+			
+			name = low_legitimacy
+			
+			removal_cost = -1
+			
+			picture = reb_legitimacy_med
+			
+			modifier = {
+				political_power_factor = -0.15
+				stability_factor = -0.2
+				opinion_gain_monthly_factor = -0.1
+				research_speed_factor = -0.05
+				command_power_gain_mult = -0.1
+			}
+		}
+		
+		low_legitimacy_vi_i = {
+			allowed = {
+				always = no
+			}
+			
+			allowed_civil_war = {
+				always = no
+			}
+			
+			name = low_legitimacy
+			
+			removal_cost = -1
+			
+			picture = reb_legitimacy_med
+			
+			modifier = {
+				political_power_factor = -0.15
+				stability_factor = -0.2
+				opinion_gain_monthly_factor = -0.2
+				research_speed_factor = -0.05
+				command_power_gain_mult = -0.2
+			}
+		}
+		
+		low_legitimacy_vii = {
+			allowed = {
+				always = no
+			}
+			
+			allowed_civil_war = {
+				always = no
+			}
+			
+			name = low_legitimacy
+			
+			removal_cost = -1
+			
+			picture = reb_legitimacy_med
+			
+			modifier = {
+				political_power_factor = -0.05
+				stability_factor = -0.10
+				opinion_gain_monthly_factor = -0.05
+				research_speed_factor = -0.05
+				command_power_gain_mult = -0.1
+			}
+		}
+		
+		new_grand_army = {
+			allowed = {
+				always = no
+			}
+			
+			allowed_civil_war = {
+				always = no
+			}
+			
+			removal_cost = -1
+			
+			picture = new_grand_army
+			
+			modifier = {
+				training_time_factor = -0.15
+			}
+		}
+		
+		crush_imperial_shipyards = {
+			name = REB_crush_imperial_shipyards
+		
+			allowed = {
+				always = no
+			}
+			
+			allowed_civil_war = {
+				always = no
+			}
+			
+			removal_cost = -1
+			
+			picture = shipyard_crushed
+			
+			modifier = {
+				amphibious_invasion = 0.1
+				naval_invasion_planning_bonus_speed = 0.15
+			}
+		}
+		
+		rebel_trade_network = {
+			allowed = {
+				always = no
+			}
+			
+			allowed_civil_war = {
+				always = no
+			}
+			
+			removal_cost = -1
+			
+			picture = rebel_trade_network
+			
+			targeted_modifier = {
+				tag = ALD
+				extra_trade_to_target_factor = 0.15
+				trade_cost_for_target_factor = -0.1
+			}
+		}
+		
+		proper_chain_of_command = {
+			allowed = {
+				always = no
+			}
+			
+			allowed_civil_war = {
+				always = no
+			}
+			
+			removal_cost = -1
+			
+			picture = effective_chain_of_command
+			
+			modifier = {
+				max_command_power = 50
+			}
+		}
+		clemency_for_deserters = {
+			allowed = {
+				always = no
+			}
+			
+			allowed_civil_war = {
+				always = no
+			}
+			
+			removal_cost = -1
+			
+			picture = clemency_for_deserters
+			
+			modifier = {
+				weekly_manpower = 1500
+			}
+		}
+		central_command = {
+			allowed = {
+				always = no
+			}
+			
+			allowed_civil_war = {
+				always = no
+			}
+			
+			removal_cost = -1
+			
+			picture = central_command
+			
+			modifier = {
+				max_command_power = 50
+			}
+		}
+		central_command_ii = {
+			allowed = {
+				always = no
+			}
+			
+			allowed_civil_war = {
+				always = no
+			}
+			
+			removal_cost = -1
+			
+			picture = central_command
+			
+			modifier = {
+				max_command_power = 75
+			}
+		}
+		REB_temple_intelligence_lar = {
+			name = REB_temple_intelligence
+		
+			allowed = {
+				always = no
+			}
+			
+			allowed_civil_war = {
+				always = no
+			}
+			
+			removal_cost = -1
+			
+			picture = massassi_cell_logi
+			
+			modifier = {
+				subversive_activites_upkeep = -0.2
+				operative_slot = 2
+			}
+		}
+		REB_temple_intelligence = {
+			name = REB_temple_intelligence
+		
+			allowed = {
+				always = no
+			}
+			
+			allowed_civil_war = {
+				always = no
+			}
+			
+			removal_cost = -1
+			
+			picture = massassi_cell_logi
+			
+			research_bonus = {
+				decryption_tech = 0.05
+				encryption_tech = 0.05
+			}			
+
+			modifier = {
+				decryption_factor = 0.1
+			}
+		}
+		resistance_cell = {
+			name = resistance_cell
+			allowed = {
+				always = no
+			}
+			
+			allowed_civil_war = {
+				always = no
+			}
+			
+			removal_cost = -1
+			
+			picture = rebel_cell
+			
+			modifier = {
+				monthly_population = 0.03
+				production_lack_of_resource_penalty_factor = -0.2
+				production_factory_efficiency_gain_factor = 0.10
+				weekly_manpower = 500
+				send_volunteer_size = 2
+				air_volunteer_cap = 50
+			}
+			
+			equipment_bonus = {
+				infantry_equipment = {
+					build_cost_ic = -0.1 instant = yes
+				}
+				
+				support_equipment = {
+					build_cost_ic = -0.1 instant = yes
+				}
+			}
+			
+			#targeted_modifier = {
+			#	tag = EMP
+			#	defense_bonus_against = 0.5
+			#}
+		}
+		rebel_cell = {
+		
+			name = rebel_cell
+			
+			allowed = {
+				always = no
+			}
+			
+			allowed_civil_war = {
+				always = no
+			}
+			
+			removal_cost = -1
+			
+			picture = rebel_cell
+			
+			modifier = {
+				monthly_population = 0.10
+				production_lack_of_resource_penalty_factor = -0.3
+				production_factory_efficiency_gain_factor = 0.15
+				weekly_manpower = 1000
+				send_volunteer_size = 3
+				air_volunteer_cap = 100
+			}
+			
+			equipment_bonus = {
+				infantry_equipment = {
+					build_cost_ic = -0.2 instant = yes
+				}
+				
+				support_equipment = {
+					build_cost_ic = -0.2 instant = yes
+				}
+			}
+		}
+		rebel_cell_ii = {
+		
+			name = rebel_cell
+			
+			allowed = {
+				always = no
+			}
+			
+			allowed_civil_war = {
+				always = no
+			}
+			
+			removal_cost = -1
+			
+			picture = rebel_cell
+			
+			modifier = {
+				monthly_population = 0.10
+				production_lack_of_resource_penalty_factor = -0.3
+				production_factory_efficiency_gain_factor = 0.15
+				weekly_manpower = 1000
+				send_volunteer_size = 3
+				air_volunteer_cap = 100
+				
+				lend_lease_tension = -0.15
+				republican_acceptance = 25
+				opinion_gain_monthly_same_ideology_factor = 0.2
+			}
+			
+			equipment_bonus = {
+				infantry_equipment = {
+					build_cost_ic = -0.2 instant = yes
+				}
+				
+				support_equipment = {
+					build_cost_ic = -0.2 instant = yes
+				}
+			}
+		}
+		b_wings = {
+			allowed = {
+				always = no
+			}
+
+			allowed_civil_war = {
+				always = no
+			}
+
+			removal_cost = -1
+
+			picture = generic_b_wing
+
+			
+			equipment_bonus = {
+				tactical_bomber = {
+					build_cost_ic = -0.25
+				}
+			}
+		}
+		REB_fleet_organization = {
+			name = REB_fleet_organization
+		
+			allowed = {
+				always = no
+			}
+			
+			allowed_civil_war = {
+				always = no
+			}
+			
+			removal_cost = -1
+			
+			picture = local_population_law
+			
+			modifier = {
+				positioning = 0.05
+			}
+		}
+		REB_fleet_organization1 = {
+			name = REB_fleet_organization
+		
+			allowed = {
+				always = no
+			}
+			
+			allowed_civil_war = {
+				always = no
+			}
+			
+			removal_cost = -1
+			
+			picture = local_population_law
+			
+			modifier = {
+				positioning = 0.05
+				naval_detection = 0.05
+				naval_hit_chance = 0.05
+			}
+		}
+		REB_fleet_organization2 = {
+			name = REB_fleet_organization
+		
+			allowed = {
+				always = no
+			}
+			
+			allowed_civil_war = {
+				always = no
+			}
+			
+			removal_cost = -1
+			
+			picture = local_population_law
+			
+			modifier = {
+				positioning = 0.05
+				experience_gain_navy_unit_factor = 0.05
+				naval_accidents_chance = -0.05
+				refit_ic_cost = -0.5
+			}
+		}
+		REB_fleet_organization3 = {
+			name = REB_fleet_organization
+		
+			allowed = {
+				always = no
+			}
+			
+			allowed_civil_war = {
+				always = no
+			}
+			
+			removal_cost = -1
+			
+			picture = local_population_law
+			
+			modifier = {
+				positioning = 0.05
+				
+				naval_detection = 0.05
+				naval_hit_chance = 0.05
+				
+				experience_gain_navy_unit_factor = 0.05
+				naval_accidents_chance = -0.05
+				refit_ic_cost = -0.5
+			}
+		}
+		
+		reb_tibrin_relations_established = {
+			allowed = {
+				always = no
+			}
+
+			allowed_civil_war = {
+				always = no
+			}
+
+			removal_cost = -1
+
+			picture = generic_b_wing
+
+			
+			equipment_bonus = {
+				tactical_bomber = {
+					build_cost_ic = -0.25
+				}
+			}
+		}
+		
+		reb_dornean_relations_established = {
+			allowed = {
+				always = no
+			}
+
+			allowed_civil_war = {
+				always = no
+			}
+
+			removal_cost = -1
+
+			picture = generic_b_wing
+
+			
+			equipment_bonus = {
+				tactical_bomber = {
+					build_cost_ic = -0.25
+				}
+			}
+		}
+
+		ragtag_fleet_production = {
+			allowed = {
+				always = no
+			}
+
+			allowed_civil_war = {
+				always = no
+			}
+
+			removal_cost = -1
+
+			picture = thorough_screening
+
+			
+			modifier = {
+				production_speed_dockyard_factor = 0.25
+				industrial_capacity_dockyard = 0.20
+			}
+			
+		}
+		
+		REB_madines_rules_of_war = {
+			name = REB_madines_rules_of_war
+		
+			allowed = {
+				always = no
+			}
+
+			allowed_civil_war = {
+				always = no
+			}
+
+			removal_cost = -1
+
+			picture = generic_b_wing
+
+			modifier = {
+				#army_defence_against_major_factor = 0.25
+				#initiative_factor = 0.25
+				special_forces_cap = 0.25
+			}
+		}
+		REB_madines_rules_of_war1 = {
+			name = REB_madines_rules_of_war
+			
+			allowed = {
+				always = no
+			}
+
+			allowed_civil_war = {
+				always = no
+			}
+
+			removal_cost = -1
+
+			picture = generic_b_wing
+
+			modifier = {
+				initiative_factor = 0.25
+				special_forces_cap = 0.25
+			}
+		}
+		REB_madines_rules_of_war2 = {
+			name = REB_madines_rules_of_war
+			
+			allowed = {
+				always = no
+			}
+
+			allowed_civil_war = {
+				always = no
+			}
+
+			removal_cost = -1
+
+			picture = generic_b_wing
+
+			modifier = {
+				army_defence_against_major_factor = 0.25
+				initiative_factor = 0.25
+				special_forces_cap = 0.25
+			}
+		}
+		REB_madines_rules_of_war3 = {
+			name = REB_madines_rules_of_war
+			
+			allowed = {
+				always = no
+			}
+
+			allowed_civil_war = {
+				always = no
+			}
+
+			removal_cost = -1
+
+			picture = generic_b_wing
+
+			modifier = {
+				recon_factor = 0.25
+				initiative_factor = 0.25
+				special_forces_cap = 0.25
+			}
+		}
+		REB_madines_rules_of_war4 = {
+			name = REB_madines_rules_of_war
+			
+			allowed = {
+				always = no
+			}
+
+			allowed_civil_war = {
+				always = no
+			}
+
+			removal_cost = -1
+
+			picture = generic_b_wing
+
+			modifier = {
+				recon_factor = 0.25
+				army_defence_against_major_factor = 0.25
+				initiative_factor = 0.25
+				special_forces_cap = 0.25
+			}
+		}
+		
+		REB_madines_rules_of_war_ii = {
+			allowed = {
+				always = no
+			}
+
+			allowed_civil_war = {
+				always = no
+			}
+
+			removal_cost = -1
+
+			picture = generic_b_wing
+
+			modifier = {
+				army_defence_against_major_factor = 0.2
+				initiative_factor = 0.25
+				special_forces_cap = 0.25
+				army_speed_factor = 0.10
+			}
+		}
+		
+		REB_madines_rules_of_war_iii = {
+			allowed = {
+				always = no
+			}
+
+			allowed_civil_war = {
+				always = no
+			}
+
+			removal_cost = -1
+
+			picture = generic_b_wing
+
+			modifier = {
+				army_defence_against_major_factor = 0.2
+				initiative_factor = 0.25
+				special_forces_cap = 0.25
+				army_speed_factor = 0.10
+				army_morale_factor = 0.2
+			}
+		}
+		
+		REB_madines_rules_of_war_iiii = {
+			allowed = {
+				always = no
+			}
+
+			allowed_civil_war = {
+				always = no
+			}
+
+			removal_cost = -1
+
+			picture = generic_b_wing
+
+			modifier = {
+				army_defence_against_major_factor = 0.2
+				initiative_factor = 0.25
+				special_forces_cap = 0.25
+				army_speed_factor = 0.2
+			}
+		}
+		
+	}
+}

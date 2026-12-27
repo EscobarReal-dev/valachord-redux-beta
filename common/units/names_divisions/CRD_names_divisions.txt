@@ -1,0 +1,259 @@
+
+CRD_MIL_01 = {
+	name = "Mining Militia"
+	
+	for_countries = { CRD }
+	can_use = { always = yes }
+	
+	division_types = { "militia" }
+	fallback_name = "%d. Mining Militia"
+	
+	ordered = {
+		1 = { "'Precious' Mining Militia" }
+		2 = { "'Cluster' Mining Militia" }
+		3 = { "'Breakneck' Mining Militia" }
+		4 = { "'Collapsed' Mining Militia" }
+		5 = { "'Craggy' Mining Militia" }
+		6 = { "'Edged' Mining Militia" }
+		7 = { "'Forge' Mining Militia" }
+		8 = { "'Glorious' Mining Militia" }
+		9 = { "'Heavy' Mining Militia" }
+		10 = { "'Core' Mining Militia" }
+		11 = { "'Lofty' Mining Militia" }
+		12 = { "'Magnificent' Mining Militia" }
+		13 = { "'Majestic' Mining Militia" }
+		14 = { "'Massive' Mining Militia" }
+		15 = { "'Monumental' Mining Militia" }
+		16 = { "'Pure' Mining Militia" }
+		17 = { "'Prospect' Mining Militia" }
+		18 = { "'Raised' Mining Militia" }
+		19 = { "'River's' Mining Militia" }
+		20 = { "'Sifted' Mining Militia" }
+		21 = { "'Steely' Mining Militia" }
+		22 = { "'Steep' Mining Militia" }
+		23 = { "'Stoic' Mining Militia" }
+		24 = { "'Stone' Mining Militia" }
+		25 = { "'Terminal' Mining Militia" }
+		26 = { "'Bulwark' Mining Militia" }
+		27 = { "'Unyielding' Mining Militia" }
+		28 = { "'Shard' Mining Militia" }
+		29 = { "'Imbued' Mining Militia" }
+		30 = { "'Barrage' Mining Militia" }
+	}
+}
+CRD_IRG_01 = {
+	name = "Aspirants"
+	
+	for_countries = { CRD }
+	can_use = { always = yes }
+	
+	division_types = { "irregular_infantry" }
+	fallback_name = "%d. Hornless Watch Aspirants"
+	
+	ordered = {
+		1 = { "'Adept' Hornless Watch Aspirants" }
+		2 = { "'Advancing' Hornless Watch Aspirants" }
+		3 = { "'Agile' Hornless Watch Aspirants" }
+		4 = { "'Assailant' Hornless Watch Aspirants" }
+		5 = { "'Brisk' Hornless Watch Aspirants" }
+		6 = { "'Charging' Hornless Watch Aspirants" }
+		7 = { "'Expeditious' Hornless Watch Aspirants" }
+		8 = { "'Express' Hornless Watch Aspirants" }
+		9 = { "'Fleet' Hornless Watch Aspirants" }
+		10 = { "'Hasty' Hornless Watch Aspirants" }
+		11 = { "'Intrusive' Hornless Watch Aspirants" }
+		12 = { "'Light' Hornless Watch Aspirants" }
+		13 = { "'Nimble' Hornless Watch Aspirants" }
+		14 = { "'Offensive' Hornless Watch Aspirants" }
+		15 = { "'Quickened' Hornless Watch Aspirants" }
+		16 = { "'Rapid' Hornless Watch Aspirants" }
+		17 = { "'Ready' Hornless Watch Aspirants" }
+		18 = { "'Rush' Hornless Watch Aspirants" }
+		19 = { "'Speedy' Hornless Watch Aspirants" }
+		20 = { "'Swift' Hornless Watch Aspirants" }
+	}
+}
+CRD_INF_01 = {
+	name = "Initiates"
+	
+	for_countries = { CRD }
+	can_use = { always = yes }
+	
+	division_types = { "infantry" }
+	fallback_name = "%d. Hornless Watch Initiates"
+	
+	ordered = {
+		1 = { "Hornless City Watch Initiates" }
+		2 = { "Hornless Corand Watch Initiates" }
+		3 = { "Hornless Vents Patrol Watch Initiates" }
+		4 = { "'Wilderness' Hornless Watch Initiates" }
+		5 = { "'Hunters' Hornless Watch Initiates" }
+		6 = { "'Apprentice' Hornless Watch Initiates" }
+		7 = { "'Learned' Hornless Watch Initiates" }
+		8 = { "'Initiate' Hornless Watch Initiates" }
+		9 = { "'Squire' Hornless Watch Initiates" }
+		10 = { "'Journeymen' Hornless Watch Initiates" }
+		11 = { "'Watchers' Hornless Watch Initiates" }
+		12 = { "'Hopeful' Hornless Watch Initiates" }
+		13 = { "'Prospects' Hornless Watch Initiates" }
+		14 = { "'Assasins' Hornless Watch Initiates" }
+		15 = { "'Loyalists' Hornless Watch Initiates" }
+		16 = { "'Velocious' Hornless Watch Initiates" }
+		17 = { "'Disfigured' Hornless Watch Initiates" }
+		18 = { "'Frustrated' Hornless Watch Initiates" }
+		19 = { "'Obstructing' Hornless Watch Initiates" }
+		20 = { "'Striking' Hornless Watch Initiates" }
+	}
+}
+CRD_MTN_01 = {
+	name = "Sentinels"
+	
+	for_countries = { CRD }
+	can_use = { always = yes }
+	
+	division_types = { "mountaineers" }
+	fallback_name = "%d. Hornhelmed Mountain Sentinels"
+	
+	ordered = {
+		1 = { "Concordian Hornhelmed Sentinels" }
+		2 = { "'Arranger' Hornhelmed Mountain Sentinels" }
+		3 = { "'Assembler' Hornhelmed Mountain Sentinels" }
+		4 = { "'Augmenter' Hornhelmed Mountain Sentinels" }
+		5 = { "'Builder' Hornhelmed Mountain Sentinels" }
+		6 = { "'Compiler' Hornhelmed Mountain Sentinels" }
+		7 = { "'Immobile' Hornhelmed Mountain Sentinels" }
+		8 = { "'Rigid' Hornhelmed Mountain Sentinels" }
+		9 = { "'Static' Hornhelmed Mountain Sentinels" }
+		10 = { "'Beacon' Hornhelmed Mountain Sentinels" }
+		11 = { "'Beam' Hornhelmed Mountain Sentinels" }
+		12 = { "'Emissive' Hornhelmed Mountain Sentinels" }
+		13 = { "'Ray' Hornhelmed Mountain Sentinels" }
+		14 = { "'Turret' Hornhelmed Mountain Sentinels" }
+		15 = { "'Provenance' Hornhelmed Mountain Sentinels" }
+		16 = { "'Pursuer' Hornhelmed Mountain Sentinels" }
+		17 = { "'Executor' Hornhelmed Mountain Sentinels" }
+		18 = { "'Cultivator' Hornhelmed Mountain Sentinels" }
+		19 = { "'Contributor' Hornhelmed Mountain Sentinels" }
+		20 = { "'Locked' Hornhelmed Mountain Sentinels" }
+	}
+}
+CRD_MAR_01 = {
+	name = "Star Paladins"
+	
+	for_countries = { CRD }
+	can_use = { always = yes }
+	
+	division_types = { "marine" }
+	fallback_name = "%d. Hornhelmed Star Paladins"
+	
+	ordered = {
+		1 = { "'Barrage' Hornhelmed Star Paladins" }
+		2 = { "'Bombarding' Hornhelmed Star Paladins" }
+		3 = { "'Deft' Hornhelmed Star Paladins" }
+		4 = { "'Encroaching' Hornhelmed Star Paladins" }
+		5 = { "'Expectant' Hornhelmed Star Paladins" }
+		6 = { "'Invasive' Hornhelmed Star Paladins" }
+		7 = { "'Militant' Hornhelmed Star Paladins" }
+		8 = { "'Poised' Hornhelmed Star Paladins" }
+		9 = { "'Primed' Hornhelmed Star Paladins" }
+		10 = { "'Proficient' Hornhelmed Star Paladins" }
+		11 = { "'Rigid' Hornhelmed Star Paladins" }
+		12 = { "'Stampeding' Hornhelmed Star Paladins" }
+		13 = { "'Standard' Hornhelmed Star Paladins" }
+		14 = { "'Storming' Hornhelmed Star Paladins" }
+		15 = { "'Superior' Hornhelmed Star Paladins" }
+		16 = { "'Threatening' Hornhelmed Star Paladins" }
+		17 = { "'Violent' Hornhelmed Star Paladins" }
+		18 = { "'Weighty' Hornhelmed Star Paladins" }
+		19 = { "'Explorer' Hornhelmed Star Paladins" }
+		20 = { "'Scout' Hornhelmed Star Paladins" }
+	}
+}
+CRD_PALADIN_01 = {
+	name = "Guards"
+	
+	for_countries = { CRD }
+	can_use = { always = yes }
+	
+	division_types = { "beskar_commando" "paratrooper" }
+	fallback_name = "%d. Hornhelmed Guards"
+	
+	link_numbering_with = { CRD_MOBILE_PALADIN_01 }
+	
+	ordered = {
+		1 = { "Watch Remnant Guards" }
+		2 = { "Watch Loyalist Guards" }
+		3 = { "'Unyielding' Hornhelmed Guards" }
+		4 = { "'Enigma' Hornhelmed Guards" }
+		5 = { "'Magnate' Hornhelmed Guards" }
+		6 = { "'Nailbiter' Hornhelmed Guards" }
+		7 = { "'Nomad' Hornhelmed Guards" }
+		8 = { "'Stellar' Hornhelmed Guards" }
+		9 = { "'Aeon' Hornhelmed Guards" }
+		10 = { "'Omega' Hornhelmed Guards" }
+		11 = { "'Shadow' Hornhelmed Guards" }
+		12 = { "'Spectral' Hornhelmed Guards" }
+		13 = { "'Entropy' Hornhelmed Guards" }
+		14 = { "'Voyager' Hornhelmed Guards" }
+		15 = { "'Explorer' Hornhelmed Guards" }
+		16 = { "'Emissary' Hornhelmed Guards" }
+		17 = { "'Wandering' Hornhelmed Guards" }
+		18 = { "'Determined' Hornhelmed Guards" }
+		19 = { "'Stainless' Hornhelmed Guards" }
+		20 = { "'Retaliator' Hornhelmed Guards" }
+		21 = { "'Custodian' Hornhelmed Guards" }
+		22 = { "'Decimator' Hornhelmed Guards" }
+		23 = { "'Vigilant' Hornhelmed Guards" }
+		24 = { "'Devastator' Hornhelmed Guards" }
+		25 = { "'Predator' Hornhelmed Guards" }
+		26 = { "'Ambusher' Hornhelmed Guards" }
+		27 = { "'Dominator' Hornhelmed Guards" }
+		28 = { "'Suppressor' Hornhelmed Guards" }
+		29 = { "'Preserver' Hornhelmed Guards" }
+		30 = { "'Shepard' Hornhelmed Guards" }
+	}
+}
+CRD_MOBILE_PALADIN_01 = {
+	name = "Mobile Guards"
+	
+	for_countries = { CRD }
+	can_use = { always = yes }
+	
+	division_types = { "motorized" "bicycle_battalion" "mechanized" "light_armor" "medium_armor" "heavy_armor" "modern_armor" }
+	fallback_name = "%d. Mobile Hornhelmed Guards"
+	
+	link_numbering_with = { CRD_PALADIN_01 }
+	
+	ordered = {
+		1 = { "Watch Mobile Remnant Guards" }
+		2 = { "Watch Mobile Loyalist Guards" }
+		3 = { "'Unyielding' Mobile Hornhelmed Guards" }
+		4 = { "'Enigma' Mobile Hornhelmed Guards" }
+		5 = { "'Magnate' Mobile Hornhelmed Guards" }
+		6 = { "'Nailbiter' Mobile Hornhelmed Guards" }
+		7 = { "'Nomad' Mobile Hornhelmed Guards" }
+		8 = { "'Stellar' Mobile Hornhelmed Guards" }
+		9 = { "'Aeon' Mobile Hornhelmed Guards" }
+		10 = { "'Omega' Mobile Hornhelmed Guards" }
+		11 = { "'Shadow' Mobile Hornhelmed Guards" }
+		12 = { "'Spectral' Mobile Hornhelmed Guards" }
+		13 = { "'Entropy' Mobile Hornhelmed Guards" }
+		14 = { "'Voyager' Mobile Hornhelmed Guards" }
+		15 = { "'Explorer' Mobile Hornhelmed Guards" }
+		16 = { "'Emissary' Mobile Hornhelmed Guards" }
+		17 = { "'Wandering' Mobile Hornhelmed Guards" }
+		18 = { "'Determined' Mobile Hornhelmed Guards" }
+		19 = { "'Stainless' Mobile Hornhelmed Guards" }
+		20 = { "'Retaliator' Mobile Hornhelmed Guards" }
+		21 = { "'Custodian' Mobile Hornhelmed Guards" }
+		22 = { "'Decimator' Mobile Hornhelmed Guards" }
+		23 = { "'Vigilant' Mobile Hornhelmed Guards" }
+		24 = { "'Devastator' Mobile Hornhelmed Guards" }
+		25 = { "'Predator' Mobile Hornhelmed Guards" }
+		26 = { "'Ambusher' Mobile Hornhelmed Guards" }
+		27 = { "'Dominator' Mobile Hornhelmed Guards" }
+		28 = { "'Suppressor' Mobile Hornhelmed Guards" }
+		29 = { "'Preserver' Mobile Hornhelmed Guards" }
+		30 = { "'Shepard' Mobile Hornhelmed Guards" }
+	}
+}

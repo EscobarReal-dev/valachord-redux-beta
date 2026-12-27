@@ -1,0 +1,75 @@
+add_namespace = gargon_focus_events
+
+# Anti-Saxon Riots #
+country_event = {
+	id = gargon_focus_events.1
+	title = gargon_focus_events.1.t
+	desc = gargon_focus_events.1.d
+	picture = GFX_report_event_generic_planet_mimban
+	is_triggered_only = yes
+	fire_only_once = yes
+	# option one
+	option = {
+		name = gargon_focus_events.1.a
+		add_war_support = 0.15
+	}
+}
+
+# Gargon Warriors Provoking Conflict #
+country_event = {
+	id = gargon_focus_events.2
+	title = gargon_focus_events.2.t
+	desc = gargon_focus_events.2.d
+	picture = GFX_report_event_generic_planet_mimban
+	is_triggered_only = yes
+	fire_only_once = yes
+	# option one
+	option = {
+		name = gargon_focus_events.2.a
+	}
+}
+
+# Nam Beroya Death and Vera's Rise
+country_event = {
+	id = gargon_focus_events.3
+	title = gargon_focus_events.3.t
+	desc = gargon_focus_events.3.d
+	picture = GFX_report_event_generic_planet_ord_pardron
+	is_triggered_only = yes
+	fire_only_once = yes
+	# option one
+	option = {
+		name = gargon_focus_events.3.a
+		custom_effect_tooltip = nam_death_tt
+		hidden_effect = {
+			retire_character = GRG_nam_beroya
+		}
+		add_country_leader_role = {
+			character = GRG_vera_beroya
+			promote_leader = yes
+			country_leader = {
+				ideology = republican_subtype
+				desc = "POLITICS_VERA_DESC"
+				traits = { }
+			}
+		}
+		if = {
+			limit = {
+				has_country_flag = darksaber_secured
+			}
+			GRG_vera_beroya = {
+				add_unit_leader_trait = darksaber
+			}
+		}
+		set_politics = {
+			ruling_party = republican
+			elections_allowed = no
+		}
+		add_popularity = {
+			ideology = republican
+			popularity = 0.4
+		}
+		set_country_flag = MANDO_GRG_vera_beroya_path
+		clr_country_flag = MANDO_GRG_nam_beroya_path
+	}
+}

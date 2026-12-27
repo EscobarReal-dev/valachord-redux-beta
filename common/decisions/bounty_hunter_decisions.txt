@@ -1,0 +1,562 @@
+bounty_hunter_hiring = {
+	hire_4lom = {
+		fire_only_once = no
+		
+		icon = tracking_fob
+		
+		ai_will_do = {
+			factor = 0
+		}
+		
+		available = {
+			NOT = {
+				has_global_flag = lom_hired
+			}
+			
+		}
+		
+		cost = 50
+		
+		complete_effect = {
+			custom_effect_tooltip = hire_4lom_tt
+			hidden_effect = {
+				BHG = {
+					every_character = {
+						limit = {
+							or = {
+								is_character = BHG_4lom
+							}
+						}
+						set_nationality = ROOT
+					}
+				}
+			}
+			set_country_flag = BHG_any_bounty_hunter_hired
+			set_global_flag = lom_hired
+		}
+		days_remove = 730
+		remove_effect = {
+			custom_effect_tooltip = return_4lom_tt
+			hidden_effect = {
+				every_country = {
+					limit = {
+						or = {
+							has_character = BHG_4lom
+						}
+					}
+					every_character = {
+						limit = {
+							or = {
+								is_character = BHG_4lom
+							}
+						}
+						set_nationality = BHG
+					}
+				}
+			}
+			clr_country_flag = BHG_any_bounty_hunter_hired
+			clr_global_Flag = lom_hired
+		}
+	}
+	hire_c21_highsinger = {
+		fire_only_once = no
+		
+		icon = tracking_fob
+		
+		ai_will_do = {
+			factor = 0
+		}
+		
+		available = {
+			NOT = {
+				has_global_flag = c21_hired
+			}
+			
+		}
+		
+		cost = 50
+		
+		complete_effect = {
+			custom_effect_tooltip = hire_c21_highsinger_tt
+			hidden_effect = {
+				BHG = {
+					every_character = {
+						limit = {
+							or = {
+								is_character = BHG_c21
+							}
+						}
+						set_nationality = ROOT
+					}
+				}
+			}
+			set_country_flag = BHG_any_bounty_hunter_hired
+			set_global_flag = c21_hired
+		}
+		days_remove = 730
+		remove_effect = {
+			custom_effect_tooltip = return_c21_highsinger_tt
+			hidden_effect = {
+				every_country = {
+					limit = {
+						or = {
+							has_character = BHG_c21
+						}
+					}
+					every_character = {
+						limit = {
+							or = {
+								is_character = BHG_c21
+							}
+						}
+						set_nationality = BHG
+					}
+				}
+			}
+			clr_country_flag = BHG_any_bounty_hunter_hired
+			clr_global_Flag = c21_hired
+		}
+		cancel_trigger = {
+			or = {
+				any_country = {
+					has_completed_focus = MANDO_bounty_hunter_guildsmen
+				}
+			}
+		}
+	}
+	hire_fennec_shand = {
+		fire_only_once = no
+		
+		icon = tracking_fob
+		
+		ai_will_do = {
+			factor = 0
+		}
+		
+		available = {
+			NOT = {
+				has_global_flag = fennec_hired
+			}
+			
+		}
+		
+		cost = 50
+		
+		complete_effect = {
+			custom_effect_tooltip = hire_fennec_shand_tt
+			hidden_effect = {
+				BHG = {
+					every_character = {
+						limit = {
+							or = {
+								is_character = BHG_fennec_shand
+							}
+						}
+						set_nationality = ROOT
+					}
+				}
+			}
+			set_country_flag = BHG_any_bounty_hunter_hired
+			set_global_flag = fennec_hired
+		}
+		days_remove = 730
+		remove_effect = {
+			custom_effect_tooltip = return_fennec_shand_tt
+			hidden_effect = {
+				every_country = {
+					limit = {
+						or = {
+							has_character = BHG_fennec_shand
+						}
+					}
+					every_character = {
+						limit = {
+							or = {
+								is_character = BHG_fennec_shand
+							}
+						}
+						set_nationality = BHG
+					}
+				}
+			}
+			clr_country_flag = BHG_any_bounty_hunter_hired
+			clr_global_Flag = fennec_hired
+		}
+	}
+	hire_latts_razzi = {
+		fire_only_once = no
+		
+		icon = tracking_fob
+		
+		ai_will_do = {
+			factor = 0
+		}
+		
+		available = {
+			NOT = {
+				has_global_flag = razzi_hired
+			}
+			
+		}
+		
+		cost = 50
+		
+		complete_effect = {
+			custom_effect_tooltip = hire_latts_razzi_tt
+			hidden_effect = {
+				BHG = {
+					every_character = {
+						limit = {
+							or = {
+								is_character = BHG_latts_razzi
+							}
+						}
+						set_nationality = ROOT
+					}
+				}
+			}
+			set_country_flag = BHG_any_bounty_hunter_hired
+			set_global_flag = razzi_hired
+		}
+		days_remove = 730
+		remove_effect = {
+			custom_effect_tooltip = return_latts_razzi_tt
+			hidden_effect = {
+				every_country = {
+					limit = {
+						or = {
+							has_character = BHG_latts_razzi
+						}
+					}
+					every_character = {
+						limit = {
+							or = {
+								is_character = BHG_latts_razzi
+							}
+						}
+						set_nationality = BHG
+					}
+				}
+			}
+			clr_country_flag = BHG_any_bounty_hunter_hired
+			clr_global_Flag = razzi_hired
+		}
+	}
+	hire_embo = {
+		fire_only_once = no
+		
+		icon = tracking_fob
+		
+		ai_will_do = {
+			factor = 0
+		}
+		
+		available = {
+			NOT = {
+				has_global_flag = embo_hired
+			}
+			
+		}
+		
+		cost = 150
+		
+		complete_effect = {
+			custom_effect_tooltip = hire_embo_tt
+			hidden_effect = {
+				BHG = {
+					every_character = {
+						limit = {
+							or = {
+								is_character = BHG_embo
+							}
+						}
+						set_nationality = ROOT
+					}
+				}
+			}
+			set_country_flag = BHG_any_bounty_hunter_hired
+			set_global_flag = embo_hired
+		}
+		days_remove = 730
+		remove_effect = {
+			custom_effect_tooltip = return_embo_tt
+			hidden_effect = {
+				every_country = {
+					limit = {
+						or = {
+							has_character = BHG_embo
+						}
+					}
+					every_character = {
+						limit = {
+							or = {
+								is_character = BHG_embo
+							}
+						}
+						set_nationality = BHG
+					}
+				}
+			}
+			clr_country_flag = BHG_any_bounty_hunter_hired
+			clr_global_Flag = embo_hired
+		}
+		cancel_trigger = {
+			or = {
+				any_country = {
+					has_completed_focus = MANDO_bounty_hunter_guildsmen
+				}
+			}
+		}
+	}
+	hire_zuckuss = {
+		fire_only_once = no
+		
+		icon = tracking_fob
+		
+		ai_will_do = {
+			factor = 0
+		}
+		
+		available = {
+			NOT = {
+				has_global_flag = zuckuss_hired
+			}
+			
+		}
+		
+		cost = 150
+		
+		complete_effect = {
+			custom_effect_tooltip = hire_zuckuss_tt
+			hidden_effect = {
+				BHG = {
+					every_character = {
+						limit = {
+							or = {
+								is_character = BHG_zuckuss
+							}
+						}
+						set_nationality = ROOT
+					}
+				}
+			}
+			set_country_flag = BHG_any_bounty_hunter_hired
+			set_global_flag = zuckuss_hired
+		}
+		days_remove = 730
+		remove_effect = {
+			custom_effect_tooltip = return_zuckuss_tt
+			hidden_effect = {
+				every_country = {
+					limit = {
+						or = {
+							has_character = BHG_zuckuss
+						}
+					}
+					every_character = {
+						limit = {
+							or = {
+								is_character = BHG_zuckuss
+							}
+						}
+						set_nationality = BHG
+					}
+				}
+			}
+			clr_country_flag = BHG_any_bounty_hunter_hired
+			clr_global_Flag = zuckuss_hired
+		}
+	}
+	hire_bossk = {
+		fire_only_once = no
+		
+		icon = tracking_fob
+		
+		ai_will_do = {
+			factor = 0
+		}
+		
+		available = {
+			NOT = {
+				has_global_flag = bossk_hired
+			}
+			
+		}
+		
+		cost = 175
+		
+		complete_effect = {
+			custom_effect_tooltip = hire_bossk_tt
+			hidden_effect = {
+				BHG = {
+					every_character = {
+						limit = {
+							or = {
+								is_character = BHG_bossk
+							}
+						}
+						set_nationality = ROOT
+					}
+				}
+			}
+			set_country_flag = BHG_any_bounty_hunter_hired
+			set_global_flag = bossk_hired
+		}
+		days_remove = 730
+		remove_effect = {
+			custom_effect_tooltip = return_bossk_tt
+			hidden_effect = {
+				every_country = {
+					limit = {
+						or = {
+							has_character = BHG_bossk
+						}
+					}
+					every_character = {
+						limit = {
+							or = {
+								is_character = BHG_bossk
+							}
+						}
+						set_nationality = BHG
+					}
+				}
+			}
+			clr_country_flag = BHG_any_bounty_hunter_hired
+			clr_global_Flag = bossk_hired
+		}
+	}
+	hire_ig88 = {
+		fire_only_once = no
+		
+		icon = tracking_fob
+		
+		ai_will_do = {
+			factor = 0
+		}
+		
+		available = {
+			NOT = {
+				has_global_flag = ig88_hired
+			}
+			
+		}
+		
+		cost = 175
+		
+		complete_effect = {
+			custom_effect_tooltip = hire_ig88_tt
+			hidden_effect = {
+				BHG = {
+					every_character = {
+						limit = {
+							or = {
+								is_character = BHG_ig88
+							}
+						}
+						set_nationality = ROOT
+					}
+				}
+			}
+			set_country_flag = BHG_any_bounty_hunter_hired
+			set_global_flag = ig88_hired
+		}
+		days_remove = 730
+		remove_effect = {
+			custom_effect_tooltip = return_ig88_tt
+			hidden_effect = {
+				every_country = {
+					limit = {
+						or = {
+							has_character = BHG_ig88
+						}
+					}
+					every_character = {
+						limit = {
+							or = {
+								is_character = BHG_ig88
+							}
+						}
+						set_nationality = BHG
+					}
+				}
+			}
+			clr_country_flag = BHG_any_bounty_hunter_hired
+			clr_global_Flag = ig88_hired
+		}
+	}
+	hire_boba_fett = {
+		fire_only_once = no
+		
+		icon = tracking_fob
+		
+		ai_will_do = {
+			factor = 0
+		}
+		
+		available = {
+			NOT = {
+				has_global_flag = boba_hired
+				has_global_flag = boba_leader
+				MND = {
+					has_idea = MND_fett_cuyval_dar_spirit
+				}
+			}
+			
+		}
+		
+		cost = 200
+		
+		days_remove = 730
+		
+		complete_effect = {
+			custom_effect_tooltip = hire_boba_fett_tt
+			hidden_effect = {
+				BHG = {
+					every_character = {
+						limit = {
+							or = {
+								is_character = BHG_boba
+							}
+						}
+						set_nationality = ROOT
+					}
+				}
+			}
+			set_country_flag = BHG_any_bounty_hunter_hired
+			set_global_flag = boba_hired
+		}
+		
+		remove_effect = {
+			custom_effect_tooltip = return_boba_fett_tt
+			hidden_effect = {
+				every_country = {
+					limit = {
+						or = {
+							has_character = BHG_boba
+						}
+					}
+					every_character = {
+						limit = {
+							or = {
+								is_character = BHG_boba
+							}
+						}
+						set_nationality = BHG
+					}
+				}
+			}
+			clr_country_flag = BHG_any_bounty_hunter_hired
+			clr_global_Flag = boba_hired
+		}
+		
+		cancel_trigger = {
+			or = {
+				has_global_flag = boba_leader
+				MND = {
+					has_idea = MND_fett_cuyval_dar_spirit
+				}
+			}
+		}
+	}
+}

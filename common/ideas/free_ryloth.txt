@@ -1,0 +1,241 @@
+ideas = {
+	
+	country = {
+
+		### STARTING IDEAS ###
+		
+		RYL_fractured_clans = {
+		
+			name = RYL_fractured_clans
+		
+			allowed = {
+				always = no
+			}
+			
+			allowed_civil_war = {
+				always = no
+			}
+			
+			removal_cost = -1
+			
+			picture = fractured_clans
+			
+			modifier = {
+				political_power_factor = -0.05
+				stability_factor = -0.55
+				max_command_power = -25
+			}
+		}
+		RYL_dormant_industry = {
+		
+			allowed = {
+				always = no
+			}
+			
+			allowed_civil_war = {
+				always = no
+			}
+			
+			removal_cost = -1
+			
+			picture = bad_factory
+			
+			modifier = {
+				industrial_capacity_factory = -0.25
+				production_speed_buildings_factor = -0.25
+				conscription = -0.02
+			}
+		}
+		#Other Ones
+		RYL_fractured_clans_ii = {
+		
+			name = RYL_fractured_clans
+		
+			allowed = {
+				always = no
+			}
+			
+			allowed_civil_war = {
+				always = no
+			}
+			
+			removal_cost = -1
+			
+			picture = fractured_clans
+			
+			modifier = {
+				political_power_factor = -0.025
+				stability_factor = -0.25
+			}
+		}
+		RYL_dormant_industry_ii = {
+		
+			name = RYL_dormant_industry
+		
+			allowed = {
+				always = no
+			}
+			
+			allowed_civil_war = {
+				always = no
+			}
+			
+			removal_cost = -1
+			
+			picture = bad_factory
+			
+			modifier = {
+				industrial_capacity_factory = -0.15
+				production_speed_buildings_factor = -0.20
+				conscription = -0.02
+			}
+		}
+		imperial_senate_condemned = {
+		
+			allowed = {
+				always = no
+			}
+			
+			allowed_civil_war = {
+				always = no
+			}
+			
+			removal_cost = -1
+			
+			picture = flag_imperial_burning
+			
+			modifier = {
+				weekly_manpower = 500
+				training_time_factor = -0.15
+				special_forces_cap = 0.25
+			}
+		}
+		radicalist_cause = {
+			allowed = {
+				always = no
+			}
+			
+			allowed_civil_war = {
+				always = no
+			}
+			
+			removal_cost = -1
+			
+			picture = radicalist_cause
+			
+			modifier = {
+				radical_drift = 0.03
+				radical_acceptance = 50
+			}
+		}
+		true_to_ryloth = {
+			allowed = {
+				always = no
+			}
+			
+			allowed_civil_war = {
+				always = no
+			}
+			
+			removal_cost = -1
+			
+			picture = true_to_ryloth
+			
+			modifier = {
+				republican_drift = 0.03
+				republican_acceptance = 50
+			}
+		}
+		tales_of_the_jedi = {
+			allowed = {
+				always = no
+			}
+			
+			allowed_civil_war = {
+				always = no
+			}
+			
+			removal_cost = -1
+			
+			picture = tales_of_jedi
+			
+			modifier = {
+				army_morale = 10
+				army_org = 10
+			}
+		}
+		convoy_raiding = {
+			allowed = {
+				always = no
+			}
+			
+			allowed_civil_war = {
+				always = no
+			}
+			
+			removal_cost = -1
+			
+			picture = local_population_law
+			
+			modifier = {
+				convoy_raiding_efficiency_factor = 0.2
+			}
+		}
+		nonexistent_ship_production = {
+			allowed = {
+				always = no
+			}
+			
+			allowed_civil_war = {
+				always = no
+			}
+			
+			removal_cost = -1
+			
+			picture = shipyard_bad
+			
+			modifier = {
+				industrial_capacity_dockyard = -0.25
+			}
+		}
+		kickstart_ship_production = {
+			allowed = {
+				always = no
+			}
+			
+			allowed_civil_war = {
+				always = no
+			}
+			
+			removal_cost = -1
+			
+			picture = shipyard_good
+			
+			modifier = {
+				industrial_capacity_dockyard = 0.15
+				production_speed_dockyard_factor = 0.2
+			}
+		}
+		sienn_gida = {
+			allowed = {
+				always = no
+			}
+			
+			allowed_civil_war = {
+				always = no
+			}
+			
+			removal_cost = -1
+			
+			picture = sienn_gida
+			
+			modifier = {
+				female_random_army_leader_chance = 0.5
+				female_random_admiral_chance = 1.5
+				female_random_country_leader_chance = 1.0
+				female_random_operative_chance = 1.0
+				female_divisional_commander_chance = 0.5
+			}
+		}
+	}
+}

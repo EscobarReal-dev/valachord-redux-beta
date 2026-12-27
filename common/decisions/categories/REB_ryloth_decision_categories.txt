@@ -1,0 +1,22 @@
+gobi_smuggling_dec_cat = {
+	icon = GFX_Decision_Category_Icon_Credits
+	picture = GFX_decision_category_dsw
+	priority = 5
+	allowed = {
+		original_tag = RYL
+	}
+	visible = {
+		has_completed_focus = ryl_gobis_smuggling_operations
+	}
+}
+ryloth_balance_of_power_cat= {
+	icon = GFX_Decision_Category_Icon_Senate
+	picture = GFX_decision_category_dsw
+	priority = 5
+	allowed = {
+		original_tag = RYL
+	}
+	visible = {
+		has_completed_focus = ryl_dangerous_gambit
+	}
+}

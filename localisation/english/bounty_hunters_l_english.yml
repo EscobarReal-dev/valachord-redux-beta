@@ -1,0 +1,62 @@
+﻿l_english:
+  #Bounty Hunter System
+ bounty_hunter_hiring:0 "Bounty Hunter's Guild"
+ bounty_hunter_hiring_desc:0 "When you need a job done right, you contact the Bounty Hunters Guild. While lacking the command ability of a seasoned officer, these hunters can provide invaluable combat assistance. On a regular contract, they can command a small yet elite contingent of our forces."
+ 
+ boba_fett:0 "§7Boba Fett§!"
+ latts_razzi:0 "§0Latts Razzi§!"
+ bossk:0 "§GBossk§!"
+ ig88:0 "§gIG-88B§!"
+ embo:0 "§GEmbo§!"
+ zuckuss:0 "§gZuckuss§!"
+ 4lom:0 "§94-LOM§!"
+ fennec_shand:0 "§OFennec Shand§!"
+ c21_highsinger:0 "§gC-21 Highsinger§!"
+ 
+ hire_boba_fett:0 "Hire $boba_fett$"
+ hire_boba_fett_tt:0 "Enlist $boba_fett$ for a §Y2§! year contract as a Ground Hero.\n"
+ return_boba_fett_tt:0 "$boba_fett$ will return to the §Y[BHG.GetName]§!.\n"
+ 
+ hire_latts_razzi:0 "Hire $latts_razzi$"
+ hire_latts_razzi_tt:0 "Enlist $latts_razzi$ for a §Y2§! year contract as a Ground Hero.\n"
+ return_latts_razzi_tt:0 "$latts_razzi$ will return to the §Y[BHG.GetName]§!.\n"
+
+ hire_bossk:0 "Hire $bossk$"
+ hire_bossk_tt:0 "Enlist $bossk$ for a §Y2§! year contract as a Ground Hero.\n"
+ return_bossk_tt:0 "$bossk$ will return to the §Y[BHG.GetName]§!.\n"
+
+ hire_ig88:0 "Hire $ig88$"
+ hire_ig88_tt:0 "Enlist $ig88$ for a §Y2§! year contract as a Ground Hero.\n"
+ return_ig88_tt:0 "$ig88$ will return to the §Y[BHG.GetName]§!.\n"
+
+ hire_embo:0 "Hire $embo$"
+ hire_embo_tt:0 "Enlist $embo$ for a §Y2§! year contract as a Ground Hero.\n"
+ return_embo_tt:0 "$embo$ will return to the §Y[BHG.GetName]§!.\n"
+
+ hire_zuckuss:0 "Hire $zuckuss$"
+ hire_zuckuss_tt:0 "Enlist $zuckuss$ for a §Y2§! year contract as a Ground Hero.\n"
+ return_zuckuss_tt:0 "$zuckuss$ will return to the §Y[BHG.GetName]§!.\n"
+
+ hire_4lom:0 "Hire $4lom$"
+ hire_4lom_tt:0 "Enlist $4lom$ for a §Y2§! year contract as a Ground Hero.\n"
+ return_4lom_tt:0 "$4lom$ will return to the §Y[BHG.GetName]§!.\n"
+
+ hire_fennec_shand:0 "Hire $fennec_shand$"
+ hire_fennec_shand_tt:0 "Enlist $fennec_shand$ for a §Y2§! year contract as a Ground Hero.\n"
+ return_fennec_shand_tt:0 "$fennec_shand$ will return to the §Y[BHG.GetName]§!.\n"
+
+ hire_c21_highsinger:0 "Hire $c21_highsinger$"
+ hire_c21_highsinger_tt:0 "Enlist $c21_highsinger$ for a §Y2§! year contract as a Ground Hero.\n"
+ return_c21_highsinger_tt:0 "$c21_highsinger$ will return to the §Y[BHG.GetName]§!.\n"
+ 
+ boba_hired:0 "$boba_fett$ is already hired"
+ bane_hired:0 "$latts_razzi$ is already hired"
+ bossk_hired:0 "$bossk$ is already hired"
+ ig88_hired:0 "$ig88$ is already hired"
+ embo_hired:0 "$embo$ is already hired"
+ zuckuss_hired:0 "$zuckuss$ is already hired"
+ lom_hired:0 "$4lom$ is already hired"
+ fennec_hired:0 "$fennec_shand$ is already hired"
+ razzi_hired:0 "$latts_razzi$ is already hired"
+ c21_hired:0 "$c21_highsinger$ is already hired"
+ 

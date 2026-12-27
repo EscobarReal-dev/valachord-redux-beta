@@ -1,0 +1,735 @@
+# Mon Cala rebelde: arvore interligada. Efeitos dos focos ainda por definir.
+focus_tree = {
+	id = mon_cala_rebel
+
+	country = {
+		factor = 0
+		modifier = {
+			add = 10
+			tag = MNR
+		}
+	}
+
+	continuous_focus_position = { x = 1300 y = 100 }
+
+	focus = {
+		id = MNR_the_uprising
+		icon = GFX_goal_selkath_popular_uprising
+		x = 6
+		y = 0
+		cost = 5
+		search_filters = { FOCUS_FILTER_POLITICAL }
+		ai_will_do = { factor = 10 }
+		completion_reward = {
+			add_war_support = 0.1
+			add_political_power = 100
+			set_power_balance = {
+				id = MNR_power_balance
+				left_side = MNR_quarren_side
+				right_side = MNR_mon_calamari_side
+				set_default = yes
+			}
+		}
+	}
+
+	focus = {
+		id = MNR_arm_the_knights
+		icon = GFX_goal_underground_weapon_fabricators
+		x = 3
+		y = 1
+		cost = 5
+		search_filters = { FOCUS_FILTER_MANPOWER }
+		prerequisite = { focus = MNR_the_uprising }
+		ai_will_do = { factor = 10 }
+		completion_reward = {
+			add_equipment_to_stockpile = {
+				type = infantry_equipment
+				amount = 3000
+			}
+			army_experience = 25
+			add_power_balance_value = {
+				id = MNR_power_balance
+				value = 0.1
+				tooltip_side = MNR_mon_calamari_side
+			}
+		}
+	}
+
+	focus = {
+		id = MNR_king_lee_char
+		icon = GFX_goal_viceroyal_claims
+		x = 6
+		y = 1
+		cost = 8
+		search_filters = { FOCUS_FILTER_POLITICAL }
+		prerequisite = { focus = MNR_the_uprising }
+		ai_will_do = { factor = 8 }
+		completion_reward = {
+			add_stability = 0.1
+			add_political_power = 100
+			add_power_balance_value = {
+				id = MNR_power_balance
+				value = 0.1
+				tooltip_side = MNR_mon_calamari_side
+			}
+		}
+	}
+
+	focus = {
+		id = MNR_convert_city_ships
+		icon = GFX_goal_fleet_from_nothing
+		x = 9
+		y = 1
+		cost = 8
+		search_filters = { FOCUS_FILTER_INDUSTRY }
+		prerequisite = { focus = MNR_the_uprising }
+		ai_will_do = { factor = 6 }
+		completion_reward = {
+			add_offsite_building = {
+				type = dockyard
+				level = 2
+			}
+			add_power_balance_value = {
+				id = MNR_power_balance
+				value = 0.1
+				tooltip_side = MNR_mon_calamari_side
+			}
+		}
+	}
+
+	focus = {
+		id = MNR_rally_the_quarren
+		icon = GFX_goal_generic_hands_together
+		x = 4
+		y = 2
+		cost = 5
+		search_filters = { FOCUS_FILTER_MANPOWER }
+		prerequisite = { focus = MNR_arm_the_knights }
+		prerequisite = { focus = MNR_king_lee_char }
+		ai_will_do = { factor = 10 }
+		completion_reward = {
+			add_manpower = 50000
+			add_power_balance_value = {
+				id = MNR_power_balance
+				value = -0.15
+				tooltip_side = MNR_quarren_side
+			}
+		}
+	}
+
+	focus = {
+		id = MNR_hidden_shipyards
+		icon = GFX_goal_generic_shipyard
+		x = 8
+		y = 2
+		cost = 8
+		search_filters = { FOCUS_FILTER_INDUSTRY }
+		prerequisite = { focus = MNR_king_lee_char }
+		prerequisite = { focus = MNR_convert_city_ships }
+		ai_will_do = { factor = 6 }
+		completion_reward = {
+			add_offsite_building = {
+				type = dockyard
+				level = 4
+			}
+			add_tech_bonus = {
+				name = MNR_naval_bonus
+				bonus = 1.0
+				uses = 1
+				category = naval_equipment
+			}
+		}
+	}
+
+	focus = {
+		id = MNR_fight_beneath_the_waves
+		icon = GFX_goal_territory_liberation_operations
+		x = 2
+		y = 3
+		cost = 5
+		search_filters = { FOCUS_FILTER_WAR_SUPPORT }
+		prerequisite = { focus = MNR_rally_the_quarren }
+		ai_will_do = { factor = 10 }
+		completion_reward = {
+			add_ideas = MNR_fighting_beneath_the_waves
+			add_power_balance_value = {
+				id = MNR_power_balance
+				value = -0.15
+				tooltip_side = MNR_quarren_side
+			}
+		}
+	}
+
+	focus = {
+		id = MNR_restore_the_monarchy
+		icon = GFX_goal_bestowal_of_viceroyalty
+		x = 7
+		y = 3
+		cost = 8
+		search_filters = { FOCUS_FILTER_POLITICAL }
+		prerequisite = { focus = MNR_rally_the_quarren }
+		prerequisite = { focus = MNR_hidden_shipyards }
+		mutually_exclusive = { focus = MNR_empower_the_regency }
+		ai_will_do = {
+			factor = 2
+			modifier = {
+				factor = 0
+				is_historical_focus_on = yes
+			}
+		}
+		completion_reward = {
+			add_power_balance_value = {
+				id = MNR_power_balance
+				value = 0.15
+				tooltip_side = MNR_mon_calamari_side
+			}
+		}
+	}
+
+	focus = {
+		id = MNR_empower_the_regency
+		icon = GFX_goal_elect_first_council
+		x = 5
+		y = 3
+		cost = 8
+		search_filters = { FOCUS_FILTER_POLITICAL }
+		prerequisite = { focus = MNR_rally_the_quarren }
+		prerequisite = { focus = MNR_hidden_shipyards }
+		mutually_exclusive = { focus = MNR_restore_the_monarchy }
+		ai_will_do = { factor = 5 }
+		completion_reward = {
+			add_power_balance_value = {
+				id = MNR_power_balance
+				value = -0.15
+				tooltip_side = MNR_quarren_side
+			}
+		}
+	}
+
+	focus = {
+		id = MNR_heavy_cruisers
+		icon = GFX_goal_seek_out_cala_cruisers
+		x = 9
+		y = 3
+		cost = 8
+		search_filters = { FOCUS_FILTER_NAVY_XP }
+		prerequisite = { focus = MNR_hidden_shipyards }
+		mutually_exclusive = { focus = MNR_swarm_of_escorts }
+		ai_will_do = { factor = 5 }
+		completion_reward = {
+			add_tech_bonus = {
+				name = MNR_heavy_cruisers
+				bonus = 1.0
+				uses = 2
+				category = ca_tech
+			}
+		}
+	}
+
+	focus = {
+		id = MNR_swarm_of_escorts
+		icon = GFX_goal_generic_quarren_corvette
+		x = 11
+		y = 3
+		cost = 8
+		search_filters = { FOCUS_FILTER_NAVY_XP }
+		prerequisite = { focus = MNR_hidden_shipyards }
+		mutually_exclusive = { focus = MNR_heavy_cruisers }
+		ai_will_do = { factor = 3 }
+		completion_reward = {
+			add_tech_bonus = {
+				name = MNR_swarm_of_escorts
+				bonus = 1.0
+				uses = 2
+				category = dd_tech
+			}
+		}
+	}
+
+	focus = {
+		id = MNR_liberate_mon_cala
+		icon = GFX_goal_liberation_mon_cala
+		x = 4
+		y = 4
+		cost = 8
+		search_filters = { FOCUS_FILTER_WAR_SUPPORT }
+		prerequisite = { focus = MNR_fight_beneath_the_waves }
+		prerequisite = { focus = MNR_restore_the_monarchy focus = MNR_empower_the_regency }
+		available = {
+			has_full_control_of_state = 9
+			NOT = { has_war_with = MON }
+		}
+		ai_will_do = { factor = 10 }
+		completion_reward = {
+			add_stability = 0.1
+			9 = {
+				add_extra_state_shared_building_slots = 3
+				add_building_construction = {
+					type = industrial_complex
+					level = 3
+					instant_build = yes
+				}
+			}
+		}
+	}
+
+	focus = {
+		id = MNR_mon_calamari_fleet
+		icon = GFX_goal_one_fleet_one_rebellion
+		x = 8
+		y = 4
+		cost = 8
+		search_filters = { FOCUS_FILTER_NAVY_XP }
+		prerequisite = { focus = MNR_restore_the_monarchy focus = MNR_empower_the_regency }
+		prerequisite = { focus = MNR_heavy_cruisers focus = MNR_swarm_of_escorts }
+		ai_will_do = { factor = 6 }
+		completion_reward = {
+			create_equipment_variant = {
+				name = "MC75 Shielded Star Cruiser"
+				type = ship_hull_mc75
+				model = "REB_battleship_0_entity"
+				icon = "GFX_ship_hull_mc75_medium"
+				allow_without_tech = yes
+				modules = {
+					fixed_ship_battery_slot = ship_heavy_battery_2
+					fixed_ship_anti_air_slot = ship_anti_air_2
+					fixed_ship_fire_control_system_slot = ship_fire_control_system_2
+					fixed_ship_radar_slot = ship_radar_2
+					fixed_ship_engine_slot = heavy_ship_engine_2
+					fixed_ship_secondaries_slot = dp_ship_secondaries_1
+					fixed_ship_armor_slot = ship_armor_mon_calamari_shields
+					front_1_custom_slot = ship_anti_air_2
+					mid_1_custom_slot = ship_airplane_launcher_1
+					mid_2_custom_slot = ship_airplane_launcher_1
+					rear_1_custom_slot = ship_heavy_battery_2
+				}
+			}
+			create_equipment_variant = {
+				name = "Dreadnought Class"
+				type = ship_hull_cruiser_2
+				allow_without_tech = yes
+				modules = {
+					fixed_ship_battery_slot = ship_medium_battery_1
+					fixed_ship_anti_air_slot = ship_anti_air_1
+					fixed_ship_fire_control_system_slot = ship_fire_control_system_0
+					fixed_ship_radar_slot = empty
+					fixed_ship_engine_slot = cruiser_ship_engine_1
+					fixed_ship_armor_slot = ship_armor_cruiser_1
+					mid_1_custom_slot = ship_torpedo_1
+					mid_2_custom_slot = empty
+					rear_1_custom_slot = empty
+				}
+			}
+			create_equipment_variant = {
+				name = "MC30 Light Cruiser"
+				type = ship_hull_cruiser_2
+				allow_without_tech = yes
+				modules = {
+					fixed_ship_battery_slot = ship_light_medium_battery_1
+					fixed_ship_anti_air_slot = ship_anti_air_1
+					fixed_ship_fire_control_system_slot = ship_fire_control_system_0
+					fixed_ship_radar_slot = empty
+					fixed_ship_engine_slot = cruiser_ship_engine_1
+					fixed_ship_armor_slot = ship_armor_cruiser_1
+					mid_1_custom_slot = ship_torpedo_1
+					mid_2_custom_slot = empty
+					rear_1_custom_slot = empty
+				}
+			}
+			create_ship = {
+				type = ship_hull_mc75
+				equipment_variant = "MC75 Shielded Star Cruiser"
+				amount = 10
+			}
+			create_ship = {
+				type = ship_hull_cruiser_2
+				equipment_variant = "Dreadnought Class"
+				amount = 5
+			}
+			create_ship = {
+				type = ship_hull_cruiser_2
+				equipment_variant = "MC30 Light Cruiser"
+				amount = 10
+			}
+			create_ship = {
+				type = ship_hull_light_2
+				equipment_variant = "Hammerhead Corvette"
+				amount = 45
+			}
+			custom_effect_tooltip = MNR_mc75_locked_tt
+		}
+	}
+
+	focus = {
+		id = MNR_united_mon_cala
+		icon = GFX_goal_befriend_mon_cala
+		x = 6
+		y = 5
+		cost = 8
+		search_filters = { FOCUS_FILTER_POLITICAL }
+		prerequisite = { focus = MNR_liberate_mon_cala }
+		prerequisite = { focus = MNR_mon_calamari_fleet }
+		mutually_exclusive = { focus = MNR_quarren_rule focus = MNR_mon_calamari_rule }
+		available = {
+			power_balance_value = {
+				id = MNR_power_balance
+				value > -0.2
+			}
+			power_balance_value = {
+				id = MNR_power_balance
+				value < 0.2
+			}
+		}
+		ai_will_do = { factor = 10 }
+		completion_reward = {
+			add_country_leader_role = {
+				character = MNR_gial_ackbar
+				promote_leader = yes
+				country_leader = {
+					desc = POLITICS_MNR_ACKBAR_DESC
+					ideology = republican_subtype
+					expire = "3000.01.01.01"
+					traits = { }
+				}
+			}
+			set_cosmetic_tag = MNR_united
+		}
+	}
+
+	focus = {
+		id = MNR_quarren_rule
+		icon = GFX_goal_generic_quarren_corvette
+		x = 3
+		y = 5
+		cost = 8
+		search_filters = { FOCUS_FILTER_POLITICAL }
+		prerequisite = { focus = MNR_liberate_mon_cala }
+		prerequisite = { focus = MNR_mon_calamari_fleet }
+		mutually_exclusive = { focus = MNR_united_mon_cala focus = MNR_mon_calamari_rule }
+		available = {
+			power_balance_value = {
+				id = MNR_power_balance
+				value < -0.2
+			}
+		}
+		ai_will_do = {
+			factor = 2
+			modifier = {
+				factor = 0
+				is_historical_focus_on = yes
+			}
+		}
+		completion_reward = {
+			add_country_leader_role = {
+				character = MNR_nossor_ri
+				promote_leader = yes
+				country_leader = {
+					desc = POLITICS_MNR_NOSSOR_RI_DESC
+					ideology = republican_subtype
+					expire = "3000.01.01.01"
+					traits = { }
+				}
+			}
+		}
+	}
+
+	focus = {
+		id = MNR_mon_calamari_rule
+		icon = GFX_goal_raddus_icon
+		x = 9
+		y = 5
+		cost = 8
+		search_filters = { FOCUS_FILTER_POLITICAL }
+		prerequisite = { focus = MNR_restore_the_monarchy }
+		prerequisite = { focus = MNR_liberate_mon_cala }
+		prerequisite = { focus = MNR_mon_calamari_fleet }
+		mutually_exclusive = { focus = MNR_united_mon_cala focus = MNR_quarren_rule }
+		available = {
+			power_balance_value = {
+				id = MNR_power_balance
+				value > 0.2
+			}
+		}
+		ai_will_do = {
+			factor = 2
+			modifier = {
+				factor = 0
+				is_historical_focus_on = yes
+			}
+		}
+		completion_reward = {
+			set_popularities = {
+				republican = 30
+				neutrality = 70
+				imperial = 0
+				radical = 0
+			}
+			set_politics = {
+				ruling_party = neutrality
+				elections_allowed = no
+			}
+			if = {
+				limit = { has_idea = MON_king_lee_char }
+				remove_ideas = MON_king_lee_char
+			}
+			add_ideas = MNR_king_on_the_throne
+			add_country_leader_role = {
+				character = MNR_king_lee_char_ruler
+				promote_leader = yes
+				country_leader = {
+					desc = POLITICS_MNR_LEE_CHAR_DESC
+					ideology = monarchy
+					expire = "3000.01.01.01"
+					traits = { }
+				}
+			}
+		}
+	}
+
+	focus = {
+		id = MNR_contact_the_alliance
+		icon = GFX_goal_formalize_alliance
+		x = 6
+		y = 6
+		cost = 8
+		search_filters = { FOCUS_FILTER_POLITICAL }
+		prerequisite = { focus = MNR_united_mon_cala focus = MNR_quarren_rule focus = MNR_mon_calamari_rule }
+		ai_will_do = { factor = 10 }
+		completion_reward = {
+			add_political_power = 50
+			if = {
+				limit = { country_exists = ALD }
+				add_opinion_modifier = {
+					target = ALD
+					modifier = MNR_rebel_contacts
+				}
+				reverse_add_opinion_modifier = {
+					target = ALD
+					modifier = MNR_rebel_contacts
+				}
+			}
+		}
+	}
+
+	focus = {
+		id = MNR_join_the_alliance
+		icon = GFX_goal_alliance_to_restore_republic
+		x = 3
+		y = 7
+		cost = 8
+		search_filters = { FOCUS_FILTER_POLITICAL }
+		prerequisite = { focus = MNR_contact_the_alliance }
+		available = {
+			ALD = {
+				exists = yes
+				is_in_faction = yes
+			}
+			NOT = { is_in_faction_with = ALD }
+		}
+		bypass = { is_in_faction_with = ALD }
+		ai_will_do = { factor = 10 }
+		completion_reward = {
+			if = {
+				limit = { is_in_faction = yes }
+				leave_faction = yes
+			}
+			random_country = {
+				limit = {
+					is_faction_leader = yes
+					OR = {
+						tag = ALD
+						is_in_faction_with = ALD
+					}
+				}
+				add_to_faction = MNR
+			}
+		}
+	}
+
+	focus = {
+		id = MNR_mobilizes
+		icon = GFX_goal_planetary_mobilization
+		x = 7
+		y = 7
+		cost = 8
+		search_filters = { FOCUS_FILTER_WAR_SUPPORT }
+		prerequisite = { focus = MNR_contact_the_alliance }
+		ai_will_do = { factor = 5 }
+		completion_reward = {
+		}
+	}
+
+	focus = {
+		id = MNR_reform_royal_guard
+		icon = GFX_goal_rebel_trooper_helmet
+		x = 4
+		y = 8
+		cost = 8
+		search_filters = { FOCUS_FILTER_MANPOWER }
+		prerequisite = { focus = MNR_mobilizes }
+		ai_will_do = { factor = 5 }
+		completion_reward = {
+		}
+	}
+
+	focus = {
+		id = MNR_war_factories
+		icon = GFX_goal_generic_military_factory1
+		x = 7
+		y = 8
+		cost = 8
+		search_filters = { FOCUS_FILTER_INDUSTRY }
+		prerequisite = { focus = MNR_mobilizes }
+		ai_will_do = { factor = 5 }
+		completion_reward = {
+		}
+	}
+
+	focus = {
+		id = MNR_orbital_shipyards
+		icon = GFX_goal_generic_dockyard
+		x = 10
+		y = 8
+		cost = 8
+		search_filters = { FOCUS_FILTER_INDUSTRY }
+		prerequisite = { focus = MNR_mobilizes }
+		ai_will_do = { factor = 5 }
+		completion_reward = {
+		}
+	}
+
+	focus = {
+		id = MNR_amphibious_troops
+		icon = GFX_goal_wookie_marines
+		x = 5
+		y = 9
+		cost = 8
+		search_filters = { FOCUS_FILTER_MANPOWER }
+		prerequisite = { focus = MNR_reform_royal_guard }
+		prerequisite = { focus = MNR_war_factories }
+		ai_will_do = { factor = 5 }
+		completion_reward = {
+		}
+	}
+
+	focus = {
+		id = MNR_shield_generators
+		icon = GFX_goal_generic_shield
+		x = 8
+		y = 9
+		cost = 8
+		search_filters = { FOCUS_FILTER_NAVY_XP }
+		prerequisite = { focus = MNR_war_factories }
+		prerequisite = { focus = MNR_orbital_shipyards }
+		ai_will_do = { factor = 5 }
+		completion_reward = {
+			set_technology = { mon_calamari_shields_tech = 1 popup = no }
+			custom_effect_tooltip = MNR_mon_calamari_shields_tt
+		}
+	}
+
+	focus = {
+		id = MNR_naval_academy
+		icon = GFX_goal_firecoral_naval_academy
+		x = 11
+		y = 9
+		cost = 8
+		search_filters = { FOCUS_FILTER_NAVY_XP }
+		prerequisite = { focus = MNR_orbital_shipyards }
+		ai_will_do = { factor = 5 }
+		completion_reward = {
+		}
+	}
+
+	focus = {
+		id = MNR_mc80_program
+		icon = GFX_goal_generic_cruiser2
+		x = 9
+		y = 10
+		cost = 8
+		search_filters = { FOCUS_FILTER_NAVY_XP }
+		prerequisite = { focus = MNR_shield_generators }
+		prerequisite = { focus = MNR_naval_academy }
+		ai_will_do = { factor = 5 }
+		completion_reward = {
+		}
+	}
+
+	focus = {
+		id = MNR_starfighter_hangars
+		icon = GFX_goal_hangar_architecture
+		x = 12
+		y = 10
+		cost = 8
+		search_filters = { FOCUS_FILTER_NAVY_XP }
+		prerequisite = { focus = MNR_naval_academy }
+		ai_will_do = { factor = 5 }
+		completion_reward = {
+		}
+	}
+
+	focus = {
+		id = MNR_veterans_of_the_deep
+		icon = GFX_goal_elite_milita_men
+		x = 7
+		y = 11
+		cost = 8
+		search_filters = { FOCUS_FILTER_MANPOWER }
+		prerequisite = { focus = MNR_amphibious_troops }
+		prerequisite = { focus = MNR_mc80_program }
+		ai_will_do = { factor = 5 }
+		completion_reward = {
+		}
+	}
+
+	focus = {
+		id = MNR_the_viscount
+		icon = GFX_goal_first_rebel_fleet
+		x = 9
+		y = 12
+		cost = 8
+		search_filters = { FOCUS_FILTER_WAR_SUPPORT }
+		prerequisite = { focus = MNR_veterans_of_the_deep }
+		prerequisite = { focus = MNR_mc80_program }
+		prerequisite = { focus = MNR_starfighter_hangars }
+		ai_will_do = { factor = 5 }
+		completion_reward = {
+			set_technology = { viscount_hull_tech = 1 popup = no }
+			custom_effect_tooltip = MNR_viscount_hull_tt
+			create_equipment_variant = {
+				name = "Viscount Class"
+				type = ship_hull_viscount
+				icon = "GFX_ship_hull_viscount_medium"
+				allow_without_tech = yes
+				modules = {
+					fixed_ship_engine_slot = heavy_ship_engine_4
+					fixed_ship_battery_slot = ship_super_heavy_battery_1
+					fixed_ship_anti_air_slot = ship_anti_air_3
+					fixed_ship_radar_slot = ship_radar_3
+					fixed_ship_fire_control_system_slot = ship_fire_control_system_3
+					fixed_ship_secondaries_slot = ship_secondaries_2
+					fixed_ship_armor_slot = ship_armor_mon_calamari_shields
+					front_1_custom_slot = ship_super_heavy_battery_1
+					front_2_custom_slot = ship_super_heavy_battery_1
+					mid_1_custom_slot = ship_secondaries_2
+					mid_2_custom_slot = ship_secondaries_2
+					mid_3_custom_slot = ship_anti_air_3
+					rear_1_custom_slot = ship_super_heavy_battery_1
+					rear_2_custom_slot = ship_super_heavy_battery_1
+				}
+			}
+			add_equipment_production = {
+				equipment = {
+					type = ship_hull_viscount
+					creator = "MNR"
+					version_name = "Viscount Class"
+				}
+				name = "Viscount"
+				requested_factories = 5
+				progress = 0.5
+				amount = 1
+			}
+		}
+	}
+
+}

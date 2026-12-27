@@ -1,0 +1,93 @@
+on_actions = {
+	
+	on_monthly_MND = {
+		effect ={
+			if = {
+				limit = {
+					has_completed_focus = MND_labor_camp_liberation
+					country_exists = MDP
+				}
+				if = {
+					limit = {
+						check_variable = {
+							MND_captives_in_118_var < 7500
+						}
+						MDP = {
+							controls_state = 118
+						}
+					}
+					add_to_variable = { MND_captives_in_118_var = 375 }
+					clamp_variable = {
+						var = MND_captives_in_118_var
+						min = 0
+						max = 7500
+					}
+				}
+				if = {
+					limit = {
+						check_variable = {
+							MND_captives_in_119_var < 1500
+						}
+						MDP = {
+							controls_state = 119
+						}
+					}
+					add_to_variable = { MND_captives_in_119_var = 75 }
+					clamp_variable = {
+						var = MND_captives_in_119_var
+						min = 0
+						max = 1500
+					}
+				}
+				if = {
+					limit = {
+						check_variable = {
+							MND_captives_in_120_var < 4000
+						}
+						MDP = {
+							controls_state = 120
+						}
+					}
+					add_to_variable = { MND_captives_in_120_var = 200 }
+					clamp_variable = {
+						var = MND_captives_in_120_var
+						min = 0
+						max = 4000
+					}
+				}
+				if = {
+					limit = {
+						check_variable = {
+							MND_captives_in_121_var < 2500
+						}
+						MDP = {
+							controls_state = 121
+						}
+					}
+					add_to_variable = { MND_captives_in_121_var = 125 }
+					clamp_variable = {
+						var = MND_captives_in_121_var
+						min = 0
+						max = 2500
+					}
+				}
+				if = {
+					limit = {
+						check_variable = {
+							MND_captives_in_122_var < 500
+						}
+						MDP = {
+							controls_state = 122
+						}
+					}
+					add_to_variable = { MND_captives_in_122_var = 25 }
+					clamp_variable = {
+						var = MND_captives_in_122_var
+						min = 0
+						max = 500
+					}
+				}
+			}
+		}
+	}
+}

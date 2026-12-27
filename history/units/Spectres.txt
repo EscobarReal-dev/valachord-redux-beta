@@ -1,0 +1,68 @@
+division_template = {
+	name = "Spectre Infantry"
+	division_names_group = EMP_ARM_02
+
+	regiments = {
+		infantry = { x = 0 y = 0 }
+		infantry = { x = 0 y = 1 }
+		infantry = { x = 0 y = 2 }
+		infantry = { x = 1 y = 0 }
+		infantry = { x = 1 y = 1 }
+		infantry = { x = 1 y = 2 }
+	}
+	support = {
+		engineer = { x = 0 y = 0}
+	}
+}
+division_template = {
+	name = "Spectre Operatives"
+	division_names_group = EMP_ARM_02
+
+	regiments = {
+		infantry = { x = 0 y = 0 }
+		infantry = { x = 0 y = 1 }
+		infantry = { x = 0 y = 2 }
+		infantry = { x = 1 y = 0 }
+		infantry = { x = 1 y = 1 }
+	}
+	support = {
+		engineer = { x = 0 y = 0}
+	}
+}
+units = {
+	division= {	# "1era División del Ejaculate"
+		name = "Ghost Crew"
+		location = 1187 # Aldera City
+		division_template = "Spectre Operatives"
+		start_experience_factor = 0.1
+		start_equipment_factor = 0.98
+	}
+	division= {	# "1era División del Ejaculate"
+		name = "Spectre Operatives"
+		location = 1188 # Aldera City
+		division_template = "Spectre Operatives"
+		start_experience_factor = 0.1
+		start_equipment_factor = 0.93
+	}
+	division= {	# "1era División del Ejaculate"
+		name = "Spectre Infantry"
+		location = 1185 # Aldera City
+		division_template = "Spectre Infantry"
+		start_experience_factor = 0.1
+		start_equipment_factor = 0.68
+	}
+	division= {	# "1era División del Ejaculate"
+		name = "Spectre Infantry"
+		location = 753 # Aldera City
+		division_template = "Spectre Infantry"
+		start_experience_factor = 0.1
+		start_equipment_factor = 0.83
+	}
+	division= {	# "1era División del Ejaculate"
+		name = "Spectre Infantry"
+		location = 643 # Aldera City
+		division_template = "Spectre Infantry"
+		start_experience_factor = 0.1
+		start_equipment_factor = 0.72
+	}
+}

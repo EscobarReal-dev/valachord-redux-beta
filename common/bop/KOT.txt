@@ -1,0 +1,176 @@
+
+KOT_power_balance = {
+	initial_value = 0.2
+	left_side = KOT_senate_side	
+	right_side = KOT_rahm_side
+	decision_category = kota_balance_of_power_cat
+	
+	### Neutral status
+	range = {
+		id = KOT_balance_range
+		min = -0.10
+		max = 0.10
+		modifier = {
+		}
+		on_activate = {
+			set_global_flag = KOT_balanced_control
+		}
+		on_deactivate = {
+			clr_global_flag = KOT_balanced_control
+		}
+	}
+	
+	side = {
+		id = KOT_senate_side
+		icon = GFX_bop_valarebel
+		
+		range = {
+			id = KOT_senate_low_control
+			min = -0.3
+			max = -0.1
+			modifier = {
+				war_support_factor = -0.05
+				resistance_activity = -0.025
+				republican_drift = 0.01
+			}
+			on_activate = {
+				set_global_flag = KOT_senate_low_control
+			}
+			on_deactivate = {
+				clr_global_flag = KOT_senate_low_control
+			}
+		}
+
+		range = {
+			id = KOT_senate_medium_control
+			min = -0.6
+			max = -0.3
+			modifier = {
+				political_advisor_cost_factor = 0.1
+				war_support_factor = -0.1
+				republican_drift = 0.05
+				resistance_activity = -0.075
+			}
+			on_activate = {
+				set_global_flag = KOT_senate_medium_control
+			}
+			on_deactivate = {
+				clr_global_flag = KOT_senate_medium_control
+			}
+		}
+
+		range = {
+			id = KOT_senate_high_control
+			min = -0.9
+			max = -0.6
+			modifier = {
+				political_advisor_cost_factor = 0.2
+				war_support_factor = -0.15
+				republican_drift = 0.2
+				resistance_activity = -0.15
+			}
+			on_activate = {
+				set_country_flag = KOT_senate_high_control
+			}
+			on_deactivate = {
+				clr_country_flag = KOT_senate_high_control
+			}
+		}
+
+		range = {
+			id = KOT_senate_total_control
+			min = -1
+			max = -0.9
+			modifier = {
+				political_advisor_cost_factor = 0.25
+				war_support_factor = -0.2
+				resistance_activity = -0.30
+			}
+			on_activate = {
+				country_event = {
+					id = kota.51
+				}
+				remove_power_balance = {
+					id = KOT_power_balance
+				}
+				set_country_flag = KOT_senate_total_control
+			}
+			on_deactivate = {
+			}
+		}
+	}
+	
+	side = {
+		id = KOT_rahm_side
+		icon = GFX_bop_valakota
+		
+		range = {
+			id = KOT_rahm_low_control
+			min = 0.1
+			max = 0.3
+			modifier = {
+				war_support_factor = 0.05
+				republican_drift = -0.01
+				resistance_activity = 0.05
+			}
+			on_activate = {
+				set_global_flag = KOT_rahm_low_control
+			}
+			on_deactivate = {
+				clr_global_flag = KOT_rahm_low_control
+			}
+		}
+
+		range = {
+			id = KOT_rahm_medium_control
+			min = 0.3
+			max = 0.6
+			modifier = {
+				war_support_factor = 0.1
+				political_power_factor = 0.025
+				republican_drift = -0.05
+				resistance_activity = 0.15
+			}
+			on_activate = {
+				set_global_flag = KOT_rahm_medium_control
+			}
+			on_deactivate = {
+				clr_global_flag = KOT_rahm_medium_control
+			}
+		}
+
+		range = {
+			id = KOT_rahm_high_control
+			min = 0.6
+			max = 0.9
+			modifier = {
+				war_support_factor = 0.15
+				political_power_factor = 0.05
+				republican_drift = -0.2
+				resistance_activity = 0.3
+			}
+			on_activate = {
+				set_global_flag = KOT_rahm_high_control
+			}
+			on_deactivate = {
+				clr_global_flag = KOT_rahm_high_control
+			}
+		}
+
+		range = {
+			id = KOT_rahm_total_control
+			min = 0.9
+			max = 1
+			modifier = {
+				war_support_factor = 0.2
+				political_power_factor = 0.075
+			}
+			on_activate = {
+				set_global_flag = KOT_rahm_total_control
+			}
+			on_deactivate = {
+				clr_global_flag = KOT_rahm_total_control
+			}
+		}
+	}
+}

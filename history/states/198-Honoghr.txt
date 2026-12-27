@@ -1,0 +1,22 @@
+state={
+	id=198
+	name="STATE_198"
+	provinces={
+		12628 12629 12630 12634 12638 12640 12641 12642 12643 12644 12645 
+	}
+	history = {
+		owner = ORA
+		add_core_of = ORA
+		buildings = {
+			infrastructure = 2
+			industrial_complex = 1
+			12634 = {
+				naval_base = 2
+			}
+		}
+		victory_points = { 12634 5 }
+	}
+	manpower=10154363
+	state_category=rural
+	buildings_max_level_factor=1.000
+}

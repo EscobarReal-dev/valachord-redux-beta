@@ -1,0 +1,189 @@
+characters = {
+	DKJ_jiliac = {
+		name = "Jiliac Desilijic Tiron"
+		portraits = {
+			civilian = {
+				large = "gfx/leaders/DKJ/Jiliac.png"
+				small = "gfx/interface/ideas/DKJ/Minister_Jiliac.png"
+			}
+		}
+		country_leader = {
+			desc = "POLITICS_JILIAC_DESC"
+			ideology = despotism
+		}
+	}
+	DKJ_salacious_b_crumb = {
+		name = "Salacious B. Crumb"
+		advisor = {
+			slot = political_advisor
+			idea_token = DKJ_salacious_b_crumb_advisor
+			ledger = civilian
+			cost = 150
+			allowed = {
+				original_tag = DKJ
+			}
+			traits = {
+				jester
+			}
+		}
+		portraits = {
+			civilian = {
+				small = "gfx/interface/ideas/DKJ/Minister_Salacious_B_Crumb.png"
+			}
+		}
+	}
+	DKJ_jabba = {
+		name = "Jabba Desilijic Tiure"
+		portraits = {
+			civilian = {
+				large = "gfx/leaders/HUT/Jabba.png"
+				small = "gfx/interface/ideas/DKJ/Minister_Jabba.png"
+			}
+		}
+		advisor = {
+			slot = political_advisor
+			idea_token = DKJ_jabba_advisor
+			ledger = civilian
+			cost = 150
+			allowed = {
+				original_tag = DKJ
+			}
+			traits = {
+				perfervid_slugggard eminence_of_tatooine
+			}
+		}
+	}
+	DKJ_max_rebo = {
+		name = "Max Rebo"
+		advisor = {
+			slot = political_advisor
+			idea_token = HUT_max_rebo_advisor
+			ledger = civilian
+			cost = 150
+			allowed = {
+				original_tag = DKJ
+			}
+			traits = {
+				jizz_wailers_leader
+			}
+		}
+		portraits = {
+			civilian = {
+				small = "gfx/interface/ideas/HUT/Minister_MaxRebo.png"
+			}
+		}
+	}
+	DKJ_T3PO = {
+		name = "T-3PO"
+		advisor = { 
+			slot = political_advisor
+			idea_token = HUT_T3P0_advisor
+			ledger = civilian
+			cost = 150
+			allowed = {
+				original_tag = DKJ
+			}
+			traits = {
+				droid_trait
+			}
+		}
+		portraits = {
+			civilian = {
+				small = "gfx/interface/ideas/Minister_3PO-7.png"
+			}
+		}
+	}
+	DKJ_greedo = {
+		name = "Greedo"
+		corps_commander = {
+			traits = { bounty_hunter trait_reckless politically_connected swamp_fox }
+			skill = 2
+			attack_skill = 1
+			defense_skill = 2
+			planning_skill = 1
+			logistics_skill = 1
+		}
+		advisor = {
+			slot = army_chief
+			idea_token = DKJ_greedo_advisor
+			ledger = army
+			cost = 150
+			allowed = {
+				original_tag = DKJ
+			}
+			traits = {
+				army_chief_maneuver_1
+			}
+			ai_will_do = {
+				factor = 3.000
+			}
+		}
+		portraits = {
+			army = {
+				large = "gfx/leaders/DKJ/Greedo.png"
+				small = "gfx/interface/ideas/DKJ/Minister_Greedo.png"
+			}
+		}
+	}
+	DKJ_torkil = {
+		name = "Torkil Mux"
+		navy_leader = {
+			traits = { privateer blockade_runner fly_swatter }
+			skill = 2
+			attack_skill = 2
+			defense_skill = 2
+			maneuvering_skill = 3
+			coordination_skill = 2
+		}
+		advisor = {
+			slot = navy_chief
+			idea_token = DKJ_torkil_idea
+			ledger = navy
+			cost = 150
+			traits = {
+				navy_chief_maneuver_1
+			}
+			ai_will_do = {
+				factor = 7.000
+			}
+		}
+		portraits = {
+			navy = {
+				large = "gfx/leaders/DKJ/Torkil.png"
+				small = "gfx/interface/ideas/DKJ/Minister_Torkil.png"
+			}
+		}
+	}
+	DKJ_wam_lufba = {
+		name = "Wam Lufba"
+		corps_commander = {
+			traits = { trait_reckless }
+			skill = 1
+			attack_skill = 2
+			defense_skill = 1
+			planning_skill = 1
+			logistics_skill = 1
+		}
+		advisor = {
+			slot = high_command
+			idea_token = DKJ_wam_lufba_advisor
+			ledger = army
+			cost = 150
+			allowed = {
+				original_tag = DKJ
+			}
+			traits = {
+				army_regrouping_1
+			}
+			ai_will_do = {
+				factor = 3.000
+			}
+		}
+		portraits = {
+			army = {
+				large = "gfx/leaders/DKJ/Wam_Lufba.png"
+				small = "gfx/interface/ideas/DKJ/Minister_Lufba.png"
+			}
+		}
+	}
+}

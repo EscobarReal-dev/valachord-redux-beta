@@ -1,0 +1,100 @@
+@cost = 30
+
+unit_medals = {
+	nova_star_medal = {
+	
+		available = { original_tag = EMP }
+		frame = 1
+		icon = "GFX_medal_icon_emp"
+		
+		cost = @cost
+		
+		unit_modifiers = {
+			breakthrough_factor = 0.075
+		}
+		
+		one_time_effect = {
+			add_divisional_commander_xp = 100
+		}
+	}
+	
+	crimson_star = {
+		available = { original_tag = EMP }
+		frame = 2
+		icon = "GFX_medal_icon_emp"
+		
+		cost = @cost
+		
+		unit_modifiers = {
+			army_org_factor = 0.1
+		}
+		
+		one_time_effect = {
+			add_divisional_commander_xp = 100
+		}
+	}
+	
+	emperors_will = {
+		available = { original_tag = EMP }
+		frame = 3
+		icon = "GFX_medal_icon_emp"
+		
+		cost = @cost
+		
+		unit_modifiers = {
+			experience_loss_factor = -0.2
+		}
+		
+		one_time_effect = {
+			add_divisional_commander_xp = 100
+		}
+	}
+	
+	hero_of_empire = {
+		available = { original_tag = EMP }
+		frame = 4
+		icon = "GFX_medal_icon_emp"
+		
+		cost = @cost
+		
+		unit_modifiers = {
+			army_attack_factor = 0.05
+		}
+		
+		one_time_effect = {
+			add_divisional_commander_xp = 100
+		}
+	}
+	
+	medal_of_emperors_fist = {
+		available = { original_tag = EMP }
+		frame = 5
+		icon = "GFX_medal_icon_emp"
+		
+		cost = @cost
+		
+		unit_modifiers = {
+			breakthrough_factor = 0.075
+		}
+		
+		one_time_effect = {
+			add_divisional_commander_xp = 100
+		}
+	}
+	
+	medal_of_imperial_honour = {
+		available = { original_tag = EMP }
+		frame = 6
+		icon = "GFX_medal_icon_emp"
+		
+		cost = @cost
+		
+		unit_modifiers = {
+			army_strength_factor = 0.075
+		}
+		
+		one_time_effect = {
+			add_divisional_commander_xp = 100
+		}
+	}
+}

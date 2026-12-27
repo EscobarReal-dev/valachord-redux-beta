@@ -1,0 +1,26 @@
+spriteTypes = {
+	spriteType = {
+		name = "GFX_micro_nations_indicator"
+		texturefile = "gfx/interface/decisions/scripted_ui_buttons/mini_country_button.dds"
+	}
+	spriteType = {
+		name = "GFX_DRO_Jenssar_SoBilles"
+		texturefile = "gfx/micro_nations/DRO_Jenssar_SoBilles.png"
+		legacy_lazy_load = no
+	}
+	spriteType = {
+		name = "GFX_MOG_Moogai_Khan"
+		texturefile = "gfx/micro_nations/MOG_Moogai_Khan.png"
+		legacy_lazy_load = no
+	}
+	spriteType = {
+		name = "GFX_ROD_Navik"
+		texturefile = "gfx/micro_nations/ROD_Navik.png"
+		legacy_lazy_load = no
+	}
+	spriteType = {
+		name = "GFX_fuck_pdx"
+		texturefile = "gfx/micro_nations/fuck_pdx.png"
+		legacy_lazy_load = no
+	}
+}

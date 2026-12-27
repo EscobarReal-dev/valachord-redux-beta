@@ -1,0 +1,105 @@
+spriteTypes = {
+	SpriteType = {
+		name = "GFX_goal_noblest_shroud"
+		texturefile = "gfx/interface/goals/The_Noblest_Shroud.png"
+	}
+	SpriteType = {
+		name = "GFX_goal_violescent_anarchy"
+		texturefile = "gfx/interface/goals/The_Violescent_Anarchy.png"
+	}
+	SpriteType = {
+		name = "GFX_goal_generic_spice_crate"
+		texturefile = "gfx/interface/goals/Generic_Spice_Crate.png"
+	}
+	SpriteType = {
+		name = "GFX_goal_haven_for_vagabonds"
+		texturefile = "gfx/interface/goals/Haven_for_Vagabonds.png"
+	}
+	SpriteType = {
+		name = "GFX_goal_expel_criminal_elements"
+		texturefile = "gfx/interface/goals/Expel_Criminal_Elements.png"
+	}
+	SpriteType = {
+		name = "GFX_goal_end_grg_serfdom"
+		texturefile = "gfx/interface/goals/End_Gargon_Serfdom.png"
+	}
+	SpriteType = {
+		name = "GFX_goal_warriors_for_hire_grg"
+		texturefile = "gfx/interface/goals/Warriors_for_Hire_GRG.png"
+	}
+	SpriteType = {
+		name = "GFX_goal_establish_mercenary_network_grg"
+		texturefile = "gfx/interface/goals/Establish_Mercenary_Network_GRG.png"
+	}
+	SpriteType = {
+		name = "GFX_goal_black_sun_connections"
+		texturefile = "gfx/interface/goals/Black_Sun_Connections.png"
+	}
+	SpriteType = {
+		name = "GFX_goal_last_heroes_of_gargon"
+		texturefile = "gfx/interface/goals/Last_Heroes_of_Gargon.png"
+	}
+	SpriteType = {
+		name = "GFX_goal_chopaa_notimo_bust"
+		texturefile = "gfx/interface/goals/The_One_Eyed_Kingpin.png"
+	}
+	SpriteType = {
+		name = "GFX_goal_nam_beroya_bust"
+		texturefile = "gfx/interface/goals/The_Mandalorians_of_Old.png"
+	}
+	SpriteType = {
+		name = "GFX_goal_shadow_of_the_crusaders"
+		texturefile = "gfx/interface/goals/Shadow_of_the_Crusaders.png"
+	}
+	SpriteType = {
+		name = "GFX_goal_memories_of_the_uniter"
+		texturefile = "gfx/interface/goals/Memories_of_the_Uniter.png"
+	}	
+	SpriteType = {
+		name = "GFX_goal_befriend_beroya"
+		texturefile = "gfx/interface/goals/Befriend_Beroya.png"
+	}	
+	SpriteType = {
+		name = "GFX_goal_befriend_notimo"
+		texturefile = "gfx/interface/goals/Befriend_Notimo.png"
+	}		
+
+	# spirits #
+
+	spriteType = {
+		name = "GFX_idea_violescent_anarch"
+		texturefile = "gfx/interface/ideas/GRG/Violescent_Anarch.png"
+	}
+	spriteType = {
+		name = "GFX_idea_wayfarer_stop"
+		texturefile = "gfx/interface/ideas/GRG/Wayfarer_Stop.png"
+	}
+	spriteType = {
+		name = "GFX_idea_spice_serfdom_ended"
+		texturefile = "gfx/interface/ideas/GRG/Spice_Serfdom_Ended.png"
+	}
+	spriteType = {
+		name = "GFX_idea_black_sun_dealings"
+		texturefile = "gfx/interface/ideas/GRG/Black_Sun_Dealings.png"
+	}
+	spriteType = {
+		name = "GFX_idea_longshot_victory"
+		texturefile = "gfx/interface/ideas/GRG/Longshot_Victory.png"
+	}
+	spriteType = {
+		name = "GFX_idea_lawman_society"
+		texturefile = "gfx/interface/ideas/GRG/Lawman_Society.png"
+	}
+
+	# BOP
+
+	SpriteType = {
+		name = "GFX_bop_gargon_unrecognized"
+		texturefile = "gfx/interface/bop/valabop_Gargon_Low.png"
+	}
+	SpriteType = {
+		name = "GFX_bop_gargon_recognized"
+		texturefile = "gfx/interface/bop/valabop_Gargon_High.png"
+	}
+
+}

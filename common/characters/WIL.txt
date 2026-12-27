@@ -1,0 +1,103 @@
+characters = {	
+	WIL_miles_derliff = {
+		name = "Miles Derliff"
+		country_leader = {
+			ideology = imperial_subtype
+			traits = {  }			
+			desc = "POLITICS_DERLIFF_DESC"
+		}
+		navy_leader = {
+			traits = { old_guard_navy caustic_personality search_pattern_expert emp_admiral }
+			skill = 2
+			attack_skill = 2
+			defense_skill = 3
+			maneuvering_skill = 2
+			coordination_skill = 2
+		}
+		advisor = {
+			slot = navy_chief
+			idea_token = WIL_miles_derliff_idea
+			ledger = navy
+			cost = 150
+				allowed = {
+					original_tag = WIL
+				}
+				traits = {
+					navy_chief_old_guard
+				}
+				ai_will_do = {
+					factor = 15.000
+				}
+		}
+		portraits = {
+			civilian = {
+				large = "gfx/leaders/WIL/Miles_Derliff.png"
+				small = "gfx/interface/ideas/WIL/Minister_Derliff.png"
+			}
+		}
+	}
+	WIL_montius_grath = {
+		name = "Montius Grath"
+		field_marshal = {
+			traits = { inflexible_strategist politically_connected fast_planner }
+			skill = 2
+			attack_skill = 2
+			defense_skill = 2
+			planning_skill = 3
+			logistics_skill = 3
+		}
+		advisor = {
+			slot = army_chief
+			idea_token = WIL_montius_grath_idea
+			ledger = army
+			cost = 150
+				allowed = {
+					original_tag = WIL
+				}
+				traits = {
+					army_chief_morale_1
+				}
+				ai_will_do = {
+					factor = 5.000
+				}
+		}
+		portraits = {
+			civilian = {
+				large = "gfx/leaders/WIL/montius_grath.png"
+				small = "gfx/interface/ideas/WIL/minister_grath.png"
+			}
+		}
+	}
+	WIL_joirgos_gleebler = {
+		name = "Jorigos Gleebler"
+		corps_commander = {
+			traits = { ranger stormtrooper_officer hill_fighter }
+			skill = 2
+			attack_skill = 1
+			defense_skill = 2
+			planning_skill = 1
+			logistics_skill = 2
+		}
+		advisor = {
+			slot = high_command
+			idea_token = WIL_joirgos_gleebler_idea
+			ledger = army
+			cost = 100
+				allowed = {
+					original_tag = WIL
+				}
+				traits = {
+					army_infantry_1
+				}
+				ai_will_do = {
+					factor = 1.000
+				}
+		}		
+		portraits = {
+			civilian = {
+				large = "gfx/leaders/WIL/Joirgos_Gleebler.png"
+				small = "gfx/interface/ideas/WIL/Minister_Gleeber.png"
+			}
+		}
+	}
+}

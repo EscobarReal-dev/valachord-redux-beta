@@ -1,0 +1,30 @@
+state={
+	id=213
+	name="STATE_213"
+	provinces={
+		12828 12829 12830 12831 12832 12833 12834 12837 12841 12842 12843 
+	}
+	history = {
+		owner = PRE
+		add_core_of = PRE
+		buildings = {
+			infrastructure = 4
+			industrial_complex = 4
+			arms_factory = 1
+			12831 = {
+				naval_base = 3
+				coastal_bunker = 1
+			}
+			12841 = {
+				naval_base = 4
+				coastal_bunker = 1
+			}
+		}
+		victory_points = { 12841 10 }
+		victory_points = { 12831 5 }
+		victory_points = { 12834 3 }
+	}
+	manpower=2852353
+	state_category=Large_city
+	buildings_max_level_factor=1.000
+}

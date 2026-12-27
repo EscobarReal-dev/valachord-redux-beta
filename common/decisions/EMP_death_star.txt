@@ -1,0 +1,567 @@
+EMP_death_star = {
+	EMP_use_on_coruscant = {
+		fire_only_once = yes
+		
+		icon = death_star
+		
+		cost = 2000
+		
+		available = {
+			AND = {
+				OR = {		
+					AND = {
+						surrender_progress > 0.9
+						any_enemy_country = {
+							OR = {
+								controls_state = 2
+								controls_state = 3
+								controls_state = 4
+								controls_state = 5
+								controls_state = 6
+							}
+						}
+					}
+					AND = {
+						has_government = radical
+						surrender_progress > 0.70
+						any_enemy_country = {
+							OR = {
+								controls_state = 2
+								controls_state = 3
+								controls_state = 4
+								controls_state = 5
+								controls_state = 6
+							}
+						}
+					}
+				}
+				EMP = {
+					OR = {
+						ships_in_area = {
+							area = 137
+							size > 49
+						}
+						ships_in_area = {
+							area = 136
+							size > 49
+						}
+					}
+				}
+			}
+			
+		}
+		
+		visible = { always = yes }
+		
+		highlight_states = {
+			highlight_state_targets = {
+				state = 5			
+			}
+		}
+
+		on_map_mode = map_only 
+		
+		complete_effect = {
+			EMP = {
+				add_stability = -1.0
+				add_war_support = -1.0
+				remove_ideas = high_core_standards
+				kill_country_leader = yes
+				if = {
+					limit = {
+						EMP = {
+							has_idea = vader
+						}
+					}
+					remove_ideas = vader
+				}
+				if = {
+					limit = {
+						EMP = {
+							has_idea = wilhuff_tarkin
+						}
+					}
+					remove_ideas = wilhuff_tarkin
+				}
+				if = {
+					limit = {
+						EMP = {
+							has_idea = cassio
+						}
+					}
+					remove_ideas = cassio
+				}
+				if = {
+					limit = {
+						EMP = {
+							is_in_faction = yes
+							is_faction_leader = yes
+						}
+					}
+					dismantle_faction = yes
+					set_rule = {
+						can_join_factions = no
+						can_create_factions = no
+					}
+				}
+				hidden_effect = {
+					goto_state = 4
+					YYY = {
+						transfer_state = 2
+						transfer_state = 3
+						transfer_state = 4
+						transfer_state = 5
+						transfer_state = 6
+					}
+					launch_nuke = {
+						province = 1325
+					}
+					launch_nuke = {
+						province = 196
+					}
+					launch_nuke = {
+						province = 68
+					}
+					launch_nuke = {
+						province = 1321
+					}
+					launch_nuke = {
+						province = 200
+					}
+					launch_nuke = {
+						province = 820
+					}
+					launch_nuke = {
+						province = 871
+					}
+					launch_nuke = {
+						province = 442
+					}
+					launch_nuke = {
+						province = 1289
+					}
+					launch_nuke = {
+						province = 383
+					}
+					launch_nuke = {
+						province = 1283
+					}
+					add_named_threat = {
+						threat = 100
+						name = destruction_of_coruscant
+					}
+					2 = {
+						every_state_division = {
+							destroy_unit = yes
+						}
+					}
+					3 = {
+						every_state_division = {
+							destroy_unit = yes
+						}
+					}
+					4 = {
+						every_state_division = {
+							destroy_unit = yes
+						}
+					}
+					5 = {
+						every_state_division = {
+							destroy_unit = yes
+						}
+					}
+					6 = {
+						every_state_division = {
+							destroy_unit = yes
+						}
+					}
+				}
+				
+			}
+		}
+	}
+	
+	EMP_use_on_anaxes = {
+		fire_only_once = yes
+		
+		icon = death_star
+		
+		cost = 500
+		
+		available = {
+			EMP = {
+				OR = {
+					ships_in_area = {
+						area = 300
+						size > 74
+					}
+					ships_in_area = {
+						area = 302
+						size > 74
+					}
+					ships_in_area = {
+						area = 413
+						size > 74
+					}
+				}
+				
+			}
+		}
+		
+		visible = { always = yes }
+		
+		highlight_states = {
+			highlight_state_targets = {
+				state = 96			
+			}
+		}
+
+		on_map_mode = map_only
+		
+		complete_effect = {
+			goto_state = 96
+			hidden_effect = {
+				YYY = {
+					transfer_state = 96
+				}
+				launch_nuke = {
+					province = 1232
+				}
+				launch_nuke = {
+					province = 1231
+				}
+				add_named_threat = {
+					threat = 25
+					name = destruction_of_mon_cala
+				}
+				96 = {
+					every_state_division = {
+						destroy_unit = yes
+					}
+				}
+			}
+		}
+	}
+	
+	EMP_use_on_vardos = {
+		fire_only_once = yes
+		
+		icon = death_star
+		
+		cost = 750
+		
+		available = {
+			EMP = {
+				ships_in_area = {
+					area = 139
+					size > 29
+				}
+			}				
+		}
+		
+		visible = { always = yes }
+		
+		highlight_states = {
+			highlight_state_targets = {
+				state = 74			
+			}
+		}
+
+		on_map_mode = map_only
+		
+		complete_effect = {
+			hidden_effect = {
+				goto_state = 74
+				YYY = {
+					transfer_state = 73
+					transfer_state = 74
+					transfer_state = 75
+				}
+				launch_nuke = {
+					province = 252
+				}
+				launch_nuke = {
+					province = 714
+				}
+				add_named_threat = {
+					threat = 25
+					name = destruction_of_vardos
+				}
+				73 = {
+					every_state_division = {
+						destroy_unit = yes
+					}
+				}
+				74 = {
+					every_state_division = {
+						destroy_unit = yes
+					}
+				}
+				75 = {
+					every_state_division = {
+						destroy_unit = yes
+					}
+				}
+			}
+		}
+	}
+	
+	EMP_use_on_bilbringi = {
+		fire_only_once = yes
+		
+		icon = death_star
+		
+		cost = 200
+		
+		available = {
+			EMP = {
+				ships_in_area = {
+					area = 140
+					size > 29
+				}
+			}			
+		}
+		
+		visible = { always = yes }
+		
+		highlight_states = {
+			highlight_state_targets = {
+				state = 15			
+			}
+		}
+
+		on_map_mode = map_only
+		
+		complete_effect = {
+			hidden_effect = {
+				goto_state = 15
+				YYY = {
+					transfer_state = 15
+				}
+				launch_nuke = {
+					province = 1213
+				}
+				add_named_threat = {
+					threat = 5
+					name = destruction_of_mon_cala
+				}
+				15 = {
+					every_state_division = {
+						destroy_unit = yes
+					}
+				}
+			}
+		}
+	}
+	
+	EMP_use_on_ord_mantell = {
+		fire_only_once = yes
+		
+		icon = death_star
+		
+		cost = 600
+		
+		available = {
+			EMP = {
+				ships_in_area = {
+					area = 191
+					size > 29
+				}
+				alliance_naval_strength_ratio > 0.5
+			}			
+		}
+		
+		visible = { always = yes }
+		
+		highlight_states = {
+			highlight_state_targets = {
+				state = 98			
+			}
+		}
+
+		on_map_mode = map_only
+		
+		complete_effect = {
+			hidden_effect = {
+				goto_state = 98
+				YYY = {
+					transfer_state = 97
+					transfer_state = 98
+				}
+				launch_nuke = {
+					province = 1172
+				}
+				launch_nuke = {
+					province = 1177
+				}
+				launch_nuke = {
+					province = 954
+				}
+				launch_nuke = {
+					province = 1156
+				}
+				add_named_threat = {
+					threat = 50
+					name = destruction_of_ord_mantell
+				}
+				97 = {
+					every_state_division = {
+						destroy_unit = yes
+					}
+				}
+				98 = {
+					every_state_division = {
+						destroy_unit = yes
+					}
+				}
+			}
+		}
+	}
+	EMP_use_on_mon_cala = {
+		fire_only_once = yes
+		
+		icon = death_star
+		
+		cost = 600
+		
+		available = {
+			AND = {
+				EMP = {
+					ships_in_area = {
+						area = 176
+						size > 99
+					}
+					alliance_naval_strength_ratio > 0.5
+				}
+			}
+			
+		}
+		
+		visible = { always = yes }
+		
+		highlight_states = {
+			highlight_state_targets = {
+				state = 8			
+			}
+		}
+
+		on_map_mode = map_only 
+		
+		complete_effect = {
+			hidden_effect = {
+				goto_state = 9
+				YYY = {
+					transfer_state = 7
+					transfer_state = 8
+					transfer_state = 9
+					transfer_state = 10
+					transfer_state = 11
+				}
+				launch_nuke = {
+					province = 1145
+				}
+				launch_nuke = {
+					province = 324
+				}
+				launch_nuke = {
+					province = 45
+				}
+				launch_nuke = {
+					province = 674
+				}
+				launch_nuke = {
+					province = 1128
+				}
+				launch_nuke = {
+					province = 1143
+				}
+				add_named_threat = {
+					threat = 50
+					name = destruction_of_mon_cala
+				}
+				7 = {
+					every_state_division = {
+						destroy_unit = yes
+					}
+				}
+				8 = {
+					every_state_division = {
+						destroy_unit = yes
+					}
+				}
+				9 = {
+					every_state_division = {
+						destroy_unit = yes
+					}
+				}
+				10 = {
+					every_state_division = {
+						destroy_unit = yes
+					}
+				}
+				11 = {
+					every_state_division = {
+						destroy_unit = yes
+					}
+				}
+			}
+		}
+	}
+	EMP_use_on_chandrila = {
+		fire_only_once = yes
+		
+		icon = death_star
+		
+		cost = 600
+		
+		available = {
+			AND = {
+				EMP = {
+					ships_in_area = {
+						area = 184
+						size > 74
+					}
+					alliance_naval_strength_ratio > 0.5
+				}
+			}
+			
+		}
+		
+		visible = { always = yes }
+		
+		highlight_states = {
+			highlight_state_targets = {
+				state = 108			
+			}
+		}
+
+		on_map_mode = map_only 
+		
+		complete_effect = {
+			hidden_effect = {
+				goto_state = 108
+				YYY = {
+					transfer_state = 108
+				}
+				launch_nuke = {
+					province = 1030
+				}
+				launch_nuke = {
+					province = 764
+				}
+				launch_nuke = {
+					province = 11
+				}
+				add_named_threat = {
+					threat = 50
+					name = destruction_of_chandrila
+				}
+				108 = {
+					every_state_division = {
+						destroy_unit = yes
+					}
+				}
+			}
+		}
+	}
+}

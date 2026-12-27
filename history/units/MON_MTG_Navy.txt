@@ -1,0 +1,104 @@
+units = {
+	fleet = {
+		name = "Mon Cala Sector Fleet"
+		naval_base = 371
+		task_force = {
+			name = "Mon Cala Sector Fleet"
+			location = 371
+			
+			ship = {
+				name = "Trepidation"
+				definition = battleship
+				pride_of_the_fleet = yes
+				equipment = {
+					ship_hull_heavy_2 = {
+						amount = 1
+						owner = MON
+						version_name = "Imperial Class"
+					}
+				}
+			}
+			ship = {
+				name = "Malevolent"
+				definition = battleship
+				equipment = {
+					ship_hull_heavy_2 = {
+						amount = 1
+						owner = MON
+						version_name = "Imperial Class"
+					}
+				}
+			}
+			ship = {
+				name = "Colossus"
+				definition = heavy_cruiser
+				equipment = {
+					ship_hull_cruiser_coastal_defense_ship = {
+						amount = 1
+						owner = MON
+						version_name = "PDF Dreadnought-Class Cruiser"
+					}
+				}
+			}
+			ship = {
+				name = "Vigilant"
+				definition = heavy_cruiser
+				equipment = {
+					ship_hull_cruiser_coastal_defense_ship = {
+						amount = 1
+						owner = MON
+						version_name = "PDF Dreadnought-Class Cruiser"
+					}
+				}
+			}
+			ship = {
+				name = "Indomitable"
+				definition = heavy_cruiser
+				equipment = {
+					ship_hull_cruiser_coastal_defense_ship = {
+						amount = 1
+						owner = MON
+						version_name = "PDF Dreadnought-Class Cruiser"
+					}
+				}
+			}
+			ship = {
+				name = "Pathfinder"
+				definition = light_cruiser
+				equipment = {
+					ship_hull_cruiser_1 = {
+						amount = 1
+						owner = EMP
+						version_name = "Carrack-Class"
+					}
+				}
+			}
+			ship = {
+				name = "Skylark"
+				definition = light_cruiser
+				equipment = {
+					ship_hull_cruiser_1 = {
+						amount = 1
+						owner = EMP
+						version_name = "Carrack-Class"
+					}
+				}
+			}
+			ship = {
+				name = "Corsair"
+				definition = light_cruiser
+				equipment = {
+					ship_hull_cruiser_1 = {
+						amount = 1
+						owner = EMP
+						version_name = "Carrack-Class"
+					}
+				}
+			}
+		}
+	}
+}
+
+instant_effect = {
+	
+}

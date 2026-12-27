@@ -1,0 +1,162 @@
+characters = {
+	SLR_nien_nunb = {
+		name = "Nien Nunb"
+		corps_commander = {
+			traits = { engineer_officer organizer trait_mountaineer career_officer land_clonewars_veteran }
+			skill = 2
+			attack_skill = 1
+			defense_skill = 2
+			planning_skill = 3
+			logistics_skill = 3
+		}
+		advisor = {
+			slot = high_command
+			idea_token = SLR_nien_nunb_advisor
+			ledger = army
+			cost = 150
+			allowed = {
+				original_tag = SLR
+			}
+			traits = {
+				army_commando_2
+			}
+			ai_will_do = {
+				factor = 4.000
+			}
+		}
+		portraits = {
+			army = {
+				large="gfx/leaders/SLR/Nien_Nunb.png"
+				small="gfx/interface/ideas/Minister_Nien.png"
+			}
+		}
+	}
+	SLR_aril_nunb = {
+		name = "Aril Nunb"
+		navy_leader = {
+			traits = { aviation_enthusiast air_controller emp_commander }
+			skill = 2
+			attack_skill = 1
+			defense_skill = 2
+			maneuvering_skill = 2
+			coordination_skill = 2
+		}
+		advisor = {
+			slot = air_chief
+			idea_token = SLR_aril_nunb_advisor
+			ledger = air
+			cost = 150
+				allowed = {
+					original_tag = SLR
+				}
+				traits = {
+					air_chief_all_weather_2
+				}
+				ai_will_do = {
+					factor = 2.000
+				}
+		}
+		portraits = {
+			navy = {
+				small = "gfx/interface/ideas/Minister_Aril_Nunb.png"
+				large = "gfx/leaders/SLR/Aril_Nunb.png"
+			}
+		}
+	}
+	SLR_syub_snunb = {
+		name = "Syub Snunb"
+		navy_leader = {
+			traits = { ironside gentlemanly battleship_adherent emp_captain }
+			skill = 3
+			attack_skill = 3
+			defense_skill = 2
+			maneuvering_skill = 2
+			coordination_skill = 3
+		}
+		advisor = {
+			slot = navy_chief
+			idea_token = SLR_syub_snunb_idea
+			ledger = navy
+			cost = 150
+			allowed = {
+				original_tag = SLR
+			}
+			traits = {
+				navy_capital_ship_3
+			}
+			ai_will_do = {
+				factor = 3.000
+			}
+		}
+		portraits = {
+			navy = {
+				small = "gfx/interface/ideas/Minister_Synunb.png"
+				large = "gfx/leaders/SLR/Syub_Snunb.png"
+			}
+		}
+	}
+	SLR_roam_tevv = {
+		name = "Roam Tevv"
+		field_marshal = {
+			traits = { old_guard trait_mountaineer politically_connected }
+			skill = 2
+			attack_skill = 2
+			defense_skill = 3
+			planning_skill = 1
+			logistics_skill = 2
+		}
+		advisor = {
+			slot = army_chief
+			idea_token = SLR_roam_tevv_idea
+			ledger = army
+			cost = 150
+			allowed = {
+				original_tag = SLR
+			}
+			traits = {
+				army_chief_organizational_2
+			}
+			ai_will_do = {
+				factor = 2.000
+			}
+		}
+		portraits = {
+			navy = {
+				small = "gfx/interface/ideas/Minister_Roam_Tevv.png"
+				large = "gfx/leaders/SLR/Roam_Tevv.png"
+			}
+		}
+	}
+	SLR_tnun_bdu = {
+		name = "T'nun Bdu"
+		navy_leader = {
+			traits = { destroyer_leader blockade_runner emp_captain }
+			skill = 1
+			attack_skill = 1
+			defense_skill = 1
+			maneuvering_skill = 2
+			coordination_skill = 2
+		}
+		advisor = {
+			slot = high_command
+			idea_token = SLR_tnun_bdu_idea
+			ledger = navy
+			cost = 150
+			allowed = {
+				original_tag = SLR
+			}
+			traits = {
+				navy_fleet_logistics_1
+			}
+			ai_will_do = {
+				factor = 1.000
+			}
+		}
+		portraits = {
+			navy = {
+				small = "gfx/interface/ideas/Minister__tnun_bdu.png"
+				large = "gfx/leaders/SLR/tnun_bdu.png"
+			}
+		}
+	}
+}

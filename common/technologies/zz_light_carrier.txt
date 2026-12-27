@@ -1,0 +1,25 @@
+technologies = {
+
+	# Dada no inicio para ALD e SPE; nao aparece na arvore e ninguem mais pesquisa
+	light_carrier_conversion_tech = {
+		allow = {
+			always = no
+		}
+
+		enable_equipments = {
+			ship_hull_light_carrier
+		}
+
+		enable_equipment_modules = {
+			capital_ship_hangar
+		}
+
+		research_cost = 1
+		start_year = 981
+
+		categories = {
+			naval_equipment
+			cv_tech
+		}
+	}
+}

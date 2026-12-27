@@ -1,0 +1,50 @@
+objectTypes = {
+
+	pdxmesh = {
+		name = "EMP_armored_car_mesh"
+		file = "gfx/models/units/vehicles/isp.mesh"
+		
+		animation = { id = "idle"			type = "ENG_mechanized_01_idle_animation" }
+		animation = { id = "move"			type = "ENG_mechanized_01_move_animation" }
+		animation = { id = "attack"			type = "ENG_mechanized_01_attack_animation" }
+	}
+
+	pdxmesh = {
+		name = "walker_AT_AT_mesh"
+		file = "gfx/models/units/tanks/AT_AT_walker.mesh"
+
+		animation = { id = "cavalry_idle"			type = "cavalry_camel_idle_animation" }
+		animation = { id = "cavalry_move"			type = "cavalry_camel_moving_animation" }
+		animation = { id = "cavalry_attack"			type = "cavalry_camel_charge_animation" }
+		animation = { id = "cavalry_attack_2"		type = "cavalry_camel_charge_2_animation" }
+		
+		scale = 0.45
+	}
+	
+	pdxmesh = {
+		name = "tie_mauler_mesh"
+		file = "gfx/models/units/tanks/tie_mauler.mesh"
+		
+		animation = { id = "idle"			type = "tie_mauler_idle_animation" }
+		animation = { id = "move"			type = "tie_mauler_moving_animation" }
+		animation = { id = "attack"			type = "tie_mauler_attack_animation" }
+	}
+	
+	pdxmesh = {
+		name = "tie_crawler_mesh"
+		file = "gfx/models/units/tanks/tie_crawler.mesh"
+		
+		animation = { id = "idle"			type = "tie_crawler_idle_animation" }
+		animation = { id = "move"			type = "tie_crawler_moving_animation" }
+		animation = { id = "attack"			type = "tie_crawler_attack_animation" }
+	}
+	
+	pdxmesh = {
+		name = "tx130_mesh"
+		file = "gfx/models/units/tanks/tx130.mesh"
+		
+		animation = { id = "idle"			type = "tx130_idle_animation" }
+		animation = { id = "move"			type = "tx130_moving_animation" }
+		animation = { id = "attack"			type = "tx130_attack_animation" }
+	}
+}

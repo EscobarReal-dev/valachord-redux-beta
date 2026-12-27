@@ -1,0 +1,733 @@
+characters = {	
+	ALD_bail_organa = {
+		name = "Bail Organa"
+		country_leader = {
+			desc = "POLITICS_BAIL_DESC"
+			ideology = republican_subtype
+			traits = { seasoned_senator }
+		}
+		advisor = {
+			slot = political_advisor
+			idea_token = ALD_bail_organa_advisor
+			ledger = civilian
+			cost = 150
+			allowed = {
+				has_cosmetic_tag = REB_alliance
+			}
+			available = {
+				NOT = {
+					has_country_leader = {
+						character = ALD_bail_organa
+					}
+				}
+			}
+			visible = {
+				NOT = {
+					has_country_leader = {
+						character = ALD_bail_organa
+					}
+				}
+			}
+			traits = {
+				father_of_rebellion
+			}
+			ai_will_do = {
+				factor = 1.000
+			}
+		}
+		portraits = {
+			civilian = {
+				large = "gfx/leaders/ALD/Bail_Organa.png"
+				small = "gfx/interface/ideas/ALD/Minister_Bail_Organa.png"
+			}
+		}
+	}
+	ALD_provisional_council = {
+		name = "Provisional Council"
+		country_leader = {
+			desc = "POLITICS_COUNCIL_DESC"
+			ideology = republican_subtype
+			traits = {  }
+		}
+		portraits = {
+			civilian = {
+				large = "gfx/leaders/REB/Rebel_Provisional_Council.png"
+			}
+		}
+	}
+	ALD_carlist_rieekan = {
+		name = "Carlist Rieekan"
+		field_marshal = {
+			traits = { winter_specialist winter_expert adaptable land_clonewars_veteran }
+			skill = 3
+			attack_skill = 2
+			defense_skill = 3
+			planning_skill = 3
+			logistics_skill = 3
+		}
+		advisor = {
+			slot = army_chief
+			idea_token = ALD_carlist_rieekan_advisor
+			ledger = army
+			cost = 150
+			allowed = {
+				OR = {
+					original_tag = ALD
+					has_cosmetic_tag = REB_alliance
+				}
+			}
+			traits = {
+				army_chief_defensive_2
+			}
+			ai_will_do = {
+				factor = 2.000
+			}
+		}
+		portraits = {
+			army = {
+				large = "gfx/leaders/ALD/Carlist_Rieekan.png"
+				small = "gfx/interface/ideas/ALD/Minister_Rieekan.png"
+			}
+		}
+	}
+	ALD_trep_reskan = {
+		name = "Trep Reskan"
+		corps_commander = {
+			traits = { old_guard career_officer land_clonewars_vet }
+			skill = 1
+			attack_skill = 1
+			defense_skill = 2
+			planning_skill = 1
+			logistics_skill = 2
+		}
+		advisor = {
+			slot = high_command
+			idea_token = ALD_trep_reskan_idea
+			ledger = army
+			cost = 150
+			allowed = {
+				OR = {
+					original_tag = ALD
+					has_cosmetic_tag = REB_alliance
+				}
+			}
+				traits = {
+					army_chief_drill_1
+				}
+				ai_will_do = {
+					factor = 1.000
+				}
+		}
+		portraits = {
+			army = {
+				large = "gfx/leaders/ALD/Trep_Reskan.png"
+				small = "gfx/interface/ideas/ALD/Minister_Reskan.png"
+			}
+		}
+	}
+	ALD_halomar_corros = {
+		name = "Halomar Corros"
+		corps_commander = {
+			traits = { old_guard career_officer politically_connected }
+			skill = 1
+			attack_skill = 1
+			defense_skill = 2
+			planning_skill = 2
+			logistics_skill = 2
+		}
+		advisor = {
+			slot = high_command
+			idea_token = ALD_halomar_corros_idea
+			ledger = army
+			cost = 150
+			allowed = {
+				OR = {
+					original_tag = ALD
+					has_cosmetic_tag = REB_alliance
+				}
+			}
+				traits = {
+					army_regrouping_1
+				}
+				ai_will_do = {
+					factor = 1.000
+				}
+		}
+		portraits = {
+			army = {
+				large = "gfx/leaders/ALD/Halomar_Corros.png"
+				small = "gfx/interface/ideas/ALD/Minister_Halomar.png"
+			}
+		}
+	}
+	ALD_airen_cracken = {
+		name = "Airen Cracken"
+		corps_commander = {
+			traits = { war_hero commando career_officer engineer }
+			skill = 3
+			attack_skill = 3
+			defense_skill = 2
+			planning_skill = 3
+			logistics_skill = 2
+		}
+		advisor = {
+			slot = high_command
+			idea_token = ALD_airen_cracken_advisor
+			ledger = military
+			cost = 150
+			allowed = {
+				OR = {
+					original_tag = ALD
+					has_cosmetic_tag = REB_alliance
+				}
+			}
+			traits = {
+				army_commando_3
+			}
+			ai_will_do = {
+				factor = 1.000
+			}
+		}
+		portraits = {
+			army = {
+				large = "gfx/leaders/ALD/Airen_Cracken.png"
+				small = "gfx/interface/ideas/ALD/Minister_Cracken.png"
+			}
+		}
+	}
+	ALD_vanden_willard = {
+		name = "Vanden Willard"
+		corps_commander = {
+			traits = { old_guard cavalry_officer politically_connected }
+			skill = 2
+			attack_skill = 2
+			defense_skill = 2
+			planning_skill = 3
+			logistics_skill = 3
+		}
+		advisor = {
+			slot = high_command
+			idea_token = ALD_vanden_willard_idea
+			ledger = army
+			cost = 150
+			allowed = {
+				OR = {
+					original_tag = ALD
+					has_cosmetic_tag = REB_alliance
+				}
+			}
+				traits = {
+					trusted_liasion
+				}
+				ai_will_do = {
+					factor = 1.000
+				}
+		}
+		portraits = {
+			army = {
+				large = "gfx/leaders/ALD/Vanden_Willard.png"
+				small = "gfx/interface/ideas/ALD/Minister_Willard.png"
+			}
+		}
+	}
+	ALD_walex_blissex = {
+		name = "Walex Blissex"
+		corps_commander = {
+			traits = { engineer_officer organizer career_officer land_clonewars_veteran }
+			skill = 2
+			attack_skill = 1
+			defense_skill = 2
+			planning_skill = 3
+			logistics_skill = 3
+		}
+		advisor = {
+			slot = political_advisor
+			idea_token = ALD_walex_blissex_advisor
+			ledger = air
+			cost = 150
+			allowed = {
+				original_tag = ALD
+			}
+			traits = {
+				inspired_engineer
+			}
+			ai_will_do = {
+				factor = 1.000
+			}
+		}
+		portraits = {
+			army = {
+				large = "gfx/leaders/ALD/Walex_Blissex.png"
+				small = "gfx/interface/ideas/ALD/Minister_Blissex.png"
+			}
+		}
+	}
+	ALD_antoc_merrick = {
+		name = "Antoc Merrick"
+		navy_leader = {
+			traits = { old_guard aviation_enthusiast air_controller emp_commander }
+			skill = 2
+			attack_skill = 2
+			defense_skill = 1
+			maneuvering_skill = 2
+			coordination_skill = 1
+		}
+		advisor = {
+			slot = air_chief
+			idea_token = ALD_antoc_merrick_idea
+			ledger = air
+			cost = 150
+				allowed = {
+					OR = {
+						original_tag = ALD
+						has_cosmetic_tag = REB_alliance
+					}
+				}
+				traits = {
+					air_chief_ground_support_2
+				}
+				ai_will_do = {
+					factor = 2.000
+				}
+		}	
+		portraits = {
+			army = {
+				large = "gfx/leaders/ALD/Antoc_Merrick.png"
+				small = "gfx/interface/ideas/ALD/Minister_Merrick.png"
+			}
+		}
+	}
+	ALD_evaan_verlaine = {
+		name = "Evaan Verlaine"
+		gender = female
+		navy_leader = {
+			traits = { aviation_enthusiast emp_commander }
+			skill = 1
+			attack_skill = 1
+			defense_skill = 1
+			maneuvering_skill = 1
+			coordination_skill = 1
+		}
+		advisor = {
+			slot = air_chief
+			idea_token = ALD_evaan_verlaine_idea
+			ledger = air
+			cost = 150
+				allowed = {
+					OR = {
+						original_tag = ALD
+						has_cosmetic_tag = REB_alliance
+					}
+				}
+				traits = {
+					air_naval_strike_1
+				}
+				ai_will_do = {
+					factor = 1.000
+				}
+		}		
+		portraits = {
+			navy = {
+				large = "gfx/leaders/ALD/Evaan_Verlaine.png"
+				small = "gfx/interface/ideas/ALD/Minister_Verlaine.png"
+			}
+		}
+	}
+	ALD_raymus_antilles = {
+		name = "Raymus Antilles"
+		navy_leader = {
+			traits = { career_officer fleet_protector destroyer_leader blockade_runner emp_captain }
+			skill = 3
+			attack_skill = 2
+			defense_skill = 3
+			maneuvering_skill = 3
+			coordination_skill = 2
+		}
+		advisor = {
+			slot = navy_chief
+			idea_token = ALD_raymus_antilles_idea
+			ledger = navy
+			cost = 150
+				allowed = {
+					OR = {
+						original_tag = ALD
+						has_cosmetic_tag = REB_alliance
+					}
+				}
+				traits = {
+					navy_chief_maneuver_1
+				}
+				ai_will_do = {
+					factor = 1.000
+				}
+		}		
+		portraits = {
+			navy = {
+				large = "gfx/leaders/ALD/Raymus_Antilles.png"
+				small = "gfx/interface/ideas/ALD/Minister_Raymus.png"
+			}
+		}
+	}
+	ALD_cor_radao = {
+		name = "Cor Ra'dao"
+		navy_leader = {
+			traits = { seawolf silent_hunter torpedo_expert emp_commander }
+			skill = 2
+			attack_skill = 2
+			defense_skill = 1
+			maneuvering_skill = 2
+			coordination_skill = 1
+		}
+		advisor = {
+			slot = high_command
+			idea_token = ALD_cor_radao_idea
+			ledger = navy
+			cost = 150
+				allowed = {
+					OR = {
+						original_tag = ALD
+						has_cosmetic_tag = REB_alliance
+					}
+				}
+				traits = {
+					navy_chief_commerce_raiding_2
+				}
+				ai_will_do = {
+					factor = 1.000
+				}
+		}		
+		portraits = {
+			navy = {
+				large = "gfx/leaders/ALD/Cor_Ra_dao.png"
+				small = "gfx/interface/ideas/ALD/Minister_CorRadao.png"
+			}
+		}
+	}
+	ALD_3PO = {
+		name = "C-3PO"
+		advisor = {
+			slot = political_advisor
+			idea_token = ALD_3PO_advisor
+			ledger = navy
+			cost = 150
+			allowed = {
+				original_tag = ALD
+			}
+			traits = {
+				droid_trait
+			}
+			ai_will_do = {
+				factor = 1.000
+			}
+		}
+		portraits = {
+			civilian = {
+				small = "gfx/interface/ideas/ALD/Minister_3PO.png"
+			}
+		}
+	}
+	ALD_leia_organa = {
+		name = "Leia Organa"
+		gender = female
+		advisor = {
+			slot = political_advisor
+			idea_token = ALD_leia_organa_advisor
+			ledger = civilian
+			cost = 150
+			available = {
+				NOT = {
+					has_country_leader = {
+						character = ALD_leia_organa
+					}
+				}
+			}
+			visible = {
+
+			}
+			traits = {
+				princess_of_alderaan
+			}
+			ai_will_do = {
+				factor = 2.000
+			}
+		}
+		portraits = {
+			civilian = {
+				small = "gfx/interface/ideas/ALD/Minister_Leia.png"
+				large = "gfx/leaders/ALD/Leia_Organa.png"
+			}
+		}
+	}
+	ALD_winter_celchu = {
+		name = "Winter Retrac"
+		gender = female
+		advisor = {
+			slot = political_advisor
+			idea_token = ALD_winter_celchu_advisor
+			ledger = civilian
+			cost = 150
+			allowed = {
+				original_tag = ALD
+			}
+			traits = {
+				stoic_princess
+			}
+			ai_will_do = {
+				factor = 1.000
+			}
+		}
+		portraits = {
+			civilian = {
+				small = "gfx/interface/ideas/ALD/Minister_winter.png"
+				large = "gfx/leaders/ALD/Winter_Celchu.png"
+			}
+		}
+	}	
+	ALD_vasp_vaspar = {
+		name = "Vasp Vaspar"
+		advisor = {
+			slot = political_advisor
+			idea_token = ALD_vasp_vaspar_advisor
+			ledger = civilian
+			cost = 150
+			allowed = {
+				original_tag = ALD
+			}
+			traits = {
+				captain_of_industry
+			}
+			ai_will_do = {
+				factor = 1.000
+			}
+		}
+		portraits = {
+			civilian = {
+				small = "gfx/interface/ideas/ALD/Minister_Vaspar.png"
+			}
+		}
+	}	
+	ALD_tynnra_pamlo = {
+		name = "Tynnra Pamlo"
+		gender = female
+		advisor = {
+			slot = political_advisor
+			idea_token = ALD_tynnra_pamlo_advisor
+			ledger = civilian
+			cost = 150
+			allowed = {
+				original_tag = ALD
+			}
+			traits = {
+				senatorial_scholar
+			}
+			ai_will_do = {
+				factor = 1.000
+			}
+		}
+		portraits = {
+			civilian = {
+				small = "gfx/interface/ideas/ALD/Minister_Pamlo.png"
+			}
+		}
+	}	
+	BOT_borsk_feylya = {
+		name = "Borsk Fey'lya"
+		corps_commander = {
+			traits = { trait_reckless politically_connected commando }
+			skill = 2
+			attack_skill = 2
+			defense_skill = 1
+			planning_skill = 3
+			logistics_skill = 2
+			visible = {
+				has_completed_focus = REB_bothan
+				BOT = {
+					OR = {
+						exists = no
+						is_in_faction_with = ROOT
+						is_subject_of = ROOT
+					}
+				}
+			}
+		}
+		advisor = {
+			slot = political_advisor
+			idea_token = ALD_borsk_feylya_advisor
+			ledger = civilian
+			cost = 150
+			available = {
+				BOT = {
+					OR = {
+						exists = no
+						is_in_faction_with = ROOT
+						is_subject_of = ROOT
+					}
+				}
+			}
+			allowed = {
+				#OR = {
+					original_tag = ALD
+				#	has_cosmetic_tag = REB_alliance
+				#	any_owned_state = BOT 
+				#}
+			}
+			traits = {
+				borsk_advisor_trait
+			}
+			ai_will_do = {
+				factor = 1.000
+			}
+		}
+		portraits = {
+			army = {
+				large = "gfx/leaders/REB/Borsk.png"
+				small = "gfx/interface/ideas/ALD/Minister_Borsk.png"
+			}
+		}
+	}
+	ALD_leland_chee = {
+		name = "Leland Chee"
+		advisor = {
+			slot = high_command
+			idea_token = ALD_leland_chee_advisor
+			ledger = army
+			cost = 150
+			allowed = {
+				original_tag = ALD
+			}
+			traits = {
+				navy_fleet_logistics_1
+			}
+			ai_will_do = {
+				factor = 1.000
+			}
+		}
+		portraits = {
+			army = {
+				large = "gfx/leaders/ALD/Leland_Chee.png"
+				small = "gfx/interface/ideas/ALD/Minister_Chee.png"
+			}
+		}
+	}
+	ALD_lorn_tillis = {
+		name = "Lorn Tillis"
+		advisor = {
+			slot = political_advisor
+			idea_token = ALD_lorn_tillis_advisor
+			ledger = civilian
+			cost = 150
+			allowed = {
+				original_tag = ALD
+			}
+			traits = {
+				finance_graduate
+			}
+		}
+		portraits = {
+			civilian = {
+				small = "gfx/interface/ideas/Minister_Generic7.png"
+			}
+		}
+	}
+	ALD_bleys_vane = {
+		name = "Bleys Vane"
+		advisor = {
+			slot = theorist
+			idea_token = ALD_bleys_vane_advisor
+			ledger = air
+			cost = 150
+			allowed = {
+				original_tag = ALD
+			}
+			traits = {
+				air_warfare_theorist
+			}
+		}
+		portraits = {
+			civilian = {
+				small = "gfx/interface/ideas/Minister_Generic_Rebel_Pilot_1.png"
+			}
+		}
+	}
+	ALD_valsi_corrik = {
+		name = "Valsi Corrik"
+		advisor = {
+			slot = theorist
+			idea_token = ALD_valsi_corrik_advisor
+			ledger = air
+			cost = 150
+			allowed = {
+				original_tag = ALD
+			}
+			traits = {
+				military_theorist
+			}
+		}
+		portraits = {
+			civilian = {
+				small = "gfx/interface/ideas/Minister_Generic_Rebel_Officer3.png"
+			}
+		}
+	}
+	ALD_reymet_aleds = {
+		name = "Reymet Aleds"
+		advisor = {
+			slot = theorist
+			idea_token = ALD_reymet_aleds_advisor
+			ledger = navy
+			cost = 150
+			allowed = {
+				original_tag = ALD
+			}
+			traits = {
+				naval_theorist
+			}
+		}
+		portraits = {
+			civilian = {
+				small = "gfx/interface/ideas/Minister_Generic_Rebel_3_Urban.png"
+			}
+		}
+	}
+	ALD_R2D2 = {
+		name = "R2-D2"
+		advisor = {
+			slot = air_chief
+			idea_token = ALD_R2D2_advisor
+			ledger = air
+			cost = 150
+			allowed = {
+				OR = {
+					original_tag = ALD
+					has_cosmetic_tag = REB_alliance
+				}
+			}
+			traits = {
+				air_chief_safety_3
+			}
+		}
+		portraits = {
+			civilian = {
+				small = "gfx/interface/ideas/ALD/Minister_R2D2.png"
+			}
+		}
+	}
+	ALD_raddus = {
+		name = "Raddus"
+		portraits = {
+			army = {
+				large = "gfx/leaders/REB/Raddus.png"
+				small = "gfx/interface/ideas/ALD/Minister_Raddus.png"
+			}
+		}
+	}
+	ALD_gial_ackbar = {
+		name = "Gial Ackbar"
+		portraits = {
+			army = {
+				large = "gfx/leaders/REB/Gial_Ackbar.png"
+				small = "gfx/interface/ideas/ALD/Minister_Ackbar.png"
+			}
+		}
+	}
+}	

@@ -1,0 +1,23 @@
+state={
+	id=267
+	name="STATE_267"
+	provinces={
+		667 147 
+	}
+	history = {
+		owner = WIL
+		add_core_of = JED
+		buildings = {
+			infrastructure = 2
+			667 = {
+				naval_base = 3
+				coastal_bunker = 2
+				bunker = 2
+			}
+		}
+
+	}
+	manpower=11487
+	state_category=rural
+	buildings_max_level_factor=1.000
+}

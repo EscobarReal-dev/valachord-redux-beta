@@ -1,0 +1,23 @@
+state={
+	id=109
+	name="STATE_109"
+	provinces={
+		16 41 88 289 372 431 513 789 1003 1189 1190 1191 1195 
+	}
+	history = {
+		owner = EMP
+		buildings = {
+			infrastructure = 1
+			industrial_complex = 1
+			372 = {
+				naval_base = 3
+				coastal_bunker = 2
+			}
+		}
+		victory_points = { 372 5 }
+		victory_points = { 289 1 }
+	}
+	manpower=567412
+	state_category=large_town
+	buildings_max_level_factor=1.000
+}

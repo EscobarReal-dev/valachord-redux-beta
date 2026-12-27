@@ -1,0 +1,242 @@
+characters = {
+	SPE_hera_syndulla = {
+		name = "Hera Syndulla"
+		gender = female
+		navy_leader = {
+			traits = { aviation_enthusiast seawolf blockade_runner fly_swatter emp_captain }
+			skill = 3
+			attack_skill = 3
+			defense_skill = 2
+			maneuvering_skill = 2
+			coordination_skill = 3
+		}
+		advisor = {
+			slot = high_command
+			idea_token = SPE_hera_syndulla_advisor
+			ledger = navy
+			cost = 150
+				allowed = {
+					original_tag = SPE
+				}
+				traits = {
+					freighter_captain
+				}
+				ai_will_do = {
+					factor = 15.000
+				}
+		}
+		portraits = {
+			navy = {
+				large = "gfx/leaders/SPE/Hera.png"
+				small = "gfx/interface/ideas/SPE/Minister_Hera.png"
+			}
+		}
+	}
+	SPE_jun_sato = {
+		name = "Jun Sato"
+		country_leader = {
+			desc = "POLITICS_SATO_DESC"
+			ideology = republican_subtype
+			traits = { }
+		}
+		navy_leader = {
+			traits = { gentlemanly bold fly_swatter emp_commmander }
+			skill = 2
+			attack_skill = 1
+			defense_skill = 2
+			maneuvering_skill = 2
+			coordination_skill = 2
+		}
+		advisor = {
+			slot = navy_chief
+			idea_token = SPE_jun_sato
+			ledger = navy
+			cost = 250
+				allowed = {
+					original_tag = SPE
+				}
+				traits = {
+					jun_sato_advisor
+				}
+				ai_will_do = {
+					factor = 10.000
+				}
+		}
+		portraits = {
+			civilian = {
+				large = "gfx/leaders/SPE/Jun_Sato.png"
+				small = "gfx/interface/ideas/SPE/Minister_Sato.png"
+			}
+		}
+	}
+	SPE_kanan_jarrus = {
+		name = "Kanan Jarrus"
+		corps_commander = {
+			traits = { trait_reckless blue_lightsaber padawan }
+			skill = 3
+			attack_skill = 2
+			defense_skill = 1
+			planning_skill = 3
+			logistics_skill = 3
+		}
+		advisor = {
+			slot = army_chief
+			idea_token = SPE_kanan_jarrus
+			ledger = army
+			cost = 150
+				allowed = {
+					original_tag = SPE
+				}
+				traits = {
+					jedi_knight_advisor
+				}
+				ai_will_do = {
+					factor = 8.000
+				}
+		}
+		portraits = {
+			army = {
+				large = "gfx/leaders/SPE/kanan_jarrus.png"
+				small = "gfx/interface/ideas/SPE/Minister_Kanan.png"
+			}
+		}
+	}
+	SPE_captain_rex = {
+		name = "CT-7567"
+		corps_commander = {
+			traits = { clone_officer trickster infantry_leader organizer land_clonewars_veteran }
+			skill = 3
+			attack_skill = 4
+			defense_skill = 3
+			planning_skill = 4
+			logistics_skill = 3
+		}
+		advisor = {
+			slot = high_command
+			idea_token = SPE_captain_rex_advisor
+			ledger = army
+			cost = 150
+				allowed = {
+					original_tag = SPE
+				}
+				traits = {
+					army_drill_3
+				}
+				ai_will_do = {
+					factor = 25.000
+				}
+		}
+		portraits = {
+			army = {
+				large = "gfx/leaders/SPE/Captain_Rex.png"
+				small = "gfx/interface/ideas/SPE/Minister_Rex.png"
+			}
+		}
+	}
+	SPE_sabine_wren = {
+		name = "Sabine Wren"
+		gender = female
+		corps_commander = {
+			traits = { commando }
+			skill = 2
+			attack_skill = 3
+			defense_skill = 1
+			planning_skill = 2
+			logistics_skill = 2
+		}
+		advisor = {
+			slot = high_command
+			idea_token = SPE_sabine_wren_advisor
+			ledger = army
+			cost = 150
+				allowed = {
+					OR = {
+						original_tag = SPE
+						original_tag = KWN
+					}
+				}
+				traits = {
+					army_commando_2
+				}
+				ai_will_do = {
+					factor = 5.000
+				}
+		}
+		portraits = {
+			army = {
+				large = "gfx/leaders/SPE/Sabine_Wren.png"
+				small = "gfx/interface/ideas/SPE/Minister_Sabine.png"
+			}
+		}
+	}
+	SPE_garazeb_orrelios = {
+		name = "Garazeb Orrelios"
+		advisor = {
+			slot = high_command
+			idea_token = SPE_garazeb_orrelios
+			ledger = army
+			cost = 150
+				allowed = {
+					original_tag = SPE
+				}
+				traits = {
+					army_concealment_1
+				}
+				ai_will_do = {
+					factor = 3.000
+				}
+		}
+		portraits = {
+			army = {
+				#large = "gfx/leaders/SPE/Garazeb_Orrelios.png"
+				small = "gfx/interface/ideas/SPE/Minister_Zeb.png"
+			}
+		}
+	}
+
+	### ADVISORS ###
+
+	SPE_L3P0 = {
+		name = "L-3PO"
+		advisor = {
+			slot = political_advisor
+			idea_token = CHA_L3P0_advisor
+			ledger = civilian
+			cost = 150
+			allowed = {
+				original_tag = SPE
+			}
+			traits = {
+				droid_trait
+			}
+		}
+		portraits = {
+			civilian = {
+				small="gfx/interface/ideas/Minister_3PO-5.png"
+			}
+		}
+	}
+	SPE_howl_tankr = {
+		name = "Howl Tankr"
+		advisor = {
+			slot = high_command
+			idea_token = SPE_howl_tankr_advisor
+			ledger = army
+			cost = 150
+				allowed = {
+					original_tag = SPE
+				}
+				traits = {
+					army_entrenchment_1
+				}
+				ai_will_do = {
+					factor = 1.000
+				}
+		}
+		portraits = {
+			army = {
+				small = "gfx/interface/ideas/Minister_Generic_Rebel_2_Urban.png"
+			}
+		}
+	}
+}

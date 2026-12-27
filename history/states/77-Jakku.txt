@@ -1,0 +1,25 @@
+state={
+	id=77
+	name="STATE_77"
+	provinces={
+		84 454 508 575 694 744 905 1021 1437 1464 
+	}
+	history = {
+		owner = EMP
+		buildings = {
+			infrastructure = 1
+			air_base = 2
+			1464 = {
+				naval_base = 1
+			}
+			694 = {
+				bunker = 4
+			}
+		}
+		victory_points = { 1464 1 }
+		victory_points = { 694 5 }
+	}
+	manpower=8136
+	state_category=wasteland
+	buildings_max_level_factor=1.000
+}

@@ -1,0 +1,31 @@
+
+state={
+	id=10
+	name="STATE_10"
+	provinces={
+		45 30 1124 1122 281 67 418
+	}
+	history = {
+		owner = MON
+		add_core_of = MON
+		add_core_of = MNR
+		buildings = {
+			infrastructure = 2
+			arms_factory = 2
+			industrial_complex = 1
+			418 = {
+				naval_base = 1
+				coastal_bunker = 1
+			}
+		}
+		add_dynamic_modifier = {
+			modifier = rebel_haven
+			scope = MON
+		}
+		victory_points = { 30 5 }
+		victory_points = { 418 1 }
+	}
+	manpower=9487128
+	state_category = large_city
+	buildings_max_level_factor=1.000
+}

@@ -1,0 +1,2 @@
+graphical_culture = mandalorian_gfx
+graphical_culture_2d = mandalorian_2d

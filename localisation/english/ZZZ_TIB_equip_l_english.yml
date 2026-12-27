@@ -1,0 +1,19 @@
+﻿l_english:
+ #Ships
+ TIB_ship_hull_cruiser_2:1 "Marsheem-Class"
+ 
+ #Infantry
+ TIB_infantry_equipment_0:0 "Mlaxixilli Shielded Halfpike"
+ TIB_infantry_equipment_0_short:0 "Mlaxixilli Halfpike"
+ TIB_infantry_equipment_1:0 "IY-13 Targeting Pistol"
+ TIB_infantry_equipment_1_short:0 "IY-13 Pistol"
+ TIB_infantry_equipment_2:0 "TM-45 Hip Carbine"
+ TIB_infantry_equipment_2_short:0 "TM-45 Carbine"
+ TIB_infantry_equipment_3:0 "TM-99 Halberd Rifle"
+ TIB_infantry_equipment_3_short:0 "TM-99 Rifle"
+ TIB_rotary_blaster_cannon:0 "Tlequi Bladed Supercannon"
+ TIB_rotary_blaster_cannon_short:0 "Tlequi Supercannon"
+ 
+ #Fighters
+ TIB_fighter_equipment_3:0 "Piyocua Interceptor"
+

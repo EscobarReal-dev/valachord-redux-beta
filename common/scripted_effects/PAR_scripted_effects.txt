@@ -1,0 +1,54 @@
+PAR_upgrade_bilbringi = {
+	custom_effect_tooltip = PAR_upgrade_bilbringi_tt
+	add_to_variable = {
+		par_var_dockyard_overclocking = 0.05
+	}
+	hidden_effect = {
+		every_state = {
+			limit = {
+				OR = {
+					state = 15
+				}
+			}
+			if = {
+				limit = {
+					has_state_category = tiny_space_station
+				}
+				set_state_category = minor_space_station
+			}
+			else_if = {
+				limit = {
+					has_state_category = minor_space_station
+				}
+				set_state_category = medium_space_station
+			}
+			else_if = {
+				limit = {
+					has_state_category = medium_space_station
+				}
+				set_state_category = major_space_station
+			}
+			else_if = {
+				limit = {
+					has_state_category = major_space_station
+				}
+				set_state_category = huge_space_station
+			}
+		}
+	}
+	if = {
+		limit = {
+			15 = {
+				has_state_category = major_space_station
+			}
+		}
+		custom_effect_tooltip = PAR_upgrade_bilbringi_final_tt
+		
+		unlock_decision_tooltip = PAR_research_labs
+		custom_effect_tooltip = generic_skip_one_line_tt
+		unlock_decision_tooltip = PAR_mining_drones
+		custom_effect_tooltip = generic_skip_one_line_tt
+		unlock_decision_tooltip = PAR_order_emancipator
+	}
+	custom_effect_tooltip = generic_skip_one_line_tt
+}

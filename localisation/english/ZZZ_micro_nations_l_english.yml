@@ -1,0 +1,11 @@
+﻿l_english:
+ micro_nations_indicator_tt:0 "[PREV.GetMicroNationName]"
+ micro_nations_indicator_2_tt:0 "[PREV.GetMicroNationName]\n£GFX_fuck_pdx \n\n\n\n[PREV.GetMicroNationDesc]£GFX_fuck_pdx"
+ 
+ ###DRO
+ DRO_micro_nation_name:0 "§YDuro§!"
+ DRO_micro_nation_desc:0 "£GFX_DRO_Jenssar_SoBilles \n\n\n\n\n§YJenssar SoBilles§!\nSenator of §4[DRO.GetFlag] Duro§!"
+ MOG_micro_nation_name:0 "§YMoog Shogai§!"
+ MOG_micro_nation_desc:0 "£GFX_MOG_Moogai_Khan \n\n\n\n\n§YMoogai Khan§!\nWarlord of §9[RYL.GetFlag] Moog Shogai§!"
+ ROD_micro_nation_name:0 "§YRodia§!"
+ ROD_micro_nation_desc:0 "£GFX_ROD_Navik \n\n\n\n\n§YNavik§!\nGrand Protector of §G[ROD.GetFlag] Rodia§!"

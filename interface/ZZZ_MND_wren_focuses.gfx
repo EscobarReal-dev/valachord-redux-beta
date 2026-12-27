@@ -1,0 +1,56 @@
+spriteTypes = {
+	SpriteType = {
+		name = "GFX_goal_forging_hammers"
+		texturefile = "gfx/interface/goals/Rally_Local_Artisans.png"
+	}
+	SpriteType = {
+		name = "GFX_goal_fortress_krownest"
+		texturefile = "gfx/interface/goals/Fortress_Krownest.png"
+	}
+	SpriteType = {
+		name = "GFX_goal_ursa_wren_bust"
+		texturefile = "gfx/interface/goals/Countess_in_the_Snow.png"
+	}
+	SpriteType = {
+		name = "GFX_goal_tristan_wren_bust"
+		texturefile = "gfx/interface/goals/Our_Closest_Kin.png"
+	}
+	SpriteType = {
+		name = "GFX_goal_sabine_wren_bust"
+		texturefile = "gfx/interface/goals/A_Daughter_Abroad.png"
+	}
+	SpriteType = {
+		name = "GFX_goal_krownest_plot"
+		texturefile = "gfx/interface/goals/krownest_plot.png"
+	}
+	SpriteType = {
+		name = "GFX_goal_assistance_from_lothal"
+		texturefile = "gfx/interface/goals/Assistance_from_Lothal.png"
+	}
+
+	# spirits #
+
+	spriteType = {
+		name = "GFX_idea_hostaged_count"
+		texturefile = "gfx/interface/ideas/KWN/hostaged_count.png"
+	}
+	spriteType = {
+		name = "GFX_idea_rebel_starbird"
+		texturefile = "gfx/interface/ideas/KWN/Rebel_Starbird.png"
+	}
+	spriteType = {
+		name = "GFX_idea_krownest_factory"
+		texturefile = "gfx/interface/ideas/KWN/Krownest_Factory.png"
+	}
+	spriteType = {
+		name = "GFX_idea_kin_abandonment"
+		texturefile = "gfx/interface/ideas/KWN/Kin_Abandonment.png"
+	}
+	spriteType = {
+		name = "GFX_idea_duchess_to_count"
+		texturefile = "gfx/interface/ideas/KWN/From_Duchess_to_Count.png"
+	}
+
+	# BOP
+
+}

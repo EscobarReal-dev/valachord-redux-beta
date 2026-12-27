@@ -1,0 +1,14 @@
+﻿units = {
+	##### NAVAL UNITS #####
+	fleet = {
+		name = "Larkhess"			
+		naval_base = 1596 # Clydebank
+		task_force = {
+			name = ""
+			location = 1596 # Clydebank
+			ship = { name = "Peregrine" definition = heavy_cruiser equipment = { ship_hull_cruiser_2 = { amount = 1 owner = ALD version_name = "Peregrine" } } }
+			ship = { name = "Blethyline" definition = heavy_cruiser equipment = { ship_hull_cruiser_2 = { amount = 1 owner = ALD version_name = "Peregrine" } } }
+			ship = { name = "Bela Vistal" definition = heavy_cruiser equipment = { ship_hull_cruiser_2 = { amount = 1 owner = ALD version_name = "Peregrine" } } }
+		}
+	}
+}

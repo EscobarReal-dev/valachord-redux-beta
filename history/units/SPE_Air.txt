@@ -1,0 +1,9 @@
+air_wings = {
+	228 = {
+		fighter_equipment_1 =  {
+			owner = "SPE" 
+			amount = 100
+		}
+		name = "Phoenix Flight"
+	}
+}

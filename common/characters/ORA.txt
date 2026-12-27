@@ -1,0 +1,837 @@
+characters = {	
+	ORA_wilhuff_tarkin = {
+		name = "Wilhuff Tarkin"
+		country_leader = {
+			ideology = tarkin_doctrine
+			traits = { autocratic_imperialist }
+			
+			desc = POLITICS_TARKIN_DESC
+		}
+		navy_leader = {
+			traits = { navy_cocky emp_admiral navy_clonewars_veteran }
+			skill = 4
+			attack_skill = 5
+			defense_skill = 3
+			maneuvering_skill = 1
+			coordination_skill = 4
+		}
+		advisor = {
+			slot = navy_chief
+			idea_token = ORA_wilhuff_tarkin_advisor
+			ledger = navy
+			cost = 150
+				allowed = {
+					original_tag = ORA
+				}
+				traits = {
+					navy_chief_old_guard
+				}
+				ai_will_do = {
+					factor = 50.000
+				}
+		}
+		portraits = {
+			navy = {
+				small = "gfx/interface/ideas/EMP/Minister_Tarkin.png"
+			}
+			civilian = {
+				large = "gfx/leaders/EMP/Wilhuff_Tarkin.png"
+			}
+		}
+	}
+	ORA_hurst_romodi = {
+		name = "Hurst Romodi"
+		field_marshal = {
+			traits = { politically_connected old_guard land_clonewars_veteran tarkinist_officer }
+			skill = 3
+			attack_skill = 3
+			defense_skill = 4
+			planning_skill = 3
+			logistics_skill = 2
+		}
+		advisor = {
+			slot = army_chief
+			idea_token = ORA_hurst_romodi_advisor
+			ledger = army
+			cost = 150
+				traits = {
+					army_chief_defensive_3
+				}
+				ai_will_do = {
+					factor = 15.000
+				}
+		}
+		portraits = {
+			army = {
+				large = "gfx/leaders/ORA/Hurst_Romodi.png"
+				small = "gfx/interface/ideas/ORA/Minister_Romodi.png"
+			}
+		}
+	}
+	ORA_josef_grunger = {
+		name = "Josef Grunger"
+		navy_leader = {
+			traits = { emp_grand_admiral ironside battleship_adherent politically_connected }
+			skill = 4
+			attack_skill = 3
+			defense_skill = 4
+			maneuvering_skill = 3
+			coordination_skill = 3
+		}
+		advisor = {
+			slot = political_advisor
+			idea_token = ORA_josef_grunger_advisor
+			ledger = civilian
+			cost = 150
+				traits = {
+					born_schemer
+				}
+				ai_will_do = {
+					factor = 15.000
+				}
+		}
+		portraits = {
+
+			civilian = {
+				small = "gfx/interface/ideas/ORA/Minister_Grunger.png"
+				large = "gfx/leaders/ORA/Josef_Grunger.png"
+			}
+		}
+	}
+	ORA_sander_delvardus = {
+		name = "Sander Delvardus"
+		field_marshal = {
+			traits = { politically_connected harsh_leader trait_reckless career_officer tarkinist_officer }
+			skill = 4
+			attack_skill = 3
+			defense_skill = 2
+			planning_skill = 3
+			logistics_skill = 2
+		}
+		advisor = {
+			slot = high_command
+			idea_token = ORA_sander_delvardus_advisor
+			ledger = army
+			cost = 150
+				allowed = {
+					tag = ORA
+				}
+				traits = {
+					army_infantry_2
+				}
+				ai_will_do = {
+					factor = 5.000
+				}
+		}
+		portraits = {
+			army = {
+				small = "gfx/interface/ideas/ORA/Minister_Delvardus.png"
+				large = "gfx/leaders/ORA/Sander_Delvardus.png"
+			}
+		}
+	}
+	ORA_ardus_kaine = {
+		name = "Ardus Kaine"
+		country_leader = {
+			ideology = tarkin_doctrine
+			traits = { aspiring_moff }
+			
+			desc = POLITICS_KAINE_DESC
+		}
+		navy_leader = {
+			traits = { politically_connected big_guns_expert battleship_adherent ironside gentlemanly }
+			skill = 3
+			attack_skill = 3
+			defense_skill = 2
+			maneuvering_skill = 2
+			coordination_skill = 3
+		}
+		advisor = {
+			slot = high_command
+			idea_token = ORA_ardus_kaine_advisor
+			ledger = navy
+			cost = 150
+				allowed = {
+					original_tag = ORA
+				}
+				traits = {
+					navy_capital_ship_3
+				}
+				available = {
+					NOT = {
+						has_country_leader = {
+							character = ORA_ardus_kaine
+						}
+					}
+				}
+				visible = {
+					NOT = {
+						has_country_leader = {
+							character = ORA_ardus_kaine
+						}
+					}
+				}
+				ai_will_do = {
+					factor = 25.000
+				}
+		}
+		portraits = {
+			navy = {
+				large = "gfx/leaders/ORA/Ardus_Kaine.png"
+				small = "gfx/interface/ideas/ORA/Minister_Ardus.png"
+			}
+		}
+	}
+	ORA_zsinj = {
+		name = "Zsinj"
+		navy_leader = {
+			traits = { naval_lineage navy_media_personality bold superior_tactician navy_clonewars_veteran emp_commodore }
+			skill = 5
+			attack_skill = 3
+			defense_skill = 4
+			maneuvering_skill = 5
+			coordination_skill = 3
+			legacy_id = 2
+		}
+		advisor = {
+			slot = high_command
+			idea_token = ORA_zsinj_advisor
+			ledger = navy
+			cost = 150
+				available = { NOT = { has_country_leader = { character = ORA_zsinj } } }
+				visible = { NOT = { has_country_leader = { character = ORA_zsinj } } }
+				allowed = {
+					original_tag = ORA
+				}
+				traits = {
+					navy_maneuver_3
+				}
+				ai_will_do = {
+					factor = 6.000
+				}
+		}
+		portraits = {
+			civilian = {
+				large = "gfx/leaders/ORA/Zsinj.png"
+			}
+			navy = {
+				large = "gfx/leaders/ORA/Zsinj.png"
+				small = "gfx/interface/ideas/ORA/Minister_Zsinj.png"
+			}
+		}
+	}
+	ORA_miltin_takel = {
+		name = "Militin Takel"
+		navy_leader = {
+			traits = { navy_career_officer spice_addict_navy bold emp_grand_admiral navy_clonewars_veteran }
+			skill = 4
+			attack_skill = 4
+			defense_skill = 4
+			maneuvering_skill = 3
+			coordination_skill = 3
+		}
+		advisor = {
+			slot = navy_chief
+			idea_token = ORA_miltin_takel_advisor
+			ledger = navy
+			cost = 250
+			allowed = {
+				original_tag = ORA
+			}
+			traits = {
+				accomplished_tactician
+			}
+			ai_will_do = {
+				factor = 4.000
+			}
+		}
+		portraits = {
+			civilian = {
+				large = "gfx/leaders/ORA/Miltin_Takel.png"
+			}
+			navy = {
+				large = "gfx/leaders/ORA/Miltin_Takel.png"
+				small = "gfx/interface/ideas/ORA/Minister_Takel.png"
+			}
+		}
+	}	
+	ORA_heget = {
+		name = "Heget"
+		corps_commander = {
+			traits = { armor_officer combined_arms_expert career_officer tarkinist_officer }
+			skill = 3
+			attack_skill = 3
+			defense_skill = 2
+			planning_skill = 1
+			logistics_skill = 3
+		}
+		advisor = {
+			slot = high_command
+			idea_token = ORA_heget_advisor
+			ledger = army
+			cost = 150
+				allowed = {
+					original_tag = ORA
+				}
+				traits = {
+					army_CombinedArms_3
+				}
+				ai_will_do = {
+					factor = 3.000
+				}
+		}
+		portraits = {
+			army = {
+				large = "gfx/leaders/ORA/Heget.png"
+				small = "gfx/interface/ideas/ORA/Minister_Heget.png"
+			}
+		}
+	}
+	ORA_zel_johans = {
+		name = "Zel Johans"
+		corps_commander = {
+			traits = { armor_officer panzer_leader politically_connected career_officer trait_engineer }
+			skill = 2
+			attack_skill = 3
+			defense_skill = 1
+			planning_skill = 2
+			logistics_skill = 3
+		}
+		advisor = {
+			slot = high_command
+			idea_token = ORA_zel_johans_advisor
+			ledger = army
+			cost = 150
+				allowed = {
+					original_tag = ORA
+				}
+				traits = {
+					army_armored_2
+				}
+				ai_will_do = {
+					factor = 6.000
+				}
+		}
+		portraits = {
+			army = {
+				large = "gfx/leaders/ORA/Zel_Johans.png"
+				small = "gfx/interface/ideas/ORA/Minister_Zel.png"
+			}
+		}
+	}
+	ORA_natasi_daala = {
+		name = "Natasi Daala"
+		gender = female
+		navy_leader = {
+			traits = { bold politically_connected seawolf tarkinist_officer emp_admiral }
+			skill = 3
+			attack_skill = 3
+			defense_skill = 3
+			maneuvering_skill = 2
+			coordination_skill = 3
+		}
+		advisor = {
+			slot = high_command
+			idea_token = ORA_natasi_daala_advisor
+			ledger = navy
+			cost = 150
+				allowed = {
+					original_tag = ORA
+				}
+				traits = {
+					navy_anti_submarine_2
+				}
+				ai_will_do = {
+					factor = 3.000
+				}
+		}
+		portraits = {
+			navy = {
+				large = "gfx/leaders/ORA/Natasi_Daala.png"
+				small = "gfx/interface/ideas/ORA/Minister_Daala.png"
+			}
+		}
+	}	
+	ORA_tarnyll_arodeen = {
+		name = "Tarnyll Arodeen"
+		corps_commander = {
+			traits = { old_guard inflexible_strategist naval_invader harsh_leader }
+			skill = 3
+			attack_skill = 4
+			defense_skill = 2
+			planning_skill = 2
+			logistics_skill = 3
+		}
+		advisor = {
+			slot = political_advisor
+			idea_token = ORA_tarnyll_arodeen_advisor
+			ledger = civilian
+			cost = 150
+				allowed = {
+					original_tag = ORA
+				}
+				traits = {
+					national_determinist
+				}
+				ai_will_do = {
+					factor = 3.000
+				}
+		}
+		portraits = {
+			army = {
+				large = "gfx/leaders/ORA/Tarnyll_Arodeen.png"
+				small = "gfx/interface/ideas/ORA/Minister_Tarnyll.png"
+			}
+		}
+	}
+	ORA_raloff_selik = {
+		name = "Raloff Selik"
+		corps_commander = {
+			traits = { war_hero infantry_officer career_officer tarkinist_officer }
+			skill = 3
+			attack_skill = 4
+			defense_skill = 3
+			planning_skill = 2
+			logistics_skill = 2
+		}
+		advisor = {
+			slot = army_chief
+			idea_token = ORA_raloff_selik_advisor
+			ledger = army
+			cost = 150
+				allowed = {
+					original_tag = ORA
+				}
+				traits = {
+					army_chief_offensive_2
+				}
+				ai_will_do = {
+					factor = 2.000
+				}
+		}
+		portraits = {
+			army = {
+				large = "gfx/leaders/ORA/raloff_selik.png"
+				small = "gfx/interface/ideas/ORA/minister_raloff.png"
+			}
+		}
+	}
+
+
+	############################
+	### LIKELY TO BE REMOVED ###
+	############################
+
+	ORA_bernard_vota = {
+		name = "Bernard Vota"
+		corps_commander = {
+			traits = { trait_cautious cavalry_officer tarkinist_officer }
+			skill = 1
+			attack_skill = 1
+			defense_skill = 1
+			planning_skill = 1
+			logistics_skill = 1
+		}
+		portraits = {
+			army = {
+				large = "gfx/leaders/ORA/Bernard_Vota.png"
+				small = "gfx/interface/ideas/ORA/Minister_Vota.png"
+			}
+		}
+	}
+	ORA_klemp = {
+		name = "Klemp"
+		corps_commander = {
+			traits = { trait_cautious }
+			skill = 1
+			attack_skill = 1
+			defense_skill = 1
+			planning_skill = 1
+			logistics_skill = 1
+		}
+		portraits = {
+			army = {
+				large = "gfx/leaders/ORA/Klemp.png"
+				small = "gfx/interface/ideas/ORA/Minister_Klemp.png"
+			}
+		}
+	}	
+	ORA_fulik = {
+		name = "Fulik"
+		corps_commander = {
+			traits = { war_hero harsh_leader invader infantry_leader stormtrooper_officer }
+			skill = 2
+			attack_skill = 2
+			defense_skill = 1
+			planning_skill = 2
+			logistics_skill = 2
+		}
+		advisor = {
+			slot = high_command
+			idea_token = ORA_fulik_advisor
+			ledger = army
+			cost = 150
+				allowed = {
+					original_tag = ORA
+				}
+				traits = {
+					army_drill_2
+				}
+				ai_will_do = {
+					factor = 5.000
+				}
+		}
+		portraits = {
+			army = {
+				large = "gfx/leaders/ORA/Fulik.png"
+				small = "gfx/interface/ideas/ORA/Minister_Fulik.png"
+			}
+		}
+	}
+
+	### ADVISORS ###
+
+	ORA_alfo_hundt = {
+		name = "Alfo Hundt"
+		advisor = {
+			slot = high_command
+			idea_token = ORA_alfo_hundt_advisor
+			ledger = army
+			cost = 150
+				allowed = {
+					original_tag = ORA
+				}
+				traits = {
+					army_artillery_1
+				}
+				ai_will_do = {
+					factor = 2.000
+				}
+		}
+		portraits = {
+			army = {
+				small = "gfx/interface/ideas/ORA/Minister_Hundt.png"
+			}
+		}
+	}
+	ORA_grammel = {
+		name = "Grammel"
+		advisor = {
+			slot = political_advisor
+			idea_token = ORA_grammel_advisor
+			ledger = civilian
+			cost = 150
+				allowed = {
+					original_tag = ORA
+				}
+				traits = {
+					war_industrialist
+				}
+				ai_will_do = {
+					factor = 2.000
+				}
+		}
+		portraits = {
+			army = {
+				small = "gfx/interface/ideas/ORA/Minister_Grammel.png"
+			}
+		}
+	}
+	ORA_nieldomo = {
+		name = "Nieldomo"
+		advisor = {
+			slot = air_chief
+			idea_token = ORA_baron_of_empire_advisor
+			ledger = air
+			cost = 150
+			allowed = {
+				original_tag = ORA
+			}
+			traits = {
+				air_air_superiority_1
+			}
+		}
+		portraits = {
+			navy = {
+				large = "gfx/leaders/ORA/Baron_of_the_Empire.png"
+				small = "gfx/interface/ideas/Minister_Baron.png"
+			}
+		}
+	}
+	ORA_meebur_gascon = {
+		name = "Meebur Gascon"
+		advisor = {
+			slot = high_command
+			idea_token = ORA_meebur_gascon_advisor
+			ledger = military
+			cost = 150
+			allowed = {
+				original_tag = ORA
+			}
+			traits = {
+				strategic_command_veteran
+			}
+			ai_will_do = {
+				factor = 1.000
+			}
+		}
+		portraits = {
+			navy = {
+				small = "gfx/interface/ideas/ORA/Minister_Meebur_Gascon.png"
+			}
+		}
+	}
+	ORA_imp22 = {
+		name = "IMP-22"
+		advisor = {
+			slot = political_advisor
+			idea_token = ORA_imp22_advisor
+			ledger = civilian
+			cost = 150
+			allowed = {
+				original_tag = ORA
+			}
+			traits = {
+				droid_trait_empire
+			}
+			ai_will_do = {
+				factor = 1.000
+			}
+		}
+		portraits = {
+			civilian = {
+				small = "gfx/interface/ideas/ORA/Minister_IMP-22.png"
+			}
+		}
+	}
+	ORA_C2B5 = {
+		name = "C2-B5"
+		advisor = {
+			slot = air_chief
+			idea_token = EMP_R2Q5_advisor
+			ledger = air
+			cost = 150
+			allowed = {
+				original_tag = EMP
+			}
+			traits = {
+				air_chief_safety_2
+			}
+			ai_will_do = {
+				factor = 1.000
+			}
+		}
+		portraits = {
+			civilian = {
+				small = "gfx/interface/ideas/ORA/Minister_C2B5.png"
+			}
+		}
+	}
+	ORA_valin_hess = {
+		name = "Valin Hess"
+		advisor = {
+			slot = high_command
+			idea_token = ORA_valin_hess_advisor
+			ledger = army
+			cost = 150
+				allowed = {
+					original_tag = ORA
+				}
+				traits = {
+					army_concealment_1
+				}
+				ai_will_do = {
+					factor = 1.000
+				}
+		}
+		portraits = {
+			army = {
+				small = "gfx/interface/ideas/ORA/Minister_Hess.png"
+			}
+		}
+	}
+
+	### GENERIC ADVISORS ###
+
+	ORA_rafan_janrav = {
+		name = "Rafan Janrav"
+		advisor = {
+			slot = high_command
+			idea_token = ORA_rafan_janrav_advisor
+			ledger = navy
+			cost = 150
+				allowed = {
+					original_tag = ORA
+				}
+				traits = {
+					navy_naval_air_defense_1
+				}
+				ai_will_do = {
+					factor = 1.000
+				}
+			ai_will_do = {
+				factor = 1.000
+			}
+		}
+		portraits = {
+			army = {
+				small = "gfx/interface/ideas/Minister_Generic_Imp_7.png"
+			}
+		}
+	}
+	ORA_leru = {
+		name = "NA-839"
+		advisor = {
+			slot = theorist
+			idea_token = ORA_leru_advisor
+			ledger = air
+			cost = 150
+				allowed = {
+					original_tag = ORA
+				}
+				traits = {
+					air_warfare_theorist
+				}
+				ai_will_do = {
+					factor = 1.000
+				}
+		}
+		portraits = {
+			army = {
+				small = "gfx/interface/ideas/Minister_Generic_Tie_Pilot.png"
+			}
+		}
+	}
+	ORA_kuna = {
+		name = "TK-7236"
+		advisor = {
+			slot = high_command
+			idea_token = ORA_kuna_advisor
+			ledger = army
+			cost = 150
+			allowed = {
+				original_tag = ORA
+			}
+			traits = {
+				army_logistics_1
+			}
+			ai_will_do = {
+				factor = 1.000
+			}
+		}
+		portraits = {
+			civilian = {
+				small="gfx/interface/ideas/Minister_Generic_Stormtrooper_1.png"
+			}
+		}
+	}
+	ORA_dronhor_tanau = {
+		name = "Dronhor Tanau"
+		advisor = {
+			slot = theorist
+			idea_token = ORA_dronhor_tanau_advisor
+			ledger = navy
+			cost = 150
+				allowed = {
+					original_tag = ORA
+				}
+				traits = {
+					naval_theorist
+				}
+				ai_will_do = {
+					factor = 1.000
+				}
+		}
+		portraits = {
+			army = {
+				small = "gfx/interface/ideas/Minister_Generic_Imp_2.png"
+			}
+		}
+	}
+	ORA_stylo_berenk = {
+		name = "Stylo Berenk"
+		advisor = {
+			slot = theorist
+			idea_token = ORA_stylo_berenk_advisor
+			ledger = army
+			cost = 150
+				allowed = {
+					original_tag = ORA
+				}
+				traits = {
+					military_theorist
+				}
+				ai_will_do = {
+					factor = 2.000
+				}
+		}
+		portraits = {
+			army = {
+				small = "gfx/interface/ideas/Minister_Generic_Imp_4.png"
+			}
+		}
+	}
+	ORA_tnor_renda = {
+		name = "Tnor Renda"
+		advisor = {
+			slot = political_advisor
+			idea_token = ORA_tnor_renda_advisor
+			allowed = {
+				original_tag = ORA
+			}
+			traits = {
+				militant_minister
+			}
+			available = {
+				
+			}
+		}
+		portraits = {
+			civilian = {
+				small = "gfx/interface/ideas/Minister_Generic6.png"
+			}
+		}
+	}
+	ORA_harik = {
+		name = "Harik"
+		advisor = {
+			slot = political_advisor
+			idea_token = ORA_harik_advisor
+			allowed = {
+				original_tag = ORA
+			}
+			traits = {
+				the_foreign_connection
+			}
+			available = {
+				
+			}
+		}
+		portraits = {
+			civilian = {
+				small = "gfx/interface/ideas/Minister_Generic_Quarren_1.png"
+			}
+		}
+	}
+	ORA_valsi_tillie = {
+		advisor = {
+			slot = political_advisor
+			idea_token = ORA_valsi_tillie_advisor
+			allowed = {
+				original_tag = ORA
+			}
+			traits = {
+				fortification_engineer
+			}
+			available = {
+				
+			}
+		}
+		name = "Valsi Tillie"
+		portraits = {
+			civilian = {
+				small = "gfx/interface/ideas/Minister_ISBOfficer1.png"
+			}
+		}
+	}
+}

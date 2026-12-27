@@ -1,0 +1,126 @@
+spriteTypes = {
+	
+### HUTT DESTROYERS ###	
+	
+	SpriteType = {	
+		name = "GFX_HUT_early_ship_hull_light_medium"
+		texturefile = "gfx/interface/technologies/Crusader.png"
+	}
+	SpriteType = {
+		name = "GFX_HUT_basic_ship_hull_light_medium"
+		texturefile = "gfx/interface/technologies/Skandrei.png"
+	}
+	SpriteType = {
+		name = "GFX_HUT_improved_ship_hull_light_medium"
+		texturefile = "gfx/interface/technologies/Minstrel.png"
+	}
+	SpriteType = {
+		name = "GFX_HUT_advanced_ship_hull_light_medium"
+		texturefile = "gfx/interface/technologies/CR92.png"
+	}
+
+
+### HUTT CRUISERS ###
+	
+	SpriteType = {
+		name = "GFX_HUT_early_ship_hull_cruiser_medium"
+		texturefile = "gfx/interface/technologies/Ubrikkian.png"
+	}
+	SpriteType = {
+		name = "GFX_HUT_basic_ship_hull_cruiser_medium"
+		texturefile = "gfx/interface/technologies/Kossak.png"
+	}
+	SpriteType = {
+		name = "GFX_HUT_improved_ship_hull_cruiser_medium"
+		texturefile = "gfx/interface/technologies/Juvard.png"
+	}
+	SpriteType = {
+		name = "GFX_HUT_advanced_ship_hull_cruiser_medium"
+		texturefile = "gfx/interface/technologies/Barabbula.png"
+	}
+	SpriteType = {
+		name = "GFX_HUT_ship_hull_cruiser_1_medium"
+		texturefile = "gfx/interface/technologies/Ubrikkian.png"
+	}		
+	SpriteType = {
+		name = "GFX_HUT_ship_hull_cruiser_2_medium"
+		texturefile = "gfx/interface/technologies/Kossak.png"
+	}		
+	SpriteType = {
+		name = "GFX_HUT_ship_hull_cruiser_3_medium"
+		texturefile = "gfx/interface/technologies/Juvard.png"
+	}	
+	SpriteType = {
+		name = "GFX_HUT_ship_hull_cruiser_4_medium"
+		texturefile = "gfx/interface/technologies/Barabbula.png"
+	}	
+
+### HUTT BATTLESHIPS ###
+
+	SpriteType = {	
+		name = "GFX_HUT_early_ship_hull_heavy_medium"
+		texturefile = "gfx/interface/technologies/Invincible.png"
+	}
+	SpriteType = {	
+		name = "GFX_HUT_basic_ship_hull_heavy_medium"
+		texturefile = "gfx/interface/technologies/Bulwark2.png"
+	}
+	SpriteType = {	
+		name = "GFX_HUT_improved_ship_hull_heavy_medium"
+		texturefile = "gfx/interface/technologies/Kaloth.png"
+	}
+	SpriteType = {	
+		name = "GFX_HUT_advanced_ship_hull_heavy_medium"
+		texturefile = "gfx/interface/technologies/Hutt_Battlecruiser.png"
+	}
+	SpriteType = {
+		name = "GFX_HUT_ship_hull_super_heavy_medium"
+		texturefile = "gfx/interface/technologies/Bulwark3.png"
+	}
+
+### REBEL CARRIERS ###
+	
+	SpriteType = {	
+		name = "GFX_HUT_early_ship_hull_carrier_medium"
+		texturefile = "gfx/interface/technologies/Super.png"
+	}
+	SpriteType = {	
+		name = "GFX_HUT_basic_ship_hull_carrier_medium"
+		texturefile = "gfx/interface/technologies/StarGalleon.png"
+	}
+	SpriteType = {	
+		name = "GFX_HUT_improved_ship_hull_carrier_medium"
+		texturefile = "gfx/interface/technologies/Galleon.png"
+	}
+	SpriteType = {	
+		name = "GFX_HUT_advanced_ship_hull_carrier_medium"
+		texturefile = "gfx/interface/technologies/Altor.png"
+	}
+	
+### REBEL SUBMARINES ###
+
+	SpriteType = {	
+		name = "GFX_HUT_early_ship_hull_submarine_medium"
+		texturefile = "gfx/interface/technologies/YT1300.png"
+	}
+	SpriteType = {	
+		name = "GFX_HUT_basic_ship_hull_submarine_medium"
+		texturefile = "gfx/interface/technologies/YT2400.png"
+	}
+	SpriteType = {	
+		name = "GFX_HUT_improved_ship_hull_submarine_medium"
+		texturefile = "gfx/interface/technologies/YKL-37R_Nova_Courier.png"
+	}
+	SpriteType = {	
+		name = "GFX_HUT_advanced_ship_hull_submarine_medium"
+		texturefile = "gfx/interface/technologies/YV929.png"
+	}
+	
+	### PUPPET ICONS ###	
+
+	spriteType = {
+		name = "GFX_autonomy_kajidic_icon"
+		textureFile = "gfx/interface/autonomy/autonomy_kajidic_icon.dds"
+	}
+
+}

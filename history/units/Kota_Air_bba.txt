@@ -1,0 +1,22 @@
+air_wings = {
+	"Liberation" = {
+		small_plane_airframe_1 = { owner = "KOT" version_name = "A-wing" amount = 100 }
+	}
+	148 = {
+		small_plane_airframe_1 =  {
+			owner = "KOT" version_name = "A-wing" 
+			amount = 100
+		}
+		name = "Temple Squadron"
+		small_plane_airframe_1 =  {
+			owner = "KOT" version_name = "A-wing" 
+			amount = 100
+		}
+		name = "Snowflake Squadron"
+		transport_plane_equipment_1 =  {
+			owner = "KOT" 
+			amount = 100
+		}
+		name = "Bypass Squadron"
+	}
+}

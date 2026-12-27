@@ -1,0 +1,17 @@
+focus_tree = {
+	id = asteroids_tree
+	
+	country = {
+		factor = 0
+		modifier = {
+			add = 100
+			OR = {
+				tag = YYY
+				tag = ZZZ
+				tag = GAR
+			}
+			
+		}
+	}
+
+}

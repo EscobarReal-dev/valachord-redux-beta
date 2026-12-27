@@ -1,0 +1,13 @@
+
+sound = {
+	name = "valalever_sound"
+	file = "menu/valalever_sound.wav"
+	always_load = yes
+}
+soundeffect = {
+	name = valalever_sound
+	volume = 0.5
+	sounds = {
+		sound = valalever_sound
+	}
+}

@@ -1,0 +1,78 @@
+division_template = {
+	name = "Shoretrooper Legion"
+	division_names_group = EMP_ARM_01
+
+	regiments = {
+		stormtrooper = { x = 0 y = 0 }
+		stormtrooper = { x = 0 y = 1 }
+		stormtrooper = { x = 0 y = 2 }
+		stormtrooper = { x = 1 y = 0 }
+		stormtrooper = { x = 1 y = 1 }
+		stormtrooper = { x = 1 y = 2 }
+		stormtrooper = { x = 2 y = 0 }
+	}
+	support = {
+		engineer = { x = 0 y = 0}
+	}
+}
+division_template = {
+	name = "Imperial Regular"
+	division_names_group = EMP_ARM_02
+
+	regiments = {
+		infantry = { x = 0 y = 0 }
+		infantry = { x = 0 y = 1 }
+		infantry = { x = 0 y = 2 }
+		infantry = { x = 1 y = 0 }
+		infantry = { x = 1 y = 1 }
+		infantry = { x = 1 y = 2 }
+	}
+	support = {
+		engineer = { x = 0 y = 0}
+	}
+}
+division_template = {
+	name = "Scarif Security"
+	division_names_group = EMP_ARM_02
+
+	regiments = {
+		infantry = { x = 0 y = 0 }
+		infantry = { x = 0 y = 1 }
+		infantry = { x = 0 y = 2 }
+		infantry = { x = 1 y = 0 }
+		infantry = { x = 1 y = 1 }
+	}
+	support = {
+		engineer = { x = 0 y = 0}
+	}
+}
+units = {
+	division= {	
+		name = "394th (Yano) Shoretrooper Legion"
+		location = 345 # Aldera City
+		division_template = "Shoretrooper Legion"
+		start_experience_factor = 0.1
+		start_equipment_factor = 1.0
+	}
+	division= {	
+		name = "485th (Lancer) Shoretrooper Legion"
+		location = 345 # Aldera City
+		division_template = "Shoretrooper Legion"
+		start_experience_factor = 0.1
+		start_equipment_factor = 0.95
+	}
+	division= {	
+		name = "74th (Gurt) Infantry Division"
+		location = 345 # Aldera City
+		division_template = "Imperial Regular"
+		start_experience_factor = 0.1
+		start_equipment_factor = 0.95
+	}
+	division= {	
+		name = "Scarif Security Group"
+		location = 345 # Aldera City
+		division_template = "Scarif Security"
+		start_experience_factor = 0.1
+		start_equipment_factor = 1.0
+	}
+}

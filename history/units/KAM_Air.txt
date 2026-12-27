@@ -1,0 +1,9 @@
+﻿air_wings = {
+	220 = {
+		fighter_equipment_1 = {
+			owner = "KAM" 
+			amount = 100
+		}
+		name = "Onyx Squadron"
+	}
+}

@@ -1,0 +1,98 @@
+HUT_DD_HISTORICAL = {
+	name = "Corvettes"
+	
+	for_countries = { HUT DKJ AKJ BKJ TOY  }
+	can_use = { always = yes }
+	type = ship
+	ship_types = { ship_hull_light destroyer }
+	
+	fallback_name = "Corvette-%d"
+	
+	unique = {
+		"Acheron" "Agincourt" "Sovereign" "Tenacious" "Suppressor" "Ruiner" "Almirante"
+		"Centurion" "Dexterous" "Diomede" "Imperieuse" "Mercator" "Observateur" "Renown" "Scipion" "Scourge" "Spartiate"
+		"Rotorua" "Tyrena" "Phantom" "Kor Vella" "Stallion" "Fusilade" "Intruder" "Stinger" "Googar" "Phoenix"
+		"Assailer" "Corvus" "Impetuous" "Instigator" "Sargantuan" "Warhawk" "Blood Crow"
+		"Krayt's Honor" "Requiem" "Vector" "Auditor" "Bouncer" "Cutlass" "Daggerblade"
+		"Freejack" "Ranger" "Hammer"
+	}
+}
+
+HUT_C_HISTORICAL = {
+	name = "Frigates"
+	
+	for_countries = { HUT DKJ AKJ BKJ TOY  }
+	can_use = { always = yes }
+	type = ship
+	ship_types = { ship_hull_cruiser light_cruiser heavy_cruiser }
+	
+	fallback_name = "Frigate-%d"
+	
+	unique = {
+		"Agility" "Aspirant" "Attentive" "Battler" "Encounter" "Executioner" "Fantome" "Formidable" "Impeccable" "Inveterate"
+		"Invincible" "Retribution" "Skirmisher" "Turmoil" "Vindictive" "Exemplar" "Aggressor" "Arrestor" "Defiant"
+		"Counterpunch" "Dominant" "Hungry Ghost" "Integrity" "Jester" "Kingdom" "Lsumu" "Marduk" "Nexus" "Oculus" "Outpost"
+		"Perserverance" "Prism" "Nightcloak" "Sodrab" "Vigilant" "Xerxes" "Yaai" "Jumimi" "Pata"
+	}
+}
+
+HUT_BB_HISTORICAL = {
+	name = "Heavy Cruisers"
+	for_countries = { HUT DKJ AKJ BKJ TOY  }
+	can_use = { always = yes }
+	type = ship
+	ship_types = { ship_hull_heavy ship_hull_dreadnought battle_cruiser battleship }
+	
+	fallback_name = "Heavy Cruisers %s"
+	
+	unique = {
+		"Dominator" "Sentinel" "Bombard" "Formidable" "Indomitable" "Implacable" "Illustrious" "Audacious" "Courageous" "Bulwark"
+		"Devastator" "Rapture" "Monarch" "Gauntlet" "Hunter" "Curruptor" "Crusader" "Gallant" "Harridan" "Warlord"
+		"Iron Fist" "Pestage" "Rampant" "Stalwart" "Strikefast" "Subjugator" "Tempest" "Wachtor" "Condemnation"
+		"Malicious" "Allecto" "Avenger" "Basilisk" "Chimaera" "Conquest" "Death's Head" "Judicator" "Mathayus" "Relentless"
+		"Stalker" "Thunderflare" "Tyrannic" "Tyrant" "Valorous" "Vehement" "Vengeance" "Visage" "Stormhawk" "Nemesis" "Bellicose"
+		"Adjudicator" "Brazen" "Herald" "Contemptor" "Interrogator" "Denunciator" "Eviscerator" "Tributum" "Retaliator" "Goliath"
+		"Imputator" "Unrepentant" "Ultimatum" "Indictor" "Recondite" "Mazzi"
+	}
+}
+
+HUT_CV_HISTORICAL = {
+	name = "Carriers"
+	
+	for_countries = { HUT DKJ AKJ BKJ TOY  }
+	can_use = { always = yes }
+	type = ship
+	ship_types = { ship_hull_carrier carrier }
+	
+	fallback_name = "Carrier %s"
+	
+	unique = {
+		"Emissary" "Glorious" "Abolisher" "Dallust" "Halberd" "Hininbirg" "Straasa" "Terrup" "Hyperion" 
+	}
+}
+
+HUT_SS_HISTORICAL = {
+	name = "Raiders"
+	
+	for_countries = { HUT DKJ AKJ BKJ TOY  }
+	can_use = { always = yes }
+	type = ship
+	ship_types = { ship_hull_submarine submarine }
+	
+	fallback_name = "Freighter %s"
+	
+	unique = {
+		"Archai" "Blackjack" "Chalcedony" "Century Hawk" "Chaser" "Choora" "Clean Sweep" "Corellia Star"
+		"Coronet Rapier" "Courageous" "Crystal Runner" "Dessin's Dagger" "Eclipse Rider" "Fariso"
+		"Firebrand" "Flying Fish" "Frontier Hawk" "Geddawai" "Glorious Spectrum" "Glory" "Goldhawk"
+		"Hatch" "Helping Hand" "Heroc's Slayer" "Hopskip" "Hornclaw" "Hut" "Inacc's Crate" "Kaar"
+		"Kierra" "Kimogila's Claw" "Knight Errant" "Krayt Fang" "Lanigiro" "Lazy Katarn" "Lucky Day"
+		"Madersim" "Majestic Gundark" "The Maker" "Makhlouf" "Martinette" "Meandering Star" "Metron Burner"
+		"Millennium Falsehood" "Millennium Fist" "Miss Chance" "Moondrake" "Muvon II" "Nahosos" "Neenoc"
+		"Nerf's Pride" "Night Havok" "Nomannic" "Olendahu" "Onderon Sky" "One Liner" "Opos" "Outlaw"
+		"Personal Profit" "Reddit's Karma" "Personal Profit" "Prodigal" "Prowling Wolf" "Ranger"
+		"Reckoning" "Sabra" "Second Breath" "Seeker" "Seldom Different" "Selu" "Solar Flare" "Squit"
+		"Star of the Tion" "Starlight Red" "Steel Fist" "Storm Killer" "Sureshot" "Timber" "Tower"
+		"Twi'lek Dancer" "Whirling Stars"
+	}
+}

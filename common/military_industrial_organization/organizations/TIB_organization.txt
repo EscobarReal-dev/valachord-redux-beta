@@ -1,0 +1,30 @@
+TIB_acamotlaza  = {
+	name = acamotlaza_eng
+	include = generic_battle_line_ship_organization
+	icon = GFX_idea_acamotlaza_eng
+	
+	allowed = {
+		original_tag = TIB
+	}
+
+	available = {
+	
+	}
+	
+	initial_trait = {
+		name = generic_mio_initial_trait_battle_line_ship_builders
+
+		organization_modifier = {
+			military_industrial_organization_research_bonus = 0.05
+		}
+		production_bonus = {
+			production_capacity_factor = 0.07
+		}
+	
+		equipment_bonus = {
+			armor_value = 0.1
+			hg_attack = 0.1
+			naval_speed = 0.05
+		}
+	}
+}

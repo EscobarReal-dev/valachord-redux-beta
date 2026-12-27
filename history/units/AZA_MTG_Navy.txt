@@ -1,0 +1,22 @@
+units = {
+	fleet = {
+		name = "Azzameen Station Fleet"
+		naval_base = 12975
+		task_force = {
+			name = "Azzameen Station Fleet"
+			location = 12975
+			
+			ship = {
+				name = "Sabra"
+				definition = submarine
+				equipment = {
+					ship_hull_submarine_1 = {
+						amount = 1
+						owner = AZA
+						version_name = "YT-1300"
+					}
+				}
+			}
+		}
+	}
+}

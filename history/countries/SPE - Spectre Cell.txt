@@ -1,0 +1,167 @@
+capital = 228
+
+oob = "Spectres"
+if = {
+	limit = { has_dlc = "By Blood Alone" }
+	set_air_oob = "SPE_Air_bba"
+}
+if = {
+	limit = { NOT = { has_dlc = "By Blood Alone" } }
+	set_air_oob = "SPE_Air"
+}
+
+set_politics = {
+	ruling_party = republican
+	last_election = "992.3.5"
+	election_frequency = 48
+	elections_allowed = no
+}
+
+set_popularities = {
+	republican = 100
+}
+
+set_convoys = 9
+
+set_research_slots = 1
+
+set_stability = 0.75
+set_war_support = 0.26
+
+set_technology = {
+	infantry_weapons = 1
+	infantry_weapons1 = 1
+	gw_artillery = 1
+	interwar_antiair = 1
+	tech_recon = 1
+	tech_support = 1		
+	tech_engineers = 1
+	basic_naval_mines = 1
+	submarine_mine_laying = 1
+	early_ship_hull_light = 1
+	basic_ship_hull_light = 1
+	early_ship_hull_submarine = 1
+	basic_ship_hull_submarine = 1
+	early_ship_hull_cruiser = 1
+	basic_battery = 1
+	basic_dp_light_battery = 1
+	basic_cruiser_armor_scheme = 1
+	basic_torpedo = 1
+	basic_depth_charges = 1
+	coastal_defense_ships = 1
+	mtg_transport = 1
+	light_carrier_conversion_tech = 1
+	basic_train = 1
+}
+
+
+add_ideas = {
+	volunteer_only
+	resistance_cell
+	hidden_base
+}
+
+#leaders
+recruit_character = SPE_jun_sato
+
+#generals
+recruit_character = SPE_kanan_jarrus
+recruit_character = SPE_garazeb_orrelios
+recruit_character = SPE_sabine_wren
+recruit_character = SPE_captain_rex
+
+#admirals
+recruit_character = SPE_hera_syndulla
+
+
+#recruitables
+
+
+#advisors
+recruit_character = SPE_L3P0
+recruit_character = SPE_howl_tankr
+
+#generics
+
+add_ace = {
+	name = "Mia"
+	surname = "Dicer"
+	callsign = "Phoenix Six"
+	type = fighter_good
+}
+
+set_country_flag = has_hammerhead_design
+if = {
+	limit = { has_dlc = "Man the Guns" }
+	create_equipment_variant = {
+		name = "Hammerhead Corvette"
+		type = ship_hull_light_2
+		name_group = ALD_DD_HISTORICAL
+		parent_version = 0
+		modules = {
+			fixed_ship_battery_slot = ship_light_battery_2
+			fixed_ship_anti_air_slot = ship_anti_air_1
+			fixed_ship_fire_control_system_slot = ship_fire_control_system_0
+			fixed_ship_radar_slot = ship_sonar_1
+			fixed_ship_engine_slot = light_ship_engine_2
+			fixed_ship_torpedo_slot = ship_torpedo_1
+			mid_1_custom_slot = ship_torpedo_1
+			rear_1_custom_slot = ship_depth_charge_1
+		}
+	}
+	create_equipment_variant = {
+		name = "Quasar Fire-Class"
+		type = ship_hull_light_carrier
+		name_group = ALD_CV_HISTORICAL
+		model = "REB_carrier_1_entity"
+		allow_without_tech = yes
+		parent_version = 0
+		modules = {
+			fixed_ship_battery_slot = ship_light_medium_battery_1
+			fixed_ship_anti_air_slot = ship_anti_air_2
+			fixed_ship_fire_control_system_slot = empty
+			fixed_ship_radar_slot = empty
+			fixed_ship_engine_slot = cruiser_ship_engine_1
+			fixed_ship_secondaries_slot = ship_secondaries_1
+			fixed_ship_armor_slot = ship_armor_cruiser_2
+			front_1_custom_slot = empty
+			mid_1_custom_slot = capital_ship_hangar
+			mid_2_custom_slot = capital_ship_hangar
+			rear_1_custom_slot = empty
+		}
+	}
+}
+
+# avioes com designer
+if = {
+	limit = { has_dlc = "By Blood Alone" }
+	set_technology = {
+		aa_lmg = 1
+		engines_1 = 1
+		iw_small_airframe = 1
+		basic_small_airframe = 1
+		early_bombs = 1
+		engines_2 = 1
+		survivability_studies = 1
+	}
+	create_equipment_variant = {
+		name = "A-wing"
+		type = small_plane_airframe_1
+		allow_without_tech = yes
+		modules = {
+			fixed_main_weapon_slot = light_mg_4x
+			engine_type_slot = engine_2_1x
+			special_type_slot_1 = armor_plate_small
+			special_type_slot_2 = self_sealing_fuel_tanks_small
+		}
+		icon = "GFX_jet_fighter_equipment_1_medium"
+	}
+}
+if = {
+	limit = { NOT = { has_dlc = "By Blood Alone" } }
+	set_technology = {
+		early_fighter = 1
+		fighter1 = 1
+		CAS1 = 1
+	}
+}

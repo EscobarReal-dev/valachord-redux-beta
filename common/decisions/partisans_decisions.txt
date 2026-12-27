@@ -1,0 +1,1656 @@
+PAR_shaking_the_pursuit_category = {
+	
+	PAR_debug_decision = {
+		icon = GFX_decision_category_deathstar
+		available = {
+			is_debug = yes
+		}
+		visible = {
+			is_debug = yes
+			always = no
+		}
+		complete_effect = {
+			every_state = {
+				limit = {
+					is_owned_by = WIL
+					OR = {
+						state = 62
+						state = 261
+						state = 263
+						state = 257
+						state = 264
+						state = 262
+					}
+				}
+				transfer_state_to = PAR
+			}
+		}
+	}
+	
+	PAR_abandon_camp = {
+		icon = generic_people
+		priority = 50
+		activation = {
+			has_country_flag = PAR_shaking_the_pursuit_active
+		}
+		available = {
+			hidden_trigger = {
+				always = no
+			}
+		}
+		days_mission_timeout = 365
+		
+		timeout_effect = {
+			if = {
+				limit = {
+					count_triggers = {
+						amount = 2
+						owns_state = 62
+						owns_state = 261
+						owns_state = 263
+						owns_state = 257
+						owns_state = 264
+						owns_state = 262
+					}
+				}
+				hidden_effect = {
+					capital_scope = {
+						transfer_state_to = WIL
+					}
+					random_state = {
+						limit = {
+							is_owned_by = PAR
+							is_capital = no
+							OR = {
+								state = 62
+								state = 261
+								state = 263
+								state = 257
+								state = 264
+								state = 262
+							}
+						}
+						prioritize = { 62 261 263 264 262 }
+						save_event_target_as = partisans_camp_locator
+					}
+					set_capital = {
+						state = event_target:partisans_camp_locator
+					}
+				}
+				custom_effect_tooltip = partisan_base_abandon_tt
+				clr_country_flag = partisan_traitors_purged
+				clr_country_flag = partisan_camp_isolated
+				clr_country_flag = partisan_bor_gulleted
+				clr_country_flag = partisan_luthening
+			}
+			else = {
+				WIL = {
+					declare_war_on = {
+						target = PAR
+						type = annex_everything
+					}
+				}
+				remove_mission = PAR_abandon_camp
+			}
+			
+		}
+	}
+	
+	PAR_purge_traitors = {
+		icon = GFX_decision_generic_thermal_detonator
+		cost = 50
+		available = {
+			has_active_mission = PAR_abandon_camp
+		}
+		visible = {
+			NOT = {
+				has_country_flag = partisan_traitors_purged
+			}
+		}
+		complete_effect = {
+			add_days_mission_timeout = {
+				mission = PAR_abandon_camp
+				days = 60
+			}
+			set_country_flag = partisan_traitors_purged
+		}
+	}
+	
+	PAR_order_isolation = {
+		icon = GFX_decision_generic_datacard
+		cost = 50
+		available = {
+			has_active_mission = PAR_abandon_camp
+		}
+		visible = {
+			NOT = {
+				has_country_flag = partisan_camp_isolated
+			}
+		}
+		complete_effect = {
+			add_days_mission_timeout = {
+				mission = PAR_abandon_camp
+				days = 60
+			}
+			set_country_flag = partisan_camp_isolated
+		}
+	}
+	
+	PAR_mairan_interrogations = {
+		icon = GFX_decision_generic_project
+		cost = 75
+		available = {
+			has_active_mission = PAR_abandon_camp
+			PAR_bor_gullet = {
+				is_hired_as_advisor = yes
+			}
+		}
+		visible = {
+			NOT = {
+				has_country_flag = partisan_bor_gulleted
+			}
+		}
+		complete_effect = {
+			add_days_mission_timeout = {
+				mission = PAR_abandon_camp
+				days = 75
+			}
+			set_country_flag = partisan_bor_gulleted
+		}
+	}
+	
+	PAR_axis_intervention = {
+		icon = GFX_decision_generic_rebel
+		cost = 75
+		available = {
+			has_active_mission = PAR_abandon_camp
+			PAR_luthen_rael = {
+				is_hired_as_advisor = yes
+			}
+		}
+		visible = {
+			NOT = {
+				has_country_flag = partisan_luthening
+			}
+		}
+		complete_effect = {
+			add_days_mission_timeout = {
+				mission = PAR_abandon_camp
+				days = 75
+			}
+			set_country_flag = partisan_luthening
+		}
+	}
+}
+
+PAR_partisan_network_category = {
+
+	PAR_cell_provide_guns = {
+		icon = GFX_decision_generic_thermal_detonator
+		available = {
+		}
+		visible = {
+			always = no
+		}
+		days_remove = 75
+		
+		remove_effect = {
+			if = {
+				limit = {
+					has_equipment = {
+						infantry_equipment < 1000
+					}
+				}
+				country_event = saws_partisans.7
+			}
+			else_if = {
+				limit = {
+					has_equipment = {
+						infantry_equipment > 999
+					}
+					has_country_flag = cell_is_tricking
+				}
+				country_event = saws_partisans.9
+				add_equipment_to_stockpile = {
+					type = infantry_equipment
+					amount = -1000
+					producer = PAR
+				}
+			}
+			else_if = {
+				limit = {
+					has_equipment = {
+						infantry_equipment > 999
+					}
+					has_country_flag = cell_is_bait
+				}
+				country_event = saws_partisans.8
+				add_equipment_to_stockpile = {
+					type = infantry_equipment
+					amount = -1000
+					producer = PAR
+				}
+			}
+			else_if = {
+				limit = {
+					has_equipment = {
+						infantry_equipment > 999
+					}
+					NOT = {
+						has_country_flag = cell_is_bait
+						has_country_flag = cell_is_tricking
+					}
+				}
+				country_event = saws_partisans.10
+				add_equipment_to_stockpile = {
+					type = infantry_equipment
+					amount = -1000
+					producer = PAR
+				}
+			}
+		}
+	}
+	
+	PAR_cell_provide_fighters = {
+		icon = GFX_decision_generic_air
+		available = {
+		}
+		visible = {
+			always = no
+		}
+		days_remove = 75
+		
+		remove_effect = {
+			if = {
+				limit = {
+					has_equipment = {
+						small_plane_airframe < 100
+					}
+				}
+				country_event = saws_partisans.7
+			}
+			else_if = {
+				limit = {
+					has_equipment = {
+						small_plane_airframe > 99
+					}
+					has_country_flag = cell_is_tricking
+				}
+				country_event = saws_partisans.9
+				add_equipment_to_stockpile = {
+					type = small_plane_airframe
+					amount = -100
+					producer = PAR
+				}
+			}
+			else_if = {
+				limit = {
+					has_equipment = {
+						small_plane_airframe > 99
+					}
+					has_country_flag = cell_is_bait
+				}
+				country_event = saws_partisans.8
+				add_equipment_to_stockpile = {
+					type = infantry_equipment
+					amount = -100
+					producer = PAR
+				}
+			}
+			else_if = {
+				limit = {
+					has_equipment = {
+						small_plane_airframe > 99
+					}
+					NOT = {
+						has_country_flag = cell_is_bait
+						has_country_flag = cell_is_tricking
+					}
+				}
+				country_event = saws_partisans.10
+				add_equipment_to_stockpile = {
+					type = small_plane_airframe
+					amount = -100
+					producer = PAR
+				}
+			}
+		}
+	}
+	
+	PAR_cell_provide_mission_help = {
+		icon = GFX_decision_generic_air
+		available = {
+		}
+		visible = {
+			always = no
+		}
+		days_remove = 75
+		
+		remove_effect = {
+			if = {
+				limit = {
+					OR = {
+						has_equipment = {
+							infantry_equipment < 500
+						}
+						has_equipment = {
+							support_equipment < 30
+						}
+						has_army_experience < 15
+					}
+				}
+				country_event = saws_partisans.7
+			}
+			else_if = {
+				limit = {
+					has_equipment = {
+						infantry_equipment > 499
+					}
+					has_equipment = {
+						support_equipment > 29
+					}
+					has_army_experience > 14
+					has_country_flag = cell_is_tricking
+				}
+				country_event = saws_partisans.9
+				add_equipment_to_stockpile = {
+					type = infantry_equipment
+					amount = -500
+					producer = PAR
+				}
+				add_equipment_to_stockpile = {
+					type = support_equipment
+					amount = -30
+					producer = PAR
+				}
+				army_experience = -15
+			}
+			else_if = {
+				limit = {
+					has_equipment = {
+						infantry_equipment > 499
+					}
+					has_equipment = {
+						support_equipment > 29
+					}
+					has_army_experience > 14
+					has_country_flag = cell_is_bait
+				}
+				country_event = saws_partisans.8
+				add_equipment_to_stockpile = {
+					type = infantry_equipment
+					amount = -500
+					producer = PAR
+				}
+				add_equipment_to_stockpile = {
+					type = support_equipment
+					amount = -30
+					producer = PAR
+				}
+				army_experience = -15
+			}
+			else_if = {
+				limit = {
+					has_equipment = {
+						infantry_equipment > 499
+					}
+					has_equipment = {
+						support_equipment > 29
+					}
+					has_army_experience > 14
+					NOT = {
+						has_country_flag = cell_is_bait
+						has_country_flag = cell_is_tricking
+					}
+				}
+				country_event = saws_partisans.10
+				add_equipment_to_stockpile = {
+					type = infantry_equipment
+					amount = -500
+					producer = PAR
+				}
+				add_equipment_to_stockpile = {
+					type = support_equipment
+					amount = -30
+					producer = PAR
+				}
+				army_experience = -15
+			}
+		}
+	}
+	
+	PAR_cell_provide_vanishing = {
+		icon = GFX_decision_generic_air
+		available = {
+		}
+		visible = {
+			always = no
+		}
+		days_remove = 75
+		
+		remove_effect = {
+			if = {
+				limit = {
+					has_equipment = {
+						motorized_equipment < 100
+					}
+				}
+				country_event = saws_partisans.7
+			}
+			else_if = {
+				limit = {
+					has_equipment = {
+						motorized_equipment > 99
+					}
+					has_country_flag = cell_is_tricking
+				}
+				country_event = saws_partisans.9
+				add_equipment_to_stockpile = {
+					type = motorized_equipment
+					amount = -100
+					producer = PAR
+				}
+			}
+			else_if = {
+				limit = {
+					has_equipment = {
+						motorized_equipment > 99
+					}
+					has_country_flag = cell_is_bait
+				}
+				country_event = saws_partisans.8
+				add_equipment_to_stockpile = {
+					type = motorized_equipment
+					amount = -100
+					producer = PAR
+				}
+			}
+			else_if = {
+				limit = {
+					has_equipment = {
+						motorized_equipment > 99
+					}
+					NOT = {
+						has_country_flag = cell_is_bait
+						has_country_flag = cell_is_tricking
+					}
+				}
+				country_event = saws_partisans.10
+				add_equipment_to_stockpile = {
+					type = motorized_equipment
+					amount = -100
+					producer = PAR
+				}
+			}
+		}
+	}
+	
+	PAR_cell_provide_training = {
+		icon = GFX_decision_generic_air
+		available = {
+		}
+		visible = {
+			always = no
+		}
+		days_remove = 75
+		
+		remove_effect = {
+			if = {
+				limit = {
+					has_equipment = {
+						convoy < 50
+					}
+				}
+				country_event = saws_partisans.7
+			}
+			else_if = {
+				limit = {
+					has_equipment = {
+						convoy > 49
+					}
+					has_country_flag = cell_is_tricking
+				}
+				country_event = saws_partisans.9
+				add_equipment_to_stockpile = {
+					type = convoy
+					amount = -50
+					producer = PAR
+				}
+			}
+			else_if = {
+				limit = {
+					has_equipment = {
+						convoy > 49
+					}
+					has_country_flag = cell_is_bait
+				}
+				country_event = saws_partisans.8
+				add_equipment_to_stockpile = {
+					type = convoy
+					amount = -50
+					producer = PAR
+				}
+			}
+			else_if = {
+				limit = {
+					has_equipment = {
+						convoy > 49
+					}
+					NOT = {
+						has_country_flag = cell_is_bait
+						has_country_flag = cell_is_tricking
+					}
+				}
+				country_event = saws_partisans.10
+				add_equipment_to_stockpile = {
+					type = convoy
+					amount = -50
+					producer = PAR
+				}
+			}
+		}
+	}
+	
+	PAR_jalindi_raid = {
+		icon = GFX_decision_generic_air
+		fire_only_once = yes
+
+		available = {
+			custom_trigger_tooltip = {
+				tooltip = derelict_garrison_inactive_tt
+				NOT = {
+					GAR = {
+						exists = yes
+					}
+				}
+			}
+		}
+
+		visible = {
+			NOT = {
+				has_country_flag = network_mission_active
+				controls_state = 262
+			}
+			has_completed_focus = PAR_strike_on_jalindi
+		}
+		
+		highlight_states = {
+			highlight_state_targets = {
+				state = 262
+			}
+		}
+		
+		visible = {
+			always = yes
+		}
+		
+		complete_effect = {
+			hidden_effect = {
+				GAR = {
+					transfer_state = 262
+					add_state_core = 262
+					set_cosmetic_tag = GAR_jalindi
+				}
+				declare_war_on = {
+					target = GAR
+					type = take_state_focus
+					generator = { 262 }
+				}
+				262 = {
+					create_unit = {
+						division = "name = \"Derelict Legion\" division_template = \"Stormtrooper Legion\" start_experience_factor = 0.6 start_equipment_factor = 0.7"
+						owner = GAR
+						count = 1
+					}
+					create_unit = {
+						division = "name = \"Derelict Regiment\" division_template = \"Imperial Regular\" start_experience_factor = 0.3 start_equipment_factor = 0.5"
+						owner = GAR
+						count = 2
+					}
+				}
+			}
+			
+			custom_effect_tooltip = PAR_jalindi_raid_yummers_tt
+			set_country_flag = jalindi_raid_underway
+			set_country_flag = network_mission_active
+		}
+		
+		ai_will_do = {
+			base = 50
+		}
+	}
+
+	PAR_faos_raid = {
+		icon = GFX_decision_generic_air
+		fire_only_once = yes
+		available = {
+			custom_trigger_tooltip = {
+				tooltip = derelict_garrison_inactive_tt
+				NOT = {
+					GAR = {
+						exists = yes
+					}
+				}
+			}
+		}
+
+		visible = {
+			NOT = {
+				has_country_flag = network_mission_active
+				owns_state = 265
+			}
+			has_completed_focus = PAR_faos_station_attack
+		}
+		
+		highlight_states = {
+			highlight_state_targets = {
+				state = 265
+			}
+		}
+		
+		visible = {
+			always = yes
+		}
+		
+		complete_effect = {
+			hidden_effect = {
+				GAR = {
+					transfer_state = 265
+					add_state_core = 265
+					set_cosmetic_tag = GAR_faos
+				}
+				declare_war_on = {
+					target = GAR
+					type = take_state_focus
+					generator = { 265 }
+				}
+				265 = {
+					create_unit = {
+						division = "name = \"Derelict Legion\" division_template = \"Stormtrooper Legion\" start_experience_factor = 0.6 start_equipment_factor = 0.5"
+						owner = GAR
+						count = 1
+					}
+				}
+			}
+			
+			custom_effect_tooltip = PAR_faos_raid_yummers_tt
+			set_country_flag = faos_raid_underway
+			set_country_flag = network_mission_active
+		}
+		
+		ai_will_do = {
+			base = 50
+		}
+	}
+
+	PAR_kyber_raid = {
+		icon = GFX_decision_generic_air
+		fire_only_once = yes
+		available = {
+			has_manpower > 499
+			has_equipment = {
+				motorized_equipment > 19
+			}
+		}
+		ai_will_do = {
+			base = 500
+		}
+		visible = {
+			NOT = {
+				has_country_flag = network_mission_active
+			}
+			has_completed_focus = PAR_kyber_surveillance
+		}
+		
+		highlight_states = {
+			highlight_provinces = { 81 }
+		}
+		days_remove = 60
+
+		visible = {
+			always = yes
+		}
+		
+		complete_effect = {
+			set_country_flag = kyber_raid_underway
+			set_country_flag = network_mission_active
+			add_manpower = -500
+			add_equipment_to_stockpile = {
+				type = motorized_equipment
+				amount = -20
+			}
+		}
+
+		remove_effect = {
+			country_event = saws_partisans.20
+			clr_country_flag = network_mission_active
+			clr_country_flag = kyber_raid_underway
+		}
+
+	}
+
+	PAR_ilum_raid = {
+		icon = GFX_decision_generic_air
+		fire_only_once = yes
+		available = {
+			has_manpower > 1499
+			has_equipment = {
+				motorized_equipment > 24
+			}
+			has_equipment = {
+				transport_plane_equipment > 9
+			}
+		}
+		ai_will_do = {
+			base = 500
+		}
+		visible = {
+			NOT = {
+				has_country_flag = network_mission_active
+			}
+			has_country_flag = completed_kyber_raid_flag
+		}
+		
+		highlight_states = {
+			highlight_state_targets = {
+				state = 68
+			}
+		}
+		days_remove = 120
+
+		visible = {
+			always = yes
+		}
+		
+		complete_effect = {
+			set_country_flag = ilum_raid_underway
+			set_country_flag = network_mission_active
+			add_manpower = -1500
+			add_equipment_to_stockpile = {
+				type = motorized_equipment
+				amount = -25
+			}
+			add_equipment_to_stockpile = {
+				type = transport_plane_equipment
+				amount = -10
+			}
+		}
+
+		remove_effect = {
+			country_event = saws_partisans.21
+			clr_country_flag = network_mission_active
+			clr_country_flag = ilum_raid_underway
+		}
+
+	}
+
+	PAR_jedha_raiding = {
+		icon = GFX_decision_generic_air
+		available = {
+			has_manpower > 4999
+			has_equipment = {
+				infantry_equipment > 2499
+			}
+		}
+		ai_will_do = {
+			base = 500
+		}
+		visible = {
+			NOT = {
+				has_country_flag = network_mission_active
+			}
+			OR = {
+				has_completed_focus = PAR_a_struggle_unrelenting
+				has_completed_focus = PAR_the_forces_guidance
+			}
+			any_state = {
+				OR = {
+					state = 70
+					state = 268
+					state = 266
+					state = 71
+				}
+				is_owned_by = WIL
+			}
+		}
+		
+		highlight_states = {
+			highlight_state_targets = {
+				state = 70
+				state = 71
+				state = 268
+				state = 266
+				state = 69
+				state = 267
+			}
+		}
+		days_remove = 90
+
+		complete_effect = {
+			set_country_flag = jedha_raid_underway
+			set_country_flag = network_mission_active
+			add_manpower = -5000
+			add_equipment_to_stockpile = {
+				type = infantry_equipment
+				amount = -2500
+			}
+			hidden_effect = {
+				random_state = {
+					limit = {
+						OR = {
+							state = 70
+							state = 268
+							state = 266
+							state = 71
+						}
+						is_owned_by = WIL
+					}
+					prioritize = { 71 70 }
+					set_state_flag = PAR_jedha_target_flag
+				}
+			}
+		}
+
+		remove_effect = {
+			clr_country_flag = network_mission_active
+			clr_country_flag = jedha_raid_underway
+			if = {
+				limit = {
+					all_state = {
+						NOT = {
+							has_state_flag = PAR_jedha_target_flag
+						}
+					}
+				}
+				custom_effect_tooltip = PAR_random_state_capture_tt
+			}
+			random_state = {
+				limit = {
+					has_state_flag = PAR_jedha_target_flag
+				}
+				transfer_state_to = PAR
+				clr_state_flag = PAR_jedha_target_flag
+				hidden_effect = {
+					ROOT = {
+						goto_state = PREV
+					}
+				}
+			}
+		}
+
+	}
+
+	PAR_jedha_city_raiding = {
+		icon = GFX_decision_generic_air
+		available = {
+			has_manpower > 1999
+			has_equipment = {
+				infantry_equipment > 999
+			}
+		}
+		ai_will_do = {
+			base = 500
+		}
+		visible = {
+			OR = {
+				has_completed_focus = PAR_the_forces_guidance
+				has_completed_focus = PAR_a_struggle_unrelenting
+			}
+			NOT = {
+				has_country_flag = network_mission_active
+			}
+			owns_state = 266
+			owns_state = 268
+			owns_state = 70
+			owns_state = 71
+			any_state = {
+				OR = {
+					state = 266
+					state = 268
+					state = 70
+					state = 71
+				}
+				NOT = {
+					is_core_of = PAR
+				}
+			}
+		}
+		
+		highlight_states = {
+			highlight_provinces = { 81 }
+		}
+		days_remove = 120
+		
+		complete_effect = {
+			set_country_flag = jedha_raid_underway
+			set_country_flag = network_mission_active
+			add_manpower = -2000
+			add_equipment_to_stockpile = {
+				type = infantry_equipment
+				amount = -1000
+			}
+			hidden_effect = {
+				random_state = {
+					limit = {
+						OR = {
+							state = 71
+							state = 70
+							state = 268
+							state = 266
+						}
+						is_owned_by = PAR
+						NOT = {
+							is_core_of = PAR
+						}
+					}
+					prioritize = { 71 70 }
+					set_state_flag = PAR_jedha_target_flag
+				}
+			}
+		}
+
+		remove_effect = {
+			clr_country_flag = network_mission_active
+			clr_country_flag = jedha_raid_underway
+			if = {
+				limit = {
+					all_state = {
+						NOT = {
+							has_state_flag = PAR_jedha_target_flag
+						}
+					}
+				}
+				custom_effect_tooltip = PAR_random_state_core_tt
+			}
+			random_state = {
+				limit = {
+					has_state_flag = PAR_jedha_target_flag
+				}
+				add_core_of = PAR
+				clr_state_flag = PAR_jedha_target_flag
+			}
+		}
+
+	}
+
+}
+
+PAR_jedha_insurgency_category = {
+
+	PAR_start_insurgency_in_jedha_state = {
+		available = {
+			any_state = {
+				OR = {
+					state = 69
+					state = 70
+					state = 71
+					state = 266
+					state = 267
+					state = 268
+				}
+				CONTROLLER = {
+					NOT = {
+						has_war_with = ROOT
+					}
+				}
+				any_neighbor_state = {
+					CONTROLLER = {
+						OR = {
+							tag = ROOT
+							is_in_faction_with = ROOT
+						}
+					}
+				}
+			}
+			NOT = { has_country_flag = cannot_launch_insurgency }
+		} 
+
+		visible = {  }
+
+		complete_effect = {
+			set_country_flag = cannot_launch_insurgency
+			random_state = { #find a neighbouring state on Jedha that is controlled by an ally or ourselves
+				limit = {
+					OR = {
+						state = 69
+						state = 70
+						state = 71
+						state = 266
+						state = 267
+						state = 268
+					}
+					not = { is_controlled_by = ROOT }
+					CONTROLLER = {
+						NOT = { has_war_with = ROOT }
+					}
+					any_neighbor_state = {
+						CONTROLLER = {
+							OR = {
+								tag = ROOT
+								is_in_faction_with = ROOT
+							}
+						}
+					}
+				}
+				save_event_target_as = PAR_defender_state
+				random_neighbor_state = {
+					limit = {
+						CONTROLLER = {
+							OR = {
+								tag = ROOT
+								is_in_faction_with = ROOT
+							}
+						}
+					}
+					save_event_target_as = PAR_attacker_state
+				}
+				event_target:PAR_attacker_state = {
+					CONTROLLER = {
+						division_template = {
+							name = "Partisan Insurgents"
+							is_locked = yes
+							regiments = {
+								infantry = { x = 0 y = 0 }		
+								infantry = { x = 0 y = 1 }		
+								infantry = { x = 0 y = 2 }
+
+								infantry = { x = 1 y = 0 }		
+								infantry = { x = 1 y = 1 }
+								infantry = { x = 1 y = 2 }		
+							}
+							support = {
+								engineer = { x = 0 y = 0 }
+								artillery = { x = 0 y = 1 }
+							}
+						}
+						event_target:PAR_attacker_state = { #set up attacker unit(s)
+							create_unit = {
+								division = "name = \"Partisan Insurgents 1\" division_template = \"Partisan Insurgents\" start_experience_factor = 0.5"  
+								owner = PREV
+							}
+							create_unit = {
+								division = "name = \"Partisan Insurgents 2\" division_template = \"Partisan Insurgents\" start_experience_factor = 0.5"  
+								owner = PREV
+							}
+							create_unit = {
+								division = "name = \"Partisan Insurgents 3\" division_template = \"Partisan Insurgents\" start_experience_factor = 0.5"  
+								owner = PREV
+							}
+						}
+					}
+				}
+				event_target:PAR_defender_state = { #set up defender unit(s)
+					CONTROLLER = {
+						division_template = {
+							name = "Jedha Garrison Force"
+							is_locked = yes
+							regiments = {
+								infantry = { x = 0 y = 0 }		
+								infantry = { x = 0 y = 1 }		
+								infantry = { x = 0 y = 2 }
+
+								infantry = { x = 1 y = 0 }		
+								infantry = { x = 1 y = 1 }
+								infantry = { x = 1 y = 2 }		
+							}
+							support = {
+								engineer = { x = 0 y = 0 }
+								artillery = { x = 0 y = 1 }
+							}
+						}
+						event_target:PAR_defender_state = { #set up defenders
+							create_unit = {
+								division = "name = \"Jedha Garrison Force 1\" division_template = \"Jedha Garrison Force\" start_experience_factor = 0.5"  
+								owner = PREV
+							}
+						}
+					}
+				}
+			}
+			event_target:PAR_attacker_state = {
+				CONTROLLER = {
+					start_border_war = {
+						change_state_after_war = no
+						attacker = {
+							state = event_target:PAR_attacker_state
+							num_provinces = 4
+							on_win = PAR_jedha_border_war.1
+							on_lose = PAR_jedha_border_war.2
+							on_cancel = PAR_jedha_border_war.3
+						}
+						defender = {
+							state = event_target:PAR_defender_state
+							num_provinces = 4
+							on_win = PAR_jedha_border_war.2
+							on_lose = PAR_jedha_border_war.1
+							on_cancel = PAR_jedha_border_war.3
+						}
+					}
+				}
+			}
+
+		}
+		#fire_only_once = yes
+		days_remove = 30
+		remove_effect = {
+			clr_country_flag = cannot_launch_insurgency
+		}
+		ai_will_do = {
+			factor = 5
+		}
+		cost = 25
+	}
+
+}
+
+PAR_shipyards_reactivation_category = {
+
+	PAR_debug_set_tiny_bilbringi = {
+		allowed = {
+			original_tag = PAR
+		}
+		visible = {
+			is_ai = no
+			is_debug = yes
+		}
+		complete_effect = {
+			15 = {
+				set_state_category = tiny_space_station
+			}
+			set_variable = { var = par_var_dockyard_overclocking value = 0.05 }
+		}
+	}
+	
+	PAR_debug_set_minor_bilbringi = {
+		allowed = {
+			original_tag = PAR
+		}
+		visible = {
+			is_ai = no
+			is_debug = yes
+		}
+		complete_effect = {
+			15 = {
+				set_state_category = minor_space_station
+			}
+			set_variable = { var = par_var_dockyard_overclocking value = 0.1 }
+		}
+	}
+
+	PAR_debug_set_medium_bilbringi = {
+		allowed = {
+			original_tag = PAR
+		}
+		visible = {
+			is_ai = no
+			is_debug = yes
+		}
+		complete_effect = {
+			15 = {
+				set_state_category = medium_space_station
+			}
+			set_variable = { var = par_var_dockyard_overclocking value = 0.15 }
+		}
+	}
+
+	PAR_debug_set_major_bilbringi = {
+		allowed = {
+			original_tag = PAR
+		}
+		visible = {
+			is_ai = no
+			is_debug = yes
+		}
+		complete_effect = {
+			15 = {
+				set_state_category = major_space_station
+			}
+			set_variable = { var = par_var_dockyard_overclocking value = 0.2 }
+		}
+	}
+	
+	PAR_debug_set_huge_bilbringi = {
+		allowed = {
+			original_tag = PAR
+		}
+		visible = {
+			is_ai = no
+			is_debug = yes
+		}
+		complete_effect = {
+			15 = {
+				set_state_category = huge_space_station
+			}
+			set_variable = { var = par_var_dockyard_overclocking value = 0.25 }
+		}
+	}
+
+	PAR_modernise_station_command_centre = {
+
+		icon = generic_datacard
+
+		allowed = {
+			original_tag = PAR
+		}
+		
+		highlight_states = {
+			highlight_state_targets = {
+				state = 15
+			}
+		}
+
+		available = {
+			controls_state = 15
+			num_of_civilian_factories_available_for_projects > 1
+		}
+		
+		fire_only_once = yes
+		
+		cost = 50
+		days_remove = 100
+
+		modifier = {
+			civilian_factory_use = 2
+		}
+		
+		remove_effect = {
+			PAR_upgrade_bilbringi = yes
+			every_state = {
+				limit = {
+					OR = {
+						state = 15
+					}
+				}
+				add_victory_points = {
+					province = 1213
+					value = 1
+				}
+				BUILD_FACTORIES_INFRASTRUCTURE_1_STATE_DECMOD = yes
+				add_manpower = 5000
+			}
+		}
+
+		ai_will_do = {
+			factor = 50
+		}
+	}
+	
+	PAR_hydroponics_bays = {
+
+		icon = generic_industry
+
+		allowed = {
+			original_tag = PAR
+		}
+		
+		highlight_states = {
+			highlight_state_targets = {
+				state = 15
+			}
+		}
+
+		available = {
+			controls_state = 15
+			num_of_civilian_factories_available_for_projects > 1
+		}
+		
+		fire_only_once = yes
+		
+		cost = 50
+		days_remove = 100
+
+		modifier = {
+			civilian_factory_use = 2
+		}
+		
+		remove_effect = {
+			PAR_upgrade_bilbringi = yes
+			every_state = {
+				limit = {
+					OR = {
+						state = 15
+					}
+				}
+				add_building_construction = {
+					type = industrial_complex
+					level = 1
+					instant_build = yes
+				}
+				add_manpower = 5000
+			}
+		}
+
+		ai_will_do = {
+			factor = 50
+		}
+	}
+	
+	PAR_construct_military_hangars = {
+
+		icon = generic_air
+
+		allowed = {
+			original_tag = PAR
+		}
+		
+		highlight_states = {
+			highlight_state_targets = {
+				state = 15
+			}
+		}
+
+		available = {
+			controls_state = 15
+			num_of_civilian_factories_available_for_projects > 1
+		}
+		
+		fire_only_once = yes
+		
+		cost = 50
+		days_remove = 100
+
+		modifier = {
+			civilian_factory_use = 2
+		}
+		
+		remove_effect = {
+			PAR_upgrade_bilbringi = yes
+			every_state = {
+				limit = {
+					OR = {
+						state = 15
+					}
+				}
+				add_building_construction = {
+					type = air_base
+					level = 3
+					instant_build = yes
+				}
+				add_manpower = 5000
+			}
+		}
+
+		ai_will_do = {
+			factor = 50
+		}
+	}
+	
+	PAR_orbital_fortifications = {
+
+		icon = generic_turbolazer
+
+		allowed = {
+			original_tag = PAR
+		}
+		
+		highlight_states = {
+			highlight_state_targets = {
+				state = 15
+			}
+		}
+
+		available = {
+			controls_state = 15
+			num_of_civilian_factories_available_for_projects > 1
+		}
+		
+		fire_only_once = yes
+		
+		cost = 50
+		days_remove = 100
+
+		modifier = {
+			civilian_factory_use = 2
+		}
+		
+		remove_effect = {
+			PAR_upgrade_bilbringi = yes
+			every_state = {
+				limit = {
+					OR = {
+						state = 15
+					}
+				}
+				BUILD_FACTORIES_AA_2_STATE_DECMOD = yes
+				add_building_construction = {
+					type = coastal_bunker
+					level = 2
+					instant_build = yes
+					province = 1213
+				}
+				add_manpower = 5000
+			}
+		}
+
+		ai_will_do = {
+			factor = 50
+		}
+	}
+	
+	PAR_dockyard_overclocking = {
+		
+		cost = 50
+		
+		icon = generic_dockyard
+		days_remove = 120
+
+		allowed = {
+			original_tag = PAR
+		}
+		
+		highlight_states = {
+			highlight_state_targets = {
+				state = 15
+			}
+		}
+
+		available = {
+			controls_state = 15
+		}
+		
+		ai_will_do = {
+			base = -10
+			modifier = {
+				add = 200
+				num_of_naval_factories > 0
+			}
+		}
+
+		complete_effect = {
+			add_dynamic_modifier = {
+				modifier = PAR_dockyard_overclocking_dynamic_modifier
+			}
+		}
+
+		remove_effect = {
+			remove_dynamic_modifier = {
+				modifier = PAR_dockyard_overclocking_dynamic_modifier
+			}
+		}
+		
+		modifier = {
+			stability_factor = -0.05
+			#custom_modifier_tooltip = TIB_dockyard_overclocking_tt
+		}
+	}
+	
+	#TIB_order_marsheem
+	#find suitable replacement decision
+	
+	PAR_research_labs = {
+
+		icon = generic_project
+
+		allowed = {
+			original_tag = PAR
+		}
+		
+		highlight_states = {
+			highlight_state_targets = {
+				state = 15
+			}
+		}
+
+		available = {
+			controls_state = 15
+			custom_trigger_tooltip = {
+				tooltip = PAR_bilbringi_level_4_tt
+				15 = {
+					has_state_category = huge_space_station
+				}
+			}
+			num_of_civilian_factories_available_for_projects > 2
+			num_of_factories > 24
+		}
+		
+		fire_only_once = yes
+		
+		cost = 100
+		days_remove = 100
+
+		modifier = {
+			civilian_factory_use = 3
+		}
+		
+		remove_effect = {
+			add_research_slot = 1
+			set_country_flag = PAR_research_labs_flag
+		}
+
+		ai_will_do = {
+			factor = 50
+		}
+	}
+	
+	PAR_mining_drones = {
+
+		icon = generic_mining_droid
+
+		allowed = {
+			original_tag = PAR
+		}
+		
+		highlight_states = {
+			highlight_state_targets = {
+				state = 15
+			}
+		}
+
+		available = {
+			controls_state = 15
+			custom_trigger_tooltip = {
+				tooltip = PAR_bilbringi_level_4_tt
+				15 = {
+					has_state_category = huge_space_station
+				}
+			}
+			num_of_civilian_factories_available_for_projects > 2
+			count_triggers = {
+				amount = 2
+				has_tech = excavation1
+				has_tech = excavation2
+				has_tech = excavation3
+				has_tech = excavation4
+				has_tech = excavation5
+			}
+		}
+		
+		fire_only_once = yes
+		
+		cost = 100
+		days_remove = 100
+
+		modifier = {
+			civilian_factory_use = 3
+		}
+		
+		remove_effect = {
+			every_state = {
+				limit = {
+					OR = {
+						state = 15
+					}
+				}
+				add_resource = {
+					type = steel
+					amount = 6
+				}
+			}
+			set_country_flag = PAR_mining_drones_flag
+		}
+
+		ai_will_do = {
+			factor = 50
+		}
+	}
+	
+	PAR_order_emancipator = {
+
+		icon = generic_naval
+
+		allowed = {
+			original_tag = PAR
+		}
+
+		available = {
+			custom_trigger_tooltip = {
+				tooltip = PAR_bilbringi_level_4_tt
+				256 = {
+					has_state_category = huge_space_station
+				}
+			}
+			#num_of_civilian_factories_available_for_projects > 2
+		}
+		
+		fire_only_once = yes
+		
+		cost = 100
+		days_remove = 100
+
+		modifier = {
+			#civilian_factory_use = 3
+		}
+		
+		remove_effect = {
+			if = {
+				limit = {
+					NOT = { has_tech = early_ship_hull_heavy }
+				}
+				set_technology = {
+					early_ship_hull_heavy = 1
+				}
+			}
+			create_equipment_variant = {
+				name = "Venator Class"
+				type = ship_hull_heavy_1
+				name_group = KOT_C_HISTORICAL
+				model="battle_cruiser_entity"
+				parent_version = 0
+				modules = {
+					fixed_ship_battery_slot = ship_heavy_battery_3
+					fixed_ship_anti_air_slot = ship_anti_air_1
+					fixed_ship_fire_control_system_slot = ship_fire_control_system_1
+					fixed_ship_radar_slot = empty
+					fixed_ship_engine_slot = heavy_ship_engine_1
+					fixed_ship_secondaries_slot = ship_secondaries_2
+					fixed_ship_armor_slot = ship_armor_bc_2
+					front_1_custom_slot = ship_heavy_battery_3
+					mid_1_custom_slot = ship_airplane_launcher_1
+					mid_2_custom_slot = ship_secondaries_2
+					rear_1_custom_slot = ship_heavy_battery_3
+				}
+				obsolete = yes
+			}
+			create_ship = {
+				type = ship_hull_heavy_1
+				equipment_variant = "Venator Class"
+				creator = PAR
+				name = "Emancipator"
+			}
+		}
+
+		ai_will_do = {
+			factor = 500
+		}
+	}
+}

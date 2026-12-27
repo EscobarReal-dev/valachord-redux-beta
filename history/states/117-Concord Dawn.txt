@@ -1,0 +1,31 @@
+state={
+	id=117
+	name="STATE_117"
+	provinces={
+		263 506 649 861 888 1197 1199 1205 
+	}
+	resources = {
+		steel = 36
+		aluminium = 22
+	}
+	history = {
+		owner = MND
+		add_core_of = MND
+		buildings = {
+			infrastructure = 1
+			arms_factory = 4
+			industrial_complex = 1
+			air_base = 3
+			1205 = {
+				naval_base = 3
+				coastal_bunker = 2
+			}
+		}
+		victory_points = { 1205 5 }
+		victory_points = { 1199 3 }
+		victory_points = { 263 1 }
+	}
+	manpower=328745
+	state_category=city
+	buildings_max_level_factor=1.000
+}

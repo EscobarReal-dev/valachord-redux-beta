@@ -1,0 +1,7 @@
+﻿l_english:
+ UNIT_LEADER_SKILL_LAND_DESC:0 "Having higher skill than the enemy ground hero gives the leader an extra chance to pick a counter tactic to beat the enemy. The skill of a ground hero goes up as they earn experience.\n\n"
+ UNIT_LEADER_SKILL_NAVY_DESC:1 "The skill of a fleet hero goes up as they earn experience.\n\n"
+ UNIT_LEADER_TRAIT_ROLE:0 "§RChief roles are only assignable to Major Heroes.§!"
+ FM_GAIN_TRAIT_LEVEL:0 "Major Heroes can assign a new trait when they are promoted.\n"
+ FIELD_MARSHAL_BONUS_INFO:0 "Non-§HMajor Hero§! bonuses only apply by $RATIO|%.0H$\n"
+ 

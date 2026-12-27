@@ -1,0 +1,112 @@
+characters = {
+	SER_solha = {
+		name = "Solha"
+		portraits = {
+			civilian = {
+				small = "gfx/interface/ideas/SER/Minister_Solha.png"
+				large = "gfx/leaders/SER/solha.png"
+			}
+		}
+		country_leader = {
+			desc = "POLITICS_SOLHA_DESC"
+			ideology = oligarchy
+			traits = { duke_of_serenno }
+		}
+	}
+
+	SER_horann_slenhof = {
+		name = "Horann Slenhof"
+		navy_leader = {
+			traits = { gentlemanly navy_clonewars_veteran emp_captain }
+			skill = 2
+			attack_skill = 1
+			defense_skill = 2
+			maneuvering_skill = 1
+			coordination_skill = 2
+		}
+		advisor = {
+			slot = navy_chief
+			idea_token = SER_horann_slenhof_advisor
+			ledger = navy
+			cost = 150
+				allowed = {
+					original_tag = SER
+				}
+				traits = {
+					navy_chief_commerce_raiding_1
+				}
+				ai_will_do = {
+					factor = 1.000
+				}
+		}
+		portraits = {
+			navy = {
+				small = "gfx/interface/ideas/SER/Minister_Slughorn.png"
+				large = "gfx/leaders/SER/Horann_Slenhof.png"
+			}
+		}
+	}
+
+	SER_orom_malvern = {
+		name = "Orom Malvern"
+		country_leader = {
+			ideology = imperial_subtype
+			traits = { autocratic_imperialist }
+			
+			desc = POLITICS_OROM_DESC
+		}
+		corps_commander = {
+			traits = { politically_connected tarkinist_officer }
+			skill = 1
+			attack_skill = 1
+			defense_skill = 2
+			planning_skill = 1
+			logistics_skill = 1
+		}
+		advisor = {
+			slot = army_chief
+			idea_token = SER_orom_malvern_advisor
+			ledger = army
+			cost = 150
+				allowed = {
+					original_tag = SER
+				}
+				traits = {
+					army_chief_entrenchment_2
+				}
+				ai_will_do = {
+					factor = 3.000
+				}
+		}
+		portraits = {
+			navy = {
+				large = "gfx/leaders/SER/Orom_Malvern.png"
+				small = "gfx/interface/ideas/SER/Minister_Orom.png"
+			}
+			civilian = {
+				large = "gfx/leaders/SER/Orom_Malvern.png"
+			}
+		}
+	}
+
+	SER_S3PO = {
+		name = "S-3PO"
+		advisor = {
+			slot = political_advisor
+			idea_token = SER_S3PO_advisor
+			ledger = civilian
+			cost = 150
+			allowed = {
+				original_tag = SER
+			}
+			traits = {
+				droid_trait
+			}
+		}
+		portraits = {
+			civilian = {
+				small = "gfx/interface/ideas/Minister_3PO-2.png"
+			}
+		}
+	}
+}

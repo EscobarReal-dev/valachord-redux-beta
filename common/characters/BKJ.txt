@@ -1,0 +1,120 @@
+characters = {
+	BKJ_aruk = {
+		name = "Aruk Besadii Aora"
+		country_leader = {
+			desc = "POLITICS_ARUK_DESC"
+			traits = { corpulent }	
+			ideology = despotism
+		}
+		corps_commander = {
+			traits = { politically_connected }
+			skill = 2
+			attack_skill= 2
+			defense_skill = 1
+			planning_skill = 4
+			logistics_skill = 1
+		}
+		portraits = {
+			civilian = {
+				large = "gfx/leaders/BKJ/Aruk_Besadii_Aora.png"
+				small = "gfx/interface/ideas/BKJ/Minister_Aruk.png"
+			}
+		}
+	}
+	BKJ_houndie = {
+		name = "Gurtan Randorr"
+		corps_commander = {
+			traits = { trait_reckless harsh_leader desert_fox }
+			skill = 2
+			attack_skill = 3
+			defense_skill = 2
+			planning_skill = 1
+			logistics_skill = 2
+		}
+		advisor = {
+			slot = army_chief
+			idea_token = BKJ_houndie_idea
+			ledger = army
+			cost = 150
+				allowed = {
+					original_tag = BKJ
+				}
+				traits = {
+					army_chief_drill_1
+				}
+				ai_will_do = {
+					factor = 2.000
+				}
+		}
+		portraits = {
+			army = {
+				large = "gfx/leaders/BKJ/houndie.png"
+				small = "gfx/interface/ideas/BKJ/Minister_houndie.png"
+			}
+		}
+	}
+	BKJ_greebo = {
+		name = "Greebo"
+		corps_commander = {
+			traits = { trait_reckless }
+			skill = 1
+			attack_skill = 1
+			defense_skill = 1
+			planning_skill = 2
+			logistics_skill = 2
+		}
+		advisor = {
+			slot = high_command
+			idea_token = BKJ_greebo_idea
+			ledger = army
+			cost = 150
+				allowed = {
+					original_tag = BKJ
+				}
+				traits = {
+					army_concealment_1
+				}
+				ai_will_do = {
+					factor = 1.000
+				}
+		}
+		portraits = {
+			army = {
+				large = "gfx/leaders/BKJ/Greebo.png"
+				small = "gfx/interface/ideas/BKJ/Minister_Greebo.png"
+			}
+		}
+	}
+	BKJ_durga = {
+		name = "Durga Besadii Tai"
+		field_marshal = {
+			traits = { politically_connected organizer fast_planner inspirational_leader }
+			skill = 2
+			attack_skill = 3
+			defense_skill = 1
+			planning_skill = 3
+			logistics_skill = 2
+		}
+		advisor = {
+			slot = political_advisor
+			idea_token = HUT_durga_advisor
+			ledger = civilian
+			cost = 150
+			allowed = {
+				original_tag = BKJ
+			}
+			traits = {
+				prodigal_son
+			}
+			ai_will_do = {
+				factor = 5.000
+			}
+		}
+		portraits = {
+			army = {
+				large = "gfx/leaders/BKJ/Durga.png"
+				small = "gfx/interface/ideas/HUT/Minister_Durga.png"
+			}
+		}
+	}
+}

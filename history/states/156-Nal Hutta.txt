@@ -1,0 +1,29 @@
+state={
+	id=156
+	name="STATE_156"
+	provinces={
+		194 412 540 886 1012 1066 1445 1465 1466 1475 1477 
+	}
+	resources = {
+		steel = 48
+		aluminium = 25
+		chromium = 2
+	}
+	history = {
+		owner = HUT
+		add_core_of = HUT
+		buildings = {
+			infrastructure = 2
+			industrial_complex = 1
+			540 = {
+				naval_base = 3
+				coastal_bunker = 2
+			}
+		}
+		victory_points = { 540 10 }
+		victory_points = { 1475 5 }
+	}
+	manpower=14568752
+	state_category=large_town
+	buildings_max_level_factor=1.000
+}

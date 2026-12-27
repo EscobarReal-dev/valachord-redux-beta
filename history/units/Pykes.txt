@@ -1,0 +1,117 @@
+division_template = {
+	name = "Pyke Guard"
+	division_names_group = PYK_GRD_01
+
+	regiments = {
+		infantry = { x = 0 y = 0 }
+		infantry = { x = 0 y = 1 }
+		infantry = { x = 0 y = 2 }
+		infantry = { x = 1 y = 0 }
+		infantry = { x = 1 y = 1 }
+	}
+}
+division_template = {
+	name = "Pyke Defence Force"
+	division_names_group = PYK_INF_01
+
+	regiments = {
+		infantry = { x = 0 y = 0 }
+		infantry = { x = 0 y = 1 }
+		infantry = { x = 0 y = 2 }
+		infantry = { x = 1 y = 0 }
+		infantry = { x = 1 y = 1 }
+		infantry = { x = 1 y = 1 }
+		infantry = { x = 1 y = 1 }
+	}
+	support = {
+       	engineer = { x = 0 y = 0 }
+       	recon = { x = 0 y = 1 }
+       	artillery = { x = 0 y = 2 }
+	}
+}
+
+units = {
+	division= {	# "1era División del Ejaculate"
+		division_name = {
+				is_name_ordered = yes
+				name_order = 1
+		}
+		location = 461 # Kessendra
+		division_template = "Pyke Defence Force"
+		start_experience_factor = 0.1
+		start_equipment_factor = 1.0
+	}
+	division= {	# "1era División del Ejaculate"
+		division_name = {
+				is_name_ordered = yes
+				name_order = 1
+		}
+		location = 242 # Aldera City
+		division_template = "Pyke Guard"
+		start_experience_factor = 0.1
+		start_equipment_factor = 1.0
+	}
+	division= {	# "1era División del Ejaculate"
+		division_name = {
+				is_name_ordered = yes
+				name_order = 1
+		}
+		location = 461 # Kessendra
+		division_template = "Pyke Defence Force"
+		start_experience_factor = 0.1
+		start_equipment_factor = 1.0
+	}
+	division= {	# "1era División del Ejaculate"
+		division_name = {
+				is_name_ordered = yes
+				name_order = 1
+		}
+		location = 1340 # Kessendra
+		division_template = "Pyke Defence Force"
+		start_experience_factor = 0.1
+		start_equipment_factor = 1.0
+	}
+	division= {	# "1era División del Ejaculate"
+		division_name = {
+				is_name_ordered = yes
+				name_order = 1
+		}
+		location = 1340 # Kessendra
+		division_template = "Pyke Defence Force"
+		start_experience_factor = 0.1
+		start_equipment_factor = 1.0
+	}
+	division= {	# "1era División del Ejaculate"
+		division_name = {
+				is_name_ordered = yes
+				name_order = 1
+		}
+		location = 1333 # Kessendra
+		division_template = "Pyke Guard"
+		start_experience_factor = 0.1
+		start_equipment_factor = 1.0
+	}
+}
+
+instant_effect = {
+
+	add_equipment_production = {
+		equipment = {
+			type = infantry_equipment_1
+			creator = "PYK"
+		}
+		requested_factories = 1
+		progress = 0.1
+		efficiency = 50
+	}
+	
+	add_equipment_production = {
+		equipment = {
+			type = support_equipment_1
+			creator = "PYK"
+		}
+		requested_factories = 1
+		progress = 0.1
+		efficiency = 50
+	}
+}

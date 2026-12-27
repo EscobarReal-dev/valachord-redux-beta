@@ -1,0 +1,8 @@
+# Compatibilidade com HOI4 1.20: definicoes que arquivos do jogo chamam
+GER_amerika_bomber_focke_wulf_completion_MIO_effects = { }
+GER_amerika_bomber_focke_wulf_completion_SP_effects = { }
+indonesia_increase_escalation_1_effect = { }
+ITA_add_basic_light_flamethrower_template = { }
+ROM_diplo_start_improving_tier = { }
+ROM_diplo_stop_improving_tier = { }
+SIA_raid_destroy_all_indochina_ports = { }

@@ -1,0 +1,3559 @@
+
+@DAYS_REINFORCE_TWILIGHT = 30
+@DAYS_REINFORCE_TWILIGHT_HALF = 15
+@DAYS_REINFORCE_TWILIGHT_COOLDOWN = 60
+@DAYS_RAID_TWILIGHT_COOLDOWN = 30
+
+political_actions = {
+	
+	
+
+}
+
+imperial_senate_decisions = {
+	REB_hold_senate_debate = {
+		
+		cost = 30
+		
+		days_remove = 7
+		
+		days_re_enable = 7
+		
+		allowed = {
+			
+		}
+		
+		visible = {
+		}
+		
+		available = { 
+			NOT = { has_country_flag = EMP_senate_decision_active }
+		}
+		
+		complete_effect = {
+			set_country_flag = EMP_senate_decision_active
+		}
+		
+		remove_effect = {
+			add_power_balance_value = {
+				id = EMP_power_balance
+				value = -0.05
+				tooltip_side = EMP_imperial_senate_side
+			}
+			clr_country_flag = EMP_senate_decision_active
+		}
+	}
+	REB_propose_senate_bill = {
+		
+		cost = 50
+		
+		days_remove = 10
+		
+		days_re_enable = 10
+		
+		allowed = {
+			
+		}
+		
+		visible = {
+		}
+		
+		available = { 
+			NOT = { has_country_flag = EMP_senate_decision_active }
+		}
+		
+		complete_effect = {
+			set_country_flag = EMP_senate_decision_active
+		}
+		
+		remove_effect = {
+			add_power_balance_value = {
+				id = EMP_power_balance
+				value = -0.1
+				tooltip_side = EMP_imperial_senate_side
+			}
+			clr_country_flag = EMP_senate_decision_active
+		}
+	}
+	REB_begin_investigation = {
+		
+		cost = 100
+		
+		days_remove = 30
+		
+		days_re_enable = 7
+		
+		allowed = {
+			
+		}
+		
+		visible = {
+			
+		}
+		
+		available = { 
+			NOT = { has_country_flag = EMP_senate_decision_active }
+			EMP = {
+				power_balance_value = {
+					id = EMP_power_balance
+					value < -0.15
+				}
+			}
+		}
+		
+		complete_effect = {
+			set_country_flag = EMP_senate_decision_active
+		}
+		
+		remove_effect = {
+			add_power_balance_value = {
+				id = EMP_power_balance
+				value = -0.2
+				tooltip_side = EMP_imperial_senate_side
+			}
+			clr_country_flag = EMP_senate_decision_active
+		}
+	}
+}
+
+deep_space_shipworks = {
+	DSW_start_scavenging = {
+		fire_only_once = no
+		
+		#custom_cost_text = decision_dsw_scavenge
+		cost = 25
+		
+		days_remove = 30
+		
+		allowed = {
+			
+		}
+		
+		available = {
+			
+		}
+		
+		visible = { 
+			
+		}
+		
+		fixed_random_seed = no
+		
+		remove_effect = {
+			custom_effect_tooltip = deploy_scavengers_tt
+			
+			 hidden_effect = {
+				 navy_experience = -25
+				 add_political_power = -50
+				# country_event = {
+					# id = dws.1
+				# }
+			 }
+			
+			hidden_effect = {
+				random_list = {
+					50 = {
+						modifier = {
+							add = 2
+							has_global_flag = boose_luck_unlocked
+						}
+						modifier = {
+							add = 1
+							has_global_flag = ferens_avatsara_unlocked
+						}
+						modifier = {
+							add = 1
+							has_global_flag = halliot_sern_unlocked
+						}
+						#modifier = {
+						#	add = 3
+						#	has_global_flag = Kado_Oquone_unlocked
+						#}
+						modifier = {
+							add = 3
+							has_global_flag = kaiya_adrimentrum_unlocked
+						}
+						modifier = {
+							add = 3
+							has_global_flag = roget_jiriss_unlocked
+						}
+						modifier = {
+							add = 3
+							has_global_flag = sarin_vergilio_unlocked
+						}
+						modifier = {
+							add = 2
+							has_global_flag = uwlla_iillor_unlocked
+						}
+						modifier = {
+							add = 1
+							has_global_flag = deena_shan_unlocked
+						}
+						modifier = {
+							add = 10
+							has_country_flag = dreadnought_repair
+						}
+						modifier = {
+							add = 10
+							has_country_flag = corvette_repair
+						}
+						modifier = {
+							add = 10
+							has_country_flag = freighter_repair
+						}
+						country_event = {
+							id = dws.100
+						}
+					}
+					10 = {
+						modifier = {
+							factor = 0
+							has_global_flag = dreadnought_repair
+						}
+						set_country_flag = dreadnought_repair
+					}
+					10 = {
+						modifier = {
+							factor = 0
+							has_global_flag = corvette_repair
+						}
+						set_country_flag = corvette_repair
+					}
+					15 = {
+						modifier = {
+							factor = 0
+							has_global_flag = freighter_repair
+						}
+						set_country_flag = freighter_repair
+					}
+					1 = {
+						modifier = {
+							factor = 0
+							has_global_flag = ferens_avatsara_unlocked
+						}
+						set_country_flag = ferens_avatsara_unlocked
+					}
+					1 = {
+						modifier = {
+							factor = 0
+							has_global_flag = boose_luck_unlocked
+						}
+						set_country_flag = boose_luck_unlocked
+					}
+					1 = {
+						modifier = {
+							factor = 0
+							has_global_flag = halliot_sern_unlocked
+						}
+						set_country_flag = halliot_sern_unlocked
+					}
+					3 = {
+						modifier = {
+							factor = 0
+							has_global_flag = Kado_Oquone_unlocked
+						}
+						set_country_flag = Kado_Oquone_unlocked
+					}
+					2 = {
+						modifier = {
+							factor = 0
+							has_global_flag = kaiya_adrimentrum_unlocked
+						}
+						set_country_flag = kaiya_adrimentrum_unlocked
+					}
+					3 = {
+						modifier = {
+							factor = 0
+							has_global_flag = roget_jiriss_unlocked
+						}
+						set_country_flag = roget_jiriss_unlocked
+					}
+					2 = {
+						modifier = {
+							factor = 0
+							has_global_flag = sarin_vergilio_unlocked
+						}
+						set_country_flag = sarin_vergilio_unlocked
+					}
+					1 = {
+						modifier = {
+							factor = 0
+							has_global_flag = uwlla_iillor_unlocked
+						}
+						set_country_flag = uwlla_iillor_unlocked
+					}
+					1 = {
+						modifier = {
+							factor = 0
+							has_global_flag = deena_shan_unlocked
+						}
+						set_country_flag = deena_shan_unlocked
+					}
+				}
+			}
+		}
+	}
+	DSW_repair_dreadnought = {
+		
+		custom_cost_trigger = {
+			has_navy_experience > 30
+			has_political_power > 25
+		}
+		
+		custom_cost_text = decision_repair_dreadnought
+		
+		days_remove = 60
+		
+		allowed = {
+			
+		}
+		
+		available = {
+			
+		}
+		
+		visible = { 
+			has_country_flag = dreadnought_repair
+		}
+		
+		remove_effect = {
+			THIS = {
+				country_event = {
+					id = dws.101
+				}
+			}
+			clr_country_flag = dreadnought_repair
+			hidden_effect = {
+				navy_experience = -30
+				add_political_power = -25
+			}
+		}
+	}
+	DSW_corellian_corvette = {
+		
+		custom_cost_trigger = {
+			has_navy_experience > 15
+			has_political_power > 25
+		}
+		
+		custom_cost_text = decision_corellian_corvette
+		
+		days_remove = 60
+		
+		allowed = {
+			
+		}
+		
+		available = {
+			
+		}
+		
+		visible = { 
+			has_country_flag = corvette_repair
+		}
+		
+		remove_effect = {
+			THIS = {
+				country_event = {
+					id = dws.102
+				}
+			}
+			clr_country_flag = corvette_repair
+			hidden_effect = {
+				navy_experience = -15
+				add_political_power = -25
+			}
+		}
+	}
+	DSW_yt1300_freighter = {
+		
+		custom_cost_trigger = {
+			has_navy_experience > 5
+			has_political_power > 25
+		}
+		
+		custom_cost_text = decision_freighter
+		
+		days_remove = 60
+		
+		allowed = {
+			
+		}
+		
+		available = {
+			
+		}
+		
+		visible = { 
+			has_country_flag = freighter_repair
+		}
+		
+		remove_effect = {
+			THIS = {
+				country_event = {
+					id = dws.103
+				}
+			}
+			clr_country_flag = freighter_repair
+			hidden_effect = {
+				navy_experience = -5
+				add_political_power = -25
+			}
+		}
+	}
+	DSW_aid_ferens = {
+		fire_only_once = yes
+		
+		custom_cost_trigger = {
+			has_navy_experience > 50
+			has_political_power > 25
+		}
+		
+		custom_cost_text = decision_100
+		
+		days_remove = 120
+		
+		allowed = {
+			
+		}
+		
+		available = {
+			
+		}
+		
+		visible = { 
+			has_country_flag = ferens_avatsara_unlocked
+		}
+		
+		remove_effect = {
+			custom_effect_tooltip = aid_ferens_tt
+			hidden_effect = {
+				navy_experience = -100
+				add_political_power = -25
+				THIS = {
+					country_event = {
+						id = dws.9
+					}
+				}
+			}
+		}
+	}
+	DSW_aid_boose = {
+		fire_only_once = yes
+		
+		custom_cost_trigger = {
+			has_navy_experience > 50
+			has_political_power > 25
+		}
+		
+		custom_cost_text = decision_100
+		
+		days_remove = 120
+		
+		allowed = {
+			
+		}
+		
+		available = {
+			
+		}
+		
+		visible = { 
+			has_country_flag = boose_luck_unlocked
+			NOT = { has_global_flag = boose_luck_unlocked }
+		}
+		
+		remove_effect = {
+			custom_effect_tooltip = aid_boose_tt
+			hidden_effect = {
+				THIS = {
+					country_event = {
+						id = dws.2
+					}
+				}
+				navy_experience = -100
+				add_political_power = -25
+			}
+		}
+	}
+	DSW_aid_halliot = {
+		fire_only_once = yes
+		
+		custom_cost_trigger = {
+			has_navy_experience > 100
+			has_political_power > 25
+		}
+		
+		custom_cost_text = decision_150
+		
+		days_remove = 180
+		
+		allowed = {
+			
+		}
+		
+		available = {
+			
+		}
+		
+		visible = { 
+			has_country_flag = halliot_sern_unlocked
+			NOT = { has_global_flag = halliot_sern_unlocked }
+		}
+		
+		remove_effect = {
+			custom_effect_tooltip = aid_halliot_tt
+			hidden_effect = {
+				THIS = {
+					country_event = {
+						id = dws.3
+					}
+				}
+				navy_experience = -150
+				add_political_power = -25
+			}
+		}
+	}
+	#DSW_aid_kado = {
+	#	fire_only_once = yes
+	#	
+	#	custom_cost_trigger = {
+	#		has_navy_experience > 25
+	#		has_political_power > 25
+	#	}
+	#	
+	#	custom_cost_text = decision_75
+	#	
+	#	days_remove = 90
+	#	
+	#	allowed = {
+	#		
+	#	}
+	#	
+	#	available = {
+	#		
+	#	}
+	#	
+	#	visible = { 
+	#		has_country_flag = Kado_Oquone_unlocked
+	#		NOT = { has_global_flag = Kado_Oquone_unlocked }
+	#	}
+	#	
+	#	remove_effect = {
+	#		custom_effect_tooltip = aid_kado_tt
+	#		hidden_effect = {
+	#			THIS = {
+	#				country_event = {
+	#					id = dws.8
+	#				}
+	#			}
+	#			navy_experience = -75
+	#			add_political_power = -25
+	#		}
+	#	}
+	#}
+	DSW_aid_kaya = {
+		fire_only_once = yes
+		
+		custom_cost_trigger = {
+			has_navy_experience > 100
+			has_political_power > 25
+		}
+		
+		custom_cost_text = decision_125
+		
+		days_remove = 120
+		
+		allowed = {
+			
+		}
+		
+		available = {
+			
+		}
+		
+		visible = { 
+			has_country_flag = kaiya_adrimentrum_unlocked
+			NOT = { has_global_flag = kaiya_adrimentrum_unlocked }
+		}
+		
+		remove_effect = {
+			custom_effect_tooltip = aid_kaya_tt
+			hidden_effect = {
+				THIS = {
+					country_event = {
+						id = dws.4
+					}
+				}
+				navy_experience = -125
+				add_political_power = -25
+			}
+		}
+	}
+	DSW_aid_roget = {
+		fire_only_once = yes
+		
+		custom_cost_trigger = {
+			has_navy_experience > 25
+			has_political_power > 25
+		}
+		
+		custom_cost_text = decision_75
+		
+		days_remove = 90
+		
+		allowed = {
+			
+		}
+		
+		available = {
+			
+		}
+		
+		visible = { 
+			has_country_flag = roget_jiriss_unlocked
+			NOT = { has_global_flag = roget_jiriss_unlocked }
+		}
+		
+		remove_effect = {
+			custom_effect_tooltip = aid_roget_tt
+			hidden_effect = {
+				THIS = {
+					country_event = {
+						id = dws.6
+					}
+				}
+				navy_experience = -75
+				add_political_power = -25
+			}
+		}
+	}
+	DSW_aid_sarin = {
+		fire_only_once = yes
+		
+		custom_cost_trigger = {
+			has_navy_experience > 40
+			has_political_power > 25
+		}
+		
+		custom_cost_text = decision_100
+		
+		days_remove = 120
+		
+		allowed = {
+			
+		}
+		
+		available = {
+			
+		}
+		
+		visible = { 
+			has_country_flag = sarin_vergilio_unlocked
+			NOT = { has_global_flag = sarin_vergilio_unlocked }
+		}
+		
+		remove_effect = {
+			custom_effect_tooltip = aid_sarin_tt
+			hidden_effect = {
+				THIS = {
+					country_event = {
+						id = dws.7
+					}
+				}
+				navy_experience = -100
+				add_political_power = -25
+			}
+		}
+	}
+	DSW_aid_uwlla = {
+		fire_only_once = yes
+		
+		custom_cost_trigger = {
+			has_navy_experience > 80
+			has_political_power > 25
+		}
+		
+		custom_cost_text = decision_200
+		
+		days_remove = 180
+		
+		allowed = {
+			
+		}
+		
+		available = {
+			
+		}
+		
+		visible = { 
+			has_country_flag = uwlla_iillor_unlocked
+			NOT = { has_global_flag = uwlla_iillor_unlocked }
+		}
+		
+		remove_effect = {
+			custom_effect_tooltip = aid_uwlla_tt
+			hidden_effect = {
+				THIS = {
+					country_event = {
+						id = dws.5
+					}
+				}
+				navy_experience = -200
+				add_political_power = -25
+			}
+		}
+	}
+	DSW_aid_deena = {
+		fire_only_once = yes
+		
+		custom_cost_trigger = {
+			has_navy_experience > 100
+			has_political_power > 25
+		}
+		
+		custom_cost_text = decision_200
+		
+		days_remove = 180
+		
+		allowed = {
+			
+		}
+		
+		available = {
+			
+		}
+		
+		visible = { 
+			has_country_flag = deena_shan_unlocked
+			NOT = { has_global_flag = deena_shan_unlocked }
+		}
+		
+		remove_effect = {
+			custom_effect_tooltip = aid_deena_tt
+			hidden_effect = {
+				THIS = {
+					country_event = {
+						id = dws.10
+					}
+				}
+				navy_experience = -200
+				add_political_power = -25
+			}
+		}
+	}
+}
+
+REB_expanding_the_movement_decisions = {
+
+	REB_send_alliance_engineers_to_kashyyyk = {
+		
+		allowed = {
+			tag = ALD
+		}
+		
+		visible = {
+			
+		}
+		
+		available = {
+			has_completed_focus = REB_kerrithrarr_of_kashyyyk
+			has_completed_focus = REB_the_alliance_infiltrators
+		}
+		
+		cost = 75
+		
+		days_remove = 20
+		
+		fire_only_once = yes
+		
+		complete_effect = {
+		}
+		
+		remove_effect = {
+			#move effect here for release
+			
+			KAR = {
+				add_tech_bonus = {
+					name = REB_send_alliance_engineers_to_kashyyyk
+					bonus = 1.0
+					uses = 1
+					category = engineers_tech
+				}
+			}
+			145 = {
+				add_building_construction = {
+					type = infrastructure
+					level = 1
+					instant_build = yes
+				}
+				add_building_construction = {
+					type = air_base
+					level = 3
+					instant_build = yes
+				}
+			}
+		}
+	}
+	
+	REB_reinforce_kashyyyk_with_infiltrators = {
+		
+		allowed = {
+			tag = ALD
+		}
+		
+		visible = {
+			
+		}
+		
+		available = {
+			has_completed_focus = REB_kerrithrarr_of_kashyyyk
+			has_completed_focus = REB_the_alliance_infiltrators
+		}
+		
+		cost = 75
+		
+		days_remove = 20
+		
+		fire_only_once = yes
+		
+		complete_effect = {
+		
+		}
+		
+		remove_effect = {
+			145 = {
+				create_unit = {
+					division = "division_template = \"Infiltrators\" start_experience_factor = 0.5" 
+					owner = ROOT
+					count = 3
+				}
+			}
+		}
+	}
+
+	REB_integrate_the_wookie_rebellion = {
+		
+		allowed = {
+			tag = ALD
+		}
+		
+		visible = {
+			
+		}
+		
+		available = {
+			has_completed_focus = REB_kerrithrarr_of_kashyyyk
+			
+			145 = {
+				OR = {
+					is_controlled_by = KAR
+					is_controlled_by = ROOT
+				}
+			}
+			142 = {
+				OR = {
+					is_controlled_by = KAR
+					is_controlled_by = ROOT
+				}
+			}
+			144 = {
+				OR = {
+					is_controlled_by = KAR
+					is_controlled_by = ROOT
+				}
+			}
+			141 = {
+				OR = {
+					is_controlled_by = KAR
+					is_controlled_by = ROOT
+				}
+			}
+			143 = {
+				OR = {
+					is_controlled_by = KAR
+					is_controlled_by = ROOT
+				}
+			}
+			KAE = {
+				exists = no
+			}
+		}
+		
+		cost = 75
+		
+		days_remove = 180
+		
+		fire_only_once = yes
+		
+		complete_effect = {
+			
+		}
+		
+		remove_effect = {
+			#TODO: add event for kashyyyk
+			annex_country = {
+				target = KAR
+				transfer_troops = yes
+			}
+		}
+	}
+	
+	REB_uprising_on_duro = {
+		
+		allowed = {
+			tag = ALD
+		}
+		
+		visible = {
+			
+		}
+		
+		available = {
+			has_completed_focus = REB_jenssar_sobilles_of_duro
+		}
+		
+		cost = 100
+		
+		days_remove = 180
+		
+		fire_only_once = yes
+		
+		complete_effect = {
+
+		}
+		
+		remove_effect = {
+			181 = {
+				owner = {
+					set_country_flag = dro_owner
+				}
+				transfer_state_to = DRO
+			}
+			DRO = {
+				division_template = {
+					name = "Duro Militia"
+					division_names_group = DRO_INF_01
+
+					regiments = {
+						militia = { x = 0 y = 0 }
+						militia = { x = 0 y = 1 }
+						militia = { x = 0 y = 2 }
+						
+						militia = { x = 1 y = 0 }
+						militia = { x = 1 y = 1 }
+						militia = { x = 1 y = 2 }
+					}
+					support = {
+						engineer = { x = 0 y = 0 }
+					}
+				}
+				181 = {
+					create_unit = {
+						division = "division_template = \"Duro Militia\" start_experience_factor = 0.2" 
+						owner = DRO
+						count = 1
+						allow_spawning_on_enemy_provs = yes
+					}
+					create_unit = {
+						division = "division_template = \"Duro Militia\" start_experience_factor = 0.2" 
+						owner = DRO
+						count = 1
+						allow_spawning_on_enemy_provs = yes
+					}
+				}
+			}
+			
+			hidden_effect = {
+				random_other_country = {
+					limit = {
+						has_country_flag = dro_owner
+					}
+					declare_war_on = {
+						target = DRO
+						type = annex_everything
+					}
+					ALD = {
+						add_to_war = {
+							targeted_alliance = DRO
+							enemy = PREV
+							hostility_reason = asked_to_join
+						}
+					}
+					
+					set_province_controller = 12540
+					division_template = {
+						name = "Bburru Station Security"
+						regiments = {
+							infantry = { x = 0 y = 0 }
+							infantry = { x = 0 y = 1 }
+							infantry = { x = 0 y = 2 }
+							
+							infantry = { x = 1 y = 0 }
+							infantry = { x = 1 y = 1 }
+							infantry = { x = 1 y = 2 }
+						}
+					}
+					181 = {
+						create_unit = {
+							division = "name = \"Bburru Station Security\" division_template = \"Bburru Station Security\" start_experience_factor = 0.2"
+							owner = PREV
+							count = 1
+							prioritize_location = 12540 #Bburru Station
+							allow_spawning_on_enemy_provs = yes
+						}
+					}
+					clr_country_flag = dro_owner
+				}
+			}
+			DRO = {
+				add_ideas = DRO_death_before_surrender
+			}
+		}
+		
+		#TODO: add warning events for duro owner before uprising
+		#TODO: add duro annexation by rebels after some point
+	}
+	
+	REB_integrate_the_duro_rebellion = {
+		
+		allowed = {
+			tag = ALD
+		}
+		
+		visible = {
+			
+		}
+		
+		available = {
+			has_completed_focus = REB_jenssar_sobilles_of_duro
+			181 = {
+				is_fully_controlled_by = DRO
+			}
+		}
+		
+		cost = 75
+		
+		days_remove = 180
+		
+		fire_only_once = yes
+		
+		complete_effect = {
+			
+		}
+		
+		remove_effect = {
+			DRO = {
+				every_unit_leader = {
+					set_nationality = {
+						target_country = ALD
+						character = PREV
+					}
+				}
+			}
+			annex_country = {
+				target = DRO
+				transfer_troops = yes
+			}
+		}
+	}
+	
+	REB_negotiate_with_sorosuub = {
+		
+		allowed = {
+			tag = ALD
+		}
+		
+		visible = {
+			
+		}
+		
+		available = {
+			has_completed_focus = REB_sian_tevv_of_sullust
+		}
+		
+		cost = 75
+		
+		days_remove = 180
+		
+		fire_only_once = yes
+		
+		complete_effect = {
+
+		}
+		
+		remove_effect = {
+			set_nationality = {
+				target_country = SLR
+				character = SUL_sian_tevv
+			}
+			SLR = {
+				add_country_leader_role = {
+					character = SUL_sian_tevv
+					promote_leader = yes
+					country_leader = {
+						ideology = republican_subtype
+						traits = {  }
+					}
+				}
+				
+				transfer_state = 23
+				transfer_state = 24
+				set_province_controller = 1577
+				set_province_controller = 1578
+				set_province_controller = 1582
+				set_province_controller = 737
+				set_province_controller = 1575
+				
+				division_template = {
+					name = "Sullust Militia"
+					division_names_group = SUL_INF_01
+
+					regiments = {
+						militia = { x = 0 y = 0 }
+						militia = { x = 0 y = 1 }
+						militia = { x = 0 y = 2 }
+						
+						militia = { x = 1 y = 0 }
+						militia = { x = 1 y = 1 }
+						militia = { x = 1 y = 2 }
+						
+						militia = { x = 2 y = 0 }
+						militia = { x = 2 y = 1 }
+						militia = { x = 2 y = 2 }
+					}
+					support = {
+						engineer = { x = 0 y = 0 }
+					}
+				}
+				23 = {
+					create_unit = {
+						division = "division_template = \"Sullust Militia\" start_experience_factor = 0.2" 
+						owner = SLR
+						count = 1
+						allow_spawning_on_enemy_provs = yes
+					}
+					create_unit = {
+						division = "division_template = \"Sullust Militia\" start_experience_factor = 0.2" 
+						owner = SLR
+						count = 1
+						allow_spawning_on_enemy_provs = yes
+					}
+					create_unit = {
+						division = "division_template = \"Sullust Militia\" start_experience_factor = 0.2" 
+						owner = SLR
+						count = 1
+						allow_spawning_on_enemy_provs = yes
+					}
+				}
+				24 = {
+					create_unit = {
+						division = "division_template = \"Sullust Militia\" start_experience_factor = 0.2" 
+						owner = SLR
+						count = 1
+						allow_spawning_on_enemy_provs = yes
+					}
+					create_unit = {
+						division = "division_template = \"Sullust Militia\" start_experience_factor = 0.2" 
+						owner = SLR
+						count = 1
+						allow_spawning_on_enemy_provs = yes
+					}
+					create_unit = {
+						division = "division_template = \"Sullust Militia\" start_experience_factor = 0.2" 
+						owner = SLR
+						count = 1
+						allow_spawning_on_enemy_provs = yes
+					}
+				}
+			}
+			
+			22 = {
+				owner = {
+					declare_war_on = {
+						target = SLR
+						type = civil_war
+					}
+					ALD = {
+						add_to_war = {
+							targeted_alliance = SLR
+							enemy = PREV
+							hostility_reason = asked_to_join
+						}
+						if = {
+							limit = {
+								ALD = { is_faction_leader = no }
+							}
+							ALD = { create_faction = "The Alliance to Restore the Republic" }
+						}
+						add_to_faction = SLR
+					}
+				}
+			}
+		}
+		
+		#TODO: add warning events for sullust owner before uprising
+		#TODO: add sullust annexation by rebels after some point
+	}
+	
+	REB_integrate_the_sullustan_rebellion = {
+		
+		allowed = {
+			tag = ALD
+		}
+		
+		visible = {
+			
+		}
+		
+		available = {
+			has_completed_focus = REB_sian_tevv_of_sullust
+			
+			21 = {
+				is_fully_controlled_by = SLR
+			}
+			22 = {
+				is_fully_controlled_by = SLR
+			}
+			23 = {
+				is_fully_controlled_by = SLR
+			}
+			24 = {
+				is_fully_controlled_by = SLR
+			}
+			25 = {
+				is_fully_controlled_by = SLR
+			}
+		}
+		
+		cost = 75
+		
+		days_remove = 180
+		
+		fire_only_once = yes
+		
+		complete_effect = {
+			
+		}
+		
+		remove_effect = {
+			SLR = {
+				every_unit_leader = {
+					set_nationality = {
+						target_country = ALD
+						character = PREV
+					}
+				}
+			}
+			annex_country = {
+				target = SLR
+				transfer_troops = yes
+			}
+		}
+	}
+}
+
+REB_territory_liberation_operations = {
+
+	REB_liberation_call = {
+		
+		icon = generic_operation
+		
+		allowed = {
+			tag = ALD
+		}
+		
+		available = {
+			has_war_with = EMP
+			num_faction_members > 2
+		}
+		
+		visible = {
+			
+		}
+		
+		ai_will_do = {
+			factor = 1
+		}
+		
+		#days_remove = 365
+		
+		cost = 100
+		
+		fire_only_once = yes
+		
+		complete_effect = {
+			every_country = {
+				limit = {
+					OR = {
+						tag = EMP
+						is_subject_of = EMP
+					}
+				}
+				every_owned_state = {
+					limit = {
+						#NOT = { is_core_of = PREV }
+						#has_resistance = no
+						
+						OR = {
+							#rebel nations
+							is_core_of = RYL
+							is_core_of = KAR
+							#is_core_of = KOT
+							is_core_of = CRL
+							is_core_of = SLR
+							is_core_of = MNR
+							is_core_of = DRO
+							
+							is_core_of = ROD
+							is_core_of = VAN
+							is_core_of = MAL
+							is_core_of = UTA
+							is_core_of = UMB
+							is_core_of = KAR
+							is_core_of = BAK
+							is_core_of = FEL
+							is_core_of = THG
+							is_core_of = SLR
+							is_core_of = TET
+							is_core_of = ORE
+							is_core_of = MIM
+							is_core_of = SAL
+							is_core_of = BAT
+							is_core_of = LOK
+							is_core_of = CLR
+							is_core_of = JAB
+							is_core_of = NAB
+							
+							#imp cores which are not cored by rebel nation
+							is_core_of = LOT
+						}
+					}
+					if = {
+						limit = {
+							has_resistance = no
+						}
+						force_enable_resistance = { 
+							clear = no
+							occupier = PREV
+						}
+						start_resistance = yes
+					}
+					else = {
+						add_resistance_target = 25
+						add_compliance = -50
+					}
+					
+					add_dynamic_modifier = {
+						modifier = REB_liberation_call
+						days = 365
+						#scope = PREV
+					}
+					
+					hidden_effect = {
+						if = {
+							limit = {
+								OR = {
+									AND = {
+										is_core_of = RYL
+										country_exists = RYL
+										RYL = { is_in_faction_with = ALD }
+									}
+									AND = {
+										is_core_of = KAR
+										country_exists = KAR
+										KAR = { is_in_faction_with = ALD }
+									}
+									AND = {
+										is_core_of = CRL
+										country_exists = CRL
+										CRL = { is_in_faction_with = ALD }
+									}
+									AND = {
+										is_core_of = MNR
+										country_exists = MNR
+										MNR = { is_in_faction_with = ALD }
+									}
+									AND = {
+										is_core_of = SLR
+										country_exists = SLR
+										SLR = { is_in_faction_with = ALD }
+									}
+									AND = {
+										is_core_of = DRO
+										country_exists = DRO
+										DRO = { is_in_faction_with = ALD }
+									}
+								}
+							}
+							remove_dynamic_modifier = {
+								modifier = REB_liberation_call
+							}
+						}
+					}
+				}
+				
+				#add simple notification event
+			}
+			
+			every_country = {
+				limit = {
+					OR = {
+						tag = ALD
+						is_in_faction_with = ALD
+					}
+				}
+				add_timed_idea = {
+					idea = REB_liberation_call_idea
+					days = 365
+				}
+			}
+		}
+		remove_effect = {
+			
+		}
+		
+		modifier = {
+			
+		}
+	}
+	
+	REB_ryloth_offensive = {
+
+		icon = hol_draw_up_staff_plans
+
+		allowed = {
+			original_tag = ALD
+		}
+
+		available = {
+			OR = {
+				NOT = {
+					49 = {
+						is_controlled_by_ROOT_or_ally = yes
+					}
+				}
+				NOT = {
+					47 = {
+						is_controlled_by_ROOT_or_ally = yes
+					}
+				}
+				NOT = {
+					48 = {
+						is_controlled_by_ROOT_or_ally = yes
+					}
+				}
+				NOT = {
+					244 = {
+						is_controlled_by_ROOT_or_ally = yes
+					}
+				}
+				NOT = {
+					245 = {
+						is_controlled_by_ROOT_or_ally = yes
+					}
+				}
+			}
+			NOT = { has_active_mission = REB_preparing_offensive }
+		}
+
+		highlight_states = {
+	 		highlight_state_targets = {
+				state = 49
+				state = 48
+				state = 47
+				state = 244
+				state = 245
+			}
+		}
+
+		#on_map_mode = map_only
+
+		cost = 0
+
+		fire_only_once = yes
+
+		days_remove = 14
+
+		modifier = {
+			
+		}
+
+		complete_effect = {
+			activate_mission = REB_preparing_offensive
+			set_country_flag = REB_preparing_offensive_in_progress_flag
+		}
+
+		remove_effect = {
+			49 = {
+				add_dynamic_modifier = {
+					modifier = REB_liberation_operation_modifier
+					scope = ALD
+					days = 90
+				}
+			}
+			48 = {
+				add_dynamic_modifier = {
+					modifier = REB_liberation_operation_modifier
+					scope = ALD
+					days = 90
+				}
+			}
+			47 = {
+				add_dynamic_modifier = {
+					modifier = REB_liberation_operation_modifier
+					scope = ALD
+					days = 90
+				}
+			}
+			244 = {
+				add_dynamic_modifier = {
+					modifier = REB_liberation_operation_modifier
+					scope = ALD
+					days = 90
+				}
+			}
+			245 = {
+				add_dynamic_modifier = {
+					modifier = REB_liberation_operation_modifier
+					scope = ALD
+					days = 90
+				}
+			}
+			if = {
+				limit = {
+					RYL = {
+						exists = yes
+						OR = {
+							is_in_faction_with = ALD
+							is_subject_of = ALD
+						}
+					}
+				}
+				49 = {
+					add_dynamic_modifier = {
+						modifier = REB_liberation_operation_modifier
+						scope = RYL
+						days = 90
+					}
+				}
+				48 = {
+					add_dynamic_modifier = {
+						modifier = REB_liberation_operation_modifier
+						scope = RYL
+						days = 90
+					}
+				}
+				47 = {
+					add_dynamic_modifier = {
+						modifier = REB_liberation_operation_modifier
+						scope = RYL
+						days = 90
+					}
+				}
+				244 = {
+					add_dynamic_modifier = {
+						modifier = REB_liberation_operation_modifier
+						scope = RYL
+						days = 90
+					}
+				}
+				245 = {
+					add_dynamic_modifier = {
+						modifier = REB_liberation_operation_modifier
+						scope = RYL
+						days = 90
+					}
+				}
+			}
+		}
+
+		ai_will_do = {
+			base = 0.1
+			modifier = {
+				factor = 0
+				49 = {
+					is_controlled_by_ROOT_or_ally = yes
+				}
+				48 = {
+					is_controlled_by_ROOT_or_ally = yes
+				}
+				47 = {
+					is_controlled_by_ROOT_or_ally = yes
+				}
+				244 = {
+					is_controlled_by_ROOT_or_ally = yes
+				}
+				245 = {
+					is_controlled_by_ROOT_or_ally = yes
+				}
+			}
+			modifier = {
+				factor = 10
+				divisions_in_state = {
+					state = 49
+					size > 0
+				}
+				divisions_in_state = {
+					state = 48
+					size > 0
+				}
+				divisions_in_state = {
+					state = 47
+					size > 0
+				}
+				divisions_in_state = {
+					state = 244
+					size > 0
+				}
+				divisions_in_state = {
+					state = 245
+					size > 0
+				}
+				NOT = {
+					49 = {
+						is_controlled_by_ROOT_or_ally = yes
+					}
+				}
+				NOT = {
+					47 = {
+						is_controlled_by_ROOT_or_ally = yes
+					}
+				}
+				NOT = {
+					48 = {
+						is_controlled_by_ROOT_or_ally = yes
+					}
+				}
+				NOT = {
+					244 = {
+						is_controlled_by_ROOT_or_ally = yes
+					}
+				}
+				NOT = {
+					245 = {
+						is_controlled_by_ROOT_or_ally = yes
+					}
+				}
+			}
+			modifier = {
+				factor = 100
+			}
+		}
+	}
+	
+	REB_rodia_offensive = {
+
+		icon = hol_draw_up_staff_plans
+
+		allowed = {
+			original_tag = ALD
+		}
+
+		available = {
+			NOT = {
+				41 = {
+					is_controlled_by_ROOT_or_ally = yes
+				}
+			}
+			NOT = { has_active_mission = REB_preparing_offensive }
+		}
+
+		highlight_states = {
+	 		highlight_state_targets = { state = 41 }
+		}
+
+		#on_map_mode = map_only
+
+		cost = 0
+
+		fire_only_once = yes
+
+		days_remove = 14
+
+		modifier = {
+			
+		}
+
+		complete_effect = {
+			activate_mission = REB_preparing_offensive
+			set_country_flag = REB_preparing_offensive_in_progress_flag
+		}
+
+		remove_effect = {
+			41 = {
+				add_dynamic_modifier = {
+					modifier = REB_liberation_operation_modifier
+					scope = ALD
+					days = 90
+				}
+			}
+		}
+
+		ai_will_do = {
+			base = 0.1
+			modifier = {
+				factor = 0
+				41 = {
+					is_controlled_by_ROOT_or_ally = yes
+				}
+			}
+			modifier = {
+				factor = 10
+				divisions_in_state = {
+					state = 41
+					size > 0
+				}
+				NOT = {
+					41 = {
+						is_controlled_by_ROOT_or_ally = yes
+					}
+				}
+			}
+			modifier = {
+				factor = 100
+			}
+		}
+	}
+	
+	REB_free_rodia = {
+		
+		allowed = {
+			tag = ALD
+		}
+		
+		visible = {
+			NOT = { country_exists = ROD }
+		}
+		
+		available = {
+			41 = { is_controlled_by_ROOT_or_ally = yes }
+		}
+		
+		cost = 75
+		
+		fire_only_once = yes
+		
+		complete_effect = {
+			release = ROD
+			
+			#for debugging
+			if = {
+				limit = {
+					ALD = { is_faction_leader = no }
+					is_debug = yes
+				}
+				ALD = { create_faction = "The Alliance to Restore the Republic" }
+			}
+			
+			add_to_faction = ROD
+			ROD = {
+				add_ai_strategy = {
+					type = befriend
+					id = ROOT
+					value = 200
+				}
+				add_ai_strategy = {
+					type = alliance
+					id = ROOT
+					value = 200
+				}
+			}
+		}
+		
+		remove_effect = {
+			
+		}
+	}
+	
+	REB_preparing_offensive = {
+
+		icon = hol_draw_up_staff_plans
+
+		allowed = {
+			original_tag = SPR
+		}
+
+		available = {
+			hidden_trigger = { always = no }
+		}
+
+		fire_only_once = yes
+
+		days_mission_timeout = 90
+
+		is_good = no
+
+		cancel_if_not_visible = yes
+
+		activation = {
+			always = no
+		}
+
+		visible = {
+			original_tag = ALD
+			has_country_flag = REB_preparing_offensive_in_progress_flag
+		}
+
+		timeout_effect = {
+			clr_country_flag = REB_preparing_offensive_in_progress_flag
+		}
+	}
+}
+
+seppie_ships = {
+	raid_old_seppie_outpost = {
+		fire_only_once = no
+		
+		allowed = {
+			
+		}
+		
+		available = {
+			
+		}
+		
+		cost = 75
+		
+		visible = { 
+			check_variable = {
+				var = seppie_outposts_raided
+				value = 2
+				compare = less_than
+			}
+		}
+		
+		complete_effect = {
+			add_to_variable = {
+				var = seppie_outposts_raided
+				value = 1
+			}
+		}
+	}
+	
+	get_seppie_ships = {
+		fire_only_once = no
+		
+		allowed = {
+			
+		}
+		
+		available = {
+			
+		}
+		
+		cost = 100
+		
+		visible = { 
+			check_variable = {
+				var = seppie_ships_found
+				value = 3
+				compare = less_than
+			}
+		}
+		
+		complete_effect = {
+			add_to_variable = {
+				var = seppie_ships_found
+				value = 1
+			}
+		}
+	}
+	
+	locate_missing_seppie_leaders = {
+		fire_only_once = no
+		
+		allowed = {
+			
+		}
+		
+		available = {
+			
+		}
+		
+		cost = 150
+		
+		visible = { 
+			check_variable = {
+				var = seppie_ships_found
+				value = 4
+				compare = less_than
+			}
+			has_country_flag = support_all_seppies
+		}
+		
+		complete_effect = {
+			add_to_variable = {
+				var = seppie_leaders_found
+				value = 1
+			}
+		}
+	}
+}
+
+REB_recruit_loyal_resistance_leaders = {
+
+	unlock_shriv = {
+		fire_only_once = no
+		
+		allowed = {
+			tag = ALD
+		}
+		
+		available = {
+			ALD = {
+				OR = {
+					181 = {
+						is_controlled_by = PREV
+						is_owned_by = PREV
+					}
+				}
+			}
+		}
+		
+		visible = {
+			always = no #unlocked by focus
+		}
+		
+		fire_only_once = yes
+		
+		cost = 50
+		
+		complete_effect = {
+			add_corps_commander_role = {
+				character = REB_shriv_suurgav
+				traits = { commando cautious }
+				skill = 1
+				attack_skill = 1
+				defense_skill = 1
+				planning_skill = 2
+				logistics_skill = 1
+			}
+		}
+	}
+	unlock_goss_graduates = {
+		fire_only_once = no
+		
+		allowed = {
+			tag = ALD
+		}
+		
+		available = {
+			
+		}
+		
+		fire_only_once = yes
+		
+		cost = 100
+		
+		complete_effect = {
+			add_corps_commander_role = {
+				character = REB_adazian_liebke
+				traits = { commando desert_fox logistics_wizard }
+				skill = 2
+				attack_skill = 2
+				defense_skill = 1
+				planning_skill = 2
+				logistics_skill = 3
+			}
+			add_corps_commander_role = {
+				character = REB_akul_witig
+				traits = { inspirational_leader naval_invader inflexible_strategist career_officer }
+				skill = 2
+				attack_skill = 3
+				defense_skill = 1
+				planning_skill = 2
+				logistics_skill = 2
+			}
+		}
+	}
+	unlock_alliance_special_forces = {
+		fire_only_once = no
+		
+		allowed = {
+			tag = ALD
+		}
+		
+		fire_only_once = yes
+		
+		cost = 100
+		
+		complete_effect = {
+			add_corps_commander_role = {
+				character = REB_judder_page
+				traits = { commando jungle_rat  }
+				skill = 3
+				attack_skill = 3
+				defense_skill = 2
+				planning_skill = 3
+				logistics_skill = 2
+			}
+			add_corps_commander_role = {
+				character = REB_bren_derlin
+				traits = { commando career_officer scavenger }
+				skill = 2
+				attack_skill = 2
+				defense_skill = 1
+				planning_skill = 2
+				logistics_skill = 2
+			}
+		}
+	}
+	unlock_orrimaarko = {
+		fire_only_once = no
+		
+		allowed = {
+			tag = ALD
+		}
+		
+		available = {
+
+		}
+		
+		fire_only_once = yes
+		
+		cost = 50
+		
+		complete_effect = {
+			create_operative_leader = {
+				name = "Orrimaarko"
+				GFX = GFX_Orrimaarko_operative
+				traits = { operative_commando }
+			}
+		}
+	}
+
+	unlock_dazhda = {
+		fire_only_once = no
+		
+		allowed = {
+			tag = ALD
+		}
+		
+		available = {
+			#ALD = {
+			#	OR = {
+			#		41 = {
+			#			is_controlled_by = PREV
+			#			is_owned_by = PREV
+			#		}
+			#	}
+			#}
+			
+			41 = { is_controlled_by_ROOT_or_ally = yes }
+		}
+		
+		fire_only_once = yes
+		
+		cost = 50
+		
+		complete_effect = {
+			create_operative_leader = {
+				name = "Dazhda"
+				GFX = GFX_dazhda_operative
+				bypass_recruitment = no
+				available_to_spy_master = yes
+				nationalities = { ALD ROD }
+			}
+		}
+	}
+}
+
+operation_ringbreaker_categories = {
+	REB_naval_planning = {
+		fire_only_once = yes
+		
+		cost = 25
+		
+		allowed = {
+			tag = ALD
+		}
+		
+		visible = { always = yes }
+		
+		complete_effect = {
+			ALD = {
+				add_timed_idea = {
+					idea = KAM_naval_invasion_planning
+					days = 30
+				}
+			}
+		}
+	}
+	
+	REB_ocean_combat_planning = {
+		fire_only_once = yes
+		
+		cost = 25
+		
+		allowed = {
+			tag = ALD
+		}
+		
+		visible = { always = yes }
+		
+		complete_effect = {
+			ALD = {
+				add_timed_idea = {
+					idea = KAM_ocean_combat_planning
+					days = 30
+				}
+			}
+		}
+	}
+	
+	REB_urban_warfare_planning = {
+		fire_only_once = yes
+		
+		cost = 25
+		
+		allowed = {
+			tag = ALD
+		}
+		
+		visible = { always = yes }
+		
+		complete_effect = {
+			ALD = {
+				add_timed_idea = {
+					idea = KAM_urban_warfare_planning
+					days = 30
+				}
+			}
+		}
+	}
+	
+	REB_space_planning = {
+		fire_only_once = yes
+		
+		cost = 25
+		
+		allowed = {
+			tag = ALD
+		}
+		
+		visible = { has_completed_focus = kot_deploy_ocean_probes }
+		
+		complete_effect = {
+			ALD = {
+				add_timed_idea = {
+					idea = KAM_space_planning
+					days = 30
+				}
+			}
+		}
+	}
+	
+	REB_space_spotting_planning = {
+		fire_only_once = yes
+		
+		cost = 25
+		
+		allowed = {
+			tag = ALD
+		}
+		
+		visible = {  }
+		
+		complete_effect = {
+			ALD = {
+				add_timed_idea = {
+					idea = KAM_space_spotting
+					days = 30
+				}
+			}
+		}
+	}
+	
+	REB_reinforce_twilight_company_with_additional_cr90 = {
+		
+		allowed = {
+			tag = ALD
+		}
+		
+		available = {
+			NOT = { has_country_flag = reb_reinforcing_twilight_cd }
+			NOT = { has_global_flag = ringbreaker_called_off }
+		}
+		
+		visible = {
+			check_variable = { var = twilightcr90s value = 3 compare = less_than }
+			NOT = { has_global_flag = ringbreaker_called_off }
+		}
+		
+		cost = 25
+		
+		fire_only_once = no
+
+		days_remove = @DAYS_REINFORCE_TWILIGHT
+		
+		complete_effect = {
+			set_country_flag = { flag = reb_reinforcing_twilight_cd value = 1 days = @DAYS_REINFORCE_TWILIGHT_COOLDOWN }
+			add_to_variable = { var = twilightcr90s value = 1 }
+		}
+		
+		ai_will_do = {
+			factor = 20
+		}
+	}
+	
+	REB_reinforce_twilight_company_with_additional_brahatok = {
+		
+		allowed = {
+			tag = ALD
+		}
+		
+		available = {
+			NOT = { has_country_flag = reb_reinforcing_twilight_cd }
+			NOT = { has_global_flag = ringbreaker_called_off }
+		}
+		
+		visible = {
+			check_variable = { var = twilightbrahatoks value = 4 compare = less_than }
+			NOT = { has_global_flag = ringbreaker_called_off }
+		}
+		
+		cost = 25
+		
+		fire_only_once = no
+
+		days_remove = @DAYS_REINFORCE_TWILIGHT
+		
+		complete_effect = {
+			set_country_flag = { flag = reb_reinforcing_twilight_cd value = 1 days = @DAYS_REINFORCE_TWILIGHT_COOLDOWN }
+			add_to_variable = { var = twilightbrahatoks value = 1 }
+		}
+		
+		ai_will_do = {
+			factor = 20
+		}
+	}
+	
+	REB_reinforce_twilight_company_with_2_xwings = {
+		
+		allowed = {
+			tag = ALD
+		}
+		
+		available = {
+			NOT = { has_country_flag = reb_reinforcing_twilight_cd }
+			NOT = { has_global_flag = ringbreaker_called_off }
+		}
+		
+		visible = {
+			check_variable = { var = twilightxwings value = 5 compare = less_than }
+			NOT = { has_global_flag = ringbreaker_called_off }
+		}
+		
+		cost = 25
+		
+		fire_only_once = no
+
+		days_remove = @DAYS_REINFORCE_TWILIGHT
+		
+		complete_effect = {
+			set_country_flag = { flag = reb_reinforcing_twilight_cd value = 1 days = @DAYS_REINFORCE_TWILIGHT_COOLDOWN }
+			add_to_variable = { var = twilightxwings value = 2 }
+		}
+		
+		ai_will_do = {
+			factor = 20
+		}
+	}
+	
+	REB_reinforce_twilight_company_with_1_xwing = {
+		
+		allowed = {
+			tag = ALD
+		}
+		
+		available = {
+			NOT = { has_country_flag = reb_reinforcing_twilight_cd }
+			NOT = { has_global_flag = ringbreaker_called_off }
+		}
+		
+		visible = {
+			check_variable = { var = twilightxwings value = 5 compare = equals }
+			NOT = { has_global_flag = ringbreaker_called_off }
+		}
+		
+		cost = 10
+		
+		fire_only_once = no
+
+		days_remove = @DAYS_REINFORCE_TWILIGHT_HALF
+		
+		complete_effect = {
+			set_country_flag = { flag = reb_reinforcing_twilight_cd value = 1 days = @DAYS_REINFORCE_TWILIGHT_COOLDOWN }
+			add_to_variable = { var = twilightxwings value = 1 }
+		}
+		
+		ai_will_do = {
+			factor = 20
+		}
+	}
+	
+	REB_reinforce_twilight_company_with_2_ywings = {
+		
+		allowed = {
+			tag = ALD
+		}
+		
+		available = {
+			NOT = { has_country_flag = reb_reinforcing_twilight_cd }
+			NOT = { has_global_flag = ringbreaker_called_off }
+		}
+		
+		visible = {
+			check_variable = { var = twilightywings value = 5 compare = less_than }
+			NOT = { has_global_flag = ringbreaker_called_off }
+		}
+		
+		cost = 25
+		
+		fire_only_once = no
+
+		days_remove = @DAYS_REINFORCE_TWILIGHT
+		
+		complete_effect = {
+			set_country_flag = { flag = reb_reinforcing_twilight_cd value = 1 days = @DAYS_REINFORCE_TWILIGHT_COOLDOWN }
+			add_to_variable = { var = twilightywings value = 2 }
+		}
+		
+		ai_will_do = {
+			factor = 20
+		}
+	}
+	
+	REB_reinforce_twilight_company_with_1_ywing = {
+		
+		allowed = {
+			tag = ALD
+		}
+		
+		available = {
+			NOT = { has_country_flag = reb_reinforcing_twilight_cd }
+			NOT = { has_global_flag = ringbreaker_called_off }
+		}
+		
+		visible = {
+			check_variable = { var = twilightywings value = 5 compare = equals }
+			NOT = { has_global_flag = ringbreaker_called_off }
+		}
+		
+		cost = 10
+		
+		fire_only_once = no
+
+		days_remove = @DAYS_REINFORCE_TWILIGHT_HALF
+		
+		complete_effect = {
+			set_country_flag = { flag = reb_reinforcing_twilight_cd value = 1 days = @DAYS_REINFORCE_TWILIGHT_COOLDOWN }
+			add_to_variable = { var = twilightywings value = 1 }
+		}
+		
+		ai_will_do = {
+			factor = 20
+		}
+	}
+	
+	REB_raid_around_kuat = {
+		
+		allowed = {
+			tag = ALD
+		}
+		
+		available = {
+			NOT = { has_country_flag = reb_twilight_raid_cd }
+			
+			check_variable = { var = operational_success value = 100 compare = less_than_or_equals }
+			
+			check_variable = { var = twilightcr90s value = 1 compare = greater_than_or_equals }
+			check_variable = { var = twilightbrahatoks value = 1 compare = greater_than_or_equals }
+			check_variable = { var = twilightxwings value = 2 compare = greater_than_or_equals }
+			check_variable = { var = twilightpersonnel value = 150 compare = greater_than_or_equals }
+			
+			NOT = { has_global_flag = ringbreaker_called_off }
+		}
+		
+		visible = {
+			NOT = { has_global_flag = ringbreaker_called_off }
+		}
+		
+		cost = 25
+		
+		fire_only_once = no
+
+		days_remove = 30
+		
+		complete_effect = {
+			#add_to_variable = { var = imperial_awareness value = 1 }
+			#add_to_variable = { var = operational_success value = 2 }
+			REB_add_imperial_awareness_1_effect = yes
+			REB_add_operational_success_5_effect = yes
+			
+			set_country_flag = { flag = reb_twilight_raid_cd value = 1 days = @DAYS_RAID_TWILIGHT_COOLDOWN }
+			random_list = {
+				25 = {
+					240 = {
+						damage_building = { type = dockyard damage = 1 }
+					}
+				}
+				25 = {
+					240 = {
+						damage_building = { type = infrastructure damage = 1 }
+					}
+				}
+				25 = {
+					241 = {
+						damage_building = { type = dockyard damage = 1 }
+					}
+				}
+				25 = {
+					241 = {
+						damage_building = { type = infrastructure damage = 1 }
+					}
+				}
+			}
+			
+			random_list = {
+				25 = {
+					REB_remove_personnel_10_effect = yes
+				}
+				50 = {
+					REB_remove_personnel_5_effect = yes
+				}
+				25 = {
+					
+				}
+			}
+		}
+		
+		ai_will_do = {
+			factor = 20
+		}
+	}
+	
+	REB_besiege_sullust = {
+		
+		allowed = {
+			tag = ALD
+		}
+		
+		available = {
+			has_completed_focus = REB_besiege_sullust
+			
+			check_variable = { var = twilightcr90s value = 1 compare = greater_than_or_equals }
+			check_variable = { var = twilightbrahatoks value = 1 compare = greater_than_or_equals }
+			check_variable = { var = twilightxwings value = 2 compare = greater_than_or_equals }
+			check_variable = { var = twilightpersonnel value = 150 compare = greater_than_or_equals }
+			has_equipment = {
+				infantry_equipment > 99
+			}
+			has_equipment = {
+				support_equipment > 49
+			}
+			
+			NOT = { has_country_flag = reb_twilight_raid_cd }
+			NOT = { has_global_flag = ringbreaker_called_off }
+		}
+		
+		visible = {
+			NOT = { has_global_flag = ringbreaker_called_off }
+		}
+		
+		cost = 25
+		
+		fire_only_once = yes
+
+		days_remove = 10
+		
+		remove_effect = {
+			#add_to_variable = { var = imperial_awareness value = 5 }
+			REB_add_imperial_awareness_5_effect = yes
+			
+			hidden_effect = {
+				country_event = rebels_ringbreaker_sullust.1
+			}
+		}
+		
+		ai_will_do = {
+			factor = 20
+		}
+	}
+	
+	REB_strike_malastare = {
+		
+		allowed = {
+			tag = ALD
+		}
+		
+		available = {
+			has_completed_focus = REB_strike_malastare
+			
+			check_variable = { var = twilightcr90s value = 1 compare = greater_than_or_equals }
+			check_variable = { var = twilightbrahatoks value = 1 compare = greater_than_or_equals }
+			check_variable = { var = twilightxwings value = 2 compare = greater_than_or_equals }
+			check_variable = { var = twilightpersonnel value = 150 compare = greater_than_or_equals }
+			has_equipment = {
+				infantry_equipment > 99
+			}
+			has_equipment = {
+				support_equipment > 49
+			}
+			
+			NOT = { has_country_flag = reb_twilight_raid_cd }
+			NOT = { has_global_flag = ringbreaker_called_off }
+		}
+		
+		visible = {
+			NOT = { has_global_flag = ringbreaker_called_off }
+		}
+		
+		cost = 25
+		
+		fire_only_once = yes
+
+		days_remove = 10
+		
+		remove_effect = {
+			hidden_effect = {
+				country_event = rebels_ringbreaker_malastare.1
+			}
+		}
+		
+		ai_will_do = {
+			factor = 20
+		}
+	}
+	
+	REB_call_off_ringbreaker = {
+		fire_only_once = yes
+		
+		cost = 0
+		
+		allowed = {
+			tag = ALD
+		}
+		
+		visible = {  }
+		
+		complete_effect = {
+			set_global_flag = ringbreaker_called_off
+		}
+		
+		ai_will_do = {
+			factor = 0
+		}
+	}
+	
+	REB_twilight_debug_add_imp_awareness_5 = {
+		cost = 0
+		
+		allowed = {
+			tag = ALD			
+		}
+		
+		visible = { is_debug = yes }
+		
+		complete_effect = {
+			add_to_variable = { var = imperial_awareness value = 5 }
+		}
+		
+		ai_will_do = {
+			factor = 0
+		}
+	}
+	
+	REB_twilight_debug_add_imp_awareness_10 = {
+		cost = 0
+		
+		allowed = {
+			tag = ALD		
+		}
+		
+		visible = { is_debug = yes }
+		
+		complete_effect = {
+			add_to_variable = { var = imperial_awareness value = 10 }
+		}
+		
+		ai_will_do = {
+			factor = 0
+		}
+	}
+	
+	REB_twilight_debug_add_imp_awareness_20 = {
+		cost = 0
+		
+		allowed = {
+			tag = ALD			
+		}
+		
+		visible = { is_debug = yes }
+		
+		complete_effect = {
+			add_to_variable = { var = imperial_awareness value = 20 }
+		}
+		
+		ai_will_do = {
+			factor = 0
+		}
+	}
+	
+	REB_twilight_debug_add_imp_awareness_30 = {
+		cost = 0
+		
+		allowed = {
+			tag = ALD		
+		}
+		
+		visible = { is_debug = yes }
+		
+		complete_effect = {
+			add_to_variable = { var = imperial_awareness value = 30 }
+		}
+		
+		ai_will_do = {
+			factor = 0
+		}
+	}
+	
+	REB_twilight_debug_add_imp_awareness_40 = {
+		cost = 0
+		
+		allowed = {
+			tag = ALD		
+		}
+		
+		visible = { is_debug = yes }
+		
+		complete_effect = {
+			add_to_variable = { var = imperial_awareness value = 40 }
+		}
+		
+		ai_will_do = {
+			factor = 0
+		}
+	}
+	
+	REB_twilight_debug_add_imp_awareness_50 = {
+		cost = 0
+		
+		allowed = {
+			tag = ALD
+			
+		}
+		
+		visible = { is_debug = yes }
+		
+		complete_effect = {
+			add_to_variable = { var = imperial_awareness value = 50 }
+		}
+		
+		ai_will_do = {
+			factor = 0
+		}
+	}
+}
+
+new_republic_formable = {
+	REB_form_new_republic = {
+		fire_only_once = yes
+		
+		allowed = {
+			tag = ALD
+		}
+		
+		available = {
+			controls_state = 5			
+		}
+		
+		visible = {
+			always  = no #decision obsolete
+		}
+		
+		complete_effect = {
+			ALD = {
+				set_cosmetic_tag = ALD_new_republic
+			}
+			ALD = {
+				add_state_core = 2
+				add_state_core = 3
+				add_state_core = 4
+				add_state_core = 5
+				add_state_core = 6
+				add_ideas = rebel_manpower_debuff
+			}
+		}
+	}
+	REB_core_kuat = {
+		fire_only_once = yes
+		
+		allowed = {
+			tag = ALD
+		}
+		
+		cost = 500
+		
+		visible = {  }
+		
+		available = {
+			custom_trigger_tooltip = {
+				tooltip = has_new_republic
+				has_cosmetic_tag = ALD_new_republic
+			}
+			custom_trigger_tooltip = {
+				tooltip = controls_kuat
+				controls_state = 82
+				controls_state = 83
+				controls_state = 84
+				controls_state = 85
+				controls_state = 86
+				controls_state = 87
+				controls_state = 88
+				controls_state = 89
+			}
+			
+		}
+		
+		complete_effect = {
+			ALD = {
+				add_state_core = 82
+				add_state_core = 83
+				add_state_core = 84
+				add_state_core = 85
+				add_state_core = 86
+				add_state_core = 87
+				add_state_core = 88
+				add_state_core = 89
+			}
+		}
+	}
+	REB_core_sullust = {
+		fire_only_once = yes
+		
+		allowed = {
+			tag = ALD
+		}
+		
+		cost = 500
+		
+		visible = {  }
+		
+		available = {
+			custom_trigger_tooltip = {
+				tooltip = has_new_republic
+				has_cosmetic_tag = ALD_new_republic
+			}
+			custom_trigger_tooltip = {
+				tooltip = controls_sullust
+				controls_state = 21
+				controls_state = 22
+				controls_state = 23
+				controls_state = 24
+				controls_state = 25
+			}
+			
+		}
+		
+		complete_effect = {
+			ALD = {
+				add_state_core = 21
+				add_state_core = 22
+				add_state_core = 23
+				add_state_core = 24
+				add_state_core = 25
+			}
+		}
+	}
+	REB_core_mon_cala = {
+		fire_only_once = yes
+		
+		allowed = {
+			tag = ALD
+		}
+		
+		cost = 500
+		
+		visible = {  }
+		
+		available = {
+			custom_trigger_tooltip = {
+				tooltip = has_new_republic
+				has_cosmetic_tag = ALD_new_republic
+			}
+			custom_trigger_tooltip = {
+				tooltip = owns_mon_cala
+				controls_state = 7
+				controls_state = 8
+				controls_state = 9
+				controls_state = 10
+				controls_state = 11
+			}
+			
+		}
+		
+		complete_effect = {
+			ALD = {
+				add_state_core = 7
+				add_state_core = 8
+				add_state_core = 9
+				add_state_core = 10
+				add_state_core = 11
+			}
+		}
+	}
+	REB_core_corulag = {
+		fire_only_once = yes
+		
+		allowed = {
+			tag = ALD
+		}
+		
+		cost = 250
+		
+		visible = {  }
+		
+		available = {
+			custom_trigger_tooltip = {
+				tooltip = has_new_republic
+				has_cosmetic_tag = ALD_new_republic
+			}
+			custom_trigger_tooltip = {
+				tooltip = owns_corulag
+				controls_state = 95
+				controls_state = 94
+			}
+			
+		}
+		
+		complete_effect = {
+			ALD = {
+				add_state_core = 95
+				add_state_core = 94
+			}
+		}
+	}
+	REB_core_bespin = {
+		fire_only_once = yes
+		
+		allowed = {
+			tag = ALD
+		}
+		
+		cost = 100
+		
+		visible = {  }
+		
+		available = {
+			custom_trigger_tooltip = {
+				tooltip = has_new_republic
+				has_cosmetic_tag = ALD_new_republic
+			}
+			controls_state = 14
+		}
+		
+		complete_effect = {
+			ALD = {
+				add_state_core = 14
+			}
+		}
+	}
+	REB_core_skako = {
+		fire_only_once = yes
+		
+		allowed = {
+			tag = ALD
+		}
+		
+		cost = 100
+		
+		visible = {  }
+		
+		available = {
+			custom_trigger_tooltip = {
+				tooltip = has_new_republic
+				has_cosmetic_tag = ALD_new_republic
+			}
+			controls_state = 93
+		}
+		
+		complete_effect = {
+			ALD = {
+				add_state_core = 93
+			}
+		}
+	}
+	REB_core_tython = {
+		fire_only_once = yes
+		
+		allowed = {
+			tag = ALD
+		}
+		
+		cost = 100
+		
+		visible = {  }
+		
+		available = {
+			custom_trigger_tooltip = {
+				tooltip = has_new_republic
+				has_cosmetic_tag = ALD_new_republic
+			}
+			controls_state = 80
+		}
+		
+		complete_effect = {
+			ALD = {
+				add_state_core = 80
+			}
+		}
+	}
+	
+}
+
+operations = {
+
+	REB_liberation_of_mon_cala = {
+		
+		icon = generic_operation
+		
+		allowed = {
+			tag = ALD
+		}
+		
+		available = {
+			has_war_with = MON
+		}
+		
+		visible = {
+			has_completed_focus = REB_liberation_of_mon_cala
+		}
+		
+		ai_will_do = {
+			factor = 1
+		}
+		
+		days_remove = 180
+		
+		fire_only_once = yes
+		
+		complete_effect = {
+			add_ai_strategy = {
+				type = invade
+				id = MON
+				value = 200
+			}
+		}
+		remove_effect = {
+			add_ai_strategy = {
+				type = invade
+				id = MON
+				value = -200
+			}
+		}
+		
+		modifier = {
+			naval_invasion_penalty = -0.25
+			naval_invasion_capacity = 12
+		}
+		
+		targeted_modifier = {
+			tag = MON
+			attack_bonus_against = 0.1
+			defense_bonus_against = 0.1
+		}
+	}
+
+	REB_inspire_resistance_on_sullust = {
+
+		icon = generic_tank
+		
+		allowed = {
+			tag = ALD
+		}
+
+		available = {
+			
+		}
+
+		visible = {
+			has_completed_focus = REB_aiding_the_sullustan_resistance
+		}
+		
+		fire_only_once = yes
+
+		modifier = {
+			
+		}
+
+		days_remove = 30
+		days_re_enable = 120
+
+		cost = 25
+		
+		complete_effect = {
+
+		}
+		remove_effect = {
+			every_state = {
+				limit = {
+					is_core_of = SUL
+					has_resistance = yes
+				}
+				add_resistance = 25
+			}
+			every_state = {
+				limit = {
+					is_core_of = SUL
+					has_resistance = no
+				}
+				force_enable_resistance = { 
+					clear = no
+					occupier = SUL
+					occupied = SLR
+				}
+				start_resistance = SLR
+				set_resistance = 10
+				set_compliance = 10
+			}
+		}
+
+		ai_will_do = {
+			base = 90
+		}
+	}
+
+	REB_rescue_sian_tevv = {
+
+		icon = generic_tank
+		
+		allowed = {
+			tag = ALD
+		}
+
+		available = {
+			OR = {
+				has_global_flag = sul_sian_tevv_kidnapped
+				has_global_flag = sul_sian_tevv_imprisoned
+			}
+		}
+
+		visible = {
+			has_completed_focus = REB_aiding_the_sullustan_resistance
+		}
+		
+		fire_only_once = yes
+
+		modifier = {
+			
+		}
+
+		days_remove = 7
+		days_re_enable = 90
+
+		cost = 25
+		
+		complete_effect = {
+			
+		}
+		remove_effect = {
+			if = {
+				limit = {
+					has_global_flag = sul_sian_tevv_kidnapped
+				}
+				random_list = {
+					20 = {
+						custom_effect_tooltip = REB_rescue_sian_tevv_fail_90_tt
+					}
+					80 = {
+						custom_effect_tooltip = REB_rescue_sian_tevv_easier_when_kidnapped_tt
+						custom_effect_tooltip = REB_rescue_sian_tevv_tt
+				
+						clr_global_flag = sul_sian_tevv_kidnapped
+						clr_global_flag = sul_sian_tevv_imprisoned
+						
+						#Notification for Sullust for Sian Tevv Rescue
+						hidden_effect = {
+							SUL = {
+								country_event = { id = sullust_strike_fear.3 hours = 6 }
+							}
+						}
+					}
+				}
+			}
+			else_if = {
+				limit = {
+					has_global_flag = sul_sian_tevv_imprisoned
+				}
+				random_list = {
+					50 = {
+						custom_effect_tooltip = REB_rescue_sian_tevv_fail_90_tt
+					}
+					50 = {
+						custom_effect_tooltip = REB_rescue_sian_tevv_tt
+						SUL_sian_tevv = {
+							add_advisor_role  = {
+								advisor  = {
+									slot = political_advisor
+									idea_token = SUL_sian_tevv_advisor
+									cost = 150
+									traits = {
+										master_of_politics
+									}
+								}
+							}
+						}
+				
+						clr_global_flag = sul_sian_tevv_kidnapped
+						clr_global_flag = sul_sian_tevv_imprisoned
+						
+						#Notification for Sullust for Sian Tevv Rescue
+						hidden_effect = {
+							SUL = {
+								country_event = { id = sullust_strike_fear.3 hours = 6 }
+							}
+						}
+					}
+				}
+			}
+			else = {
+				custom_effect_tooltip = REB_rescue_sian_tevv_operation_tt
+			}
+		}
+
+		ai_will_do = {
+			base = 90
+		}
+	}
+	
+	REB_liberation_of_sullust = {
+		
+		icon = generic_operation
+		
+		allowed = {
+			tag = ALD
+		}
+		
+		available = {
+			has_war_with = SUL
+		}
+		
+		visible = {
+			has_completed_focus = REB_liberation_of_sullust
+		}
+		
+		ai_will_do = {
+			factor = 1
+		}
+		
+		days_remove = 180
+		
+		fire_only_once = yes
+		
+		complete_effect = {
+			add_ai_strategy = {
+				type = invade
+				id = SUL
+				value = 200
+			}
+		}
+		remove_effect = {
+			add_ai_strategy = {
+				type = invade
+				id = SUL
+				value = -200
+			}
+		}
+		
+		modifier = {
+			extra_marine_supply_grace = 96
+			naval_invasion_prep_speed = 0.25
+		}
+		
+		targeted_modifier = {
+			tag = SUL
+			attack_bonus_against = 0.1
+			defense_bonus_against = 0.1
+		}
+	}
+}
+
+military_affairs = {
+
+	REB_unlock_infiltrators = {
+
+		icon = generic_tank
+		
+		allowed = {
+			original_tag = ALD
+		}
+
+		available = {
+			
+		}
+
+		visible = {
+			is_debug = yes
+		}
+		
+		fire_only_once = yes
+
+		modifier = {
+			
+		}
+
+		cost = 25
+		
+		complete_effect = {
+			set_technology = {
+				infiltrator_tech = 1
+			}
+		}
+	}
+	
+	REB_remember_alderaan_decision = {
+
+		icon = generic_tank
+		
+		allowed = {
+			tag = ALD
+		}
+
+		available = {
+			has_tech = improved_ship_hull_heavy
+			OR = {
+				has_completed_focus = REB_the_alliance_fleet
+				has_completed_focus = REB_remember_alderaan
+			}
+		}
+
+		visible = {
+			OR = {
+				has_completed_focus = REB_the_alliance_fleet
+				has_completed_focus = REB_remember_alderaan
+			}
+		}
+		
+		fire_only_once = yes
+
+		modifier = {
+			
+		}
+
+		days_remove = 90
+
+		cost = 25
+		
+		complete_effect = {
+		
+		}
+		remove_effect = {
+		
+			set_technology = { improved_ship_hull_heavy = 1 }
+			
+			
+			set_country_flag = remember_alderaan
+			show_unit_leaders_tooltip = REB_willham_burke
+			
+			if = {
+				limit = {
+					has_dlc = "Man the Guns"
+				}
+				create_ship = {
+					type = ship_hull_heavy_3
+					equipment_variant = "MC80b Star Cruiser"
+					creator = ALD
+					name = "Remember Alderaan"
+				}
+			}
+			
+		}
+
+		ai_will_do = {
+			base = 90
+		}
+	}
+
+	REB_dauntless_heavy_cruisers = {
+
+		icon = generic_tank
+		
+		allowed = {
+			tag = ALD
+		}
+
+		available = {
+			has_tech = improved_ship_hull_heavy
+		}
+
+		visible = {
+			has_completed_focus = REB_dauntless_heavy_cruisers
+			always = no
+		}
+		
+		fire_only_once = yes
+
+		modifier = {
+			
+		}
+
+		days_remove = 90
+
+		cost = 25
+		
+		complete_effect = {
+			
+		}
+		remove_effect = {
+		
+			set_technology = { improved_ship_hull_heavy = 1 }
+			
+			if = {
+				limit = {
+					has_dlc = "Man the Guns"
+				}
+				create_equipment_variant = {
+					name = "Dauntless-Class Heavy Cruiser"
+					type = ship_hull_heavy_3
+					name_group = REB_BB_HISTORICAL
+					parent_version = 0
+					icon="GFX_ALD_improved_ship_hull_heavy_medium2"
+					modules = {
+						front_1_custom_slot = ship_heavy_battery_2
+						mid_1_custom_slot = ship_secondaries_1
+						mid_2_custom_slot = ship_heavy_battery_2
+						mid_3_custom_slot = ship_airplane_launcher_1
+						rear_1_custom_slot = ship_heavy_battery_2
+						
+						fixed_ship_battery_slot = ship_heavy_battery_2
+						fixed_ship_anti_air_slot = ship_anti_air_2
+						fixed_ship_fire_control_system_slot = ship_fire_control_system_2
+						fixed_ship_radar_slot = ship_radar_2
+						fixed_ship_engine_slot = heavy_ship_engine_3
+						fixed_ship_secondaries_slot = ship_secondaries_2
+						fixed_ship_armor_slot = ship_armor_bb_2
+					}
+				}
+				create_ship = {
+					type = ship_hull_heavy_3
+					equipment_variant = "Dauntless-Class Heavy Cruiser"
+					creator = ALD
+					name = "Dauntless"
+				}
+				create_ship = {
+					type = ship_hull_heavy_3
+					equipment_variant = "Dauntless-Class Heavy Cruiser"
+					creator = ALD
+					name = "Steadfast"
+				}
+				create_ship = {
+					type = ship_hull_heavy_3
+					equipment_variant = "Dauntless-Class Heavy Cruiser"
+					creator = ALD
+					name = "Fearless"
+				}
+			}
+			
+		}
+
+		ai_will_do = {
+			base = 90
+		}
+	}
+
+}
+
+REB_alliance_infiltrators_category = {
+
+	REB_bolster_infiltrators_1 = {
+	
+		name = REB_bolster_infiltrators
+		
+		allowed = {
+			tag = ALD
+		}
+		
+		visible = {
+			
+		}
+		
+		available = {
+			NOT = { has_country_flag = reb_upgrading_infiltrators_cd }
+		}
+		
+		cost = 100
+		
+		days_remove = 45
+		
+		fire_only_once = yes
+		
+		complete_effect = {
+			set_country_flag = { flag = reb_upgrading_infiltrators_cd value = 1 days = 45 }
+		}
+		
+		remove_effect = {
+			#move effect here for release
+			set_country_flag = reb_bolster_infiltrators_1
+			
+			add_units_to_division_template = {
+				template_name = "Infiltrators"
+				regiments = {
+					infiltrator = 0
+					infiltrator = 1
+				}
+			}
+		}
+	}
+	
+	REB_bolster_infiltrators_2 = {
+	
+		name = REB_bolster_infiltrators
+		
+		allowed = {
+			tag = ALD
+		}
+		
+		visible = {
+			has_country_flag = reb_bolster_infiltrators_1
+		}
+		
+		available = {
+			NOT = { has_country_flag = reb_upgrading_infiltrators_cd }
+		}
+		
+		cost = 125
+		
+		days_remove = 45
+		
+		fire_only_once = yes
+		
+		complete_effect = {
+			set_country_flag = { flag = reb_upgrading_infiltrators_cd value = 1 days = 45 }
+		}
+		
+		remove_effect = {
+			#move effect here for release
+			
+			add_units_to_division_template = {
+				template_name = "Infiltrators"
+				regiments = {
+					infiltrator = 0
+					infiltrator = 1
+				}
+			}
+		}
+	}
+	
+	REB_combat_self_sufficiency = {
+		
+		allowed = {
+			tag = ALD
+		}
+		
+		visible = {
+			
+		}
+		
+		available = {
+			has_tech = tech_logistics_company
+			NOT = { has_country_flag = reb_upgrading_infiltrators_cd }
+		}
+		
+		cost = 75
+		
+		days_remove = 30
+		
+		fire_only_once = yes
+		
+		complete_effect = {
+			set_country_flag = { flag = reb_upgrading_infiltrators_cd value = 1 days = 30 }
+		}
+		
+		remove_effect = {
+			#move effect here for release
+		
+			add_units_to_division_template = {
+				template_name = "Infiltrators"
+				support = {
+					logistics_company = 0
+				}
+			}
+		}
+	}
+	
+	REB_anti_tank_support_company = {
+		
+		allowed = {
+			tag = ALD
+		}
+		
+		visible = {
+			
+		}
+		
+		available = {
+			has_tech = interwar_antitank
+			NOT = { has_country_flag = reb_upgrading_infiltrators_cd }
+		}
+		
+		cost = 75
+		
+		days_remove = 30
+		
+		fire_only_once = yes
+		
+		complete_effect = {
+			set_country_flag = { flag = reb_upgrading_infiltrators_cd value = 1 days = 30 }
+		}
+		
+		remove_effect = {
+			#move effect here for release
+			
+			add_units_to_division_template = {
+				template_name = "Infiltrators"
+				support = {
+					anti_tank = 0
+				}
+			}
+		}
+	}
+	
+	REB_anti_air_support_company = {
+		
+		allowed = {
+			tag = ALD
+		}
+		
+		visible = {
+			
+		}
+		
+		available = {
+			has_tech = interwar_antiair
+			NOT = { has_country_flag = reb_upgrading_infiltrators_cd }
+		}
+		
+		cost = 75
+		
+		days_remove = 30
+		
+		fire_only_once = yes
+		
+		complete_effect = {
+			set_country_flag = { flag = reb_upgrading_infiltrators_cd value = 1 days = 30 }
+		}
+		
+		remove_effect = {
+			#move effect here for release
+			
+			add_units_to_division_template = {
+				template_name = "Infiltrators"
+				support = {
+					anti_air = 0
+				}
+			}
+		}
+	}
+}

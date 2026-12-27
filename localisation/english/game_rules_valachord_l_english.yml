@@ -1,0 +1,38 @@
+﻿l_english:
+ TIB_AI_BEHAVIOR:0 "@TIB Tibrin"
+ EMP_AI_BEHAVIOR:0 "@EMP Galactic Empire"
+ ALD_AI_BEHAVIOR:0 "@ALD Alderaan"
+ KOT_AI_BEHAVIOR:0 "@KOT Kota's Militia"
+ RYL_AI_BEHAVIOR:0 "@RYL Free Ryloth"
+ MND_AI_BEHAVIOR:0 "@MND Protectors of Concord Dawn"
+ CRD_AI_BEHAVIOR:0 "@CRD Concordia"
+ GRG_AI_BEHAVIOR:0 "@GRG Gargon"
+ KLV_AI_BEHAVIOR:0 "@KLV Kalevala"
+ KWN_AI_BEHAVIOR:0 "@KWN Krownest"
+ MDP_AI_BEHAVIOR:0 "@MDP Imperial Mandalore"
+ 
+ 
+ RULE_OPTION_IMPERIAL:0 "Imperial"
+ RULE_OPTION_IMPERIAL_AI_DESC:0 "The AI will work to align itself with the Galactic Empire."
+ RULE_OPTION_IMPERIAL_SAXON:0 "Imperial (Saxon)"
+ RULE_OPTION_IMPERIAL_SAXON_AI_DESC:0 "The AI will raise Tiber Saxon to leadership."
+ RULE_OPTION_IMPERIAL_TAKEL:0 "Imperial (Takel)"
+ RULE_OPTION_IMPERIAL_TAKEL_AI_DESC:0 "The AI will raise Grand Admiral Miltin Takel to leadership."
+ RULE_OPTION_IMPERIAL_SCREED:0 "Imperial (Screed)"
+ RULE_OPTION_IMPERIAL_SCREED_AI_DESC:0 "The AI will raise Admiral Terrinald Screed to leadership."
+ 
+ 
+ RULE_OPTION_REPUBLICAN:0 "Republican"
+ RULE_OPTION_REPUBLICAN_AI_DESC:0 "The AI will work to align itself with the Rebel Alliance."
+ RULE_OPTION_REPUBLICAN_COMMONWEALTH:0 "Republican (Commonwealth)"
+ RULE_OPTION_REPUBLICAN_COMMONWEALTH_AI_DESC:0 "The AI will establish an Outer Rim Commonwealth adjacent to the Rebel Alliance."
+ 
+ RULE_OPTION_RADICAL:0 "Radical"
+ RULE_OPTION_RADICAL_AI_DESC:0 "The AI will work to oppose the Galactic Empire at every turn."
+ 
+ RULE_OPTION_NEUTRAL:0 "Neutral"
+ RULE_OPTION_NEUTRAL_AI_DESC:0 "The AI will work to pursue their own interests."
+ RULE_OPTION_NEUTRAL_MAUL:0 "Neutral (Maul)"
+ RULE_OPTION_NEUTRAL_MAUL_AI_DESC:0 "The AI will invite Darth Maul to assume leadership."
+ RULE_OPTION_NEUTRAL_BEROYA:0 "Neutral (Beroya)"
+ RULE_OPTION_NEUTRAL_BEROYA_AI_DESC:0 "The AI will invite Nam Beroya to assume leadership."

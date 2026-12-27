@@ -1,0 +1,196 @@
+﻿capital = 157
+
+oob = "Hutts"
+
+if = {
+	limit = {
+		has_dlc = "Man the Guns"
+	}
+	set_naval_oob = "Hutt_MTG_Navy"
+	set_technology = {
+		basic_naval_mines = 1
+		submarine_mine_laying = 1
+		early_ship_hull_light = 1
+		basic_ship_hull_light = 1
+		early_ship_hull_submarine = 1
+		basic_ship_hull_submarine = 1
+		early_ship_hull_cruiser = 1
+		basic_battery = 1
+		basic_dp_light_battery = 1
+		basic_cruiser_armor_scheme = 1
+		basic_torpedo = 1
+		basic_depth_charges = 1
+		coastal_defense_ships = 1
+		mtg_transport = 1
+		sonar = 1
+		mtg_transport = 1
+		early_ship_hull_submarine = 1
+		bicycle_infantry = 1
+
+	}
+}
+
+
+set_politics = {
+	ruling_party = neutrality
+	elections_allowed = no
+}
+
+set_popularities = {
+	neutrality = 100
+}
+
+set_convoys = 164
+
+set_research_slots = 2
+
+set_stability = 0.75
+set_war_support = 0.26
+
+set_technology = {
+	infantry_weapons = 1
+	infantry_weapons1 = 1
+	gw_artillery = 1
+	interwar_antiair = 1
+	tech_recon = 1
+	tech_support = 1		
+	tech_engineers = 1
+	mtg_transport = 1	
+	camelry = 1
+	basic_train = 1
+}
+
+
+add_ideas = {
+	volunteer_only
+	HUT_boontana_hutta
+	HUT_primeval_fleet
+	black_market_economy
+}
+
+if = {
+	limit = {
+		OR = {
+			has_dlc = "Together for Victory"
+			has_dlc = "Man the Guns"
+		}
+	}
+	set_autonomy = {
+		target = DKJ
+		autonomous_state = autonomy_kajidic
+	}
+	set_autonomy = {
+		target = BKJ
+		autonomous_state = autonomy_kajidic
+	}
+	set_autonomy = {
+		target = AKJ
+		autonomous_state = autonomy_kajidic
+	}
+	set_autonomy = {
+		target = TOY
+		autonomous_state = autonomy_integrated_puppet
+		freedom_level = 0.05
+	}
+}
+
+####### Faction
+
+create_faction = Kajidic_Mahana
+
+add_to_faction = HUT
+add_to_faction = AKJ
+add_to_faction = BKJ
+add_to_faction = DKJ
+add_to_faction = TOY
+
+
+
+###### Characters
+
+#leaders
+recruit_character = HUT_hutt_council
+recruit_character = HUT_jabba_the_hutt
+recruit_character = HUT_marlo
+
+#admirals/generals
+recruit_character = HUT_ree_yees
+recruit_character = HUT_talbot
+recruit_character = HUT_launcu
+recruit_character = HUT_krrsantan
+recruit_character = HUT_dengar
+
+#advisors
+recruit_character = HUT_graballa_the_hutt
+recruit_character = HUT_pizza_the_hutt
+recruit_character = HUT_scorsese_the_hutt
+recruit_character = HUT_popara
+recruit_character = HUT_aruk
+recruit_character = HUT_durga
+recruit_character = HUT_vedo
+recruit_character = HUT_jool
+recruit_character = HUT_gorga
+#recruit_character = HUT_orko
+#recruit_character = HUT_golga
+
+#generics
+#recruit_character = HUT_smakk
+recruit_character = HUT_bekin_the_hutt
+recruit_character = HUT_rodger_the_hutt
+recruit_character = HUT_swegon_the_hutt
+recruit_character = HUT_parrul_the_hutt
+recruit_character = HUT_rochmoor_the_hutt
+
+
+if = {
+	limit = { has_dlc = "Man the Guns" }
+	
+	
+	create_equipment_variant = {
+		name = "Crusader Class"
+		type = ship_hull_light_1
+		name_group = HUT_DD_HISTORICAL #yabba
+		parent_version = 0
+		modules = {
+			fixed_ship_battery_slot = ship_light_battery_1
+			fixed_ship_anti_air_slot = ship_anti_air_1
+			fixed_ship_fire_control_system_slot = empty
+			fixed_ship_radar_slot = empty
+			fixed_ship_engine_slot = light_ship_engine_1
+			fixed_ship_torpedo_slot = empty
+			mid_1_custom_slot = empty
+			rear_1_custom_slot = empty
+		}
+	}
+	
+	create_equipment_variant = {
+		name = "Ubrikkian Class"
+		type = ship_hull_cruiser_1
+		name_group = HUT_C_HISTORICAL
+		parent_version = 0
+		modules = {
+			fixed_ship_battery_slot = ship_light_battery_1
+			fixed_ship_fire_control_system_slot = ship_fire_control_system_0
+			fixed_ship_radar_slot = empty
+			fixed_ship_engine_slot = cruiser_ship_engine_1
+			fixed_ship_armor_slot = ship_armor_cruiser_1
+			fixed_ship_secondaries_slot = empty
+			mid_1_custom_slot = empty
+			mid_2_custom_slot = empty
+			rear_1_custom_slot = empty
+		}
+	}
+	
+	create_equipment_variant = {
+		name = "YT-1300 Freighter"
+		type = ship_hull_submarine_1
+		name_group = HUT_SS_HISTORICAL
+		parent_version = 0
+		modules = {
+			fixed_ship_torpedo_slot = ship_torpedo_sub_1
+			fixed_ship_engine_slot = sub_ship_engine_1
+			rear_1_custom_slot = empty
+		}	
+	}
+	
+	}

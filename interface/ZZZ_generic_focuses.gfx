@@ -1,0 +1,582 @@
+spriteTypes = {
+	### IMPERIAL GENERIC ICONS ###
+	SpriteType = {
+		name = "GFX_goal_fund_tie_defences"
+		texturefile = "gfx/interface/goals/Fund_a_Defense_Tie_Sqaudron.png"
+	}
+	SpriteType = {
+		name = "GFX_goal_promote_reservists"
+		texturefile = "gfx/interface/goals/Promote_Reservists.png"
+	}
+	SpriteType = {
+		name = "GFX_goal_dismantle_stormtroopers"
+		texturefile = "gfx/interface/goals/Dismantle_the_Stormtrooper_Garrisons.png"
+	}
+	SpriteType = {
+		name = "GFX_goal_peace_and_freedom"
+		texturefile = "gfx/interface/goals/Peace_and_Freedom_to_Our_New_Nation.png"
+	}
+	SpriteType = {
+		name = "GFX_goal_tie_bombers"
+		texturefile = "gfx/interface/goals/Tie_Bomber_Effort.png"
+	}
+	SpriteType = {
+		name = "GFX_goal_supply_empire"
+		texturefile = "gfx/interface/goals/Supply_the_Empire.png"
+	}
+	SpriteType = {
+		name = "GFX_goal_imperial_shuttle"
+		texturefile = "gfx/interface/goals/Imperial_Shuttle.png"
+	}
+	SpriteType = {
+		name = "GFX_goal_oath_to_emperor"
+		texturefile = "gfx/interface/goals/Oath_to_the_Emperor.png"
+	}
+	SpriteType = {
+		name = "GFX_goal_farming"
+		texturefile = "gfx/interface/goals/Generic_Farming.png"
+	}
+	SpriteType = {
+		name = "GFX_goal_local_defensive_measures"
+		texturefile = "gfx/interface/goals/Local_Defensive_Measures.png"
+	}
+	SpriteType = {
+		name = "GFX_goal_imperial_tie_pilot"
+		texturefile = "gfx/interface/goals/Imperial_Tie_Pilot.png"
+	}
+	SpriteType = {
+		name = "GFX_goal_empire_dispatch_armor"
+		texturefile = "gfx/interface/goals/Dispatch_Armored_Units.png"
+	}
+	SpriteType = {
+		name = "GFX_goal_classify_aliens"
+		texturefile = "gfx/interface/goals/Classify_Aliens.png"
+	}
+	SpriteType = {
+		name = "GFX_goal_retrofit_civilian_works"
+		texturefile = "gfx/interface/goals/Retrofit_Civilian_Works.png"
+	}
+	SpriteType = {
+		name = "GFX_goal_storm_governor_palace"
+		texturefile = "gfx/interface/goals/Storm_the_Governors_Palace.png"
+	}
+	SpriteType = {
+		name = "GFX_goal_remove_imperial_insignias"
+		texturefile = "gfx/interface/goals/Remove_Imperial_Insignias.png"
+	}
+	SpriteType = {
+		name = "GFX_goal_officers_talking"
+		texturefile = "gfx/interface/goals/Officers_Talking.png"
+	}
+	SpriteType = {
+		name = "GFX_goal_imperial_regulars_flag_2"
+		texturefile = "gfx/interface/goals/Imperial_Regulars_Flag.png"
+	}
+	SpriteType = {
+		name = "GFX_goal_generic_cruiser2"
+		texturefile = "gfx/interface/goals/Generic_Crusier2.png"
+	}
+	SpriteType = {
+		name = "GFX_goal_generic_imperial_officer_salute"
+		texturefile = "gfx/interface/goals/Generic_Imperial_Officer_Salute.png"
+	}
+	SpriteType = {
+		name = "GFX_goal_generic_rebel_officer_salute"
+		texturefile = "gfx/interface/goals/Generic_Rebel_Officer_Salute.png"
+	}
+	SpriteType = {
+		name = "GFX_goal_generic_gonk"
+		texturefile = "gfx/interface/goals/Generic_Gonk_Droid.png"
+	}
+	SpriteType = {
+		name = "GFX_goal_luthen_generic"
+		texturefile = "gfx/interface/goals/Luthen_Generic.png"
+	}
+	SpriteType = {
+		name = "GFX_goal_generic_bunker_giant_ass_gun"
+		texturefile = "gfx/interface/goals/Generic_Bunker_GIANT_ASS_GUN.png"
+	}
+	SpriteType = {
+		name = "GFX_goal_generic_z95s"
+		texturefile = "gfx/interface/goals/Generic_Z95s.png"
+	}
+	SpriteType = {
+		name = "GFX_goal_generic_dewback"
+		texturefile = "gfx/interface/goals/Generic_Dewback.png"
+	}
+	SpriteType = {
+		name = "GFX_goal_generic_prox_mine"
+		texturefile = "gfx/interface/goals/Generic_Prox_Mine.png"
+	}
+	SpriteType = {
+		name = "GFX_goal_generic_project"
+		texturefile = "gfx/interface/goals/Generic_Project.png"
+	}
+	SpriteType = {
+		name = "GFX_goal_generic_joint_chiefs_table"
+		texturefile = "gfx/interface/goals/Generic_Joint_Chiefs_Table.png"
+	}
+	SpriteType = {
+		name = "GFX_goal_generic_af5_motorized"
+		texturefile = "gfx/interface/goals/Generic_A-F5_Motorized.png"
+	}
+	SpriteType = {
+		name = "GFX_goal_generic_military2"
+		texturefile = "gfx/interface/goals/Generic_Military2.png"
+	}
+	SpriteType = {
+		name = "GFX_goal_generic_pelta"
+		texturefile = "gfx/interface/goals/Generic_Pelta.png"
+	}
+	SpriteType = {
+		name = "GFX_goal_generic_imperial_crates"
+		texturefile = "gfx/interface/goals/Generic_Imperial_Crates1.png"
+	}
+	SpriteType = {
+        name = "GFX_goal_generic_artillery_republic"
+        texturefile = "gfx/interface/goals/Generic_Artillery_Republic.png"
+    }
+	SpriteType = {
+        name = "GFX_goal_generic_artillery_spma"
+        texturefile = "gfx/interface/goals/Generic_SPMA_Artillery.png"
+    }
+	SpriteType = {
+        name = "GFX_goal_generic_tx_occupier_tank"
+        texturefile = "gfx/interface/goals/Generic_TX_Occupier_Tank.png"
+    }
+	SpriteType = {
+        name = "GFX_goal_generic_itt"
+        texturefile = "gfx/interface/goals/Generic_ITT.png"
+    }
+	SpriteType = {
+        name = "GFX_goal_generic_decimator"
+        texturefile = "gfx/interface/goals/Generic_Decimator.png"
+    }
+		SpriteType = {
+        name = "GFX_goal_generic_mining_space_station"
+        texturefile = "gfx/interface/goals/Generic_Mining_Space_Station.png"
+    }
+	SpriteType = {
+        name = "GFX_goal_generic_vcx_100"
+        texturefile = "gfx/interface/goals/Generic_VCX-100.png"
+    }
+	SpriteType = {
+        name = "GFX_goal_generic_yt-1300"
+        texturefile = "gfx/interface/goals/Generic_YT-1300.png"
+    }
+	SpriteType = {
+        name = "GFX_goal_generic_anti-tank"
+        texturefile = "gfx/interface/goals/Generic_Anti-Tank.png"
+    }
+	SpriteType = {
+        name = "GFX_goal_generic_at_st"
+        texturefile = "gfx/interface/goals/Generic_AT-ST.png"
+    }
+	SpriteType = {
+        name = "GFX_goal_generic_v25_combat_speeder"
+        texturefile = "gfx/interface/goals/Generic_V-25_Combat_Speeder.png"
+    }
+	SpriteType = {
+        name = "GFX_goal_generic_artillery_at_dt"
+        texturefile = "gfx/interface/goals/Generic_AT-DT.png"
+    }
+	SpriteType = {
+        name = "GFX_goal_generic_base1"
+        texturefile = "gfx/interface/goals/base_icon.png"
+    }
+	SpriteType = {
+        name = "GFX_goal_generic_base2"
+        texturefile = "gfx/interface/goals/base_icon2.png"
+    }
+	SpriteType = {
+        name = "GFX_goal_generic_dockyard"
+        texturefile = "gfx/interface/goals/Generic Dockyard.png"
+    }
+	SpriteType = {
+        name = "GFX_goal_generic_drums"
+        texturefile = "gfx/interface/goals/Generic_Drum.png"
+    }
+	SpriteType = {
+        name = "GFX_goal_generic_bunkers"
+        texturefile = "gfx/interface/goals/Generic_Bunkers.png"
+    }
+	SpriteType = {
+        name = "GFX_goal_generic_refineries"
+        texturefile = "gfx/interface/goals/Generic Refineries.png"
+    }
+	SpriteType = {
+        name = "GFX_goal_generic_artillery_rebel"
+        texturefile = "gfx/interface/goals/Generic_Artillery_Rebel.png"
+    }
+	SpriteType = {
+        name = "GFX_goal_generic_squad_shield"
+        texturefile = "gfx/interface/goals/Generic_Squad_Shield.png"
+    }
+	SpriteType = {
+        name = "GFX_goal_generic_electrobinoculars"
+        texturefile = "gfx/interface/goals/Generic_Electrobinoculars.png"
+    }
+	SpriteType = {
+        name = "GFX_goal_generic_wrist_comms"
+        texturefile = "gfx/interface/goals/Generic_Wrist_Comms.png"
+    }
+	SpriteType = {
+        name = "GFX_goal_industry_factory1"
+        texturefile = "gfx/interface/goals/Industry_Factory1.png"
+    }
+	SpriteType = {
+        name = "GFX_goal_industry_wrench1"
+        texturefile = "gfx/interface/goals/Industry_Wrench1.png"
+    }
+	SpriteType = {
+        name = "GFX_goal_industry_empire_logo"
+        texturefile = "gfx/interface/goals/Industry_Empire.png"
+    }
+	SpriteType = {
+        name = "GFX_goal_industry_rebel_logo"
+        texturefile = "gfx/interface/goals/Industry_Rebel.png"
+    }
+	SpriteType = {
+        name = "GFX_goal_generic_datapad"
+        texturefile = "gfx/interface/goals/Generic_Datapad.png"
+    }
+	SpriteType = {
+        name = "GFX_goal_imperial_credits_handshake"
+        texturefile = "gfx/interface/goals/Imperial_Credits_Handshake.png"
+    }
+	SpriteType = {
+        name = "GFX_goal_generic_rebel_tactical_screen"
+        texturefile = "gfx/interface/goals/Generic_Rebel_Tactical_Screen.png"
+    }
+	SpriteType = {
+        name = "GFX_goal_generic_blood_oath"
+        texturefile = "gfx/interface/goals/Generic_ValaBlood_Oath.png"
+    }
+	SpriteType = {
+		name = "GFX_goal_generic_credits"
+		texturefile = "gfx/interface/goals/Generic_Credits.png"
+	}
+	SpriteType = {
+		name = "GFX_goal_generic_swords"
+		texturefile = "gfx/interface/goals/Generic_Swords.png"
+	}
+	SpriteType = {
+		name = "GFX_goal_generic_golden_dice"
+		texturefile = "gfx/interface/goals/Golden_Dice.png"
+	}
+	SpriteType = {
+		name = "GFX_goal_generic_stormtrooper_finest"
+		texturefile = "gfx/interface/goals/Generic_Stormtrooper_Finest.png"
+	}
+	SpriteType = {
+		name = "GFX_goal_generic_isd_1"
+		texturefile = "gfx/interface/goals/Generic_ISD_1.png"
+	}
+	SpriteType = {
+		name = "GFX_goal_generic_bothan_cruiser_steal"
+		texturefile = "gfx/interface/goals/Generic_Bothan_Cruiser_Yonk.png"
+	}
+	SpriteType = {
+		name = "GFX_goal_generic_bothan_cruiser"
+		texturefile = "gfx/interface/goals/Generic_Bothan_Cruiser.png"
+	}
+	SpriteType = {
+		name = "GFX_goal_generic_rogue_shadow"
+		texturefile = "gfx/interface/goals/Generic_Rogue_Shadow.png"
+	}
+	SpriteType = {
+		name = "GFX_goal_generic_atrt"
+		texturefile = "gfx/interface/goals/Generic_ATRT.png"
+	}
+	SpriteType = {
+		name = "GFX_goal_generic_gozanti"
+		texturefile = "gfx/interface/goals/Generic_Gozanti.png"
+	}
+	SpriteType = {
+		name = "GFX_goal_generic_gozanti_carrier"
+		texturefile = "gfx/interface/goals/Generic_Gozanti_Carrier.png"
+	}	
+	SpriteType = {
+		name = "GFX_goal_generic_galdiator"
+		texturefile = "gfx/interface/goals/Generic_Galdiator.png"
+	}
+	SpriteType = {
+		name = "GFX_goal_generic_mk1_assault_frigate"
+		texturefile = "gfx/interface/goals/Generic_MK1_Assault_Frigate.png"
+	}
+	SpriteType = {
+		name = "GFX_goal_generic_raider_class"
+		texturefile = "gfx/interface/goals/Generic_Raider_Class_Corvette.png"
+	}
+	SpriteType = {
+		name = "GFX_goal_generic_quarren_corvette"
+		texturefile = "gfx/interface/goals/Generic_Quarren_Corvette.png"
+	}
+	SpriteType = {
+		name = "GFX_goal_generic_imperial_nebulon"
+		texturefile = "gfx/interface/goals/Generic_Imperial_Nebulon.png"
+	}
+	SpriteType = {
+		name = "GFX_goal_generic_juggernaut"
+		texturefile = "gfx/interface/goals/Generic_Juggernaut.png"
+	}
+	SpriteType = {
+		name = "GFX_goal_generic_yt2400"
+		texturefile = "gfx/interface/goals/Generic_YT2400.png"
+	}
+	SpriteType = {
+		name = "GFX_goal_generic_camtono"
+		texturefile = "gfx/interface/goals/Generic_Camtono.png"
+	}
+	SpriteType = {
+        name = "GFX_goal_generic_hands_together"
+        texturefile = "gfx/interface/goals/Generic_Hands_Together.png"
+    }
+	SpriteType = {
+        name = "GFX_goal_generic_space_mine"
+        texturefile = "gfx/interface/goals/Generic_Space_Mine.png"
+    }
+	SpriteType = {
+        name = "GFX_goal_generic_seismic_charge"
+        texturefile = "gfx/interface/goals/Generic_Seismic_Charge.png"
+    }
+	SpriteType = {
+		name = "GFX_goal_generic_ISD2"
+		texturefile = "gfx/interface/goals/Generic_ISD_2.png"
+	}
+	SpriteType = {
+		name = "GFX_goal_generic_turbolaser_tower"
+		texturefile = "gfx/interface/goals/Generic_Turbolaser_Tower.png"
+	}
+	SpriteType = {
+		name = "GFX_goal_generic_imperial_battle_officer"
+		texturefile = "gfx/interface/goals/Generic_Imperial_Battle_Officer.png"
+	}
+	SpriteType = {
+		name = "GFX_goal_generic_tie_bomber_prceision_bombing"
+		texturefile = "gfx/interface/goals/Tie_Bomber_Precision_Bombing.png"
+	}
+	SpriteType = {
+		name = "GFX_goal_generic_tie_wing_rack"
+		texturefile = "gfx/interface/goals/Tie_Wing_Rack.png"
+	}
+	SpriteType = {
+        name = "GFX_goal_generic_refugees"
+        texturefile = "gfx/interface/goals/Generic_Refugees.png"
+    }
+	SpriteType = {
+		name = "GFX_goal_generic_split_necklace"
+		texturefile = "gfx/interface/goals/Generic_Split_Necklace.png"
+	}
+	SpriteType = {
+		name = "GFX_goal_generic_stormtroopers1"
+		texturefile = "gfx/interface/goals/Generic_Stormtroopers1.png"
+	}
+	SpriteType = {
+		name = "GFX_goal_generic_mining_droid"
+		texturefile = "gfx/interface/goals/generic_mining_Droid.png"
+	}	
+	SpriteType = {
+		name = "GFX_goal_generic_senator1"
+		texturefile = "gfx/interface/goals/Generic_Senator1.png"
+	}	
+	SpriteType = {
+		name = "GFX_goal_generic_arc170"
+		texturefile = "gfx/interface/goals/Generic_Arc170.png"
+	}	
+	SpriteType = {
+		name = "GFX_goal_generic_dreadnought_fleet"
+		texturefile = "gfx/interface/goals/Generic_Dreadnought_Fleet.png"
+	}			
+	SpriteType = {
+		name = "GFX_goal_generic_rebel_barracks"
+		texturefile = "gfx/interface/goals/rebel_barracks.png"
+	}		
+	SpriteType = {
+		name = "GFX_goal_generic_yv865"
+		texturefile = "gfx/interface/goals/Generic_YV865_Freighter.png"
+	}					
+	SpriteType = {
+		name = "GFX_goal_generic_t47_speeder"
+		texturefile = "gfx/interface/goals/Generic_t47.png"
+	}	
+	SpriteType = {
+		name = "GFX_goal_generic_v35_speeder"
+		texturefile = "gfx/interface/goals/Generic_V35_Speeder.png"
+	}	
+	SpriteType = {
+		name = "GFX_goal_generic_escape_pod"
+		texturefile = "gfx/interface/goals/Generic_Escape_Pod.png"
+	}	
+
+	### WAR FOCUSES ###
+
+	SpriteType = {
+        name = "GFX_goal_war_empire_and_rebels"
+        texturefile = "gfx/interface/goals/war_empire_and_rebels.png"
+    }
+	SpriteType = {
+        name = "GFX_goal_war_rebels"
+        texturefile = "gfx/interface/goals/war_rebels.png"
+    }
+	SpriteType = {
+		name = "GFX_goal_war_empire"
+		texturefile = "gfx/interface/goals/war_empire.png"
+	}
+	SpriteType = {
+		name = "GFX_goal_war_batonn"
+		texturefile = "gfx/interface/goals/War_Batonn.png"
+	}
+	SpriteType = {
+		name = "GFX_goal_war_black_sun"
+		texturefile = "gfx/interface/goals/war_black_sun.png"
+	}
+	SpriteType = {
+		name = "GFX_goal_war_serenno"
+		texturefile = "gfx/interface/goals/war_serenno.png"
+	}
+	SpriteType = {
+		name = "GFX_goal_war_yinchorr"
+		texturefile = "gfx/interface/goals/war_yinchorr.png"
+	}
+	SpriteType = {
+		name = "GFX_goal_war_shutorun"
+		texturefile = "gfx/interface/goals/war_shu_torun.png"
+	}	
+	SpriteType = {
+		name = "GFX_goal_war_naboo"
+		texturefile = "gfx/interface/goals/war_naboo.png"
+	}	
+	SpriteType = {
+		name = "GFX_goal_war_wildspace"
+		texturefile = "gfx/interface/goals/war_wildspace.png"
+	}	
+
+	### OLD ONES ###
+
+	SpriteType = {
+		name = "GFX_goal_partisans_wargoal"
+		texturefile = "gfx/interface/goals/Partisans_Wargoal.png"
+	}
+
+	### BEFRIEND FOCUSES ###
+
+	SpriteType = {
+        name = "GFX_goal_befriend_tibrin"
+        texturefile = "gfx/interface/goals/Befriend_Tibrin.png"
+    }
+	SpriteType = {
+        name = "GFX_goal_befriend_empire"
+        texturefile = "gfx/interface/goals/Befriend_Empire.png"
+    }
+	SpriteType = {
+		name = "GFX_goal_befriend_savareen"
+		texturefile = "gfx/interface/goals/Befriend_Savareen.png"
+	}
+	SpriteType = {
+		name = "GFX_goal_befriend_mimban"
+		texturefile = "gfx/interface/goals/Befriend_Mimban.png"
+	}
+	SpriteType = {
+		name = "GFX_goal_befriend_alderaan"
+		texturefile = "gfx/interface/goals/Befriend_Alderaan.png"
+	}
+	SpriteType = {
+		name = "GFX_goal_befriend_phoenix"
+		texturefile = "gfx/interface/goals/Befriend_PhoenixCell.png"
+	}	
+	SpriteType = {
+		name = "GFX_goal_befriend_hapans"
+		texturefile = "gfx/interface/goals/Befriend_Hapans.png"
+	}
+	SpriteType = {
+		name = "GFX_goal_befriend_jabiim"
+		texturefile = "gfx/interface/goals/Befriend_Jabiim.png"
+	}
+	SpriteType = {
+		name = "GFX_goal_befriend_umbara"
+		texturefile = "gfx/interface/goals/Befriend_Umbara.png"
+	}	
+	SpriteType = {
+		name = "GFX_goal_befriend_malastare"
+		texturefile = "gfx/interface/goals/Befriend_Malastare.png"
+	}
+	SpriteType = {
+		name = "GFX_goal_befriend_bakura"
+		texturefile = "gfx/interface/goals/Befriend_Bakura.png"
+	}
+	SpriteType = {
+		name = "GFX_goal_befriend_ryloth"
+		texturefile = "gfx/interface/goals/Befriend_Ryloth.png"
+	}
+	SpriteType = {
+		name = "GFX_goal_befriend_kashyyykresistance"
+		texturefile = "gfx/interface/goals/Befriend_KashyyykResistance.png"
+	}	
+	SpriteType = {
+		name = "GFX_goal_befriend_hutts"
+		texturefile = "gfx/interface/goals/Befriend_Hutts.png"
+	}
+	SpriteType = {
+		name = "GFX_goal_befriend_mon_cala"
+		texturefile = "gfx/interface/goals/Befriend_Mon_Cala.png"
+	}
+	SpriteType = {
+		name = "GFX_goal_befriend_utapau"
+		texturefile = "gfx/interface/goals/Befriend_Utapau.png"
+	}
+	SpriteType = {
+		name = "GFX_goal_befriend_bothawui"
+		texturefile = "gfx/interface/goals/Befriend_Bothawui.png"
+	}
+	SpriteType = {
+		name = "GFX_goal_befriend_azzameen"
+		texturefile = "gfx/interface/goals/Befriend_Azzameen.png"
+	}
+	SpriteType = {
+		name = "GFX_goal_befriend_merchant_guild"
+		texturefile = "gfx/interface/goals/Befriend_Merchant_Guild.png"
+	}
+	SpriteType = {
+		name = "GFX_goal_befriend_naboo"
+		texturefile = "gfx/interface/goals/Befriend_Naboo.png"
+	}
+
+	##########################
+	### CONTINUOUS FOCUSES ###
+	##########################	
+
+		SpriteType = {
+        name = "GFX_goal_continuous_naval_productionsw"
+        texturefile = "gfx/interface/goals/goal_continuous_naval_productionsw.png"
+    }
+		SpriteType = {
+        name = "GFX_goal_continuous_air_productionsw"
+        texturefile = "gfx/interface/goals/goal_continuous_air_productionsw.png"
+    }
+		SpriteType = {
+        name = "GFX_goal_continuous_non_factory_constructsw"
+        texturefile = "gfx/interface/goals/goal_continuous_non_factory_constructsw.png"
+    }
+		SpriteType = {
+        name = "GFX_goal_continuous_reduce_training_timesw"
+        texturefile = "gfx/interface/goals/goal_continuous_reduce_training_timesw.png"
+    }
+		SpriteType = {
+        name = "GFX_goal_continuous_repairmentssw"
+        texturefile = "gfx/interface/goals/goal_continuous_repairmentssw.png"
+    }
+		SpriteType = {
+        name = "GFX_goal_continuous_researchsw"
+        texturefile = "gfx/interface/goals/goal_continuous_researchsw.png"
+    }
+		SpriteType = {
+        name = "GFX_goal_continuous_suppressionsw"
+        texturefile = "gfx/interface/goals/goal_continuous_suppressionsw.png"
+    }
+		SpriteType = {
+        name = "GFX_goal_continuous_restrict_freedomsw"
+        texturefile = "gfx/interface/goals/goal_continuous_restrict_freedomsw.png"
+    }
+	
+}

@@ -1,0 +1,16 @@
+parliament_gui_decision_category = {
+	icon = GFX_Decision_Category_Icon_Senate
+
+	# picture = 
+
+	allowed = { always = no }
+	
+	visible = {
+
+	}
+
+	priority = 1000
+
+	scripted_gui = parliament_gui
+	visible_when_empty = yes
+}

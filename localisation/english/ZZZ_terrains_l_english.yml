@@ -1,0 +1,13 @@
+﻿l_english:
+ water_gravity_well:0 "Gravity Wells"
+ water_gravity_well_desc:0 "§LCommonly known as black holes, gravity wells endanger all operations in this sector.§!"
+ lava_flats:0 "Lava Flats"
+ lava_flats_desc:0 "§LMagma pools and basalt plateaus are no place to fight.§!" 
+ volcanic_range:0 "Volcanic Range"
+ volcanic_range_desc:0 "§LIt's getting hot in here!§!"
+ ocean:0 "Planetary Orbit"
+ ocean_desc:0 "§LOperating within a planet's sector is as safe as it gets.§!"
+ water_shallow_sea:0 "Hyperspace Lane"
+ water_shallow_sea_desc:0 "§LWinding much of the galaxy's length, hyperspace lanes allow for rapid, safe travel.§!"
+ water_deep_ocean:0 "Space"
+ water_deep_ocean_desc:0 "§LOutside the security of a hyperspace lane, realspace is the primary means of short-range travel.§!"

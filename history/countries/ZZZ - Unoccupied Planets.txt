@@ -1,0 +1,410 @@
+capital = 17
+
+set_politics = {
+	ruling_party = neutrality
+	last_election = "992.3.5"
+	election_frequency = 48
+	elections_allowed = no
+}
+
+set_popularities = {
+	neutrality = 100
+}
+
+set_convoys = 0
+
+set_research_slots = 0
+
+set_stability = 0
+set_war_support = 0
+
+add_ideas = {
+	disarmed_nation
+	closed_economy
+	undisturbed_isolation
+	unclaimed_territories
+}
+
+set_country_flag = unclaimed_territories
+
+recruit_character = ZZZ_unclaimed_territories
+recruit_character = ZZZ_crewmate_council
+
+if = {
+	limit = {
+		has_dlc = "Man the Guns"
+	}
+	#set_naval_oob = "Alderaan_MTG_Navy"
+	set_technology = {
+		early_ship_hull_light = 1
+		basic_ship_hull_light = 1
+		improved_ship_hull_light = 1
+		advanced_ship_hull_light = 1
+		smoke_generator = 1
+		basic_depth_charges = 1
+		improved_depth_charges = 1
+		advanced_depth_charges = 1
+		modern_depth_charges = 1
+		sonar = 1
+		improved_sonar = 1
+		
+		early_ship_hull_cruiser = 1
+		basic_ship_hull_cruiser = 1
+		improved_ship_hull_cruiser = 1
+		advanced_ship_hull_cruiser = 1
+		improved_airplane_launcher = 1
+		
+		basic_cruiser_armor_scheme = 1
+		basic_heavy_armor_scheme = 1
+		improved_heavy_armor_scheme = 1
+		
+		early_ship_hull_heavy = 1
+		basic_ship_hull_heavy = 1
+		ship_hull_super_heavy = 1
+		improved_ship_hull_heavy = 1
+		advanced_ship_hull_heavy = 1
+		
+		
+		early_ship_hull_submarine = 1
+		basic_ship_hull_submarine = 1
+		improved_ship_hull_submarine = 1
+		advanced_ship_hull_submarine = 1
+		basic_submarine_snorkel = 1
+		improved_submarine_snorkel = 1
+		
+		
+		basic_battery = 1
+		basic_light_battery = 1
+		improved_light_battery = 1
+		advanced_light_battery = 1
+		basic_dp_light_battery = 1
+		improved_dp_light_battery = 1
+		advanced_dp_light_battery = 1
+		basic_medium_battery = 1
+		improved_medium_battery = 1
+		advanced_medium_battery = 1
+		basic_dp_medium_battery = 1
+		basic_heavy_battery = 1
+		improved_heavy_battery = 1
+		advanced_heavy_battery = 1
+		
+		basic_torpedo = 1
+		improved_ship_torpedo_launcher = 1
+		advanced_ship_torpedo_launcher = 1
+		modern_ship_torpedo_launcher = 1
+		
+		mtg_transport = 1
+		
+		basic_naval_mines = 1
+		submarine_mine_laying = 1
+		airdrop_mines = 1
+		airsweep_mines_bba = 1
+		
+		coastal_defense_ships = 1
+	}
+}
+
+create_equipment_variant = {
+	name = "Immunity Class"
+	type = ship_hull_heavy_2
+	allow_without_tech = yes
+	parent_version = 0
+	modules = {
+		fixed_ship_battery_slot = ship_heavy_battery_1
+		fixed_ship_anti_air_slot = ship_anti_air_2
+		fixed_ship_fire_control_system_slot = ship_fire_control_system_0
+		fixed_ship_radar_slot = ship_radar_1
+		fixed_ship_engine_slot = heavy_ship_engine_2
+		fixed_ship_secondaries_slot = dp_ship_secondaries_2
+		fixed_ship_armor_slot = ship_armor_bc_2
+		front_1_custom_slot = empty
+		mid_1_custom_slot = capital_ship_hangar
+		mid_2_custom_slot = capital_ship_hangar
+		rear_1_custom_slot = empty
+	}
+}
+create_equipment_variant = {
+	name = "FarStar Class"
+	type = ship_hull_heavy_1
+	allow_without_tech = yes
+	parent_version = 0
+	modules = {
+		fixed_ship_battery_slot = ship_heavy_battery_1
+		fixed_ship_anti_air_slot = ship_anti_air_1
+		fixed_ship_fire_control_system_slot = ship_fire_control_system_0
+		fixed_ship_radar_slot = ship_radar_1
+		fixed_ship_engine_slot = heavy_ship_engine_1
+		fixed_ship_secondaries_slot = dp_ship_secondaries_1
+		fixed_ship_armor_slot = ship_armor_bc_1
+		front_1_custom_slot = empty
+		mid_1_custom_slot = capital_ship_hangar
+		mid_2_custom_slot = capital_ship_hangar
+		rear_1_custom_slot = empty
+	}
+}
+create_equipment_variant = {
+	name = "Quark Star Class"
+	type = ship_hull_cruiser_4
+	parent_version = 1
+	modules = {
+		fixed_ship_battery_slot = ship_medium_battery_2
+		fixed_ship_anti_air_slot = ship_anti_air_1
+		fixed_ship_fire_control_system_slot = ship_fire_control_system_2
+		fixed_ship_radar_slot = ship_radar_1
+		fixed_ship_engine_slot = cruiser_ship_engine_2
+		fixed_ship_armor_slot = ship_armor_cruiser_1
+		fixed_ship_secondaries_slot = dp_ship_secondaries_1
+		mid_1_custom_slot = ship_medium_battery_2
+		mid_2_custom_slot = ship_torpedo_2
+		rear_1_custom_slot = ship_airplane_launcher_1
+	}
+}
+
+create_equipment_variant = {
+	name = "Bellicose"
+	type = ship_hull_cruiser_3
+	parent_version = 1
+	modules = {
+		fixed_ship_battery_slot = ship_medium_battery_3
+		fixed_ship_anti_air_slot = ship_anti_air_2
+		fixed_ship_fire_control_system_slot = ship_fire_control_system_0
+		fixed_ship_radar_slot = ship_radar_3
+		fixed_ship_engine_slot = cruiser_ship_engine_3
+		fixed_ship_armor_slot = ship_armor_cruiser_3
+		fixed_ship_secondaries_slot = dp_ship_secondaries_3
+		mid_1_custom_slot = ship_medium_battery_3
+		mid_2_custom_slot = ship_torpedo_3
+		rear_1_custom_slot = ship_airplane_launcher_2
+	}
+}
+
+create_equipment_variant = {
+	name = "Rebel One"
+	type = ship_hull_heavy_3
+	parent_version = 0
+	modules = {
+		fixed_ship_battery_slot = ship_heavy_battery_3
+		fixed_ship_anti_air_slot = ship_anti_air_3
+		fixed_ship_fire_control_system_slot = ship_fire_control_system_3
+		fixed_ship_radar_slot = ship_radar_3
+		fixed_ship_engine_slot = heavy_ship_engine_3
+		fixed_ship_secondaries_slot = dp_ship_secondaries_3
+		fixed_ship_armor_slot = ship_armor_bc_3
+		front_1_custom_slot = ship_anti_air_3
+		mid_1_custom_slot = ship_airplane_launcher_2
+		mid_2_custom_slot = dp_ship_secondaries_3
+		rear_1_custom_slot = ship_heavy_battery_3
+	}
+}
+create_equipment_variant = {
+	name = "Hammerhead Corvette"
+	type = ship_hull_light_2
+	parent_version = 0
+	modules = {
+		fixed_ship_battery_slot = ship_light_battery_2
+		fixed_ship_anti_air_slot = ship_anti_air_1
+		fixed_ship_fire_control_system_slot = ship_fire_control_system_0
+		fixed_ship_radar_slot = ship_sonar_1
+		fixed_ship_engine_slot = light_ship_engine_2
+		fixed_ship_torpedo_slot = ship_torpedo_1
+		mid_1_custom_slot = ship_torpedo_1
+		rear_1_custom_slot = ship_depth_charge_1
+	}
+}
+create_equipment_variant = {
+	name = "CR90"
+	type = ship_hull_light_3
+	parent_version = 0
+	modules = {
+		fixed_ship_battery_slot = ship_light_battery_3
+		fixed_ship_anti_air_slot = ship_anti_air_2
+		fixed_ship_fire_control_system_slot = ship_fire_control_system_0
+		fixed_ship_radar_slot = ship_sonar_2
+		fixed_ship_engine_slot = light_ship_engine_3
+		fixed_ship_torpedo_slot = ship_torpedo_3
+		mid_1_custom_slot = ship_torpedo_2
+		rear_1_custom_slot = ship_depth_charge_2
+	}
+}
+
+create_equipment_variant = {
+	name = "Corellian Corvette"
+	type = ship_hull_light_3
+	name_group = ALD_DD_HISTORICAL
+	modules = {
+		fixed_ship_battery_slot = dp_light_battery_2
+		fixed_ship_anti_air_slot = ship_anti_air_1
+		fixed_ship_fire_control_system_slot = ship_fire_control_system_0
+		fixed_ship_radar_slot = ship_sonar_2
+		fixed_ship_engine_slot = light_ship_engine_2
+		fixed_ship_torpedo_slot = ship_torpedo_1
+		front_1_custom_slot = empty
+		mid_1_custom_slot = ship_torpedo_2
+		rear_1_custom_slot = ship_depth_charge_2
+	}
+}
+
+create_equipment_variant = {
+	name = "Nebulon-B Light Cruiser"
+	type = ship_hull_cruiser_3
+	parent_version = 0
+	modules = {
+		front_1_custom_slot = ship_light_medium_battery_3
+		mid_1_custom_slot = ship_torpedo_2
+		mid_2_custom_slot = dp_ship_secondaries_2
+		rear_1_custom_slot = ship_anti_air_3
+		rear_2_custom_slot = ship_airplane_launcher_2
+		fixed_ship_battery_slot = ship_light_medium_battery_3
+		fixed_ship_anti_air_slot = ship_anti_air_3
+		fixed_ship_fire_control_system_slot = ship_fire_control_system_1
+		fixed_ship_radar_slot = ship_sonar_1
+		fixed_ship_engine_slot = cruiser_ship_engine_3
+		fixed_ship_secondaries_slot = dp_ship_secondaries_2
+		fixed_ship_armor_slot = ship_armor_cruiser_3
+	}
+}
+create_equipment_variant = {
+	name = "Interdictor-Class"
+	type = ship_hull_cruiser_3
+	icon = GFX_interdictor
+	parent_version = 0
+	modules = {
+		fixed_ship_battery_slot = ship_light_medium_battery_2
+		fixed_ship_fire_control_system_slot = ship_fire_control_system_2
+		fixed_ship_radar_slot = interdiction_capability
+		fixed_ship_engine_slot = cruiser_ship_engine_2
+		fixed_ship_armor_slot = ship_armor_cruiser_2
+		fixed_ship_secondaries_slot = dp_ship_secondaries_1
+		mid_1_custom_slot = empty
+		mid_2_custom_slot = empty
+		rear_1_custom_slot = empty
+	}
+}
+create_equipment_variant = {
+	name = "Dreadnought Cruiser"
+	type = ship_hull_light_3
+	name_group = ALD_BB_HISTORICAL
+	parent_version = 0
+	modules = {
+		fixed_ship_battery_slot = ship_light_battery_2
+		fixed_ship_anti_air_slot = ship_anti_air_1
+		fixed_ship_fire_control_system_slot = ship_fire_control_system_0
+		fixed_ship_radar_slot = ship_sonar_1
+		fixed_ship_engine_slot = light_ship_engine_2
+		fixed_ship_torpedo_slot = ship_torpedo_1
+		mid_1_custom_slot = ship_torpedo_1
+		rear_1_custom_slot = ship_depth_charge_1
+	}
+}
+
+create_equipment_variant = {
+	name = "YT-1300"
+	type = ship_hull_submarine_1
+	name_group = ALD_SS_HISTORICAL
+	parent_version = 0
+	modules = {
+		fixed_ship_torpedo_slot = ship_torpedo_sub_2
+		fixed_ship_engine_slot = sub_ship_engine_2
+		rear_1_custom_slot = empty
+	}
+}
+
+create_equipment_variant = {
+	name = "MC40A Light Cruiser"
+	type = ship_hull_light_4
+	icon = "GFX_ALD_advanced_ship_hull_light_medium"
+	model = "REB_destroyer_entity"
+	parent_version = 0
+	modules = {
+		fixed_ship_battery_slot = ship_light_battery_2
+		fixed_ship_anti_air_slot = ship_anti_air_1
+		fixed_ship_fire_control_system_slot = ship_fire_control_system_0
+		fixed_ship_radar_slot = ship_sonar_1
+		fixed_ship_engine_slot = light_ship_engine_2
+		fixed_ship_torpedo_slot = ship_torpedo_1
+		mid_1_custom_slot = ship_torpedo_1
+		rear_1_custom_slot = ship_depth_charge_1
+	}
+}
+create_equipment_variant = {
+	name = "MC75 Star Cruiser"
+	type = ship_hull_heavy_2
+	icon = "GFX_ALD_improved_ship_hull_heavy_medium"
+	model = "REB_battleship_0_entity"
+	parent_version = 0
+	modules = {
+		fixed_ship_battery_slot = ship_heavy_battery_2
+		fixed_ship_anti_air_slot = ship_anti_air_2
+		fixed_ship_fire_control_system_slot = ship_fire_control_system_2
+		fixed_ship_radar_slot = ship_radar_2
+		fixed_ship_engine_slot = heavy_ship_engine_2
+		fixed_ship_secondaries_slot = dp_ship_secondaries_1
+		fixed_ship_armor_slot = ship_armor_bb_2
+		front_1_custom_slot = ship_anti_air_2
+		mid_1_custom_slot = ship_airplane_launcher_1
+		mid_2_custom_slot = ship_airplane_launcher_1
+		rear_1_custom_slot = ship_heavy_battery_2
+	}
+}
+create_equipment_variant = {
+	name = "MC80b Star Cruiser"
+	type = ship_hull_heavy_3
+	icon = "GFX_ALD_improved_ship_hull_heavy_medium"
+	model = "REB_battleship_1_entity"
+	parent_version = 0
+	modules = {
+		fixed_ship_battery_slot = ship_heavy_battery_3
+		fixed_ship_anti_air_slot = ship_anti_air_3
+		fixed_ship_fire_control_system_slot = ship_fire_control_system_3
+		fixed_ship_radar_slot = ship_radar_3
+		fixed_ship_engine_slot = heavy_ship_engine_3
+		fixed_ship_secondaries_slot = dp_ship_secondaries_2
+		fixed_ship_armor_slot = ship_armor_bb_1
+		front_1_custom_slot = ship_anti_air_3
+		mid_1_custom_slot = ship_airplane_launcher_2
+		mid_2_custom_slot = ship_airplane_launcher_2
+		rear_1_custom_slot = ship_heavy_battery_3
+	}
+}
+create_equipment_variant = {
+	name = "MC80 Home One"
+	type = ship_hull_heavy_4
+	icon = "GFX_ALD_advanced_ship_hull_heavy_medium"
+	model = "REB_battleship_1_entity"
+	parent_version = 0
+	modules = {
+		fixed_ship_battery_slot = ship_heavy_battery_3
+		fixed_ship_anti_air_slot = ship_anti_air_2
+		fixed_ship_fire_control_system_slot = ship_fire_control_system_2
+		fixed_ship_radar_slot = ship_radar_2
+		fixed_ship_engine_slot = heavy_ship_engine_4
+		fixed_ship_secondaries_slot = dp_ship_secondaries_1
+		fixed_ship_armor_slot = ship_armor_bb_2
+		front_1_custom_slot = empty
+		mid_1_custom_slot = ship_airplane_launcher_1
+		mid_2_custom_slot = ship_airplane_launcher_1
+		rear_1_custom_slot = ship_heavy_battery_3
+	}
+}
+
+create_equipment_variant = {
+	name = "Imperial Class"
+	type = ship_hull_heavy_2
+	name_group = EMP_BB_HISTORICAL
+	icon = "GFX_imperial_2d_basic_ship_hull_heavy_medium"
+	model = "EMP_battleship_entity"
+	parent_version = 0
+	modules = {
+		fixed_ship_battery_slot = ship_heavy_battery_2
+		fixed_ship_anti_air_slot = ship_anti_air_1
+		fixed_ship_fire_control_system_slot = ship_fire_control_system_1
+		fixed_ship_radar_slot = empty
+		fixed_ship_engine_slot = heavy_ship_engine_1
+		fixed_ship_secondaries_slot = ship_secondaries_1
+		fixed_ship_armor_slot = ship_armor_bb_1
+		front_1_custom_slot = ship_heavy_battery_2
+		mid_1_custom_slot = ship_airplane_launcher_1
+		mid_2_custom_slot = ship_secondaries_1
+		rear_1_custom_slot = ship_heavy_battery_2
+	}
+}
