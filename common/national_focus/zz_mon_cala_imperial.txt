@@ -462,6 +462,8 @@ focus_tree = {
 				limit = { NOT = { has_template = "Dac Ocean Marines" } }
 				division_template = {
 					name = "Dac Ocean Marines"
+					is_locked = yes
+					division_cap = 4
 					regiments = {
 						mon_cala_marine = { x = 0 y = 0 }
 						mon_cala_marine = { x = 0 y = 1 }
@@ -485,6 +487,8 @@ focus_tree = {
 					count = 4
 				}
 			}
+			custom_effect_tooltip = MON_ocean_marines_tt
+			hidden_effect = { set_technology = { mon_cala_marines_tech = 0 popup = no } }
 		}
 	}
 
@@ -1584,6 +1588,18 @@ focus_tree = {
 				}
 			}
 			add_ideas = MON_direct_rule
+			random_owned_controlled_state = {
+				limit = {
+					is_core_of = MON
+					NOT = { state = 239 }
+				}
+				add_extra_state_shared_building_slots = 2
+				add_building_construction = {
+					type = arms_factory
+					level = 2
+					instant_build = yes
+				}
+			}
 		}
 	}
 
@@ -1671,6 +1687,19 @@ focus_tree = {
 					instant_build = yes
 				}
 			}
+			random_owned_controlled_state = {
+				limit = {
+					is_core_of = MON
+					NOT = { state = 239 }
+					is_coastal = yes
+				}
+				add_extra_state_shared_building_slots = 2
+				add_building_construction = {
+					type = dockyard
+					level = 2
+					instant_build = yes
+				}
+			}
 			add_tech_bonus = { name = MON_kuat_subsidiary_yards bonus = 1.0 uses = 2 category = naval_equipment }
 		}
 	}
@@ -1691,6 +1720,18 @@ focus_tree = {
 					id = MON_unrest_balance
 					value = -0.10
 					tooltip_side = MON_calm_side
+				}
+			}
+			random_owned_controlled_state = {
+				limit = {
+					is_core_of = MON
+					NOT = { state = 239 }
+				}
+				add_extra_state_shared_building_slots = 2
+				add_building_construction = {
+					type = industrial_complex
+					level = 2
+					instant_build = yes
 				}
 			}
 			if = {
@@ -1959,6 +2000,31 @@ focus_tree = {
 				limit = { has_power_balance = { id = MON_unrest_balance } }
 				remove_power_balance = { id = MON_unrest_balance }
 			}
+			random_owned_controlled_state = {
+				limit = {
+					is_core_of = MON
+					NOT = { state = 239 }
+					is_coastal = yes
+				}
+				add_extra_state_shared_building_slots = 2
+				add_building_construction = {
+					type = dockyard
+					level = 2
+					instant_build = yes
+				}
+			}
+			random_owned_controlled_state = {
+				limit = {
+					is_core_of = MON
+					NOT = { state = 239 }
+				}
+				add_extra_state_shared_building_slots = 2
+				add_building_construction = {
+					type = arms_factory
+					level = 2
+					instant_build = yes
+				}
+			}
 			add_ideas = MON_loyal_shipyard
 			every_other_country = {
 				limit = {
@@ -2034,18 +2100,6 @@ focus_tree = {
 			}
 			add_resource = { type = steel amount = 20 state = 10 }
 			add_resource = { type = tungsten amount = 14 state = 10 }
-			random_owned_controlled_state = {
-				limit = {
-					is_core_of = MON
-					NOT = { state = 239 }
-				}
-				add_extra_state_shared_building_slots = 2
-				add_building_construction = {
-					type = industrial_complex
-					level = 2
-					instant_build = yes
-				}
-			}
 		}
 	}
 
@@ -2183,6 +2237,7 @@ focus_tree = {
 					}
 				}
 			}
+			add_ideas = MON_quarren_legions_spirit
 			9 = {
 				create_unit = {
 					division = "name = \"Quarren Legion\" division_template = \"Quarren Legion\" start_experience_factor = 0.2 start_equipment_factor = 1.0"
@@ -2338,10 +2393,10 @@ focus_tree = {
 					is_core_of = MON
 					NOT = { state = 239 }
 				}
-				add_extra_state_shared_building_slots = 3
+				add_extra_state_shared_building_slots = 2
 				add_building_construction = {
 					type = arms_factory
-					level = 3
+					level = 2
 					instant_build = yes
 				}
 			}
@@ -2350,10 +2405,10 @@ focus_tree = {
 					is_core_of = MON
 					NOT = { state = 239 }
 				}
-				add_extra_state_shared_building_slots = 3
+				add_extra_state_shared_building_slots = 2
 				add_building_construction = {
 					type = arms_factory
-					level = 3
+					level = 2
 					instant_build = yes
 				}
 			}
@@ -2440,18 +2495,6 @@ focus_tree = {
 				add_building_construction = {
 					type = industrial_complex
 					level = 3
-					instant_build = yes
-				}
-			}
-			random_owned_controlled_state = {
-				limit = {
-					is_core_of = MON
-					NOT = { state = 239 }
-				}
-				add_extra_state_shared_building_slots = 2
-				add_building_construction = {
-					type = industrial_complex
-					level = 2
 					instant_build = yes
 				}
 			}
@@ -2590,10 +2633,10 @@ focus_tree = {
 					NOT = { state = 239 }
 					is_coastal = yes
 				}
-				add_extra_state_shared_building_slots = 3
+				add_extra_state_shared_building_slots = 2
 				add_building_construction = {
 					type = dockyard
-					level = 3
+					level = 2
 					instant_build = yes
 				}
 			}
@@ -2603,10 +2646,10 @@ focus_tree = {
 					NOT = { state = 239 }
 					is_coastal = yes
 				}
-				add_extra_state_shared_building_slots = 3
+				add_extra_state_shared_building_slots = 2
 				add_building_construction = {
 					type = dockyard
-					level = 3
+					level = 2
 					instant_build = yes
 				}
 			}
@@ -2647,6 +2690,8 @@ focus_tree = {
 			}
 			add_stability = 0.1
 			add_manpower = 80000
+			army_experience = 25
+			add_doctrine_cost_reduction = { name = MON_the_mon_calamari_submit cost_reduction = 0.5 uses = 1 category = land_doctrine }
 		}
 	}
 
