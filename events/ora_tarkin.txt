@@ -191,6 +191,7 @@ country_event = {
 	option = {
 		name = ora_tarkin.7.a
 		custom_effect_tooltip = ORA_delvardus_leads_tt
+		custom_effect_tooltip = ORA_eriadu_capital_tt
 		hidden_effect = {
 			if = {
 				limit = { has_idea = ORA_sander_delvardus_advisor }
@@ -205,6 +206,26 @@ country_event = {
 					expire = "3000.01.01.01"
 					traits = { ORA_delvardus_successor }
 				}
+			}
+			# Eriadu comeca com o Imperio: ele entrega o planeta e a capital muda
+			if = {
+				limit = {
+					NOT = { owns_state = 26 }
+					NOT = { has_war_with = EMP }
+					26 = {
+						is_owned_by = EMP
+						is_controlled_by = EMP
+					}
+				}
+				transfer_state = 26
+			}
+			if = {
+				limit = {
+					owns_state = 26
+					controls_state = 26
+				}
+				add_state_core = 26
+				set_capital = { state = 26 }
 			}
 		}
 	}

@@ -976,6 +976,7 @@ focus = {
 		}
 		completion_reward = {
 			custom_effect_tooltip = ORA_delvardus_leads_tt
+			custom_effect_tooltip = ORA_eriadu_capital_tt
 			hidden_effect = { country_event = { id = ora_tarkin.7 hours = 6 } }
 		}
 	}
