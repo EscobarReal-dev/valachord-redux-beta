@@ -7,4 +7,13 @@ technologies = {
 
 		enable_equipments = { heavy_tank_chassis_1 }
 	}
+
+	# o mesmo para quem joga sem o No Step Back
+	ora_heavy_tank_base = {
+		allow = {
+			always = no
+		}
+
+		enable_equipments = { heavy_tank_equipment_1 }
+	}
 }

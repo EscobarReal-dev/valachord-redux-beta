@@ -1,6 +1,14 @@
 capital = 114
 
-oob = "ORA_Mimban"
+# os AT-AT iniciais dependem do No Step Back; sem ele as divisoes usam o tanque pesado comum
+if = {
+	limit = { has_dlc = "No Step Back" }
+	set_oob = "ORA_Mimban"
+}
+if = {
+	limit = { NOT = { has_dlc = "No Step Back" } }
+	set_oob = "ORA_Mimban_base"
+}
 if = {
 	limit = { NOT = { has_dlc = "By Blood Alone" } }
 	set_air_oob = "ORA_Air"
@@ -331,6 +339,16 @@ if = {
 		amount = 240
 		producer = ORA
 		variant_name = "All Terrain Armoured Transport"
+	}
+}
+
+if = {
+	limit = { NOT = { has_dlc = "No Step Back" } }
+	set_technology = { ora_heavy_tank_base = 1 }
+	add_equipment_to_stockpile = {
+		type = heavy_tank_equipment_1
+		amount = 240
+		producer = ORA
 	}
 }
 
