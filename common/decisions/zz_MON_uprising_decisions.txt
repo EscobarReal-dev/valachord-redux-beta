@@ -1,4 +1,4 @@
-# decisoes de Mon Cala sobre a contagem da guerra civil (uma de cada vez, voltam depois de 120 dias)
+# decisoes de Mon Cala sobre a contagem da guerra civil (uma de cada vez, as de adiar voltam depois de 365 dias, as de adiantar depois de 120)
 inevitable_uprising = {
 	MON_patrol_the_depths = {
 		icon = generic_arrest
@@ -11,7 +11,7 @@ inevitable_uprising = {
 		}
 		cost = 40
 		fire_only_once = no
-		days_re_enable = 120
+		days_re_enable = 365
 		days_remove = 30
 		ai_will_do = { base = 50 }
 		complete_effect = {
@@ -51,7 +51,7 @@ inevitable_uprising = {
 		}
 		cost = 60
 		fire_only_once = no
-		days_re_enable = 120
+		days_re_enable = 365
 		days_remove = 30
 		ai_will_do = { base = 50 }
 		complete_effect = {
@@ -91,7 +91,7 @@ inevitable_uprising = {
 		}
 		cost = 90
 		fire_only_once = no
-		days_re_enable = 120
+		days_re_enable = 365
 		days_remove = 30
 		ai_will_do = { base = 50 }
 		complete_effect = {

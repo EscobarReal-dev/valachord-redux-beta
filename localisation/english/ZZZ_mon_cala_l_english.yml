@@ -10,7 +10,7 @@
  MON_political_arrest:0 "Political Arrest"
  MON_imprison_tundra_dowmeia:0 "Imprison Tundra Dowmeia"
  inevitable_uprising:0 "The Inevitable Uprising"
- inevitable_uprising_desc:0 "Plagued by silent resistance, our garrison on Mon Cala is beginning to lose control of the situation. Secret societies meet under the waves, plotting to seize control of the water world once more. It is simply a matter of time before the uprising begins—we may only delay the inevitable."
+ inevitable_uprising_desc:0 "Plagued by silent resistance, our garrison on Mon Cala is beginning to lose control of the situation. Secret societies meet under the waves, plotting to seize control of the water world once more. It is simply a matter of time before the uprising begins—we may only delay the inevitable.\n\nWhatever we do, the uprising will begin within two years at most."
  #Custom effect tooltips
  MON_imprison_tundra_dowmeia_tt:0 "Prevents further speeches from §YTundra Dowmeia§!"
  MON_imprison_meena_tills_tt:0 "Prevents further speeches from §YMeena Tills§!"

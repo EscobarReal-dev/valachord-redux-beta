@@ -1349,6 +1349,54 @@ focus_tree = {
 		prerequisite = { focus = MNR_coral_university }
 		ai_will_do = { factor = 5 }
 		completion_reward = {
+			random_owned_controlled_state = {
+				limit = {
+					is_core_of = MNR
+					NOT = { state = 239 }
+				}
+				add_extra_state_shared_building_slots = 1
+				add_building_construction = {
+					type = industrial_complex
+					level = 1
+					instant_build = yes
+				}
+			}
+			random_owned_controlled_state = {
+				limit = {
+					is_core_of = MNR
+					NOT = { state = 239 }
+				}
+				add_extra_state_shared_building_slots = 1
+				add_building_construction = {
+					type = industrial_complex
+					level = 1
+					instant_build = yes
+				}
+			}
+			random_owned_controlled_state = {
+				limit = {
+					is_core_of = MNR
+					NOT = { state = 239 }
+				}
+				add_extra_state_shared_building_slots = 1
+				add_building_construction = {
+					type = industrial_complex
+					level = 1
+					instant_build = yes
+				}
+			}
+			random_owned_controlled_state = {
+				limit = {
+					is_core_of = MNR
+					NOT = { state = 239 }
+				}
+				add_extra_state_shared_building_slots = 1
+				add_building_construction = {
+					type = industrial_complex
+					level = 1
+					instant_build = yes
+				}
+			}
 			add_ideas = MNR_jewel_spirit
 		}
 	}
@@ -1440,6 +1488,165 @@ focus_tree = {
 					amount = 2
 				}
 			}
+		}
+	}
+
+	# fim da arvore
+	focus = {
+		id = MNR_rival_of_kuat
+		icon = GFX_goal_kuat_deal
+		x = 17
+		y = 12
+		cost = 8
+		search_filters = { FOCUS_FILTER_INDUSTRY }
+		prerequisite = { focus = MNR_jewel_of_the_outer_rim }
+		ai_will_do = { factor = 6 }
+		completion_reward = {
+			random_owned_controlled_state = {
+				limit = {
+					is_core_of = MNR
+					is_coastal = yes
+					NOT = { state = 239 }
+				}
+				add_extra_state_shared_building_slots = 1
+				add_building_construction = {
+					type = dockyard
+					level = 1
+					instant_build = yes
+				}
+			}
+			random_owned_controlled_state = {
+				limit = {
+					is_core_of = MNR
+					is_coastal = yes
+					NOT = { state = 239 }
+				}
+				add_extra_state_shared_building_slots = 1
+				add_building_construction = {
+					type = dockyard
+					level = 1
+					instant_build = yes
+				}
+			}
+			random_owned_controlled_state = {
+				limit = {
+					is_core_of = MNR
+					is_coastal = yes
+					NOT = { state = 239 }
+				}
+				add_extra_state_shared_building_slots = 1
+				add_building_construction = {
+					type = dockyard
+					level = 1
+					instant_build = yes
+				}
+			}
+			random_owned_controlled_state = {
+				limit = {
+					is_core_of = MNR
+					is_coastal = yes
+					NOT = { state = 239 }
+				}
+				add_extra_state_shared_building_slots = 1
+				add_building_construction = {
+					type = dockyard
+					level = 1
+					instant_build = yes
+				}
+			}
+		}
+	}
+
+	focus = {
+		id = MNR_new_fuel_cells
+		icon = GFX_goal_generic_power_station
+		x = 2
+		y = 9
+		cost = 8
+		search_filters = { FOCUS_FILTER_INDUSTRY }
+		prerequisite = { focus = MNR_self_sufficiency focus = MNR_appeal_to_the_alliance }
+		ai_will_do = { factor = 6 }
+		completion_reward = {
+			random_owned_controlled_state = {
+				limit = {
+					is_core_of = MNR
+					NOT = { state = 239 }
+				}
+				add_extra_state_shared_building_slots = 1
+				add_building_construction = {
+					type = fuel_silo
+					level = 1
+					instant_build = yes
+				}
+			}
+			random_owned_controlled_state = {
+				limit = {
+					is_core_of = MNR
+					NOT = { state = 239 }
+				}
+				add_extra_state_shared_building_slots = 1
+				add_building_construction = {
+					type = fuel_silo
+					level = 1
+					instant_build = yes
+				}
+			}
+			random_owned_controlled_state = {
+				limit = {
+					is_core_of = MNR
+					NOT = { state = 239 }
+				}
+				add_extra_state_shared_building_slots = 1
+				add_building_construction = {
+					type = fuel_silo
+					level = 1
+					instant_build = yes
+				}
+			}
+			random_owned_controlled_state = {
+				limit = {
+					is_core_of = MNR
+					NOT = { state = 239 }
+				}
+				add_extra_state_shared_building_slots = 1
+				add_building_construction = {
+					type = fuel_silo
+					level = 1
+					instant_build = yes
+				}
+			}
+			add_tech_bonus = {
+				name = MNR_new_fuel_cells
+				bonus = 1.0
+				uses = 3
+				category = synth_resources
+			}
+			random_owned_controlled_state = {
+				limit = {
+					is_core_of = MNR
+					NOT = { state = 239 }
+				}
+				add_resource = {
+					type = oil
+					amount = 25
+				}
+			}
+		}
+	}
+
+	focus = {
+		id = MNR_beating_heart
+		icon = GFX_goal_declaration_of_new_republic
+		x = 9
+		y = 13
+		cost = 8
+		search_filters = { FOCUS_FILTER_INDUSTRY }
+		prerequisite = { focus = MNR_the_viscount }
+		prerequisite = { focus = MNR_rival_of_kuat }
+		prerequisite = { focus = MNR_new_fuel_cells }
+		ai_will_do = { factor = 6 }
+		completion_reward = {
+			add_ideas = MNR_beating_heart_spirit
 		}
 	}
 }

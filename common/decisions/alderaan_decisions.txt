@@ -233,28 +233,7 @@ inevitable_uprising = {
 		timeout_effect = {
 			custom_effect_tooltip = mon_cala_uprising_start
 			# tres paises tem a mesma contagem: so a primeira que zera comeca a guerra
-			hidden_effect = {
-				if = {
-					limit = { NOT = { has_global_flag = mon_cala_uprising_fired } }
-					set_global_flag = mon_cala_uprising_fired
-					# a guerra so comeca quando o jogador escolhe o lado
-					if = {
-						limit = { MON = { is_ai = no } }
-						MON = { country_event = moncal.6 }
-					}
-					else_if = {
-						limit = { EMP = { is_ai = no } }
-						EMP = { country_event = moncal.1 }
-					}
-					else_if = {
-						limit = { ALD = { is_ai = no } }
-						ALD = { country_event = moncal.1 }
-					}
-					else = {
-						mon_cala_start_civil_war = yes
-					}
-				}
-			}
+			hidden_effect = { mon_cala_uprising_timeout = yes }
 		}
 	}
 	

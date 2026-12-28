@@ -1047,7 +1047,7 @@ inevitable_uprising = {
 		cost = 50
 
 		fire_only_once = no
-		days_re_enable = 120
+		days_re_enable = 365
 
 		ai_will_do = {
 			base = 200
@@ -1128,7 +1128,7 @@ inevitable_uprising = {
 		cost = 35
 
 		fire_only_once = no
-		days_re_enable = 120
+		days_re_enable = 365
 
 		ai_will_do = {
 			base = 200
@@ -1194,7 +1194,7 @@ inevitable_uprising = {
 		cost = 30
 
 		fire_only_once = no
-		days_re_enable = 120
+		days_re_enable = 365
 
 		ai_will_do = {
 			base = 800

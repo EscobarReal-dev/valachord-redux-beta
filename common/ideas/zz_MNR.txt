@@ -130,6 +130,23 @@ ideas = {
 				consumer_goods_factor = -0.15
 			}
 		}
+		MNR_beating_heart_spirit = {
+			allowed = { always = no }
+			allowed_civil_war = { always = yes }
+			removal_cost = -1
+			picture = mon_cala_shipyards_spirit
+			modifier = {
+				production_speed_buildings_factor = 0.15
+				consumer_goods_factor = -0.1
+				industrial_capacity_factory = 0.1
+				industrial_capacity_dockyard = 0.1
+				industry_repair_factor = 0.2
+				army_morale_factor = 0.15
+				army_org_factor = 0.05
+				stability_factor = 0.05
+				political_power_factor = 0.1
+			}
+		}
 		MNR_open_trade_lanes = {
 			allowed = { always = no }
 			allowed_civil_war = { always = yes }

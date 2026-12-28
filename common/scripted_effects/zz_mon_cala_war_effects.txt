@@ -235,3 +235,27 @@ mon_cala_start_civil_war = {
 			news_event = { id = moncal.3 hours = 1 }
 	}
 }
+
+# a contagem acabou (missao MON_uprising ou data limite em zz_MON_uprising_on_actions.txt)
+mon_cala_uprising_timeout = {
+if = {
+	limit = { NOT = { has_global_flag = mon_cala_uprising_fired } }
+	set_global_flag = mon_cala_uprising_fired
+	# a guerra so comeca quando o jogador escolhe o lado
+	if = {
+		limit = { MON = { is_ai = no } }
+		MON = { country_event = moncal.6 }
+	}
+	else_if = {
+		limit = { EMP = { is_ai = no } }
+		EMP = { country_event = moncal.1 }
+	}
+	else_if = {
+		limit = { ALD = { is_ai = no } }
+		ALD = { country_event = moncal.1 }
+	}
+	else = {
+		mon_cala_start_civil_war = yes
+	}
+}
+}

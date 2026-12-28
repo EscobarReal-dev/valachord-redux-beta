@@ -1,0 +1,26 @@
+on_actions = {
+	# a guerra civil e inevitavel: comeca no maximo 2 anos depois do inicio da partida
+	on_daily_MON = {
+		effect = {
+			if = {
+				limit = { NOT = { has_global_flag = MON_uprising_clock } }
+				set_global_flag = MON_uprising_clock
+			}
+			if = {
+				limit = {
+					OR = {
+						has_global_flag = { flag = MON_uprising_clock days > 730 }
+						# partidas iniciadas em 995, inclusive saves antigos
+						AND = {
+							has_start_date < 999.1.1
+							date > 997.1.1
+						}
+					}
+					NOT = { has_global_flag = mon_cala_uprising_fired }
+					NOT = { has_global_flag = mon_cala_uprising }
+				}
+				mon_cala_uprising_timeout = yes
+			}
+		}
+	}
+}
