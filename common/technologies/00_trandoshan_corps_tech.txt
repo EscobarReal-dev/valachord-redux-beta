@@ -2,6 +2,7 @@
 technologies = {
 	ORA_trandoshan_specialized_tech = {
 		allow = { always = no }
+		enable_subunits = { heavy_trandoshan }
 		trandoshan_hunter = {
 			soft_attack = 0.15
 			breakthrough = 0.15
@@ -9,6 +10,7 @@ technologies = {
 	}
 	ORA_trandoshan_corps_tech = {
 		allow = { always = no }
+		enable_subunits = { trandoshan_scouts }
 		trandoshan_hunter = {
 			max_organisation = 5
 			defense = 0.15

@@ -12,6 +12,16 @@ ideas = {
 				army_org_factor = 0.05
 			}
 		}
+		# substitui Under_developed_Planets (Outer Rim Modernization Program)
+		ORA_developing_planets = {
+			allowed = { always = no }
+			allowed_civil_war = { always = yes }
+			removal_cost = -1
+			picture = underdeveloped_worlds_icon
+			modifier = {
+				consumer_goods_factor = 0.10
+			}
+		}
 		ORA_kdy_shipyards_idea = {
 			allowed = { always = no }
 			allowed_civil_war = { always = yes }

@@ -12,12 +12,12 @@ focus_tree = {
 		}
 	}
 	
-	continuous_focus_position = { x = 50 y = 2000 }
+	continuous_focus_position = { x = 300 y = 1350 }
 
      focus = {
 		id = The_empire_subjects
 		icon = GFX_goal_oath_to_emperor
-		x = 11
+		x = 16
 		y = 0
 		cost = 8
 		search_filters = { FOCUS_FILTER_POLITICAL }
@@ -231,6 +231,13 @@ focus = {
 		search_filters = { FOCUS_FILTER_INDUSTRY }
 		prerequisite = { focus = Reinforce_the_tarkin_doctrine }
 		completion_reward = {
+			if = {
+				limit = { has_idea = Under_developed_Planets }
+				swap_ideas = {
+					remove_idea = Under_developed_Planets
+					add_idea = ORA_developing_planets
+				}
+			}
 			# +2 de infraestrutura em 3 estados diferentes com core da ORA
 			random_owned_controlled_state = {
 				limit = {
@@ -992,20 +999,20 @@ focus = {
 		prerequisite = { focus = ORA_hire_trandoshan_hunters }
 		mutually_exclusive = { focus = ORA_trandoshan_stormtroopers }
 		completion_reward = {
-			set_technology = { ORA_trandoshan_specialized_tech = 1 popup = no }
+			set_technology = { ORA_trandoshan_specialized_tech = 1 blaster_cannons = 1 popup = no }
 			custom_effect_tooltip = ORA_trandoshan_specialized_tt
 			division_template = {
-				name = "Trandoshan Trackers"
+				name = "Heavy Trandoshan Pack"
 				regiments = {
-					trandoshan_hunter = { x = 0 y = 0 }
-					trandoshan_hunter = { x = 0 y = 1 }
-					trandoshan_hunter = { x = 0 y = 2 }
-					trandoshan_hunter = { x = 1 y = 0 }
-					trandoshan_hunter = { x = 1 y = 1 }
-					trandoshan_hunter = { x = 1 y = 2 }
-					trandoshan_hunter = { x = 2 y = 0 }
-					trandoshan_hunter = { x = 2 y = 1 }
-					trandoshan_hunter = { x = 2 y = 2 }
+					heavy_trandoshan = { x = 0 y = 0 }
+					heavy_trandoshan = { x = 0 y = 1 }
+					heavy_trandoshan = { x = 0 y = 2 }
+					heavy_trandoshan = { x = 1 y = 0 }
+					heavy_trandoshan = { x = 1 y = 1 }
+					heavy_trandoshan = { x = 1 y = 2 }
+					heavy_trandoshan = { x = 2 y = 0 }
+					heavy_trandoshan = { x = 2 y = 1 }
+					heavy_trandoshan = { x = 2 y = 2 }
 				}
 				support = {
 					engineer = { x = 0 y = 0 }
@@ -1014,11 +1021,11 @@ focus = {
 			}
 			capital_scope = {
 				create_unit = {
-					division = "name = \"1st Trandoshan Trackers\" division_template = \"Trandoshan Trackers\" start_experience_factor = 0.75 start_equipment_factor = 1.0"
+					division = "name = \"1st Heavy Trandoshan Pack\" division_template = \"Heavy Trandoshan Pack\" start_experience_factor = 0.75 start_equipment_factor = 1.0"
 					owner = ORA
 				}
 				create_unit = {
-					division = "name = \"2nd Trandoshan Trackers\" division_template = \"Trandoshan Trackers\" start_experience_factor = 0.75 start_equipment_factor = 1.0"
+					division = "name = \"2nd Heavy Trandoshan Pack\" division_template = \"Heavy Trandoshan Pack\" start_experience_factor = 0.75 start_equipment_factor = 1.0"
 					owner = ORA
 				}
 			}
@@ -1052,7 +1059,7 @@ focus = {
 				}
 				support = {
 					engineer = { x = 0 y = 0 }
-					recon = { x = 0 y = 1 }
+					trandoshan_scouts = { x = 0 y = 1 }
 				}
 			}
 			capital_scope = {
@@ -1259,7 +1266,7 @@ focus = {
 	focus = {
 		id = ORA_appoint_zsinj
 		icon = GFX_goal_large_navy
-		x = 18
+		x = 24
 		y = 1
 		cost = 8
 		search_filters = { FOCUS_FILTER_POLITICAL }
@@ -1280,7 +1287,7 @@ focus = {
 	focus = {
 		id = ORA_reorganize_army
 		icon = GFX_goal_generals_army
-		x = 15
+		x = 21
 		y = 2
 		cost = 8
 		search_filters = { FOCUS_FILTER_ARMY_XP }
@@ -1303,7 +1310,7 @@ focus = {
 	focus = {
 		id = ORA_officer_renewal
 		icon = GFX_goal_imperial_officer
-		x = 14
+		x = 20
 		y = 3
 		cost = 8
 		search_filters = { FOCUS_FILTER_ARMY_XP }
@@ -1321,7 +1328,7 @@ focus = {
 	focus = {
 		id = ORA_establish_trooper_corps
 		icon = GFX_goal_stormtrooper_training_programs
-		x = 16
+		x = 22
 		y = 3
 		cost = 8
 		search_filters = { FOCUS_FILTER_ARMY_XP }
@@ -1347,7 +1354,7 @@ focus = {
 	focus = {
 		id = ORA_promote_current_leaders
 		icon = GFX_goal_reward_competance
-		x = 18
+		x = 24
 		y = 3
 		cost = 8
 		search_filters = { FOCUS_FILTER_POLITICAL }
@@ -1367,7 +1374,7 @@ focus = {
 	focus = {
 		id = ORA_corporate_walkers
 		icon = GFX_goal_generic_at_st
-		x = 14
+		x = 20
 		y = 4
 		cost = 8
 		search_filters = { FOCUS_FILTER_RESEARCH }
@@ -1398,7 +1405,7 @@ focus = {
 	focus = {
 		id = ORA_new_trooper_corps
 		icon = GFX_goal_generic_stormtrooper_finest
-		x = 16
+		x = 22
 		y = 4
 		cost = 8
 		search_filters = { FOCUS_FILTER_ARMY_XP }
@@ -1424,7 +1431,7 @@ focus = {
 	focus = {
 		id = ORA_officer_academy
 		icon = GFX_goal_new_generation_officers
-		x = 18
+		x = 24
 		y = 4
 		cost = 8
 		search_filters = { FOCUS_FILTER_ARMY_XP }
@@ -1441,7 +1448,7 @@ focus = {
 	focus = {
 		id = ORA_advanced_artillery
 		icon = GFX_goal_generic_artillery_spma
-		x = 13
+		x = 19
 		y = 5
 		cost = 8
 		search_filters = { FOCUS_FILTER_RESEARCH }
@@ -1463,7 +1470,7 @@ focus = {
 	focus = {
 		id = ORA_corps_secondary_roles
 		icon = GFX_goal_anti_insurgents_stormtrooper
-		x = 16
+		x = 22
 		y = 5
 		cost = 8
 		search_filters = { FOCUS_FILTER_RESEARCH }
@@ -1486,7 +1493,7 @@ focus = {
 	focus = {
 		id = ORA_clone_instructors
 		icon = GFX_goal_p1_clone_helmet
-		x = 18
+		x = 24
 		y = 5
 		cost = 8
 		search_filters = { FOCUS_FILTER_ARMY_XP }
@@ -1509,7 +1516,7 @@ focus = {
 	focus = {
 		id = ORA_steal_tank_blueprints
 		icon = GFX_goal_steal_an_isd
-		x = 15
+		x = 21
 		y = 6
 		cost = 8
 		search_filters = { FOCUS_FILTER_RESEARCH }
@@ -1526,7 +1533,7 @@ focus = {
 	focus = {
 		id = ORA_raptor_commandos
 		icon = GFX_goal_supercommando_training
-		x = 17
+		x = 23
 		y = 6
 		cost = 8
 		search_filters = { FOCUS_FILTER_ARMY_XP }
@@ -1578,7 +1585,7 @@ focus = {
 	focus = {
 		id = ORA_black_market
 		icon = GFX_goal_generic_credits
-		x = 22
+		x = 28
 		y = 2
 		cost = 8
 		search_filters = { FOCUS_FILTER_INDUSTRY }
@@ -1587,6 +1594,7 @@ focus = {
 			custom_effect_tooltip = ORA_black_market_tt
 			hidden_effect = {
 				add_to_variable = { ORA_zs_C_consumer_goods_factor = -0.03 }
+				add_to_variable = { ORA_zs_C_stability_factor = -0.02 }
 				ORA_zsinj_refresh_C = yes
 			}
 			add_political_power = 50
@@ -1630,7 +1638,7 @@ focus = {
 	focus = {
 		id = ORA_work_with_black_sun
 		icon = GFX_goal_black_sun_connections
-		x = 20
+		x = 26
 		y = 3
 		cost = 8
 		search_filters = { FOCUS_FILTER_POLITICAL }
@@ -1639,6 +1647,7 @@ focus = {
 			custom_effect_tooltip = ORA_work_with_black_sun_tt
 			hidden_effect = {
 				add_to_variable = { ORA_zs_C_operative_slot = 1 }
+				add_to_variable = { ORA_zs_C_stability_factor = -0.02 }
 				ORA_zsinj_refresh_C = yes
 			}
 			if = {
@@ -1672,7 +1681,7 @@ focus = {
 	focus = {
 		id = ORA_launder_money
 		icon = GFX_goal_imperial_credits_handshake
-		x = 22
+		x = 28
 		y = 3
 		cost = 8
 		search_filters = { FOCUS_FILTER_INDUSTRY }
@@ -1681,6 +1690,7 @@ focus = {
 			custom_effect_tooltip = ORA_launder_money_tt
 			hidden_effect = {
 				add_to_variable = { ORA_zs_C_consumer_goods_factor = -0.05 }
+				add_to_variable = { ORA_zs_C_stability_factor = -0.02 }
 				ORA_zsinj_refresh_C = yes
 			}
 			add_political_power = 100
@@ -1711,7 +1721,7 @@ focus = {
 	focus = {
 		id = ORA_cooperate_pykes
 		icon = GFX_goal_kessel_miner
-		x = 24
+		x = 30
 		y = 3
 		cost = 8
 		search_filters = { FOCUS_FILTER_POLITICAL }
@@ -1720,6 +1730,7 @@ focus = {
 			custom_effect_tooltip = ORA_cooperate_pykes_tt
 			hidden_effect = {
 				add_to_variable = { ORA_zs_C_production_speed_buildings_factor = 0.05 }
+				add_to_variable = { ORA_zs_C_stability_factor = -0.02 }
 				ORA_zsinj_refresh_C = yes
 			}
 			random_owned_controlled_state = {
@@ -1775,7 +1786,7 @@ focus = {
 	focus = {
 		id = ORA_protect_syndicates
 		icon = GFX_goal_gobi_smuggling
-		x = 21
+		x = 27
 		y = 4
 		cost = 8
 		search_filters = { FOCUS_FILTER_INDUSTRY }
@@ -1836,7 +1847,7 @@ focus = {
 	focus = {
 		id = ORA_enforce_the_law
 		icon = GFX_goal_cleaning_galaxy_of_crime
-		x = 23
+		x = 29
 		y = 4
 		cost = 8
 		search_filters = { FOCUS_FILTER_STABILITY }
@@ -1846,6 +1857,7 @@ focus = {
 			hidden_effect = {
 				add_to_variable = { ORA_zs_C_resistance_growth_on_our_occupied_states = -0.15 }
 				add_to_variable = { ORA_zs_C_required_garrison_factor = -0.2 }
+				add_to_variable = { ORA_zs_C_stability_factor = -0.02 }
 				ORA_zsinj_refresh_C = yes
 			}
 			random_owned_controlled_state = {
@@ -1875,7 +1887,7 @@ focus = {
 	focus = {
 		id = ORA_black_market_trade
 		icon = GFX_goal_imperial_holding_scheme
-		x = 21
+		x = 27
 		y = 5
 		cost = 8
 		search_filters = { FOCUS_FILTER_INDUSTRY }
@@ -1884,6 +1896,7 @@ focus = {
 			custom_effect_tooltip = ORA_black_market_trade_tt
 			hidden_effect = {
 				add_to_variable = { ORA_zs_C_production_factory_max_efficiency_factor = 0.05 }
+				add_to_variable = { ORA_zs_C_stability_factor = -0.02 }
 				ORA_zsinj_refresh_C = yes
 			}
 			add_equipment_to_stockpile = {
@@ -1923,7 +1936,7 @@ focus = {
 	focus = {
 		id = ORA_slicer_crews
 		icon = GFX_goal_information_warfare
-		x = 23
+		x = 29
 		y = 5
 		cost = 8
 		search_filters = { FOCUS_FILTER_RESEARCH }
@@ -1932,6 +1945,7 @@ focus = {
 			custom_effect_tooltip = ORA_slicer_crews_tt
 			hidden_effect = {
 				add_to_variable = { ORA_zs_C_research_speed_factor = 0.03 }
+				add_to_variable = { ORA_zs_C_stability_factor = -0.02 }
 				ORA_zsinj_refresh_C = yes
 			}
 			add_tech_bonus = {
@@ -1967,7 +1981,7 @@ focus = {
 	focus = {
 		id = ORA_trade_routes
 		icon = GFX_goal_supply_empire
-		x = 24
+		x = 30
 		y = 6
 		cost = 8
 		search_filters = { FOCUS_FILTER_INDUSTRY }
@@ -1977,6 +1991,7 @@ focus = {
 			custom_effect_tooltip = ORA_trade_routes_tt
 			hidden_effect = {
 				add_to_variable = { ORA_zs_C_trade_opinion_factor = 0.2 }
+				add_to_variable = { ORA_zs_C_stability_factor = -0.02 }
 				ORA_zsinj_refresh_C = yes
 			}
 			add_equipment_to_stockpile = {
@@ -1989,7 +2004,7 @@ focus = {
 	focus = {
 		id = ORA_crime_connections
 		icon = GFX_goal_luthen_spy_network
-		x = 23
+		x = 29
 		y = 8
 		cost = 8
 		search_filters = { FOCUS_FILTER_POLITICAL }
@@ -1999,7 +2014,7 @@ focus = {
 			hidden_effect = {
 				add_to_variable = { ORA_zs_C_political_power_factor = 0.1 }
 				add_to_variable = { ORA_zs_C_operative_slot = 1 }
-				add_to_variable = { ORA_zs_C_stability_factor = 0.05 }
+				add_to_variable = { ORA_zs_C_stability_factor = -0.02 }
 				ORA_zsinj_refresh_C = yes
 			}
 			random_owned_controlled_state = {
@@ -2029,7 +2044,7 @@ focus = {
 	focus = {
 		id = ORA_criminal_syndicates_deal
 		icon = GFX_goal_underground_recruitment
-		x = 20
+		x = 26
 		y = 8
 		cost = 8
 		search_filters = { FOCUS_FILTER_MANPOWER }
@@ -2039,6 +2054,7 @@ focus = {
 			custom_effect_tooltip = ORA_criminal_syndicates_deal_tt
 			hidden_effect = {
 				add_to_variable = { ORA_zs_C_conscription = 0.005 }
+				add_to_variable = { ORA_zs_C_stability_factor = -0.02 }
 				ORA_zsinj_refresh_C = yes
 			}
 			random_owned_controlled_state = {
@@ -2080,7 +2096,7 @@ focus = {
 	focus = {
 		id = ORA_battlefield_reactions
 		icon = GFX_goal_combat_analysis_division
-		x = 26
+		x = 32
 		y = 2
 		cost = 8
 		search_filters = { FOCUS_FILTER_NAVY_XP }
@@ -2102,7 +2118,7 @@ focus = {
 	focus = {
 		id = ORA_reorganize_navy
 		icon = GFX_goal_reorganize_navy
-		x = 29
+		x = 35
 		y = 2
 		cost = 8
 		search_filters = { FOCUS_FILTER_NAVY_XP }
@@ -2119,7 +2135,7 @@ focus = {
 	focus = {
 		id = ORA_train_non_humans
 		icon = GFX_goal_deal_with_segregation
-		x = 26
+		x = 32
 		y = 3
 		cost = 8
 		search_filters = { FOCUS_FILTER_MANPOWER }
@@ -2139,7 +2155,7 @@ focus = {
 	focus = {
 		id = ORA_freedom_of_empire
 		icon = GFX_goal_propaganda_and_recruitment
-		x = 28
+		x = 34
 		y = 3
 		cost = 8
 		search_filters = { FOCUS_FILTER_WAR_SUPPORT }
@@ -2155,7 +2171,7 @@ focus = {
 	focus = {
 		id = ORA_mass_production_destroyers
 		icon = GFX_goal_generic_isd_1
-		x = 30
+		x = 36
 		y = 3
 		cost = 8
 		search_filters = { FOCUS_FILTER_INDUSTRY }
@@ -2220,7 +2236,7 @@ focus = {
 	focus = {
 		id = ORA_funding_destroyers
 		icon = GFX_goal_kuat_deal
-		x = 32
+		x = 38
 		y = 3
 		cost = 8
 		search_filters = { FOCUS_FILTER_INDUSTRY }
@@ -2256,7 +2272,7 @@ focus = {
 	focus = {
 		id = ORA_auxiliary_crews
 		icon = GFX_goal_mass_recruitment_drive
-		x = 25
+		x = 31
 		y = 4
 		cost = 8
 		search_filters = { FOCUS_FILTER_MANPOWER }
@@ -2274,7 +2290,7 @@ focus = {
 	focus = {
 		id = ORA_prison_volunteers
 		icon = GFX_goal_imprision_mandalorians
-		x = 27
+		x = 33
 		y = 4
 		cost = 8
 		search_filters = { FOCUS_FILTER_MANPOWER }
@@ -2292,7 +2308,7 @@ focus = {
 	focus = {
 		id = ORA_professional_crewmen
 		icon = GFX_goal_generic_imperial_battle_officer
-		x = 26
+		x = 32
 		y = 5
 		cost = 8
 		search_filters = { FOCUS_FILTER_NAVY_XP }
@@ -2309,7 +2325,7 @@ focus = {
 	focus = {
 		id = ORA_battlefield_exercises
 		icon = GFX_goal_tie_advanced_x1
-		x = 26
+		x = 32
 		y = 6
 		cost = 8
 		search_filters = { FOCUS_FILTER_NAVY_XP }
@@ -2326,7 +2342,7 @@ focus = {
 	focus = {
 		id = ORA_cult_of_personality
 		icon = GFX_goal_propaganda_and_recruitment_efforts
-		x = 29
+		x = 35
 		y = 5
 		cost = 8
 		search_filters = { FOCUS_FILTER_STABILITY }
@@ -2344,7 +2360,7 @@ focus = {
 	focus = {
 		id = ORA_aggressor_destroyer
 		icon = GFX_goal_generic_ISD2
-		x = 31
+		x = 37
 		y = 5
 		cost = 8
 		search_filters = { FOCUS_FILTER_NAVY_XP }
@@ -2406,7 +2422,7 @@ focus = {
 	focus = {
 		id = ORA_tie_raptor
 		icon = GFX_goal_fund_tie_defences
-		x = 33
+		x = 39
 		y = 5
 		cost = 8
 		search_filters = { FOCUS_FILTER_AIR_XP }
@@ -2444,7 +2460,7 @@ focus = {
 	focus = {
 		id = ORA_oaths_to_zsinj
 		icon = GFX_goal_oath_to_emperor
-		x = 28
+		x = 34
 		y = 6
 		cost = 8
 		search_filters = { FOCUS_FILTER_STABILITY }
@@ -2462,7 +2478,7 @@ focus = {
 	focus = {
 		id = ORA_promote_loyal_officers
 		icon = GFX_goal_promote_isb_officers
-		x = 30
+		x = 36
 		y = 6
 		cost = 8
 		search_filters = { FOCUS_FILTER_NAVY_XP }
@@ -2482,7 +2498,7 @@ focus = {
 	focus = {
 		id = ORA_zsinj_ascends
 		icon = GFX_goal_imperial_offense
-		x = 29
+		x = 35
 		y = 8
 		cost = 8
 		search_filters = { FOCUS_FILTER_POLITICAL }
@@ -2536,7 +2552,7 @@ focus = {
 	focus = {
 		id = ORA_zsinj_empire
 		icon = GFX_goal_new_sith_empire
-		x = 23
+		x = 29
 		y = 10
 		cost = 8
 		search_filters = { FOCUS_FILTER_POLITICAL }
@@ -2559,7 +2575,7 @@ focus = {
 	focus = {
 		id = ORA_inspect_higher_ranks
 		icon = GFX_goal_promote_isb_officers
-		x = 20
+		x = 26
 		y = 11
 		cost = 8
 		search_filters = { FOCUS_FILTER_STABILITY }
@@ -2572,7 +2588,7 @@ focus = {
 	focus = {
 		id = ORA_retain_disloyal
 		icon = GFX_goal_bribe_rival_officers
-		x = 19
+		x = 25
 		y = 12
 		cost = 8
 		search_filters = { FOCUS_FILTER_STABILITY }
@@ -2592,7 +2608,7 @@ focus = {
 	focus = {
 		id = ORA_purge_disloyal
 		icon = GFX_goal_seek_warriors_death
-		x = 21
+		x = 27
 		y = 12
 		cost = 8
 		search_filters = { FOCUS_FILTER_STABILITY }
@@ -2611,7 +2627,7 @@ focus = {
 	focus = {
 		id = ORA_new_imperial_army
 		icon = GFX_goal_army_of_shadows
-		x = 20
+		x = 26
 		y = 13
 		cost = 8
 		search_filters = { FOCUS_FILTER_ARMY_XP }
@@ -2642,7 +2658,7 @@ focus = {
 	focus = {
 		id = ORA_expand_special_forces
 		icon = GFX_goal_stormtrooper_armor
-		x = 17
+		x = 23
 		y = 14
 		cost = 8
 		search_filters = { FOCUS_FILTER_ARMY_XP }
@@ -2660,7 +2676,7 @@ focus = {
 	focus = {
 		id = ORA_medium_tank_research
 		icon = GFX_goal_empire_dispatch_armor
-		x = 19
+		x = 25
 		y = 14
 		cost = 8
 		search_filters = { FOCUS_FILTER_RESEARCH }
@@ -2682,7 +2698,7 @@ focus = {
 	focus = {
 		id = ORA_new_generation
 		icon = GFX_goal_alderaan_infantry_academy
-		x = 21
+		x = 27
 		y = 14
 		cost = 8
 		search_filters = { FOCUS_FILTER_ARMY_XP }
@@ -2700,7 +2716,7 @@ focus = {
 	focus = {
 		id = ORA_mass_infantry_equipment
 		icon = GFX_goal_generic_military_factory1
-		x = 20
+		x = 26
 		y = 15
 		cost = 8
 		search_filters = { FOCUS_FILTER_INDUSTRY }
@@ -2765,7 +2781,7 @@ focus = {
 	focus = {
 		id = ORA_ultimatum_csa
 		icon = GFX_goal_press_the_imperial_garrison
-		x = 23
+		x = 29
 		y = 11
 		cost = 8
 		search_filters = { FOCUS_FILTER_ANNEXATION }
@@ -2795,7 +2811,7 @@ focus = {
 	focus = {
 		id = ORA_eliminate_black_sun
 		icon = GFX_goal_war_black_sun
-		x = 23
+		x = 29
 		y = 12
 		cost = 8
 		search_filters = { FOCUS_FILTER_ANNEXATION }
@@ -2828,7 +2844,7 @@ focus = {
 	focus = {
 		id = ORA_occupy_pykes
 		icon = GFX_goal_kessel_miner
-		x = 23
+		x = 29
 		y = 13
 		cost = 8
 		search_filters = { FOCUS_FILTER_ANNEXATION }
@@ -2861,7 +2877,7 @@ focus = {
 	focus = {
 		id = ORA_end_hutt_cartel
 		icon = GFX_goal_march_legions_onwards
-		x = 23
+		x = 29
 		y = 14
 		cost = 8
 		search_filters = { FOCUS_FILTER_ANNEXATION }
@@ -2894,7 +2910,7 @@ focus = {
 	focus = {
 		id = ORA_mass_mobilization
 		icon = GFX_goal_mass_recruitment_drive
-		x = 26
+		x = 32
 		y = 11
 		cost = 8
 		search_filters = { FOCUS_FILTER_MANPOWER }
@@ -2912,7 +2928,7 @@ focus = {
 	focus = {
 		id = ORA_consolidate_power
 		icon = GFX_goal_storm_governor_palace
-		x = 25
+		x = 31
 		y = 12
 		cost = 8
 		search_filters = { FOCUS_FILTER_STABILITY }
@@ -2962,7 +2978,7 @@ focus = {
 	focus = {
 		id = ORA_mass_recruitment
 		icon = GFX_goal_jeosyn_recruiting
-		x = 27
+		x = 33
 		y = 12
 		cost = 8
 		search_filters = { FOCUS_FILTER_MANPOWER }

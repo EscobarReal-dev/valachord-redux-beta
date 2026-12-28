@@ -2225,7 +2225,7 @@ sp_land_vanguard_infantry = {
 
 	available = {
 		FROM = {
-			has_tech = blaster_cannons
+			has_tech = infantry_weapons1
 		}
 	}
 
@@ -2252,6 +2252,10 @@ sp_land_vanguard_infantry = {
 
 		enable_subunits = {
 			vanguard_infantry
+		}
+
+		enable_equipments = {
+			rotary_blaster_cannon
 		}
 	}
 

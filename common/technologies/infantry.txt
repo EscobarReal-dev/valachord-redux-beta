@@ -63,11 +63,6 @@ technologies = {
 			research_cost_coeff = 1
 		}
 
-		path = {
-			leads_to_tech = blaster_cannons
-			research_cost_coeff = 1
-		}
-
 		research_cost = 1.5
 		start_year = 995
 		folder = {
@@ -94,35 +89,12 @@ technologies = {
 		}
 	}
 
+	# fora da arvore: so vem do special project da Vanguard Infantry (ou de foco/historico)
 	blaster_cannons = {
+		allow = { always = no }
 
 		enable_equipments = {
 			rotary_blaster_cannon
-		}
-
-		research_cost = 1.5
-		start_year = 997
-		folder = {
-			name = infantry_folder
-			position = { x = 2 y = 5 }
-		}
-
-		categories = {
-			infantry_weapons
-		}
-
-		ai_will_do = {
-			base = 2
-
-			modifier = {
-				factor = 2
-				is_major = yes
-			}
-
-			modifier = {
-				factor = 10
-				date > 997.1.3
-			}
 		}
 	}
 
