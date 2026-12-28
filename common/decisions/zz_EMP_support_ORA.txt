@@ -1,0 +1,123 @@
+# o Imperio manda armamento para a Outer Rim: os modelos antigos vao primeiro, 150 dias de espera por decisao
+EMP_supporting_our_troops = {
+	EMP_send_ORA_infantry_equipment = {
+		icon = generic_army_support
+		allowed = { tag = EMP }
+		available = {
+			has_equipment = { infantry_equipment > 4999 }
+		}
+		cost = 25
+		fire_only_once = no
+		days_re_enable = 150
+		ai_will_do = {
+			base = 50
+			# a IA so manda se sobrar outro tanto e se a Outer Rim estiver em guerra
+			modifier = {
+				factor = 0
+				has_equipment = { infantry_equipment < 10000 }
+			}
+			modifier = {
+				factor = 0
+				ORA = { has_war = no }
+			}
+		}
+		complete_effect = {
+			send_equipment = {
+				target = ORA
+				equipment = infantry_equipment
+				amount = 5000
+				old_prioritised = yes
+			}
+		}
+	}
+	EMP_send_ORA_heavy_tanks = {
+		icon = generic_tank
+		allowed = { tag = EMP }
+		available = {
+			has_equipment = { heavy_tank_chassis > 399 }
+		}
+		cost = 25
+		fire_only_once = no
+		days_re_enable = 150
+		ai_will_do = {
+			base = 50
+			# a IA so manda se sobrar outro tanto e se a Outer Rim estiver em guerra
+			modifier = {
+				factor = 0
+				has_equipment = { heavy_tank_chassis < 800 }
+			}
+			modifier = {
+				factor = 0
+				ORA = { has_war = no }
+			}
+		}
+		complete_effect = {
+			send_equipment = {
+				target = ORA
+				equipment = heavy_tank_chassis
+				amount = 400
+				old_prioritised = yes
+			}
+		}
+	}
+	EMP_send_ORA_medium_tanks = {
+		icon = generic_tank
+		allowed = { tag = EMP }
+		available = {
+			has_equipment = { medium_tank_chassis > 499 }
+		}
+		cost = 25
+		fire_only_once = no
+		days_re_enable = 150
+		ai_will_do = {
+			base = 50
+			# a IA so manda se sobrar outro tanto e se a Outer Rim estiver em guerra
+			modifier = {
+				factor = 0
+				has_equipment = { medium_tank_chassis < 1000 }
+			}
+			modifier = {
+				factor = 0
+				ORA = { has_war = no }
+			}
+		}
+		complete_effect = {
+			send_equipment = {
+				target = ORA
+				equipment = medium_tank_chassis
+				amount = 500
+				old_prioritised = yes
+			}
+		}
+	}
+	EMP_send_ORA_fighters = {
+		icon = generic_air
+		allowed = { tag = EMP }
+		available = {
+			has_equipment = { small_plane_airframe > 299 }
+		}
+		cost = 25
+		fire_only_once = no
+		days_re_enable = 150
+		ai_will_do = {
+			base = 50
+			# a IA so manda se sobrar outro tanto e se a Outer Rim estiver em guerra
+			modifier = {
+				factor = 0
+				has_equipment = { small_plane_airframe < 600 }
+			}
+			modifier = {
+				factor = 0
+				ORA = { has_war = no }
+			}
+		}
+		complete_effect = {
+			send_equipment = {
+				target = ORA
+				equipment = small_plane_airframe
+				amount = 300
+				old_prioritised = yes
+			}
+		}
+	}
+}

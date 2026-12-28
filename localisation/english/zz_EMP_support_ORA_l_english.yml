@@ -1,0 +1,11 @@
+﻿l_english:
+ EMP_supporting_our_troops:0 "Supporting Our Troops on the Ground"
+ EMP_supporting_our_troops_desc:0 "The garrisons of the Outer Rim fight far from the Core, often with whatever they can repair. Our depots hold more than we need, and the oldest equipment can be shipped out first."
+ EMP_send_ORA_infantry_equipment:0 "Send Infantry Equipment"
+ EMP_send_ORA_infantry_equipment_desc:0 "Sends 5,000 infantry equipment to the §YOuter Rim Authority§!. The oldest models go first."
+ EMP_send_ORA_heavy_tanks:0 "Send Heavy Tanks"
+ EMP_send_ORA_heavy_tanks_desc:0 "Sends 400 heavy tanks to the §YOuter Rim Authority§!. The oldest models go first."
+ EMP_send_ORA_medium_tanks:0 "Send Medium Tanks"
+ EMP_send_ORA_medium_tanks_desc:0 "Sends 500 medium tanks to the §YOuter Rim Authority§!. The oldest models go first."
+ EMP_send_ORA_fighters:0 "Send Fighters"
+ EMP_send_ORA_fighters_desc:0 "Sends 300 fighters to the §YOuter Rim Authority§!. The oldest models go first."
