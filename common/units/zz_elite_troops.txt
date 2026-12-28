@@ -34,6 +34,16 @@ sub_units = {
 		marsh = { attack = 0.2 }
 		river = { attack = 0.2 }
 		amphibious = { attack = 0.35 }
+		planetary_oceans = {
+			attack = 0.3
+			defence = 0.25
+			movement = 0.2
+		}
+		maritime_city = {
+			attack = 0.3
+			defence = 0.25
+			movement = 0.2
+		}
 	}
 
 	# marine do jogo +15%
@@ -77,5 +87,15 @@ sub_units = {
 		marsh = { attack = 0.45 }
 		river = { attack = 0.45 }
 		amphibious = { attack = 0.65 }
+		planetary_oceans = {
+			attack = 0.4
+			defence = 0.35
+			movement = 0.25
+		}
+		maritime_city = {
+			attack = 0.4
+			defence = 0.35
+			movement = 0.25
+		}
 	}
 }

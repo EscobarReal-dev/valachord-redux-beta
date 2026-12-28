@@ -182,6 +182,16 @@ sub_units = {
 		amphibious = {
 			attack = 0.5
 		}
+		planetary_oceans = {
+			attack = 0.25
+			defence = 0.2
+			movement = 0.15
+		}
+		maritime_city = {
+			attack = 0.25
+			defence = 0.15
+			movement = 0.1
+		}
 	}
 
 	marine_commando  = {
@@ -240,6 +250,16 @@ sub_units = {
 		}
 		amphibious = {
 			attack = 0.5
+		}
+		planetary_oceans = {
+			attack = 0.3
+			defence = 0.2
+			movement = 0.2
+		}
+		maritime_city = {
+			attack = 0.3
+			defence = 0.15
+			movement = 0.15
 		}
 	}
 	
