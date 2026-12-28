@@ -46,6 +46,24 @@ on_actions = {
 					}
 				}
 			}
+			# partidas em que o lider foi escolhido antes de ter esta trait
+			if = {
+				limit = {
+					has_country_leader = { character = MNR_nossor_ri ruling_only = yes }
+					NOT = { has_country_flag = MNR_seasoned_politician_given }
+				}
+				set_country_flag = MNR_seasoned_politician_given
+				add_country_leader_trait = MNR_seasoned_politician
+			}
+			# partidas em que o lider foi escolhido antes de ter esta trait
+			if = {
+				limit = {
+					has_country_leader = { character = MNR_gial_ackbar ruling_only = yes }
+					NOT = { has_country_flag = MNR_admiral_not_politician_given }
+				}
+				set_country_flag = MNR_admiral_not_politician_given
+				add_country_leader_trait = MNR_admiral_not_politician
+			}
 		}
 	}
 }

@@ -378,9 +378,10 @@ focus_tree = {
 					desc = POLITICS_MNR_ACKBAR_DESC
 					ideology = republican_subtype
 					expire = "3000.01.01.01"
-					traits = { }
+					traits = { MNR_admiral_not_politician }
 				}
 			}
+			set_country_flag = MNR_admiral_not_politician_given
 			set_cosmetic_tag = MNR_united
 		}
 	}
@@ -422,9 +423,10 @@ focus_tree = {
 					desc = POLITICS_MNR_NOSSOR_RI_DESC
 					ideology = republican_subtype
 					expire = "3000.01.01.01"
-					traits = { }
+					traits = { MNR_seasoned_politician }
 				}
 			}
+			set_country_flag = MNR_seasoned_politician_given
 		}
 	}
 
