@@ -169,7 +169,7 @@ characters = {
 		name = "Boc Aseca"
 		portraits = {
 			army = {
-				large = "gfx/leaders/RYL/Generic_Twilek4.png"
+				large = "gfx/leaders/ORA/Boc_Aseca.png"
 			}
 		}
 	}
