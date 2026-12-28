@@ -1,0 +1,59 @@
+ORA_zsinj_army_modifier = {
+	enable = { always = yes }
+	icon = GFX_idea_stormtrooper_legions
+	army_org_factor = ORA_zs_A_army_org_factor
+	experience_gain_army_factor = ORA_zs_A_experience_gain_army_factor
+	command_power_gain_mult = ORA_zs_A_command_power_gain_mult
+	army_attack_factor = ORA_zs_A_army_attack_factor
+	max_command_power = ORA_zs_A_max_command_power
+	army_armor_attack_factor = ORA_zs_A_army_armor_attack_factor
+	planning_speed = ORA_zs_A_planning_speed
+	experience_gain_army = ORA_zs_A_experience_gain_army
+	army_artillery_attack_factor = ORA_zs_A_army_artillery_attack_factor
+	special_forces_cap = ORA_zs_A_special_forces_cap
+	army_morale_factor = ORA_zs_A_army_morale_factor
+	training_time_army_factor = ORA_zs_A_training_time_army_factor
+	army_defence_factor = ORA_zs_A_army_defence_factor
+	special_forces_attack_factor = ORA_zs_A_special_forces_attack_factor
+	stability_factor = ORA_zs_A_stability_factor
+	special_forces_defence_factor = ORA_zs_A_special_forces_defence_factor
+	industrial_capacity_factory = ORA_zs_A_industrial_capacity_factory
+	conscription = ORA_zs_A_conscription
+	mobilization_speed = ORA_zs_A_mobilization_speed
+	weekly_manpower = ORA_zs_A_weekly_manpower
+}
+
+ORA_zsinj_crime_modifier = {
+	enable = { always = yes }
+	icon = GFX_idea_black_market_economy
+	consumer_goods_factor = ORA_zs_C_consumer_goods_factor
+	operative_slot = ORA_zs_C_operative_slot
+	production_speed_buildings_factor = ORA_zs_C_production_speed_buildings_factor
+	political_power_factor = ORA_zs_C_political_power_factor
+	stability_factor = ORA_zs_C_stability_factor
+	resistance_growth_on_our_occupied_states = ORA_zs_C_resistance_growth_on_our_occupied_states
+	required_garrison_factor = ORA_zs_C_required_garrison_factor
+	production_factory_max_efficiency_factor = ORA_zs_C_production_factory_max_efficiency_factor
+	research_speed_factor = ORA_zs_C_research_speed_factor
+	trade_opinion_factor = ORA_zs_C_trade_opinion_factor
+	conscription = ORA_zs_C_conscription
+}
+
+ORA_zsinj_navy_modifier = {
+	enable = { always = yes }
+	icon = GFX_idea_fleet_drills
+	experience_gain_navy_factor = ORA_zs_N_experience_gain_navy_factor
+	navy_org_factor = ORA_zs_N_navy_org_factor
+	research_speed_factor = ORA_zs_N_research_speed_factor
+	industrial_capacity_dockyard = ORA_zs_N_industrial_capacity_dockyard
+	navy_capital_ship_attack_factor = ORA_zs_N_navy_capital_ship_attack_factor
+	navy_capital_ship_defence_factor = ORA_zs_N_navy_capital_ship_defence_factor
+	repair_speed_factor = ORA_zs_N_repair_speed_factor
+	naval_coordination = ORA_zs_N_naval_coordination
+	naval_hit_chance = ORA_zs_N_naval_hit_chance
+	stability_factor = ORA_zs_N_stability_factor
+	war_support_factor = ORA_zs_N_war_support_factor
+	max_command_power = ORA_zs_N_max_command_power
+	command_power_gain_mult = ORA_zs_N_command_power_gain_mult
+}
+

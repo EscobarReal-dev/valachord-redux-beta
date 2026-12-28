@@ -1,0 +1,54 @@
+add_namespace = ora_zsinj
+
+# ultimato ao Corporate Sector (foco ORA_ultimatum_csa). ROOT = CSA
+country_event = {
+	id = ora_zsinj.1
+	title = ora_zsinj.1.t
+	desc = ora_zsinj.1.d
+	picture = GFX_report_event_generic_two_imperials
+
+	is_triggered_only = yes
+
+	option = {
+		name = ora_zsinj.1.a
+		trigger = { is_subject = no }
+		ai_chance = { factor = 60 }
+		ORA = {
+			set_autonomy = {
+				target = CSA
+				autonomy_state = autonomy_puppet
+				freedom_level = 0.4
+			}
+			country_event = { id = ora_zsinj.2 hours = 2 }
+		}
+	}
+	option = {
+		name = ora_zsinj.1.b
+		ai_chance = { factor = 40 }
+		ORA = {
+			declare_war_on = {
+				target = CSA
+				type = annex_everything
+			}
+			country_event = { id = ora_zsinj.3 hours = 2 }
+		}
+	}
+}
+
+country_event = {
+	id = ora_zsinj.2
+	title = ora_zsinj.2.t
+	desc = ora_zsinj.2.d
+	picture = GFX_report_event_generic_two_imperials
+	is_triggered_only = yes
+	option = { name = ora_zsinj.2.a }
+}
+
+country_event = {
+	id = ora_zsinj.3
+	title = ora_zsinj.3.t
+	desc = ora_zsinj.3.d
+	picture = GFX_report_event_generic_two_imperials
+	is_triggered_only = yes
+	option = { name = ora_zsinj.3.a }
+}

@@ -613,6 +613,9 @@ focus = {
 			}
 		}
 		completion_reward = {
+			add_political_power = 150
+			add_stability = 0.05
+			add_country_leader_trait = ORA_zsinj_grand_moff
 		}
 	}
 	focus = {
@@ -624,6 +627,18 @@ focus = {
 		search_filters = { FOCUS_FILTER_ARMY_XP }
 		prerequisite = { focus = ORA_appoint_zsinj }
 		completion_reward = {
+			custom_effect_tooltip = ORA_reorganize_army_tt
+			hidden_effect = {
+				add_to_variable = { ORA_zs_A_army_org_factor = 0.05 }
+				ORA_zsinj_refresh_A = yes
+			}
+			army_experience = 50
+			add_doctrine_cost_reduction = {
+				name = ORA_reorganize_army
+				cost_reduction = 0.5
+				uses = 1
+				category = land_doctrine
+			}
 		}
 	}
 	focus = {
@@ -635,6 +650,13 @@ focus = {
 		search_filters = { FOCUS_FILTER_ARMY_XP }
 		prerequisite = { focus = ORA_reorganize_army }
 		completion_reward = {
+			custom_effect_tooltip = ORA_officer_renewal_tt
+			hidden_effect = {
+				add_to_variable = { ORA_zs_A_experience_gain_army_factor = 0.1 }
+				add_to_variable = { ORA_zs_A_command_power_gain_mult = 0.1 }
+				ORA_zsinj_refresh_A = yes
+			}
+			army_experience = 25
 		}
 	}
 	focus = {
@@ -646,6 +668,21 @@ focus = {
 		search_filters = { FOCUS_FILTER_ARMY_XP }
 		prerequisite = { focus = ORA_reorganize_army }
 		completion_reward = {
+			custom_effect_tooltip = ORA_establish_trooper_corps_tt
+			hidden_effect = {
+				add_to_variable = { ORA_zs_A_army_attack_factor = 0.05 }
+				ORA_zsinj_refresh_A = yes
+			}
+			capital_scope = {
+				create_unit = {
+					division = "name = \"1st Zsinj Trooper Corps\" division_template = \"Stormtrooper Legion\" start_experience_factor = 0.3 start_equipment_factor = 1.0"
+					owner = ORA
+				}
+				create_unit = {
+					division = "name = \"2nd Zsinj Trooper Corps\" division_template = \"Stormtrooper Legion\" start_experience_factor = 0.3 start_equipment_factor = 1.0"
+					owner = ORA
+				}
+			}
 		}
 	}
 	focus = {
@@ -657,6 +694,15 @@ focus = {
 		search_filters = { FOCUS_FILTER_POLITICAL }
 		prerequisite = { focus = ORA_reorganize_army }
 		completion_reward = {
+			custom_effect_tooltip = ORA_promote_current_leaders_tt
+			hidden_effect = {
+				add_to_variable = { ORA_zs_A_max_command_power = 20 }
+				ORA_zsinj_refresh_A = yes
+			}
+			add_command_power = 40
+			random_army_leader = { gain_xp = 500 }
+			random_army_leader = { gain_xp = 500 }
+			random_army_leader = { gain_xp = 500 }
 		}
 	}
 	focus = {
@@ -668,6 +714,26 @@ focus = {
 		search_filters = { FOCUS_FILTER_RESEARCH }
 		prerequisite = { focus = ORA_officer_renewal }
 		completion_reward = {
+			custom_effect_tooltip = ORA_corporate_walkers_tt
+			hidden_effect = {
+				add_to_variable = { ORA_zs_A_army_armor_attack_factor = 0.05 }
+				ORA_zsinj_refresh_A = yes
+			}
+			if = {
+				limit = { has_dlc = "No Step Back" }
+				add_equipment_to_stockpile = {
+					type = heavy_tank_chassis_1
+					amount = 150
+					variant_name = "All Terrain Armoured Transport"
+					producer = ORA
+				}
+			}
+			add_tech_bonus = {
+				name = ORA_corporate_walkers
+				bonus = 0.5
+				uses = 1
+				category = armor
+			}
 		}
 	}
 	focus = {
@@ -679,6 +745,21 @@ focus = {
 		search_filters = { FOCUS_FILTER_ARMY_XP }
 		prerequisite = { focus = ORA_establish_trooper_corps }
 		completion_reward = {
+			capital_scope = {
+				create_unit = {
+					division = "name = \"3rd Zsinj Trooper Corps\" division_template = \"Stormtrooper Legion\" start_experience_factor = 0.3 start_equipment_factor = 1.0"
+					owner = ORA
+				}
+				create_unit = {
+					division = "name = \"4th Zsinj Trooper Corps\" division_template = \"Stormtrooper Legion\" start_experience_factor = 0.3 start_equipment_factor = 1.0"
+					owner = ORA
+				}
+				create_unit = {
+					division = "name = \"5th Zsinj Trooper Corps\" division_template = \"Stormtrooper Legion\" start_experience_factor = 0.3 start_equipment_factor = 1.0"
+					owner = ORA
+				}
+			}
+			add_manpower = 50000
 		}
 	}
 	focus = {
@@ -690,6 +771,12 @@ focus = {
 		search_filters = { FOCUS_FILTER_ARMY_XP }
 		prerequisite = { focus = ORA_promote_current_leaders focus = ORA_establish_trooper_corps }
 		completion_reward = {
+			custom_effect_tooltip = ORA_officer_academy_tt
+			hidden_effect = {
+				add_to_variable = { ORA_zs_A_planning_speed = 0.15 }
+				add_to_variable = { ORA_zs_A_experience_gain_army = 0.1 }
+				ORA_zsinj_refresh_A = yes
+			}
 		}
 	}
 	focus = {
@@ -701,6 +788,17 @@ focus = {
 		search_filters = { FOCUS_FILTER_RESEARCH }
 		prerequisite = { focus = ORA_corporate_walkers }
 		completion_reward = {
+			custom_effect_tooltip = ORA_advanced_artillery_tt
+			hidden_effect = {
+				add_to_variable = { ORA_zs_A_army_artillery_attack_factor = 0.1 }
+				ORA_zsinj_refresh_A = yes
+			}
+			add_tech_bonus = {
+				name = ORA_advanced_artillery
+				bonus = 1.0
+				uses = 2
+				category = artillery
+			}
 		}
 	}
 	focus = {
@@ -712,6 +810,18 @@ focus = {
 		search_filters = { FOCUS_FILTER_RESEARCH }
 		prerequisite = { focus = ORA_new_trooper_corps }
 		completion_reward = {
+			custom_effect_tooltip = ORA_corps_secondary_roles_tt
+			hidden_effect = {
+				add_to_variable = { ORA_zs_A_special_forces_cap = 0.05 }
+				add_to_variable = { ORA_zs_A_army_morale_factor = 0.05 }
+				ORA_zsinj_refresh_A = yes
+			}
+			add_tech_bonus = {
+				name = ORA_corps_secondary_roles
+				bonus = 1.0
+				uses = 1
+				category = support_tech
+			}
 		}
 	}
 	focus = {
@@ -723,6 +833,18 @@ focus = {
 		search_filters = { FOCUS_FILTER_ARMY_XP }
 		prerequisite = { focus = ORA_officer_academy }
 		completion_reward = {
+			custom_effect_tooltip = ORA_clone_instructors_tt
+			hidden_effect = {
+				add_to_variable = { ORA_zs_A_training_time_army_factor = -0.15 }
+				add_to_variable = { ORA_zs_A_army_defence_factor = 0.05 }
+				ORA_zsinj_refresh_A = yes
+			}
+			add_doctrine_cost_reduction = {
+				name = ORA_clone_instructors
+				cost_reduction = 0.5
+				uses = 1
+				category = land_doctrine
+			}
 		}
 	}
 	focus = {
@@ -734,6 +856,12 @@ focus = {
 		search_filters = { FOCUS_FILTER_RESEARCH }
 		prerequisite = { focus = ORA_establish_trooper_corps focus = ORA_promote_current_leaders }
 		completion_reward = {
+			add_tech_bonus = {
+				name = ORA_steal_tank_blueprints
+				bonus = 1.0
+				uses = 2
+				category = cat_medium_armor
+			}
 		}
 	}
 	focus = {
@@ -746,6 +874,44 @@ focus = {
 		prerequisite = { focus = ORA_corps_secondary_roles }
 		prerequisite = { focus = ORA_clone_instructors }
 		completion_reward = {
+			custom_effect_tooltip = ORA_raptor_commandos_tt
+			hidden_effect = {
+				add_to_variable = { ORA_zs_A_special_forces_attack_factor = 0.1 }
+				ORA_zsinj_refresh_A = yes
+			}
+			division_template = {
+				name = "Raptor Commandos"
+				is_locked = yes
+				regiments = {
+					infiltrator = { x = 0 y = 0 }
+					infiltrator = { x = 0 y = 1 }
+					infiltrator = { x = 0 y = 2 }
+					infiltrator = { x = 1 y = 0 }
+					infiltrator = { x = 1 y = 1 }
+					infiltrator = { x = 1 y = 2 }
+					infiltrator = { x = 2 y = 0 }
+					infiltrator = { x = 2 y = 1 }
+					infiltrator = { x = 2 y = 2 }
+				}
+				support = {
+					engineer = { x = 0 y = 0 }
+					recon = { x = 0 y = 1 }
+				}
+			}
+			capital_scope = {
+				create_unit = {
+					division = "name = \"1st Raptor Commandos\" division_template = \"Raptor Commandos\" start_experience_factor = 0.9 start_equipment_factor = 1.0"
+					owner = ORA
+				}
+				create_unit = {
+					division = "name = \"2nd Raptor Commandos\" division_template = \"Raptor Commandos\" start_experience_factor = 0.9 start_equipment_factor = 1.0"
+					owner = ORA
+				}
+				create_unit = {
+					division = "name = \"3rd Raptor Commandos\" division_template = \"Raptor Commandos\" start_experience_factor = 0.9 start_equipment_factor = 1.0"
+					owner = ORA
+				}
+			}
 		}
 	}
 	focus = {
@@ -757,6 +923,24 @@ focus = {
 		search_filters = { FOCUS_FILTER_INDUSTRY }
 		prerequisite = { focus = ORA_appoint_zsinj }
 		completion_reward = {
+			custom_effect_tooltip = ORA_black_market_tt
+			hidden_effect = {
+				add_to_variable = { ORA_zs_C_consumer_goods_factor = -0.03 }
+				ORA_zsinj_refresh_C = yes
+			}
+			add_political_power = 50
+			if = {
+				limit = { country_exists = BLS }
+				BLS = { add_opinion_modifier = { target = ORA modifier = medium_increase } }
+			}
+			if = {
+				limit = { country_exists = PYK }
+				PYK = { add_opinion_modifier = { target = ORA modifier = medium_increase } }
+			}
+			if = {
+				limit = { country_exists = HUT }
+				HUT = { add_opinion_modifier = { target = ORA modifier = medium_increase } }
+			}
 		}
 	}
 	focus = {
@@ -768,6 +952,15 @@ focus = {
 		search_filters = { FOCUS_FILTER_POLITICAL }
 		prerequisite = { focus = ORA_black_market }
 		completion_reward = {
+			custom_effect_tooltip = ORA_work_with_black_sun_tt
+			hidden_effect = {
+				add_to_variable = { ORA_zs_C_operative_slot = 1 }
+				ORA_zsinj_refresh_C = yes
+			}
+			if = {
+				limit = { country_exists = BLS }
+				BLS = { add_opinion_modifier = { target = ORA modifier = large_increase } }
+			}
 		}
 	}
 	focus = {
@@ -779,6 +972,12 @@ focus = {
 		search_filters = { FOCUS_FILTER_INDUSTRY }
 		prerequisite = { focus = ORA_black_market }
 		completion_reward = {
+			custom_effect_tooltip = ORA_launder_money_tt
+			hidden_effect = {
+				add_to_variable = { ORA_zs_C_consumer_goods_factor = -0.05 }
+				ORA_zsinj_refresh_C = yes
+			}
+			add_political_power = 100
 		}
 	}
 	focus = {
@@ -790,6 +989,37 @@ focus = {
 		search_filters = { FOCUS_FILTER_POLITICAL }
 		prerequisite = { focus = ORA_black_market }
 		completion_reward = {
+			custom_effect_tooltip = ORA_cooperate_pykes_tt
+			hidden_effect = {
+				add_to_variable = { ORA_zs_C_production_speed_buildings_factor = 0.05 }
+				ORA_zsinj_refresh_C = yes
+			}
+			random_owned_controlled_state = {
+				limit = {
+					is_core_of = ORA
+				}
+				add_extra_state_shared_building_slots = 1
+				add_building_construction = {
+					type = industrial_complex
+					level = 1
+					instant_build = yes
+				}
+			}
+			random_owned_controlled_state = {
+				limit = {
+					is_core_of = ORA
+				}
+				add_extra_state_shared_building_slots = 1
+				add_building_construction = {
+					type = industrial_complex
+					level = 1
+					instant_build = yes
+				}
+			}
+			if = {
+				limit = { country_exists = PYK }
+				PYK = { add_opinion_modifier = { target = ORA modifier = large_increase } }
+			}
 		}
 	}
 	focus = {
@@ -801,6 +1031,12 @@ focus = {
 		search_filters = { FOCUS_FILTER_INDUSTRY }
 		prerequisite = { focus = ORA_black_market }
 		completion_reward = {
+			custom_effect_tooltip = ORA_protect_syndicates_tt
+			hidden_effect = {
+				add_to_variable = { ORA_zs_C_political_power_factor = 0.1 }
+				add_to_variable = { ORA_zs_C_stability_factor = -0.03 }
+				ORA_zsinj_refresh_C = yes
+			}
 		}
 	}
 	focus = {
@@ -812,6 +1048,12 @@ focus = {
 		search_filters = { FOCUS_FILTER_STABILITY }
 		prerequisite = { focus = ORA_work_with_black_sun focus = ORA_launder_money focus = ORA_cooperate_pykes }
 		completion_reward = {
+			custom_effect_tooltip = ORA_enforce_the_law_tt
+			hidden_effect = {
+				add_to_variable = { ORA_zs_C_resistance_growth_on_our_occupied_states = -0.15 }
+				add_to_variable = { ORA_zs_C_required_garrison_factor = -0.2 }
+				ORA_zsinj_refresh_C = yes
+			}
 		}
 	}
 	focus = {
@@ -823,6 +1065,21 @@ focus = {
 		search_filters = { FOCUS_FILTER_INDUSTRY }
 		prerequisite = { focus = ORA_protect_syndicates }
 		completion_reward = {
+			custom_effect_tooltip = ORA_black_market_trade_tt
+			hidden_effect = {
+				add_to_variable = { ORA_zs_C_production_factory_max_efficiency_factor = 0.05 }
+				ORA_zsinj_refresh_C = yes
+			}
+			add_equipment_to_stockpile = {
+				type = infantry_equipment
+				amount = 5000
+				producer = ORA
+			}
+			add_equipment_to_stockpile = {
+				type = motorized_equipment_0
+				amount = 500
+				producer = ORA
+			}
 		}
 	}
 	focus = {
@@ -834,6 +1091,17 @@ focus = {
 		search_filters = { FOCUS_FILTER_RESEARCH }
 		prerequisite = { focus = ORA_enforce_the_law }
 		completion_reward = {
+			custom_effect_tooltip = ORA_slicer_crews_tt
+			hidden_effect = {
+				add_to_variable = { ORA_zs_C_research_speed_factor = 0.03 }
+				ORA_zsinj_refresh_C = yes
+			}
+			add_tech_bonus = {
+				name = ORA_slicer_crews
+				bonus = 1.0
+				uses = 2
+				category = electronics
+			}
 		}
 	}
 	focus = {
@@ -846,6 +1114,16 @@ focus = {
 		prerequisite = { focus = ORA_cooperate_pykes }
 		prerequisite = { focus = ORA_enforce_the_law }
 		completion_reward = {
+			custom_effect_tooltip = ORA_trade_routes_tt
+			hidden_effect = {
+				add_to_variable = { ORA_zs_C_trade_opinion_factor = 0.2 }
+				ORA_zsinj_refresh_C = yes
+			}
+			add_equipment_to_stockpile = {
+				type = convoy
+				amount = 75
+				producer = ORA
+			}
 		}
 	}
 	focus = {
@@ -857,6 +1135,35 @@ focus = {
 		search_filters = { FOCUS_FILTER_POLITICAL }
 		prerequisite = { focus = ORA_slicer_crews }
 		completion_reward = {
+			custom_effect_tooltip = ORA_crime_connections_tt
+			hidden_effect = {
+				add_to_variable = { ORA_zs_C_political_power_factor = 0.1 }
+				add_to_variable = { ORA_zs_C_operative_slot = 1 }
+				add_to_variable = { ORA_zs_C_stability_factor = 0.05 }
+				ORA_zsinj_refresh_C = yes
+			}
+			random_owned_controlled_state = {
+				limit = {
+					is_core_of = ORA
+				}
+				add_extra_state_shared_building_slots = 1
+				add_building_construction = {
+					type = industrial_complex
+					level = 1
+					instant_build = yes
+				}
+			}
+			random_owned_controlled_state = {
+				limit = {
+					is_core_of = ORA
+				}
+				add_extra_state_shared_building_slots = 1
+				add_building_construction = {
+					type = industrial_complex
+					level = 1
+					instant_build = yes
+				}
+			}
 		}
 	}
 	focus = {
@@ -869,6 +1176,45 @@ focus = {
 		prerequisite = { focus = ORA_officer_academy }
 		prerequisite = { focus = ORA_corps_secondary_roles }
 		completion_reward = {
+			custom_effect_tooltip = ORA_criminal_syndicates_deal_tt
+			hidden_effect = {
+				add_to_variable = { ORA_zs_C_conscription = 0.005 }
+				ORA_zsinj_refresh_C = yes
+			}
+			random_owned_controlled_state = {
+				limit = {
+					is_core_of = ORA
+				}
+				add_extra_state_shared_building_slots = 1
+				add_building_construction = {
+					type = arms_factory
+					level = 1
+					instant_build = yes
+				}
+			}
+			random_owned_controlled_state = {
+				limit = {
+					is_core_of = ORA
+				}
+				add_extra_state_shared_building_slots = 1
+				add_building_construction = {
+					type = arms_factory
+					level = 1
+					instant_build = yes
+				}
+			}
+			random_owned_controlled_state = {
+				limit = {
+					is_core_of = ORA
+				}
+				add_extra_state_shared_building_slots = 1
+				add_building_construction = {
+					type = arms_factory
+					level = 1
+					instant_build = yes
+				}
+			}
+			add_manpower = 50000
 		}
 	}
 	focus = {
@@ -880,6 +1226,17 @@ focus = {
 		search_filters = { FOCUS_FILTER_NAVY_XP }
 		prerequisite = { focus = ORA_appoint_zsinj }
 		completion_reward = {
+			custom_effect_tooltip = ORA_battlefield_reactions_tt
+			hidden_effect = {
+				add_to_variable = { ORA_zs_N_experience_gain_navy_factor = 0.1 }
+				ORA_zsinj_refresh_N = yes
+			}
+			add_doctrine_cost_reduction = {
+				name = ORA_battlefield_reactions
+				cost_reduction = 0.5
+				uses = 1
+				category = naval_doctrine
+			}
 		}
 	}
 	focus = {
@@ -891,6 +1248,12 @@ focus = {
 		search_filters = { FOCUS_FILTER_NAVY_XP }
 		prerequisite = { focus = ORA_appoint_zsinj }
 		completion_reward = {
+			custom_effect_tooltip = ORA_reorganize_navy_tt
+			hidden_effect = {
+				add_to_variable = { ORA_zs_N_navy_org_factor = 0.05 }
+				ORA_zsinj_refresh_N = yes
+			}
+			navy_experience = 50
 		}
 	}
 	focus = {
@@ -903,6 +1266,14 @@ focus = {
 		prerequisite = { focus = ORA_reorganize_navy }
 		prerequisite = { focus = ORA_battlefield_reactions }
 		completion_reward = {
+			add_manpower = 50000
+			if = {
+				limit = { has_idea = alien_population }
+				swap_ideas = {
+					remove_idea = alien_population
+					add_idea = ORA_alien_population_enlisted
+				}
+			}
 		}
 	}
 	focus = {
@@ -914,6 +1285,12 @@ focus = {
 		search_filters = { FOCUS_FILTER_WAR_SUPPORT }
 		prerequisite = { focus = ORA_reorganize_navy }
 		completion_reward = {
+			custom_effect_tooltip = ORA_freedom_of_empire_tt
+			hidden_effect = {
+				add_to_variable = { ORA_zs_N_research_speed_factor = 0.05 }
+				ORA_zsinj_refresh_N = yes
+			}
+			add_research_slot = 1
 		}
 	}
 	focus = {
@@ -926,6 +1303,59 @@ focus = {
 		prerequisite = { focus = ORA_reorganize_navy }
 		mutually_exclusive = { focus = ORA_funding_destroyers }
 		completion_reward = {
+			custom_effect_tooltip = ORA_mass_production_destroyers_tt
+			hidden_effect = {
+				add_to_variable = { ORA_zs_N_industrial_capacity_dockyard = 0.15 }
+				ORA_zsinj_refresh_N = yes
+			}
+			random_owned_controlled_state = {
+				limit = {
+					is_core_of = ORA
+					is_coastal = yes
+				}
+				add_extra_state_shared_building_slots = 1
+				add_building_construction = {
+					type = dockyard
+					level = 1
+					instant_build = yes
+				}
+			}
+			random_owned_controlled_state = {
+				limit = {
+					is_core_of = ORA
+					is_coastal = yes
+				}
+				add_extra_state_shared_building_slots = 1
+				add_building_construction = {
+					type = dockyard
+					level = 1
+					instant_build = yes
+				}
+			}
+			random_owned_controlled_state = {
+				limit = {
+					is_core_of = ORA
+					is_coastal = yes
+				}
+				add_extra_state_shared_building_slots = 1
+				add_building_construction = {
+					type = dockyard
+					level = 1
+					instant_build = yes
+				}
+			}
+			random_owned_controlled_state = {
+				limit = {
+					is_core_of = ORA
+					is_coastal = yes
+				}
+				add_extra_state_shared_building_slots = 1
+				add_building_construction = {
+					type = dockyard
+					level = 1
+					instant_build = yes
+				}
+			}
 		}
 	}
 	focus = {
@@ -938,6 +1368,30 @@ focus = {
 		prerequisite = { focus = ORA_reorganize_navy }
 		mutually_exclusive = { focus = ORA_mass_production_destroyers }
 		completion_reward = {
+			custom_effect_tooltip = ORA_funding_destroyers_tt
+			hidden_effect = {
+				add_to_variable = { ORA_zs_N_navy_capital_ship_attack_factor = 0.05 }
+				add_to_variable = { ORA_zs_N_navy_capital_ship_defence_factor = 0.05 }
+				ORA_zsinj_refresh_N = yes
+			}
+			random_owned_controlled_state = {
+				limit = {
+					is_core_of = ORA
+					is_coastal = yes
+				}
+				add_extra_state_shared_building_slots = 1
+				add_building_construction = {
+					type = dockyard
+					level = 1
+					instant_build = yes
+				}
+			}
+			add_tech_bonus = {
+				name = ORA_funding_destroyers
+				bonus = 1.0
+				uses = 2
+				category = bb_tech
+			}
 		}
 	}
 	focus = {
@@ -950,6 +1404,12 @@ focus = {
 		prerequisite = { focus = ORA_train_non_humans }
 		mutually_exclusive = { focus = ORA_prison_volunteers }
 		completion_reward = {
+			custom_effect_tooltip = ORA_auxiliary_crews_tt
+			hidden_effect = {
+				add_to_variable = { ORA_zs_N_repair_speed_factor = 0.15 }
+				ORA_zsinj_refresh_N = yes
+			}
+			add_manpower = 30000
 		}
 	}
 	focus = {
@@ -962,6 +1422,12 @@ focus = {
 		prerequisite = { focus = ORA_train_non_humans }
 		mutually_exclusive = { focus = ORA_auxiliary_crews }
 		completion_reward = {
+			custom_effect_tooltip = ORA_prison_volunteers_tt
+			hidden_effect = {
+				add_to_variable = { ORA_zs_N_navy_org_factor = -0.03 }
+				ORA_zsinj_refresh_N = yes
+			}
+			add_manpower = 120000
 		}
 	}
 	focus = {
@@ -973,6 +1439,12 @@ focus = {
 		search_filters = { FOCUS_FILTER_NAVY_XP }
 		prerequisite = { focus = ORA_auxiliary_crews focus = ORA_prison_volunteers }
 		completion_reward = {
+			custom_effect_tooltip = ORA_professional_crewmen_tt
+			hidden_effect = {
+				add_to_variable = { ORA_zs_N_navy_org_factor = 0.08 }
+				add_to_variable = { ORA_zs_N_naval_coordination = 0.1 }
+				ORA_zsinj_refresh_N = yes
+			}
 		}
 	}
 	focus = {
@@ -984,6 +1456,12 @@ focus = {
 		search_filters = { FOCUS_FILTER_NAVY_XP }
 		prerequisite = { focus = ORA_professional_crewmen }
 		completion_reward = {
+			custom_effect_tooltip = ORA_battlefield_exercises_tt
+			hidden_effect = {
+				add_to_variable = { ORA_zs_N_naval_hit_chance = 0.05 }
+				ORA_zsinj_refresh_N = yes
+			}
+			navy_experience = 75
 		}
 	}
 	focus = {
@@ -995,6 +1473,13 @@ focus = {
 		search_filters = { FOCUS_FILTER_STABILITY }
 		prerequisite = { focus = ORA_freedom_of_empire }
 		completion_reward = {
+			custom_effect_tooltip = ORA_cult_of_personality_tt
+			hidden_effect = {
+				add_to_variable = { ORA_zs_N_stability_factor = 0.05 }
+				add_to_variable = { ORA_zs_N_war_support_factor = 0.05 }
+				ORA_zsinj_refresh_N = yes
+			}
+			add_political_power = 50
 		}
 	}
 	focus = {
@@ -1006,6 +1491,40 @@ focus = {
 		search_filters = { FOCUS_FILTER_NAVY_XP }
 		prerequisite = { focus = ORA_funding_destroyers }
 		completion_reward = {
+			if = {
+				limit = { has_dlc = "Man the Guns" }
+				create_equipment_variant = {
+					name = "Aggressor Class"
+					type = ship_hull_heavy_2
+					name_group = EMP_BB_HISTORICAL
+					model = "EMP_battleship_entity"
+					parent_version = 0
+					allow_without_tech = yes
+					modules = {
+						fixed_ship_battery_slot = ship_heavy_battery_3
+						fixed_ship_anti_air_slot = ship_anti_air_2
+						fixed_ship_fire_control_system_slot = ship_fire_control_system_2
+						fixed_ship_radar_slot = empty
+						fixed_ship_engine_slot = heavy_ship_engine_2
+						fixed_ship_secondaries_slot = ship_secondaries_1
+						fixed_ship_armor_slot = ship_armor_bb_2
+						front_1_custom_slot = ship_heavy_battery_3
+						mid_1_custom_slot = ship_heavy_battery_3
+						mid_2_custom_slot = ship_heavy_battery_3
+						rear_1_custom_slot = ship_heavy_battery_3
+					}
+				}
+				create_ship = {
+					type = ship_hull_heavy_2
+					equipment_variant = "Aggressor Class"
+					name = "Iron Fist"
+				}
+				create_ship = {
+					type = ship_hull_heavy_2
+					equipment_variant = "Aggressor Class"
+					name = "Night Hammer"
+				}
+			}
 		}
 	}
 	focus = {
@@ -1017,6 +1536,33 @@ focus = {
 		search_filters = { FOCUS_FILTER_AIR_XP }
 		prerequisite = { focus = ORA_funding_destroyers }
 		completion_reward = {
+			if = {
+				limit = { has_dlc = "By Blood Alone" }
+				create_equipment_variant = {
+					name = "TIE Raptor"
+					type = small_plane_airframe_2
+					allow_without_tech = yes
+					modules = {
+						fixed_main_weapon_slot = aircraft_cannon_1_2x
+						fixed_auxiliary_weapon_slot_1 = light_mg_2x
+						engine_type_slot = engine_3_1x
+						special_type_slot_1 = empty
+					}
+					icon = "GFX_EMP_fighter_equipment_3_medium"
+				}
+				add_equipment_to_stockpile = {
+					type = small_plane_airframe_2
+					amount = 120
+					variant_name = "TIE Raptor"
+					producer = ORA
+				}
+			}
+			add_tech_bonus = {
+				name = ORA_tie_raptor
+				bonus = 1.0
+				uses = 1
+				category = light_fighter
+			}
 		}
 	}
 	focus = {
@@ -1028,6 +1574,13 @@ focus = {
 		search_filters = { FOCUS_FILTER_STABILITY }
 		prerequisite = { focus = ORA_cult_of_personality }
 		completion_reward = {
+			custom_effect_tooltip = ORA_oaths_to_zsinj_tt
+			hidden_effect = {
+				add_to_variable = { ORA_zs_N_war_support_factor = 0.05 }
+				add_to_variable = { ORA_zs_A_army_morale_factor = 0.05 }
+				ORA_zsinj_refresh_N = yes
+				ORA_zsinj_refresh_A = yes
+			}
 		}
 	}
 	focus = {
@@ -1039,6 +1592,15 @@ focus = {
 		search_filters = { FOCUS_FILTER_NAVY_XP }
 		prerequisite = { focus = ORA_cult_of_personality }
 		completion_reward = {
+			custom_effect_tooltip = ORA_promote_loyal_officers_tt
+			hidden_effect = {
+				add_to_variable = { ORA_zs_N_max_command_power = 20 }
+				add_to_variable = { ORA_zs_N_command_power_gain_mult = 0.1 }
+				ORA_zsinj_refresh_N = yes
+			}
+			add_command_power = 40
+			navy_experience = 25
+			army_experience = 25
 		}
 	}
 	focus = {
@@ -1051,6 +1613,14 @@ focus = {
 		prerequisite = { focus = ORA_oaths_to_zsinj }
 		prerequisite = { focus = ORA_promote_loyal_officers }
 		completion_reward = {
+			add_political_power = 150
+			add_war_support = 0.05
+			add_research_slot = 1
+			if = {
+				limit = { has_country_leader = { character = ORA_zsinj ruling_only = yes } }
+				remove_country_leader_trait = ORA_zsinj_grand_moff
+				add_country_leader_trait = ORA_zsinj_warlord
+			}
 		}
 	}
 	focus = {
@@ -1063,7 +1633,15 @@ focus = {
 		prerequisite = { focus = ORA_criminal_syndicates_deal }
 		prerequisite = { focus = ORA_crime_connections }
 		prerequisite = { focus = ORA_zsinj_ascends }
+		available = {
+			NOT = { has_war_together_with = EMP }
+		}
 		completion_reward = {
+			add_stability = 0.1
+			add_war_support = 0.1
+			custom_effect_tooltip = ORA_zsinj_empire_tt
+			hidden_effect = { ORA_zsinj_break_from_empire = yes }
+			set_cosmetic_tag = ORA_ZSINJ
 		}
 	}
 	focus = {
@@ -1075,6 +1653,8 @@ focus = {
 		search_filters = { FOCUS_FILTER_STABILITY }
 		prerequisite = { focus = ORA_zsinj_empire }
 		completion_reward = {
+			add_stability = 0.05
+			add_political_power = 75
 		}
 	}
 	focus = {
@@ -1087,6 +1667,14 @@ focus = {
 		prerequisite = { focus = ORA_inspect_higher_ranks }
 		mutually_exclusive = { focus = ORA_purge_disloyal }
 		completion_reward = {
+			custom_effect_tooltip = ORA_retain_disloyal_tt
+			hidden_effect = {
+				add_to_variable = { ORA_zs_A_army_org_factor = 0.05 }
+				add_to_variable = { ORA_zs_A_planning_speed = 0.1 }
+				add_to_variable = { ORA_zs_A_stability_factor = -0.05 }
+				ORA_zsinj_refresh_A = yes
+			}
+			army_experience = 50
 		}
 	}
 	focus = {
@@ -1099,6 +1687,13 @@ focus = {
 		prerequisite = { focus = ORA_inspect_higher_ranks }
 		mutually_exclusive = { focus = ORA_retain_disloyal }
 		completion_reward = {
+			custom_effect_tooltip = ORA_purge_disloyal_tt
+			hidden_effect = {
+				add_to_variable = { ORA_zs_A_stability_factor = 0.1 }
+				add_to_variable = { ORA_zs_A_army_org_factor = -0.03 }
+				ORA_zsinj_refresh_A = yes
+			}
+			add_political_power = 100
 		}
 	}
 	focus = {
@@ -1110,6 +1705,26 @@ focus = {
 		search_filters = { FOCUS_FILTER_ARMY_XP }
 		prerequisite = { focus = ORA_retain_disloyal focus = ORA_purge_disloyal }
 		completion_reward = {
+			custom_effect_tooltip = ORA_new_imperial_army_tt
+			hidden_effect = {
+				add_to_variable = { ORA_zs_A_army_attack_factor = 0.05 }
+				add_to_variable = { ORA_zs_A_army_defence_factor = 0.05 }
+				ORA_zsinj_refresh_A = yes
+			}
+			capital_scope = {
+				create_unit = {
+					division = "name = \"1st Warlord's Guard\" division_template = \"Stormtrooper Legion\" start_experience_factor = 0.5 start_equipment_factor = 1.0"
+					owner = ORA
+				}
+				create_unit = {
+					division = "name = \"2nd Warlord's Guard\" division_template = \"Stormtrooper Legion\" start_experience_factor = 0.5 start_equipment_factor = 1.0"
+					owner = ORA
+				}
+				create_unit = {
+					division = "name = \"3rd Warlord's Guard\" division_template = \"Stormtrooper Legion\" start_experience_factor = 0.5 start_equipment_factor = 1.0"
+					owner = ORA
+				}
+			}
 		}
 	}
 	focus = {
@@ -1121,6 +1736,13 @@ focus = {
 		search_filters = { FOCUS_FILTER_ARMY_XP }
 		prerequisite = { focus = ORA_new_imperial_army }
 		completion_reward = {
+			custom_effect_tooltip = ORA_expand_special_forces_tt
+			hidden_effect = {
+				add_to_variable = { ORA_zs_A_special_forces_cap = 0.05 }
+				add_to_variable = { ORA_zs_A_special_forces_attack_factor = 0.05 }
+				add_to_variable = { ORA_zs_A_special_forces_defence_factor = 0.1 }
+				ORA_zsinj_refresh_A = yes
+			}
 		}
 	}
 	focus = {
@@ -1132,6 +1754,17 @@ focus = {
 		search_filters = { FOCUS_FILTER_RESEARCH }
 		prerequisite = { focus = ORA_new_imperial_army }
 		completion_reward = {
+			custom_effect_tooltip = ORA_medium_tank_research_tt
+			hidden_effect = {
+				add_to_variable = { ORA_zs_A_army_armor_attack_factor = 0.05 }
+				ORA_zsinj_refresh_A = yes
+			}
+			add_tech_bonus = {
+				name = ORA_medium_tank_research
+				bonus = 1.0
+				uses = 2
+				category = cat_medium_armor
+			}
 		}
 	}
 	focus = {
@@ -1143,6 +1776,13 @@ focus = {
 		search_filters = { FOCUS_FILTER_ARMY_XP }
 		prerequisite = { focus = ORA_purge_disloyal }
 		completion_reward = {
+			custom_effect_tooltip = ORA_new_generation_tt
+			hidden_effect = {
+				add_to_variable = { ORA_zs_A_experience_gain_army_factor = 0.15 }
+				add_to_variable = { ORA_zs_A_army_morale_factor = 0.05 }
+				ORA_zsinj_refresh_A = yes
+			}
+			add_manpower = 100000
 		}
 	}
 	focus = {
@@ -1154,6 +1794,60 @@ focus = {
 		search_filters = { FOCUS_FILTER_INDUSTRY }
 		prerequisite = { focus = ORA_new_imperial_army }
 		completion_reward = {
+			custom_effect_tooltip = ORA_mass_infantry_equipment_tt
+			hidden_effect = {
+				add_to_variable = { ORA_zs_A_industrial_capacity_factory = 0.1 }
+				ORA_zsinj_refresh_A = yes
+			}
+			random_owned_controlled_state = {
+				limit = {
+					is_core_of = ORA
+				}
+				add_extra_state_shared_building_slots = 1
+				add_building_construction = {
+					type = arms_factory
+					level = 1
+					instant_build = yes
+				}
+			}
+			random_owned_controlled_state = {
+				limit = {
+					is_core_of = ORA
+				}
+				add_extra_state_shared_building_slots = 1
+				add_building_construction = {
+					type = arms_factory
+					level = 1
+					instant_build = yes
+				}
+			}
+			random_owned_controlled_state = {
+				limit = {
+					is_core_of = ORA
+				}
+				add_extra_state_shared_building_slots = 1
+				add_building_construction = {
+					type = arms_factory
+					level = 1
+					instant_build = yes
+				}
+			}
+			random_owned_controlled_state = {
+				limit = {
+					is_core_of = ORA
+				}
+				add_extra_state_shared_building_slots = 1
+				add_building_construction = {
+					type = arms_factory
+					level = 1
+					instant_build = yes
+				}
+			}
+			add_equipment_to_stockpile = {
+				type = infantry_equipment
+				amount = 5000
+				producer = ORA
+			}
 		}
 	}
 	focus = {
@@ -1164,7 +1858,26 @@ focus = {
 		cost = 8
 		search_filters = { FOCUS_FILTER_ANNEXATION }
 		prerequisite = { focus = ORA_zsinj_empire }
+		available = {
+			country_exists = CSA
+			is_subject = no
+		}
+		bypass = {
+			OR = {
+				NOT = { country_exists = CSA }
+				CSA = { is_subject_of = ORA }
+				has_war_with = CSA
+			}
+		}
+		ai_will_do = {
+			factor = 1
+			modifier = {
+				factor = 0.1
+				has_war = yes
+			}
+		}
 		completion_reward = {
+			CSA = { country_event = { id = ora_zsinj.1 } }
 		}
 	}
 	focus = {
@@ -1175,7 +1888,29 @@ focus = {
 		cost = 8
 		search_filters = { FOCUS_FILTER_ANNEXATION }
 		prerequisite = { focus = ORA_ultimatum_csa }
+		available = {
+			country_exists = BLS
+			is_subject = no
+		}
+		bypass = {
+			OR = {
+				NOT = { country_exists = BLS }
+				BLS = { is_subject_of = ORA }
+				has_war_with = BLS
+			}
+		}
+		ai_will_do = {
+			factor = 1
+			modifier = {
+				factor = 0.1
+				has_war = yes
+			}
+		}
 		completion_reward = {
+			declare_war_on = {
+				target = BLS
+				type = annex_everything
+			}
 		}
 	}
 	focus = {
@@ -1186,7 +1921,29 @@ focus = {
 		cost = 8
 		search_filters = { FOCUS_FILTER_ANNEXATION }
 		prerequisite = { focus = ORA_eliminate_black_sun }
+		available = {
+			country_exists = PYK
+			is_subject = no
+		}
+		bypass = {
+			OR = {
+				NOT = { country_exists = PYK }
+				PYK = { is_subject_of = ORA }
+				has_war_with = PYK
+			}
+		}
+		ai_will_do = {
+			factor = 1
+			modifier = {
+				factor = 0.1
+				has_war = yes
+			}
+		}
 		completion_reward = {
+			declare_war_on = {
+				target = PYK
+				type = annex_everything
+			}
 		}
 	}
 	focus = {
@@ -1197,7 +1954,29 @@ focus = {
 		cost = 8
 		search_filters = { FOCUS_FILTER_ANNEXATION }
 		prerequisite = { focus = ORA_occupy_pykes }
+		available = {
+			country_exists = HUT
+			is_subject = no
+		}
+		bypass = {
+			OR = {
+				NOT = { country_exists = HUT }
+				HUT = { is_subject_of = ORA }
+				has_war_with = HUT
+			}
+		}
+		ai_will_do = {
+			factor = 1
+			modifier = {
+				factor = 0.1
+				has_war = yes
+			}
+		}
 		completion_reward = {
+			declare_war_on = {
+				target = HUT
+				type = annex_everything
+			}
 		}
 	}
 	focus = {
@@ -1209,6 +1988,13 @@ focus = {
 		search_filters = { FOCUS_FILTER_MANPOWER }
 		prerequisite = { focus = ORA_zsinj_empire }
 		completion_reward = {
+			custom_effect_tooltip = ORA_mass_mobilization_tt
+			hidden_effect = {
+				add_to_variable = { ORA_zs_A_conscription = 0.01 }
+				add_to_variable = { ORA_zs_A_mobilization_speed = 0.2 }
+				ORA_zsinj_refresh_A = yes
+			}
+			add_manpower = 100000
 		}
 	}
 	focus = {
@@ -1220,6 +2006,45 @@ focus = {
 		search_filters = { FOCUS_FILTER_STABILITY }
 		prerequisite = { focus = ORA_mass_mobilization }
 		completion_reward = {
+			custom_effect_tooltip = ORA_consolidate_power_tt
+			hidden_effect = {
+				add_to_variable = { ORA_zs_C_stability_factor = 0.05 }
+				add_to_variable = { ORA_zs_C_political_power_factor = 0.1 }
+				ORA_zsinj_refresh_C = yes
+			}
+			random_owned_controlled_state = {
+				limit = {
+					is_core_of = ORA
+				}
+				add_extra_state_shared_building_slots = 1
+				add_building_construction = {
+					type = industrial_complex
+					level = 1
+					instant_build = yes
+				}
+			}
+			random_owned_controlled_state = {
+				limit = {
+					is_core_of = ORA
+				}
+				add_extra_state_shared_building_slots = 1
+				add_building_construction = {
+					type = industrial_complex
+					level = 1
+					instant_build = yes
+				}
+			}
+			random_owned_controlled_state = {
+				limit = {
+					is_core_of = ORA
+				}
+				add_extra_state_shared_building_slots = 1
+				add_building_construction = {
+					type = industrial_complex
+					level = 1
+					instant_build = yes
+				}
+			}
 		}
 	}
 	focus = {
@@ -1231,6 +2056,12 @@ focus = {
 		search_filters = { FOCUS_FILTER_MANPOWER }
 		prerequisite = { focus = ORA_mass_mobilization }
 		completion_reward = {
+			custom_effect_tooltip = ORA_mass_recruitment_tt
+			hidden_effect = {
+				add_to_variable = { ORA_zs_A_weekly_manpower = 1000 }
+				ORA_zsinj_refresh_A = yes
+			}
+			add_manpower = 200000
 		}
 	}
 }
