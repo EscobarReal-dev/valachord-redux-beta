@@ -10,6 +10,7 @@ categories =  {
 	}
 
 	ocean = {
+		minimum_seazone_dominance = 250
 		color = { 40 83 176 }
 		movement_cost = 1.0
 		is_water = yes
@@ -266,6 +267,7 @@ categories =  {
 	}
 	
 	water_shallow_sea = {
+		minimum_seazone_dominance = 100
 		naval_terrain = yes
 		color = { 56 118 217 } 
 		movement_cost = 1.0
@@ -287,6 +289,7 @@ categories =  {
 	}
 	
 	water_deep_ocean = {
+		minimum_seazone_dominance = 250
 		naval_terrain = yes
 		color = { 2 38 150 }
 		movement_cost = 1.0
@@ -321,6 +324,7 @@ categories =  {
 	}
 	
 	water_gravity_well = {
+		minimum_seazone_dominance = 250
 		naval_terrain = yes
 		color = { 0 13 51 }
 		movement_cost = 1.0
@@ -374,6 +378,7 @@ categories =  {
 	}
 	
 	planetary_oceans = {
+		minimum_seazone_dominance = 100
 		color = { 79 120 232 }
 		movement_cost = 1.0
 		match_value = 0.5
