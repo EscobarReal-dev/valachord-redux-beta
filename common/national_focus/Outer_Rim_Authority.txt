@@ -2040,10 +2040,10 @@ focus = {
 					character = ORA_boc_aseca
 					traits = { knight trait_reckless force_sensitive red_lightsaber }
 					skill = 3
-					attack_skill = 4
+					attack_skill = 6
 					defense_skill = 2
-					planning_skill = 2
-					logistics_skill = 2
+					planning_skill = 1
+					logistics_skill = 1
 				}
 			}
 		}
