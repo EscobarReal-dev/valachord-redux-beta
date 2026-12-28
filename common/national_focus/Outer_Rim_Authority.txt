@@ -1685,7 +1685,7 @@ focus = {
 		}
 	}
 	focus = {
-		id = ORA_sluis_van_shipyards
+		id = ORA_yaga_minor_shipyards
 		icon = GFX_goal_shipyard_rothana
 		x = 8
 		y = 11
@@ -1693,31 +1693,7 @@ focus = {
 		search_filters = { FOCUS_FILTER_INDUSTRY }
 		prerequisite = { focus = ORA_rebuild_what_remains }
 		completion_reward = {
-			if = {
-				limit = { owns_state = 179 controls_state = 179 }
-				179 = {
-					add_extra_state_shared_building_slots = 3
-					add_building_construction = {
-						type = dockyard
-						level = 3
-						instant_build = yes
-					}
-				}
-			}
-			else = {
-				random_owned_controlled_state = {
-					limit = {
-						is_core_of = ORA
-						is_coastal = yes
-					}
-					add_extra_state_shared_building_slots = 3
-					add_building_construction = {
-						type = dockyard
-						level = 3
-						instant_build = yes
-					}
-				}
-			}
+			add_offsite_building = { type = dockyard level = 6 }
 		}
 	}
 	focus = {
@@ -1727,7 +1703,7 @@ focus = {
 		y = 12
 		cost = 8
 		search_filters = { FOCUS_FILTER_INDUSTRY FOCUS_FILTER_ARMY_XP }
-		prerequisite = { focus = ORA_sluis_van_shipyards }
+		prerequisite = { focus = ORA_yaga_minor_shipyards }
 		completion_reward = {
 			army_experience = 30
 			if = {
