@@ -82,10 +82,15 @@ ORA_valley_category = {
 		available = {
 			owns_state = 189
 			controls_state = 189
+			num_of_civilian_factories_available_for_projects > 9
 		}
 		cost = 50
 		fire_only_once = yes
 		days_remove = 60
+		# ocupa 10 fabricas civis enquanto durar
+		modifier = {
+			civilian_factory_use = 10
+		}
 		ai_will_do = { base = 30 }
 		remove_effect = {
 			custom_effect_tooltip = ORA_valley_plus_20_tt
