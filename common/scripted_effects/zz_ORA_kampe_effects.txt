@@ -1,0 +1,13 @@
+# soma ORA_kampe_add ao progresso do estaleiro; em 100 chama o evento The Hidden Fleet
+ORA_kampe_advance = {
+	if = {
+		limit = { NOT = { has_country_flag = ORA_kampe_done } }
+		add_to_variable = { ORA_kampe_progress = ORA_kampe_add }
+		if = {
+			limit = { check_variable = { ORA_kampe_progress > 99 } }
+			set_variable = { ORA_kampe_progress = 100 }
+			set_country_flag = ORA_kampe_done
+			country_event = { id = ora_tarkin.9 days = 1 }
+		}
+	}
+}

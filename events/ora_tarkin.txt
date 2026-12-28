@@ -247,3 +247,20 @@ country_event = {
 		complete_national_focus = ORA_high_inquisitor
 	}
 }
+
+# The Hidden Fleet: o estaleiro de Kampe chegou a 100%, completa o foco
+country_event = {
+	id = ora_tarkin.9
+	title = ora_tarkin.9.t
+	desc = ora_tarkin.9.d
+	picture = GFX_report_event_generic_isd
+
+	is_triggered_only = yes
+	fire_only_once = yes
+
+	option = {
+		name = ora_tarkin.9.a
+		set_country_flag = ORA_kampe_ready
+		complete_national_focus = ORA_hidden_fleet
+	}
+}

@@ -1,0 +1,46 @@
+units = {
+	fleet = {
+		name = "Hidden Fleet"
+		naval_base = 1600
+		task_force = {
+			name = "Hidden Fleet"
+			location = 1600
+			ship = {
+				name = "Brazen"
+				definition = battleship
+				start_experience_factor = 0.5
+				equipment = {
+					ship_hull_heavy_2 = {
+						amount = 1
+						owner = ORA
+						version_name = "Imperial Class"
+					}
+				}
+			}
+			ship = {
+				name = "Thunderflare"
+				definition = battleship
+				start_experience_factor = 0.5
+				equipment = {
+					ship_hull_heavy_2 = {
+						amount = 1
+						owner = ORA
+						version_name = "Imperial Class"
+					}
+				}
+			}
+			ship = {
+				name = "Merciless"
+				definition = battleship
+				start_experience_factor = 0.5
+				equipment = {
+					ship_hull_heavy_2 = {
+						amount = 1
+						owner = ORA
+						version_name = "Imperial Class"
+					}
+				}
+			}
+		}
+	}
+}
