@@ -601,6 +601,10 @@ technologies = {
 			max_organisation = 5
 			soft_attack = 0.05
 		}
+		mon_cala_royal_guard = {
+			max_organisation = 5
+			soft_attack = 0.05
+		}
 		path = {
 			leads_to_tech = marines3
 			research_cost_coeff = 1
@@ -626,6 +630,9 @@ technologies = {
 	marines3 = {
 
 		marine = {
+			max_organisation = 5
+		}
+		mon_cala_royal_guard = {
 			max_organisation = 5
 		}
 

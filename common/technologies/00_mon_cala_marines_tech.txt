@@ -1,0 +1,15 @@
+# marcadores invisiveis: so liberam os batalhoes
+technologies = {
+	mon_cala_marines_tech = {
+		allow = { always = no }
+		enable_subunits = { mon_cala_marine }
+	}
+	mon_cala_royal_guard_tech = {
+		allow = { always = no }
+		enable_subunits = { mon_cala_royal_guard }
+	}
+	trandoshan_elite_tech = {
+		allow = { always = no }
+		enable_subunits = { trandoshan_elite_hunter }
+	}
+}

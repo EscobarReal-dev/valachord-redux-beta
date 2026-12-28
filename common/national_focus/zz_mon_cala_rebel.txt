@@ -569,6 +569,22 @@ focus_tree = {
 		prerequisite = { focus = MNR_mobilizes }
 		ai_will_do = { factor = 5 }
 		completion_reward = {
+			set_technology = { mon_cala_royal_guard_tech = 1 popup = no }
+			division_template = {
+				name = "Mon Cala Royal Guard"
+				regiments = {
+					mon_cala_royal_guard = { x = 0 y = 0 }
+					mon_cala_royal_guard = { x = 0 y = 1 }
+					mon_cala_royal_guard = { x = 0 y = 2 }
+					mon_cala_royal_guard = { x = 1 y = 0 }
+					mon_cala_royal_guard = { x = 1 y = 1 }
+					mon_cala_royal_guard = { x = 1 y = 2 }
+				}
+				support = {
+					engineer = { x = 0 y = 0 }
+				}
+			}
+			custom_effect_tooltip = MNR_royal_guard_tt
 		}
 	}
 

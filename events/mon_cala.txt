@@ -126,6 +126,22 @@ country_event = {
 				}
 				load_oob = unlock_tanks #contains template used in the MonCalaRepublic OOB
 				load_oob = MonCalaRepublic
+				# batalhao proprio dos rebeldes, depois de herdar as techs
+				set_technology = { mon_cala_marines_tech = 1 popup = no }
+				division_template = {
+					name = "Mon Cala Marines"
+					regiments = {
+						mon_cala_marine = { x = 0 y = 0 }
+						mon_cala_marine = { x = 0 y = 1 }
+						mon_cala_marine = { x = 0 y = 2 }
+						mon_cala_marine = { x = 1 y = 0 }
+						mon_cala_marine = { x = 1 y = 1 }
+						mon_cala_marine = { x = 1 y = 2 }
+					}
+					support = {
+						engineer = { x = 0 y = 0 }
+					}
+				}
 				# tanque pesado capturado (antes era um AT-AT)
 				create_equipment_variant = {
 					name = "T2-B Heavy Tank"

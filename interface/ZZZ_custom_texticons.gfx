@@ -8,7 +8,7 @@ spriteTypes = {
 
 	spriteType = {
 		name = "GFX_unit_trandoshan_hunter_icon_small"
-		texturefile = "gfx/texticons/unit_swamptrooper_icon_small.png"
+		texturefile = "gfx/texticons/unit_trandoshan_hunter_icon_small.png"
 		legacy_lazy_load = no
 		noOfFrames = 2		
 	}

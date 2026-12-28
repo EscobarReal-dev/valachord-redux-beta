@@ -282,3 +282,5 @@ recruit_character = MNR_perit
 recruit_character = MNR_onoma
 # vira lider no foco MNR_mon_calamari_rule
 recruit_character = MNR_king_lee_char_ruler
+
+set_technology = { mon_cala_marines_tech = 1 }
