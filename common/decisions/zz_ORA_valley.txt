@@ -67,7 +67,7 @@ ORA_valley_category = {
 		allowed = { original_tag = ORA }
 		cost = 75
 		fire_only_once = no
-		days_remove = 20
+		days_remove = 50
 		# enquanto durar
 		modifier = {
 			industrial_capacity_factory = -0.20
