@@ -2028,7 +2028,7 @@ focus = {
 				}
 				add_corps_commander_role = {
 					character = ORA_sariss
-					traits = { force_sensitive red_lightsaber }
+					traits = { padawan force_sensitive red_lightsaber }
 					skill = 2
 					attack_skill = 3
 					defense_skill = 3
