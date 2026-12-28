@@ -160,7 +160,7 @@
  moncal.10.d:0 "The Alliance says it has no supplies to spare. Our people are disappointed, but they stand behind their government."
  moncal.10.a:0 "We will manage."
  MNR_alliance_supplies:0 "Alliance Supplies"
- MNR_alliance_supplies_desc:0 "The Alliance can send us more of what our shipyards need, if we use our influence to ask for it. Each resource can be requested twice, and the second request costs more."
+ MNR_alliance_supplies_desc:0 "The Alliance can send us more of what our shipyards need, if we use our influence to ask for it. Each resource can be requested twice, and the second request costs more. The convoys take 120 days to arrive, and the second request only opens once the first one is complete."
  MNR_extra_alliance_convoys:0 "Extra Alliance Convoys"
  MNR_extra_alliance_convoys_desc:0 "Additional supplies negotiated with the Rebel Alliance."
  MNR_more_steel:0 "Request More Steel"

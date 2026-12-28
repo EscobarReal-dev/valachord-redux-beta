@@ -1,4 +1,4 @@
-# troca de poder politico por recursos da Alianca: cada recurso 2 vezes, 150 e depois 250
+# troca de poder politico por recursos da Alianca: cada recurso 2 vezes, 150 e depois 250; leva 120 dias, e a segunda so aparece quando a primeira termina
 MNR_alliance_supplies = {
 	MNR_more_steel = {
 		icon = steel
@@ -7,7 +7,8 @@ MNR_alliance_supplies = {
 		cost = 150
 		fire_only_once = yes
 		ai_will_do = { base = 20 }
-		complete_effect = {
+		days_remove = 120
+		remove_effect = {
 			custom_effect_tooltip = MNR_more_steel_tt
 			hidden_effect = {
 				set_country_flag = MNR_more_steel_flag
@@ -27,7 +28,8 @@ MNR_alliance_supplies = {
 		cost = 250
 		fire_only_once = yes
 		ai_will_do = { base = 20 }
-		complete_effect = {
+		days_remove = 120
+		remove_effect = {
 			custom_effect_tooltip = MNR_more_steel_tt
 			hidden_effect = {
 				add_to_variable = { MNR_extra_steel = 30 }
@@ -46,7 +48,8 @@ MNR_alliance_supplies = {
 		cost = 150
 		fire_only_once = yes
 		ai_will_do = { base = 20 }
-		complete_effect = {
+		days_remove = 120
+		remove_effect = {
 			custom_effect_tooltip = MNR_more_chromium_tt
 			hidden_effect = {
 				set_country_flag = MNR_more_chromium_flag
@@ -66,7 +69,8 @@ MNR_alliance_supplies = {
 		cost = 250
 		fire_only_once = yes
 		ai_will_do = { base = 20 }
-		complete_effect = {
+		days_remove = 120
+		remove_effect = {
 			custom_effect_tooltip = MNR_more_chromium_tt
 			hidden_effect = {
 				add_to_variable = { MNR_extra_chromium = 30 }
@@ -85,7 +89,8 @@ MNR_alliance_supplies = {
 		cost = 150
 		fire_only_once = yes
 		ai_will_do = { base = 20 }
-		complete_effect = {
+		days_remove = 120
+		remove_effect = {
 			custom_effect_tooltip = MNR_more_aluminium_tt
 			hidden_effect = {
 				set_country_flag = MNR_more_aluminium_flag
@@ -105,7 +110,8 @@ MNR_alliance_supplies = {
 		cost = 250
 		fire_only_once = yes
 		ai_will_do = { base = 20 }
-		complete_effect = {
+		days_remove = 120
+		remove_effect = {
 			custom_effect_tooltip = MNR_more_aluminium_tt
 			hidden_effect = {
 				add_to_variable = { MNR_extra_aluminium = 25 }
@@ -124,7 +130,8 @@ MNR_alliance_supplies = {
 		cost = 150
 		fire_only_once = yes
 		ai_will_do = { base = 20 }
-		complete_effect = {
+		days_remove = 120
+		remove_effect = {
 			custom_effect_tooltip = MNR_more_oil_tt
 			hidden_effect = {
 				set_country_flag = MNR_more_oil_flag
@@ -144,7 +151,8 @@ MNR_alliance_supplies = {
 		cost = 250
 		fire_only_once = yes
 		ai_will_do = { base = 20 }
-		complete_effect = {
+		days_remove = 120
+		remove_effect = {
 			custom_effect_tooltip = MNR_more_oil_tt
 			hidden_effect = {
 				add_to_variable = { MNR_extra_oil = 20 }
@@ -163,7 +171,8 @@ MNR_alliance_supplies = {
 		cost = 150
 		fire_only_once = yes
 		ai_will_do = { base = 20 }
-		complete_effect = {
+		days_remove = 120
+		remove_effect = {
 			custom_effect_tooltip = MNR_more_tungsten_tt
 			hidden_effect = {
 				set_country_flag = MNR_more_tungsten_flag
@@ -183,7 +192,8 @@ MNR_alliance_supplies = {
 		cost = 250
 		fire_only_once = yes
 		ai_will_do = { base = 20 }
-		complete_effect = {
+		days_remove = 120
+		remove_effect = {
 			custom_effect_tooltip = MNR_more_tungsten_tt
 			hidden_effect = {
 				add_to_variable = { MNR_extra_tungsten = 12 }
@@ -202,7 +212,8 @@ MNR_alliance_supplies = {
 		cost = 150
 		fire_only_once = yes
 		ai_will_do = { base = 20 }
-		complete_effect = {
+		days_remove = 120
+		remove_effect = {
 			custom_effect_tooltip = MNR_more_rubber_tt
 			hidden_effect = {
 				set_country_flag = MNR_more_rubber_flag
@@ -222,7 +233,8 @@ MNR_alliance_supplies = {
 		cost = 250
 		fire_only_once = yes
 		ai_will_do = { base = 20 }
-		complete_effect = {
+		days_remove = 120
+		remove_effect = {
 			custom_effect_tooltip = MNR_more_rubber_tt
 			hidden_effect = {
 				add_to_variable = { MNR_extra_rubber = 8 }
