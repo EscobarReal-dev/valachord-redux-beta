@@ -19,18 +19,16 @@ ideas = {
 				required_garrison_factor = -0.20
 			}
 		}
-		# Imperio: evento ora_tarkin.6
-		EMP_outer_rim_model = {
+		# Imperio: evento ora_tarkin.6. Substitui EMP_exploitation_outer_rim e nao muda com planetas perdidos
+		EMP_success_in_the_outer_rim = {
 			allowed = { always = no }
-			allowed_civil_war = { always = yes }
+			allowed_civil_war = { always = no }
 			removal_cost = -1
-			picture = tarkin_doctrine
+			picture = mining_droid
 			modifier = {
-				stability_factor = 0.05
-				war_support_factor = 0.10
-				army_morale_factor = 0.05
-				resistance_growth_on_our_occupied_states = -0.10
-				required_garrison_factor = -0.15
+				consumer_goods_factor = -0.40
+				political_power_factor = 0.20
+				conscription = -0.01
 			}
 		}
 		# substitui Under_developed_Planets (Outer Rim Modernization Program)

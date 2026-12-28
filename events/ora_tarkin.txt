@@ -161,7 +161,7 @@ country_event = {
 	}
 }
 
-# Success of the Tarkin Doctrine: o Imperio decide se adota o modelo da Outer Rim
+# Success of the Tarkin Doctrine: a exploracao da Outer Rim melhora e nao cai mais
 country_event = {
 	id = ora_tarkin.6
 	title = ora_tarkin.6.t
@@ -171,20 +171,9 @@ country_event = {
 	is_triggered_only = yes
 	fire_only_once = yes
 
-	# adotar em todo o Imperio
 	option = {
 		name = ora_tarkin.6.a
-		add_ideas = EMP_outer_rim_model
-		ai_chance = {
-			factor = 3
-		}
-	}
-	# manter so na Outer Rim
-	option = {
-		name = ora_tarkin.6.b
-		add_political_power = 150
-		ai_chance = {
-			factor = 1
-		}
+		EMP_clear_exploitation = yes
+		add_ideas = EMP_success_in_the_outer_rim
 	}
 }
