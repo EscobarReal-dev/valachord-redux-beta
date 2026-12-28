@@ -1588,18 +1588,6 @@ focus_tree = {
 				}
 			}
 			add_ideas = MON_direct_rule
-			random_owned_controlled_state = {
-				limit = {
-					is_core_of = MON
-					NOT = { state = 239 }
-				}
-				add_extra_state_shared_building_slots = 2
-				add_building_construction = {
-					type = arms_factory
-					level = 2
-					instant_build = yes
-				}
-			}
 		}
 	}
 
@@ -1687,19 +1675,6 @@ focus_tree = {
 					instant_build = yes
 				}
 			}
-			random_owned_controlled_state = {
-				limit = {
-					is_core_of = MON
-					NOT = { state = 239 }
-					is_coastal = yes
-				}
-				add_extra_state_shared_building_slots = 2
-				add_building_construction = {
-					type = dockyard
-					level = 2
-					instant_build = yes
-				}
-			}
 			add_tech_bonus = { name = MON_kuat_subsidiary_yards bonus = 1.0 uses = 2 category = naval_equipment }
 		}
 	}
@@ -1720,18 +1695,6 @@ focus_tree = {
 					id = MON_unrest_balance
 					value = -0.10
 					tooltip_side = MON_calm_side
-				}
-			}
-			random_owned_controlled_state = {
-				limit = {
-					is_core_of = MON
-					NOT = { state = 239 }
-				}
-				add_extra_state_shared_building_slots = 2
-				add_building_construction = {
-					type = industrial_complex
-					level = 2
-					instant_build = yes
 				}
 			}
 			if = {
@@ -1999,19 +1962,6 @@ focus_tree = {
 			if = {
 				limit = { has_power_balance = { id = MON_unrest_balance } }
 				remove_power_balance = { id = MON_unrest_balance }
-			}
-			random_owned_controlled_state = {
-				limit = {
-					is_core_of = MON
-					NOT = { state = 239 }
-					is_coastal = yes
-				}
-				add_extra_state_shared_building_slots = 2
-				add_building_construction = {
-					type = dockyard
-					level = 2
-					instant_build = yes
-				}
 			}
 			random_owned_controlled_state = {
 				limit = {
@@ -2393,10 +2343,10 @@ focus_tree = {
 					is_core_of = MON
 					NOT = { state = 239 }
 				}
-				add_extra_state_shared_building_slots = 2
+				add_extra_state_shared_building_slots = 3
 				add_building_construction = {
 					type = arms_factory
-					level = 2
+					level = 3
 					instant_build = yes
 				}
 			}
@@ -2405,10 +2355,10 @@ focus_tree = {
 					is_core_of = MON
 					NOT = { state = 239 }
 				}
-				add_extra_state_shared_building_slots = 2
+				add_extra_state_shared_building_slots = 3
 				add_building_construction = {
 					type = arms_factory
-					level = 2
+					level = 3
 					instant_build = yes
 				}
 			}
@@ -2491,10 +2441,22 @@ focus_tree = {
 					is_core_of = MON
 					NOT = { state = 239 }
 				}
-				add_extra_state_shared_building_slots = 3
+				add_extra_state_shared_building_slots = 2
 				add_building_construction = {
 					type = industrial_complex
-					level = 3
+					level = 2
+					instant_build = yes
+				}
+			}
+			random_owned_controlled_state = {
+				limit = {
+					is_core_of = MON
+					NOT = { state = 239 }
+				}
+				add_extra_state_shared_building_slots = 2
+				add_building_construction = {
+					type = industrial_complex
+					level = 2
 					instant_build = yes
 				}
 			}
