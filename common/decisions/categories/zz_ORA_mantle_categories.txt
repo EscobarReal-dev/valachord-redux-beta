@@ -1,0 +1,16 @@
+ORA_mantle_category = {
+	icon = GFX_Decision_Category_Icon_Empire
+	priority = 250
+	allowed = { original_tag = ORA }
+	visible = {
+		OR = {
+			has_completed_focus = ORA_eriadu_authority
+			has_completed_focus = ORA_pentastar_alignment
+		}
+		OR = {
+			NOT = { country_exists = EMP }
+			EMP = { has_capitulated = yes }
+		}
+		NOT = { has_country_flag = ORA_mantle_taken }
+	}
+}

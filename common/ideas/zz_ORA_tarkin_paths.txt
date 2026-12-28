@@ -301,22 +301,13 @@ ideas = {
 				}
 			}
 		}
-		ORA_black_legions_idea = {
-			allowed = { always = no }
-			allowed_civil_war = { always = yes }
-			removal_cost = -1
-			picture = stormtrooper_legions
-			modifier = {
-				army_infantry_attack_factor = 0.10
-			}
-		}
 		ORA_tarkins_officers_idea = {
 			allowed = { always = no }
 			allowed_civil_war = { always = yes }
 			removal_cost = -1
 			picture = imperial_officer_salute
 			modifier = {
-				max_planning_factor = 0.10
+				max_planning_factor = 0.20
 			}
 		}
 	}

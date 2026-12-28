@@ -1,0 +1,59 @@
+# Eriadu Authority e Pentastar: herdar o Imperio depois que ele capitula
+ORA_mantle_category = {
+	ORA_take_the_mantle = {
+		icon = death_star
+		allowed = { original_tag = ORA }
+		available = { has_capitulated = no }
+		cost = 50
+		fire_only_once = yes
+		ai_will_do = { base = 500 }
+		complete_effect = {
+			custom_effect_tooltip = ORA_take_the_mantle_tt
+			hidden_effect = {
+				set_country_flag = ORA_mantle_taken
+				every_state = {
+					limit = {
+						is_core_of = EMP
+						NOT = { is_core_of = ORA }
+					}
+					add_core_of = ORA
+				}
+				if = {
+					limit = { country_exists = EMP }
+					# o ORA deixa de ser sudito antes de anexar o suserano
+					if = {
+						limit = { is_subject_of = EMP }
+						EMP = {
+							set_autonomy = {
+								target = ORA
+								autonomous_state = autonomy_free
+								end_wars = no
+								end_civil_wars = no
+							}
+						}
+					}
+					# quem ainda luta contra o Imperio passa a lutar contra o herdeiro
+					EMP = {
+						every_enemy_country = {
+							limit = {
+								NOT = { tag = ORA }
+								NOT = { has_war_with = ORA }
+								NOT = { is_subject_of = ORA }
+							}
+							ORA = {
+								declare_war_on = {
+									target = PREV
+									type = annex_everything
+								}
+							}
+						}
+					}
+					annex_country = {
+						target = EMP
+						transfer_troops = yes
+					}
+				}
+			}
+		}
+	}
+}
