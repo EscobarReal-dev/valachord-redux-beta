@@ -723,13 +723,7 @@ focus_tree = {
 				uses = 2
 				category = naval_doctrine
 			}
-			# recrutados na historia; so partidas antigas precisam recrutar aqui
-			if = {
-				limit = { NOT = { has_character = MNR_ragab } }
-				recruit_character = MNR_ragab
-				recruit_character = MNR_tessik_varr
-				recruit_character = MNR_orlo_semm
-			}
+			# recrutados na historia (history/countries/MNR)
 			add_naval_commander_role = {
 				character = MNR_ragab
 				traits = { battleship_adherent superior_tactician }

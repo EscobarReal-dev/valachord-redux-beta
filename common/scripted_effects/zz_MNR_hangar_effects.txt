@@ -1,4 +1,4 @@
-# instalacao de pesquisa aerea numa provincia fixa (a provincia aleatoria falhava)
+# instalacao de pesquisa aerea numa provincia fixa (so cidades: em planetary_oceans o predio nao e construido)
 MNR_build_air_facility = {
 	if = {
 		limit = {
@@ -34,7 +34,7 @@ MNR_build_air_facility = {
 				type = air_facility
 				level = 1
 				instant_build = yes
-				province = 434
+				province = 156
 			}
 		}
 	}
@@ -72,7 +72,7 @@ MNR_build_air_facility = {
 				type = air_facility
 				level = 1
 				instant_build = yes
-				province = 30
+				province = 45
 			}
 		}
 	}
