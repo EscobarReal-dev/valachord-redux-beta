@@ -160,3 +160,31 @@ country_event = {
 		add_war_support = 0.05
 	}
 }
+
+# Success of the Tarkin Doctrine: o Imperio decide se adota o modelo da Outer Rim
+country_event = {
+	id = ora_tarkin.6
+	title = ora_tarkin.6.t
+	desc = ora_tarkin.6.d
+	picture = GFX_report_event_generic_coruscant
+
+	is_triggered_only = yes
+	fire_only_once = yes
+
+	# adotar em todo o Imperio
+	option = {
+		name = ora_tarkin.6.a
+		add_ideas = EMP_outer_rim_model
+		ai_chance = {
+			factor = 3
+		}
+	}
+	# manter so na Outer Rim
+	option = {
+		name = ora_tarkin.6.b
+		add_political_power = 150
+		ai_chance = {
+			factor = 1
+		}
+	}
+}

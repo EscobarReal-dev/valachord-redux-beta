@@ -953,6 +953,13 @@ focus = {
 			}
 			custom_effect_tooltip = ORA_tarkin_summoned_tt
 			hidden_effect = { country_event = { id = ora_tarkin.5 hours = 6 } }
+			custom_effect_tooltip = ORA_empire_reacts_tt
+			if = {
+				limit = { country_exists = EMP }
+				hidden_effect = {
+					EMP = { country_event = { id = ora_tarkin.6 days = 3 } }
+				}
+			}
 		}
 	}
 	focus = {
