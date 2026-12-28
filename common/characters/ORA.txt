@@ -161,7 +161,7 @@ characters = {
 		gender = female
 		portraits = {
 			army = {
-				large = "gfx/leaders/EMP/Generic_Imperial_Female_1.png"
+				large = "gfx/leaders/ORA/Sariss.png"
 			}
 		}
 	}
