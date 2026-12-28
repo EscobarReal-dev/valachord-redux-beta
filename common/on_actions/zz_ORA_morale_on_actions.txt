@@ -1,7 +1,14 @@
 on_actions = {
 	on_daily_ORA = {
 		effect = {
-			ORA_update_imperial_morale = yes
+			# depois do Zsinj's Empire o moral imperial nao volta mais
+			if = {
+				limit = { has_completed_focus = ORA_zsinj_empire }
+				ORA_zsinj_drop_imperial_spirits = yes
+			}
+			else = {
+				ORA_update_imperial_morale = yes
+			}
 			# Batonn caiu: o ORA volta a poder entrar em guerras
 			if = {
 				limit = {

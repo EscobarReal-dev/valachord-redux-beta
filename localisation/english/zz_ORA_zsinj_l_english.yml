@@ -51,7 +51,7 @@
  ORA_zsinj_grand_moff:0 "Grand Moff of the Outer Rim"
  ORA_zsinj_warlord:0 "The Warlord"
  ORA_zsinj_faction:0 "Zsinj's Empire"
- ORA_zsinj_empire_tt:0 "The §YOuter Rim Authority§! breaks away from the §YGalactic Empire§!, leaves its faction and founds §YZsinj's Empire§! together with its own subjects.\nRemoves §YPolicy of Non-Intervention§! if it is still active."
+ ORA_zsinj_empire_tt:0 "The §YOuter Rim Authority§! breaks away from the §YGalactic Empire§!, leaves its faction and founds §YZsinj's Empire§! together with its own subjects.\nRemoves §YPolicy of Non-Intervention§!, §YOuter Rim Volunteers§! and §YImperial Morale§!."
  ORA_ZSINJ:0 "Zsinj's Empire"
  ORA_ZSINJ_DEF:0 "Zsinj's Empire"
  ORA_ZSINJ_ADJ:0 "Zsinj's Imperial"

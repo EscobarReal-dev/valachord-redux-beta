@@ -36,10 +36,7 @@ ORA_zsinj_break_from_empire = {
 		}
 	}
 	puppet_war_clear_subject_ideas = yes
-	if = {
-		limit = { has_idea = ORA_non_intervention }
-		remove_ideas = ORA_non_intervention
-	}
+	ORA_zsinj_drop_imperial_spirits = yes
 	if = {
 		limit = { is_in_faction = yes }
 		leave_faction = yes
@@ -58,4 +55,17 @@ ORA_zsinj_break_from_empire = {
 		limit = { country_exists = EMP }
 		EMP = { add_opinion_modifier = { target = ORA modifier = large_decrease } }
 	}
+}
+
+# tira isolamento, voluntarios e moral imperial
+ORA_zsinj_drop_imperial_spirits = {
+	if = {
+		limit = { has_idea = ORA_non_intervention }
+		remove_ideas = ORA_non_intervention
+	}
+	if = {
+		limit = { has_idea = ORA_outer_rim_volunteers }
+		remove_ideas = ORA_outer_rim_volunteers
+	}
+	ORA_clear_imperial_morale = yes
 }
