@@ -60,7 +60,7 @@ focus_tree = {
 		icon = GFX_goal_viceroyal_claims
 		x = 6
 		y = 1
-		cost = 8
+		cost = 5
 		search_filters = { FOCUS_FILTER_POLITICAL }
 		prerequisite = { focus = MNR_the_uprising }
 		ai_will_do = { factor = 8 }
@@ -80,7 +80,7 @@ focus_tree = {
 		icon = GFX_goal_fleet_from_nothing
 		x = 9
 		y = 1
-		cost = 8
+		cost = 5
 		search_filters = { FOCUS_FILTER_INDUSTRY }
 		prerequisite = { focus = MNR_the_uprising }
 		ai_will_do = { factor = 6 }
@@ -122,7 +122,7 @@ focus_tree = {
 		icon = GFX_goal_generic_shipyard
 		x = 8
 		y = 2
-		cost = 8
+		cost = 5
 		search_filters = { FOCUS_FILTER_INDUSTRY }
 		prerequisite = { focus = MNR_king_lee_char }
 		prerequisite = { focus = MNR_convert_city_ships }
@@ -165,7 +165,7 @@ focus_tree = {
 		icon = GFX_goal_bestowal_of_viceroyalty
 		x = 7
 		y = 3
-		cost = 8
+		cost = 5
 		search_filters = { FOCUS_FILTER_POLITICAL }
 		prerequisite = { focus = MNR_rally_the_quarren }
 		prerequisite = { focus = MNR_hidden_shipyards }
@@ -191,7 +191,7 @@ focus_tree = {
 		icon = GFX_goal_elect_first_council
 		x = 5
 		y = 3
-		cost = 8
+		cost = 5
 		search_filters = { FOCUS_FILTER_POLITICAL }
 		prerequisite = { focus = MNR_rally_the_quarren }
 		prerequisite = { focus = MNR_hidden_shipyards }
@@ -211,7 +211,7 @@ focus_tree = {
 		icon = GFX_goal_seek_out_cala_cruisers
 		x = 9
 		y = 3
-		cost = 8
+		cost = 5
 		search_filters = { FOCUS_FILTER_NAVY_XP }
 		prerequisite = { focus = MNR_hidden_shipyards }
 		mutually_exclusive = { focus = MNR_swarm_of_escorts }
@@ -231,7 +231,7 @@ focus_tree = {
 		icon = GFX_goal_generic_quarren_corvette
 		x = 11
 		y = 3
-		cost = 8
+		cost = 5
 		search_filters = { FOCUS_FILTER_NAVY_XP }
 		prerequisite = { focus = MNR_hidden_shipyards }
 		mutually_exclusive = { focus = MNR_heavy_cruisers }
@@ -251,7 +251,7 @@ focus_tree = {
 		icon = GFX_goal_liberation_mon_cala
 		x = 4
 		y = 4
-		cost = 8
+		cost = 5
 		search_filters = { FOCUS_FILTER_WAR_SUPPORT }
 		prerequisite = { focus = MNR_fight_beneath_the_waves }
 		prerequisite = { focus = MNR_restore_the_monarchy focus = MNR_empower_the_regency }
@@ -278,7 +278,7 @@ focus_tree = {
 		icon = GFX_goal_one_fleet_one_rebellion
 		x = 8
 		y = 4
-		cost = 8
+		cost = 5
 		search_filters = { FOCUS_FILTER_NAVY_XP }
 		prerequisite = { focus = MNR_restore_the_monarchy focus = MNR_empower_the_regency }
 		prerequisite = { focus = MNR_heavy_cruisers focus = MNR_swarm_of_escorts }
@@ -351,7 +351,7 @@ focus_tree = {
 		icon = GFX_goal_befriend_mon_cala
 		x = 6
 		y = 5
-		cost = 8
+		cost = 5
 		search_filters = { FOCUS_FILTER_POLITICAL }
 		prerequisite = { focus = MNR_liberate_mon_cala }
 		prerequisite = { focus = MNR_mon_calamari_fleet }
@@ -390,7 +390,7 @@ focus_tree = {
 		icon = GFX_goal_generic_quarren_corvette
 		x = 3
 		y = 5
-		cost = 8
+		cost = 5
 		search_filters = { FOCUS_FILTER_POLITICAL }
 		prerequisite = { focus = MNR_liberate_mon_cala }
 		prerequisite = { focus = MNR_mon_calamari_fleet }
@@ -433,7 +433,7 @@ focus_tree = {
 		icon = GFX_goal_raddus_icon
 		x = 9
 		y = 5
-		cost = 8
+		cost = 5
 		search_filters = { FOCUS_FILTER_POLITICAL }
 		prerequisite = { focus = MNR_restore_the_monarchy }
 		prerequisite = { focus = MNR_liberate_mon_cala }
