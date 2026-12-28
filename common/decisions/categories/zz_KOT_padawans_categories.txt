@@ -1,0 +1,17 @@
+KOT_padawan_category = {
+	icon = GFX_Decision_Category_Icon_Anakin_Lightsaber
+	priority = 9
+	allowed = { original_tag = KOT }
+	visible = {
+		OR = {
+			AND = {
+				has_country_flag = KOT_maris_brood_found_flag
+				NOT = { has_country_flag = KOT_maris_trained }
+			}
+			any_unit_leader = {
+				has_trait = padawan
+				NOT = { has_character_flag = KOT_own_training }
+			}
+		}
+	}
+}

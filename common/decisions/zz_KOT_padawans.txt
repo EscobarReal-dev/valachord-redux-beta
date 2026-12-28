@@ -1,0 +1,98 @@
+# treinamento dos padawans da milicia com o Rahm Kota (igual ao da Sariss)
+KOT_padawan_category = {
+	KOT_maris_sparring = {
+		icon = generic_jedi
+		allowed = { original_tag = KOT }
+		visible = { has_country_flag = KOT_maris_brood_found_flag }
+		available = {
+			has_character = KOT_rahm_kota
+			has_character = KOT_maris_brood
+		}
+		cost = 50
+		fire_only_once = yes
+		days_remove = 60
+		ai_will_do = { base = 40 }
+		remove_effect = {
+			KOT_maris_brood = {
+				add_attack = 1
+				add_unit_leader_trait = infantry_leader
+			}
+			hidden_effect = { set_country_flag = KOT_maris_stage_1 }
+		}
+	}
+	KOT_maris_meditation = {
+		icon = generic_jedi
+		allowed = { original_tag = KOT }
+		visible = { has_country_flag = KOT_maris_stage_1 }
+		available = {
+			has_character = KOT_rahm_kota
+			has_character = KOT_maris_brood
+		}
+		cost = 50
+		fire_only_once = yes
+		days_remove = 60
+		ai_will_do = { base = 40 }
+		remove_effect = {
+			KOT_maris_brood = {
+				add_defense = 1
+				add_planning = 1
+				add_unit_leader_trait = trickster
+			}
+			hidden_effect = { set_country_flag = KOT_maris_stage_2 }
+		}
+	}
+	KOT_maris_trials = {
+		icon = generic_jedi
+		allowed = { original_tag = KOT }
+		visible = { has_country_flag = KOT_maris_stage_2 }
+		available = {
+			has_character = KOT_rahm_kota
+			has_character = KOT_maris_brood
+		}
+		cost = 75
+		fire_only_once = yes
+		days_remove = 90
+		ai_will_do = { base = 40 }
+		remove_effect = {
+			KOT_maris_brood = {
+				add_skill_level = 1
+				remove_unit_leader_trait = padawan
+				add_unit_leader_trait = knight
+			}
+			hidden_effect = { set_country_flag = KOT_maris_trained }
+		}
+	}
+	# padawans que surgem pela busca do sabre de luz
+	KOT_padawan_guidance = {
+		icon = generic_jedi
+		allowed = { original_tag = KOT }
+		visible = {
+			any_unit_leader = {
+				has_trait = padawan
+				NOT = { has_character_flag = KOT_own_training }
+			}
+		}
+		available = { has_character = KOT_rahm_kota }
+		cost = 100
+		fire_only_once = no
+		days_remove = 120
+		days_re_enable = 10
+		ai_will_do = { base = 30 }
+		remove_effect = {
+			custom_effect_tooltip = KOT_padawan_guidance_tt
+			hidden_effect = {
+				random_unit_leader = {
+					limit = {
+						has_trait = padawan
+						NOT = { has_character_flag = KOT_own_training }
+					}
+					add_skill_level = 1
+					add_attack = 1
+					add_defense = 1
+					remove_unit_leader_trait = padawan
+					add_unit_leader_trait = knight
+				}
+			}
+		}
+	}
+}

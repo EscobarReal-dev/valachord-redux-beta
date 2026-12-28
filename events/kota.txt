@@ -1047,6 +1047,7 @@ country_event = {
 				planning_skill = 1
 				logistics_skill = 2
 			}
+			hidden_effect = { KOT_maris_brood = { set_character_flag = KOT_own_training } }
 			mark_focus_tree_layout_dirty = yes
 		}
 		
