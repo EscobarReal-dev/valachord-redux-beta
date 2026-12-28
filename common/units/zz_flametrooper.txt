@@ -26,7 +26,8 @@ sub_units = {
 		combat_width = 2
 
 		max_strength = 30
-		max_organisation = 50
+		# quase nenhuma, como a artilharia: precisa de infantaria na divisao
+		max_organisation = 5
 		default_morale = 0.5
 		manpower = 1000
 

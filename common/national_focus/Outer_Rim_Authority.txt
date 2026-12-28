@@ -854,9 +854,15 @@ focus = {
 			division_template = {
 				name = "Flametrooper Corps"
 				regiments = {
-					flametrooper = { x = 0 y = 0 }
-					flametrooper = { x = 0 y = 1 }
-					flametrooper = { x = 0 y = 2 }
+					stormtrooper = { x = 0 y = 0 }
+					stormtrooper = { x = 0 y = 1 }
+					stormtrooper = { x = 0 y = 2 }
+					stormtrooper = { x = 1 y = 0 }
+					stormtrooper = { x = 1 y = 1 }
+					stormtrooper = { x = 1 y = 2 }
+					flametrooper = { x = 2 y = 0 }
+					flametrooper = { x = 2 y = 1 }
+					flametrooper = { x = 2 y = 2 }
 				}
 			}
 			capital_scope = {

@@ -2,7 +2,7 @@
  sp_land_flametroopers:0 "Flametroopers"
  sp_land_flametroopers_desc:0 "Bunkers and city blocks swallow whole legions. This project will train special forces to burn the defenders out, with a fuel pack on their back and no protection against armor."
  flametrooper:0 "Flametroopers"
- flametrooper_desc:0 "Special forces with flame projectors. Deadly against forts and cities, close to useless against vehicles, and out of place in a city surrounded by water."
+ flametrooper_desc:0 "Special forces with flame projectors. Deadly against forts and cities, close to useless against vehicles, and out of place in a city surrounded by water. They cannot hold a line alone: like artillery, they need infantry around them."
  flamethrower_equipment:0 "Flamethrowers"
  flamethrower_equipment_desc:0 "Fuel tanks, a hose and a projector. Nobody wants to stand next to the soldier who carries it."
  flamethrower_equipment_1:0 "D-92 Flame Projector"
