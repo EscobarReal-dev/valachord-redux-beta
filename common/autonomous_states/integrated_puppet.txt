@@ -46,9 +46,9 @@ autonomy_state = {
 			limit = { has_dlc = "Death or Dishonor" }
 			NOT = { 
 				OR = {
-					has_government = imperial
+					OR = { has_government = imperial original_tag = ORA }
 					OVERLORD = {
-						has_government = imperial
+						OR = { has_government = imperial original_tag = ORA }
 					}
 				}
 			}

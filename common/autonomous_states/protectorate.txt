@@ -34,7 +34,7 @@ autonomy_state = {
 	}
 
 	allowed = {
-		has_government = imperial
+		OR = { has_government = imperial original_tag = ORA }
 	}
 	
 	can_take_level = {

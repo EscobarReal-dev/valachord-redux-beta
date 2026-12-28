@@ -34,7 +34,7 @@ autonomy_state = {
 	}
 
 	allowed = {
-		has_government = imperial
+		OR = { has_government = imperial original_tag = ORA }
 		EMP = {
 			NOT = {
 				has_completed_focus = EMP_dissolve_senate

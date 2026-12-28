@@ -42,7 +42,7 @@ autonomy_state = {
 
 		if = {
 			limit = { has_dlc = "Death or Dishonor" }
-			NOT = { has_government = imperial }
+			NOT = { has_government = imperial original_tag = ORA }
 		}
 	}
 	

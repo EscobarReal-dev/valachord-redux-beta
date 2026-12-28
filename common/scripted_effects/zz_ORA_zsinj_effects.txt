@@ -69,3 +69,42 @@ ORA_zsinj_drop_imperial_spirits = {
 	}
 	ORA_clear_imperial_morale = yes
 }
+
+# Zsinj assume pelo partido neutro (Corrupt Officials), que passa a governar
+ORA_zsinj_seize_power = {
+	set_popularities = {
+		neutrality = 60
+		imperial = 40
+	}
+	set_politics = {
+		ruling_party = neutrality
+		elections_allowed = no
+	}
+	add_country_leader_role = {
+		character = ORA_zsinj
+		promote_leader = yes
+		country_leader = {
+			desc = POLITICS_ZSINJ_DESC
+			ideology = despotism
+			expire = "3000.01.01.01"
+			traits = { autocratic_imperialist }
+		}
+	}
+}
+
+# saves em que ele ja tinha assumido como imperial
+ORA_zsinj_convert_old_save = {
+	ORA_zsinj_seize_power = yes
+	remove_country_leader_role = {
+		character = ORA_zsinj
+		ideology = stratocracy
+	}
+	if = {
+		limit = { has_completed_focus = ORA_zsinj_ascends }
+		add_country_leader_trait = ORA_zsinj_warlord
+	}
+	else_if = {
+		limit = { has_completed_focus = ORA_appoint_zsinj }
+		add_country_leader_trait = ORA_zsinj_grand_moff
+	}
+}

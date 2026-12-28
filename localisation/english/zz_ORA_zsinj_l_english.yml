@@ -65,3 +65,7 @@
  ora_zsinj.3.t:0 "The Corporate Sector Refuses"
  ora_zsinj.3.d:0 "The Direx Board has rejected our terms and mobilized its security fleet. We will negotiate over the ruins."
  ora_zsinj.3.a:0 "A hostile takeover, then."
+ ORA_neutrality_party:0 "Corrupt Officials"
+ ORA_neutrality_party_long:0 "Corrupt Officials"
+ ORA_ZSINJ_neutrality:0 "Zsinj's Empire"
+ ORA_ZSINJ_neutrality_DEF:0 "Zsinj's Empire"

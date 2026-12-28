@@ -12,7 +12,8 @@ set_politics = {
 }
 
 set_popularities = {
-	imperial = 100
+	imperial = 60
+	neutrality = 40
 }
 
 set_convoys = 154

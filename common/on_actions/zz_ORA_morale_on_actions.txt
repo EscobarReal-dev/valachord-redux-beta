@@ -1,6 +1,13 @@
 on_actions = {
 	on_daily_ORA = {
 		effect = {
+			if = {
+				limit = {
+					has_government = imperial
+					has_country_leader = { character = ORA_zsinj ruling_only = yes }
+				}
+				ORA_zsinj_convert_old_save = yes
+			}
 			# depois do Zsinj's Empire o moral imperial nao volta mais
 			if = {
 				limit = { has_completed_focus = ORA_zsinj_empire }
