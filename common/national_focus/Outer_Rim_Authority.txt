@@ -1346,10 +1346,12 @@ focus = {
 	focus = {
 		id = ORA_howlrunner
 		icon = GFX_goal_organize_fighter_force
-		x = 15
+		x = 13
 		y = 10
 		cost = 8
 		search_filters = { FOCUS_FILTER_AIR_XP }
+		prerequisite = { focus = ORA_fortify_outer_rim }
+		prerequisite = { focus = ORA_tolerate_xeno_culture }
 		prerequisite = { focus = ORA_invite_incom }
 		completion_reward = {
 			if = {
