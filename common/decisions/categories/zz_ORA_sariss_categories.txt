@@ -1,0 +1,9 @@
+ORA_sariss_category = {
+	icon = GFX_Decision_Category_Icon_Luke_Lightsaber
+	priority = 85
+	allowed = { original_tag = ORA }
+	visible = {
+		has_completed_focus = ORA_high_inquisitor
+		NOT = { has_country_flag = ORA_sariss_trained }
+	}
+}
