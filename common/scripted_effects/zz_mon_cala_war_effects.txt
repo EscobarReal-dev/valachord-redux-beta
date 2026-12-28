@@ -117,7 +117,14 @@ mon_cala_start_civil_war = {
 				}
 				# batalhao proprio dos rebeldes: a tech vem antes das divisoes, que ja nascem como marines
 				set_technology = { mon_cala_marines_tech = 1 popup = no }
-				load_oob = MonCalaRepublic
+				# foco MON_hunt_the_knights: quatro divisoes a menos
+				if = {
+					limit = { has_global_flag = MON_knights_hunted }
+					load_oob = MonCalaRepublic_hunted
+				}
+				else = {
+					load_oob = MonCalaRepublic
+				}
 				# tanque pesado capturado (antes era um AT-AT)
 				set_technology = { ora_atat_chassis = 1 popup = no }
 				create_equipment_variant = {

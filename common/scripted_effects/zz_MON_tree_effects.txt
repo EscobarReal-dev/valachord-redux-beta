@@ -1,0 +1,272 @@
+# efeitos da arvore da Mon Cala imperial. Escopo: MON
+
+MON_delay_uprising_60 = {
+	add_days_mission_timeout = { mission = MON_uprising days = 60 }
+	ORA = { add_days_mission_timeout = { mission = MON_uprising days = 60 } }
+	ALD = { add_days_mission_timeout = { mission = MON_uprising days = 60 } }
+}
+MON_delay_uprising_45 = {
+	add_days_mission_timeout = { mission = MON_uprising days = 45 }
+	ORA = { add_days_mission_timeout = { mission = MON_uprising days = 45 } }
+	ALD = { add_days_mission_timeout = { mission = MON_uprising days = 45 } }
+}
+
+# vitoria na primeira revolta: os estaleiros foram destruidos e os espiritos do comeco acabam (menos a rixa com os Quarren)
+MON_uprising_victory = {
+	set_country_flag = MON_uprising_won
+	if = {
+		limit = { has_idea = MON_mon_calamari_shipbuilding }
+		remove_ideas = MON_mon_calamari_shipbuilding
+	}
+	add_ideas = MON_destroyed_shipyards
+	add_ideas = MON_flooded_cities
+	if = {
+		limit = { has_idea = MON_world_in_discord }
+		remove_ideas = MON_world_in_discord
+	}
+	if = {
+		limit = { has_idea = MON_world_in_discord_2 }
+		remove_ideas = MON_world_in_discord_2
+	}
+	if = {
+		limit = { has_idea = MON_shipyard_strikes }
+		remove_ideas = MON_shipyard_strikes
+	}
+	if = {
+		limit = { has_idea = MON_shipyard_strikes_2 }
+		remove_ideas = MON_shipyard_strikes_2
+	}
+	if = {
+		limit = { has_idea = MON_smugglers_in_the_depths }
+		remove_ideas = MON_smugglers_in_the_depths
+	}
+	if = {
+		limit = { has_idea = MON_distrusted_garrison }
+		remove_ideas = MON_distrusted_garrison
+	}
+	country_event = { id = moncal.20 }
+}
+
+# balanca A em 100%: os rebeldes voltam. O sistema de zz_puppet_war cuida da saida e da volta para o Imperio
+MON_second_uprising = {
+	if = {
+		limit = { has_power_balance = { id = MON_unrest_balance } }
+		remove_power_balance = { id = MON_unrest_balance }
+	}
+	set_country_flag = MON_second_war
+	MNR = {
+		transfer_state = 10
+		transfer_state = 11
+		transfer_state = 238
+		set_technology = { mon_cala_marines_tech = 1 popup = no }
+		load_oob = MonCalaRepublic
+		add_equipment_to_stockpile = {
+			type = infantry_equipment
+			amount = 4000
+			producer = MON
+		}
+		add_manpower = 30000
+	}
+	if = {
+		limit = { NOT = { has_country_flag = puppet_war_active } }
+		puppet_war_leave = yes
+	}
+	every_country = {
+		limit = { has_war_with = MON }
+		white_peace = MON
+	}
+	declare_war_on = {
+		target = MNR
+		type = civil_war
+	}
+	add_civil_war_target = MNR
+	country_event = { id = puppet_war.1 days = 1 }
+	country_event = { id = moncal.23 }
+	if = {
+		limit = { country_exists = ORA }
+		ORA = { country_event = { id = puppet_war.5 } }
+	}
+}
+
+# venceu a segunda guerra civil: a balanca recomeca, se o caminho ainda nao terminou
+MON_second_uprising_victory = {
+	clr_country_flag = MON_second_war
+	clr_country_flag = MON_unrest_warned_70
+	clr_country_flag = MON_unrest_warned_85
+	if = {
+		limit = {
+			has_completed_focus = MON_governors_mandate
+			NOT = { has_completed_focus = MON_loyal_shipyard_of_the_empire }
+		}
+		set_power_balance = {
+			id = MON_unrest_balance
+			left_side = MON_calm_side
+			right_side = MON_unrest_side
+			set_value = 0.3
+		}
+	}
+	country_event = { id = moncal.29 }
+}
+
+# deixa de ser puppet, sai da faccao e das guerras do Imperio
+MON_leave_the_empire = {
+	if = {
+		limit = { is_subject_of = ORA }
+		ORA = {
+			set_autonomy = {
+				target = PREV
+				autonomy_state = autonomy_free
+				end_wars = no
+				end_civil_wars = no
+			}
+		}
+	}
+	else_if = {
+		limit = { is_subject_of = EMP }
+		EMP = {
+			set_autonomy = {
+				target = PREV
+				autonomy_state = autonomy_free
+				end_wars = no
+				end_civil_wars = no
+			}
+		}
+	}
+	if = {
+		limit = { is_in_faction = yes }
+		leave_faction = yes
+	}
+	puppet_war_clear_subject_ideas = yes
+	every_country = {
+		limit = { has_war_with = MON }
+		white_peace = MON
+	}
+}
+
+# a ORA (ou o Imperio, se ela nao existir) invade a Mon Cala dos Quarren
+MON_imperial_invasion = {
+	set_country_flag = MON_fights_the_empire
+	if = {
+		limit = { is_subject = yes }
+		MON_leave_the_empire = yes
+	}
+	add_ideas = MON_defend_the_deep
+	if = {
+		limit = { country_exists = ORA }
+		ORA = {
+			declare_war_on = {
+				target = MON
+				type = puppet_wargoal_focus
+			}
+			country_event = { id = moncal.27 }
+		}
+	}
+	else_if = {
+		limit = { country_exists = EMP }
+		EMP = {
+			declare_war_on = {
+				target = MON
+				type = puppet_wargoal_focus
+			}
+			country_event = { id = moncal.27 }
+		}
+	}
+	country_event = { id = moncal.26 }
+}
+
+# Ackbar e Lee-Char livres: o conselho assume
+MON_try_council_of_dac = {
+	if = {
+		limit = {
+			has_country_flag = MON_ackbar_freed
+			has_country_flag = MON_lee_char_freed
+			NOT = { has_country_flag = MON_council_formed }
+		}
+		set_country_flag = MON_council_formed
+		set_popularities = {
+			republican = 25
+			neutrality = 70
+			imperial = 5
+			radical = 0
+		}
+		set_politics = {
+			ruling_party = neutrality
+			elections_allowed = no
+		}
+		add_country_leader_role = {
+			character = MON_council_of_dac
+			promote_leader = yes
+			country_leader = {
+				desc = POLITICS_MON_COUNCIL_OF_DAC_DESC
+				ideology = oligarchy
+				expire = "3000.01.01.01"
+				traits = { }
+			}
+		}
+		add_ideas = MON_council_spirit
+		country_event = { id = moncal.28 }
+	}
+}
+
+# foco The Emperor's War
+MON_join_the_emperors_war = {
+	if = {
+		limit = {
+			is_in_faction = no
+			EMP = { is_in_faction = yes }
+		}
+		random_other_country = {
+			limit = {
+				is_faction_leader = yes
+				OR = {
+					tag = EMP
+					is_in_faction_with = EMP
+				}
+			}
+			add_to_faction = MON
+		}
+	}
+	every_other_country = {
+		limit = {
+			has_war_with = EMP
+			NOT = { has_war_with = MON }
+		}
+		MON = {
+			add_to_war = {
+				targeted_alliance = EMP
+				enemy = PREV
+				hostility_reason = asked_to_join
+			}
+		}
+	}
+}
+
+# foco The Deep Breaks Free
+MON_declare_independence = {
+	set_country_flag = MON_broke_free
+	MON_leave_the_empire = yes
+	set_popularities = {
+		republican = 10
+		neutrality = 75
+		imperial = 15
+		radical = 0
+	}
+	set_politics = {
+		ruling_party = neutrality
+		elections_allowed = no
+	}
+	add_country_leader_role = {
+		character = MON_vrax_tessor
+		promote_leader = yes
+		country_leader = {
+			desc = POLITICS_MON_VRAX_TESSOR_DESC
+			ideology = oligarchy
+			expire = "3000.01.01.01"
+			traits = { }
+		}
+	}
+	if = {
+		limit = { country_exists = EMP }
+		EMP = { country_event = { id = moncal.30 hours = 6 } }
+	}
+}

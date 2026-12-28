@@ -1,0 +1,14 @@
+# o Imperio esta em guerra com a Alianca ou com alguem da faccao dela
+MON_empire_fights_the_rebellion = {
+	custom_trigger_tooltip = {
+		tooltip = MON_empire_fights_the_rebellion_tt
+		country_exists = EMP
+		any_other_country = {
+			has_war_with = EMP
+			OR = {
+				tag = ALD
+				is_in_faction_with = ALD
+			}
+		}
+	}
+}

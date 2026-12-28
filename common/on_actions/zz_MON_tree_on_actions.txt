@@ -1,0 +1,112 @@
+on_actions = {
+	on_weekly_MON = {
+		effect = {
+			# as balancas sobem sozinhas
+			if = {
+				limit = { has_power_balance = { id = MON_unrest_balance } }
+				add_power_balance_value = {
+					id = MON_unrest_balance
+					value = 0.005
+				}
+			}
+			if = {
+				limit = { has_power_balance = { id = MON_ambition_balance } }
+				add_power_balance_value = {
+					id = MON_ambition_balance
+					value = 0.005
+				}
+			}
+		}
+	}
+	on_daily_MON = {
+		effect = {
+			# primeira revolta vencida
+			if = {
+				limit = {
+					has_global_flag = { flag = mon_cala_uprising days > 3 }
+					NOT = { has_country_flag = MON_uprising_won }
+					NOT = { country_exists = MNR }
+				}
+				MON_uprising_victory = yes
+			}
+			# segunda guerra civil vencida
+			if = {
+				limit = {
+					has_country_flag = { flag = MON_second_war days > 3 }
+					NOT = { country_exists = MNR }
+				}
+				MON_second_uprising_victory = yes
+			}
+			if = {
+				limit = { has_power_balance = { id = MON_unrest_balance } }
+				if = {
+					limit = {
+						power_balance_value = {
+							id = MON_unrest_balance
+							value > 0.7
+						}
+						NOT = { has_country_flag = MON_unrest_warned_70 }
+					}
+					set_country_flag = MON_unrest_warned_70
+					country_event = { id = moncal.21 }
+				}
+				if = {
+					limit = {
+						power_balance_value = {
+							id = MON_unrest_balance
+							value > 0.85
+						}
+						NOT = { has_country_flag = MON_unrest_warned_85 }
+					}
+					set_country_flag = MON_unrest_warned_85
+					country_event = { id = moncal.22 }
+				}
+				if = {
+					limit = {
+						power_balance_value = {
+							id = MON_unrest_balance
+							value > 0.994
+						}
+						NOT = { country_exists = MNR }
+					}
+					MON_second_uprising = yes
+				}
+			}
+			if = {
+				limit = { has_power_balance = { id = MON_ambition_balance } }
+				if = {
+					limit = {
+						power_balance_value = {
+							id = MON_ambition_balance
+							value > 0.7
+						}
+						NOT = { has_country_flag = MON_ambition_warned_70 }
+					}
+					set_country_flag = MON_ambition_warned_70
+					country_event = { id = moncal.24 }
+				}
+				if = {
+					limit = {
+						power_balance_value = {
+							id = MON_ambition_balance
+							value > 0.85
+						}
+						NOT = { has_country_flag = MON_ambition_warned_85 }
+					}
+					set_country_flag = MON_ambition_warned_85
+					country_event = { id = moncal.25 }
+				}
+				if = {
+					limit = {
+						power_balance_value = {
+							id = MON_ambition_balance
+							value > 0.994
+						}
+					}
+					remove_power_balance = { id = MON_ambition_balance }
+					MON_imperial_invasion = yes
+				}
+			}
+		}
+	}
+}

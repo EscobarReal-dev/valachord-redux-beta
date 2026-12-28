@@ -1,0 +1,199 @@
+# decisoes das balancas da Mon Cala imperial: cada uma volta 120 dias depois de usada
+MON_unrest_category = {
+	MON_ease_the_curfews = {
+		icon = generic_civil_support
+		allowed = { original_tag = MON }
+		cost = 50
+		days_re_enable = 120
+		ai_will_do = {
+			base = 0
+			modifier = {
+				add = 100
+				power_balance_value = {
+					id = MON_unrest_balance
+					value > 0.45
+				}
+			}
+		}
+		complete_effect = {
+			add_stability = -0.02
+			add_power_balance_value = {
+				id = MON_unrest_balance
+				value = -0.03
+				tooltip_side = MON_calm_side
+			}
+		}
+	}
+	MON_pay_the_shipwrights = {
+		icon = generic_credits
+		allowed = { original_tag = MON }
+		available = { num_of_civilian_factories_available_for_projects > 2 }
+		cost = 15
+		days_remove = 60
+		days_re_enable = 60
+		modifier = { civilian_factory_use = 3 }
+		ai_will_do = {
+			base = 0
+			modifier = {
+				add = 100
+				power_balance_value = {
+					id = MON_unrest_balance
+					value > 0.45
+				}
+			}
+		}
+		complete_effect = {
+			add_stability = 0.01
+			add_power_balance_value = {
+				id = MON_unrest_balance
+				value = -0.03
+				tooltip_side = MON_calm_side
+			}
+		}
+	}
+	MON_arrest_the_agitators = {
+		icon = generic_arrest
+		allowed = { original_tag = MON }
+		available = { has_army_experience > 14 has_equipment = { infantry_equipment > 499 } }
+		cost = 15
+		days_re_enable = 120
+		ai_will_do = {
+			base = 0
+			modifier = {
+				add = 100
+				power_balance_value = {
+					id = MON_unrest_balance
+					value > 0.45
+				}
+			}
+		}
+		complete_effect = {
+			army_experience = -15
+			add_equipment_to_stockpile = { type = infantry_equipment amount = -500 }
+			add_power_balance_value = {
+				id = MON_unrest_balance
+				value = -0.03
+				tooltip_side = MON_calm_side
+			}
+		}
+	}
+}
+MON_ambition_category = {
+	MON_reaffirm_the_oath = {
+		icon = generic_speech
+		allowed = { original_tag = MON }
+		cost = 50
+		days_re_enable = 120
+		ai_will_do = {
+			base = 0
+			modifier = {
+				add = 100
+				power_balance_value = {
+					id = MON_ambition_balance
+					value > 0.45
+				}
+			}
+		}
+		complete_effect = {
+			add_war_support = 0.01
+			add_power_balance_value = {
+				id = MON_ambition_balance
+				value = -0.03
+				tooltip_side = MON_obedience_side
+			}
+		}
+	}
+	MON_tribute_to_the_outer_rim = {
+		icon = generic_factory
+		allowed = { original_tag = MON }
+		available = { num_of_civilian_factories_available_for_projects > 2 }
+		cost = 15
+		days_remove = 60
+		days_re_enable = 60
+		modifier = { civilian_factory_use = 3 }
+		ai_will_do = {
+			base = 0
+			modifier = {
+				add = 100
+				power_balance_value = {
+					id = MON_ambition_balance
+					value > 0.45
+				}
+			}
+		}
+		complete_effect = {
+			if = { limit = { country_exists = ORA } ORA = { add_political_power = 25 } }
+			add_power_balance_value = {
+				id = MON_ambition_balance
+				value = -0.03
+				tooltip_side = MON_obedience_side
+			}
+		}
+	}
+	MON_open_the_shipyard_ledgers = {
+		icon = generic_naval
+		allowed = { original_tag = MON }
+		available = { has_navy_experience > 14 }
+		cost = 15
+		days_re_enable = 120
+		ai_will_do = {
+			base = 0
+			modifier = {
+				add = 100
+				power_balance_value = {
+					id = MON_ambition_balance
+					value > 0.45
+				}
+			}
+		}
+		complete_effect = {
+			navy_experience = -15
+			add_stability = -0.02
+			add_power_balance_value = {
+				id = MON_ambition_balance
+				value = -0.03
+				tooltip_side = MON_obedience_side
+			}
+		}
+	}
+}
+MON_free_dac_category = {
+	MON_free_admiral_ackbar = {
+		icon = generic_rebel_helm
+		allowed = { original_tag = MON }
+		cost = 50
+		fire_only_once = yes
+		days_remove = 30
+		ai_will_do = { base = 100 }
+		remove_effect = {
+			set_country_flag = MON_ackbar_freed
+			add_naval_commander_role = {
+				character = MON_gial_ackbar
+				traits = { navy_clonewars_veteran battleship_adherent ironside superior_tactician }
+				skill = 6
+				attack_skill = 5
+				defense_skill = 6
+				maneuvering_skill = 4
+				coordination_skill = 5
+			}
+			add_ideas = MON_ackbar_freed_spirit
+			custom_effect_tooltip = MON_council_condition_tt
+			hidden_effect = { MON_try_council_of_dac = yes }
+		}
+	}
+	MON_free_king_lee_char = {
+		icon = generic_rebel
+		allowed = { original_tag = MON }
+		cost = 50
+		fire_only_once = yes
+		days_remove = 30
+		ai_will_do = { base = 100 }
+		remove_effect = {
+			set_country_flag = MON_lee_char_freed
+			add_ideas = MON_lee_char_freed_spirit
+			add_manpower = 30000
+			custom_effect_tooltip = MON_council_condition_tt
+			hidden_effect = { MON_try_council_of_dac = yes }
+		}
+	}
+}

@@ -97,6 +97,9 @@ country_event = {
 		tag = MON
 		has_civil_war = no
 		date > 999.6.1
+		# o caminho dos Quarren e a guerra contra o Imperio tem o proprio lider
+		NOT = { has_country_flag = MON_quarren_rule }
+		NOT = { has_country_flag = MON_fights_the_empire }
 	}
 	mean_time_to_happen = {
 		days = 3
@@ -324,4 +327,139 @@ country_event = {
 	is_triggered_only = yes
 
 	option = { name = moncal.12.a }
+}
+
+# ---- arvore da Mon Cala imperial (zz_mon_cala_imperial.txt) ----
+country_event = {
+	id = moncal.20
+	title = moncal.20.t
+	desc = moncal.20.d
+	picture = GFX_report_event_hologram
+	is_triggered_only = yes
+
+	option = { name = moncal.20.a }
+}
+country_event = {
+	id = moncal.21
+	title = moncal.21.t
+	desc = moncal.21.d
+	picture = GFX_report_event_hologram
+	is_triggered_only = yes
+
+	option = { name = moncal.21.a }
+}
+country_event = {
+	id = moncal.22
+	title = moncal.22.t
+	desc = moncal.22.d
+	picture = GFX_report_event_hologram
+	is_triggered_only = yes
+
+	option = { name = moncal.22.a }
+}
+country_event = {
+	id = moncal.23
+	title = moncal.23.t
+	desc = moncal.23.d
+	picture = GFX_report_event_hologram
+	is_triggered_only = yes
+
+	option = { name = moncal.23.a }
+}
+country_event = {
+	id = moncal.24
+	title = moncal.24.t
+	desc = moncal.24.d
+	picture = GFX_report_event_hologram
+	is_triggered_only = yes
+
+	option = { name = moncal.24.a }
+}
+country_event = {
+	id = moncal.25
+	title = moncal.25.t
+	desc = moncal.25.d
+	picture = GFX_report_event_hologram
+	is_triggered_only = yes
+
+	option = { name = moncal.25.a }
+}
+country_event = {
+	id = moncal.26
+	title = moncal.26.t
+	desc = moncal.26.d
+	picture = GFX_report_event_hologram
+	is_triggered_only = yes
+
+	option = { name = moncal.26.a }
+}
+country_event = {
+	id = moncal.27
+	title = moncal.27.t
+	desc = moncal.27.d
+	picture = GFX_report_event_hologram
+	is_triggered_only = yes
+
+	option = { name = moncal.27.a }
+}
+country_event = {
+	id = moncal.28
+	title = moncal.28.t
+	desc = moncal.28.d
+	picture = GFX_report_event_hologram
+	is_triggered_only = yes
+
+	option = { name = moncal.28.a }
+}
+country_event = {
+	id = moncal.29
+	title = moncal.29.t
+	desc = moncal.29.d
+	picture = GFX_report_event_hologram
+	is_triggered_only = yes
+
+	option = { name = moncal.29.a }
+}
+country_event = {
+	id = moncal.31
+	title = moncal.31.t
+	desc = moncal.31.d
+	picture = GFX_report_event_hologram
+	is_triggered_only = yes
+
+	option = { name = moncal.31.a }
+}
+country_event = {
+	id = moncal.32
+	title = moncal.32.t
+	desc = moncal.32.d
+	picture = GFX_report_event_hologram
+	is_triggered_only = yes
+
+	option = { name = moncal.32.a }
+}
+# independencia dos Quarren: o Imperio decide. ROOT = EMP, FROM = MON
+country_event = {
+	id = moncal.30
+	title = moncal.30.t
+	desc = moncal.30.d
+	picture = GFX_report_event_hologram
+	is_triggered_only = yes
+
+	option = {
+		name = moncal.30.a
+		ai_chance = { base = 95 }
+		MON = { country_event = { id = moncal.31 hours = 6 } }
+	}
+	option = {
+		name = moncal.30.b
+		ai_chance = { base = 5 }
+		custom_effect_tooltip = moncal.30.b.tt
+		hidden_effect = {
+			MON = {
+				country_event = { id = moncal.32 }
+				MON_imperial_invasion = yes
+			}
+		}
+	}
 }

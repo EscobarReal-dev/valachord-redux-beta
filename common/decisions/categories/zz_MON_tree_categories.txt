@@ -1,0 +1,19 @@
+MON_unrest_category = {
+	icon = GFX_Decision_Category_Icon_People
+	allowed = { original_tag = MON }
+	visible = { has_power_balance = { id = MON_unrest_balance } }
+}
+MON_ambition_category = {
+	icon = GFX_Decision_Category_Icon_People
+	allowed = { original_tag = MON }
+	visible = { has_power_balance = { id = MON_ambition_balance } }
+}
+MON_free_dac_category = {
+	icon = GFX_Decision_Category_Icon_Rebel
+	priority = 100
+	allowed = { original_tag = MON }
+	visible = {
+		has_country_flag = MON_fights_the_empire
+		NOT = { has_country_flag = MON_council_formed }
+	}
+}

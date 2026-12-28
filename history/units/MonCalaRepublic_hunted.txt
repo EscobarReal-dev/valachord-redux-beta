@@ -1,0 +1,102 @@
+# igual a MonCalaRepublic.txt, com quatro divisoes a menos (foco MON_hunt_the_knights)
+division_template = {
+	name = "Mon Cala Marines"
+
+	regiments = {
+		mon_cala_marine = { x = 0 y = 0 }
+		mon_cala_marine = { x = 0 y = 1 }
+		mon_cala_marine = { x = 1 y = 0 }
+		mon_cala_marine = { x = 1 y = 1 }
+		mon_cala_marine = { x = 2 y = 0 }
+		mon_cala_marine = { x = 2 y = 1 }
+	}
+	support = {
+		engineer = { x = 0 y = 0}
+	}
+}
+units = {
+	division= {
+		name = "3rd Mon Cala Marines"
+		location = 45
+		division_template = "Mon Cala Marines"
+		start_experience_factor = 0.1
+		start_equipment_factor = 1.0
+	}
+	division= {
+		name = "4th Mon Cala Marines"
+		location = 674
+		division_template = "Mon Cala Marines"
+		start_experience_factor = 0.1
+		start_equipment_factor = 1.0
+	}
+	division= {
+		name = "5th Mon Cala Marines"
+		location = 1122
+		division_template = "Mon Cala Marines"
+		start_experience_factor = 0.1
+		start_equipment_factor = 1.0
+	}
+	division= {
+		name = "6th Mon Cala Marines"
+		location = 45
+		division_template = "Mon Cala Marines"
+		start_experience_factor = 0.1
+		start_equipment_factor = 1.0
+	}
+	#division= {
+	#	name = "7th Mon Cala Marines"
+	#	location = 1040 #enemy province
+	#	division_template = "Mon Cala Marines"
+	#	start_experience_factor = 0.1
+	#	start_equipment_factor = 1.0
+	#}
+	division= {
+		name = "8th Mon Cala Marines"
+		location = 306
+		division_template = "Mon Cala Marines"
+		start_experience_factor = 0.1
+		start_equipment_factor = 1.0
+	}
+	division= {
+		name = "9th Mon Cala Marines"
+		location = 67
+		division_template = "Mon Cala Marines"
+		start_experience_factor = 0.1
+		start_equipment_factor = 1.0
+	}
+	division= {
+		name = "10th Mon Cala Marines"
+		location = 45
+		division_template = "Mon Cala Marines"
+		start_experience_factor = 0.1
+		start_equipment_factor = 1.0
+	}
+	#division= {
+	#	name = "11th Mon Cala Marines"
+	#	location = 597 #enemy province
+	#	division_template = "Mon Cala Marines"
+	#	start_experience_factor = 0.1
+	#	start_equipment_factor = 1.0
+	#}
+	#division= { #replaced
+	#	name = "Mon Cala Heavy Armor Hijackers"
+	#	location = 30
+	#	division_template = "All Terrain-Armoured Transport"
+	#	start_experience_factor = 0.75
+	#	start_equipment_factor = 1.0
+	#}
+	division= {
+		name = "1st Mon Cala Marines"
+		location = 30
+		division_template = "Mon Cala Marines"
+		start_experience_factor = 0.2
+		start_equipment_factor = 1.0
+	}
+	division= {
+		name = "2nd Mon Cala Marines"
+		location = 418
+		division_template = "Mon Cala Marines"
+		start_experience_factor = 0.1
+		start_equipment_factor = 1.0
+	}
+}

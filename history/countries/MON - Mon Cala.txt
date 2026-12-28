@@ -86,6 +86,11 @@ if = {
 
 add_ideas = {
 	disarmed_nation
+	MON_world_in_discord
+	MON_shipyard_strikes
+	MON_quarren_feud
+	MON_smugglers_in_the_depths
+	MON_distrusted_garrison
 	MON_mon_calamari_shipbuilding
 }
 
@@ -104,6 +109,12 @@ recruit_character = MON_kleklack
 recruit_character = MON_suleiman_bilby
 recruit_character = MON_crunch_bar
 recruit_character = MON_Q3PO
+# caminho dos Quarren (papeis dados por focos e decisoes)
+recruit_character = MON_vrax_tessor
+recruit_character = MON_mordu_keshk
+recruit_character = MON_ossa_drell
+recruit_character = MON_gial_ackbar
+recruit_character = MON_council_of_dac
 
 if = {
 	limit = {

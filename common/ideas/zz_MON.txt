@@ -1,0 +1,425 @@
+# espiritos da Mon Cala imperial (arvore zz_mon_cala_imperial.txt)
+ideas = {
+	country = {
+		MON_world_in_discord = {
+			allowed = { always = no }
+			allowed_civil_war = { always = no }
+			removal_cost = -1
+			picture = RAJ_partition_chaos_bad
+			modifier = {
+				stability_factor = -0.15
+				political_power_factor = -0.1
+			}
+		}
+		MON_world_in_discord_2 = {
+			allowed = { always = no }
+			allowed_civil_war = { always = no }
+			removal_cost = -1
+			picture = RAJ_partition_chaos_bad
+			modifier = {
+				stability_factor = -0.08
+				political_power_factor = -0.05
+			}
+		}
+		MON_shipyard_strikes = {
+			allowed = { always = no }
+			allowed_civil_war = { always = no }
+			removal_cost = -1
+			picture = POL_the_peasants_strike
+			modifier = {
+				industrial_capacity_dockyard = -0.2
+			}
+		}
+		MON_shipyard_strikes_2 = {
+			allowed = { always = no }
+			allowed_civil_war = { always = no }
+			removal_cost = -1
+			picture = POL_the_peasants_strike
+			modifier = {
+				industrial_capacity_dockyard = -0.1
+			}
+		}
+		MON_quarren_feud = {
+			allowed = { always = no }
+			allowed_civil_war = { always = no }
+			removal_cost = -1
+			picture = question_of_leadership
+			modifier = {
+				conscription_factor = -0.1
+				stability_factor = -0.05
+			}
+		}
+		MON_quarren_feud_2 = {
+			allowed = { always = no }
+			allowed_civil_war = { always = no }
+			removal_cost = -1
+			picture = question_of_leadership
+			modifier = {
+				conscription_factor = -0.05
+				stability_factor = -0.02
+			}
+		}
+		MON_smugglers_in_the_depths = {
+			allowed = { always = no }
+			allowed_civil_war = { always = no }
+			removal_cost = -1
+			picture = black_market_economy
+			modifier = {
+				industrial_capacity_factory = -0.1
+			}
+		}
+		MON_distrusted_garrison = {
+			allowed = { always = no }
+			allowed_civil_war = { always = no }
+			removal_cost = -1
+			picture = generic_army_problems
+			modifier = {
+				army_org_factor = -0.1
+			}
+		}
+		MON_deep_patrols = {
+			allowed = { always = no }
+			allowed_civil_war = { always = no }
+			removal_cost = -1
+			picture = generic_navy_bonus
+			modifier = {
+				navy_submarine_detection_factor = 0.15
+				convoy_escort_efficiency = 0.1
+			}
+		}
+		MON_hold_the_capital_spirit = {
+			allowed = { always = no }
+			allowed_civil_war = { always = no }
+			removal_cost = -1
+			picture = generic_morale_bonus
+			modifier = {
+				army_core_defence_factor = 0.2
+				army_org_factor = 0.05
+			}
+		}
+		MON_planetary_blockade = {
+			allowed = { always = no }
+			allowed_civil_war = { always = no }
+			removal_cost = -1
+			picture = generic_navy_bonus
+			modifier = {
+				navy_capital_ship_attack_factor = 0.1
+				naval_speed_factor = 0.1
+			}
+		}
+		MON_quarren_defections = {
+			allowed = { always = no }
+			allowed_civil_war = { always = no }
+			removal_cost = -1
+			picture = resistance_cell
+			modifier = {
+				army_org_factor = -0.1
+				conscription_factor = -0.2
+			}
+		}
+		MON_trench_clearing = {
+			allowed = { always = no }
+			allowed_civil_war = { always = no }
+			removal_cost = -1
+			picture = stormtrooper_good
+			modifier = {
+				army_core_attack_factor = 0.1
+				amphibious_invasion = 0.2
+			}
+		}
+		MON_final_offensive = {
+			allowed = { always = no }
+			allowed_civil_war = { always = no }
+			removal_cost = -1
+			picture = stormtrooper_legions
+			modifier = {
+				army_attack_factor = 0.15
+				army_morale_factor = 0.1
+			}
+		}
+		MON_destroyed_shipyards = {
+			allowed = { always = no }
+			allowed_civil_war = { always = no }
+			removal_cost = -1
+			picture = shipyard_crushed
+			modifier = {
+				consumer_goods_factor = 0.1
+				industrial_capacity_dockyard = -0.4
+				repair_speed_factor = -0.25
+			}
+		}
+		MON_damaged_shipyards = {
+			allowed = { always = no }
+			allowed_civil_war = { always = no }
+			removal_cost = -1
+			picture = shipyard_bad
+			modifier = {
+				consumer_goods_factor = 0.1
+				industrial_capacity_dockyard = -0.15
+				repair_speed_factor = -0.1
+			}
+		}
+		MON_second_only_to_kuat_spirit = {
+			allowed = { always = no }
+			allowed_civil_war = { always = no }
+			removal_cost = -1
+			picture = shipyard_good
+			modifier = {
+				consumer_goods_factor = 0.05
+				industrial_capacity_dockyard = 0.4
+				repair_speed_factor = 0.35
+				refit_speed = 0.35
+			}
+		}
+		MON_flooded_cities = {
+			allowed = { always = no }
+			allowed_civil_war = { always = no }
+			removal_cost = -1
+			picture = generic_army_problems
+			modifier = {
+				production_speed_buildings_factor = -0.15
+			}
+		}
+		MON_star_destroyer_contracts_spirit = {
+			allowed = { always = no }
+			allowed_civil_war = { always = no }
+			removal_cost = -1
+			picture = imp_shipyard
+			modifier = {
+				navy_capital_ship_attack_factor = 0.05
+			}
+			equipment_bonus = {
+				ship_hull_heavy = {
+					build_cost_ic = -0.15
+					instant = yes
+				}
+				ship_hull_cruiser = {
+					build_cost_ic = -0.05
+					instant = yes
+				}
+			}
+		}
+		MON_carrier_conversions_spirit = {
+			allowed = { always = no }
+			allowed_civil_war = { always = no }
+			removal_cost = -1
+			picture = generic_navy_bonus
+			modifier = {
+				carrier_traffic = 0.1
+			}
+			equipment_bonus = {
+				ship_hull_carrier = {
+					build_cost_ic = -0.1
+					instant = yes
+				}
+			}
+		}
+		MON_isb_bureau = {
+			allowed = { always = no }
+			allowed_civil_war = { always = no }
+			removal_cost = -1
+			picture = generic_holonet_censorship
+			modifier = {
+				stability_factor = 0.05
+				resistance_growth = -0.2
+			}
+		}
+		MON_direct_rule = {
+			allowed = { always = no }
+			allowed_civil_war = { always = no }
+			removal_cost = -1
+			picture = generic_pp_unity_bonus
+			modifier = {
+				political_power_factor = 0.15
+				political_advisor_cost_factor = -0.25
+			}
+		}
+		MON_compulsory_service_spirit = {
+			allowed = { always = no }
+			allowed_civil_war = { always = no }
+			removal_cost = -1
+			picture = generic_manpower_bonus
+			modifier = {
+				conscription = 0.02
+			}
+		}
+		MON_seatrooper_corps_spirit = {
+			allowed = { always = no }
+			allowed_civil_war = { always = no }
+			removal_cost = -1
+			picture = stormtrooper_helmet_good
+			modifier = {
+				special_forces_attack_factor = 0.1
+				special_forces_cap = 0.05
+			}
+		}
+		MON_alien_population_reduced = {
+			allowed = { always = no }
+			allowed_civil_war = { always = no }
+			removal_cost = -1
+			picture = alien_population
+			modifier = {
+				conscription_factor = -0.2
+			}
+		}
+		MON_loyal_shipyard = {
+			allowed = { always = no }
+			allowed_civil_war = { always = no }
+			removal_cost = -1
+			picture = shipyard_good
+			modifier = {
+				industrial_capacity_dockyard = 0.15
+				navy_org_factor = 0.1
+				navy_capital_ship_attack_factor = 0.1
+				stability_factor = 0.1
+			}
+		}
+		MON_loyal_shipyard_bloc = {
+			allowed = { always = no }
+			allowed_civil_war = { always = no }
+			removal_cost = -1
+			picture = imp_shipyard
+			modifier = {
+				industrial_capacity_dockyard = 0.05
+				repair_speed_factor = 0.1
+				navy_org_factor = 0.05
+			}
+		}
+		MON_old_scores_settled = {
+			allowed = { always = no }
+			allowed_civil_war = { always = no }
+			removal_cost = -1
+			picture = resistance_cell
+			modifier = {
+				resistance_growth = -0.2
+				stability_factor = 0.03
+			}
+		}
+		MON_eyes_in_the_dark_spirit = {
+			allowed = { always = no }
+			allowed_civil_war = { always = no }
+			removal_cost = -1
+			picture = generic_holonet_censorship
+			modifier = {
+				encryption_factor = 0.1
+				decryption_factor = 0.1
+				stability_factor = 0.03
+			}
+		}
+		MON_trench_fighters_spirit = {
+			allowed = { always = no }
+			allowed_civil_war = { always = no }
+			removal_cost = -1
+			picture = stormtrooper_good
+			modifier = {
+				army_core_attack_factor = 0.05
+				amphibious_invasion = 0.15
+				army_core_defence_factor = 0.05
+			}
+		}
+		MON_wolfpacks = {
+			allowed = { always = no }
+			allowed_civil_war = { always = no }
+			removal_cost = -1
+			picture = generic_navy_bonus
+			modifier = {
+				navy_submarine_attack_factor = 0.15
+				convoy_raiding_efficiency_factor = 0.15
+			}
+			equipment_bonus = {
+				ship_hull_submarine = {
+					build_cost_ic = -0.15
+					instant = yes
+				}
+			}
+		}
+		MON_black_tide = {
+			allowed = { always = no }
+			allowed_civil_war = { always = no }
+			removal_cost = -1
+			picture = stormtrooper_helmet_good
+			modifier = {
+				special_forces_attack_factor = 0.1
+				special_forces_defence_factor = 0.1
+				special_forces_cap = 0.05
+			}
+		}
+		MON_abyssal_minefields = {
+			allowed = { always = no }
+			allowed_civil_war = { always = no }
+			removal_cost = -1
+			picture = generic_navy_bonus
+			modifier = {
+				mines_planting_by_fleets_factor = 0.25
+				naval_mines_damage_factor = 0.15
+				army_core_defence_factor = 0.05
+			}
+		}
+		MON_emperors_quarren_spirit = {
+			allowed = { always = no }
+			allowed_civil_war = { always = no }
+			removal_cost = -1
+			picture = liberation_army
+			modifier = {
+				conscription_factor = 0.1
+				army_org_factor = 0.05
+				industrial_capacity_factory = 0.1
+			}
+		}
+		MON_emperors_war_spirit = {
+			allowed = { always = no }
+			allowed_civil_war = { always = no }
+			removal_cost = -1
+			picture = generic_navy_bonus
+			modifier = {
+				navy_submarine_attack_factor = 0.1
+				navy_capital_ship_attack_factor = 0.1
+				amphibious_invasion = 0.2
+			}
+		}
+		MON_defend_the_deep = {
+			allowed = { always = no }
+			allowed_civil_war = { always = no }
+			removal_cost = -1
+			picture = liberation_army
+			modifier = {
+				army_core_defence_factor = 0.15
+				war_support_factor = 0.2
+				conscription = 0.02
+			}
+		}
+		MON_ackbar_freed_spirit = {
+			allowed = { always = no }
+			allowed_civil_war = { always = no }
+			removal_cost = -1
+			picture = generic_navy_bonus
+			modifier = {
+				navy_org_factor = 0.1
+				navy_capital_ship_attack_factor = 0.1
+				experience_gain_navy_factor = 0.2
+			}
+		}
+		MON_lee_char_freed_spirit = {
+			allowed = { always = no }
+			allowed_civil_war = { always = no }
+			removal_cost = -1
+			picture = MON_king_lee_char
+			modifier = {
+				war_support_factor = 0.15
+				conscription_factor = 0.2
+				stability_factor = 0.05
+			}
+		}
+		MON_council_spirit = {
+			allowed = { always = no }
+			allowed_civil_war = { always = no }
+			removal_cost = -1
+			picture = generic_pp_unity_bonus
+			modifier = {
+				stability_factor = 0.1
+				political_power_factor = 0.1
+				army_core_defence_factor = 0.05
+			}
+		}
+	}
+}
