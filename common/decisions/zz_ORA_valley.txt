@@ -40,6 +40,7 @@ ORA_valley_category = {
 		allowed = { original_tag = ORA }
 		available = {
 			has_equipment = { infantry_equipment > 999 }
+			has_manpower > 4999
 		}
 		cost = 25
 		fire_only_once = no
@@ -51,6 +52,7 @@ ORA_valley_category = {
 				type = infantry_equipment
 				amount = -1000
 			}
+			add_manpower = -5000
 		}
 		remove_effect = {
 			custom_effect_tooltip = ORA_valley_plus_15_tt
