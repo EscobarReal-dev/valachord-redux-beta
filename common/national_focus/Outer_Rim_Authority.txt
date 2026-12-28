@@ -480,12 +480,12 @@ focus = {
 	focus = {
 		id = ORA_enlist_alien_mercenaries
 		icon = GFX_goal_warriors_for_hire_grg
-		x = 4
+		x = 6
 		y = 5
 		cost = 8
 		search_filters = { FOCUS_FILTER_MANPOWER }
 		prerequisite = { focus = ORA_expeditionary_corps }
-		mutually_exclusive = { focus = ORA_recruit_core_officers focus = ORA_enslave_non_humans }
+		mutually_exclusive = { focus = ORA_recruit_core_officers }
 		completion_reward = {
 			add_manpower = 100000
 			if = {
@@ -500,7 +500,7 @@ focus = {
 	focus = {
 		id = ORA_hire_trandoshan_hunters
 		icon = GFX_goal_bounty_hunters
-		x = 5
+		x = 8
 		y = 6
 		cost = 8
 		search_filters = { FOCUS_FILTER_MANPOWER }
@@ -519,7 +519,7 @@ focus = {
 	focus = {
 		id = ORA_cruiser_academy
 		icon = GFX_goal_kuat_deal
-		x = 6
+		x = 9
 		y = 5
 		cost = 8
 		search_filters = { FOCUS_FILTER_NAVY_XP }
@@ -579,7 +579,6 @@ focus = {
 		cost = 8
 		search_filters = { FOCUS_FILTER_INDUSTRY }
 		prerequisite = { focus = ORA_recruit_core_officers }
-		mutually_exclusive = { focus = ORA_enlist_alien_mercenaries }
 		completion_reward = {
 			add_ideas = ORA_enslaved_non_humans
 		}
@@ -587,13 +586,384 @@ focus = {
 	focus = {
 		id = ORA_impending_doom
 		icon = GFX_goal_expand_tarkin_doctrine
-		x = 3
+		x = 4
 		y = 7
 		cost = 8
 		search_filters = { FOCUS_FILTER_WAR_SUPPORT }
 		prerequisite = { focus = ORA_recruit_core_officers focus = ORA_enlist_alien_mercenaries }
-		prerequisite = { focus = ORA_cruiser_academy }
 		completion_reward = {
+		}
+	}
+	focus = {
+		id = ORA_sienar_subsidiary
+		icon = GFX_goal_sienar_deal
+		x = 2
+		y = 7
+		cost = 8
+		search_filters = { FOCUS_FILTER_INDUSTRY }
+		prerequisite = { focus = ORA_recruit_core_officers }
+		completion_reward = {
+			random_owned_controlled_state = {
+				limit = {
+					is_core_of = ORA
+				}
+				add_extra_state_shared_building_slots = 1
+				add_building_construction = {
+					type = arms_factory
+					level = 1
+					instant_build = yes
+				}
+			}
+			random_owned_controlled_state = {
+				limit = {
+					is_core_of = ORA
+				}
+				add_extra_state_shared_building_slots = 1
+				add_building_construction = {
+					type = arms_factory
+					level = 1
+					instant_build = yes
+				}
+			}
+			add_tech_bonus = {
+				name = ORA_sienar_subsidiary
+				bonus = 1.0
+				uses = 1
+				category = light_fighter
+			}
+		}
+	}
+	focus = {
+		id = ORA_expand_kdy_shipyards
+		icon = GFX_goal_generic_shipyard
+		x = 2
+		y = 8
+		cost = 8
+		search_filters = { FOCUS_FILTER_INDUSTRY }
+		prerequisite = { focus = ORA_sienar_subsidiary }
+		completion_reward = {
+			random_owned_controlled_state = {
+				limit = {
+					is_core_of = ORA
+					is_coastal = yes
+				}
+				add_extra_state_shared_building_slots = 1
+				add_building_construction = {
+					type = dockyard
+					level = 1
+					instant_build = yes
+				}
+			}
+			random_owned_controlled_state = {
+				limit = {
+					is_core_of = ORA
+					is_coastal = yes
+				}
+				add_extra_state_shared_building_slots = 1
+				add_building_construction = {
+					type = dockyard
+					level = 1
+					instant_build = yes
+				}
+			}
+			random_owned_controlled_state = {
+				limit = {
+					is_core_of = ORA
+					is_coastal = yes
+				}
+				add_extra_state_shared_building_slots = 1
+				add_building_construction = {
+					type = dockyard
+					level = 1
+					instant_build = yes
+				}
+			}
+			add_ideas = ORA_kdy_shipyards_idea
+		}
+	}
+	focus = {
+		id = ORA_noghri_assassins
+		icon = GFX_goal_classify_aliens
+		x = 6
+		y = 6
+		cost = 8
+		search_filters = { FOCUS_FILTER_ARMY_XP }
+		prerequisite = { focus = ORA_enlist_alien_mercenaries }
+		completion_reward = {
+			add_ideas = ORA_noghri_assassins_idea
+		}
+	}
+	focus = {
+		id = ORA_trandoshan_specialized
+		icon = GFX_goal_supercommando_training
+		x = 7
+		y = 7
+		cost = 8
+		search_filters = { FOCUS_FILTER_ARMY_XP }
+		prerequisite = { focus = ORA_hire_trandoshan_hunters }
+		mutually_exclusive = { focus = ORA_trandoshan_stormtroopers }
+		completion_reward = {
+			set_technology = { ORA_trandoshan_specialized_tech = 1 popup = no }
+			custom_effect_tooltip = ORA_trandoshan_specialized_tt
+			division_template = {
+				name = "Trandoshan Trackers"
+				regiments = {
+					trandoshan_hunter = { x = 0 y = 0 }
+					trandoshan_hunter = { x = 0 y = 1 }
+					trandoshan_hunter = { x = 0 y = 2 }
+					trandoshan_hunter = { x = 1 y = 0 }
+					trandoshan_hunter = { x = 1 y = 1 }
+					trandoshan_hunter = { x = 1 y = 2 }
+					trandoshan_hunter = { x = 2 y = 0 }
+					trandoshan_hunter = { x = 2 y = 1 }
+					trandoshan_hunter = { x = 2 y = 2 }
+				}
+				support = {
+					engineer = { x = 0 y = 0 }
+					recon = { x = 0 y = 1 }
+				}
+			}
+			capital_scope = {
+				create_unit = {
+					division = "name = \"1st Trandoshan Trackers\" division_template = \"Trandoshan Trackers\" start_experience_factor = 0.75 start_equipment_factor = 1.0"
+					owner = ORA
+				}
+				create_unit = {
+					division = "name = \"2nd Trandoshan Trackers\" division_template = \"Trandoshan Trackers\" start_experience_factor = 0.75 start_equipment_factor = 1.0"
+					owner = ORA
+				}
+			}
+		}
+	}
+	focus = {
+		id = ORA_trandoshan_stormtroopers
+		icon = GFX_goal_stormtrooper_training_programs
+		x = 9
+		y = 7
+		cost = 8
+		search_filters = { FOCUS_FILTER_ARMY_XP }
+		prerequisite = { focus = ORA_hire_trandoshan_hunters }
+		mutually_exclusive = { focus = ORA_trandoshan_specialized }
+		completion_reward = {
+			add_manpower = 50000
+			set_technology = { ORA_trandoshan_corps_tech = 1 popup = no }
+			custom_effect_tooltip = ORA_trandoshan_corps_tt
+			division_template = {
+				name = "Trandoshan Stormtrooper Corps"
+				regiments = {
+					stormtrooper = { x = 0 y = 0 }
+					stormtrooper = { x = 0 y = 1 }
+					stormtrooper = { x = 0 y = 2 }
+					stormtrooper = { x = 1 y = 0 }
+					stormtrooper = { x = 1 y = 1 }
+					stormtrooper = { x = 1 y = 2 }
+					trandoshan_hunter = { x = 2 y = 0 }
+					trandoshan_hunter = { x = 2 y = 1 }
+					trandoshan_hunter = { x = 2 y = 2 }
+				}
+				support = {
+					engineer = { x = 0 y = 0 }
+					recon = { x = 0 y = 1 }
+				}
+			}
+			capital_scope = {
+				create_unit = {
+					division = "name = \"1st Trandoshan Stormtrooper Corps\" division_template = \"Trandoshan Stormtrooper Corps\" start_experience_factor = 0.3 start_equipment_factor = 1.0"
+					owner = ORA
+				}
+				create_unit = {
+					division = "name = \"2nd Trandoshan Stormtrooper Corps\" division_template = \"Trandoshan Stormtrooper Corps\" start_experience_factor = 0.3 start_equipment_factor = 1.0"
+					owner = ORA
+				}
+				create_unit = {
+					division = "name = \"3rd Trandoshan Stormtrooper Corps\" division_template = \"Trandoshan Stormtrooper Corps\" start_experience_factor = 0.3 start_equipment_factor = 1.0"
+					owner = ORA
+				}
+			}
+		}
+	}
+	focus = {
+		id = ORA_xeno_work_unions
+		icon = GFX_goal_mnd_labor_camp_liberations
+		x = 11
+		y = 7
+		cost = 8
+		search_filters = { FOCUS_FILTER_INDUSTRY FOCUS_FILTER_STABILITY }
+		prerequisite = { focus = ORA_enlist_alien_mercenaries }
+		completion_reward = {
+			add_ideas = ORA_xeno_unions_idea
+		}
+	}
+	focus = {
+		id = ORA_fortify_outer_rim
+		icon = GFX_goal_generic_big_forts
+		x = 10
+		y = 8
+		cost = 8
+		search_filters = { FOCUS_FILTER_INDUSTRY }
+		prerequisite = { focus = ORA_xeno_work_unions }
+		completion_reward = {
+			every_owned_state = {
+				limit = {
+					is_core_of = ORA
+					is_controlled_by = ORA
+				}
+				add_building_construction = {
+					type = bunker
+					level = 2
+					instant_build = yes
+					province = {
+						all_provinces = yes
+						limit_to_victory_point = yes
+					}
+				}
+				add_building_construction = {
+					type = anti_air_building
+					level = 1
+					instant_build = yes
+				}
+			}
+		}
+	}
+	focus = {
+		id = ORA_tolerate_xeno_culture
+		icon = GFX_goal_reshape_planetary_culture
+		x = 12
+		y = 8
+		cost = 8
+		search_filters = { FOCUS_FILTER_STABILITY FOCUS_FILTER_MANPOWER }
+		prerequisite = { focus = ORA_xeno_work_unions }
+		completion_reward = {
+			add_stability = 0.05
+			if = {
+				limit = { has_idea = ORA_alien_population_enlisted }
+				remove_ideas = ORA_alien_population_enlisted
+			}
+		}
+	}
+	focus = {
+		id = ORA_embrace_xeno_corporations
+		icon = GFX_goal_establish_trade_networks
+		x = 14
+		y = 8
+		cost = 8
+		search_filters = { FOCUS_FILTER_INDUSTRY }
+		prerequisite = { focus = ORA_xeno_work_unions }
+		completion_reward = {
+			random_owned_controlled_state = {
+				limit = {
+					is_core_of = ORA
+				}
+				add_extra_state_shared_building_slots = 1
+				add_building_construction = {
+					type = industrial_complex
+					level = 1
+					instant_build = yes
+				}
+			}
+			random_owned_controlled_state = {
+				limit = {
+					is_core_of = ORA
+				}
+				add_extra_state_shared_building_slots = 1
+				add_building_construction = {
+					type = industrial_complex
+					level = 1
+					instant_build = yes
+				}
+			}
+			random_owned_controlled_state = {
+				limit = {
+					is_core_of = ORA
+				}
+				add_extra_state_shared_building_slots = 1
+				add_building_construction = {
+					type = industrial_complex
+					level = 1
+					instant_build = yes
+				}
+			}
+			random_owned_controlled_state = {
+				limit = {
+					is_core_of = ORA
+				}
+				add_extra_state_shared_building_slots = 1
+				add_building_construction = {
+					type = industrial_complex
+					level = 1
+					instant_build = yes
+				}
+			}
+		}
+	}
+	focus = {
+		id = ORA_invite_incom
+		icon = GFX_goal_deal_with_incom
+		x = 14
+		y = 9
+		cost = 8
+		search_filters = { FOCUS_FILTER_RESEARCH }
+		prerequisite = { focus = ORA_embrace_xeno_corporations }
+		completion_reward = {
+			random_owned_controlled_state = {
+				limit = {
+					is_core_of = ORA
+				}
+				add_extra_state_shared_building_slots = 1
+				add_building_construction = {
+					type = arms_factory
+					level = 1
+					instant_build = yes
+				}
+			}
+			add_tech_bonus = {
+				name = ORA_invite_incom
+				bonus = 1.0
+				uses = 2
+				category = light_fighter
+			}
+		}
+	}
+	focus = {
+		id = ORA_howlrunner
+		icon = GFX_goal_organize_fighter_force
+		x = 14
+		y = 10
+		cost = 8
+		search_filters = { FOCUS_FILTER_AIR_XP }
+		prerequisite = { focus = ORA_invite_incom }
+		completion_reward = {
+			if = {
+				limit = { has_dlc = "By Blood Alone" }
+				create_equipment_variant = {
+					name = "I-7 Howlrunner"
+					type = small_plane_airframe_2
+					allow_without_tech = yes
+					modules = {
+						fixed_main_weapon_slot = aircraft_cannon_1_2x
+						fixed_auxiliary_weapon_slot_1 = empty
+						engine_type_slot = engine_3_1x
+						special_type_slot_1 = armor_plate_small
+					}
+				}
+				add_equipment_to_stockpile = {
+					type = small_plane_airframe_2
+					amount = 150
+					variant_name = "I-7 Howlrunner"
+					producer = ORA
+				}
+			}
+			random_owned_controlled_state = {
+				limit = {
+					is_core_of = ORA
+				}
+				add_extra_state_shared_building_slots = 1
+				add_building_construction = {
+					type = arms_factory
+					level = 1
+					instant_build = yes
+				}
+			}
 		}
 	}
 ###################################### Zsinj PATH ################################

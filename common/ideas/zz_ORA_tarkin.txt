@@ -1,0 +1,33 @@
+ideas = {
+	country = {
+		ORA_kdy_shipyards_idea = {
+			allowed = { always = no }
+			allowed_civil_war = { always = yes }
+			removal_cost = -1
+			picture = kuat_licencing_agreement
+			modifier = {
+				industrial_capacity_dockyard = 0.10
+			}
+		}
+		ORA_noghri_assassins_idea = {
+			allowed = { always = no }
+			allowed_civil_war = { always = yes }
+			removal_cost = -1
+			picture = preying_assassins
+			modifier = {
+				operative_slot = 1
+				special_forces_attack_factor = 0.05
+			}
+		}
+		ORA_xeno_unions_idea = {
+			allowed = { always = no }
+			allowed_civil_war = { always = yes }
+			removal_cost = -1
+			picture = alien_population
+			modifier = {
+				stability_factor = 0.05
+				industrial_capacity_factory = 0.05
+			}
+		}
+	}
+}
