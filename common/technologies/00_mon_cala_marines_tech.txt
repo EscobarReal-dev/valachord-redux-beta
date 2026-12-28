@@ -8,8 +8,4 @@ technologies = {
 		allow = { always = no }
 		enable_subunits = { mon_cala_royal_guard }
 	}
-	trandoshan_elite_tech = {
-		allow = { always = no }
-		enable_subunits = { trandoshan_elite_hunter }
-	}
 }

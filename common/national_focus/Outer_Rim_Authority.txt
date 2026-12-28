@@ -507,21 +507,6 @@ focus = {
 		prerequisite = { focus = ORA_enlist_alien_mercenaries }
 		completion_reward = {
 			set_technology = { trandoshan_hunters = 1 popup = no }
-			set_technology = { trandoshan_elite_tech = 1 popup = no }
-			division_template = {
-				name = "Trandoshan Elite Hunters"
-				regiments = {
-					trandoshan_elite_hunter = { x = 0 y = 0 }
-					trandoshan_elite_hunter = { x = 0 y = 1 }
-					trandoshan_elite_hunter = { x = 0 y = 2 }
-					trandoshan_elite_hunter = { x = 1 y = 0 }
-					trandoshan_elite_hunter = { x = 1 y = 1 }
-					trandoshan_elite_hunter = { x = 1 y = 2 }
-				}
-				support = {
-					engineer = { x = 0 y = 0 }
-				}
-			}
 			hidden_effect = {
 				if = {
 					limit = { has_template = "Trandoshan Hunters" }
@@ -529,7 +514,6 @@ focus = {
 				}
 			}
 			custom_effect_tooltip = ORA_trandoshan_hunters_tt
-			custom_effect_tooltip = ORA_trandoshan_elite_tt
 		}
 	}
 	focus = {
