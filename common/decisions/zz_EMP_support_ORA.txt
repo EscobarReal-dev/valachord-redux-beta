@@ -6,7 +6,7 @@ EMP_supporting_our_troops = {
 		available = {
 			has_equipment = { infantry_equipment > 4999 }
 		}
-		cost = 25
+		cost = 100
 		fire_only_once = no
 		days_re_enable = 150
 		ai_will_do = {
@@ -36,7 +36,7 @@ EMP_supporting_our_troops = {
 		available = {
 			has_equipment = { heavy_tank_chassis > 399 }
 		}
-		cost = 25
+		cost = 100
 		fire_only_once = no
 		days_re_enable = 150
 		ai_will_do = {
@@ -66,7 +66,7 @@ EMP_supporting_our_troops = {
 		available = {
 			has_equipment = { medium_tank_chassis > 499 }
 		}
-		cost = 25
+		cost = 100
 		fire_only_once = no
 		days_re_enable = 150
 		ai_will_do = {
@@ -96,7 +96,7 @@ EMP_supporting_our_troops = {
 		available = {
 			has_equipment = { small_plane_airframe > 299 }
 		}
-		cost = 25
+		cost = 100
 		fire_only_once = no
 		days_re_enable = 150
 		ai_will_do = {
