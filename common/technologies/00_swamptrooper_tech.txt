@@ -1,0 +1,10 @@
+# marcador invisivel: so libera o batalhao, nao aparece na pesquisa
+technologies = {
+	swamptrooper_tech = {
+		allow = {
+			always = no
+		}
+
+		enable_subunits = { swamptrooper }
+	}
+}

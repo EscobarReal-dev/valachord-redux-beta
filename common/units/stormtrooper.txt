@@ -47,7 +47,6 @@ sub_units = {
 	swamptrooper = {
 		sprite = infantry
 		map_icon_category = infantry
-		special_forces = yes
 		
 		priority = 600
 		ai_priority = 200

@@ -1,4 +1,4 @@
-﻿capital = 32
+capital = 32
 
 set_politics = {
 	ruling_party = neutrality
@@ -56,3 +56,6 @@ add_ideas = {
 recruit_character = MAL_ask_aak
 
 recruit_character = MAL_O3PO
+
+# Early Speeder
+set_technology = { tech_trucks = 1 }

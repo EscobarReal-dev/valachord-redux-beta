@@ -103,3 +103,6 @@ recruit_character = KAR_salporin
 
 
 ###
+
+# Early Speeder
+set_technology = { tech_trucks = 1 }

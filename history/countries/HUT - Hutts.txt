@@ -1,4 +1,4 @@
-﻿capital = 157
+capital = 157
 
 oob = "Hutts"
 
@@ -194,3 +194,6 @@ if = {
 	}
 	
 	}
+
+# Early Speeder
+set_technology = { tech_trucks = 1 }

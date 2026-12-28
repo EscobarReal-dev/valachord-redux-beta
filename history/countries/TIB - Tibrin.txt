@@ -183,3 +183,6 @@ if = {
 		early_transport_plane = 1
 	}
 }
+
+# Early Speeder
+set_technology = { tech_trucks = 1 }

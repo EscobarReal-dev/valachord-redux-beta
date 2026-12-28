@@ -192,3 +192,6 @@ if = {
 		heavy_fighter2 = 1
 	}
 }
+
+# Early Speeder
+set_technology = { tech_trucks = 1 }

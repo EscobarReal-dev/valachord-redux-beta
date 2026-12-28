@@ -1,4 +1,4 @@
-﻿capital = 64
+capital = 64
 
 #oob = "Alderaan"
 
@@ -54,3 +54,6 @@ add_ideas = {
 recruit_character = CHS_nine_ruling_families
 recruit_character = CHS_J3PO
 recruit_character = CHS_aralani
+
+# Early Speeder
+set_technology = { tech_trucks = 1 }

@@ -1,4 +1,4 @@
-﻿capital = 194
+capital = 194
 
 oob = "Umbara"
 
@@ -58,3 +58,6 @@ add_ideas = {
 
 recruit_character = UMB_enodius
 recruit_character = UMB_U3PO
+
+# Early Speeder
+set_technology = { tech_trucks = 1 }

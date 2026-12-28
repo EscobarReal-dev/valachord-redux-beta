@@ -216,3 +216,6 @@ if = {
 		CAS1 = 1
 	}
 }
+
+# Early Speeder
+set_technology = { tech_trucks = 1 }

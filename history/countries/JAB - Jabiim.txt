@@ -82,3 +82,6 @@ if = {
 		icon = "GFX_EMP_fighter_equipment_1_medium"
 	}
 }
+
+# Early Speeder
+set_technology = { tech_trucks = 1 }

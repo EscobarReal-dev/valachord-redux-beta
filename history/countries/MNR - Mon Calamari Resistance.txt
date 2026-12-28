@@ -288,3 +288,6 @@ recruit_character = MNR_orlo_semm
 recruit_character = MNR_king_lee_char_ruler
 
 set_technology = { mon_cala_marines_tech = 1 }
+
+# Early Speeder
+set_technology = { tech_trucks = 1 }

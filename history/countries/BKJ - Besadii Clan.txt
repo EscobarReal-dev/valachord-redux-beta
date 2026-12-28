@@ -1,4 +1,4 @@
-﻿capital = 242
+capital = 242
 
 set_politics = {
 	ruling_party = neutrality
@@ -62,3 +62,6 @@ recruit_character = BKJ_greebo
 #adivsors
 
 #generics
+
+# Early Speeder
+set_technology = { tech_trucks = 1 }

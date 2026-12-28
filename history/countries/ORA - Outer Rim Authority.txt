@@ -322,3 +322,22 @@ if = {
 		}
 	}
 }
+
+# swamptroopers, speeders e trens
+set_technology = {
+	swamptrooper_tech = 1
+	tech_trucks = 1
+}
+add_equipment_to_stockpile = {
+	type = motorized_equipment_0
+	amount = 1000
+	producer = ORA
+}
+if = {
+	limit = { has_dlc = "No Step Back" }
+	add_equipment_to_stockpile = {
+		type = train_equipment_1
+		amount = 50
+		producer = ORA
+	}
+}

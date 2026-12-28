@@ -1,4 +1,4 @@
-﻿capital = 185
+capital = 185
 
 #oob = "Alderaan"
 
@@ -66,3 +66,6 @@ recruit_character = PAN_brudny_faszystowski
 recruit_character = PAN_P3PO
 
 #generics
+
+# Early Speeder
+set_technology = { tech_trucks = 1 }

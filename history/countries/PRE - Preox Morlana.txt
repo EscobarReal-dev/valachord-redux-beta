@@ -1,4 +1,4 @@
-﻿capital = 213
+capital = 213
 
 #oob = "Alderaan"
 
@@ -60,3 +60,6 @@ recruit_character = PRE_syril_karn
 recruit_character = PRE_hyne
 recruit_character = PRE_linus_mosk
 recruit_character = PRE_blevin
+
+# Early Speeder
+set_technology = { tech_trucks = 1 }

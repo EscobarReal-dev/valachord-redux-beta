@@ -158,6 +158,48 @@ division_template = {
 ### Campanha de Mimban ###
 units = {
 	division= {
+		name = "11th Wet-Weather Legion"
+		location = 62
+		division_template = "Wet-Weather Legion"
+		start_experience_factor = 0.1
+		start_equipment_factor = 1.0
+	}
+	division= {
+		name = "14th Wet-Weather Legion"
+		location = 815
+		division_template = "Wet-Weather Legion"
+		start_experience_factor = 0.1
+		start_equipment_factor = 1.0
+	}
+	division= {
+		name = "17th Wet-Weather Legion"
+		location = 227
+		division_template = "Wet-Weather Legion"
+		start_experience_factor = 0.1
+		start_equipment_factor = 1.0
+	}
+	division= {
+		name = "21st Wet-Weather Legion"
+		location = 62
+		division_template = "Wet-Weather Legion"
+		start_experience_factor = 0.1
+		start_equipment_factor = 1.0
+	}
+	division= {
+		name = "26th Wet-Weather Legion"
+		location = 815
+		division_template = "Wet-Weather Legion"
+		start_experience_factor = 0.1
+		start_equipment_factor = 1.0
+	}
+	division= {
+		name = "31st Wet-Weather Legion"
+		location = 227
+		division_template = "Wet-Weather Legion"
+		start_experience_factor = 0.1
+		start_equipment_factor = 1.0
+	}
+	division= {
 		name = "224th Imperial Armored Division"
 		location = 62 # Camp Forward
 		division_template = "Wet-Weather Legion"

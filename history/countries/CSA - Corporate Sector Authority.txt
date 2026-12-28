@@ -1,4 +1,4 @@
-﻿capital = 217
+capital = 217
 
 #oob = "Alderaan"
 
@@ -57,3 +57,6 @@ add_ideas = {
 
 recruit_character = CSA_direx_board
 recruit_character = CSA_E3PO
+
+# Early Speeder
+set_technology = { tech_trucks = 1 }

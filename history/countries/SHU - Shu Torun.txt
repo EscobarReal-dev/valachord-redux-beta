@@ -1,4 +1,4 @@
-﻿capital = 204
+capital = 204
 
 #oob = "Alderaan"
 
@@ -58,3 +58,6 @@ recruit_character = SHU_trios
 recruit_character = SHU_udenta
 #generics
 recruit_character = SHU_S3PO
+
+# Early Speeder
+set_technology = { tech_trucks = 1 }

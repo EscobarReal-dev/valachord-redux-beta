@@ -1,4 +1,4 @@
-﻿capital = 49
+capital = 49
 
 oob = "Cham"
 
@@ -72,3 +72,6 @@ recruit_character = RYL_carhla_bastra
 
 #advisors
 recruit_character = RYL_P3K4
+
+# Early Speeder
+set_technology = { tech_trucks = 1 }
