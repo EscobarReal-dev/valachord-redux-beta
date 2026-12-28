@@ -24,7 +24,7 @@ inevitable_uprising = {
 				days = 20
 			}
 			hidden_effect = {
-				EMP = {
+				ORA = {
 					add_days_mission_timeout = {
 						mission = MON_uprising
 						days = 20
@@ -64,7 +64,7 @@ inevitable_uprising = {
 				days = 30
 			}
 			hidden_effect = {
-				EMP = {
+				ORA = {
 					add_days_mission_timeout = {
 						mission = MON_uprising
 						days = 30
@@ -108,7 +108,7 @@ inevitable_uprising = {
 				days = 45
 			}
 			hidden_effect = {
-				EMP = {
+				ORA = {
 					add_days_mission_timeout = {
 						mission = MON_uprising
 						days = 45
@@ -150,7 +150,7 @@ inevitable_uprising = {
 				days = -20
 			}
 			hidden_effect = {
-				EMP = {
+				ORA = {
 					add_days_mission_timeout = {
 						mission = MON_uprising
 						days = -20
@@ -194,7 +194,7 @@ inevitable_uprising = {
 				days = -30
 			}
 			hidden_effect = {
-				EMP = {
+				ORA = {
 					add_days_mission_timeout = {
 						mission = MON_uprising
 						days = -30
@@ -237,7 +237,7 @@ inevitable_uprising = {
 				days = -45
 			}
 			hidden_effect = {
-				EMP = {
+				ORA = {
 					add_days_mission_timeout = {
 						mission = MON_uprising
 						days = -45

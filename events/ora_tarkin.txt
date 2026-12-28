@@ -22,14 +22,7 @@ country_event = {
 			retire_character = ORA_wilhuff_tarkin
 			if = {
 				limit = { NOT = { has_country_flag = ORA_mimban_disaster } }
-				add_country_leader_role = {
-					character = ORA_ardus_kaine
-					promote_leader = yes
-					country_leader = {
-						ideology = tarkin_doctrine
-						traits = {  }
-					}
-				}
+				promote_character = ORA_ardus_kaine
 			}
 			EMP = {
 				promote_character = EMP_wilhuff_tarkin

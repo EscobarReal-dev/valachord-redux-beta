@@ -1310,6 +1310,38 @@ focus_tree = {
 
 		completion_reward = {
 			custom_effect_tooltip = delay_mon_cala_uprising
+			hidden_effect = {
+				if = {
+					limit = { NOT = { has_global_flag = mon_cala_uprising } }
+					if = {
+						limit = { country_exists = ORA }
+						ORA = {
+							add_days_mission_timeout = {
+								mission = MON_uprising
+								days = 30
+							}
+						}
+					}
+					if = {
+						limit = { country_exists = MON }
+						MON = {
+							add_days_mission_timeout = {
+								mission = MON_uprising
+								days = 30
+							}
+						}
+					}
+					if = {
+						limit = { country_exists = ALD }
+						ALD = {
+							add_days_mission_timeout = {
+								mission = MON_uprising
+								days = 30
+							}
+						}
+					}
+				}
+			}
 		}
 	}
 	focus = {

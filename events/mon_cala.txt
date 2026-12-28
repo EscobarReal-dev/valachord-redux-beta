@@ -16,17 +16,16 @@ country_event = {
 		hidden_effect = { mon_cala_start_civil_war = yes }
 		
 		if = {
-			limit = {
-				EMP = {
-					is_ai = no
-				}
-			}
+			limit = { is_ai = no }
 			MON = {
-				change_tag_from = EMP
+				change_tag_from = ROOT
 			}
 		}
 		trigger = {
-			tag = EMP
+			OR = {
+				tag = ORA
+				tag = EMP
+			}
 		}
 	}
 	option = {

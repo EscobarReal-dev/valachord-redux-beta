@@ -1,6 +1,5 @@
 division_template = {
 	name = "Mon Cala Marines"
-	division_names_group = MON_ARM_01
 
 	regiments = {
 		mon_cala_marine = { x = 0 y = 0 }
@@ -114,16 +113,16 @@ units = {
 	#	start_equipment_factor = 1.0
 	#}
 	division= {
-		name = "Nystullum Hijackers"
+		name = "1st Mon Cala Marines"
 		location = 30
-		division_template = "Armored-Division"
+		division_template = "Mon Cala Marines"
 		start_experience_factor = 0.2
 		start_equipment_factor = 1.0
 	}
 	division= {
-		name = "Abernathy Armor Hijackers"
+		name = "2nd Mon Cala Marines"
 		location = 418
-		division_template = "Armored-Division"
+		division_template = "Mon Cala Marines"
 		start_experience_factor = 0.1
 		start_equipment_factor = 1.0
 	}

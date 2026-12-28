@@ -117,9 +117,9 @@ mon_cala_start_civil_war = {
 				}
 				# batalhao proprio dos rebeldes: a tech vem antes das divisoes, que ja nascem como marines
 				set_technology = { mon_cala_marines_tech = 1 popup = no }
-				load_oob = unlock_tanks
 				load_oob = MonCalaRepublic
 				# tanque pesado capturado (antes era um AT-AT)
+				set_technology = { ora_atat_chassis = 1 popup = no }
 				create_equipment_variant = {
 					name = "T2-B Heavy Tank"
 					type = heavy_tank_chassis_1
@@ -245,6 +245,10 @@ if = {
 	if = {
 		limit = { MON = { is_ai = no } }
 		MON = { country_event = moncal.6 }
+	}
+	else_if = {
+		limit = { ORA = { is_ai = no } }
+		ORA = { country_event = moncal.1 }
 	}
 	else_if = {
 		limit = { EMP = { is_ai = no } }

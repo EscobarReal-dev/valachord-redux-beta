@@ -3,7 +3,7 @@ inevitable_uprising = {
 	picture = GFX_decision_category_inevitable_uprising_picture
 	allowed = {
 		OR = {
-			tag = EMP
+			tag = ORA
 			tag = ALD
 			tag = MON
 		}

@@ -2,14 +2,7 @@
 ORA_send_tarkin_to_empire = {
 	set_country_flag = ORA_tarkin_summoned
 	retire_character = ORA_wilhuff_tarkin
-	add_country_leader_role = {
-		character = ORA_ardus_kaine
-		promote_leader = yes
-		country_leader = {
-			ideology = tarkin_doctrine
-			traits = {  }
-		}
-	}
+	promote_character = ORA_ardus_kaine
 	if = {
 		limit = { country_exists = EMP }
 		EMP = {

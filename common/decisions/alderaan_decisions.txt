@@ -220,7 +220,7 @@ inevitable_uprising = {
 		visible = {
 			OR = {
 				tag = ALD
-				tag = EMP
+				tag = ORA
 				tag = MON
 			}
 			NOT = { has_global_flag = mon_cala_uprising }
@@ -281,7 +281,7 @@ inevitable_uprising = {
 		remove_effect = {
 			custom_effect_tooltip = MON_recruitment_effort_tt
 			hidden_effect = {
-				EMP = {
+				ORA = {
 					add_days_mission_timeout = {
 						mission = MON_uprising
 						days = -20
@@ -358,7 +358,7 @@ inevitable_uprising = {
 		remove_effect = {
 			custom_effect_tooltip = MON_raid_supply_depot_tt
 			hidden_effect = {
-				EMP = {
+				ORA = {
 					add_days_mission_timeout = {
 						mission = MON_uprising
 						days = -10
@@ -427,7 +427,7 @@ inevitable_uprising = {
 			army_experience = 5
 			MON = { add_stability = -0.02 }
 			hidden_effect = {
-				EMP = {
+				ORA = {
 					add_days_mission_timeout = {
 						mission = MON_uprising
 						days = -20
@@ -492,7 +492,7 @@ inevitable_uprising = {
 		remove_effect = {
 			MON = { add_war_support = -0.03 }
 			hidden_effect = {
-				EMP = {
+				ORA = {
 					add_days_mission_timeout = {
 						mission = MON_uprising
 						days = -35
@@ -564,7 +564,7 @@ inevitable_uprising = {
 		remove_effect = {
 			MON = { add_stability = -0.02 }
 			hidden_effect = {
-				EMP = {
+				ORA = {
 					add_days_mission_timeout = {
 						mission = MON_uprising
 						days = -20

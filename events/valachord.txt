@@ -366,14 +366,7 @@ news_event = {
 					if = {
 						limit = { has_country_leader = { character = ORA_wilhuff_tarkin ruling_only = yes } }
 						retire_character = ORA_wilhuff_tarkin
-						add_country_leader_role = {
-							character = ORA_ardus_kaine
-							promote_leader = yes
-							country_leader = {
-								ideology = tarkin_doctrine
-								traits = {  }
-							}
-						}
+						promote_character = ORA_ardus_kaine
 					}
 					else = {
 						retire_character = ORA_wilhuff_tarkin
