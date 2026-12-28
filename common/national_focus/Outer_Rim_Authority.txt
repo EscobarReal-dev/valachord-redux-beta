@@ -1865,7 +1865,7 @@ focus = {
 	focus = {
 		id = ORA_entralla_route
 		icon = GFX_goal_ease_border_inspections
-		x = 6
+		x = 5
 		y = 14
 		cost = 8
 		search_filters = { FOCUS_FILTER_INDUSTRY }
@@ -1908,7 +1908,7 @@ focus = {
 	focus = {
 		id = ORA_pentastar_institute
 		icon = GFX_goal_imperial_officer_datapad
-		x = 8
+		x = 7
 		y = 14
 		cost = 8
 		search_filters = { FOCUS_FILTER_RESEARCH }
@@ -1918,9 +1918,49 @@ focus = {
 		}
 	}
 	focus = {
+		id = ORA_mandator_program
+		icon = GFX_goal_generic_dreadnought_fleet
+		x = 9
+		y = 14
+		cost = 8
+		search_filters = { FOCUS_FILTER_NAVY_XP }
+		prerequisite = { focus = ORA_self_sufficient_worlds }
+		completion_reward = {
+			if = {
+				limit = { has_dlc = "Man the Guns" }
+				set_technology = { ship_hull_super_heavy = 1 popup = no }
+				create_equipment_variant = {
+					name = "Mandator III Class"
+					type = ship_hull_super_heavy_1
+					name_group = EMP_BB_HISTORICAL
+					model = "ORA_super_heavy_battleship_entity"
+					icon = "GFX_imperial_2d_ship_hull_super_heavy_medium"
+					parent_version = 0
+					allow_without_tech = yes
+					modules = {
+						fixed_ship_battery_slot = ship_super_heavy_battery_1
+						fixed_ship_anti_air_slot = ship_anti_air_1
+						fixed_ship_fire_control_system_slot = ship_fire_control_system_1
+						fixed_ship_radar_slot = empty
+						fixed_ship_engine_slot = heavy_ship_engine_2
+						fixed_ship_secondaries_slot = ship_secondaries_1
+						fixed_ship_armor_slot = ship_armor_shbb
+						front_1_custom_slot = ship_super_heavy_battery_1
+						front_2_custom_slot = empty
+						mid_1_custom_slot = ship_secondaries_1
+						mid_2_custom_slot = ship_anti_air_1
+						mid_3_custom_slot = empty
+						rear_1_custom_slot = empty
+						rear_2_custom_slot = empty
+					}
+				}
+			}
+		}
+	}
+	focus = {
 		id = ORA_the_reaper
 		icon = GFX_goal_vaders_star_dreadnoughts
-		x = 10
+		x = 11
 		y = 14
 		cost = 8
 		search_filters = { FOCUS_FILTER_NAVY_XP }
@@ -1934,6 +1974,7 @@ focus = {
 						name = "Executor Class"
 						type = ship_hull_dreadnought_1
 						allow_without_tech = yes
+						obsolete = yes
 						modules = {
 							fixed_ship_engine_slot = heavy_ship_engine_4
 							fixed_ship_battery_slot = ship_super_heavy_battery_1
@@ -1975,6 +2016,7 @@ focus = {
 		search_filters = { FOCUS_FILTER_WAR_SUPPORT FOCUS_FILTER_ARMY_XP }
 		prerequisite = { focus = ORA_entralla_route }
 		prerequisite = { focus = ORA_pentastar_institute }
+		prerequisite = { focus = ORA_mandator_program }
 		prerequisite = { focus = ORA_the_reaper }
 		completion_reward = {
 			add_war_support = 0.10
