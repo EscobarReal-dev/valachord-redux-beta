@@ -1,0 +1,9 @@
+# estados dos rebeldes atingidos pela ultima etapa da Outer Rim
+ORA_dac_devastated = {
+	enable = { always = yes }
+	icon = GFX_rebel_haven
+	recruitable_population_factor = -0.6
+	local_resources_factor = -0.4
+	state_production_speed_buildings_factor = -0.25
+	local_building_slots_factor = -0.25
+}

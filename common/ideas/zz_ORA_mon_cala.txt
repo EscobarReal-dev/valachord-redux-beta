@@ -1,0 +1,37 @@
+# apoio da Outer Rim na guerra civil de Mon Cala (zz_ORA_mon_cala.txt)
+ideas = {
+	country = {
+		MON_outer_rim_advisors = {
+			allowed = { always = no }
+			allowed_civil_war = { always = no }
+			removal_cost = -1
+			picture = generic_army_war_college
+			modifier = {
+				army_attack_factor = 0.1
+				army_org_factor = 0.1
+			}
+		}
+		MNR_outer_rim_blockade = {
+			allowed = { always = no }
+			allowed_civil_war = { always = no }
+			removal_cost = -1
+			picture = generic_army_problems
+			modifier = {
+				industrial_capacity_factory = -0.2
+				industrial_capacity_dockyard = -0.25
+				army_morale_factor = -0.1
+			}
+		}
+		MNR_poisoned_seas = {
+			allowed = { always = no }
+			allowed_civil_war = { always = no }
+			removal_cost = -1
+			picture = RAJ_partition_chaos_bad
+			modifier = {
+				conscription_factor = -0.3
+				stability_factor = -0.15
+				army_org_factor = -0.1
+			}
+		}
+	}
+}

@@ -1,0 +1,19 @@
+on_actions = {
+	# a guerra acabou: as etapas da Outer Rim recomecam se houver outra revolta
+	on_daily_ORA = {
+		effect = {
+			if = {
+				limit = {
+					check_variable = { ORA_dac_stage > 0 }
+					NOT = {
+						MNR = {
+							exists = yes
+							has_war_with = MON
+						}
+					}
+				}
+				set_variable = { ORA_dac_stage = 0 }
+			}
+		}
+	}
+}

@@ -1,0 +1,14 @@
+ORA_mon_cala_category = {
+	icon = GFX_Decision_Category_Icon_ISD
+	priority = 200
+	allowed = { original_tag = ORA }
+	visible = {
+		has_government = imperial
+		country_exists = MON
+		MNR = {
+			exists = yes
+			has_war_with = MON
+		}
+		NOT = { has_war_with = MON }
+	}
+}

@@ -463,3 +463,33 @@ country_event = {
 		}
 	}
 }
+
+# ---- decisoes da Outer Rim na guerra civil (zz_ORA_mon_cala.txt) ----
+country_event = {
+	id = moncal.33
+	title = moncal.33.t
+	desc = moncal.33.d
+	picture = GFX_report_event_hologram
+	is_triggered_only = yes
+
+	option = { name = moncal.33.a }
+}
+country_event = {
+	id = moncal.34
+	title = moncal.34.t
+	desc = moncal.34.d
+	picture = GFX_report_event_hologram
+	is_triggered_only = yes
+
+	option = { name = moncal.34.a }
+}
+news_event = {
+	id = moncal.35
+	title = moncal.35.t
+	desc = moncal.35.d
+	picture = GFX_event_valachord_007
+	is_triggered_only = yes
+	major = yes
+
+	option = { name = moncal.35.a }
+}
