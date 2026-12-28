@@ -1,0 +1,14 @@
+# genius do jogo (15%) mais 5%, so para capital ships
+leader_traits = {
+	MNR_ackbar_capital_ships = {
+		random = no
+		sprite = 3
+		navy_capital_ship_attack_factor = 0.2
+		navy_capital_ship_defence_factor = 0.2
+		experience_gain_navy = 0.45
+		command_cap_increase = 30
+		ai_will_do = {
+			factor = 1
+		}
+	}
+}

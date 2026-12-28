@@ -635,12 +635,38 @@ focus_tree = {
 		prerequisite = { focus = MNR_mobilizes }
 		ai_will_do = { factor = 5 }
 		completion_reward = {
+			random_owned_controlled_state = {
+				limit = {
+					is_core_of = MNR
+					is_coastal = yes
+					NOT = { state = 239 }
+				}
+				add_extra_state_shared_building_slots = 2
+				add_building_construction = {
+					type = dockyard
+					level = 2
+					instant_build = yes
+				}
+			}
+			random_owned_controlled_state = {
+				limit = {
+					is_core_of = MNR
+					is_coastal = yes
+					NOT = { state = 239 }
+				}
+				add_extra_state_shared_building_slots = 2
+				add_building_construction = {
+					type = dockyard
+					level = 2
+					instant_build = yes
+				}
+			}
 		}
 	}
 
 	focus = {
 		id = MNR_amphibious_troops
-		icon = GFX_goal_wookie_marines
+		icon = GFX_goal_an_armored_rebel
 		x = 5
 		y = 9
 		cost = 8
@@ -649,6 +675,25 @@ focus_tree = {
 		prerequisite = { focus = MNR_war_factories }
 		ai_will_do = { factor = 5 }
 		completion_reward = {
+			if = {
+				limit = { has_dlc = "No Step Back" }
+				add_tech_bonus = {
+					name = MNR_amphibious_troops
+					bonus = 1.0
+					uses = 2
+					technology = amphibious_tank_chassis
+					technology = amphibious_drive
+				}
+			}
+			else = {
+				add_tech_bonus = {
+					name = MNR_amphibious_troops
+					bonus = 1.0
+					uses = 2
+					technology = amphibious_tank
+					technology = amphibious_tank_2
+				}
+			}
 		}
 	}
 
@@ -678,6 +723,16 @@ focus_tree = {
 		prerequisite = { focus = MNR_orbital_shipyards }
 		ai_will_do = { factor = 5 }
 		completion_reward = {
+			navy_experience = 50
+			add_doctrine_cost_reduction = {
+				name = MNR_naval_academy
+				cost_reduction = 0.5
+				uses = 2
+				category = naval_doctrine
+			}
+			recruit_character = MNR_ragab
+			recruit_character = MNR_tessik_varr
+			recruit_character = MNR_orlo_semm
 		}
 	}
 
@@ -706,6 +761,30 @@ focus_tree = {
 		prerequisite = { focus = MNR_naval_academy }
 		ai_will_do = { factor = 5 }
 		completion_reward = {
+			random_owned_controlled_state = {
+				limit = {
+					is_core_of = MNR
+					NOT = { state = 239 }
+					air_facility < 1
+					land_facility < 1
+					naval_facility < 1
+				}
+				construct_building_in_random_province = {
+					air_facility = 1
+				}
+			}
+			add_tech_bonus = {
+				name = MNR_starfighter_hangars
+				bonus = 1.0
+				uses = 1
+				category = light_air
+			}
+			add_tech_bonus = {
+				name = MNR_aviation_bonus
+				bonus = 0.5
+				uses = 2
+				category = air_equipment
+			}
 		}
 	}
 
@@ -720,6 +799,49 @@ focus_tree = {
 		prerequisite = { focus = MNR_mc80_program }
 		ai_will_do = { factor = 5 }
 		completion_reward = {
+			# travado: nao edita nem treina mais
+			division_template = {
+				name = "Veterans of the Deep"
+				is_locked = yes
+				force_allow_recruiting = no
+				regiments = {
+					mon_cala_royal_guard = { x = 0 y = 0 }
+					mon_cala_royal_guard = { x = 0 y = 1 }
+					mon_cala_royal_guard = { x = 0 y = 2 }
+					mon_cala_royal_guard = { x = 1 y = 0 }
+					mon_cala_royal_guard = { x = 1 y = 1 }
+					mon_cala_royal_guard = { x = 1 y = 2 }
+					mon_cala_royal_guard = { x = 2 y = 0 }
+					mon_cala_royal_guard = { x = 2 y = 1 }
+					mon_cala_royal_guard = { x = 2 y = 2 }
+				}
+				support = {
+					engineer = { x = 0 y = 0 }
+				}
+			}
+			random_owned_controlled_state = {
+				limit = {
+					is_core_of = MNR
+					NOT = { state = 239 }
+				}
+				create_unit = {
+					division = "name = \"1st Veterans of the Deep\" division_template = \"Veterans of the Deep\" start_experience_factor = 1.0 start_equipment_factor = 1.0"
+					owner = MNR
+				}
+				create_unit = {
+					division = "name = \"2nd Veterans of the Deep\" division_template = \"Veterans of the Deep\" start_experience_factor = 1.0 start_equipment_factor = 1.0"
+					owner = MNR
+				}
+				create_unit = {
+					division = "name = \"3rd Veterans of the Deep\" division_template = \"Veterans of the Deep\" start_experience_factor = 1.0 start_equipment_factor = 1.0"
+					owner = MNR
+				}
+				create_unit = {
+					division = "name = \"4th Veterans of the Deep\" division_template = \"Veterans of the Deep\" start_experience_factor = 1.0 start_equipment_factor = 1.0"
+					owner = MNR
+				}
+			}
+			custom_effect_tooltip = MNR_veterans_locked_tt
 		}
 	}
 

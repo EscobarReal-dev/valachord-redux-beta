@@ -3,10 +3,31 @@ characters = {
 	MNR_gial_ackbar = {
 		name = "Gial Ackbar"
 		portraits = {
+			navy = {
+				large = "gfx/leaders/REB/Gial_Ackbar.png"
+				small = "gfx/interface/ideas/ALD/Minister_Ackbar.png"
+			}
 			civilian = {
 				large = "gfx/leaders/REB/Gial_Ackbar.png"
 				small = "gfx/interface/ideas/ALD/Minister_Ackbar.png"
 			}
+		}
+		navy_leader = {
+			traits = { navy_clonewars_veteran battleship_adherent ironside superior_tactician }
+			skill = 7
+			attack_skill = 5
+			defense_skill = 7
+			maneuvering_skill = 4
+			coordination_skill = 6
+		}
+		advisor = {
+			slot = navy_chief
+			idea_token = MNR_gial_ackbar_navy_chief
+			ledger = navy
+			cost = 200
+			allowed = { original_tag = MNR }
+			traits = { MNR_ackbar_capital_ships }
+			ai_will_do = { factor = 1 }
 		}
 	}
 	MNR_nossor_ri = {
@@ -127,6 +148,84 @@ characters = {
 				large = "gfx/leaders/MON/Generic_Mon_Calamari_3.png"
 				small = "gfx/interface/ideas/Minister_Generic_Calamari_3.png"
 			}
+		}
+	}
+	MNR_ragab = {
+		name = "Ragab"
+		portraits = {
+			navy = {
+				large = "gfx/leaders/MON/MNR_Ragab.png"
+				small = "gfx/interface/ideas/MON/Minister_MNR_Ragab.png"
+			}
+		}
+		navy_leader = {
+			traits = { battleship_adherent superior_tactician }
+			skill = 4
+			attack_skill = 4
+			defense_skill = 3
+			maneuvering_skill = 3
+			coordination_skill = 3
+		}
+		advisor = {
+			slot = navy_chief
+			idea_token = MNR_ragab_navy_chief
+			ledger = navy
+			cost = 150
+			allowed = { original_tag = MNR }
+			traits = { navy_chief_decisive_battle_2 }
+			ai_will_do = { factor = 1 }
+		}
+	}
+	MNR_tessik_varr = {
+		name = "Tessik Varr"
+		portraits = {
+			navy = {
+				large = "gfx/leaders/Generics/Generic_Quarren_Scum_2.png"
+				small = "gfx/interface/ideas/Minister_Generic_Quarren_Scum_2.png"
+			}
+		}
+		navy_leader = {
+			traits = { seawolf blockade_runner }
+			skill = 3
+			attack_skill = 4
+			defense_skill = 2
+			maneuvering_skill = 3
+			coordination_skill = 2
+		}
+		advisor = {
+			slot = navy_chief
+			idea_token = MNR_tessik_varr_navy_chief
+			ledger = navy
+			cost = 150
+			allowed = { original_tag = MNR }
+			traits = { navy_chief_commerce_raiding_2 }
+			ai_will_do = { factor = 1 }
+		}
+	}
+	MNR_orlo_semm = {
+		name = "Orlo Semm"
+		portraits = {
+			navy = {
+				large = "gfx/leaders/MON/MNR_Orlo_Semm.png"
+				small = "gfx/interface/ideas/Minister_Generic_Calamari_4.png"
+			}
+		}
+		navy_leader = {
+			traits = { destroyer_leader fleet_protector }
+			skill = 2
+			attack_skill = 2
+			defense_skill = 3
+			maneuvering_skill = 2
+			coordination_skill = 2
+		}
+		advisor = {
+			slot = high_command
+			idea_token = MNR_orlo_semm_high_command
+			ledger = navy
+			cost = 100
+			allowed = { original_tag = MNR }
+			traits = { navy_screen_2 }
+			ai_will_do = { factor = 1 }
 		}
 	}
 }
