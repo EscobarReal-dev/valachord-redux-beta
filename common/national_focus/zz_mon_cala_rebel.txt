@@ -506,7 +506,7 @@ focus_tree = {
 	focus = {
 		id = MNR_join_the_alliance
 		icon = GFX_goal_alliance_to_restore_republic
-		x = 3
+		x = 1
 		y = 7
 		cost = 8
 		search_filters = { FOCUS_FILTER_POLITICAL }
@@ -909,4 +909,56 @@ focus_tree = {
 		}
 	}
 
+
+	# escolha um: conquistar os recursos do Corporate Sector ou pedir ajuda a Alianca
+	focus = {
+		id = MNR_self_sufficiency
+		icon = GFX_goal_rebel_raiding_force_program
+		x = 0
+		y = 8
+		cost = 8
+		search_filters = { FOCUS_FILTER_ANNEXATION }
+		prerequisite = { focus = MNR_join_the_alliance }
+		mutually_exclusive = { focus = MNR_appeal_to_the_alliance }
+		available = {
+			country_exists = CSA
+			NOT = { is_in_faction_with = CSA }
+			NOT = { is_subject_of = CSA }
+			NOT = { CSA = { is_subject_of = MNR } }
+		}
+		ai_will_do = { factor = 2 }
+		completion_reward = {
+			216 = { add_claim_by = MNR }
+			217 = { add_claim_by = MNR }
+			218 = { add_claim_by = MNR }
+			219 = { add_claim_by = MNR }
+			create_wargoal = {
+				type = annex_everything
+				target = CSA
+			}
+		}
+	}
+
+	focus = {
+		id = MNR_appeal_to_the_alliance
+		icon = GFX_goal_rebel_support
+		x = 2
+		y = 8
+		cost = 8
+		search_filters = { FOCUS_FILTER_INDUSTRY }
+		prerequisite = { focus = MNR_join_the_alliance }
+		mutually_exclusive = { focus = MNR_self_sufficiency }
+		available = {
+			country_exists = ALD
+			is_in_faction_with = ALD
+		}
+		ai_will_do = { factor = 8 }
+		completion_reward = {
+			custom_effect_tooltip = MNR_appeal_to_the_alliance_tt
+			effect_tooltip = { add_ideas = MNR_alliance_supply_line }
+			hidden_effect = {
+				ALD = { country_event = { id = moncal.8 hours = 6 } }
+			}
+		}
+	}
 }
