@@ -2162,21 +2162,21 @@ focus_tree = {
 					days = 56
 				}
 			}
-			set_technology = { marines = 1 popup = no }
+			set_technology = { mon_cala_marines_tech = 1 popup = no }
 			if = {
 				limit = { NOT = { has_template = "Quarren Legion" } }
 				division_template = {
 					name = "Quarren Legion"
 					regiments = {
-						marine = { x = 0 y = 0 }
-						marine = { x = 0 y = 1 }
-						marine = { x = 0 y = 2 }
-						marine = { x = 1 y = 0 }
-						marine = { x = 1 y = 1 }
-						marine = { x = 1 y = 2 }
-						marine = { x = 2 y = 0 }
-						marine = { x = 2 y = 1 }
-						marine = { x = 2 y = 2 }
+						mon_cala_marine = { x = 0 y = 0 }
+						mon_cala_marine = { x = 0 y = 1 }
+						mon_cala_marine = { x = 0 y = 2 }
+						mon_cala_marine = { x = 1 y = 0 }
+						mon_cala_marine = { x = 1 y = 1 }
+						mon_cala_marine = { x = 1 y = 2 }
+						mon_cala_marine = { x = 2 y = 0 }
+						mon_cala_marine = { x = 2 y = 1 }
+						mon_cala_marine = { x = 2 y = 2 }
 					}
 					support = {
 						engineer = { x = 0 y = 0 }
