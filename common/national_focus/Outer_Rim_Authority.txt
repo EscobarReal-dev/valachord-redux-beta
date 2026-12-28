@@ -1637,6 +1637,26 @@ focus = {
 			add_ideas = ORA_pentastar_patrol_idea
 		}
 	}
+	# completado pelo evento ora_tarkin.8, quando a busca pelo Valley of the Jedi chega a 100%
+	focus = {
+		id = ORA_high_inquisitor
+		icon = GFX_goal_order_of_sith
+		x = 12
+		y = 11
+		cost = 8
+		search_filters = { FOCUS_FILTER_ARMY_XP }
+		prerequisite = { focus = ORA_pentastar_patrol }
+		available = {
+			custom_trigger_tooltip = {
+				tooltip = ORA_valley_needed_tt
+				has_country_flag = ORA_valley_found
+			}
+		}
+		completion_reward = {
+			custom_effect_tooltip = ORA_jerec_joins_tt
+			hidden_effect = { recruit_character = ORA_jerec }
+		}
+	}
 	focus = {
 		id = ORA_corporate_partners
 		icon = GFX_goal_imperial_credits_handshake
