@@ -921,6 +921,7 @@ focus = {
 		completion_reward = {
 			add_political_power = 150
 			army_experience = 25
+			custom_effect_tooltip = ORA_uncontested_imperial_rule_tt
 			random_owned_controlled_state = {
 				limit = {
 					is_core_of = ORA

@@ -95,6 +95,22 @@ ideas = {
 				land_reinforce_rate = 0.02
 			}
 		}
+		# entra no lugar do High depois do foco ORA_tarkin_doctrine_success
+		ORA_uncontested_imperial_rule = {
+			allowed = {
+				always = no
+			}
+			allowed_civil_war = {
+				always = yes
+			}
+			removal_cost = -1
+			picture = imperial_army_good
+			modifier = {
+				army_org_factor = 0.10
+				army_morale_factor = 0.15
+				land_reinforce_rate = 0.05
+			}
+		}
 		ORA_imperial_morale_medium = {
 			allowed = {
 				always = no
