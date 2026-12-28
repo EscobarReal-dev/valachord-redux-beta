@@ -1446,6 +1446,7 @@ focus = {
 						name = "Executor Class"
 						type = ship_hull_dreadnought_1
 						allow_without_tech = yes
+						obsolete = yes
 						modules = {
 							fixed_ship_engine_slot = heavy_ship_engine_4
 							fixed_ship_battery_slot = ship_super_heavy_battery_1
