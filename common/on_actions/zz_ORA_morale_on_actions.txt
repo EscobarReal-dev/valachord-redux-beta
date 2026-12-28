@@ -2,6 +2,19 @@ on_actions = {
 	on_daily_ORA = {
 		effect = {
 			ORA_update_imperial_morale = yes
+			# Batonn caiu: o ORA volta a poder entrar em guerras
+			if = {
+				limit = {
+					has_idea = ORA_non_intervention
+					BAT = {
+						OR = {
+							exists = no
+							has_capitulated = yes
+						}
+					}
+				}
+				remove_ideas = ORA_non_intervention
+			}
 		}
 	}
 	on_daily_EMP = {

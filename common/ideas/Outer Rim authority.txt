@@ -58,9 +58,13 @@ ideas = {
 			}
 			removal_cost = -1
 			picture = neutral_nation_icon
+			# sai quando Batonn capitula (zz_ORA_morale_on_actions.txt)
+			modifier = {
+				ai_join_ally_desire_factor = -10000
+			}
 			rule = {
-				# so nao pode justificar/declarar; pode entrar nas guerras dos aliados
 				can_not_declare_war = yes
+				can_decline_call_to_war = yes
 			}
 		}
 		ORA_expeditionary_corps_idea = {
