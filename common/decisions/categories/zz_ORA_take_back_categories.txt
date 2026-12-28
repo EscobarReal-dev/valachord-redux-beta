@@ -1,0 +1,6 @@
+ORA_take_back_category = {
+	icon = GFX_Decision_Category_Icon_ISD
+	priority = 100
+	allowed = { original_tag = ORA }
+	visible = { has_completed_focus = ORA_take_back }
+}

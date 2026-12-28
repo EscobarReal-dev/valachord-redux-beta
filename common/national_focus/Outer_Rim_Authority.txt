@@ -12,7 +12,7 @@ focus_tree = {
 		}
 	}
 	
-	continuous_focus_position = { x = 300 y = 2140 }
+	continuous_focus_position = { x = 300 y = 2400 }
 
      focus = {
 		id = The_empire_subjects
@@ -1124,14 +1124,277 @@ focus = {
 		}
 	}
 	focus = {
+		id = ORA_reinforce_kamino
+		icon = GFX_goal_kamino_strategy
+		x = 2
+		y = 12
+		cost = 8
+		search_filters = { FOCUS_FILTER_INDUSTRY }
+		prerequisite = { focus = ORA_rule_through_terror }
+		completion_reward = {
+			# so se o planeta ainda for do ORA ou de um sudito dele; senao, uma fabrica em casa
+			if = {
+				limit = {
+					149 = {
+						owner = {
+							OR = {
+								tag = ORA
+								is_subject_of = ORA
+							}
+						}
+					}
+				}
+				149 = {
+					add_extra_state_shared_building_slots = 2
+					add_building_construction = {
+						type = arms_factory
+						level = 2
+						instant_build = yes
+					}
+					add_building_construction = {
+						type = anti_air_building
+						level = 2
+						instant_build = yes
+					}
+					owner = {
+						if = {
+							limit = {
+								is_subject_of = ORA
+								NOT = { has_idea = ORA_reinforced_protectorate }
+							}
+							add_ideas = ORA_reinforced_protectorate
+						}
+					}
+				}
+			}
+			else = {
+				random_owned_controlled_state = {
+					limit = {
+						is_core_of = ORA
+					}
+					add_extra_state_shared_building_slots = 1
+					add_building_construction = {
+						type = arms_factory
+						level = 1
+						instant_build = yes
+					}
+				}
+			}
+		}
+	}
+	focus = {
+		id = ORA_reinforce_mon_cala
+		icon = GFX_goal_seek_out_cala_cruisers
+		x = 4
+		y = 12
+		cost = 8
+		search_filters = { FOCUS_FILTER_INDUSTRY }
+		prerequisite = { focus = ORA_army_of_the_outer_rim }
+		completion_reward = {
+			# so se o planeta ainda for do ORA ou de um sudito dele; senao, uma fabrica em casa
+			if = {
+				limit = {
+					9 = {
+						owner = {
+							OR = {
+								tag = ORA
+								is_subject_of = ORA
+							}
+						}
+					}
+				}
+				9 = {
+					add_extra_state_shared_building_slots = 2
+					add_building_construction = {
+						type = dockyard
+						level = 2
+						instant_build = yes
+					}
+					add_building_construction = {
+						type = anti_air_building
+						level = 2
+						instant_build = yes
+					}
+					add_building_construction = {
+						type = bunker
+						level = 3
+						instant_build = yes
+						province = {
+							all_provinces = yes
+							limit_to_victory_point = yes
+						}
+					}
+					owner = {
+						if = {
+							limit = {
+								is_subject_of = ORA
+								NOT = { has_idea = ORA_reinforced_protectorate }
+							}
+							add_ideas = ORA_reinforced_protectorate
+						}
+					}
+				}
+			}
+			else = {
+				random_owned_controlled_state = {
+					limit = {
+						is_core_of = ORA
+					}
+					add_extra_state_shared_building_slots = 1
+					add_building_construction = {
+						type = arms_factory
+						level = 1
+						instant_build = yes
+					}
+				}
+			}
+		}
+	}
+	focus = {
+		id = ORA_reinforce_kashyyyk
+		icon = GFX_goal_kashyyyk_galaxy
+		x = 2
+		y = 13
+		cost = 8
+		search_filters = { FOCUS_FILTER_INDUSTRY }
+		prerequisite = { focus = ORA_reinforce_kamino }
+		completion_reward = {
+			# so se o planeta ainda for do ORA ou de um sudito dele; senao, uma fabrica em casa
+			if = {
+				limit = {
+					141 = {
+						owner = {
+							OR = {
+								tag = ORA
+								is_subject_of = ORA
+							}
+						}
+					}
+				}
+				141 = {
+					add_extra_state_shared_building_slots = 1
+					add_building_construction = {
+						type = arms_factory
+						level = 1
+						instant_build = yes
+					}
+					add_building_construction = {
+						type = anti_air_building
+						level = 2
+						instant_build = yes
+					}
+					add_building_construction = {
+						type = bunker
+						level = 3
+						instant_build = yes
+						province = {
+							all_provinces = yes
+							limit_to_victory_point = yes
+						}
+					}
+					owner = {
+						if = {
+							limit = {
+								is_subject_of = ORA
+								NOT = { has_idea = ORA_reinforced_protectorate }
+							}
+							add_ideas = ORA_reinforced_protectorate
+						}
+					}
+				}
+			}
+			else = {
+				random_owned_controlled_state = {
+					limit = {
+						is_core_of = ORA
+					}
+					add_extra_state_shared_building_slots = 1
+					add_building_construction = {
+						type = arms_factory
+						level = 1
+						instant_build = yes
+					}
+				}
+			}
+		}
+	}
+	focus = {
+		id = ORA_reinforce_lothal
+		icon = GFX_goal_revive_defender_program
+		x = 4
+		y = 13
+		cost = 8
+		search_filters = { FOCUS_FILTER_INDUSTRY }
+		prerequisite = { focus = ORA_reinforce_mon_cala }
+		completion_reward = {
+			# so se o planeta ainda for do ORA ou de um sudito dele; senao, uma fabrica em casa
+			if = {
+				limit = {
+					1 = {
+						owner = {
+							OR = {
+								tag = ORA
+								is_subject_of = ORA
+							}
+						}
+					}
+				}
+				1 = {
+					add_extra_state_shared_building_slots = 2
+					add_building_construction = {
+						type = arms_factory
+						level = 2
+						instant_build = yes
+					}
+					add_building_construction = {
+						type = anti_air_building
+						level = 2
+						instant_build = yes
+					}
+					add_building_construction = {
+						type = bunker
+						level = 3
+						instant_build = yes
+						province = {
+							all_provinces = yes
+							limit_to_victory_point = yes
+						}
+					}
+					owner = {
+						if = {
+							limit = {
+								is_subject_of = ORA
+								NOT = { has_idea = ORA_reinforced_protectorate }
+							}
+							add_ideas = ORA_reinforced_protectorate
+						}
+					}
+				}
+			}
+			else = {
+				random_owned_controlled_state = {
+					limit = {
+						is_core_of = ORA
+					}
+					add_extra_state_shared_building_slots = 1
+					add_building_construction = {
+						type = arms_factory
+						level = 1
+						instant_build = yes
+					}
+				}
+			}
+		}
+	}
+	focus = {
 		id = ORA_night_hammer_project
 		icon = GFX_goal_finalize_superstructure
 		x = 3
-		y = 12
+		y = 14
 		cost = 8
 		search_filters = { FOCUS_FILTER_INDUSTRY FOCUS_FILTER_RESEARCH }
-		prerequisite = { focus = ORA_rule_through_terror }
-		prerequisite = { focus = ORA_army_of_the_outer_rim }
+		prerequisite = { focus = ORA_reinforce_kashyyyk }
+		prerequisite = { focus = ORA_reinforce_lothal }
 		completion_reward = {
 			if = {
 				limit = { owns_state = 26 controls_state = 26 }
@@ -1170,7 +1433,7 @@ focus = {
 		id = ORA_launch_night_hammer
 		icon = GFX_goal_vaders_star_dreadnoughts
 		x = 3
-		y = 13
+		y = 15
 		cost = 8
 		search_filters = { FOCUS_FILTER_NAVY_XP }
 		prerequisite = { focus = ORA_night_hammer_project }
@@ -1219,7 +1482,7 @@ focus = {
 		id = ORA_eriadu_authority
 		icon = GFX_goal_tarkin_doctrine_generic
 		x = 3
-		y = 14
+		y = 16
 		cost = 8
 		search_filters = { FOCUS_FILTER_POLITICAL }
 		prerequisite = { focus = ORA_launch_night_hammer }
@@ -1684,15 +1947,136 @@ focus = {
 		}
 	}
 	focus = {
-		id = ORA_pentastar_alignment
-		icon = GFX_goal_beacon_of_the_order
+		id = ORA_take_back
+		icon = GFX_goal_imperial_offense
 		x = 8
 		y = 15
 		cost = 8
-		search_filters = { FOCUS_FILTER_POLITICAL }
+		search_filters = { FOCUS_FILTER_WAR_SUPPORT FOCUS_FILTER_ARMY_XP }
 		prerequisite = { focus = ORA_entralla_route }
 		prerequisite = { focus = ORA_pentastar_institute }
 		prerequisite = { focus = ORA_the_reaper }
+		completion_reward = {
+			add_war_support = 0.10
+			army_experience = 25
+			add_ideas = ORA_take_back_idea
+		}
+	}
+	focus = {
+		id = ORA_retake_kamino
+		icon = GFX_goal_second_battle_of_kamino
+		x = 5
+		y = 16
+		cost = 5
+		search_filters = { FOCUS_FILTER_POLITICAL }
+		prerequisite = { focus = ORA_take_back }
+		bypass = {
+			custom_trigger_tooltip = {
+				tooltip = ORA_planet_still_ours_tt
+				149 = {
+					owner = {
+						OR = {
+							tag = ORA
+							is_subject_of = ORA
+						}
+					}
+				}
+			}
+		}
+		completion_reward = {
+			add_political_power = 50
+			custom_effect_tooltip = ORA_retake_kamino_tt
+		}
+	}
+	focus = {
+		id = ORA_retake_mon_cala
+		icon = GFX_goal_generic_quarren_corvette
+		x = 7
+		y = 16
+		cost = 5
+		search_filters = { FOCUS_FILTER_POLITICAL }
+		prerequisite = { focus = ORA_take_back }
+		bypass = {
+			custom_trigger_tooltip = {
+				tooltip = ORA_planet_still_ours_tt
+				9 = {
+					owner = {
+						OR = {
+							tag = ORA
+							is_subject_of = ORA
+						}
+					}
+				}
+			}
+		}
+		completion_reward = {
+			add_political_power = 50
+			custom_effect_tooltip = ORA_retake_mon_cala_tt
+		}
+	}
+	focus = {
+		id = ORA_retake_kashyyyk
+		icon = GFX_goal_kashyyyk_midnight_raids
+		x = 9
+		y = 16
+		cost = 5
+		search_filters = { FOCUS_FILTER_POLITICAL }
+		prerequisite = { focus = ORA_take_back }
+		bypass = {
+			custom_trigger_tooltip = {
+				tooltip = ORA_planet_still_ours_tt
+				141 = {
+					owner = {
+						OR = {
+							tag = ORA
+							is_subject_of = ORA
+						}
+					}
+				}
+			}
+		}
+		completion_reward = {
+			add_political_power = 50
+			custom_effect_tooltip = ORA_retake_kashyyyk_tt
+		}
+	}
+	focus = {
+		id = ORA_retake_lothal
+		icon = GFX_goal_storm_governor_palace
+		x = 11
+		y = 16
+		cost = 5
+		search_filters = { FOCUS_FILTER_POLITICAL }
+		prerequisite = { focus = ORA_take_back }
+		bypass = {
+			custom_trigger_tooltip = {
+				tooltip = ORA_planet_still_ours_tt
+				1 = {
+					owner = {
+						OR = {
+							tag = ORA
+							is_subject_of = ORA
+						}
+					}
+				}
+			}
+		}
+		completion_reward = {
+			add_political_power = 50
+			custom_effect_tooltip = ORA_retake_lothal_tt
+		}
+	}
+	focus = {
+		id = ORA_pentastar_alignment
+		icon = GFX_goal_beacon_of_the_order
+		x = 8
+		y = 17
+		cost = 8
+		search_filters = { FOCUS_FILTER_POLITICAL }
+		prerequisite = { focus = ORA_retake_kamino }
+		prerequisite = { focus = ORA_retake_mon_cala }
+		prerequisite = { focus = ORA_retake_kashyyyk }
+		prerequisite = { focus = ORA_retake_lothal }
 		completion_reward = {
 			set_cosmetic_tag = ORA_PENTASTAR
 		}

@@ -1,0 +1,858 @@
+# Pentastar: retomar os planetas perdidos. O ORA e sudito e nao pode declarar guerra sozinho, por isso a decisao declara
+ORA_take_back_category = {
+	ORA_retake_kamino_war = {
+		icon = generic_prepare_civil_war
+		allowed = { original_tag = ORA }
+		visible = {
+			has_completed_focus = ORA_retake_kamino
+			149 = {
+				owner = {
+					NOT = { tag = ORA }
+					NOT = { is_subject_of = ORA }
+				}
+			}
+		}
+		available = {
+			149 = {
+				owner = {
+					NOT = { has_war_with = ORA }
+					OR = {
+						tag = EMP
+						is_subject_of = EMP
+						NOT = { is_in_faction_with = ORA }
+					}
+				}
+			}
+		}
+		cost = 50
+		fire_only_once = no
+		days_re_enable = 60
+		ai_will_do = {
+			base = 20
+			modifier = {
+				factor = 0
+				has_war = yes
+			}
+		}
+		complete_effect = {
+			custom_effect_tooltip = ORA_retake_kamino_war_tt
+			hidden_effect = {
+				if = {
+					limit = {
+						149 = {
+							owner = {
+								OR = {
+									tag = EMP
+									is_subject_of = EMP
+								}
+							}
+						}
+					}
+					if = {
+						limit = {
+							149 = {
+								owner = {
+									OR = {
+										tag = EMP
+										AND = {
+											is_subject_of = EMP
+											NOT = { tag = ORA }
+										}
+									}
+								}
+							}
+						}
+						transfer_state = 149
+					}
+					if = {
+						limit = {
+							150 = {
+								owner = {
+									OR = {
+										tag = EMP
+										AND = {
+											is_subject_of = EMP
+											NOT = { tag = ORA }
+										}
+									}
+								}
+							}
+						}
+						transfer_state = 150
+					}
+					if = {
+						limit = {
+							151 = {
+								owner = {
+									OR = {
+										tag = EMP
+										AND = {
+											is_subject_of = EMP
+											NOT = { tag = ORA }
+										}
+									}
+								}
+							}
+						}
+						transfer_state = 151
+					}
+					if = {
+						limit = {
+							152 = {
+								owner = {
+									OR = {
+										tag = EMP
+										AND = {
+											is_subject_of = EMP
+											NOT = { tag = ORA }
+										}
+									}
+								}
+							}
+						}
+						transfer_state = 152
+					}
+					if = {
+						limit = {
+							220 = {
+								owner = {
+									OR = {
+										tag = EMP
+										AND = {
+											is_subject_of = EMP
+											NOT = { tag = ORA }
+										}
+									}
+								}
+							}
+						}
+						transfer_state = 220
+					}
+					if = {
+						limit = {
+							221 = {
+								owner = {
+									OR = {
+										tag = EMP
+										AND = {
+											is_subject_of = EMP
+											NOT = { tag = ORA }
+										}
+									}
+								}
+							}
+						}
+						transfer_state = 221
+					}
+					if = {
+						limit = {
+							222 = {
+								owner = {
+									OR = {
+										tag = EMP
+										AND = {
+											is_subject_of = EMP
+											NOT = { tag = ORA }
+										}
+									}
+								}
+							}
+						}
+						transfer_state = 222
+					}
+				}
+				else_if = {
+					limit = {
+						149 = { owner = { original_tag = KAM } }
+					}
+					149 = {
+						owner = {
+							ORA = {
+								declare_war_on = {
+									target = PREV
+									type = puppet_wargoal_focus
+								}
+							}
+						}
+					}
+				}
+				else = {
+					149 = {
+						owner = {
+							ORA = {
+								declare_war_on = {
+									target = PREV
+									type = take_state_focus
+									generator = { 149 150 151 152 220 221 222 }
+								}
+							}
+						}
+					}
+				}
+			}
+		}
+	}
+	ORA_restore_kamino_puppet = {
+		icon = generic_political_discourse
+		allowed = { original_tag = ORA }
+		visible = {
+			has_completed_focus = ORA_retake_kamino
+			owns_state = 149
+			NOT = { country_exists = KAM }
+		}
+		available = {
+			controls_state = 149
+		}
+		cost = 25
+		fire_only_once = no
+		ai_will_do = { base = 200 }
+		complete_effect = {
+			custom_effect_tooltip = ORA_restore_kamino_puppet_tt
+			hidden_effect = {
+				if = {
+					limit = { NOT = { country_exists = KAM } }
+					release_autonomy = {
+						target = KAM
+						autonomy_state = autonomy_protectorate
+						freedom_level = 0.3
+					}
+				}
+				if = {
+					limit = { owns_state = 149 }
+					KAM = { transfer_state = 149 }
+				}
+				if = {
+					limit = { owns_state = 150 }
+					KAM = { transfer_state = 150 }
+				}
+				if = {
+					limit = { owns_state = 151 }
+					KAM = { transfer_state = 151 }
+				}
+				if = {
+					limit = { owns_state = 152 }
+					KAM = { transfer_state = 152 }
+				}
+				if = {
+					limit = { owns_state = 220 }
+					KAM = { transfer_state = 220 }
+				}
+				if = {
+					limit = { owns_state = 221 }
+					KAM = { transfer_state = 221 }
+				}
+				if = {
+					limit = { owns_state = 222 }
+					KAM = { transfer_state = 222 }
+				}
+			}
+		}
+	}
+	ORA_retake_mon_cala_war = {
+		icon = generic_prepare_civil_war
+		allowed = { original_tag = ORA }
+		visible = {
+			has_completed_focus = ORA_retake_mon_cala
+			9 = {
+				owner = {
+					NOT = { tag = ORA }
+					NOT = { is_subject_of = ORA }
+				}
+			}
+		}
+		available = {
+			9 = {
+				owner = {
+					NOT = { has_war_with = ORA }
+					OR = {
+						tag = EMP
+						is_subject_of = EMP
+						NOT = { is_in_faction_with = ORA }
+					}
+				}
+			}
+		}
+		cost = 50
+		fire_only_once = no
+		days_re_enable = 60
+		ai_will_do = {
+			base = 20
+			modifier = {
+				factor = 0
+				has_war = yes
+			}
+		}
+		complete_effect = {
+			custom_effect_tooltip = ORA_retake_mon_cala_war_tt
+			hidden_effect = {
+				if = {
+					limit = {
+						9 = {
+							owner = {
+								OR = {
+									tag = EMP
+									is_subject_of = EMP
+								}
+							}
+						}
+					}
+					if = {
+						limit = {
+							7 = {
+								owner = {
+									OR = {
+										tag = EMP
+										AND = {
+											is_subject_of = EMP
+											NOT = { tag = ORA }
+										}
+									}
+								}
+							}
+						}
+						transfer_state = 7
+					}
+					if = {
+						limit = {
+							8 = {
+								owner = {
+									OR = {
+										tag = EMP
+										AND = {
+											is_subject_of = EMP
+											NOT = { tag = ORA }
+										}
+									}
+								}
+							}
+						}
+						transfer_state = 8
+					}
+					if = {
+						limit = {
+							9 = {
+								owner = {
+									OR = {
+										tag = EMP
+										AND = {
+											is_subject_of = EMP
+											NOT = { tag = ORA }
+										}
+									}
+								}
+							}
+						}
+						transfer_state = 9
+					}
+					if = {
+						limit = {
+							10 = {
+								owner = {
+									OR = {
+										tag = EMP
+										AND = {
+											is_subject_of = EMP
+											NOT = { tag = ORA }
+										}
+									}
+								}
+							}
+						}
+						transfer_state = 10
+					}
+					if = {
+						limit = {
+							11 = {
+								owner = {
+									OR = {
+										tag = EMP
+										AND = {
+											is_subject_of = EMP
+											NOT = { tag = ORA }
+										}
+									}
+								}
+							}
+						}
+						transfer_state = 11
+					}
+					if = {
+						limit = {
+							238 = {
+								owner = {
+									OR = {
+										tag = EMP
+										AND = {
+											is_subject_of = EMP
+											NOT = { tag = ORA }
+										}
+									}
+								}
+							}
+						}
+						transfer_state = 238
+					}
+					if = {
+						limit = {
+							239 = {
+								owner = {
+									OR = {
+										tag = EMP
+										AND = {
+											is_subject_of = EMP
+											NOT = { tag = ORA }
+										}
+									}
+								}
+							}
+						}
+						transfer_state = 239
+					}
+				}
+				else_if = {
+					limit = {
+						9 = { owner = { OR = { original_tag = MON original_tag = MNR } } }
+					}
+					9 = {
+						owner = {
+							ORA = {
+								declare_war_on = {
+									target = PREV
+									type = puppet_wargoal_focus
+								}
+							}
+						}
+					}
+				}
+				else = {
+					9 = {
+						owner = {
+							ORA = {
+								declare_war_on = {
+									target = PREV
+									type = take_state_focus
+									generator = { 7 8 9 10 11 238 239 }
+								}
+							}
+						}
+					}
+				}
+			}
+		}
+	}
+	ORA_restore_mon_cala_puppet = {
+		icon = generic_political_discourse
+		allowed = { original_tag = ORA }
+		visible = {
+			has_completed_focus = ORA_retake_mon_cala
+			owns_state = 9
+			NOT = { country_exists = MON }
+		}
+		available = {
+			controls_state = 9
+		}
+		cost = 25
+		fire_only_once = no
+		ai_will_do = { base = 200 }
+		complete_effect = {
+			custom_effect_tooltip = ORA_restore_mon_cala_puppet_tt
+			hidden_effect = {
+				if = {
+					limit = { NOT = { country_exists = MON } }
+					release_autonomy = {
+						target = MON
+						autonomy_state = autonomy_protectorate
+						freedom_level = 0.3
+					}
+				}
+				if = {
+					limit = { owns_state = 7 }
+					MON = { transfer_state = 7 }
+				}
+				if = {
+					limit = { owns_state = 8 }
+					MON = { transfer_state = 8 }
+				}
+				if = {
+					limit = { owns_state = 9 }
+					MON = { transfer_state = 9 }
+				}
+				if = {
+					limit = { owns_state = 10 }
+					MON = { transfer_state = 10 }
+				}
+				if = {
+					limit = { owns_state = 11 }
+					MON = { transfer_state = 11 }
+				}
+				if = {
+					limit = { owns_state = 238 }
+					MON = { transfer_state = 238 }
+				}
+				if = {
+					limit = { owns_state = 239 }
+					MON = { transfer_state = 239 }
+				}
+			}
+		}
+	}
+	ORA_retake_kashyyyk_war = {
+		icon = generic_prepare_civil_war
+		allowed = { original_tag = ORA }
+		visible = {
+			has_completed_focus = ORA_retake_kashyyyk
+			141 = {
+				owner = {
+					NOT = { tag = ORA }
+					NOT = { is_subject_of = ORA }
+				}
+			}
+		}
+		available = {
+			141 = {
+				owner = {
+					NOT = { has_war_with = ORA }
+					OR = {
+						tag = EMP
+						is_subject_of = EMP
+						NOT = { is_in_faction_with = ORA }
+					}
+				}
+			}
+		}
+		cost = 50
+		fire_only_once = no
+		days_re_enable = 60
+		ai_will_do = {
+			base = 20
+			modifier = {
+				factor = 0
+				has_war = yes
+			}
+		}
+		complete_effect = {
+			custom_effect_tooltip = ORA_retake_kashyyyk_war_tt
+			hidden_effect = {
+				if = {
+					limit = {
+						141 = {
+							owner = {
+								OR = {
+									tag = EMP
+									is_subject_of = EMP
+								}
+							}
+						}
+					}
+					if = {
+						limit = {
+							141 = {
+								owner = {
+									OR = {
+										tag = EMP
+										AND = {
+											is_subject_of = EMP
+											NOT = { tag = ORA }
+										}
+									}
+								}
+							}
+						}
+						transfer_state = 141
+					}
+					if = {
+						limit = {
+							142 = {
+								owner = {
+									OR = {
+										tag = EMP
+										AND = {
+											is_subject_of = EMP
+											NOT = { tag = ORA }
+										}
+									}
+								}
+							}
+						}
+						transfer_state = 142
+					}
+					if = {
+						limit = {
+							143 = {
+								owner = {
+									OR = {
+										tag = EMP
+										AND = {
+											is_subject_of = EMP
+											NOT = { tag = ORA }
+										}
+									}
+								}
+							}
+						}
+						transfer_state = 143
+					}
+					if = {
+						limit = {
+							144 = {
+								owner = {
+									OR = {
+										tag = EMP
+										AND = {
+											is_subject_of = EMP
+											NOT = { tag = ORA }
+										}
+									}
+								}
+							}
+						}
+						transfer_state = 144
+					}
+					if = {
+						limit = {
+							145 = {
+								owner = {
+									OR = {
+										tag = EMP
+										AND = {
+											is_subject_of = EMP
+											NOT = { tag = ORA }
+										}
+									}
+								}
+							}
+						}
+						transfer_state = 145
+					}
+				}
+				else_if = {
+					limit = {
+						141 = { owner = { OR = { original_tag = KAR original_tag = KAE } } }
+					}
+					141 = {
+						owner = {
+							ORA = {
+								declare_war_on = {
+									target = PREV
+									type = puppet_wargoal_focus
+								}
+							}
+						}
+					}
+				}
+				else = {
+					141 = {
+						owner = {
+							ORA = {
+								declare_war_on = {
+									target = PREV
+									type = take_state_focus
+									generator = { 141 142 143 144 145 }
+								}
+							}
+						}
+					}
+				}
+			}
+		}
+	}
+	ORA_restore_kashyyyk_puppet = {
+		icon = generic_political_discourse
+		allowed = { original_tag = ORA }
+		visible = {
+			has_completed_focus = ORA_retake_kashyyyk
+			owns_state = 141
+			OR = {
+				NOT = { country_exists = KAE }
+				KAE = { is_subject_of = ORA }
+			}
+		}
+		available = {
+			controls_state = 141
+		}
+		cost = 25
+		fire_only_once = no
+		ai_will_do = { base = 200 }
+		complete_effect = {
+			custom_effect_tooltip = ORA_restore_kashyyyk_puppet_tt
+			hidden_effect = {
+				if = {
+					limit = { NOT = { country_exists = KAE } }
+					release_autonomy = {
+						target = KAE
+						autonomy_state = autonomy_protectorate
+						freedom_level = 0.3
+					}
+				}
+				if = {
+					limit = { owns_state = 141 }
+					KAE = { transfer_state = 141 }
+				}
+				if = {
+					limit = { owns_state = 142 }
+					KAE = { transfer_state = 142 }
+				}
+				if = {
+					limit = { owns_state = 143 }
+					KAE = { transfer_state = 143 }
+				}
+				if = {
+					limit = { owns_state = 144 }
+					KAE = { transfer_state = 144 }
+				}
+				if = {
+					limit = { owns_state = 145 }
+					KAE = { transfer_state = 145 }
+				}
+			}
+		}
+	}
+	ORA_retake_lothal_war = {
+		icon = generic_prepare_civil_war
+		allowed = { original_tag = ORA }
+		visible = {
+			has_completed_focus = ORA_retake_lothal
+			1 = {
+				owner = {
+					NOT = { tag = ORA }
+					NOT = { is_subject_of = ORA }
+				}
+			}
+		}
+		available = {
+			1 = {
+				owner = {
+					NOT = { has_war_with = ORA }
+					OR = {
+						tag = EMP
+						is_subject_of = EMP
+						NOT = { is_in_faction_with = ORA }
+					}
+				}
+			}
+		}
+		cost = 50
+		fire_only_once = no
+		days_re_enable = 60
+		ai_will_do = {
+			base = 20
+			modifier = {
+				factor = 0
+				has_war = yes
+			}
+		}
+		complete_effect = {
+			custom_effect_tooltip = ORA_retake_lothal_war_tt
+			hidden_effect = {
+				if = {
+					limit = {
+						1 = {
+							owner = {
+								OR = {
+									tag = EMP
+									is_subject_of = EMP
+								}
+							}
+						}
+					}
+					if = {
+						limit = {
+							1 = {
+								owner = {
+									OR = {
+										tag = EMP
+										AND = {
+											is_subject_of = EMP
+											NOT = { tag = ORA }
+										}
+									}
+								}
+							}
+						}
+						transfer_state = 1
+					}
+					if = {
+						limit = {
+							168 = {
+								owner = {
+									OR = {
+										tag = EMP
+										AND = {
+											is_subject_of = EMP
+											NOT = { tag = ORA }
+										}
+									}
+								}
+							}
+						}
+						transfer_state = 168
+					}
+				}
+				else_if = {
+					limit = {
+						1 = { owner = { original_tag = LOT } }
+					}
+					1 = {
+						owner = {
+							ORA = {
+								declare_war_on = {
+									target = PREV
+									type = puppet_wargoal_focus
+								}
+							}
+						}
+					}
+				}
+				else = {
+					1 = {
+						owner = {
+							ORA = {
+								declare_war_on = {
+									target = PREV
+									type = take_state_focus
+									generator = { 1 168 }
+								}
+							}
+						}
+					}
+				}
+			}
+		}
+	}
+	ORA_restore_lothal_puppet = {
+		icon = generic_political_discourse
+		allowed = { original_tag = ORA }
+		visible = {
+			has_completed_focus = ORA_retake_lothal
+			owns_state = 1
+			NOT = { country_exists = LOT }
+		}
+		available = {
+			controls_state = 1
+		}
+		cost = 25
+		fire_only_once = no
+		ai_will_do = { base = 200 }
+		complete_effect = {
+			custom_effect_tooltip = ORA_restore_lothal_puppet_tt
+			hidden_effect = {
+				if = {
+					limit = { NOT = { country_exists = LOT } }
+					release_autonomy = {
+						target = LOT
+						autonomy_state = autonomy_protectorate
+						freedom_level = 0.3
+					}
+				}
+				if = {
+					limit = { owns_state = 1 }
+					LOT = { transfer_state = 1 }
+				}
+				if = {
+					limit = { owns_state = 168 }
+					LOT = { transfer_state = 168 }
+				}
+			}
+		}
+	}
+}

@@ -89,5 +89,26 @@ ideas = {
 				trade_opinion_factor = 0.10
 			}
 		}
+		ORA_reinforced_protectorate = {
+			allowed = { always = no }
+			allowed_civil_war = { always = yes }
+			removal_cost = -1
+			picture = stormtrooper_salute
+			modifier = {
+				army_defence_factor = 0.10
+				industrial_capacity_factory = 0.05
+				stability_factor = 0.05
+			}
+		}
+		ORA_take_back_idea = {
+			allowed = { always = no }
+			allowed_civil_war = { always = yes }
+			removal_cost = -1
+			picture = imperial_army_good
+			modifier = {
+				army_attack_factor = 0.05
+				army_morale_factor = 0.10
+			}
+		}
 	}
 }
