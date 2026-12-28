@@ -104,12 +104,12 @@ ideas = {
 			removal_cost = -1
 			picture = rebel_cell
 			modifier = {
-				country_resource_steel = 30
-				country_resource_chromium = 30
-				country_resource_aluminium = 25
-				country_resource_oil = 20
-				country_resource_tungsten = 12
-				country_resource_rubber = 8
+				country_resource_steel = 20
+				country_resource_chromium = 12
+				country_resource_aluminium = 10
+				country_resource_oil = 10
+				country_resource_tungsten = 8
+				country_resource_rubber = 5
 			}
 		}
 		MNR_mc80_program_spirit = {
