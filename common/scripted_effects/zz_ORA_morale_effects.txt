@@ -26,10 +26,9 @@ ORA_update_imperial_morale = {
 		ORA_clear_imperial_morale = yes
 		add_ideas = ORA_imperial_morale_high
 	}
-	# doutrina Tarkin comprovada: o nivel mais alto vira Uncontested Imperial Rule
+	# doutrina Tarkin comprovada: Uncontested Imperial Rule e permanente, o moral nao cai mais
 	if = {
 		limit = {
-			check_variable = { ORA_lost_planets < 1 }
 			has_completed_focus = ORA_tarkin_doctrine_success
 			NOT = { has_idea = ORA_uncontested_imperial_rule }
 		}
@@ -40,6 +39,7 @@ ORA_update_imperial_morale = {
 		limit = {
 			check_variable = { ORA_lost_planets > 0 }
 			check_variable = { ORA_lost_planets < 2 }
+			NOT = { has_completed_focus = ORA_tarkin_doctrine_success }
 			NOT = { has_idea = ORA_imperial_morale_medium }
 		}
 		ORA_clear_imperial_morale = yes
@@ -49,6 +49,7 @@ ORA_update_imperial_morale = {
 		limit = {
 			check_variable = { ORA_lost_planets > 1 }
 			check_variable = { ORA_lost_planets < 3 }
+			NOT = { has_completed_focus = ORA_tarkin_doctrine_success }
 			NOT = { has_idea = ORA_imperial_morale_low }
 		}
 		ORA_clear_imperial_morale = yes
@@ -57,6 +58,7 @@ ORA_update_imperial_morale = {
 	if = {
 		limit = {
 			check_variable = { ORA_lost_planets > 2 }
+			NOT = { has_completed_focus = ORA_tarkin_doctrine_success }
 			NOT = { has_idea = ORA_imperial_morale_crumbling }
 		}
 		ORA_clear_imperial_morale = yes
