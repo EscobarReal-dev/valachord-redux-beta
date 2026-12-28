@@ -119,11 +119,20 @@ characters = {
 				traits = {
 					army_infantry_2
 				}
+				available = {
+					NOT = { has_country_leader = { character = ORA_sander_delvardus } }
+				}
+				visible = {
+					NOT = { has_country_leader = { character = ORA_sander_delvardus } }
+				}
 				ai_will_do = {
 					factor = 5.000
 				}
 		}
 		portraits = {
+			civilian = {
+				large = "gfx/leaders/ORA/Sander_Delvardus.png"
+			}
 			army = {
 				small = "gfx/interface/ideas/ORA/Minister_Delvardus.png"
 				large = "gfx/leaders/ORA/Sander_Delvardus.png"
@@ -176,6 +185,9 @@ characters = {
 				}
 		}
 		portraits = {
+			civilian = {
+				large = "gfx/leaders/ORA/Ardus_Kaine.png"
+			}
 			navy = {
 				large = "gfx/leaders/ORA/Ardus_Kaine.png"
 				small = "gfx/interface/ideas/ORA/Minister_Ardus.png"

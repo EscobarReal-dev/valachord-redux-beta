@@ -177,3 +177,35 @@ country_event = {
 		add_ideas = EMP_success_in_the_outer_rim
 	}
 }
+
+# The Successor of Tarkin: o Delvardus assume a Outer Rim
+country_event = {
+	id = ora_tarkin.7
+	title = ora_tarkin.7.t
+	desc = ora_tarkin.7.d
+	picture = GFX_report_event_generic_two_imperials
+
+	is_triggered_only = yes
+	fire_only_once = yes
+
+	option = {
+		name = ora_tarkin.7.a
+		custom_effect_tooltip = ORA_delvardus_leads_tt
+		hidden_effect = {
+			if = {
+				limit = { has_idea = ORA_sander_delvardus_advisor }
+				deactivate_advisor = ORA_sander_delvardus_advisor
+			}
+			add_country_leader_role = {
+				character = ORA_sander_delvardus
+				promote_leader = yes
+				country_leader = {
+					desc = POLITICS_DELVARDUS_DESC
+					ideology = tarkin_doctrine
+					expire = "3000.01.01.01"
+					traits = { ORA_delvardus_successor }
+				}
+			}
+		}
+	}
+}

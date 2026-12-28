@@ -962,6 +962,45 @@ focus = {
 			}
 		}
 	}
+	# caminho do Delvardus (depois do Success of the Tarkin Doctrine)
+	focus = {
+		id = ORA_successor_of_tarkin
+		icon = GFX_goal_generic_imperial_officer_salute
+		x = 4
+		y = 8
+		cost = 8
+		search_filters = { FOCUS_FILTER_POLITICAL }
+		prerequisite = { focus = ORA_tarkin_doctrine_success }
+		available = {
+			NOT = { has_country_leader = { character = ORA_wilhuff_tarkin ruling_only = yes } }
+		}
+		completion_reward = {
+			custom_effect_tooltip = ORA_delvardus_leads_tt
+			hidden_effect = { country_event = { id = ora_tarkin.7 hours = 6 } }
+		}
+	}
+	# caminho da Pentastar, do Kaine (depois do Impending Doom)
+	focus = {
+		id = ORA_reform_the_system
+		icon = GFX_goal_empire_senate_scale
+		x = 6
+		y = 8
+		cost = 8
+		search_filters = { FOCUS_FILTER_POLITICAL FOCUS_FILTER_STABILITY }
+		prerequisite = { focus = ORA_impending_doom }
+		available = {
+			NOT = { has_country_leader = { character = ORA_wilhuff_tarkin ruling_only = yes } }
+		}
+		completion_reward = {
+			if = {
+				limit = { NOT = { has_country_leader = { character = ORA_ardus_kaine ruling_only = yes } } }
+				custom_effect_tooltip = ORA_kaine_leads_tt
+				hidden_effect = { promote_character = ORA_ardus_kaine }
+			}
+			add_political_power = 120
+			add_stability = 0.05
+		}
+	}
 	focus = {
 		id = ORA_sienar_subsidiary
 		icon = GFX_goal_sienar_deal
