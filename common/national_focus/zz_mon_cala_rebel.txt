@@ -37,7 +37,7 @@ focus_tree = {
 		icon = GFX_goal_underground_weapon_fabricators
 		x = 3
 		y = 1
-		cost = 5
+		cost = 3
 		search_filters = { FOCUS_FILTER_MANPOWER }
 		prerequisite = { focus = MNR_the_uprising }
 		ai_will_do = { factor = 10 }
@@ -60,7 +60,7 @@ focus_tree = {
 		icon = GFX_goal_viceroyal_claims
 		x = 6
 		y = 1
-		cost = 5
+		cost = 3
 		search_filters = { FOCUS_FILTER_POLITICAL }
 		prerequisite = { focus = MNR_the_uprising }
 		ai_will_do = { factor = 8 }
@@ -80,7 +80,7 @@ focus_tree = {
 		icon = GFX_goal_fleet_from_nothing
 		x = 9
 		y = 1
-		cost = 5
+		cost = 3
 		search_filters = { FOCUS_FILTER_INDUSTRY }
 		prerequisite = { focus = MNR_the_uprising }
 		ai_will_do = { factor = 6 }
