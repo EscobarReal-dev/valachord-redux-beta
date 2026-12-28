@@ -68,6 +68,10 @@ ORA_valley_category = {
 		cost = 75
 		fire_only_once = no
 		days_remove = 20
+		# enquanto durar
+		modifier = {
+			industrial_capacity_factory = -0.20
+		}
 		days_re_enable = 60
 		ai_will_do = { base = 30 }
 		remove_effect = {
