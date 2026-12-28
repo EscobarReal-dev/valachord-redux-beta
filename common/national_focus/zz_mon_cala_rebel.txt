@@ -955,4 +955,268 @@ focus_tree = {
 			}
 		}
 	}
+
+	# linha economica (lado direito)
+	focus = {
+		id = MNR_rebuild_the_floating_cities
+		icon = GFX_goal_industrial_rebuilding
+		x = 17
+		y = 7
+		cost = 8
+		search_filters = { FOCUS_FILTER_INDUSTRY }
+		prerequisite = { focus = MNR_contact_the_alliance }
+		ai_will_do = { factor = 5 }
+		completion_reward = {
+			random_owned_controlled_state = {
+				limit = {
+					is_core_of = MNR
+					NOT = { state = 239 }
+				}
+				add_extra_state_shared_building_slots = 1
+				add_building_construction = {
+					type = industrial_complex
+					level = 1
+					instant_build = yes
+				}
+			}
+			random_owned_controlled_state = {
+				limit = {
+					is_core_of = MNR
+					NOT = { state = 239 }
+				}
+				add_extra_state_shared_building_slots = 1
+				add_building_construction = {
+					type = industrial_complex
+					level = 1
+					instant_build = yes
+				}
+			}
+			add_stability = 0.05
+		}
+	}
+
+	focus = {
+		id = MNR_deep_sea_mining
+		icon = GFX_goal_generic_mining_droid
+		x = 15
+		y = 8
+		cost = 8
+		search_filters = { FOCUS_FILTER_INDUSTRY }
+		prerequisite = { focus = MNR_rebuild_the_floating_cities }
+		ai_will_do = { factor = 5 }
+		completion_reward = {
+			random_owned_controlled_state = {
+				limit = {
+					is_core_of = MNR
+					NOT = { state = 239 }
+				}
+				add_resource = {
+					type = steel
+					amount = 20
+				}
+			}
+			random_owned_controlled_state = {
+				limit = {
+					is_core_of = MNR
+					NOT = { state = 239 }
+				}
+				add_resource = {
+					type = tungsten
+					amount = 8
+				}
+			}
+		}
+	}
+
+	focus = {
+		id = MNR_ocean_refineries
+		icon = GFX_goal_generic_refineries
+		x = 14
+		y = 9
+		cost = 8
+		search_filters = { FOCUS_FILTER_INDUSTRY }
+		prerequisite = { focus = MNR_deep_sea_mining }
+		ai_will_do = { factor = 5 }
+		completion_reward = {
+			random_owned_controlled_state = {
+				limit = {
+					is_core_of = MNR
+					NOT = { state = 239 }
+				}
+				add_resource = {
+					type = oil
+					amount = 20
+				}
+			}
+			random_owned_controlled_state = {
+				limit = {
+					is_core_of = MNR
+					NOT = { state = 239 }
+				}
+				add_resource = {
+					type = rubber
+					amount = 8
+				}
+			}
+		}
+	}
+
+	focus = {
+		id = MNR_quarren_ore_veins
+		icon = GFX_goal_kessel_miner
+		x = 16
+		y = 9
+		cost = 8
+		search_filters = { FOCUS_FILTER_INDUSTRY }
+		prerequisite = { focus = MNR_deep_sea_mining }
+		ai_will_do = { factor = 5 }
+		completion_reward = {
+			random_owned_controlled_state = {
+				limit = {
+					is_core_of = MNR
+					NOT = { state = 239 }
+				}
+				add_resource = {
+					type = chromium
+					amount = 16
+				}
+			}
+			random_owned_controlled_state = {
+				limit = {
+					is_core_of = MNR
+					NOT = { state = 239 }
+				}
+				add_resource = {
+					type = tungsten
+					amount = 8
+				}
+			}
+		}
+	}
+
+	focus = {
+		id = MNR_riches_of_the_trench
+		icon = GFX_goal_crystal_mining_worlds
+		x = 15
+		y = 10
+		cost = 8
+		search_filters = { FOCUS_FILTER_INDUSTRY }
+		prerequisite = { focus = MNR_ocean_refineries }
+		prerequisite = { focus = MNR_quarren_ore_veins }
+		ai_will_do = { factor = 5 }
+		completion_reward = {
+			random_owned_controlled_state = {
+				limit = {
+					is_core_of = MNR
+					NOT = { state = 239 }
+				}
+				add_resource = {
+					type = steel
+					amount = 20
+				}
+			}
+			random_owned_controlled_state = {
+				limit = {
+					is_core_of = MNR
+					NOT = { state = 239 }
+				}
+				add_resource = {
+					type = chromium
+					amount = 8
+				}
+			}
+			random_owned_controlled_state = {
+				limit = {
+					is_core_of = MNR
+					NOT = { state = 239 }
+				}
+				add_resource = {
+					type = aluminium
+					amount = 12
+				}
+			}
+		}
+	}
+
+	focus = {
+		id = MNR_shipwrights_guild
+		icon = GFX_goal_generic_dockyard
+		x = 19
+		y = 8
+		cost = 8
+		search_filters = { FOCUS_FILTER_INDUSTRY }
+		prerequisite = { focus = MNR_rebuild_the_floating_cities }
+		ai_will_do = { factor = 5 }
+		completion_reward = {
+			add_ideas = MNR_shipwrights_guild_spirit
+		}
+	}
+
+	focus = {
+		id = MNR_reopen_the_trade_lanes
+		icon = GFX_goal_establish_trade_networks
+		x = 18
+		y = 9
+		cost = 8
+		search_filters = { FOCUS_FILTER_INDUSTRY }
+		prerequisite = { focus = MNR_shipwrights_guild }
+		ai_will_do = { factor = 5 }
+		completion_reward = {
+			add_ideas = MNR_open_trade_lanes
+			add_equipment_to_stockpile = {
+				type = convoy
+				amount = 50
+				producer = MNR
+			}
+		}
+	}
+
+	focus = {
+		id = MNR_automated_foundries
+		icon = GFX_goal_generic_mining_space_station
+		x = 20
+		y = 9
+		cost = 8
+		search_filters = { FOCUS_FILTER_INDUSTRY }
+		prerequisite = { focus = MNR_shipwrights_guild }
+		ai_will_do = { factor = 5 }
+		completion_reward = {
+			add_tech_bonus = {
+				name = MNR_automated_foundries
+				bonus = 1.0
+				uses = 2
+				category = industry
+			}
+		}
+	}
+
+	focus = {
+		id = MNR_coral_university
+		icon = GFX_goal_expand_research
+		x = 19
+		y = 10
+		cost = 8
+		search_filters = { FOCUS_FILTER_INDUSTRY }
+		prerequisite = { focus = MNR_reopen_the_trade_lanes }
+		prerequisite = { focus = MNR_automated_foundries }
+		ai_will_do = { factor = 5 }
+		completion_reward = {
+			add_research_slot = 1
+		}
+	}
+
+	focus = {
+		id = MNR_jewel_of_the_outer_rim
+		icon = GFX_goal_rebuilding_the_rim
+		x = 17
+		y = 11
+		cost = 8
+		search_filters = { FOCUS_FILTER_INDUSTRY }
+		prerequisite = { focus = MNR_riches_of_the_trench }
+		prerequisite = { focus = MNR_coral_university }
+		ai_will_do = { factor = 5 }
+		completion_reward = {
+			add_ideas = MNR_jewel_spirit
+		}
+	}
 }

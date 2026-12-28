@@ -112,6 +112,37 @@ ideas = {
 				country_resource_rubber = 5
 			}
 		}
+		MNR_shipwrights_guild_spirit = {
+			allowed = { always = no }
+			allowed_civil_war = { always = yes }
+			removal_cost = -1
+			picture = mon_cala_shipyards_spirit
+			modifier = {
+				industrial_capacity_dockyard = 0.1
+			}
+		}
+		MNR_open_trade_lanes = {
+			allowed = { always = no }
+			allowed_civil_war = { always = yes }
+			removal_cost = -1
+			picture = mon_cala_shipyards_spirit
+			modifier = {
+				consumer_goods_factor = -0.05
+				trade_opinion_factor = 0.2
+			}
+		}
+		MNR_jewel_spirit = {
+			allowed = { always = no }
+			allowed_civil_war = { always = yes }
+			removal_cost = -1
+			picture = mon_cala_shipyards_spirit
+			modifier = {
+				stability_factor = 0.1
+				industrial_capacity_factory = 0.1
+				production_speed_buildings_factor = 0.1
+				research_speed_factor = 0.05
+			}
+		}
 		MNR_mc80_program_spirit = {
 			allowed = { always = no }
 			allowed_civil_war = { always = yes }
