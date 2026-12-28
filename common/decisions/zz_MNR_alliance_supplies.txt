@@ -1,0 +1,237 @@
+# troca de poder politico por recursos da Alianca: cada recurso 2 vezes, 150 e depois 250
+MNR_alliance_supplies = {
+	MNR_more_steel = {
+		icon = steel
+		allowed = { tag = MNR }
+		visible = { NOT = { has_country_flag = MNR_more_steel_flag } }
+		cost = 150
+		fire_only_once = yes
+		ai_will_do = { base = 20 }
+		complete_effect = {
+			custom_effect_tooltip = MNR_more_steel_tt
+			hidden_effect = {
+				set_country_flag = MNR_more_steel_flag
+				add_to_variable = { MNR_extra_steel = 30 }
+				if = {
+					limit = { NOT = { has_dynamic_modifier = { modifier = MNR_extra_alliance_convoys } } }
+					add_dynamic_modifier = { modifier = MNR_extra_alliance_convoys }
+				}
+				force_update_dynamic_modifier = yes
+			}
+		}
+	}
+	MNR_more_steel_2 = {
+		icon = steel
+		allowed = { tag = MNR }
+		visible = { has_country_flag = MNR_more_steel_flag }
+		cost = 250
+		fire_only_once = yes
+		ai_will_do = { base = 20 }
+		complete_effect = {
+			custom_effect_tooltip = MNR_more_steel_tt
+			hidden_effect = {
+				add_to_variable = { MNR_extra_steel = 30 }
+				if = {
+					limit = { NOT = { has_dynamic_modifier = { modifier = MNR_extra_alliance_convoys } } }
+					add_dynamic_modifier = { modifier = MNR_extra_alliance_convoys }
+				}
+				force_update_dynamic_modifier = yes
+			}
+		}
+	}
+	MNR_more_chromium = {
+		icon = generic_industry
+		allowed = { tag = MNR }
+		visible = { NOT = { has_country_flag = MNR_more_chromium_flag } }
+		cost = 150
+		fire_only_once = yes
+		ai_will_do = { base = 20 }
+		complete_effect = {
+			custom_effect_tooltip = MNR_more_chromium_tt
+			hidden_effect = {
+				set_country_flag = MNR_more_chromium_flag
+				add_to_variable = { MNR_extra_chromium = 30 }
+				if = {
+					limit = { NOT = { has_dynamic_modifier = { modifier = MNR_extra_alliance_convoys } } }
+					add_dynamic_modifier = { modifier = MNR_extra_alliance_convoys }
+				}
+				force_update_dynamic_modifier = yes
+			}
+		}
+	}
+	MNR_more_chromium_2 = {
+		icon = generic_industry
+		allowed = { tag = MNR }
+		visible = { has_country_flag = MNR_more_chromium_flag }
+		cost = 250
+		fire_only_once = yes
+		ai_will_do = { base = 20 }
+		complete_effect = {
+			custom_effect_tooltip = MNR_more_chromium_tt
+			hidden_effect = {
+				add_to_variable = { MNR_extra_chromium = 30 }
+				if = {
+					limit = { NOT = { has_dynamic_modifier = { modifier = MNR_extra_alliance_convoys } } }
+					add_dynamic_modifier = { modifier = MNR_extra_alliance_convoys }
+				}
+				force_update_dynamic_modifier = yes
+			}
+		}
+	}
+	MNR_more_aluminium = {
+		icon = generic_industry
+		allowed = { tag = MNR }
+		visible = { NOT = { has_country_flag = MNR_more_aluminium_flag } }
+		cost = 150
+		fire_only_once = yes
+		ai_will_do = { base = 20 }
+		complete_effect = {
+			custom_effect_tooltip = MNR_more_aluminium_tt
+			hidden_effect = {
+				set_country_flag = MNR_more_aluminium_flag
+				add_to_variable = { MNR_extra_aluminium = 25 }
+				if = {
+					limit = { NOT = { has_dynamic_modifier = { modifier = MNR_extra_alliance_convoys } } }
+					add_dynamic_modifier = { modifier = MNR_extra_alliance_convoys }
+				}
+				force_update_dynamic_modifier = yes
+			}
+		}
+	}
+	MNR_more_aluminium_2 = {
+		icon = generic_industry
+		allowed = { tag = MNR }
+		visible = { has_country_flag = MNR_more_aluminium_flag }
+		cost = 250
+		fire_only_once = yes
+		ai_will_do = { base = 20 }
+		complete_effect = {
+			custom_effect_tooltip = MNR_more_aluminium_tt
+			hidden_effect = {
+				add_to_variable = { MNR_extra_aluminium = 25 }
+				if = {
+					limit = { NOT = { has_dynamic_modifier = { modifier = MNR_extra_alliance_convoys } } }
+					add_dynamic_modifier = { modifier = MNR_extra_alliance_convoys }
+				}
+				force_update_dynamic_modifier = yes
+			}
+		}
+	}
+	MNR_more_oil = {
+		icon = oil
+		allowed = { tag = MNR }
+		visible = { NOT = { has_country_flag = MNR_more_oil_flag } }
+		cost = 150
+		fire_only_once = yes
+		ai_will_do = { base = 20 }
+		complete_effect = {
+			custom_effect_tooltip = MNR_more_oil_tt
+			hidden_effect = {
+				set_country_flag = MNR_more_oil_flag
+				add_to_variable = { MNR_extra_oil = 20 }
+				if = {
+					limit = { NOT = { has_dynamic_modifier = { modifier = MNR_extra_alliance_convoys } } }
+					add_dynamic_modifier = { modifier = MNR_extra_alliance_convoys }
+				}
+				force_update_dynamic_modifier = yes
+			}
+		}
+	}
+	MNR_more_oil_2 = {
+		icon = oil
+		allowed = { tag = MNR }
+		visible = { has_country_flag = MNR_more_oil_flag }
+		cost = 250
+		fire_only_once = yes
+		ai_will_do = { base = 20 }
+		complete_effect = {
+			custom_effect_tooltip = MNR_more_oil_tt
+			hidden_effect = {
+				add_to_variable = { MNR_extra_oil = 20 }
+				if = {
+					limit = { NOT = { has_dynamic_modifier = { modifier = MNR_extra_alliance_convoys } } }
+					add_dynamic_modifier = { modifier = MNR_extra_alliance_convoys }
+				}
+				force_update_dynamic_modifier = yes
+			}
+		}
+	}
+	MNR_more_tungsten = {
+		icon = generic_industry
+		allowed = { tag = MNR }
+		visible = { NOT = { has_country_flag = MNR_more_tungsten_flag } }
+		cost = 150
+		fire_only_once = yes
+		ai_will_do = { base = 20 }
+		complete_effect = {
+			custom_effect_tooltip = MNR_more_tungsten_tt
+			hidden_effect = {
+				set_country_flag = MNR_more_tungsten_flag
+				add_to_variable = { MNR_extra_tungsten = 12 }
+				if = {
+					limit = { NOT = { has_dynamic_modifier = { modifier = MNR_extra_alliance_convoys } } }
+					add_dynamic_modifier = { modifier = MNR_extra_alliance_convoys }
+				}
+				force_update_dynamic_modifier = yes
+			}
+		}
+	}
+	MNR_more_tungsten_2 = {
+		icon = generic_industry
+		allowed = { tag = MNR }
+		visible = { has_country_flag = MNR_more_tungsten_flag }
+		cost = 250
+		fire_only_once = yes
+		ai_will_do = { base = 20 }
+		complete_effect = {
+			custom_effect_tooltip = MNR_more_tungsten_tt
+			hidden_effect = {
+				add_to_variable = { MNR_extra_tungsten = 12 }
+				if = {
+					limit = { NOT = { has_dynamic_modifier = { modifier = MNR_extra_alliance_convoys } } }
+					add_dynamic_modifier = { modifier = MNR_extra_alliance_convoys }
+				}
+				force_update_dynamic_modifier = yes
+			}
+		}
+	}
+	MNR_more_rubber = {
+		icon = generic_industry
+		allowed = { tag = MNR }
+		visible = { NOT = { has_country_flag = MNR_more_rubber_flag } }
+		cost = 150
+		fire_only_once = yes
+		ai_will_do = { base = 20 }
+		complete_effect = {
+			custom_effect_tooltip = MNR_more_rubber_tt
+			hidden_effect = {
+				set_country_flag = MNR_more_rubber_flag
+				add_to_variable = { MNR_extra_rubber = 8 }
+				if = {
+					limit = { NOT = { has_dynamic_modifier = { modifier = MNR_extra_alliance_convoys } } }
+					add_dynamic_modifier = { modifier = MNR_extra_alliance_convoys }
+				}
+				force_update_dynamic_modifier = yes
+			}
+		}
+	}
+	MNR_more_rubber_2 = {
+		icon = generic_industry
+		allowed = { tag = MNR }
+		visible = { has_country_flag = MNR_more_rubber_flag }
+		cost = 250
+		fire_only_once = yes
+		ai_will_do = { base = 20 }
+		complete_effect = {
+			custom_effect_tooltip = MNR_more_rubber_tt
+			hidden_effect = {
+				add_to_variable = { MNR_extra_rubber = 8 }
+				if = {
+					limit = { NOT = { has_dynamic_modifier = { modifier = MNR_extra_alliance_convoys } } }
+					add_dynamic_modifier = { modifier = MNR_extra_alliance_convoys }
+				}
+				force_update_dynamic_modifier = yes
+			}
+		}
+	}
+}

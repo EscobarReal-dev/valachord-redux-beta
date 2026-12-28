@@ -1,0 +1,12 @@
+# recursos extras comprados nas decisoes MNR_alliance_supplies
+MNR_extra_alliance_convoys = {
+	enable = { always = yes }
+	icon = GFX_idea_rebel_cell
+	remove_trigger = { NOT = { country_exists = ALD } }
+	country_resource_steel = MNR_extra_steel
+	country_resource_chromium = MNR_extra_chromium
+	country_resource_aluminium = MNR_extra_aluminium
+	country_resource_oil = MNR_extra_oil
+	country_resource_tungsten = MNR_extra_tungsten
+	country_resource_rubber = MNR_extra_rubber
+}

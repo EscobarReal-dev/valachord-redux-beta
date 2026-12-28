@@ -1,0 +1,6 @@
+MNR_alliance_supplies = {
+	icon = GFX_Decision_Category_Icon_Dockyard
+	priority = 10
+	allowed = { tag = MNR }
+	visible = { has_idea = MNR_alliance_supply_line }
+}
