@@ -1,4 +1,4 @@
-# decisoes de Mon Cala sobre a contagem da guerra civil (uma de cada vez, cada uma so uma vez)
+# decisoes de Mon Cala sobre a contagem da guerra civil (uma de cada vez, voltam depois de 120 dias)
 inevitable_uprising = {
 	MON_patrol_the_depths = {
 		icon = generic_arrest
@@ -10,7 +10,8 @@ inevitable_uprising = {
 			NOT = { has_global_flag = mon_cala_uprising }
 		}
 		cost = 40
-		fire_only_once = yes
+		fire_only_once = no
+		days_re_enable = 120
 		days_remove = 30
 		ai_will_do = { base = 50 }
 		complete_effect = {
@@ -49,7 +50,8 @@ inevitable_uprising = {
 			NOT = { has_global_flag = mon_cala_uprising }
 		}
 		cost = 60
-		fire_only_once = yes
+		fire_only_once = no
+		days_re_enable = 120
 		days_remove = 30
 		ai_will_do = { base = 50 }
 		complete_effect = {
@@ -88,7 +90,8 @@ inevitable_uprising = {
 			NOT = { has_global_flag = mon_cala_uprising }
 		}
 		cost = 90
-		fire_only_once = yes
+		fire_only_once = no
+		days_re_enable = 120
 		days_remove = 30
 		ai_will_do = { base = 50 }
 		complete_effect = {
@@ -131,7 +134,8 @@ inevitable_uprising = {
 			NOT = { has_global_flag = mon_cala_uprising }
 		}
 		cost = 30
-		fire_only_once = yes
+		fire_only_once = no
+		days_re_enable = 120
 		days_remove = 30
 		ai_will_do = { base = 0 }
 		complete_effect = {
@@ -172,7 +176,8 @@ inevitable_uprising = {
 			NOT = { has_global_flag = mon_cala_uprising }
 		}
 		cost = 50
-		fire_only_once = yes
+		fire_only_once = no
+		days_re_enable = 120
 		days_remove = 30
 		ai_will_do = { base = 0 }
 		complete_effect = {
@@ -181,7 +186,7 @@ inevitable_uprising = {
 		remove_effect = {
 			add_offsite_building = {
 				type = dockyard
-				level = 2
+				level = 1
 			}
 			add_stability = -0.05
 			add_days_mission_timeout = {
@@ -215,7 +220,8 @@ inevitable_uprising = {
 			NOT = { has_global_flag = mon_cala_uprising }
 		}
 		cost = 75
-		fire_only_once = yes
+		fire_only_once = no
+		days_re_enable = 120
 		days_remove = 30
 		ai_will_do = { base = 0 }
 		complete_effect = {

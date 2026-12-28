@@ -1,0 +1,251 @@
+# comeca a guerra civil de Mon Cala; roda uma vez so, no clique do jogador (ou direto se ninguem envolvido for jogador)
+mon_cala_start_civil_war = {
+	if = {
+		limit = { NOT = { has_global_flag = mon_cala_uprising } }
+			#EMP = {
+			#	release_autonomy = {
+			#		target = MON
+			#		autonomy_state = autonomy_oversector
+			#		freedom_level = 0.6
+			#	}
+			#}
+			MNR = {
+				set_country_flag = uprising_cala
+				#transfer_state  = 7
+				transfer_state  = 10
+				transfer_state  = 11
+				transfer_state  = 238
+				#every_state = {
+				#	limit = {
+				#		is_core_of = MON
+				#	}
+				#	add_core_of = MNR
+				#}
+				add_offsite_building = {
+					type = dockyard
+					level = 4
+				}
+				add_ideas = {
+					limited_conscription
+					war_economy
+				}
+				add_fuel = 15000
+				load_oob = "MNR_MTG_Navy"
+			}
+			MON = {
+				add_war_support = 0.25
+				MON_regency_council = {
+					set_nationality = MNR
+				}
+				MNR = {
+					promote_character = MON_regency_council
+					inherit_technology = MON
+				}
+				retire_character = MON_mon_cala_moff_1
+				promote_character = MON_kleklack
+				#set_popularities = {
+				#	republican = 0
+				#	neutrality = 7
+				#	imperial = 93
+				#	radical = 0
+				#}
+				#start_civil_war = {
+				#	ruling_party = PREV
+				#	ideology = republican
+				#	#size = 0.6
+				#	states = {
+				#		7 10
+				#	}
+				#	capital = 7
+				#	set_country_flag = uprising_cala
+				#}
+				# luta sozinha: sai da faccao e deixa de ser puppet (zz_puppet_war_effects.txt)
+				if = {
+					limit = { NOT = { has_country_flag = puppet_war_active } }
+					puppet_war_leave = yes
+					every_country = {
+						limit = { has_war_with = MON }
+						white_peace = MON
+					}
+					country_event = { id = puppet_war.1 days = 1 }
+					if = {
+						limit = { country_exists = ORA }
+						ORA = { country_event = { id = puppet_war.5 } }
+					}
+				}
+				declare_war_on = {
+					target = MNR
+					type = civil_war
+				}
+				add_civil_war_target = MNR
+				MNR = {
+					set_province_controller = 30
+					set_province_controller = 1124
+					set_province_controller = 1
+				}
+				#set_politics = {
+				#	ruling_party = imperial
+				#	elections_allowed = no
+				#}
+				add_ideas = collapse_of_command
+				add_timed_idea = {
+					idea = MON_garrison_in_disarray
+					days = 365
+				}
+				load_oob = MonCalaEmpire
+				add_equipment_to_stockpile = {
+					type = infantry_equipment
+					amount = 750
+					producer = EMP
+				}
+				
+				transfer_ship = {
+					prefer_name = "Trepidation"
+					type = battleship_1
+					target = ZZZ
+				}
+				ZZZ = {
+					destroy_ships = {
+						type = battleship_1
+						count = all
+					}
+				}
+			}
+			every_country = {
+				limit = {
+					has_country_flag = uprising_cala
+				}
+				load_oob = unlock_tanks #contains template used in the MonCalaRepublic OOB
+				load_oob = MonCalaRepublic
+				# batalhao proprio dos rebeldes, depois de herdar as techs
+				set_technology = { mon_cala_marines_tech = 1 popup = no }
+				division_template = {
+					name = "Mon Cala Marines"
+					regiments = {
+						mon_cala_marine = { x = 0 y = 0 }
+						mon_cala_marine = { x = 0 y = 1 }
+						mon_cala_marine = { x = 0 y = 2 }
+						mon_cala_marine = { x = 1 y = 0 }
+						mon_cala_marine = { x = 1 y = 1 }
+						mon_cala_marine = { x = 1 y = 2 }
+					}
+					support = {
+						engineer = { x = 0 y = 0 }
+					}
+				}
+				# tanque pesado capturado (antes era um AT-AT)
+				create_equipment_variant = {
+					name = "T2-B Heavy Tank"
+					type = heavy_tank_chassis_1
+					icon = "GFX_rebel_2d_basic_heavy_tank_medium"
+					allow_without_tech = yes
+					modules = {
+						main_armament_slot = tank_heavy_cannon
+						turret_type_slot = tank_heavy_three_man_tank_turret
+						suspension_type_slot = tank_christie_suspension
+						armor_type_slot = tank_riveted_armor
+						engine_type_slot = tank_gasoline_engine
+					}
+				}
+				division_template = {
+					name = "Mon Cala Heavy Armor"
+					is_locked = yes
+					regiments = {
+						heavy_armor = { x = 0 y = 0 }
+						heavy_armor = { x = 0 y = 1 }
+						heavy_armor = { x = 0 y = 2 }
+						infantry = { x = 1 y = 0 }
+						infantry = { x = 1 y = 1 }
+						infantry = { x = 1 y = 2 }
+					}
+				}
+				10 = {
+					create_unit = {
+						division = "name = \"Mon Cala Heavy Armor Hijackers\" division_template = \"Mon Cala Heavy Armor\" start_experience_factor = 0.75 start_equipment_factor = 1.0"
+						owner = MNR
+						prioritize_location = 30
+					}
+				}
+				#enemy provinces
+				7 = {
+					create_unit = {
+						division = "name = \"11th Mon Cala Legion\" division_template = \"Mon Cala Legion\" start_experience_factor = 0.1 start_equipment_factor = 1.0"
+						owner = MNR
+						allow_spawning_on_enemy_provs = yes
+						prioritize_location = 597
+					}
+				}
+				10 = {
+					create_unit = {
+						division = "name = \"7th Mon Cala Legion\" division_template = \"Mon Cala Legion\" start_experience_factor = 0.1 start_equipment_factor = 1.0"
+						owner = MNR
+						allow_spawning_on_enemy_provs = yes
+						prioritize_location = 1040
+					}
+				}
+				
+				add_timed_idea = {
+					idea = homeworld_defenders
+					days = 180
+				}
+				
+				if = {
+					limit = {
+						ALD = {
+							NOT = { has_completed_focus = ALD_seeds_of_rebellion }
+							NOT = { has_completed_focus = ALD_begin_uniting_cells }
+						}
+					}
+					add_ideas = resistance_cell
+				}
+				if = {
+					limit = {
+						ALD = {
+							has_completed_focus = ALD_seeds_of_rebellion
+							NOT = { has_completed_focus = ALD_begin_uniting_cells }
+						}
+					}
+					add_ideas = rebel_cell
+				}
+				if = {
+					limit = {
+						ALD = {
+							has_completed_focus = ALD_seeds_of_rebellion
+							has_completed_focus = ALD_begin_uniting_cells
+						}
+					}
+					add_ideas = rebel_cell_ii
+				}
+				
+				multiply_variable = {
+					var = global.supply_depot_raids
+					value = 250
+				}
+				multiply_variable = {
+					var = global.recruitment_effort
+					value = 1500
+				}
+				
+				add_equipment_to_stockpile = {
+					type = infantry_equipment
+					amount = global.supply_depot_raids?100
+					producer = EMP
+				}
+				add_manpower = global.recruitment_effort?500
+				if = {
+					limit = { has_global_flag = MON_smugglers_ignored }
+					add_equipment_to_stockpile = {
+						type = infantry_equipment
+						amount = 1000
+						producer = EMP
+					}
+				}
+				if = {
+					limit = { has_global_flag = MON_symbols_banned }
+					add_manpower = 10000
+				}
+			}
+			set_global_flag = mon_cala_uprising
+			news_event = { id = moncal.3 hours = 1 }
+	}
+}
