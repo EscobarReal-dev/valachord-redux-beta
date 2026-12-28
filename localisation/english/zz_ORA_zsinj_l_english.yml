@@ -69,3 +69,7 @@
  ORA_neutrality_party_long:0 "Corrupt Officials"
  ORA_ZSINJ_neutrality:0 "Zsinj's Empire"
  ORA_ZSINJ_neutrality_DEF:0 "Zsinj's Empire"
+ ORA_zsinj_empire_war_tt:0 "§RDeclares war on the Galactic Empire and on the Rebellion at the same time.§!"
+ ora_zsinj.4.t:0 "War on Two Fronts"
+ ora_zsinj.4.d:0 "The Emperor calls it treason. The Rebellion calls it one more tyrant. Warlord Zsinj calls it an opportunity. Our fleets have orders to fire on both of them."
+ ora_zsinj.4.a:0 "The galaxy is big enough for one Empire: ours."

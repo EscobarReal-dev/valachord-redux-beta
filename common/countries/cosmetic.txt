@@ -126,3 +126,7 @@ MNR_united = {
 	color = rgb { 3 177 252 }
 	color_ui = rgb { 3 177 252 }
 }
+ORA_ZSINJ = {
+	color = rgb { 184 174 98 }
+	color_ui = rgb { 184 174 98 }
+}

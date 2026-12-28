@@ -1884,9 +1884,8 @@ focus = {
 		prerequisite = { focus = ORA_criminal_syndicates_deal }
 		prerequisite = { focus = ORA_crime_connections }
 		prerequisite = { focus = ORA_zsinj_ascends }
-		available = {
-			NOT = { has_war_together_with = EMP }
-		}
+		will_lead_to_war_with = EMP
+		will_lead_to_war_with = ALD
 		completion_reward = {
 			add_research_slot = 1
 			add_stability = 0.1
@@ -1894,6 +1893,8 @@ focus = {
 			custom_effect_tooltip = ORA_zsinj_empire_tt
 			hidden_effect = { ORA_zsinj_break_from_empire = yes }
 			set_cosmetic_tag = ORA_ZSINJ
+			custom_effect_tooltip = ORA_zsinj_empire_war_tt
+			hidden_effect = { country_event = { id = ora_zsinj.4 hours = 12 } }
 		}
 	}
 	focus = {

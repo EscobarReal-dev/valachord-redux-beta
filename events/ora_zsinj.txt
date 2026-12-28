@@ -52,3 +52,42 @@ country_event = {
 	is_triggered_only = yes
 	option = { name = ora_zsinj.3.a }
 }
+
+# Zsinj's Empire: guerra ao Imperio e a Rebeliao ao mesmo tempo
+country_event = {
+	id = ora_zsinj.4
+	title = ora_zsinj.4.t
+	desc = ora_zsinj.4.d
+	picture = GFX_report_event_generic_two_imperials
+	is_triggered_only = yes
+
+	immediate = {
+		hidden_effect = {
+			if = {
+				limit = {
+					country_exists = EMP
+					NOT = { has_war_with = EMP }
+				}
+				declare_war_on = {
+					target = EMP
+					type = annex_everything
+				}
+			}
+			if = {
+				limit = {
+					country_exists = ALD
+					NOT = { has_war_with = ALD }
+				}
+				declare_war_on = {
+					target = ALD
+					type = annex_everything
+				}
+			}
+		}
+	}
+
+	option = {
+		name = ora_zsinj.4.a
+		custom_effect_tooltip = ORA_zsinj_empire_war_tt
+	}
+}

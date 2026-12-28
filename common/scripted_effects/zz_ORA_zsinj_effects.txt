@@ -41,6 +41,7 @@ ORA_zsinj_break_from_empire = {
 		limit = { is_in_faction = yes }
 		leave_faction = yes
 	}
+	ORA_zsinj_leave_imperial_wars = yes
 	set_rule = { can_create_factions = yes }
 	create_faction = ORA_zsinj_faction
 	every_subject_country = {
@@ -106,5 +107,20 @@ ORA_zsinj_convert_old_save = {
 	else_if = {
 		limit = { has_completed_focus = ORA_appoint_zsinj }
 		add_country_leader_trait = ORA_zsinj_grand_moff
+	}
+}
+
+# ORA e subordinados saem das guerras em que lutavam ao lado do Imperio
+ORA_zsinj_leave_imperial_wars = {
+	every_enemy_country = {
+		limit = { has_war_with = EMP }
+		white_peace = ORA
+	}
+	every_subject_country = {
+		limit = { has_war_together_with = EMP }
+		every_enemy_country = {
+			limit = { has_war_with = EMP }
+			white_peace = PREV
+		}
 	}
 }
