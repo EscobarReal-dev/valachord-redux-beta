@@ -285,4 +285,20 @@ units = {
 		start_experience_factor = 0.1
 		start_equipment_factor = 1.0
 	}
+	division= {
+		name = "3rd AT-AT Division"
+		location = 227
+		division_template = "All Terrain-Armoured Transport"
+		force_equipment_variants = { heavy_tank_chassis_1 = { owner = "ORA" version_name = "All Terrain Armoured Transport" } }
+		start_experience_factor = 0.1
+		start_equipment_factor = 1.0
+	}
+	division= {
+		name = "4th AT-AT Division"
+		location = 62
+		division_template = "All Terrain-Armoured Transport"
+		force_equipment_variants = { heavy_tank_chassis_1 = { owner = "ORA" version_name = "All Terrain Armoured Transport" } }
+		start_experience_factor = 0.1
+		start_equipment_factor = 1.0
+	}
 }
