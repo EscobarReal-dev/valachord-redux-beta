@@ -44,8 +44,8 @@ ideas = {
 			removal_cost = -1
 			picture = send_volunteers
 			modifier = {
-				# e porcentagem: -33,4% de 30 = 10 divisoes a menos (minimo 20)
-				send_volunteer_divisions_required = -0.334
+				# e porcentagem: -100% = minimo de 0 divisoes
+				send_volunteer_divisions_required = -1
 				send_volunteer_size = 1
 			}
 		}
@@ -58,12 +58,9 @@ ideas = {
 			}
 			removal_cost = -1
 			picture = neutral_nation_icon
-			modifier = {
-				ai_join_ally_desire_factor = -10000
-			}
 			rule = {
+				# so nao pode justificar/declarar; pode entrar nas guerras dos aliados
 				can_not_declare_war = yes
-				can_decline_call_to_war = yes
 			}
 		}
 		ORA_expeditionary_corps_idea = {

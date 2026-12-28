@@ -156,7 +156,7 @@
  ORA_imperial_army_doctrine:0 "Creating the Base for a True Imperial Army"
  ORA_armor_bonus:0 "Replace Outdated Armor"
  ORA_non_intervention:0 "Policy of Non-Intervention"
- ORA_non_intervention_desc:0 "The Outer Rim Authority will finish the wars it is already fighting, but it will not start or join new ones."
+ ORA_non_intervention_desc:0 "The Outer Rim Authority will not start wars of its own, but it will answer when its allies call."
  ORA_infantry_weapons_bonus:0 "Procure Support Weapons"
  ORA_artillery_bonus:0 "Procure Support Weapons"
  ORA_expeditionary_corps_idea:0 "The Stormtrooper Expeditionary Corps"
