@@ -134,6 +134,19 @@ focus_tree = {
 					instant_build = yes
 				}
 			}
+			random_owned_controlled_state = {
+				limit = {
+					is_core_of = MON
+					NOT = { state = 239 }
+					is_coastal = yes
+				}
+				add_extra_state_shared_building_slots = 2
+				add_building_construction = {
+					type = dockyard
+					level = 2
+					instant_build = yes
+				}
+			}
 		}
 	}
 
@@ -444,6 +457,34 @@ focus_tree = {
 				}
 			}
 			add_manpower = 10000
+			set_technology = { mon_cala_marines_tech = 1 popup = no }
+			if = {
+				limit = { NOT = { has_template = "Dac Ocean Marines" } }
+				division_template = {
+					name = "Dac Ocean Marines"
+					regiments = {
+						mon_cala_marine = { x = 0 y = 0 }
+						mon_cala_marine = { x = 0 y = 1 }
+						mon_cala_marine = { x = 0 y = 2 }
+						mon_cala_marine = { x = 1 y = 0 }
+						mon_cala_marine = { x = 1 y = 1 }
+						mon_cala_marine = { x = 1 y = 2 }
+						mon_cala_marine = { x = 2 y = 0 }
+						mon_cala_marine = { x = 2 y = 1 }
+						mon_cala_marine = { x = 2 y = 2 }
+					}
+					support = {
+						engineer = { x = 0 y = 0 }
+					}
+				}
+			}
+			9 = {
+				create_unit = {
+					division = "name = \"Dac Ocean Marines\" division_template = \"Dac Ocean Marines\" start_experience_factor = 0.2 start_equipment_factor = 1.0"
+					owner = MON
+					count = 4
+				}
+			}
 		}
 	}
 
@@ -634,6 +675,21 @@ focus_tree = {
 					equipment_variant = "MC75 Imperial Refit"
 					creator = MON
 				}
+				create_ship = {
+					type = ship_hull_mc75
+					equipment_variant = "MC75 Imperial Refit"
+					creator = MON
+				}
+				create_ship = {
+					type = ship_hull_mc75
+					equipment_variant = "MC75 Imperial Refit"
+					creator = MON
+				}
+				create_ship = {
+					type = ship_hull_mc75
+					equipment_variant = "MC75 Imperial Refit"
+					creator = MON
+				}
 			}
 			custom_effect_tooltip = MON_mc75_locked_tt
 		}
@@ -791,6 +847,18 @@ focus_tree = {
 		completion_reward = {
 			add_resource = { type = steel amount = 16 state = 9 }
 			add_resource = { type = chromium amount = 10 state = 9 }
+			random_owned_controlled_state = {
+				limit = {
+					is_core_of = MON
+					NOT = { state = 239 }
+				}
+				add_extra_state_shared_building_slots = 2
+				add_building_construction = {
+					type = industrial_complex
+					level = 2
+					instant_build = yes
+				}
+			}
 		}
 	}
 
@@ -890,6 +958,18 @@ focus_tree = {
 					instant_build = yes
 				}
 			}
+			random_owned_controlled_state = {
+				limit = {
+					is_core_of = MON
+					NOT = { state = 239 }
+				}
+				add_extra_state_shared_building_slots = 2
+				add_building_construction = {
+					type = industrial_complex
+					level = 2
+					instant_build = yes
+				}
+			}
 			add_equipment_to_stockpile = { type = convoy amount = 40 producer = MON }
 		}
 	}
@@ -926,7 +1006,7 @@ focus_tree = {
 				limit = { has_dlc = "By Blood Alone" }
 				add_equipment_to_stockpile = {
 					type = small_plane_airframe_1
-					amount = 80
+					amount = 300
 					producer = MON
 					variant_name = "TIE Fighter"
 				}
@@ -934,7 +1014,7 @@ focus_tree = {
 			else = {
 				add_equipment_to_stockpile = {
 					type = fighter_equipment_1
-					amount = 80
+					amount = 300
 					producer = MON
 				}
 			}
@@ -957,7 +1037,7 @@ focus_tree = {
 				limit = { has_dlc = "By Blood Alone" }
 				add_equipment_to_stockpile = {
 					type = small_plane_airframe_1
-					amount = 60
+					amount = 300
 					producer = MON
 					variant_name = "TIE Fighter"
 				}
@@ -965,7 +1045,7 @@ focus_tree = {
 			else = {
 				add_equipment_to_stockpile = {
 					type = fighter_equipment_1
-					amount = 60
+					amount = 300
 					producer = MON
 				}
 			}
@@ -1202,6 +1282,19 @@ focus_tree = {
 					instant_build = yes
 				}
 			}
+			random_owned_controlled_state = {
+				limit = {
+					is_core_of = MON
+					NOT = { state = 239 }
+					is_coastal = yes
+				}
+				add_extra_state_shared_building_slots = 2
+				add_building_construction = {
+					type = dockyard
+					level = 2
+					instant_build = yes
+				}
+			}
 			add_political_power = 75
 		}
 	}
@@ -1299,7 +1392,7 @@ focus_tree = {
 				create_unit = {
 					division = "name = \"Dac Stormtrooper Legion\" division_template = \"Dac Stormtrooper Legion\" start_experience_factor = 0.2 start_equipment_factor = 1.0"
 					owner = MON
-					count = 3
+					count = 10
 				}
 			}
 		}
@@ -1328,10 +1421,10 @@ focus_tree = {
 					is_core_of = MON
 					NOT = { state = 239 }
 				}
-				add_extra_state_shared_building_slots = 2
+				add_extra_state_shared_building_slots = 3
 				add_building_construction = {
 					type = industrial_complex
-					level = 2
+					level = 3
 					instant_build = yes
 				}
 			}
@@ -1340,10 +1433,10 @@ focus_tree = {
 					is_core_of = MON
 					NOT = { state = 239 }
 				}
-				add_extra_state_shared_building_slots = 1
+				add_extra_state_shared_building_slots = 3
 				add_building_construction = {
 					type = industrial_complex
-					level = 1
+					level = 3
 					instant_build = yes
 				}
 			}
@@ -1410,10 +1503,23 @@ focus_tree = {
 					NOT = { state = 239 }
 					is_coastal = yes
 				}
-				add_extra_state_shared_building_slots = 1
+				add_extra_state_shared_building_slots = 2
 				add_building_construction = {
 					type = dockyard
-					level = 1
+					level = 2
+					instant_build = yes
+				}
+			}
+			random_owned_controlled_state = {
+				limit = {
+					is_core_of = MON
+					NOT = { state = 239 }
+					is_coastal = yes
+				}
+				add_extra_state_shared_building_slots = 2
+				add_building_construction = {
+					type = dockyard
+					level = 2
 					instant_build = yes
 				}
 			}
@@ -1641,9 +1747,29 @@ focus_tree = {
 					equipment_variant = "Imperial Class"
 					creator = MON
 				}
+				create_ship = {
+					type = ship_hull_heavy_2
+					equipment_variant = "Imperial Class"
+					creator = MON
+				}
+				create_ship = {
+					type = ship_hull_heavy_2
+					equipment_variant = "Imperial Class"
+					creator = MON
+				}
 			}
 			if = {
 				limit = { has_dlc = "Man the Guns" }
+				create_ship = {
+					type = ship_hull_cruiser_2
+					equipment_variant = "Arquitens Class"
+					creator = MON
+				}
+				create_ship = {
+					type = ship_hull_cruiser_2
+					equipment_variant = "Arquitens Class"
+					creator = MON
+				}
 				create_ship = {
 					type = ship_hull_cruiser_2
 					equipment_variant = "Arquitens Class"
@@ -1787,10 +1913,26 @@ focus_tree = {
 					instant_build = yes
 				}
 			}
+			random_owned_controlled_state = {
+				limit = {
+					is_core_of = MON
+					NOT = { state = 239 }
+				}
+				add_extra_state_shared_building_slots = 2
+				add_building_construction = {
+					type = arms_factory
+					level = 2
+					instant_build = yes
+				}
+			}
 			add_political_power = 50
 			if = {
 				limit = { country_exists = ORA }
-				ORA = { add_equipment_to_stockpile = { type = infantry_equipment amount = 2000 producer = MON } }
+				custom_effect_tooltip = MON_arsenal_of_the_rim_tt
+				ORA = {
+					set_country_flag = MON_arsenal_factories
+					add_offsite_building = { type = arms_factory level = 6 }
+				}
 			}
 		}
 	}
@@ -1860,6 +2002,8 @@ focus_tree = {
 					traits = { }
 				}
 			}
+			add_stability = 0.05
+			add_political_power = 75
 			set_power_balance = {
 				id = MON_ambition_balance
 				left_side = MON_obedience_side
@@ -1888,8 +2032,20 @@ focus_tree = {
 					tooltip_side = MON_ambition_side
 				}
 			}
-			add_resource = { type = steel amount = 14 state = 10 }
-			add_resource = { type = tungsten amount = 10 state = 10 }
+			add_resource = { type = steel amount = 20 state = 10 }
+			add_resource = { type = tungsten amount = 14 state = 10 }
+			random_owned_controlled_state = {
+				limit = {
+					is_core_of = MON
+					NOT = { state = 239 }
+				}
+				add_extra_state_shared_building_slots = 2
+				add_building_construction = {
+					type = industrial_complex
+					level = 2
+					instant_build = yes
+				}
+			}
 		}
 	}
 
@@ -1969,7 +2125,7 @@ focus_tree = {
 					days = 56
 				}
 			}
-			add_political_power = 100
+			add_political_power = 150
 			custom_effect_tooltip = MON_quarren_advisors_tt
 		}
 	}
@@ -2031,7 +2187,7 @@ focus_tree = {
 				create_unit = {
 					division = "name = \"Quarren Legion\" division_template = \"Quarren Legion\" start_experience_factor = 0.2 start_equipment_factor = 1.0"
 					owner = MON
-					count = 4
+					count = 8
 				}
 			}
 		}
@@ -2099,6 +2255,62 @@ focus_tree = {
 					equipment_variant = "Quarren Raider"
 					creator = MON
 				}
+				create_ship = {
+					type = ship_hull_submarine_1
+					equipment_variant = "Quarren Raider"
+					creator = MON
+				}
+				create_ship = {
+					type = ship_hull_submarine_1
+					equipment_variant = "Quarren Raider"
+					creator = MON
+				}
+				create_ship = {
+					type = ship_hull_submarine_1
+					equipment_variant = "Quarren Raider"
+					creator = MON
+				}
+			}
+			if = {
+				limit = { has_dlc = "Man the Guns" }
+				create_equipment_variant = {
+					name = "Quarren Corvette"
+					type = ship_hull_light_2
+					allow_without_tech = yes
+					modules = {
+						fixed_ship_battery_slot = ship_light_battery_2
+						fixed_ship_anti_air_slot = ship_anti_air_1
+						fixed_ship_fire_control_system_slot = ship_fire_control_system_0
+						fixed_ship_radar_slot = ship_sonar_1
+						fixed_ship_engine_slot = light_ship_engine_2
+						fixed_ship_torpedo_slot = ship_torpedo_1
+						mid_1_custom_slot = ship_torpedo_1
+						rear_1_custom_slot = ship_depth_charge_1
+					}
+				}
+			}
+			if = {
+				limit = { has_dlc = "Man the Guns" }
+				create_ship = {
+					type = ship_hull_light_2
+					equipment_variant = "Quarren Corvette"
+					creator = MON
+				}
+				create_ship = {
+					type = ship_hull_light_2
+					equipment_variant = "Quarren Corvette"
+					creator = MON
+				}
+				create_ship = {
+					type = ship_hull_light_2
+					equipment_variant = "Quarren Corvette"
+					creator = MON
+				}
+				create_ship = {
+					type = ship_hull_light_2
+					equipment_variant = "Quarren Corvette"
+					creator = MON
+				}
 			}
 		}
 	}
@@ -2126,10 +2338,10 @@ focus_tree = {
 					is_core_of = MON
 					NOT = { state = 239 }
 				}
-				add_extra_state_shared_building_slots = 2
+				add_extra_state_shared_building_slots = 3
 				add_building_construction = {
 					type = arms_factory
-					level = 2
+					level = 3
 					instant_build = yes
 				}
 			}
@@ -2138,10 +2350,10 @@ focus_tree = {
 					is_core_of = MON
 					NOT = { state = 239 }
 				}
-				add_extra_state_shared_building_slots = 1
+				add_extra_state_shared_building_slots = 3
 				add_building_construction = {
 					type = arms_factory
-					level = 1
+					level = 3
 					instant_build = yes
 				}
 			}
@@ -2219,6 +2431,18 @@ focus_tree = {
 			7 = { add_extra_state_shared_building_slots = 3 }
 			9 = { add_extra_state_shared_building_slots = 3 }
 			10 = { add_extra_state_shared_building_slots = 3 }
+			random_owned_controlled_state = {
+				limit = {
+					is_core_of = MON
+					NOT = { state = 239 }
+				}
+				add_extra_state_shared_building_slots = 3
+				add_building_construction = {
+					type = industrial_complex
+					level = 3
+					instant_build = yes
+				}
+			}
 			random_owned_controlled_state = {
 				limit = {
 					is_core_of = MON
@@ -2323,6 +2547,21 @@ focus_tree = {
 					equipment_variant = "Quarren Raider"
 					creator = MON
 				}
+				create_ship = {
+					type = ship_hull_submarine_1
+					equipment_variant = "Quarren Raider"
+					creator = MON
+				}
+				create_ship = {
+					type = ship_hull_submarine_1
+					equipment_variant = "Quarren Raider"
+					creator = MON
+				}
+				create_ship = {
+					type = ship_hull_submarine_1
+					equipment_variant = "Quarren Raider"
+					creator = MON
+				}
 			}
 		}
 	}
@@ -2351,10 +2590,10 @@ focus_tree = {
 					NOT = { state = 239 }
 					is_coastal = yes
 				}
-				add_extra_state_shared_building_slots = 2
+				add_extra_state_shared_building_slots = 3
 				add_building_construction = {
 					type = dockyard
-					level = 2
+					level = 3
 					instant_build = yes
 				}
 			}
@@ -2364,10 +2603,10 @@ focus_tree = {
 					NOT = { state = 239 }
 					is_coastal = yes
 				}
-				add_extra_state_shared_building_slots = 2
+				add_extra_state_shared_building_slots = 3
 				add_building_construction = {
 					type = dockyard
-					level = 2
+					level = 3
 					instant_build = yes
 				}
 			}
@@ -2407,7 +2646,7 @@ focus_tree = {
 				}
 			}
 			add_stability = 0.1
-			add_manpower = 40000
+			add_manpower = 80000
 		}
 	}
 
@@ -2465,7 +2704,7 @@ focus_tree = {
 				create_unit = {
 					division = "name = \"Dac Seatroopers\" division_template = \"Dac Seatroopers\" start_experience_factor = 0.2 start_equipment_factor = 1.0"
 					owner = MON
-					count = 2
+					count = 4
 				}
 			}
 			add_ideas = MON_black_tide
@@ -2494,7 +2733,7 @@ focus_tree = {
 			7 = {
 				add_building_construction = {
 					type = coastal_bunker
-					level = 1
+					level = 2
 					instant_build = yes
 					province = 1143
 				}
@@ -2502,7 +2741,7 @@ focus_tree = {
 			9 = {
 				add_building_construction = {
 					type = coastal_bunker
-					level = 1
+					level = 2
 					instant_build = yes
 					province = 371
 				}
@@ -2510,7 +2749,7 @@ focus_tree = {
 			11 = {
 				add_building_construction = {
 					type = coastal_bunker
-					level = 1
+					level = 2
 					instant_build = yes
 					province = 514
 				}
