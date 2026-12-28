@@ -1,6 +1,7 @@
 equipments = {
 	
 	ship_hull_dreadnought = {
+		naval_dominance_factor = 400
 		year = 981
 
 		is_archetype = yes
@@ -125,6 +126,7 @@ equipments = {
 	}
 	
 	ship_hull_dreadnought_1 = {
+		naval_dominance_factor = 500
 		year = 999
 
 		archetype = ship_hull_dreadnought

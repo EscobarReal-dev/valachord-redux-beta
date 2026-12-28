@@ -1,6 +1,7 @@
 equipments = {
 
 	ship_hull_capital_carrier = {
+		naval_dominance_factor = 300
 		year = 981
 		
 		is_archetype = yes
@@ -126,6 +127,7 @@ equipments = {
 	}
 	
 	ship_hull_liberation = {
+		naval_dominance_factor = 350
 		year = 981
 		visual_level = 0
 		archetype = ship_hull_capital_carrier

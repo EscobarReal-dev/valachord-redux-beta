@@ -1,6 +1,7 @@
 equipments = {
 
 	ship_hull_heavy = {
+		naval_dominance_factor = 300
 		year = 981
 
 		is_archetype = yes
@@ -438,6 +439,7 @@ equipments = {
 	}
 
 	ship_hull_heavy_3 = {
+		naval_dominance_factor = 375
 		year = 999
 
 		archetype = ship_hull_heavy
@@ -507,6 +509,7 @@ equipments = {
 	#same as ship_hull_heavy_3, but lore-wise would be just a different hull, its just semantics
 	#used for rebel dauntless
 	ship_hull_heavy_3_2 = {
+		naval_dominance_factor = 375
 		year = 999
 
 		archetype = ship_hull_heavy
@@ -716,6 +719,7 @@ equipments = {
 	}
 
 	ship_hull_super_heavy_1 = {
+		naval_dominance_factor = 400
 		year = 999
 
 		archetype = ship_hull_heavy

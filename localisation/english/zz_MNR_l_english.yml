@@ -141,3 +141,4 @@
  MNR_quarren_host_desc:0 "The Quarren fight alone, and they fight on the ground. Most Mon Calamari refuse to serve under them, and Ackbar has left."
  MNR_mon_calamari_armada:0 "The King's Armada"
  MNR_mon_calamari_armada_desc:0 "The shipyards answer to the crown and the crown wants warships. The Quarren no longer enlist, and Ackbar has left."
+ MNR_mon_calamari_fleet_tt:0 "The following ships join the §HReserve Fleet§!:\n §H10§! MC75 Shielded Star Cruisers\n §H5§! Dreadnought Class cruisers\n §H10§! MC30 Light Cruisers\n §H45§! Hammerhead Corvettes"

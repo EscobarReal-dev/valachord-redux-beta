@@ -1,0 +1,36 @@
+# create_ship ignora "amount" nesta versao do jogo, entao cada nave e criada numa volta do laco.
+# MNR_ships_owned (temporaria): quantas de cada tipo ja foram entregues
+MNR_create_mon_calamari_fleet = {
+	for_loop_effect = {
+		start = MNR_ships_owned
+		end = 10
+		create_ship = {
+			type = ship_hull_mc75
+			equipment_variant = "MC75 Shielded Star Cruiser"
+		}
+	}
+	for_loop_effect = {
+		start = MNR_ships_owned
+		end = 5
+		create_ship = {
+			type = ship_hull_cruiser_2
+			equipment_variant = "Dreadnought Class"
+		}
+	}
+	for_loop_effect = {
+		start = MNR_ships_owned
+		end = 10
+		create_ship = {
+			type = ship_hull_cruiser_2
+			equipment_variant = "MC30 Light Cruiser"
+		}
+	}
+	for_loop_effect = {
+		start = MNR_ships_owned
+		end = 45
+		create_ship = {
+			type = ship_hull_light_2
+			equipment_variant = "Hammerhead Corvette"
+		}
+	}
+}

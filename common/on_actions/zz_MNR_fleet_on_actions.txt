@@ -1,0 +1,16 @@
+on_actions = {
+	# partidas em que o foco da frota terminou antes da correcao: entrega as naves que faltaram (veio 1 de cada tipo)
+	on_daily_MNR = {
+		effect = {
+			if = {
+				limit = {
+					has_completed_focus = MNR_mon_calamari_fleet
+					NOT = { has_country_flag = MNR_fleet_delivered }
+				}
+				set_country_flag = MNR_fleet_delivered
+				set_temp_variable = { MNR_ships_owned = 1 }
+				MNR_create_mon_calamari_fleet = yes
+			}
+		}
+	}
+}

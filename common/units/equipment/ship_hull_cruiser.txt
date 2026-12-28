@@ -1,6 +1,7 @@
 equipments = {
 
 	ship_hull_cruiser = {
+		naval_dominance_factor = 100
 		year = 981
 
 		is_archetype = yes
@@ -209,6 +210,7 @@ equipments = {
 	}
 
 	ship_hull_cruiser_3 = {
+		naval_dominance_factor = 130
 		year = 999
 		visual_level = 2
 		archetype = ship_hull_cruiser
@@ -294,6 +296,7 @@ equipments = {
 	}
 
 	ship_hull_cruiser_4 = {
+		naval_dominance_factor = 150
 		year = 1003
 		visual_level = 3
 		archetype = ship_hull_cruiser

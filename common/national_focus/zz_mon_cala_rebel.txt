@@ -336,25 +336,11 @@ focus_tree = {
 					rear_1_custom_slot = empty
 				}
 			}
-			create_ship = {
-				type = ship_hull_mc75
-				equipment_variant = "MC75 Shielded Star Cruiser"
-				amount = 10
-			}
-			create_ship = {
-				type = ship_hull_cruiser_2
-				equipment_variant = "Dreadnought Class"
-				amount = 5
-			}
-			create_ship = {
-				type = ship_hull_cruiser_2
-				equipment_variant = "MC30 Light Cruiser"
-				amount = 10
-			}
-			create_ship = {
-				type = ship_hull_light_2
-				equipment_variant = "Hammerhead Corvette"
-				amount = 45
+			custom_effect_tooltip = MNR_mon_calamari_fleet_tt
+			hidden_effect = {
+				set_country_flag = MNR_fleet_delivered
+				set_temp_variable = { MNR_ships_owned = 0 }
+				MNR_create_mon_calamari_fleet = yes
 			}
 			custom_effect_tooltip = MNR_mc75_locked_tt
 		}
@@ -737,9 +723,40 @@ focus_tree = {
 				uses = 2
 				category = naval_doctrine
 			}
-			recruit_character = MNR_ragab
-			recruit_character = MNR_tessik_varr
-			recruit_character = MNR_orlo_semm
+			# recrutados na historia; so partidas antigas precisam recrutar aqui
+			if = {
+				limit = { NOT = { has_character = MNR_ragab } }
+				recruit_character = MNR_ragab
+				recruit_character = MNR_tessik_varr
+				recruit_character = MNR_orlo_semm
+			}
+			add_naval_commander_role = {
+				character = MNR_ragab
+				traits = { battleship_adherent superior_tactician }
+				skill = 4
+				attack_skill = 4
+				defense_skill = 3
+				maneuvering_skill = 3
+				coordination_skill = 3
+			}
+			add_naval_commander_role = {
+				character = MNR_tessik_varr
+				traits = { seawolf blockade_runner }
+				skill = 3
+				attack_skill = 4
+				defense_skill = 2
+				maneuvering_skill = 3
+				coordination_skill = 2
+			}
+			add_naval_commander_role = {
+				character = MNR_orlo_semm
+				traits = { destroyer_leader fleet_protector }
+				skill = 2
+				attack_skill = 2
+				defense_skill = 3
+				maneuvering_skill = 2
+				coordination_skill = 2
+			}
 		}
 	}
 

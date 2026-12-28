@@ -1,6 +1,7 @@
 # casco unico da Mon Cala rebelde, liberado por MNR_the_viscount
 equipments = {
 	ship_hull_viscount = {
+		naval_dominance_factor = 500
 		year = 999
 
 		archetype = ship_hull_heavy

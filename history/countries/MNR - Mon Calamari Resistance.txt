@@ -280,6 +280,10 @@ recruit_character = MNR_orrun_desh
 recruit_character = MNR_verrack
 recruit_character = MNR_perit
 recruit_character = MNR_onoma
+# viram almirantes no foco MNR_naval_academy
+recruit_character = MNR_ragab
+recruit_character = MNR_tessik_varr
+recruit_character = MNR_orlo_semm
 # vira lider no foco MNR_mon_calamari_rule
 recruit_character = MNR_king_lee_char_ruler
 

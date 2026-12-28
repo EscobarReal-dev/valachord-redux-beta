@@ -158,20 +158,13 @@ characters = {
 				small = "gfx/interface/ideas/MON/Minister_MNR_Ragab.png"
 			}
 		}
-		navy_leader = {
-			traits = { battleship_adherent superior_tactician }
-			skill = 4
-			attack_skill = 4
-			defense_skill = 3
-			maneuvering_skill = 3
-			coordination_skill = 3
-		}
 		advisor = {
 			slot = navy_chief
 			idea_token = MNR_ragab_navy_chief
 			ledger = navy
 			cost = 150
 			allowed = { original_tag = MNR }
+			visible = { has_completed_focus = MNR_naval_academy }
 			traits = { navy_chief_decisive_battle_2 }
 			ai_will_do = { factor = 1 }
 		}
@@ -184,20 +177,13 @@ characters = {
 				small = "gfx/interface/ideas/Minister_Generic_Quarren_Scum_2.png"
 			}
 		}
-		navy_leader = {
-			traits = { seawolf blockade_runner }
-			skill = 3
-			attack_skill = 4
-			defense_skill = 2
-			maneuvering_skill = 3
-			coordination_skill = 2
-		}
 		advisor = {
 			slot = navy_chief
 			idea_token = MNR_tessik_varr_navy_chief
 			ledger = navy
 			cost = 150
 			allowed = { original_tag = MNR }
+			visible = { has_completed_focus = MNR_naval_academy }
 			traits = { navy_chief_commerce_raiding_2 }
 			ai_will_do = { factor = 1 }
 		}
@@ -210,20 +196,13 @@ characters = {
 				small = "gfx/interface/ideas/Minister_Generic_Calamari_4.png"
 			}
 		}
-		navy_leader = {
-			traits = { destroyer_leader fleet_protector }
-			skill = 2
-			attack_skill = 2
-			defense_skill = 3
-			maneuvering_skill = 2
-			coordination_skill = 2
-		}
 		advisor = {
 			slot = high_command
 			idea_token = MNR_orlo_semm_high_command
 			ledger = navy
 			cost = 100
 			allowed = { original_tag = MNR }
+			visible = { has_completed_focus = MNR_naval_academy }
 			traits = { navy_screen_2 }
 			ai_will_do = { factor = 1 }
 		}
