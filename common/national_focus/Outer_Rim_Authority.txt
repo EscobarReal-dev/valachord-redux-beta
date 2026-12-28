@@ -2015,6 +2015,7 @@ focus = {
 		}
 		completion_reward = {
 			custom_effect_tooltip = ORA_jerec_joins_tt
+			custom_effect_tooltip = ORA_sariss_joins_tt
 			hidden_effect = {
 				add_corps_commander_role = {
 					character = ORA_jerec
@@ -2024,6 +2025,15 @@ focus = {
 					defense_skill = 3
 					planning_skill = 3
 					logistics_skill = 5
+				}
+				add_corps_commander_role = {
+					character = ORA_sariss
+					traits = { force_sensitive red_lightsaber }
+					skill = 2
+					attack_skill = 3
+					defense_skill = 3
+					planning_skill = 1
+					logistics_skill = 2
 				}
 			}
 		}

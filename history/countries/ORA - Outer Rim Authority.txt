@@ -142,6 +142,7 @@ recruit_character = ORA_zel_johans
 recruit_character = ORA_hurst_romodi
 # recebem a patente de general nos focos High Inquisitor e Tarkin's Officers
 recruit_character = ORA_jerec
+recruit_character = ORA_sariss
 recruit_character = ORA_kohl_seerdon
 
 #advisors
