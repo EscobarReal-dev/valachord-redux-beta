@@ -1559,7 +1559,7 @@ focus = {
 					instant_build = yes
 				}
 			}
-			add_ideas = ORA_velcar_idea
+			add_ideas = ORA_pentastar_economy_1
 		}
 	}
 	focus = {
@@ -1646,7 +1646,16 @@ focus = {
 					instant_build = yes
 				}
 			}
-			add_ideas = ORA_corporate_partners_idea
+			if = {
+				limit = { has_idea = ORA_pentastar_economy_1 }
+				swap_ideas = {
+					remove_idea = ORA_pentastar_economy_1
+					add_idea = ORA_pentastar_economy_2
+				}
+			}
+			else = {
+				add_ideas = ORA_pentastar_economy_2
+			}
 		}
 	}
 	focus = {
@@ -1758,7 +1767,16 @@ focus = {
 		search_filters = { FOCUS_FILTER_INDUSTRY }
 		prerequisite = { focus = ORA_corporate_partners }
 		completion_reward = {
-			add_ideas = ORA_pentastar_currency_idea
+			if = {
+				limit = { has_idea = ORA_pentastar_economy_2 }
+				swap_ideas = {
+					remove_idea = ORA_pentastar_economy_2
+					add_idea = ORA_pentastar_economy_3
+				}
+			}
+			else = {
+				add_ideas = ORA_pentastar_economy_3
+			}
 		}
 	}
 	focus = {
@@ -1832,7 +1850,16 @@ focus = {
 					instant_build = yes
 				}
 			}
-			add_ideas = ORA_self_sufficient_worlds_idea
+			if = {
+				limit = { has_idea = ORA_pentastar_economy_3 }
+				swap_ideas = {
+					remove_idea = ORA_pentastar_economy_3
+					add_idea = ORA_pentastar_economy_4
+				}
+			}
+			else = {
+				add_ideas = ORA_pentastar_economy_4
+			}
 		}
 	}
 	focus = {
@@ -1867,14 +1894,14 @@ focus = {
 				}
 			}
 			if = {
-				limit = { has_idea = ORA_velcar_idea }
+				limit = { has_idea = ORA_pentastar_economy_4 }
 				swap_ideas = {
-					remove_idea = ORA_velcar_idea
-					add_idea = ORA_entralla_route_idea
+					remove_idea = ORA_pentastar_economy_4
+					add_idea = ORA_pentastar_economy_5
 				}
 			}
 			else = {
-				add_ideas = ORA_entralla_route_idea
+				add_ideas = ORA_pentastar_economy_5
 			}
 		}
 	}

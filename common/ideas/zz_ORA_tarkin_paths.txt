@@ -22,15 +22,6 @@ ideas = {
 				army_org_factor = 0.10
 			}
 		}
-		ORA_velcar_idea = {
-			allowed = { always = no }
-			allowed_civil_war = { always = yes }
-			removal_cost = -1
-			picture = trade_federation
-			modifier = {
-				consumer_goods_factor = -0.05
-			}
-		}
 		ORA_pentastar_patrol_idea = {
 			allowed = { always = no }
 			allowed_civil_war = { always = yes }
@@ -38,15 +29,6 @@ ideas = {
 			picture = stormtrooper_legions
 			modifier = {
 				army_defence_factor = 0.10
-			}
-		}
-		ORA_corporate_partners_idea = {
-			allowed = { always = no }
-			allowed_civil_war = { always = yes }
-			removal_cost = -1
-			picture = generic_factory_imperial
-			modifier = {
-				industrial_capacity_factory = 0.10
 			}
 		}
 		ORA_enforcers_of_order_idea = {
@@ -57,36 +39,6 @@ ideas = {
 			modifier = {
 				stability_factor = 0.10
 				resistance_growth_on_our_occupied_states = -0.15
-			}
-		}
-		ORA_pentastar_currency_idea = {
-			allowed = { always = no }
-			allowed_civil_war = { always = yes }
-			removal_cost = -1
-			picture = trade_federation
-			modifier = {
-				production_speed_buildings_factor = 0.10
-				political_power_factor = 0.05
-			}
-		}
-		ORA_self_sufficient_worlds_idea = {
-			allowed = { always = no }
-			allowed_civil_war = { always = yes }
-			removal_cost = -1
-			picture = generic_factory_imperial
-			modifier = {
-				local_resources_factor = 0.10
-				industrial_capacity_factory = 0.05
-			}
-		}
-		ORA_entralla_route_idea = {
-			allowed = { always = no }
-			allowed_civil_war = { always = yes }
-			removal_cost = -1
-			picture = trade_federation
-			modifier = {
-				consumer_goods_factor = -0.10
-				trade_opinion_factor = 0.10
 			}
 		}
 		ORA_reinforced_protectorate = {
@@ -108,6 +60,67 @@ ideas = {
 			modifier = {
 				army_attack_factor = 0.05
 				army_morale_factor = 0.10
+			}
+		}
+		# economia da Pentastar: um espirito so, que sobe de nivel com Velcar, Corporate Partners, Common Currency, Self-Sufficient e Entralla
+		ORA_pentastar_economy_1 = {
+			allowed = { always = no }
+			allowed_civil_war = { always = yes }
+			removal_cost = -1
+			picture = trade_federation
+			modifier = {
+				consumer_goods_factor = -0.05
+				political_power_factor = 0.05
+			}
+		}
+		ORA_pentastar_economy_2 = {
+			allowed = { always = no }
+			allowed_civil_war = { always = yes }
+			removal_cost = -1
+			picture = trade_federation
+			modifier = {
+				consumer_goods_factor = -0.05
+				political_power_factor = 0.05
+				industrial_capacity_factory = 0.10
+			}
+		}
+		ORA_pentastar_economy_3 = {
+			allowed = { always = no }
+			allowed_civil_war = { always = yes }
+			removal_cost = -1
+			picture = trade_federation
+			modifier = {
+				consumer_goods_factor = -0.08
+				political_power_factor = 0.10
+				industrial_capacity_factory = 0.10
+				production_speed_buildings_factor = 0.10
+			}
+		}
+		ORA_pentastar_economy_4 = {
+			allowed = { always = no }
+			allowed_civil_war = { always = yes }
+			removal_cost = -1
+			picture = trade_federation
+			modifier = {
+				consumer_goods_factor = -0.10
+				political_power_factor = 0.10
+				industrial_capacity_factory = 0.15
+				production_speed_buildings_factor = 0.10
+				local_resources_factor = 0.10
+			}
+		}
+		ORA_pentastar_economy_5 = {
+			allowed = { always = no }
+			allowed_civil_war = { always = yes }
+			removal_cost = -1
+			picture = trade_federation
+			modifier = {
+				consumer_goods_factor = -0.15
+				political_power_factor = 0.15
+				industrial_capacity_factory = 0.15
+				production_speed_buildings_factor = 0.10
+				local_resources_factor = 0.10
+				trade_opinion_factor = 0.10
 			}
 		}
 	}
