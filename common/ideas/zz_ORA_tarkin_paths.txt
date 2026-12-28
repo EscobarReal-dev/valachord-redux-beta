@@ -59,14 +59,34 @@ ideas = {
 				resistance_growth_on_our_occupied_states = -0.15
 			}
 		}
-		ORA_pentastar_partner = {
+		ORA_pentastar_currency_idea = {
 			allowed = { always = no }
 			allowed_civil_war = { always = yes }
 			removal_cost = -1
-			picture = imperial_officer_salute
+			picture = trade_federation
 			modifier = {
-				industrial_capacity_factory = 0.05
+				production_speed_buildings_factor = 0.10
 				political_power_factor = 0.05
+			}
+		}
+		ORA_self_sufficient_worlds_idea = {
+			allowed = { always = no }
+			allowed_civil_war = { always = yes }
+			removal_cost = -1
+			picture = generic_factory_imperial
+			modifier = {
+				local_resources_factor = 0.10
+				industrial_capacity_factory = 0.05
+			}
+		}
+		ORA_entralla_route_idea = {
+			allowed = { always = no }
+			allowed_civil_war = { always = yes }
+			removal_cost = -1
+			picture = trade_federation
+			modifier = {
+				consumer_goods_factor = -0.10
+				trade_opinion_factor = 0.10
 			}
 		}
 	}
