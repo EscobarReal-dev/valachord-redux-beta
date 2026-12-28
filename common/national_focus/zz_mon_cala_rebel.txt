@@ -785,18 +785,8 @@ focus_tree = {
 		prerequisite = { focus = MNR_naval_academy }
 		ai_will_do = { factor = 5 }
 		completion_reward = {
-			random_owned_controlled_state = {
-				limit = {
-					is_core_of = MNR
-					NOT = { state = 239 }
-					air_facility < 1
-					land_facility < 1
-					naval_facility < 1
-				}
-				construct_building_in_random_province = {
-					air_facility = 1
-				}
-			}
+			set_country_flag = MNR_hangars_built
+			MNR_build_air_facility = yes
 			add_tech_bonus = {
 				name = MNR_starfighter_hangars
 				bonus = 1.0

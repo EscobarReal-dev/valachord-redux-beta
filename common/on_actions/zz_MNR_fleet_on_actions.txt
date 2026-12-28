@@ -11,6 +11,14 @@ on_actions = {
 				set_temp_variable = { MNR_ships_owned = 1 }
 				MNR_create_mon_calamari_fleet = yes
 			}
+			if = {
+				limit = {
+					has_completed_focus = MNR_starfighter_hangars
+					NOT = { has_country_flag = MNR_hangars_built }
+				}
+				set_country_flag = MNR_hangars_built
+				MNR_build_air_facility = yes
+			}
 		}
 	}
 }
