@@ -52,7 +52,10 @@ focus_tree = {
 			}
 			# a Outer Rim decide se entrega o Tarkin (events\ora_tarkin.txt)
 			if = {
-				limit = { country_exists = ORA }
+				limit = {
+					country_exists = ORA
+					ORA = { NOT = { has_country_flag = ORA_tarkin_summoned } }
+				}
 				custom_effect_tooltip = EMP_ask_for_tarkin_tt
 				hidden_effect = {
 					ORA = { country_event = { id = ora_tarkin.1 } }

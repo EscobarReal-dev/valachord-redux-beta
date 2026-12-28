@@ -103,3 +103,67 @@ country_event = {
 		name = ora_tarkin.3.a
 	}
 }
+
+# Impending Doom: o Imperador chama o Tarkin
+country_event = {
+	id = ora_tarkin.4
+	title = ora_tarkin.4.t
+	desc = {
+		text = ora_tarkin.4.d
+		trigger = { has_country_leader = { character = ORA_wilhuff_tarkin ruling_only = yes } }
+	}
+	desc = {
+		text = ora_tarkin.4.d2
+		trigger = { NOT = { has_country_leader = { character = ORA_wilhuff_tarkin ruling_only = yes } } }
+	}
+	picture = GFX_report_event_generic_two_imperials
+
+	is_triggered_only = yes
+	fire_only_once = yes
+
+	option = {
+		name = ora_tarkin.4.a
+		trigger = { has_country_leader = { character = ORA_wilhuff_tarkin ruling_only = yes } }
+		custom_effect_tooltip = ORA_send_tarkin_tt
+		custom_effect_tooltip = ORA_kaine_leads_tt
+		hidden_effect = { ORA_send_tarkin_to_empire = yes }
+	}
+	# o Tarkin ja nao governa a Outer Rim
+	option = {
+		name = ora_tarkin.4.b
+		trigger = { NOT = { has_country_leader = { character = ORA_wilhuff_tarkin ruling_only = yes } } }
+		add_war_support = 0.05
+	}
+}
+
+# Success of the Tarkin Doctrine: o Imperador chama o Tarkin
+country_event = {
+	id = ora_tarkin.5
+	title = ora_tarkin.5.t
+	desc = {
+		text = ora_tarkin.5.d
+		trigger = { has_country_leader = { character = ORA_wilhuff_tarkin ruling_only = yes } }
+	}
+	desc = {
+		text = ora_tarkin.5.d2
+		trigger = { NOT = { has_country_leader = { character = ORA_wilhuff_tarkin ruling_only = yes } } }
+	}
+	picture = GFX_report_event_generic_two_imperials
+
+	is_triggered_only = yes
+	fire_only_once = yes
+
+	option = {
+		name = ora_tarkin.5.a
+		trigger = { has_country_leader = { character = ORA_wilhuff_tarkin ruling_only = yes } }
+		custom_effect_tooltip = ORA_send_tarkin_tt
+		custom_effect_tooltip = ORA_kaine_leads_tt
+		hidden_effect = { ORA_send_tarkin_to_empire = yes }
+	}
+	# o Tarkin ja nao governa a Outer Rim
+	option = {
+		name = ora_tarkin.5.b
+		trigger = { NOT = { has_country_leader = { character = ORA_wilhuff_tarkin ruling_only = yes } } }
+		add_war_support = 0.05
+	}
+}

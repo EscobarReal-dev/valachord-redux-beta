@@ -1,0 +1,20 @@
+# Tarkin vai para o Imperio e o Kaine assume a Outer Rim (eventos ora_tarkin.4 e .5)
+ORA_send_tarkin_to_empire = {
+	set_country_flag = ORA_tarkin_summoned
+	retire_character = ORA_wilhuff_tarkin
+	add_country_leader_role = {
+		character = ORA_ardus_kaine
+		promote_leader = yes
+		country_leader = {
+			ideology = tarkin_doctrine
+			traits = {  }
+		}
+	}
+	if = {
+		limit = { country_exists = EMP }
+		EMP = {
+			promote_character = EMP_wilhuff_tarkin
+			country_event = { id = ora_tarkin.2 }
+		}
+	}
+}

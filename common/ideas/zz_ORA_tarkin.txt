@@ -1,5 +1,17 @@
 ideas = {
 	country = {
+		# Tarkin Doctrine sem a penalidade de estabilidade
+		ORA_tarkin_doctrine_proven = {
+			allowed = { always = no }
+			allowed_civil_war = { always = yes }
+			removal_cost = -1
+			picture = tarkin_doctrine
+			modifier = {
+				war_support_factor = 0.20
+				army_morale_factor = 0.10
+				army_org_factor = 0.05
+			}
+		}
 		ORA_kdy_shipyards_idea = {
 			allowed = { always = no }
 			allowed_civil_war = { always = yes }

@@ -585,19 +585,58 @@ focus = {
 	}
 	focus = {
 		id = ORA_impending_doom
-		icon = GFX_goal_expand_tarkin_doctrine
-		x = 4
+		icon = GFX_goal_terminate_tarkin_doct
+		x = 3
 		y = 7
-		cost = 8
-		search_filters = { FOCUS_FILTER_WAR_SUPPORT }
+		cost = 5
+		search_filters = { FOCUS_FILTER_POLITICAL }
 		prerequisite = { focus = ORA_recruit_core_officers focus = ORA_enlist_alien_mercenaries }
+		mutually_exclusive = { focus = ORA_tarkin_doctrine_success }
+		cancel_if_invalid = no
+		available = {
+			custom_trigger_tooltip = {
+				tooltip = ORA_needs_lost_planet_tt
+				ORA_any_morale_planet_lost = yes
+			}
+		}
 		completion_reward = {
+			custom_effect_tooltip = ORA_tarkin_summoned_tt
+			hidden_effect = { country_event = { id = ora_tarkin.4 hours = 6 } }
+		}
+	}
+	focus = {
+		id = ORA_tarkin_doctrine_success
+		icon = GFX_goal_expand_tarkin_doctrine
+		x = 5
+		y = 7
+		cost = 5
+		search_filters = { FOCUS_FILTER_POLITICAL FOCUS_FILTER_STABILITY }
+		prerequisite = { focus = ORA_recruit_core_officers focus = ORA_enlist_alien_mercenaries }
+		mutually_exclusive = { focus = ORA_impending_doom }
+		cancel_if_invalid = no
+		available = {
+			custom_trigger_tooltip = {
+				tooltip = ORA_needs_no_lost_planet_tt
+				NOT = { ORA_any_morale_planet_lost = yes }
+			}
+		}
+		completion_reward = {
+			add_political_power = 100
+			if = {
+				limit = { has_idea = Tarkin_DoctrineORA1 }
+				swap_ideas = {
+					remove_idea = Tarkin_DoctrineORA1
+					add_idea = ORA_tarkin_doctrine_proven
+				}
+			}
+			custom_effect_tooltip = ORA_tarkin_summoned_tt
+			hidden_effect = { country_event = { id = ora_tarkin.5 hours = 6 } }
 		}
 	}
 	focus = {
 		id = ORA_sienar_subsidiary
 		icon = GFX_goal_sienar_deal
-		x = 2
+		x = 1
 		y = 7
 		cost = 8
 		search_filters = { FOCUS_FILTER_INDUSTRY }
@@ -636,7 +675,7 @@ focus = {
 	focus = {
 		id = ORA_expand_kdy_shipyards
 		icon = GFX_goal_generic_shipyard
-		x = 2
+		x = 1
 		y = 8
 		cost = 8
 		search_filters = { FOCUS_FILTER_INDUSTRY }

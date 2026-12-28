@@ -18,3 +18,25 @@ ORA_morale_planet_is_safe = {
 		}
 	}
 }
+
+# Mon Calamari, Kashyyyk, Mandalore ou Kamino ja foi nosso e caiu
+ORA_any_morale_planet_lost = {
+	OR = {
+		9 = {
+			has_state_flag = ORA_morale_planet_held
+			NOT = { ORA_morale_planet_is_safe = yes }
+		}
+		141 = {
+			has_state_flag = ORA_morale_planet_held
+			NOT = { ORA_morale_planet_is_safe = yes }
+		}
+		118 = {
+			has_state_flag = ORA_morale_planet_held
+			NOT = { ORA_morale_planet_is_safe = yes }
+		}
+		149 = {
+			has_state_flag = ORA_morale_planet_held
+			NOT = { ORA_morale_planet_is_safe = yes }
+		}
+	}
+}
