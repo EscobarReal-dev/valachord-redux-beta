@@ -2099,6 +2099,16 @@ focus = {
 		prerequisite = { focus = ORA_retake_lothal }
 		completion_reward = {
 			set_cosmetic_tag = ORA_PENTASTAR
+			if = {
+				limit = { has_idea = ORA_pentastar_economy_5 }
+				swap_ideas = {
+					remove_idea = ORA_pentastar_economy_5
+					add_idea = ORA_pentastar_economy_6
+				}
+			}
+			else = {
+				add_ideas = ORA_pentastar_economy_6
+			}
 		}
 	}
 	focus = {
