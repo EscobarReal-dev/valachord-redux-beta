@@ -1560,11 +1560,11 @@ focus_tree = {
 	focus = {
 		id = MNR_new_fuel_cells
 		icon = GFX_goal_generic_power_station
-		x = 2
-		y = 9
+		x = 1
+		y = 10
 		cost = 8
 		search_filters = { FOCUS_FILTER_INDUSTRY }
-		prerequisite = { focus = MNR_self_sufficiency focus = MNR_appeal_to_the_alliance }
+		prerequisite = { focus = MNR_expand_corporate_extraction focus = MNR_appeal_to_the_alliance }
 		ai_will_do = { factor = 6 }
 		completion_reward = {
 			random_owned_controlled_state = {
