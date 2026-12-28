@@ -2028,11 +2028,11 @@ focus = {
 				}
 				add_corps_commander_role = {
 					character = ORA_sariss
-					traits = { force_sensitive red_lightsaber }
-					skill = 2
-					attack_skill = 3
+					traits = { knight force_sensitive red_lightsaber }
+					skill = 3
+					attack_skill = 4
 					defense_skill = 3
-					planning_skill = 1
+					planning_skill = 2
 					logistics_skill = 2
 				}
 			}
