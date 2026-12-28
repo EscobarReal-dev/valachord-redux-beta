@@ -109,13 +109,16 @@ on_actions = {
 			}
 		}
 	}
-	# foco MON_arsenal_of_the_rim: as 6 fabricas off-map da ORA somem se ela capitular e voltam se ela se recuperar
+	# foco MON_arsenal_of_the_rim: as 6 fabricas off-map da ORA somem se a Mon Cala capitular ou deixar de existir, e voltam se ela se recuperar
 	on_daily_ORA = {
 		effect = {
 			if = {
 				limit = {
 					has_country_flag = MON_arsenal_factories
-					has_capitulated = yes
+					OR = {
+						NOT = { country_exists = MON }
+						MON = { has_capitulated = yes }
+					}
 				}
 				clr_country_flag = MON_arsenal_factories
 				set_country_flag = MON_arsenal_factories_lost
@@ -124,7 +127,8 @@ on_actions = {
 			else_if = {
 				limit = {
 					has_country_flag = MON_arsenal_factories_lost
-					has_capitulated = no
+					country_exists = MON
+					MON = { has_capitulated = no }
 				}
 				clr_country_flag = MON_arsenal_factories_lost
 				set_country_flag = MON_arsenal_factories
