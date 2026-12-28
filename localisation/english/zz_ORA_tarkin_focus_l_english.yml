@@ -48,3 +48,6 @@
  ora_tarkin.5.d2:0 "Not one world has fallen. Wilhuff Tarkin is gone, but his doctrine still works without him, and Coruscant has sent its congratulations to those who carry it out."
  ora_tarkin.5.a:0 "He has earned it."
  ora_tarkin.5.b:0 "The doctrine outlives the man."
+ ORA_coruscant_reinforcements:0 "Reinforcements From Coruscant"
+ ORA_coruscant_reinforcements_desc:0 "The Emperor rewards results. The transports arrived in the night, and by morning the parade ground was white with armor."
+ ORA_coruscant_reinforcements_tt:0 "Unlocks §YVanguard Infantry§! and its §YHeavy Weapons§!.\nThe Empire sends:\n§G20§! §YStormtrooper§! divisions\n§G10§! §YVanguard Infantry§! divisions\n§G6§! §YAT-AT§! divisions"

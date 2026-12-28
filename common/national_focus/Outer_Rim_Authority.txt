@@ -17,7 +17,7 @@ focus_tree = {
      focus = {
 		id = The_empire_subjects
 		icon = GFX_goal_oath_to_emperor
-		x = 10
+		x = 11
 		y = 0
 		cost = 8
 		search_filters = { FOCUS_FILTER_POLITICAL }
@@ -169,7 +169,7 @@ focus = {
 	focus = {
 		id = Reinforce_the_tarkin_doctrine
 		icon = GFX_goal_generic_joint_chiefs_table
-		x = 7
+		x = 8
 		y = 1
 		cost = 8
 		search_filters = { FOCUS_FILTER_POLITICAL }
@@ -206,7 +206,7 @@ focus = {
 	focus = {
 		id = Creating_The_Base_of_a_imperial_army
 		icon = GFX_goal_generic_imperial_officer_salute
-		x = 4
+		x = 5
 		y = 2
 		cost = 8
 		search_filters = { FOCUS_FILTER_ARMY_XP }
@@ -225,7 +225,7 @@ focus = {
 	focus = {
 		id = Outer_Rim_modernization_Program
 		icon = GFX_goal_industry_empire_logo
-		x = 6
+		x = 7
 		y = 2
 		cost = 8
 		search_filters = { FOCUS_FILTER_INDUSTRY }
@@ -290,7 +290,7 @@ focus = {
 	focus = {
 		id = Seize_Rothana
 		icon = GFX_goal_generic_joint_chiefs_table
-		x = 8
+		x = 9
 		y = 2
 		cost = 8
 		search_filters = { FOCUS_FILTER_INDUSTRY }
@@ -321,7 +321,7 @@ focus = {
 	focus = {
 		id = Procure_Support_Weapons
 		icon = GFX_goal_fund_weapon_innovations
-		x = 3
+		x = 4
 		y = 3
 		cost = 8
 		search_filters = { FOCUS_FILTER_RESEARCH }
@@ -344,7 +344,7 @@ focus = {
 	focus = {
 		id = Replace_outdated_armor
 		icon = GFX_goal_generic_tx_occupier_tank
-		x = 5
+		x = 6
 		y = 3
 		cost = 8
 		search_filters = { FOCUS_FILTER_RESEARCH }
@@ -362,7 +362,7 @@ focus = {
 	focus = {
 		id = Work_with_ISB
 		icon = GFX_goal_isb_symbol
-		x = 7
+		x = 8
 		y = 3
 		cost = 8
 		search_filters = { FOCUS_FILTER_STABILITY }
@@ -384,7 +384,7 @@ focus = {
 	focus = {
 		id = ORA_expeditionary_corps
 		icon = GFX_goal_generic_stormtroopers1
-		x = 4
+		x = 5
 		y = 4
 		cost = 8
 		search_filters = { FOCUS_FILTER_ARMY_XP }
@@ -397,7 +397,7 @@ focus = {
 	focus = {
 		id = ORA_raid_rebel_workshops
 		icon = GFX_goal_underground_weapon_fabricators
-		x = 6
+		x = 7
 		y = 4
 		cost = 8
 		search_filters = { FOCUS_FILTER_INDUSTRY }
@@ -446,7 +446,7 @@ focus = {
 	focus = {
 		id = ORA_expand_naval_facilities
 		icon = GFX_goal_generic_dockyard
-		x = 8
+		x = 9
 		y = 4
 		cost = 8
 		search_filters = { FOCUS_FILTER_INDUSTRY }
@@ -466,7 +466,7 @@ focus = {
 	focus = {
 		id = ORA_recruit_core_officers
 		icon = GFX_goal_imperial_officer_datapad
-		x = 2
+		x = 3
 		y = 5
 		cost = 8
 		search_filters = { FOCUS_FILTER_MANPOWER }
@@ -480,7 +480,7 @@ focus = {
 	focus = {
 		id = ORA_enlist_alien_mercenaries
 		icon = GFX_goal_warriors_for_hire_grg
-		x = 6
+		x = 7
 		y = 5
 		cost = 8
 		search_filters = { FOCUS_FILTER_MANPOWER }
@@ -500,7 +500,7 @@ focus = {
 	focus = {
 		id = ORA_hire_trandoshan_hunters
 		icon = GFX_goal_bounty_hunters
-		x = 8
+		x = 9
 		y = 6
 		cost = 8
 		search_filters = { FOCUS_FILTER_MANPOWER }
@@ -519,7 +519,7 @@ focus = {
 	focus = {
 		id = ORA_cruiser_academy
 		icon = GFX_goal_kuat_deal
-		x = 9
+		x = 10
 		y = 5
 		cost = 8
 		search_filters = { FOCUS_FILTER_NAVY_XP }
@@ -584,9 +584,259 @@ focus = {
 		}
 	}
 	focus = {
+		id = ORA_coruscant_reinforcements
+		icon = GFX_goal_march_legions_onwards
+		x = 0
+		y = 7
+		cost = 8
+		search_filters = { FOCUS_FILTER_ARMY_XP FOCUS_FILTER_MANPOWER }
+		prerequisite = { focus = ORA_enslave_non_humans }
+		completion_reward = {
+			set_technology = { vanguard_infantry_tech = 1 blaster_cannons = 1 popup = no }
+			custom_effect_tooltip = ORA_coruscant_reinforcements_tt
+			hidden_effect = {
+				if = {
+					limit = { NOT = { has_template = "Stormtrooper Legion" } }
+					division_template = {
+						name = "Stormtrooper Legion"
+						regiments = {
+							stormtrooper = { x = 0 y = 0 }
+							stormtrooper = { x = 0 y = 1 }
+							stormtrooper = { x = 0 y = 2 }
+							stormtrooper = { x = 1 y = 0 }
+							stormtrooper = { x = 1 y = 1 }
+							stormtrooper = { x = 1 y = 2 }
+							stormtrooper = { x = 2 y = 0 }
+							stormtrooper = { x = 2 y = 1 }
+							stormtrooper = { x = 2 y = 2 }
+						}
+						support = {
+							engineer = { x = 0 y = 0 }
+						}
+					}
+				}
+				if = {
+					limit = { NOT = { has_template = "Vanguard Legion" } }
+					division_template = {
+						name = "Vanguard Legion"
+						regiments = {
+							vanguard_infantry = { x = 0 y = 0 }
+							vanguard_infantry = { x = 0 y = 1 }
+							vanguard_infantry = { x = 0 y = 2 }
+							vanguard_infantry = { x = 1 y = 0 }
+							vanguard_infantry = { x = 1 y = 1 }
+							vanguard_infantry = { x = 1 y = 2 }
+							vanguard_infantry = { x = 2 y = 0 }
+							vanguard_infantry = { x = 2 y = 1 }
+							vanguard_infantry = { x = 2 y = 2 }
+						}
+						support = {
+							engineer = { x = 0 y = 0 }
+						}
+					}
+				}
+				if = {
+					limit = { NOT = { has_template = "All Terrain-Armoured Transport" } }
+					division_template = {
+						name = "All Terrain-Armoured Transport"
+						regiments = {
+							heavy_armor = { x = 0 y = 0 }
+							heavy_armor = { x = 0 y = 1 }
+							heavy_armor = { x = 0 y = 2 }
+							infantry = { x = 1 y = 0 }
+							infantry = { x = 1 y = 1 }
+							infantry = { x = 1 y = 2 }
+						}
+					}
+				}
+			}
+			hidden_effect = {
+				capital_scope = {
+					create_unit = {
+						division = "name = \"1st Coruscant Stormtrooper Legion\" division_template = \"Stormtrooper Legion\" start_experience_factor = 0.3 start_equipment_factor = 1.0"
+						owner = ORA
+					}
+					create_unit = {
+						division = "name = \"2nd Coruscant Stormtrooper Legion\" division_template = \"Stormtrooper Legion\" start_experience_factor = 0.3 start_equipment_factor = 1.0"
+						owner = ORA
+					}
+					create_unit = {
+						division = "name = \"3rd Coruscant Stormtrooper Legion\" division_template = \"Stormtrooper Legion\" start_experience_factor = 0.3 start_equipment_factor = 1.0"
+						owner = ORA
+					}
+					create_unit = {
+						division = "name = \"4th Coruscant Stormtrooper Legion\" division_template = \"Stormtrooper Legion\" start_experience_factor = 0.3 start_equipment_factor = 1.0"
+						owner = ORA
+					}
+					create_unit = {
+						division = "name = \"5th Coruscant Stormtrooper Legion\" division_template = \"Stormtrooper Legion\" start_experience_factor = 0.3 start_equipment_factor = 1.0"
+						owner = ORA
+					}
+					create_unit = {
+						division = "name = \"6th Coruscant Stormtrooper Legion\" division_template = \"Stormtrooper Legion\" start_experience_factor = 0.3 start_equipment_factor = 1.0"
+						owner = ORA
+					}
+					create_unit = {
+						division = "name = \"7th Coruscant Stormtrooper Legion\" division_template = \"Stormtrooper Legion\" start_experience_factor = 0.3 start_equipment_factor = 1.0"
+						owner = ORA
+					}
+					create_unit = {
+						division = "name = \"8th Coruscant Stormtrooper Legion\" division_template = \"Stormtrooper Legion\" start_experience_factor = 0.3 start_equipment_factor = 1.0"
+						owner = ORA
+					}
+					create_unit = {
+						division = "name = \"9th Coruscant Stormtrooper Legion\" division_template = \"Stormtrooper Legion\" start_experience_factor = 0.3 start_equipment_factor = 1.0"
+						owner = ORA
+					}
+					create_unit = {
+						division = "name = \"10th Coruscant Stormtrooper Legion\" division_template = \"Stormtrooper Legion\" start_experience_factor = 0.3 start_equipment_factor = 1.0"
+						owner = ORA
+					}
+					create_unit = {
+						division = "name = \"11th Coruscant Stormtrooper Legion\" division_template = \"Stormtrooper Legion\" start_experience_factor = 0.3 start_equipment_factor = 1.0"
+						owner = ORA
+					}
+					create_unit = {
+						division = "name = \"12th Coruscant Stormtrooper Legion\" division_template = \"Stormtrooper Legion\" start_experience_factor = 0.3 start_equipment_factor = 1.0"
+						owner = ORA
+					}
+					create_unit = {
+						division = "name = \"13th Coruscant Stormtrooper Legion\" division_template = \"Stormtrooper Legion\" start_experience_factor = 0.3 start_equipment_factor = 1.0"
+						owner = ORA
+					}
+					create_unit = {
+						division = "name = \"14th Coruscant Stormtrooper Legion\" division_template = \"Stormtrooper Legion\" start_experience_factor = 0.3 start_equipment_factor = 1.0"
+						owner = ORA
+					}
+					create_unit = {
+						division = "name = \"15th Coruscant Stormtrooper Legion\" division_template = \"Stormtrooper Legion\" start_experience_factor = 0.3 start_equipment_factor = 1.0"
+						owner = ORA
+					}
+					create_unit = {
+						division = "name = \"16th Coruscant Stormtrooper Legion\" division_template = \"Stormtrooper Legion\" start_experience_factor = 0.3 start_equipment_factor = 1.0"
+						owner = ORA
+					}
+					create_unit = {
+						division = "name = \"17th Coruscant Stormtrooper Legion\" division_template = \"Stormtrooper Legion\" start_experience_factor = 0.3 start_equipment_factor = 1.0"
+						owner = ORA
+					}
+					create_unit = {
+						division = "name = \"18th Coruscant Stormtrooper Legion\" division_template = \"Stormtrooper Legion\" start_experience_factor = 0.3 start_equipment_factor = 1.0"
+						owner = ORA
+					}
+					create_unit = {
+						division = "name = \"19th Coruscant Stormtrooper Legion\" division_template = \"Stormtrooper Legion\" start_experience_factor = 0.3 start_equipment_factor = 1.0"
+						owner = ORA
+					}
+					create_unit = {
+						division = "name = \"20th Coruscant Stormtrooper Legion\" division_template = \"Stormtrooper Legion\" start_experience_factor = 0.3 start_equipment_factor = 1.0"
+						owner = ORA
+					}
+					create_unit = {
+						division = "name = \"1st Coruscant Vanguard Legion\" division_template = \"Vanguard Legion\" start_experience_factor = 0.3 start_equipment_factor = 1.0"
+						owner = ORA
+					}
+					create_unit = {
+						division = "name = \"2nd Coruscant Vanguard Legion\" division_template = \"Vanguard Legion\" start_experience_factor = 0.3 start_equipment_factor = 1.0"
+						owner = ORA
+					}
+					create_unit = {
+						division = "name = \"3rd Coruscant Vanguard Legion\" division_template = \"Vanguard Legion\" start_experience_factor = 0.3 start_equipment_factor = 1.0"
+						owner = ORA
+					}
+					create_unit = {
+						division = "name = \"4th Coruscant Vanguard Legion\" division_template = \"Vanguard Legion\" start_experience_factor = 0.3 start_equipment_factor = 1.0"
+						owner = ORA
+					}
+					create_unit = {
+						division = "name = \"5th Coruscant Vanguard Legion\" division_template = \"Vanguard Legion\" start_experience_factor = 0.3 start_equipment_factor = 1.0"
+						owner = ORA
+					}
+					create_unit = {
+						division = "name = \"6th Coruscant Vanguard Legion\" division_template = \"Vanguard Legion\" start_experience_factor = 0.3 start_equipment_factor = 1.0"
+						owner = ORA
+					}
+					create_unit = {
+						division = "name = \"7th Coruscant Vanguard Legion\" division_template = \"Vanguard Legion\" start_experience_factor = 0.3 start_equipment_factor = 1.0"
+						owner = ORA
+					}
+					create_unit = {
+						division = "name = \"8th Coruscant Vanguard Legion\" division_template = \"Vanguard Legion\" start_experience_factor = 0.3 start_equipment_factor = 1.0"
+						owner = ORA
+					}
+					create_unit = {
+						division = "name = \"9th Coruscant Vanguard Legion\" division_template = \"Vanguard Legion\" start_experience_factor = 0.3 start_equipment_factor = 1.0"
+						owner = ORA
+					}
+					create_unit = {
+						division = "name = \"10th Coruscant Vanguard Legion\" division_template = \"Vanguard Legion\" start_experience_factor = 0.3 start_equipment_factor = 1.0"
+						owner = ORA
+					}
+				}
+				if = {
+					limit = { has_dlc = "No Step Back" }
+					capital_scope = {
+						create_unit = {
+							division = "name = \"1st Coruscant AT-AT Division\" division_template = \"All Terrain-Armoured Transport\" start_experience_factor = 0.3 start_equipment_factor = 1.0 force_equipment_variants = { heavy_tank_chassis_1 = { creator = \"ORA\" version_name = \"All Terrain Armoured Transport\" } }"
+							owner = ORA
+						}
+						create_unit = {
+							division = "name = \"2nd Coruscant AT-AT Division\" division_template = \"All Terrain-Armoured Transport\" start_experience_factor = 0.3 start_equipment_factor = 1.0 force_equipment_variants = { heavy_tank_chassis_1 = { creator = \"ORA\" version_name = \"All Terrain Armoured Transport\" } }"
+							owner = ORA
+						}
+						create_unit = {
+							division = "name = \"3rd Coruscant AT-AT Division\" division_template = \"All Terrain-Armoured Transport\" start_experience_factor = 0.3 start_equipment_factor = 1.0 force_equipment_variants = { heavy_tank_chassis_1 = { creator = \"ORA\" version_name = \"All Terrain Armoured Transport\" } }"
+							owner = ORA
+						}
+						create_unit = {
+							division = "name = \"4th Coruscant AT-AT Division\" division_template = \"All Terrain-Armoured Transport\" start_experience_factor = 0.3 start_equipment_factor = 1.0 force_equipment_variants = { heavy_tank_chassis_1 = { creator = \"ORA\" version_name = \"All Terrain Armoured Transport\" } }"
+							owner = ORA
+						}
+						create_unit = {
+							division = "name = \"5th Coruscant AT-AT Division\" division_template = \"All Terrain-Armoured Transport\" start_experience_factor = 0.3 start_equipment_factor = 1.0 force_equipment_variants = { heavy_tank_chassis_1 = { creator = \"ORA\" version_name = \"All Terrain Armoured Transport\" } }"
+							owner = ORA
+						}
+						create_unit = {
+							division = "name = \"6th Coruscant AT-AT Division\" division_template = \"All Terrain-Armoured Transport\" start_experience_factor = 0.3 start_equipment_factor = 1.0 force_equipment_variants = { heavy_tank_chassis_1 = { creator = \"ORA\" version_name = \"All Terrain Armoured Transport\" } }"
+							owner = ORA
+						}
+					}
+				}
+				else = {
+					capital_scope = {
+						create_unit = {
+							division = "name = \"1st Coruscant AT-AT Division\" division_template = \"All Terrain-Armoured Transport\" start_experience_factor = 0.3 start_equipment_factor = 1.0"
+							owner = ORA
+						}
+						create_unit = {
+							division = "name = \"2nd Coruscant AT-AT Division\" division_template = \"All Terrain-Armoured Transport\" start_experience_factor = 0.3 start_equipment_factor = 1.0"
+							owner = ORA
+						}
+						create_unit = {
+							division = "name = \"3rd Coruscant AT-AT Division\" division_template = \"All Terrain-Armoured Transport\" start_experience_factor = 0.3 start_equipment_factor = 1.0"
+							owner = ORA
+						}
+						create_unit = {
+							division = "name = \"4th Coruscant AT-AT Division\" division_template = \"All Terrain-Armoured Transport\" start_experience_factor = 0.3 start_equipment_factor = 1.0"
+							owner = ORA
+						}
+						create_unit = {
+							division = "name = \"5th Coruscant AT-AT Division\" division_template = \"All Terrain-Armoured Transport\" start_experience_factor = 0.3 start_equipment_factor = 1.0"
+							owner = ORA
+						}
+						create_unit = {
+							division = "name = \"6th Coruscant AT-AT Division\" division_template = \"All Terrain-Armoured Transport\" start_experience_factor = 0.3 start_equipment_factor = 1.0"
+							owner = ORA
+						}
+					}
+				}
+			}
+		}
+	}
+	focus = {
 		id = ORA_impending_doom
 		icon = GFX_goal_terminate_tarkin_doct
-		x = 3
+		x = 4
 		y = 7
 		cost = 5
 		search_filters = { FOCUS_FILTER_POLITICAL }
@@ -607,7 +857,7 @@ focus = {
 	focus = {
 		id = ORA_tarkin_doctrine_success
 		icon = GFX_goal_expand_tarkin_doctrine
-		x = 5
+		x = 6
 		y = 7
 		cost = 5
 		search_filters = { FOCUS_FILTER_POLITICAL FOCUS_FILTER_STABILITY }
@@ -636,7 +886,7 @@ focus = {
 	focus = {
 		id = ORA_sienar_subsidiary
 		icon = GFX_goal_sienar_deal
-		x = 1
+		x = 2
 		y = 7
 		cost = 8
 		search_filters = { FOCUS_FILTER_INDUSTRY }
@@ -675,7 +925,7 @@ focus = {
 	focus = {
 		id = ORA_expand_kdy_shipyards
 		icon = GFX_goal_generic_shipyard
-		x = 1
+		x = 2
 		y = 8
 		cost = 8
 		search_filters = { FOCUS_FILTER_INDUSTRY }
@@ -723,7 +973,7 @@ focus = {
 	focus = {
 		id = ORA_noghri_assassins
 		icon = GFX_goal_classify_aliens
-		x = 6
+		x = 7
 		y = 6
 		cost = 8
 		search_filters = { FOCUS_FILTER_ARMY_XP }
@@ -735,7 +985,7 @@ focus = {
 	focus = {
 		id = ORA_trandoshan_specialized
 		icon = GFX_goal_supercommando_training
-		x = 7
+		x = 8
 		y = 7
 		cost = 8
 		search_filters = { FOCUS_FILTER_ARMY_XP }
@@ -777,7 +1027,7 @@ focus = {
 	focus = {
 		id = ORA_trandoshan_stormtroopers
 		icon = GFX_goal_stormtrooper_training_programs
-		x = 9
+		x = 10
 		y = 7
 		cost = 8
 		search_filters = { FOCUS_FILTER_ARMY_XP }
@@ -824,7 +1074,7 @@ focus = {
 	focus = {
 		id = ORA_xeno_work_unions
 		icon = GFX_goal_mnd_labor_camp_liberations
-		x = 11
+		x = 12
 		y = 7
 		cost = 8
 		search_filters = { FOCUS_FILTER_INDUSTRY FOCUS_FILTER_STABILITY }
@@ -836,7 +1086,7 @@ focus = {
 	focus = {
 		id = ORA_fortify_outer_rim
 		icon = GFX_goal_generic_big_forts
-		x = 10
+		x = 11
 		y = 8
 		cost = 8
 		search_filters = { FOCUS_FILTER_INDUSTRY }
@@ -867,7 +1117,7 @@ focus = {
 	focus = {
 		id = ORA_tolerate_xeno_culture
 		icon = GFX_goal_reshape_planetary_culture
-		x = 12
+		x = 13
 		y = 8
 		cost = 8
 		search_filters = { FOCUS_FILTER_STABILITY FOCUS_FILTER_MANPOWER }
@@ -883,7 +1133,7 @@ focus = {
 	focus = {
 		id = ORA_embrace_xeno_corporations
 		icon = GFX_goal_establish_trade_networks
-		x = 14
+		x = 15
 		y = 8
 		cost = 8
 		search_filters = { FOCUS_FILTER_INDUSTRY }
@@ -938,7 +1188,7 @@ focus = {
 	focus = {
 		id = ORA_invite_incom
 		icon = GFX_goal_deal_with_incom
-		x = 14
+		x = 15
 		y = 9
 		cost = 8
 		search_filters = { FOCUS_FILTER_RESEARCH }
@@ -966,7 +1216,7 @@ focus = {
 	focus = {
 		id = ORA_howlrunner
 		icon = GFX_goal_organize_fighter_force
-		x = 14
+		x = 15
 		y = 10
 		cost = 8
 		search_filters = { FOCUS_FILTER_AIR_XP }
@@ -1009,7 +1259,7 @@ focus = {
 	focus = {
 		id = ORA_appoint_zsinj
 		icon = GFX_goal_large_navy
-		x = 17
+		x = 18
 		y = 1
 		cost = 8
 		search_filters = { FOCUS_FILTER_POLITICAL }
@@ -1030,7 +1280,7 @@ focus = {
 	focus = {
 		id = ORA_reorganize_army
 		icon = GFX_goal_generals_army
-		x = 14
+		x = 15
 		y = 2
 		cost = 8
 		search_filters = { FOCUS_FILTER_ARMY_XP }
@@ -1053,7 +1303,7 @@ focus = {
 	focus = {
 		id = ORA_officer_renewal
 		icon = GFX_goal_imperial_officer
-		x = 13
+		x = 14
 		y = 3
 		cost = 8
 		search_filters = { FOCUS_FILTER_ARMY_XP }
@@ -1071,7 +1321,7 @@ focus = {
 	focus = {
 		id = ORA_establish_trooper_corps
 		icon = GFX_goal_stormtrooper_training_programs
-		x = 15
+		x = 16
 		y = 3
 		cost = 8
 		search_filters = { FOCUS_FILTER_ARMY_XP }
@@ -1097,7 +1347,7 @@ focus = {
 	focus = {
 		id = ORA_promote_current_leaders
 		icon = GFX_goal_reward_competance
-		x = 17
+		x = 18
 		y = 3
 		cost = 8
 		search_filters = { FOCUS_FILTER_POLITICAL }
@@ -1117,7 +1367,7 @@ focus = {
 	focus = {
 		id = ORA_corporate_walkers
 		icon = GFX_goal_generic_at_st
-		x = 13
+		x = 14
 		y = 4
 		cost = 8
 		search_filters = { FOCUS_FILTER_RESEARCH }
@@ -1148,7 +1398,7 @@ focus = {
 	focus = {
 		id = ORA_new_trooper_corps
 		icon = GFX_goal_generic_stormtrooper_finest
-		x = 15
+		x = 16
 		y = 4
 		cost = 8
 		search_filters = { FOCUS_FILTER_ARMY_XP }
@@ -1174,7 +1424,7 @@ focus = {
 	focus = {
 		id = ORA_officer_academy
 		icon = GFX_goal_new_generation_officers
-		x = 17
+		x = 18
 		y = 4
 		cost = 8
 		search_filters = { FOCUS_FILTER_ARMY_XP }
@@ -1191,7 +1441,7 @@ focus = {
 	focus = {
 		id = ORA_advanced_artillery
 		icon = GFX_goal_generic_artillery_spma
-		x = 12
+		x = 13
 		y = 5
 		cost = 8
 		search_filters = { FOCUS_FILTER_RESEARCH }
@@ -1213,7 +1463,7 @@ focus = {
 	focus = {
 		id = ORA_corps_secondary_roles
 		icon = GFX_goal_anti_insurgents_stormtrooper
-		x = 15
+		x = 16
 		y = 5
 		cost = 8
 		search_filters = { FOCUS_FILTER_RESEARCH }
@@ -1236,7 +1486,7 @@ focus = {
 	focus = {
 		id = ORA_clone_instructors
 		icon = GFX_goal_p1_clone_helmet
-		x = 17
+		x = 18
 		y = 5
 		cost = 8
 		search_filters = { FOCUS_FILTER_ARMY_XP }
@@ -1259,7 +1509,7 @@ focus = {
 	focus = {
 		id = ORA_steal_tank_blueprints
 		icon = GFX_goal_steal_an_isd
-		x = 14
+		x = 15
 		y = 6
 		cost = 8
 		search_filters = { FOCUS_FILTER_RESEARCH }
@@ -1276,7 +1526,7 @@ focus = {
 	focus = {
 		id = ORA_raptor_commandos
 		icon = GFX_goal_supercommando_training
-		x = 16
+		x = 17
 		y = 6
 		cost = 8
 		search_filters = { FOCUS_FILTER_ARMY_XP }
@@ -1328,7 +1578,7 @@ focus = {
 	focus = {
 		id = ORA_black_market
 		icon = GFX_goal_generic_credits
-		x = 21
+		x = 22
 		y = 2
 		cost = 8
 		search_filters = { FOCUS_FILTER_INDUSTRY }
@@ -1380,7 +1630,7 @@ focus = {
 	focus = {
 		id = ORA_work_with_black_sun
 		icon = GFX_goal_black_sun_connections
-		x = 19
+		x = 20
 		y = 3
 		cost = 8
 		search_filters = { FOCUS_FILTER_POLITICAL }
@@ -1422,7 +1672,7 @@ focus = {
 	focus = {
 		id = ORA_launder_money
 		icon = GFX_goal_imperial_credits_handshake
-		x = 21
+		x = 22
 		y = 3
 		cost = 8
 		search_filters = { FOCUS_FILTER_INDUSTRY }
@@ -1461,7 +1711,7 @@ focus = {
 	focus = {
 		id = ORA_cooperate_pykes
 		icon = GFX_goal_kessel_miner
-		x = 23
+		x = 24
 		y = 3
 		cost = 8
 		search_filters = { FOCUS_FILTER_POLITICAL }
@@ -1525,7 +1775,7 @@ focus = {
 	focus = {
 		id = ORA_protect_syndicates
 		icon = GFX_goal_gobi_smuggling
-		x = 20
+		x = 21
 		y = 4
 		cost = 8
 		search_filters = { FOCUS_FILTER_INDUSTRY }
@@ -1586,7 +1836,7 @@ focus = {
 	focus = {
 		id = ORA_enforce_the_law
 		icon = GFX_goal_cleaning_galaxy_of_crime
-		x = 22
+		x = 23
 		y = 4
 		cost = 8
 		search_filters = { FOCUS_FILTER_STABILITY }
@@ -1625,7 +1875,7 @@ focus = {
 	focus = {
 		id = ORA_black_market_trade
 		icon = GFX_goal_imperial_holding_scheme
-		x = 20
+		x = 21
 		y = 5
 		cost = 8
 		search_filters = { FOCUS_FILTER_INDUSTRY }
@@ -1673,7 +1923,7 @@ focus = {
 	focus = {
 		id = ORA_slicer_crews
 		icon = GFX_goal_information_warfare
-		x = 22
+		x = 23
 		y = 5
 		cost = 8
 		search_filters = { FOCUS_FILTER_RESEARCH }
@@ -1717,7 +1967,7 @@ focus = {
 	focus = {
 		id = ORA_trade_routes
 		icon = GFX_goal_supply_empire
-		x = 23
+		x = 24
 		y = 6
 		cost = 8
 		search_filters = { FOCUS_FILTER_INDUSTRY }
@@ -1739,7 +1989,7 @@ focus = {
 	focus = {
 		id = ORA_crime_connections
 		icon = GFX_goal_luthen_spy_network
-		x = 22
+		x = 23
 		y = 8
 		cost = 8
 		search_filters = { FOCUS_FILTER_POLITICAL }
@@ -1779,7 +2029,7 @@ focus = {
 	focus = {
 		id = ORA_criminal_syndicates_deal
 		icon = GFX_goal_underground_recruitment
-		x = 19
+		x = 20
 		y = 8
 		cost = 8
 		search_filters = { FOCUS_FILTER_MANPOWER }
@@ -1830,7 +2080,7 @@ focus = {
 	focus = {
 		id = ORA_battlefield_reactions
 		icon = GFX_goal_combat_analysis_division
-		x = 25
+		x = 26
 		y = 2
 		cost = 8
 		search_filters = { FOCUS_FILTER_NAVY_XP }
@@ -1852,7 +2102,7 @@ focus = {
 	focus = {
 		id = ORA_reorganize_navy
 		icon = GFX_goal_reorganize_navy
-		x = 28
+		x = 29
 		y = 2
 		cost = 8
 		search_filters = { FOCUS_FILTER_NAVY_XP }
@@ -1869,7 +2119,7 @@ focus = {
 	focus = {
 		id = ORA_train_non_humans
 		icon = GFX_goal_deal_with_segregation
-		x = 25
+		x = 26
 		y = 3
 		cost = 8
 		search_filters = { FOCUS_FILTER_MANPOWER }
@@ -1889,7 +2139,7 @@ focus = {
 	focus = {
 		id = ORA_freedom_of_empire
 		icon = GFX_goal_propaganda_and_recruitment
-		x = 27
+		x = 28
 		y = 3
 		cost = 8
 		search_filters = { FOCUS_FILTER_WAR_SUPPORT }
@@ -1905,7 +2155,7 @@ focus = {
 	focus = {
 		id = ORA_mass_production_destroyers
 		icon = GFX_goal_generic_isd_1
-		x = 29
+		x = 30
 		y = 3
 		cost = 8
 		search_filters = { FOCUS_FILTER_INDUSTRY }
@@ -1970,7 +2220,7 @@ focus = {
 	focus = {
 		id = ORA_funding_destroyers
 		icon = GFX_goal_kuat_deal
-		x = 31
+		x = 32
 		y = 3
 		cost = 8
 		search_filters = { FOCUS_FILTER_INDUSTRY }
@@ -2006,7 +2256,7 @@ focus = {
 	focus = {
 		id = ORA_auxiliary_crews
 		icon = GFX_goal_mass_recruitment_drive
-		x = 24
+		x = 25
 		y = 4
 		cost = 8
 		search_filters = { FOCUS_FILTER_MANPOWER }
@@ -2024,7 +2274,7 @@ focus = {
 	focus = {
 		id = ORA_prison_volunteers
 		icon = GFX_goal_imprision_mandalorians
-		x = 26
+		x = 27
 		y = 4
 		cost = 8
 		search_filters = { FOCUS_FILTER_MANPOWER }
@@ -2042,7 +2292,7 @@ focus = {
 	focus = {
 		id = ORA_professional_crewmen
 		icon = GFX_goal_generic_imperial_battle_officer
-		x = 25
+		x = 26
 		y = 5
 		cost = 8
 		search_filters = { FOCUS_FILTER_NAVY_XP }
@@ -2059,7 +2309,7 @@ focus = {
 	focus = {
 		id = ORA_battlefield_exercises
 		icon = GFX_goal_tie_advanced_x1
-		x = 25
+		x = 26
 		y = 6
 		cost = 8
 		search_filters = { FOCUS_FILTER_NAVY_XP }
@@ -2076,7 +2326,7 @@ focus = {
 	focus = {
 		id = ORA_cult_of_personality
 		icon = GFX_goal_propaganda_and_recruitment_efforts
-		x = 28
+		x = 29
 		y = 5
 		cost = 8
 		search_filters = { FOCUS_FILTER_STABILITY }
@@ -2094,7 +2344,7 @@ focus = {
 	focus = {
 		id = ORA_aggressor_destroyer
 		icon = GFX_goal_generic_ISD2
-		x = 30
+		x = 31
 		y = 5
 		cost = 8
 		search_filters = { FOCUS_FILTER_NAVY_XP }
@@ -2156,7 +2406,7 @@ focus = {
 	focus = {
 		id = ORA_tie_raptor
 		icon = GFX_goal_fund_tie_defences
-		x = 32
+		x = 33
 		y = 5
 		cost = 8
 		search_filters = { FOCUS_FILTER_AIR_XP }
@@ -2194,7 +2444,7 @@ focus = {
 	focus = {
 		id = ORA_oaths_to_zsinj
 		icon = GFX_goal_oath_to_emperor
-		x = 27
+		x = 28
 		y = 6
 		cost = 8
 		search_filters = { FOCUS_FILTER_STABILITY }
@@ -2212,7 +2462,7 @@ focus = {
 	focus = {
 		id = ORA_promote_loyal_officers
 		icon = GFX_goal_promote_isb_officers
-		x = 29
+		x = 30
 		y = 6
 		cost = 8
 		search_filters = { FOCUS_FILTER_NAVY_XP }
@@ -2232,7 +2482,7 @@ focus = {
 	focus = {
 		id = ORA_zsinj_ascends
 		icon = GFX_goal_imperial_offense
-		x = 28
+		x = 29
 		y = 8
 		cost = 8
 		search_filters = { FOCUS_FILTER_POLITICAL }
@@ -2286,7 +2536,7 @@ focus = {
 	focus = {
 		id = ORA_zsinj_empire
 		icon = GFX_goal_new_sith_empire
-		x = 22
+		x = 23
 		y = 10
 		cost = 8
 		search_filters = { FOCUS_FILTER_POLITICAL }
@@ -2309,7 +2559,7 @@ focus = {
 	focus = {
 		id = ORA_inspect_higher_ranks
 		icon = GFX_goal_promote_isb_officers
-		x = 19
+		x = 20
 		y = 11
 		cost = 8
 		search_filters = { FOCUS_FILTER_STABILITY }
@@ -2322,7 +2572,7 @@ focus = {
 	focus = {
 		id = ORA_retain_disloyal
 		icon = GFX_goal_bribe_rival_officers
-		x = 18
+		x = 19
 		y = 12
 		cost = 8
 		search_filters = { FOCUS_FILTER_STABILITY }
@@ -2342,7 +2592,7 @@ focus = {
 	focus = {
 		id = ORA_purge_disloyal
 		icon = GFX_goal_seek_warriors_death
-		x = 20
+		x = 21
 		y = 12
 		cost = 8
 		search_filters = { FOCUS_FILTER_STABILITY }
@@ -2361,7 +2611,7 @@ focus = {
 	focus = {
 		id = ORA_new_imperial_army
 		icon = GFX_goal_army_of_shadows
-		x = 19
+		x = 20
 		y = 13
 		cost = 8
 		search_filters = { FOCUS_FILTER_ARMY_XP }
@@ -2392,7 +2642,7 @@ focus = {
 	focus = {
 		id = ORA_expand_special_forces
 		icon = GFX_goal_stormtrooper_armor
-		x = 16
+		x = 17
 		y = 14
 		cost = 8
 		search_filters = { FOCUS_FILTER_ARMY_XP }
@@ -2410,7 +2660,7 @@ focus = {
 	focus = {
 		id = ORA_medium_tank_research
 		icon = GFX_goal_empire_dispatch_armor
-		x = 18
+		x = 19
 		y = 14
 		cost = 8
 		search_filters = { FOCUS_FILTER_RESEARCH }
@@ -2432,7 +2682,7 @@ focus = {
 	focus = {
 		id = ORA_new_generation
 		icon = GFX_goal_alderaan_infantry_academy
-		x = 20
+		x = 21
 		y = 14
 		cost = 8
 		search_filters = { FOCUS_FILTER_ARMY_XP }
@@ -2450,7 +2700,7 @@ focus = {
 	focus = {
 		id = ORA_mass_infantry_equipment
 		icon = GFX_goal_generic_military_factory1
-		x = 19
+		x = 20
 		y = 15
 		cost = 8
 		search_filters = { FOCUS_FILTER_INDUSTRY }
@@ -2515,7 +2765,7 @@ focus = {
 	focus = {
 		id = ORA_ultimatum_csa
 		icon = GFX_goal_press_the_imperial_garrison
-		x = 22
+		x = 23
 		y = 11
 		cost = 8
 		search_filters = { FOCUS_FILTER_ANNEXATION }
@@ -2545,7 +2795,7 @@ focus = {
 	focus = {
 		id = ORA_eliminate_black_sun
 		icon = GFX_goal_war_black_sun
-		x = 22
+		x = 23
 		y = 12
 		cost = 8
 		search_filters = { FOCUS_FILTER_ANNEXATION }
@@ -2578,7 +2828,7 @@ focus = {
 	focus = {
 		id = ORA_occupy_pykes
 		icon = GFX_goal_kessel_miner
-		x = 22
+		x = 23
 		y = 13
 		cost = 8
 		search_filters = { FOCUS_FILTER_ANNEXATION }
@@ -2611,7 +2861,7 @@ focus = {
 	focus = {
 		id = ORA_end_hutt_cartel
 		icon = GFX_goal_march_legions_onwards
-		x = 22
+		x = 23
 		y = 14
 		cost = 8
 		search_filters = { FOCUS_FILTER_ANNEXATION }
@@ -2644,7 +2894,7 @@ focus = {
 	focus = {
 		id = ORA_mass_mobilization
 		icon = GFX_goal_mass_recruitment_drive
-		x = 25
+		x = 26
 		y = 11
 		cost = 8
 		search_filters = { FOCUS_FILTER_MANPOWER }
@@ -2662,7 +2912,7 @@ focus = {
 	focus = {
 		id = ORA_consolidate_power
 		icon = GFX_goal_storm_governor_palace
-		x = 24
+		x = 25
 		y = 12
 		cost = 8
 		search_filters = { FOCUS_FILTER_STABILITY }
@@ -2712,7 +2962,7 @@ focus = {
 	focus = {
 		id = ORA_mass_recruitment
 		icon = GFX_goal_jeosyn_recruiting
-		x = 26
+		x = 27
 		y = 12
 		cost = 8
 		search_filters = { FOCUS_FILTER_MANPOWER }
