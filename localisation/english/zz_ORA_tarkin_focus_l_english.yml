@@ -66,3 +66,6 @@
  EMP_success_in_the_outer_rim:0 "Success in the Outer Rim"
  EMP_success_in_the_outer_rim_desc:0 "The Outer Rim no longer resists. Its wealth flows to the Core without interruption, and losing a world there no longer slows it down."
  ORA_empire_reacts_tt:0 "The §YGalactic Empire§! replaces §YExploitation of the Outer Rim§! with §YSuccess in the Outer Rim§!"
+ ORA_tie_avenger_program:0 "The TIE Avenger Program"
+ ORA_tie_avenger_program_desc:0 "Most TIE pilots are sent out without shields and are not expected to come back. The Avenger is built for the ones we would like to keep."
+ ORA_tie_avenger_program_tt:0 "Unlocks the §YTIE/ad Avenger§!: four light laser cannons, Engine III, medium deflector shields and an astromech droid"
