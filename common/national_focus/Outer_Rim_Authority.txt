@@ -12,7 +12,7 @@ focus_tree = {
 		}
 	}
 	
-	continuous_focus_position = { x = 300 y = 1350 }
+	continuous_focus_position = { x = 300 y = 2010 }
 
      focus = {
 		id = The_empire_subjects
@@ -966,8 +966,8 @@ focus = {
 	focus = {
 		id = ORA_successor_of_tarkin
 		icon = GFX_goal_generic_imperial_officer_salute
-		x = 4
-		y = 8
+		x = 3
+		y = 9
 		cost = 8
 		search_filters = { FOCUS_FILTER_POLITICAL }
 		prerequisite = { focus = ORA_tarkin_doctrine_success }
@@ -980,12 +980,264 @@ focus = {
 			hidden_effect = { country_event = { id = ora_tarkin.7 hours = 6 } }
 		}
 	}
+	focus = {
+		id = ORA_purge_the_hesitant
+		icon = GFX_goal_house_arrest
+		x = 2
+		y = 10
+		cost = 8
+		search_filters = { FOCUS_FILTER_POLITICAL FOCUS_FILTER_WAR_SUPPORT }
+		prerequisite = { focus = ORA_successor_of_tarkin }
+		completion_reward = {
+			add_political_power = 100
+			add_stability = -0.05
+			add_war_support = 0.10
+		}
+	}
+	focus = {
+		id = ORA_eriadu_garrison
+		icon = GFX_goal_press_the_imperial_garrison
+		x = 4
+		y = 10
+		cost = 8
+		search_filters = { FOCUS_FILTER_MANPOWER }
+		prerequisite = { focus = ORA_successor_of_tarkin }
+		completion_reward = {
+			custom_effect_tooltip = ORA_eriadu_garrison_tt
+			hidden_effect = {
+				if = {
+					limit = { NOT = { has_template = "Stormtrooper Legion" } }
+					division_template = {
+						name = "Stormtrooper Legion"
+						regiments = {
+							stormtrooper = { x = 0 y = 0 }
+							stormtrooper = { x = 0 y = 1 }
+							stormtrooper = { x = 0 y = 2 }
+							stormtrooper = { x = 1 y = 0 }
+							stormtrooper = { x = 1 y = 1 }
+							stormtrooper = { x = 1 y = 2 }
+							stormtrooper = { x = 2 y = 0 }
+							stormtrooper = { x = 2 y = 1 }
+							stormtrooper = { x = 2 y = 2 }
+						}
+						support = {
+							engineer = { x = 0 y = 0 }
+						}
+					}
+				}
+				if = {
+					limit = { controls_state = 26 }
+					26 = {
+					create_unit = {
+						division = "name = \"1st Eriadu Stormtrooper Legion\" division_template = \"Stormtrooper Legion\" start_experience_factor = 0.3 start_equipment_factor = 1.0"
+						owner = ORA
+					}
+					create_unit = {
+						division = "name = \"2nd Eriadu Stormtrooper Legion\" division_template = \"Stormtrooper Legion\" start_experience_factor = 0.3 start_equipment_factor = 1.0"
+						owner = ORA
+					}
+					create_unit = {
+						division = "name = \"3rd Eriadu Stormtrooper Legion\" division_template = \"Stormtrooper Legion\" start_experience_factor = 0.3 start_equipment_factor = 1.0"
+						owner = ORA
+					}
+					create_unit = {
+						division = "name = \"4th Eriadu Stormtrooper Legion\" division_template = \"Stormtrooper Legion\" start_experience_factor = 0.3 start_equipment_factor = 1.0"
+						owner = ORA
+					}
+					create_unit = {
+						division = "name = \"5th Eriadu Stormtrooper Legion\" division_template = \"Stormtrooper Legion\" start_experience_factor = 0.3 start_equipment_factor = 1.0"
+						owner = ORA
+					}
+					create_unit = {
+						division = "name = \"6th Eriadu Stormtrooper Legion\" division_template = \"Stormtrooper Legion\" start_experience_factor = 0.3 start_equipment_factor = 1.0"
+						owner = ORA
+					}
+					}
+				}
+				else = {
+					capital_scope = {
+					create_unit = {
+						division = "name = \"1st Eriadu Stormtrooper Legion\" division_template = \"Stormtrooper Legion\" start_experience_factor = 0.3 start_equipment_factor = 1.0"
+						owner = ORA
+					}
+					create_unit = {
+						division = "name = \"2nd Eriadu Stormtrooper Legion\" division_template = \"Stormtrooper Legion\" start_experience_factor = 0.3 start_equipment_factor = 1.0"
+						owner = ORA
+					}
+					create_unit = {
+						division = "name = \"3rd Eriadu Stormtrooper Legion\" division_template = \"Stormtrooper Legion\" start_experience_factor = 0.3 start_equipment_factor = 1.0"
+						owner = ORA
+					}
+					create_unit = {
+						division = "name = \"4th Eriadu Stormtrooper Legion\" division_template = \"Stormtrooper Legion\" start_experience_factor = 0.3 start_equipment_factor = 1.0"
+						owner = ORA
+					}
+					create_unit = {
+						division = "name = \"5th Eriadu Stormtrooper Legion\" division_template = \"Stormtrooper Legion\" start_experience_factor = 0.3 start_equipment_factor = 1.0"
+						owner = ORA
+					}
+					create_unit = {
+						division = "name = \"6th Eriadu Stormtrooper Legion\" division_template = \"Stormtrooper Legion\" start_experience_factor = 0.3 start_equipment_factor = 1.0"
+						owner = ORA
+					}
+					}
+				}
+			}
+			if = {
+				limit = { controls_state = 26 }
+				26 = {
+					add_building_construction = {
+						type = bunker
+						level = 3
+						instant_build = yes
+						province = {
+							all_provinces = yes
+							limit_to_victory_point = yes
+						}
+					}
+				}
+			}
+		}
+	}
+	focus = {
+		id = ORA_rule_through_terror
+		icon = GFX_goal_rule_by_fear
+		x = 2
+		y = 11
+		cost = 8
+		search_filters = { FOCUS_FILTER_POLITICAL }
+		prerequisite = { focus = ORA_purge_the_hesitant }
+		completion_reward = {
+			add_ideas = ORA_rule_through_terror_idea
+		}
+	}
+	focus = {
+		id = ORA_army_of_the_outer_rim
+		icon = GFX_goal_generic_stormtrooper_finest
+		x = 4
+		y = 11
+		cost = 8
+		search_filters = { FOCUS_FILTER_ARMY_XP }
+		prerequisite = { focus = ORA_eriadu_garrison }
+		completion_reward = {
+			add_ideas = ORA_army_of_the_outer_rim_idea
+		}
+	}
+	focus = {
+		id = ORA_night_hammer_project
+		icon = GFX_goal_finalize_superstructure
+		x = 3
+		y = 12
+		cost = 8
+		search_filters = { FOCUS_FILTER_INDUSTRY FOCUS_FILTER_RESEARCH }
+		prerequisite = { focus = ORA_rule_through_terror }
+		prerequisite = { focus = ORA_army_of_the_outer_rim }
+		completion_reward = {
+			if = {
+				limit = { owns_state = 26 controls_state = 26 }
+				26 = {
+					add_extra_state_shared_building_slots = 3
+					add_building_construction = {
+						type = dockyard
+						level = 3
+						instant_build = yes
+					}
+				}
+			}
+			else = {
+				random_owned_controlled_state = {
+					limit = {
+						is_core_of = ORA
+						is_coastal = yes
+					}
+					add_extra_state_shared_building_slots = 3
+					add_building_construction = {
+						type = dockyard
+						level = 3
+						instant_build = yes
+					}
+				}
+			}
+			add_tech_bonus = {
+				name = ORA_night_hammer_project
+				bonus = 1.0
+				uses = 1
+				category = naval_equipment
+			}
+		}
+	}
+	focus = {
+		id = ORA_launch_night_hammer
+		icon = GFX_goal_vaders_star_dreadnoughts
+		x = 3
+		y = 13
+		cost = 8
+		search_filters = { FOCUS_FILTER_NAVY_XP }
+		prerequisite = { focus = ORA_night_hammer_project }
+		completion_reward = {
+			custom_effect_tooltip = ORA_night_hammer_tt
+			if = {
+				limit = { has_dlc = "Man the Guns" }
+				hidden_effect = {
+					create_equipment_variant = {
+						name = "Executor Class"
+						type = ship_hull_dreadnought_1
+						allow_without_tech = yes
+						modules = {
+							fixed_ship_engine_slot = heavy_ship_engine_4
+							fixed_ship_battery_slot = ship_super_heavy_battery_1
+							fixed_ship_anti_air_slot = ship_anti_air_2
+							fixed_ship_radar_slot = empty
+							fixed_ship_fire_control_system_slot = ship_fire_control_system_2
+							fixed_ship_secondaries_slot = ship_secondaries_2
+							fixed_ship_armor_slot = ship_armor_shbb
+							front_1_custom_slot = ship_super_heavy_battery_1
+							front_2_custom_slot = ship_super_heavy_battery_1
+							mid_1_custom_slot = ship_secondaries_1
+							mid_2_custom_slot = ship_secondaries_1
+							mid_3_custom_slot = ship_anti_air_1
+							rear_1_custom_slot = ship_super_heavy_battery_1
+							rear_2_custom_slot = ship_super_heavy_battery_1
+						}
+					}
+					if = {
+						limit = { controls_state = 26 }
+						load_oob = "ORA_night_hammer"
+					}
+					else = {
+						create_ship = {
+							type = ship_hull_dreadnought_1
+							equipment_variant = "Executor Class"
+							name = "Night Hammer"
+						}
+					}
+				}
+			}
+		}
+	}
+	focus = {
+		id = ORA_eriadu_authority
+		icon = GFX_goal_tarkin_doctrine_generic
+		x = 3
+		y = 14
+		cost = 8
+		search_filters = { FOCUS_FILTER_POLITICAL }
+		prerequisite = { focus = ORA_launch_night_hammer }
+		completion_reward = {
+			set_cosmetic_tag = ORA_ERIADU
+			if = {
+				limit = { has_country_leader = { character = ORA_sander_delvardus ruling_only = yes } }
+				remove_country_leader_trait = ORA_delvardus_successor
+				add_country_leader_trait = ORA_delvardus_superior_general
+			}
+		}
+	}
 	# caminho da Pentastar, do Kaine (depois do Impending Doom)
 	focus = {
 		id = ORA_reform_the_system
 		icon = GFX_goal_empire_senate_scale
-		x = 6
-		y = 8
+		x = 7
+		y = 9
 		cost = 8
 		search_filters = { FOCUS_FILTER_POLITICAL FOCUS_FILTER_STABILITY }
 		prerequisite = { focus = ORA_impending_doom }
@@ -1000,6 +1252,276 @@ focus = {
 			}
 			add_political_power = 120
 			add_stability = 0.05
+		}
+	}
+	focus = {
+		id = ORA_velcar_commerce_zone
+		icon = GFX_goal_establish_trade_networks
+		x = 6
+		y = 10
+		cost = 8
+		search_filters = { FOCUS_FILTER_INDUSTRY }
+		prerequisite = { focus = ORA_reform_the_system }
+		completion_reward = {
+			random_owned_controlled_state = {
+				limit = {
+					is_core_of = ORA
+				}
+				add_extra_state_shared_building_slots = 1
+				add_building_construction = {
+					type = industrial_complex
+					level = 1
+					instant_build = yes
+				}
+			}
+			random_owned_controlled_state = {
+				limit = {
+					is_core_of = ORA
+				}
+				add_extra_state_shared_building_slots = 1
+				add_building_construction = {
+					type = industrial_complex
+					level = 1
+					instant_build = yes
+				}
+			}
+			random_owned_controlled_state = {
+				limit = {
+					is_core_of = ORA
+				}
+				add_extra_state_shared_building_slots = 1
+				add_building_construction = {
+					type = industrial_complex
+					level = 1
+					instant_build = yes
+				}
+			}
+			add_ideas = ORA_velcar_idea
+		}
+	}
+	focus = {
+		id = ORA_pentastar_patrol
+		icon = GFX_goal_generic_patroltrooper
+		x = 8
+		y = 10
+		cost = 8
+		search_filters = { FOCUS_FILTER_MANPOWER }
+		prerequisite = { focus = ORA_reform_the_system }
+		completion_reward = {
+			custom_effect_tooltip = ORA_pentastar_patrol_tt
+			hidden_effect = {
+				if = {
+					limit = { NOT = { has_template = "Stormtrooper Legion" } }
+					division_template = {
+						name = "Stormtrooper Legion"
+						regiments = {
+							stormtrooper = { x = 0 y = 0 }
+							stormtrooper = { x = 0 y = 1 }
+							stormtrooper = { x = 0 y = 2 }
+							stormtrooper = { x = 1 y = 0 }
+							stormtrooper = { x = 1 y = 1 }
+							stormtrooper = { x = 1 y = 2 }
+							stormtrooper = { x = 2 y = 0 }
+							stormtrooper = { x = 2 y = 1 }
+							stormtrooper = { x = 2 y = 2 }
+						}
+						support = {
+							engineer = { x = 0 y = 0 }
+						}
+					}
+				}
+				capital_scope = {
+					create_unit = {
+						division = "name = \"1st Pentastar Patrol\" division_template = \"Stormtrooper Legion\" start_experience_factor = 0.3 start_equipment_factor = 1.0"
+						owner = ORA
+					}
+					create_unit = {
+						division = "name = \"2nd Pentastar Patrol\" division_template = \"Stormtrooper Legion\" start_experience_factor = 0.3 start_equipment_factor = 1.0"
+						owner = ORA
+					}
+					create_unit = {
+						division = "name = \"3rd Pentastar Patrol\" division_template = \"Stormtrooper Legion\" start_experience_factor = 0.3 start_equipment_factor = 1.0"
+						owner = ORA
+					}
+					create_unit = {
+						division = "name = \"4th Pentastar Patrol\" division_template = \"Stormtrooper Legion\" start_experience_factor = 0.3 start_equipment_factor = 1.0"
+						owner = ORA
+					}
+				}
+			}
+			add_ideas = ORA_pentastar_patrol_idea
+		}
+	}
+	focus = {
+		id = ORA_corporate_partners
+		icon = GFX_goal_imperial_credits_handshake
+		x = 6
+		y = 11
+		cost = 8
+		search_filters = { FOCUS_FILTER_INDUSTRY }
+		prerequisite = { focus = ORA_velcar_commerce_zone }
+		completion_reward = {
+			random_owned_controlled_state = {
+				limit = {
+					is_core_of = ORA
+				}
+				add_extra_state_shared_building_slots = 1
+				add_building_construction = {
+					type = arms_factory
+					level = 1
+					instant_build = yes
+				}
+			}
+			random_owned_controlled_state = {
+				limit = {
+					is_core_of = ORA
+				}
+				add_extra_state_shared_building_slots = 1
+				add_building_construction = {
+					type = arms_factory
+					level = 1
+					instant_build = yes
+				}
+			}
+			add_ideas = ORA_corporate_partners_idea
+		}
+	}
+	focus = {
+		id = ORA_enforcers_of_order
+		icon = GFX_goal_restore_order
+		x = 8
+		y = 11
+		cost = 8
+		search_filters = { FOCUS_FILTER_STABILITY }
+		prerequisite = { focus = ORA_pentastar_patrol }
+		completion_reward = {
+			add_ideas = ORA_enforcers_of_order_idea
+		}
+	}
+	focus = {
+		id = ORA_pentastar_talks
+		icon = GFX_goal_officers_talking
+		x = 7
+		y = 12
+		cost = 8
+		search_filters = { FOCUS_FILTER_POLITICAL }
+		prerequisite = { focus = ORA_corporate_partners }
+		prerequisite = { focus = ORA_enforcers_of_order }
+		completion_reward = {
+			if = {
+				limit = {
+					country_exists = KAM
+					NOT = { has_war_with = KAM }
+				}
+				KAM = {
+					add_ideas = ORA_pentastar_partner
+					add_opinion_modifier = { target = ORA modifier = ORA_pentastar_talks_opinion }
+					reverse_add_opinion_modifier = { target = ORA modifier = ORA_pentastar_talks_opinion }
+				}
+			}
+			if = {
+				limit = {
+					country_exists = MON
+					NOT = { has_war_with = MON }
+				}
+				MON = {
+					add_ideas = ORA_pentastar_partner
+					add_opinion_modifier = { target = ORA modifier = ORA_pentastar_talks_opinion }
+					reverse_add_opinion_modifier = { target = ORA modifier = ORA_pentastar_talks_opinion }
+				}
+			}
+			if = {
+				limit = {
+					country_exists = LOT
+					NOT = { has_war_with = LOT }
+				}
+				LOT = {
+					add_ideas = ORA_pentastar_partner
+					add_opinion_modifier = { target = ORA modifier = ORA_pentastar_talks_opinion }
+					reverse_add_opinion_modifier = { target = ORA modifier = ORA_pentastar_talks_opinion }
+				}
+			}
+			# Kashyyyk: quem controlar Kachirho, menos o proprio ORA e o Imperio
+			if = {
+				limit = {
+					141 = {
+						owner = {
+							NOT = { tag = ORA }
+							NOT = { tag = EMP }
+							NOT = { has_war_with = ORA }
+							NOT = { has_idea = ORA_pentastar_partner }
+						}
+					}
+				}
+				141 = {
+					owner = {
+						add_ideas = ORA_pentastar_partner
+						add_opinion_modifier = { target = ORA modifier = ORA_pentastar_talks_opinion }
+						reverse_add_opinion_modifier = { target = ORA modifier = ORA_pentastar_talks_opinion }
+					}
+				}
+			}
+		}
+	}
+	focus = {
+		id = ORA_the_reaper
+		icon = GFX_goal_vaders_star_dreadnoughts
+		x = 6
+		y = 13
+		cost = 8
+		search_filters = { FOCUS_FILTER_NAVY_XP }
+		prerequisite = { focus = ORA_pentastar_talks }
+		completion_reward = {
+			custom_effect_tooltip = ORA_reaper_tt
+			if = {
+				limit = { has_dlc = "Man the Guns" }
+				hidden_effect = {
+					create_equipment_variant = {
+						name = "Executor Class"
+						type = ship_hull_dreadnought_1
+						allow_without_tech = yes
+						modules = {
+							fixed_ship_engine_slot = heavy_ship_engine_4
+							fixed_ship_battery_slot = ship_super_heavy_battery_1
+							fixed_ship_anti_air_slot = ship_anti_air_2
+							fixed_ship_radar_slot = empty
+							fixed_ship_fire_control_system_slot = ship_fire_control_system_2
+							fixed_ship_secondaries_slot = ship_secondaries_2
+							fixed_ship_armor_slot = ship_armor_shbb
+							front_1_custom_slot = ship_super_heavy_battery_1
+							front_2_custom_slot = ship_super_heavy_battery_1
+							mid_1_custom_slot = ship_secondaries_1
+							mid_2_custom_slot = ship_secondaries_1
+							mid_3_custom_slot = ship_anti_air_1
+							rear_1_custom_slot = ship_super_heavy_battery_1
+							rear_2_custom_slot = ship_super_heavy_battery_1
+						}
+					}
+					if = {
+						limit = { controls_state = 114 }
+						load_oob = "ORA_reaper"
+					}
+					else = {
+						create_ship = {
+							type = ship_hull_dreadnought_1
+							equipment_variant = "Executor Class"
+							name = "Reaper"
+						}
+					}
+				}
+			}
+		}
+	}
+	focus = {
+		id = ORA_pentastar_alignment
+		icon = GFX_goal_beacon_of_the_order
+		x = 8
+		y = 13
+		cost = 8
+		search_filters = { FOCUS_FILTER_POLITICAL }
+		prerequisite = { focus = ORA_pentastar_talks }
+		completion_reward = {
+			set_cosmetic_tag = ORA_PENTASTAR
 		}
 	}
 	focus = {

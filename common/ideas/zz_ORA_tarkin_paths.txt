@@ -1,0 +1,73 @@
+# caminhos do Delvardus e da Pentastar
+ideas = {
+	country = {
+		ORA_rule_through_terror_idea = {
+			allowed = { always = no }
+			allowed_civil_war = { always = yes }
+			removal_cost = -1
+			picture = imperial_captives
+			modifier = {
+				resistance_growth_on_our_occupied_states = -0.25
+				required_garrison_factor = -0.20
+			}
+		}
+		ORA_army_of_the_outer_rim_idea = {
+			allowed = { always = no }
+			allowed_civil_war = { always = yes }
+			removal_cost = -1
+			picture = stormtrooper_good
+			modifier = {
+				army_attack_factor = 0.05
+				army_defence_factor = 0.05
+				army_org_factor = 0.10
+			}
+		}
+		ORA_velcar_idea = {
+			allowed = { always = no }
+			allowed_civil_war = { always = yes }
+			removal_cost = -1
+			picture = trade_federation
+			modifier = {
+				consumer_goods_factor = -0.05
+			}
+		}
+		ORA_pentastar_patrol_idea = {
+			allowed = { always = no }
+			allowed_civil_war = { always = yes }
+			removal_cost = -1
+			picture = stormtrooper_legions
+			modifier = {
+				army_defence_factor = 0.10
+			}
+		}
+		ORA_corporate_partners_idea = {
+			allowed = { always = no }
+			allowed_civil_war = { always = yes }
+			removal_cost = -1
+			picture = generic_factory_imperial
+			modifier = {
+				industrial_capacity_factory = 0.10
+			}
+		}
+		ORA_enforcers_of_order_idea = {
+			allowed = { always = no }
+			allowed_civil_war = { always = yes }
+			removal_cost = -1
+			picture = stormtrooper_salute
+			modifier = {
+				stability_factor = 0.10
+				resistance_growth_on_our_occupied_states = -0.15
+			}
+		}
+		ORA_pentastar_partner = {
+			allowed = { always = no }
+			allowed_civil_war = { always = yes }
+			removal_cost = -1
+			picture = imperial_officer_salute
+			modifier = {
+				industrial_capacity_factory = 0.05
+				political_power_factor = 0.05
+			}
+		}
+	}
+}

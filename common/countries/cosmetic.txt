@@ -130,3 +130,11 @@ ORA_ZSINJ = {
 	color = rgb { 184 174 98 }
 	color_ui = rgb { 184 174 98 }
 }
+ORA_ERIADU = {
+	color = rgb { 96 110 128 }
+	color_ui = rgb { 96 110 128 }
+}
+ORA_PENTASTAR = {
+	color = rgb { 58 84 140 }
+	color_ui = rgb { 58 84 140 }
+}

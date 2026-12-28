@@ -1,0 +1,22 @@
+units = {
+	fleet = {
+		name = "Reaper"
+		naval_base = 755
+		task_force = {
+			name = "Reaper"
+			location = 755
+			ship = {
+				name = "Reaper"
+				definition = dreadnought
+				start_experience_factor = 1.0
+				equipment = {
+					ship_hull_dreadnought_1 = {
+						amount = 1
+						owner = ORA
+						version_name = "Executor Class"
+					}
+				}
+			}
+		}
+	}
+}

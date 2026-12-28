@@ -1,0 +1,22 @@
+units = {
+	fleet = {
+		name = "Night Hammer"
+		naval_base = 1600
+		task_force = {
+			name = "Night Hammer"
+			location = 1600
+			ship = {
+				name = "Night Hammer"
+				definition = dreadnought
+				start_experience_factor = 1.0
+				equipment = {
+					ship_hull_dreadnought_1 = {
+						amount = 1
+						owner = ORA
+						version_name = "Executor Class"
+					}
+				}
+			}
+		}
+	}
+}

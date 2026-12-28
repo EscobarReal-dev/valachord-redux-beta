@@ -1,0 +1,5 @@
+opinion_modifiers = {
+	ORA_pentastar_talks_opinion = {
+		value = 50
+	}
+}
