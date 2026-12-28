@@ -1,0 +1,22 @@
+units = {
+	fleet = {
+		name = "Iron Fist"
+		naval_base = 755
+		task_force = {
+			name = "Iron Fist"
+			location = 755
+			ship = {
+				name = "Iron Fist"
+				definition = dreadnought
+				start_experience_factor = 1.0
+				equipment = {
+					ship_hull_dreadnought_1 = {
+						amount = 1
+						owner = ORA
+						version_name = "Executor Class"
+					}
+				}
+			}
+		}
+	}
+}

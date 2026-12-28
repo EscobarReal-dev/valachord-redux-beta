@@ -1,0 +1,7 @@
+# marcador invisivel: so libera o batalhao
+technologies = {
+	raptor_trooper_tech = {
+		allow = { always = no }
+		enable_subunits = { raptor_trooper }
+	}
+}
