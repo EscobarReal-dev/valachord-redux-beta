@@ -315,3 +315,14 @@ country_event = {
 		}
 	}
 }
+
+# paz com a CSA (efeitos em MNR_corporate_sector_peace)
+country_event = {
+	id = moncal.12
+	title = moncal.12.t
+	desc = moncal.12.d
+	picture = GFX_report_event_hologram
+	is_triggered_only = yes
+
+	option = { name = moncal.12.a }
+}

@@ -939,6 +939,7 @@ focus_tree = {
 				type = annex_everything
 				target = CSA
 			}
+			custom_effect_tooltip = MNR_self_sufficiency_tt
 		}
 	}
 
@@ -1349,6 +1350,96 @@ focus_tree = {
 		ai_will_do = { factor = 5 }
 		completion_reward = {
 			add_ideas = MNR_jewel_spirit
+		}
+	}
+
+	# depois da paz com a CSA: mais recursos nos estados dela
+	focus = {
+		id = MNR_expand_corporate_extraction
+		icon = GFX_goal_assess_industry
+		x = 0
+		y = 9
+		cost = 8
+		search_filters = { FOCUS_FILTER_INDUSTRY }
+		prerequisite = { focus = MNR_self_sufficiency }
+		available = {
+			country_exists = CSA
+			CSA = { is_subject_of = MNR }
+		}
+		ai_will_do = { factor = 8 }
+		completion_reward = {
+			216 = {
+				add_resource = {
+					type = chromium
+					amount = 13
+				}
+			}
+			216 = {
+				add_resource = {
+					type = steel
+					amount = 11
+				}
+			}
+			216 = {
+				add_resource = {
+					type = tungsten
+					amount = 6
+				}
+			}
+			217 = {
+				add_resource = {
+					type = steel
+					amount = 9
+				}
+			}
+			217 = {
+				add_resource = {
+					type = aluminium
+					amount = 3
+				}
+			}
+			217 = {
+				add_resource = {
+					type = tungsten
+					amount = 2
+				}
+			}
+			218 = {
+				add_resource = {
+					type = steel
+					amount = 13
+				}
+			}
+			218 = {
+				add_resource = {
+					type = aluminium
+					amount = 10
+				}
+			}
+			218 = {
+				add_resource = {
+					type = chromium
+					amount = 5
+				}
+			}
+			219 = {
+				add_resource = {
+					type = aluminium
+					amount = 12
+				}
+			}
+			219 = {
+				add_resource = {
+					type = steel
+					amount = 7
+				}
+			}
+			219 = {
+				add_resource = {
+					type = tungsten
+					amount = 2
+				}
+			}
 		}
 	}
 }

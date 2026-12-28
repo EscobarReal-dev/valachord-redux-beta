@@ -1,0 +1,58 @@
+# paz scriptada da guerra do foco MNR_self_sufficiency: a CSA vira puppet da MNR e cede todos os recursos
+MNR_corporate_sector_peace = {
+	MNR = {
+		set_country_flag = MNR_corporate_sector_subdued
+		if = {
+			limit = { has_war_with = CSA }
+			white_peace = CSA
+		}
+	}
+	CSA = {
+		if = {
+			limit = { is_in_faction = yes }
+			leave_faction = yes
+		}
+	}
+	MNR = {
+		set_autonomy = {
+			target = CSA
+			autonomy_state = autonomy_puppet
+			freedom_level = 0.4
+		}
+	}
+	CSA = {
+		every_owned_state = {
+			limit = { NOT = { is_controlled_by = CSA } }
+			set_state_controller_to = CSA
+		}
+		if = {
+			limit = { owns_state = 216 }
+			give_resource_rights = {
+				receiver = MNR
+				state = 216
+			}
+		}
+		if = {
+			limit = { owns_state = 217 }
+			give_resource_rights = {
+				receiver = MNR
+				state = 217
+			}
+		}
+		if = {
+			limit = { owns_state = 218 }
+			give_resource_rights = {
+				receiver = MNR
+				state = 218
+			}
+		}
+		if = {
+			limit = { owns_state = 219 }
+			give_resource_rights = {
+				receiver = MNR
+				state = 219
+			}
+		}
+	}
+	MNR = { country_event = { id = moncal.12 hours = 6 } }
+}
