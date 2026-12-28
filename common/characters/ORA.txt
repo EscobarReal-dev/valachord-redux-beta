@@ -165,6 +165,14 @@ characters = {
 			}
 		}
 	}
+	ORA_boc_aseca = {
+		name = "Boc Aseca"
+		portraits = {
+			army = {
+				large = "gfx/leaders/RYL/Generic_Twilek4.png"
+			}
+		}
+	}
 	ORA_ardus_kaine = {
 		name = "Ardus Kaine"
 		country_leader = {
