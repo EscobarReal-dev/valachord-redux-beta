@@ -41,6 +41,18 @@ ideas = {
 				consumer_goods_factor = 0.10
 			}
 		}
+		# substitui ORA_developing_planets (Rebuild What Remains)
+		ORA_developed_planets = {
+			allowed = { always = no }
+			allowed_civil_war = { always = yes }
+			removal_cost = -1
+			picture = generic_factory_imperial
+			modifier = {
+				production_speed_industrial_complex_factor = 0.10
+				production_speed_arms_factory_factor = 0.10
+				industrial_capacity_factory = 0.10
+			}
+		}
 		ORA_kdy_shipyards_idea = {
 			allowed = { always = no }
 			allowed_civil_war = { always = yes }

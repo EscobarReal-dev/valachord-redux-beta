@@ -1670,6 +1670,23 @@ focus = {
 		search_filters = { FOCUS_FILTER_INDUSTRY }
 		prerequisite = { focus = ORA_reform_the_system }
 		completion_reward = {
+			if = {
+				limit = { has_idea = ORA_developing_planets }
+				swap_ideas = {
+					remove_idea = ORA_developing_planets
+					add_idea = ORA_developed_planets
+				}
+			}
+			else_if = {
+				limit = { has_idea = Under_developed_Planets }
+				swap_ideas = {
+					remove_idea = Under_developed_Planets
+					add_idea = ORA_developed_planets
+				}
+			}
+			else = {
+				add_ideas = ORA_developed_planets
+			}
 			every_owned_state = {
 				limit = {
 					is_core_of = ORA

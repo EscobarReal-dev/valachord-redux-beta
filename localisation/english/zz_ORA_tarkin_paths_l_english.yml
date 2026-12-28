@@ -135,3 +135,5 @@
  ORA_restore_lothal_puppet:0 "Restore the Government of Lothal"
  ORA_restore_lothal_puppet_desc:0 "A loyal local government is cheaper than an occupation."
  ORA_restore_lothal_puppet_tt:0 "A loyal government takes over §YLothal§! as our puppet."
+ ORA_developed_planets:0 "Developed Planets"
+ ORA_developed_planets_desc:0 "The worlds we kept have roads, power and work. They no longer cost more than they give."
