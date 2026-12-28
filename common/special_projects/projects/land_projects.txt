@@ -2275,3 +2275,72 @@ sp_land_vanguard_infantry = {
 		sp_land_generic_reward_resource_scarcity
 	}
 }
+
+### FLAMETROOPERS ###
+sp_land_flametroopers = {
+	specialization = specialization_land
+
+	project_tags = sp_tag_artillery
+
+	visible = {
+		FROM = {
+			NOT = { has_tech = flametrooper_tech }
+		}
+	}
+
+	ai_will_do = {
+		base = 1
+	}
+
+	available = {
+		FROM = {
+			has_tech = infantry_weapons1
+		}
+	}
+
+	breakthrough_cost = {
+		specialization_land = 3
+	}
+
+	prototype_time = sp_time.prototype.medium
+
+	complexity = sp_complexity.medium
+
+	project_output = {
+		country_effects = {
+			if = {
+				limit = {
+					NOT = { has_template_containing_unit = flametrooper }
+				}
+				hidden_effect = {
+					load_oob = "unlock_flametroopers"
+				}
+				custom_effect_tooltip = UNLOCK_DIVISION_TEMPLATE
+			}
+		}
+
+		enable_subunits = {
+			flametrooper
+		}
+
+		enable_equipments = {
+			flamethrower_equipment_1
+		}
+	}
+
+	generic_prototype_rewards = {
+		sp_land_generic_reward_scientist_xp_1
+		sp_land_generic_reward_scientist_xp_2
+		sp_land_generic_reward_scientist_xp_3
+		sp_land_generic_reward_army_xp_1
+		sp_land_generic_reward_army_xp_2
+		sp_land_generic_reward_army_xp_3
+		sp_land_generic_reward_major_progress_1
+		sp_land_generic_reward_major_progress_2
+		sp_land_generic_reward_major_progress_3
+		sp_land_generic_reward_test_failure_1
+		sp_land_generic_reward_test_failure_2
+		sp_land_generic_reward_test_failure_3
+		sp_land_generic_reward_resource_scarcity
+	}
+}

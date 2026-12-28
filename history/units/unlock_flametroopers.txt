@@ -1,0 +1,10 @@
+division_template = {
+	name = "Flametroopers"
+
+	regiments = {
+		flametrooper = { x = 0 y = 0 }
+		flametrooper = { x = 0 y = 1 }
+		flametrooper = { x = 1 y = 0 }
+		flametrooper = { x = 1 y = 1 }
+	}
+}

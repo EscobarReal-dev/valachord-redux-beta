@@ -841,6 +841,41 @@ focus = {
 		}
 	}
 	focus = {
+		id = ORA_flametrooper_corps
+		icon = GFX_goal_dismantle_stormtroopers
+		x = 0
+		y = 8
+		cost = 8
+		search_filters = { FOCUS_FILTER_ARMY_XP }
+		prerequisite = { focus = ORA_coruscant_reinforcements }
+		completion_reward = {
+			set_technology = { flametrooper_tech = 1 popup = no }
+			custom_effect_tooltip = ORA_flametrooper_corps_tt
+			division_template = {
+				name = "Flametrooper Corps"
+				regiments = {
+					flametrooper = { x = 0 y = 0 }
+					flametrooper = { x = 0 y = 1 }
+					flametrooper = { x = 0 y = 2 }
+				}
+			}
+			capital_scope = {
+				create_unit = {
+					division = "name = \"1st Flametrooper Corps\" division_template = \"Flametrooper Corps\" start_experience_factor = 0.3 start_equipment_factor = 1.0"
+					owner = ORA
+				}
+				create_unit = {
+					division = "name = \"2nd Flametrooper Corps\" division_template = \"Flametrooper Corps\" start_experience_factor = 0.3 start_equipment_factor = 1.0"
+					owner = ORA
+				}
+				create_unit = {
+					division = "name = \"3rd Flametrooper Corps\" division_template = \"Flametrooper Corps\" start_experience_factor = 0.3 start_equipment_factor = 1.0"
+					owner = ORA
+				}
+			}
+		}
+	}
+	focus = {
 		id = ORA_impending_doom
 		icon = GFX_goal_terminate_tarkin_doct
 		x = 4
