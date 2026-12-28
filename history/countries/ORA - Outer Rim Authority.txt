@@ -325,6 +325,13 @@ if = {
 			tank_nsb_engine_upgrade = 5
 		}
 	}
+	# reserva para repor as perdas das 4 divisoes de AT-AT
+	add_equipment_to_stockpile = {
+		type = heavy_tank_chassis_1
+		amount = 240
+		producer = ORA
+		variant_name = "All Terrain Armoured Transport"
+	}
 }
 
 # swamptroopers, speeders e trens
