@@ -19,6 +19,33 @@ on_actions = {
 				set_country_flag = MNR_hangars_built
 				MNR_build_air_facility = yes
 			}
+			# partidas em que o caminho foi escolhido antes de o foco dar o slot
+			if = {
+				limit = {
+					OR = {
+						has_completed_focus = MNR_quarren_rule
+						has_completed_focus = MNR_united_mon_cala
+						has_completed_focus = MNR_mon_calamari_rule
+					}
+					NOT = { has_country_flag = MNR_path_research_slot }
+				}
+				set_country_flag = MNR_path_research_slot
+				add_research_slot = 1
+			}
+			# partidas ja comecadas: Ackbar recebe a trait de Grand Admiral
+			if = {
+				limit = {
+					has_character = MNR_gial_ackbar
+					NOT = { has_country_flag = MNR_ackbar_grand_admiral }
+				}
+				set_country_flag = MNR_ackbar_grand_admiral
+				MNR_gial_ackbar = {
+					if = {
+						limit = { NOT = { has_trait = emp_grand_admiral } }
+						add_unit_leader_trait = emp_grand_admiral
+					}
+				}
+			}
 		}
 	}
 }

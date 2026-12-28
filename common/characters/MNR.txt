@@ -13,7 +13,7 @@ characters = {
 			}
 		}
 		navy_leader = {
-			traits = { navy_clonewars_veteran battleship_adherent ironside superior_tactician }
+			traits = { navy_clonewars_veteran battleship_adherent ironside superior_tactician emp_grand_admiral }
 			skill = 7
 			attack_skill = 5
 			defense_skill = 7

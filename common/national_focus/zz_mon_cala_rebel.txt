@@ -357,6 +357,7 @@ focus_tree = {
 		prerequisite = { focus = MNR_mon_calamari_fleet }
 		mutually_exclusive = { focus = MNR_quarren_rule focus = MNR_mon_calamari_rule }
 		available = {
+			has_war = no
 			power_balance_value = {
 				id = MNR_power_balance
 				value > -0.2
@@ -368,6 +369,8 @@ focus_tree = {
 		}
 		ai_will_do = { factor = 10 }
 		completion_reward = {
+			set_country_flag = MNR_path_research_slot
+			add_research_slot = 1
 			add_country_leader_role = {
 				character = MNR_gial_ackbar
 				promote_leader = yes
@@ -393,6 +396,7 @@ focus_tree = {
 		prerequisite = { focus = MNR_mon_calamari_fleet }
 		mutually_exclusive = { focus = MNR_united_mon_cala focus = MNR_mon_calamari_rule }
 		available = {
+			has_war = no
 			power_balance_value = {
 				id = MNR_power_balance
 				value < -0.2
@@ -406,6 +410,8 @@ focus_tree = {
 			}
 		}
 		completion_reward = {
+			set_country_flag = MNR_path_research_slot
+			add_research_slot = 1
 			# Ackbar so segue a Mon Cala unida
 			retire_character = MNR_gial_ackbar
 			add_ideas = MNR_quarren_host
@@ -434,6 +440,7 @@ focus_tree = {
 		prerequisite = { focus = MNR_mon_calamari_fleet }
 		mutually_exclusive = { focus = MNR_united_mon_cala focus = MNR_quarren_rule }
 		available = {
+			has_war = no
 			power_balance_value = {
 				id = MNR_power_balance
 				value > 0.2
@@ -447,6 +454,8 @@ focus_tree = {
 			}
 		}
 		completion_reward = {
+			set_country_flag = MNR_path_research_slot
+			add_research_slot = 1
 			# Ackbar so segue a Mon Cala unida
 			retire_character = MNR_gial_ackbar
 			add_ideas = MNR_mon_calamari_armada
@@ -1148,6 +1157,32 @@ focus_tree = {
 		prerequisite = { focus = MNR_rebuild_the_floating_cities }
 		ai_will_do = { factor = 5 }
 		completion_reward = {
+			random_owned_controlled_state = {
+				limit = {
+					is_core_of = MNR
+					is_coastal = yes
+					NOT = { state = 239 }
+				}
+				add_extra_state_shared_building_slots = 1
+				add_building_construction = {
+					type = dockyard
+					level = 1
+					instant_build = yes
+				}
+			}
+			random_owned_controlled_state = {
+				limit = {
+					is_core_of = MNR
+					is_coastal = yes
+					NOT = { state = 239 }
+				}
+				add_extra_state_shared_building_slots = 1
+				add_building_construction = {
+					type = dockyard
+					level = 1
+					instant_build = yes
+				}
+			}
 			add_ideas = MNR_shipwrights_guild_spirit
 		}
 	}
@@ -1162,12 +1197,31 @@ focus_tree = {
 		prerequisite = { focus = MNR_shipwrights_guild }
 		ai_will_do = { factor = 5 }
 		completion_reward = {
-			add_ideas = MNR_open_trade_lanes
-			add_equipment_to_stockpile = {
-				type = convoy
-				amount = 50
-				producer = MNR
+			random_owned_controlled_state = {
+				limit = {
+					is_core_of = MNR
+					NOT = { state = 239 }
+				}
+				add_extra_state_shared_building_slots = 1
+				add_building_construction = {
+					type = industrial_complex
+					level = 1
+					instant_build = yes
+				}
 			}
+			random_owned_controlled_state = {
+				limit = {
+					is_core_of = MNR
+					NOT = { state = 239 }
+				}
+				add_extra_state_shared_building_slots = 1
+				add_building_construction = {
+					type = industrial_complex
+					level = 1
+					instant_build = yes
+				}
+			}
+			country_event = { id = moncal.11 }
 		}
 	}
 
@@ -1181,6 +1235,30 @@ focus_tree = {
 		prerequisite = { focus = MNR_shipwrights_guild }
 		ai_will_do = { factor = 5 }
 		completion_reward = {
+			random_owned_controlled_state = {
+				limit = {
+					is_core_of = MNR
+					NOT = { state = 239 }
+				}
+				add_extra_state_shared_building_slots = 1
+				add_building_construction = {
+					type = industrial_complex
+					level = 1
+					instant_build = yes
+				}
+			}
+			random_owned_controlled_state = {
+				limit = {
+					is_core_of = MNR
+					NOT = { state = 239 }
+				}
+				add_extra_state_shared_building_slots = 1
+				add_building_construction = {
+					type = industrial_complex
+					level = 1
+					instant_build = yes
+				}
+			}
 			add_tech_bonus = {
 				name = MNR_automated_foundries
 				bonus = 1.0
@@ -1201,6 +1279,18 @@ focus_tree = {
 		prerequisite = { focus = MNR_automated_foundries }
 		ai_will_do = { factor = 5 }
 		completion_reward = {
+			random_owned_controlled_state = {
+				limit = {
+					is_core_of = MNR
+					NOT = { state = 239 }
+				}
+				add_extra_state_shared_building_slots = 1
+				add_building_construction = {
+					type = industrial_complex
+					level = 1
+					instant_build = yes
+				}
+			}
 			add_research_slot = 1
 		}
 	}

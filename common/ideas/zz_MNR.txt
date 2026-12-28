@@ -121,6 +121,15 @@ ideas = {
 				industrial_capacity_dockyard = 0.1
 			}
 		}
+		MNR_smuggler_routes = {
+			allowed = { always = no }
+			allowed_civil_war = { always = yes }
+			removal_cost = -1
+			picture = mon_cala_shipyards_spirit
+			modifier = {
+				consumer_goods_factor = -0.15
+			}
+		}
 		MNR_open_trade_lanes = {
 			allowed = { always = no }
 			allowed_civil_war = { always = yes }
