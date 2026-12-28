@@ -17,7 +17,7 @@ focus_tree = {
 		icon = GFX_goal_selkath_popular_uprising
 		x = 6
 		y = 0
-		cost = 5
+		cost = 1
 		search_filters = { FOCUS_FILTER_POLITICAL }
 		ai_will_do = { factor = 10 }
 		completion_reward = {
