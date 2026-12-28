@@ -142,14 +142,6 @@ characters = {
 	# recrutado pelo foco ORA_high_inquisitor; mesmos valores iniciais do Rahm Kota
 	ORA_kohl_seerdon = {
 		name = "Kohl Seerdon"
-		corps_commander = {
-			traits = { infantry_officer stormtrooper_officer harsh_leader }
-			skill = 4
-			attack_skill = 4
-			defense_skill = 3
-			planning_skill = 4
-			logistics_skill = 2
-		}
 		portraits = {
 			army = {
 				large = "gfx/leaders/EMP/Generic_Imperial_6.png"
@@ -158,14 +150,6 @@ characters = {
 	}
 	ORA_jerec = {
 		name = "Jerec"
-		corps_commander = {
-			traits = { infantry_officer trait_reckless militia_general master force_sensitive red_lightsaber }
-			skill = 5
-			attack_skill = 5
-			defense_skill = 3
-			planning_skill = 3
-			logistics_skill = 5
-		}
 		portraits = {
 			army = {
 				large = "gfx/leaders/ORA/Jerec.png"

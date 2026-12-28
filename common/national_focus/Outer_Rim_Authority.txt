@@ -1825,7 +1825,17 @@ focus = {
 			custom_effect_tooltip = ORA_tarkins_officers_bonus_tt
 			hidden_effect = { set_technology = { ora_tarkin_officers_training = 1 popup = no } }
 			custom_effect_tooltip = ORA_seerdon_joins_tt
-			hidden_effect = { recruit_character = ORA_kohl_seerdon }
+			hidden_effect = {
+				add_corps_commander_role = {
+					character = ORA_kohl_seerdon
+					traits = { infantry_officer stormtrooper_officer harsh_leader }
+					skill = 4
+					attack_skill = 4
+					defense_skill = 3
+					planning_skill = 4
+					logistics_skill = 2
+				}
+			}
 		}
 	}
 	focus = {
@@ -2005,7 +2015,17 @@ focus = {
 		}
 		completion_reward = {
 			custom_effect_tooltip = ORA_jerec_joins_tt
-			hidden_effect = { recruit_character = ORA_jerec }
+			hidden_effect = {
+				add_corps_commander_role = {
+					character = ORA_jerec
+					traits = { infantry_officer trait_reckless militia_general master force_sensitive red_lightsaber }
+					skill = 5
+					attack_skill = 5
+					defense_skill = 3
+					planning_skill = 3
+					logistics_skill = 5
+				}
+			}
 		}
 	}
 	focus = {
