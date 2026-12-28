@@ -130,3 +130,5 @@
  EMP_political_assassination_tt:0 "Cancels the manpower gained from one §YRecruitment Effort§!"
  MON_garrison_in_disarray:0 "Garrison in Disarray"
  MON_garrison_in_disarray_desc:0 "Half the officers were caught off guard by the uprising and the other half do not trust their own men. It will take time before the garrison fights as one again."
+ MNR_mc80_program_spirit:0 "The MC80 Program"
+ MNR_mc80_program_spirit_desc:0 "Every shipyard of Mon Cala now builds from the same plans, and what was learned on the first cruiser saves months on the next."

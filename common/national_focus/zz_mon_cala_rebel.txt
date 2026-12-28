@@ -692,6 +692,7 @@ focus_tree = {
 		prerequisite = { focus = MNR_naval_academy }
 		ai_will_do = { factor = 5 }
 		completion_reward = {
+			add_ideas = MNR_mc80_program_spirit
 		}
 	}
 
