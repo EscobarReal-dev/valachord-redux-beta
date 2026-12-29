@@ -1,0 +1,303 @@
+# Alderaan e a guerra civil de Mon Cala
+# antes da guerra: adiantam a contagem (uma decisao de cada vez, junto com as de alderaan_decisions.txt)
+inevitable_uprising = {
+	ALD_smuggle_weapons_to_dac = {
+		icon = generic_army_support
+		allowed = { tag = ALD }
+		visible = { NOT = { has_global_flag = mon_cala_uprising } }
+		available = {
+			NOT = { has_country_flag = ALD_inevitable_civil_war_in_progress_flag }
+			has_equipment = { infantry_equipment > 499 }
+		}
+		cost = 40
+		fire_only_once = yes
+		days_remove = 30
+		cancel_trigger = { has_global_flag = mon_cala_uprising }
+		ai_will_do = { base = 100 }
+		complete_effect = {
+			hidden_effect = { set_country_flag = ALD_inevitable_civil_war_in_progress_flag }
+		}
+		remove_effect = {
+			add_equipment_to_stockpile = {
+				type = infantry_equipment
+				amount = -500
+			}
+			custom_effect_tooltip = ALD_smuggle_weapons_to_dac_tt
+			hidden_effect = { set_global_flag = ALD_weapons_smuggled_to_dac }
+			add_days_mission_timeout = {
+				mission = MON_uprising
+				days = -25
+			}
+			hidden_effect = {
+				ORA = {
+					add_days_mission_timeout = {
+						mission = MON_uprising
+						days = -25
+					}
+				}
+				MON = {
+					add_days_mission_timeout = {
+						mission = MON_uprising
+						days = -25
+					}
+				}
+				clr_country_flag = ALD_inevitable_civil_war_in_progress_flag
+			}
+		}
+	}
+
+	ALD_unite_the_dac_resistance = {
+		icon = generic_rebel
+		allowed = { tag = ALD }
+		visible = { NOT = { has_global_flag = mon_cala_uprising } }
+		available = {
+			NOT = { has_country_flag = ALD_inevitable_civil_war_in_progress_flag }
+
+		}
+		cost = 75
+		fire_only_once = no
+		days_re_enable = 365
+		days_remove = 40
+		cancel_trigger = { has_global_flag = mon_cala_uprising }
+		ai_will_do = { base = 100 }
+		complete_effect = {
+			hidden_effect = { set_country_flag = ALD_inevitable_civil_war_in_progress_flag }
+		}
+		remove_effect = {
+			MON = { add_stability = -0.03 }
+			add_days_mission_timeout = {
+				mission = MON_uprising
+				days = -30
+			}
+			hidden_effect = {
+				ORA = {
+					add_days_mission_timeout = {
+						mission = MON_uprising
+						days = -30
+					}
+				}
+				MON = {
+					add_days_mission_timeout = {
+						mission = MON_uprising
+						days = -30
+					}
+				}
+				clr_country_flag = ALD_inevitable_civil_war_in_progress_flag
+			}
+		}
+	}
+
+	ALD_free_the_dac_senators = {
+		icon = generic_handcuffs
+		allowed = { tag = ALD }
+		visible = { NOT = { has_global_flag = mon_cala_uprising } }
+		available = {
+			NOT = { has_country_flag = ALD_inevitable_civil_war_in_progress_flag }
+			OR = {
+				has_global_flag = MON_meena_tills_imprisoned
+				has_global_flag = MON_tundra_dowmeia_imprisoned
+			}
+		}
+		cost = 120
+		fire_only_once = yes
+		days_remove = 50
+		cancel_trigger = { has_global_flag = mon_cala_uprising }
+		ai_will_do = { base = 150 }
+		complete_effect = {
+			hidden_effect = { set_country_flag = ALD_inevitable_civil_war_in_progress_flag }
+		}
+		remove_effect = {
+			custom_effect_tooltip = ALD_free_the_dac_senators_tt
+			hidden_effect = {
+				clr_global_flag = MON_meena_tills_imprisoned
+				clr_global_flag = MON_tundra_dowmeia_imprisoned
+			}
+			add_days_mission_timeout = {
+				mission = MON_uprising
+				days = -40
+			}
+			hidden_effect = {
+				ORA = {
+					add_days_mission_timeout = {
+						mission = MON_uprising
+						days = -40
+					}
+				}
+				MON = {
+					add_days_mission_timeout = {
+						mission = MON_uprising
+						days = -40
+					}
+				}
+				clr_country_flag = ALD_inevitable_civil_war_in_progress_flag
+			}
+		}
+	}
+
+}
+
+# durante a guerra: ajuda aos rebeldes, cada etapa libera a seguinte (variavel ALD_dac_stage)
+ALD_mon_cala_category = {
+	ALD_dac_arm_the_rebels = {
+		icon = generic_army_support
+		allowed = { original_tag = ALD }
+		visible = { check_variable = { ALD_dac_stage = 0 } }
+		available = { has_equipment = { infantry_equipment > 999 } }
+		cost = 25
+		days_remove = 14
+		cancel_trigger = {
+			NOT = {
+				MNR = {
+					exists = yes
+					has_war_with = MON
+				}
+			}
+		}
+		ai_will_do = { base = 40 }
+		remove_effect = {
+			send_equipment = {
+				equipment = infantry_equipment
+				amount = 1000
+				target = MNR
+			}
+			hidden_effect = { set_variable = { ALD_dac_stage = 1 } }
+		}
+	}
+
+	ALD_dac_volunteers = {
+		icon = generic_rebel_helm
+		allowed = { original_tag = ALD }
+		visible = { check_variable = { ALD_dac_stage = 1 } }
+		cost = 35
+		days_remove = 14
+		cancel_trigger = {
+			NOT = {
+				MNR = {
+					exists = yes
+					has_war_with = MON
+				}
+			}
+		}
+		ai_will_do = { base = 40 }
+		remove_effect = {
+			custom_effect_tooltip = ALD_dac_while_war_tt
+			add_ideas = ALD_volunteers_for_dac
+			hidden_effect = {
+				add_ai_strategy = {
+					type = send_volunteers_desire
+					id = "MNR"
+					value = 100
+				}
+			}
+			hidden_effect = { set_variable = { ALD_dac_stage = 2 } }
+		}
+	}
+
+	ALD_dac_military_advisors = {
+		icon = generic_military
+		allowed = { original_tag = ALD }
+		visible = { check_variable = { ALD_dac_stage = 2 } }
+		cost = 35
+		days_remove = 21
+		cancel_trigger = {
+			NOT = {
+				MNR = {
+					exists = yes
+					has_war_with = MON
+				}
+			}
+		}
+		ai_will_do = { base = 40 }
+		remove_effect = {
+			MNR = {
+				add_timed_idea = {
+					idea = MNR_alderaan_advisors
+					days = 180
+				}
+			}
+			hidden_effect = { set_variable = { ALD_dac_stage = 3 } }
+		}
+	}
+
+	ALD_dac_relief_convoys = {
+		icon = generic_civil_support
+		allowed = { original_tag = ALD }
+		visible = { check_variable = { ALD_dac_stage = 3 } }
+		cost = 50
+		days_remove = 30
+		cancel_trigger = {
+			NOT = {
+				MNR = {
+					exists = yes
+					has_war_with = MON
+				}
+			}
+		}
+		ai_will_do = { base = 30 }
+		remove_effect = {
+			custom_effect_tooltip = ALD_dac_while_war_tt
+			MNR = {
+				add_ideas = MNR_alderaan_relief
+				add_fuel = 5000
+			}
+			hidden_effect = { set_variable = { ALD_dac_stage = 4 } }
+		}
+	}
+
+	ALD_dac_rebel_cells = {
+		icon = generic_rebel
+		allowed = { original_tag = ALD }
+		visible = { check_variable = { ALD_dac_stage = 4 } }
+		available = { has_manpower > 19999 }
+		cost = 50
+		days_remove = 60
+		cancel_trigger = {
+			NOT = {
+				MNR = {
+					exists = yes
+					has_war_with = MON
+				}
+			}
+		}
+		ai_will_do = { base = 30 }
+		remove_effect = {
+			add_manpower = -20000
+			MNR = {
+				if = {
+					limit = { NOT = { has_template = "Alliance Cell" } }
+					division_template = {
+						name = "Alliance Cell"
+						is_locked = yes
+						regiments = {
+							infantry = { x = 0 y = 0 }
+							infantry = { x = 0 y = 1 }
+							infantry = { x = 0 y = 2 }
+							infantry = { x = 1 y = 0 }
+							infantry = { x = 1 y = 1 }
+							infantry = { x = 1 y = 2 }
+							infantry = { x = 2 y = 0 }
+							infantry = { x = 2 y = 1 }
+							infantry = { x = 2 y = 2 }
+						}
+						support = {
+							engineer = { x = 0 y = 0 }
+						}
+					}
+				}
+				random_owned_controlled_state = {
+					limit = {
+						is_core_of = MON
+						NOT = { state = 239 }
+					}
+					create_unit = {
+						division = "name = \"Alliance Cell\" division_template = \"Alliance Cell\" start_experience_factor = 0.3 start_equipment_factor = 1.0"
+						owner = MNR
+						count = 3
+					}
+				}
+			}
+			hidden_effect = { set_variable = { ALD_dac_stage = 5 } }
+		}
+	}
+
+}

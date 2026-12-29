@@ -268,9 +268,6 @@ inevitable_uprising = {
 		}
 
 		visible = {
-			EMP = {
-				has_completed_focus = EMP_diplomats_to_dac
-			}
 			NOT = { has_global_flag = mon_cala_uprising }
 		}
 
@@ -345,9 +342,6 @@ inevitable_uprising = {
 		}
 
 		visible = {
-			EMP = {
-				has_completed_focus = EMP_diplomats_to_dac
-			}
 			NOT = { has_global_flag = mon_cala_uprising }
 		}
 
@@ -413,9 +407,6 @@ inevitable_uprising = {
 		}
 
 		visible = {
-			EMP = {
-				has_completed_focus = EMP_diplomats_to_dac
-			}
 			NOT = { has_global_flag = mon_cala_uprising }
 		}
 
@@ -479,9 +470,6 @@ inevitable_uprising = {
 		}
 
 		visible = {
-			EMP = {
-				has_completed_focus = EMP_diplomats_to_dac
-			}
 			NOT = { has_global_flag = mon_cala_uprising }
 		}
 
@@ -551,9 +539,6 @@ inevitable_uprising = {
 		}
 
 		visible = {
-			EMP = {
-				has_completed_focus = EMP_diplomats_to_dac
-			}
 			NOT = { has_global_flag = mon_cala_uprising }
 		}
 

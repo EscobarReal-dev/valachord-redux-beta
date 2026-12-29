@@ -234,6 +234,14 @@ mon_cala_start_civil_war = {
 					}
 				}
 				if = {
+					limit = { has_global_flag = ALD_weapons_smuggled_to_dac }
+					add_equipment_to_stockpile = {
+						type = infantry_equipment
+						amount = 500
+						producer = ALD
+					}
+				}
+				if = {
 					limit = { has_global_flag = MON_symbols_banned }
 					add_manpower = 10000
 				}

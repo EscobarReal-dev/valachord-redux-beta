@@ -1,0 +1,39 @@
+on_actions = {
+	# a guerra acabou: o apoio termina e as etapas recomecam se houver outra revolta
+	on_daily_ALD = {
+		effect = {
+			if = {
+				limit = {
+					check_variable = { ALD_dac_stage > 0 }
+					NOT = {
+						MNR = {
+							exists = yes
+							has_war_with = MON
+						}
+					}
+				}
+				set_variable = { ALD_dac_stage = 0 }
+				if = {
+					limit = { has_idea = ALD_volunteers_for_dac }
+					remove_ideas = ALD_volunteers_for_dac
+					add_ai_strategy = {
+						type = send_volunteers_desire
+						id = "MNR"
+						value = -100
+					}
+				}
+			}
+		}
+	}
+	on_daily_MNR = {
+		effect = {
+			if = {
+				limit = {
+					has_idea = MNR_alderaan_relief
+					NOT = { has_war_with = MON }
+				}
+				remove_ideas = MNR_alderaan_relief
+			}
+		}
+	}
+}
