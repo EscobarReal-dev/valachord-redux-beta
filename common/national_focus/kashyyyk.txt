@@ -2305,7 +2305,6 @@ focus_tree = {
 				name = kar_clan_cruisers
 				bonus = 1.0
 				uses = 2
-				category = cl_tech
 				category = ca_tech
 			}
 		}
