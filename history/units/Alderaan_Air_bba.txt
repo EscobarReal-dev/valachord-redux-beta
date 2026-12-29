@@ -18,7 +18,7 @@ air_wings = {
 			amount = 100
 		}
 		name = "Royal Security Squadron"
-		small_plane_naval_bomber_airframe_2 =  {
+		small_plane_naval_bomber_airframe_1 =  {
 			owner = "ALD" version_name = "BTL-A6 Deepspace Y-Wing" 
 			amount = 100
 		}

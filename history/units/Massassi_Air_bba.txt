@@ -5,7 +5,7 @@ air_wings = {
 			amount = 100
 		}
 		name = "Red Squadron"
-		small_plane_naval_bomber_airframe_2 =  {
+		small_plane_naval_bomber_airframe_1 =  {
 			owner = "MAS" version_name = "BTL-B Y-Wing" 
 			amount = 100
 		}

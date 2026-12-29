@@ -357,12 +357,11 @@ if = {
 	}
 	create_equipment_variant = {
 		name = "BTL-B Y-Wing"
-		type = small_plane_naval_bomber_airframe_2
+		type = small_plane_naval_bomber_airframe_1
 		allow_without_tech = yes
 		modules = {
 			fixed_main_weapon_slot = torpedo_mounting
 			fixed_auxiliary_weapon_slot_1 = small_bomb_bay
-			fixed_auxiliary_weapon_slot_2 = rocket_rails
 			engine_type_slot = engine_2_2x
 			special_type_slot_1 = armor_plate_small
 			special_type_slot_2 = self_sealing_fuel_tanks_small
