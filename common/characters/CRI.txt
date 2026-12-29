@@ -11,7 +11,7 @@ characters = {
 			skill = 3
 			attack_skill = 6
 			defense_skill = 2
-			planning_skill = 2
+			planning_skill = 1
 			logistics_skill = 1
 		}
 		advisor = {

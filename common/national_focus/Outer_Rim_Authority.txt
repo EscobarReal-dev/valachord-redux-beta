@@ -2266,7 +2266,7 @@ focus = {
 					skill = 5
 					attack_skill = 5
 					defense_skill = 3
-					planning_skill = 3
+					planning_skill = 1
 					logistics_skill = 5
 				}
 				add_corps_commander_role = {
