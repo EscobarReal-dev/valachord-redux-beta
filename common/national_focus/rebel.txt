@@ -3914,25 +3914,18 @@ focus_tree = {
 			add_political_power = 50
 			air_experience = 50
 			ALD = {
-				hidden_effect = {
-					create_equipment_variant = {
-						name = "T65B X-Wing"
-						type = small_plane_airframe_3
-						allow_without_tech = yes
-						obsolete = yes
-						modules = {
-							fixed_main_weapon_slot = heavy_mg_4x
-							fixed_auxiliary_weapon_slot_1 = bomb_locks
-							engine_type_slot = engine_3_1x
-							special_type_slot_1 = armor_plate_small
-						}
-					}
+				add_equipment_to_stockpile = {
+					type = small_plane_airframe_2
+					variant_name = "T-65B X-WING"
+					amount = 500
+					producer = ALD
 				}
-					add_equipment_to_stockpile = {
-						variant_name = "T65B X-Wing"
-						type = small_plane_airframe_3
-						amount = 25
-					}
+			}
+			add_ace = {
+				name = "Wedge"
+				surname = "Antilles"
+				callsign = "Rogue Leader"
+				type = fighter_genius
 			}
 			add_ace = {
 				name = "Tycho"
