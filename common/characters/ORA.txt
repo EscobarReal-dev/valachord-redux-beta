@@ -3,7 +3,7 @@ characters = {
 		name = "Wilhuff Tarkin"
 		country_leader = {
 			ideology = tarkin_doctrine
-			traits = { autocratic_imperialist }
+			traits = { ORA_tarkin_grand_moff ORA_sadistic_bastard }
 			
 			desc = POLITICS_TARKIN_DESC
 		}

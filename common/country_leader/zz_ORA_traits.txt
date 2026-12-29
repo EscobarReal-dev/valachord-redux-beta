@@ -37,4 +37,23 @@ leader_traits = {
 			factor = 1
 		}
 	}
+	ORA_tarkin_grand_moff = {
+		random = no
+		stability_factor = -0.05
+		war_support_factor = 0.10
+		industrial_capacity_factory = 0.05
+		industrial_capacity_dockyard = 0.10
+		production_speed_buildings_factor = 0.10
+		ai_will_do = {
+			factor = 1
+		}
+	}
+	ORA_sadistic_bastard = {
+		random = no
+		resistance_growth = 0.15
+		non_core_manpower = -0.40
+		ai_will_do = {
+			factor = 1
+		}
+	}
 }
