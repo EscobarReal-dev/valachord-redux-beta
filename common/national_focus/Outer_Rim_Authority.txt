@@ -183,6 +183,17 @@ focus = {
 		}
 		completion_reward = {
 			add_ideas = Tarkin_DoctrineORA1
+			# caminho do Tarkin: Zsinj sai
+			if = {
+				limit = { has_character = ORA_zsinj }
+				hidden_effect = {
+					if = {
+						limit = { has_idea = ORA_zsinj_advisor }
+						deactivate_advisor = ORA_zsinj_advisor
+					}
+				}
+				retire_character = ORA_zsinj
+			}
 			# Eriadu passa para a Outer Rim
 			26 = {
 				add_core_of = ORA
@@ -3031,6 +3042,27 @@ focus = {
 			add_political_power = 150
 			add_stability = 0.05
 			add_country_leader_trait = ORA_zsinj_grand_moff
+			# caminho do Zsinj: Kaine e Delvardus saem
+			if = {
+				limit = { has_character = ORA_ardus_kaine }
+				hidden_effect = {
+					if = {
+						limit = { has_idea = ORA_ardus_kaine_advisor }
+						deactivate_advisor = ORA_ardus_kaine_advisor
+					}
+				}
+				retire_character = ORA_ardus_kaine
+			}
+			if = {
+				limit = { has_character = ORA_sander_delvardus }
+				hidden_effect = {
+					if = {
+						limit = { has_idea = ORA_sander_delvardus_advisor }
+						deactivate_advisor = ORA_sander_delvardus_advisor
+					}
+				}
+				retire_character = ORA_sander_delvardus
+			}
 		}
 	}
 	focus = {
