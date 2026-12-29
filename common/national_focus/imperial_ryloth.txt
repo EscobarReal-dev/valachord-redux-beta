@@ -1320,7 +1320,7 @@ focus_tree = {
 					has_dlc = "Man the Guns"
 				}
 				add_tech_bonus = {
-					bonus = 0.5
+					bonus = 1.0
 					uses = 2
 					category = ca_tech
 				}
