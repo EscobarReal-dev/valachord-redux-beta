@@ -1,0 +1,11 @@
+# o cla Kryze precisa de ajuda: existe, nao e imperial e a Mandalore imperial (ou a guerra dos clas) continua
+KLV_needs_rebel_help = {
+	KLV = {
+		exists = yes
+		NOT = { has_government = imperial }
+		OR = {
+			country_exists = MDP
+			has_idea = mandalorian_civil_war
+		}
+	}
+}

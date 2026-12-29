@@ -68,3 +68,21 @@ MANDO_outlaw_pacification_requirements = {
 	has_political_power > 49.99
 	has_army_experience > 4.99
 }
+
+# a IA nao comeca outro foco de 56 dias logo antes de MDP_showdown_on_krownest abrir (998.6.1)
+MDP_ai_waits_for_showdown = {
+	has_completed_focus = MDP_compliance_of_the_countess
+	has_completed_focus = MDP_commence_planetary_mobilzation
+	NOT = { has_completed_focus = MDP_showdown_on_krownest }
+	date > 998.4.5
+	date < 998.8.1
+}
+
+# a IA nao comeca outro foco de 100 dias logo antes de MDP_showdown_on_krownest abrir (998.6.1)
+MDP_ai_waits_for_showdown_long = {
+	has_completed_focus = MDP_compliance_of_the_countess
+	has_completed_focus = MDP_commence_planetary_mobilzation
+	NOT = { has_completed_focus = MDP_showdown_on_krownest }
+	date > 998.2.20
+	date < 998.8.1
+}

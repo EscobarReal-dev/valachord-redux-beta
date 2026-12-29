@@ -1902,6 +1902,10 @@ focus_tree = {
 
 		ai_will_do = {
 			factor = 1
+			modifier = {
+				factor = 0
+				MDP_ai_waits_for_showdown = yes
+			}
 		}
 		completion_reward = {
 			army_experience = 25
@@ -1921,6 +1925,10 @@ focus_tree = {
 
 		ai_will_do = {
 			factor = 1
+			modifier = {
+				factor = 0
+				MDP_ai_waits_for_showdown = yes
+			}
 		}
 		
 		completion_reward = {
@@ -1946,6 +1954,10 @@ focus_tree = {
 
 		ai_will_do = {
 			factor = 1
+			modifier = {
+				factor = 0
+				MDP_ai_waits_for_showdown = yes
+			}
 		}
 		
 		completion_reward = {
@@ -1977,6 +1989,10 @@ focus_tree = {
 
 		ai_will_do = {
 			factor = 1
+			modifier = {
+				factor = 0
+				MDP_ai_waits_for_showdown = yes
+			}
 		}
 		
 		available = {
@@ -2006,6 +2022,10 @@ focus_tree = {
 
 		ai_will_do = {
 			factor = 1
+			modifier = {
+				factor = 0
+				MDP_ai_waits_for_showdown_long = yes
+			}
 		}
 		
 		available = {
@@ -2036,6 +2056,10 @@ focus_tree = {
 
 		ai_will_do = {
 			factor = 1
+			modifier = {
+				factor = 0
+				MDP_ai_waits_for_showdown = yes
+			}
 		}
 
 		completion_reward = {
@@ -2057,6 +2081,10 @@ focus_tree = {
 
 		ai_will_do = {
 			factor = 1
+			modifier = {
+				factor = 0
+				MDP_ai_waits_for_showdown = yes
+			}
 		}
 
 		completion_reward = {
@@ -2083,6 +2111,10 @@ focus_tree = {
 
 		ai_will_do = {
 			factor = 1
+			modifier = {
+				factor = 0
+				MDP_ai_waits_for_showdown = yes
+			}
 		}
 		
 		completion_reward = {
@@ -2112,6 +2144,13 @@ focus_tree = {
 
 	focus = {
 		id = MDP_communications_array
+		ai_will_do = {
+			factor = 1
+			modifier = {
+				factor = 0
+				MDP_ai_waits_for_showdown = yes
+			}
+		}
 		icon = GFX_goal_establishing_communications
 		x = 1 
 		y = 3
@@ -2160,6 +2199,10 @@ focus_tree = {
 
 		ai_will_do = {
 			factor = 1
+			modifier = {
+				factor = 0
+				MDP_ai_waits_for_showdown = yes
+			}
 		}
 		
 		available = {
@@ -2191,6 +2234,10 @@ focus_tree = {
 
 		ai_will_do = {
 			factor = 1
+			modifier = {
+				factor = 0
+				MDP_ai_waits_for_showdown = yes
+			}
 		}
 		completion_reward = {
 			add_tech_bonus = {
@@ -2215,6 +2262,10 @@ focus_tree = {
 
 		ai_will_do = {
 			factor = 1
+			modifier = {
+				factor = 0
+				MDP_ai_waits_for_showdown = yes
+			}
 		}
 		completion_reward = {
 			add_equipment_to_stockpile = {
@@ -2243,6 +2294,10 @@ focus_tree = {
 
 		ai_will_do = {
 			factor = 1
+			modifier = {
+				factor = 0
+				MDP_ai_waits_for_showdown = yes
+			}
 		}
 		
 		available = {
@@ -2303,6 +2358,10 @@ focus_tree = {
 
 		ai_will_do = {
 			factor = 1
+			modifier = {
+				factor = 0
+				MDP_ai_waits_for_showdown = yes
+			}
 		}
 		
 		available = {
@@ -2359,6 +2418,10 @@ focus_tree = {
 
 		ai_will_do = {
 			factor = 1
+			modifier = {
+				factor = 0
+				MDP_ai_waits_for_showdown = yes
+			}
 		}
 		
 		completion_reward = {
@@ -2387,6 +2450,10 @@ focus_tree = {
 
 		ai_will_do = {
 			factor = 15
+			modifier = {
+				factor = 0
+				MDP_ai_waits_for_showdown = yes
+			}
 		}
 		
 		available = {
@@ -2425,6 +2492,10 @@ focus_tree = {
 
 		ai_will_do = {
 			factor = 1
+			modifier = {
+				factor = 0
+				MDP_ai_waits_for_showdown = yes
+			}
 		}
 		
 		completion_reward = {
@@ -2445,6 +2516,10 @@ focus_tree = {
 
 		ai_will_do = {
 			factor = 1
+			modifier = {
+				factor = 0
+				MDP_ai_waits_for_showdown = yes
+			}
 		}
 		completion_reward = {
 			add_tech_bonus = {
@@ -2459,6 +2534,13 @@ focus_tree = {
 
 	focus = {
 		id = MDP_imperial_droid_analysts
+		ai_will_do = {
+			factor = 1
+			modifier = {
+				factor = 0
+				MDP_ai_waits_for_showdown = yes
+			}
+		}
 		icon = GFX_goal_k2_droid
 		x = -1
 		y = 1
@@ -2489,6 +2571,10 @@ focus_tree = {
 
 		ai_will_do = {
 			factor = 1
+			modifier = {
+				factor = 0
+				MDP_ai_waits_for_showdown = yes
+			}
 		}
 
 		completion_reward = {
@@ -2514,6 +2600,10 @@ focus_tree = {
 
 		ai_will_do = {
 			factor = 1
+			modifier = {
+				factor = 0
+				MDP_ai_waits_for_showdown = yes
+			}
 		}
 		
 		completion_reward = {
@@ -2539,6 +2629,10 @@ focus_tree = {
 
 		ai_will_do = {
 			factor = 1
+			modifier = {
+				factor = 0
+				MDP_ai_waits_for_showdown = yes
+			}
 		}
 
 		completion_reward = {
@@ -2564,6 +2658,10 @@ focus_tree = {
 
 		ai_will_do = {
 			factor = 1
+			modifier = {
+				factor = 0
+				MDP_ai_waits_for_showdown = yes
+			}
 		}
 		
 		completion_reward = {
@@ -2588,6 +2686,10 @@ focus_tree = {
 
 		ai_will_do = {
 			factor = 1
+			modifier = {
+				factor = 0
+				MDP_ai_waits_for_showdown = yes
+			}
 		}
 	
 		completion_reward = {

@@ -1,0 +1,134 @@
+# Kota, Saw e Alderaan ajudam o cla Kryze: as mesmas 4 decisoes para os tres, sem etapas
+REB_kryze_aid_category = {
+	REB_send_weapons_to_kryze = {
+		icon = generic_army_support
+		allowed = {
+			OR = {
+				original_tag = KOT
+				original_tag = PAR
+				original_tag = ALD
+			}
+		}
+		available = { has_equipment = { infantry_equipment > 749 } }
+		cost = 25
+		fire_only_once = no
+		days_re_enable = 90
+		days_remove = 14
+		cancel_trigger = { NOT = { KLV_needs_rebel_help = yes } }
+		ai_will_do = {
+			base = 100
+			# a IA so gasta com isso perto da guerra
+			modifier = {
+				factor = 0
+				date < 998.1.1
+				KLV = { NOT = { has_war_with = MDP } }
+			}
+		}
+		remove_effect = {
+			send_equipment = {
+				equipment = infantry_equipment
+				amount = 500
+				target = KLV
+			}
+		}
+	}
+	# 90 dias de obra + 275 de espera = uma vez a cada 365 dias
+	REB_help_kryze_workshops = {
+		icon = generic_factory
+		allowed = {
+			OR = {
+				original_tag = KOT
+				original_tag = PAR
+				original_tag = ALD
+			}
+		}
+		available = { num_of_civilian_factories_available_for_projects > 2 }
+		cost = 0
+		fire_only_once = no
+		days_remove = 90
+		days_re_enable = 275
+		modifier = { civilian_factory_use = 3 }
+		cancel_trigger = { NOT = { KLV_needs_rebel_help = yes } }
+		ai_will_do = {
+			base = 100
+			# a IA so gasta com isso perto da guerra
+			modifier = {
+				factor = 0
+				date < 998.1.1
+				KLV = { NOT = { has_war_with = MDP } }
+			}
+		}
+		remove_effect = {
+			KLV = {
+				add_offsite_building = {
+					type = arms_factory
+					level = 1
+				}
+			}
+		}
+	}
+	REB_send_manpower_to_kryze = {
+		icon = generic_people
+		allowed = {
+			OR = {
+				original_tag = KOT
+				original_tag = PAR
+				original_tag = ALD
+			}
+		}
+		available = { has_manpower > 9999 }
+		cost = 25
+		fire_only_once = no
+		days_re_enable = 90
+		days_remove = 21
+		cancel_trigger = { NOT = { KLV_needs_rebel_help = yes } }
+		ai_will_do = {
+			base = 80
+			# a IA so gasta com isso perto da guerra
+			modifier = {
+				factor = 0
+				date < 998.1.1
+				KLV = { NOT = { has_war_with = MDP } }
+			}
+		}
+		remove_effect = {
+			add_manpower = -5000
+			KLV = { add_manpower = 5000 }
+		}
+	}
+	REB_volunteers_to_kryze = {
+		icon = generic_rebel_helm
+		allowed = {
+			OR = {
+				original_tag = KOT
+				original_tag = PAR
+				original_tag = ALD
+			}
+		}
+		visible = { NOT = { has_idea = REB_volunteers_for_kryze } }
+		cost = 35
+		fire_only_once = no
+		days_remove = 14
+		cancel_trigger = { NOT = { KLV_needs_rebel_help = yes } }
+		ai_will_do = {
+			base = 100
+			# a IA so gasta com isso perto da guerra
+			modifier = {
+				factor = 0
+				date < 998.1.1
+				KLV = { NOT = { has_war_with = MDP } }
+			}
+		}
+		remove_effect = {
+			custom_effect_tooltip = REB_kryze_while_war_tt
+			add_ideas = REB_volunteers_for_kryze
+			hidden_effect = {
+				add_ai_strategy = {
+					type = send_volunteers_desire
+					id = "KLV"
+					value = 100
+				}
+			}
+		}
+	}
+}
