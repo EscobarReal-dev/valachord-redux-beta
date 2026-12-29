@@ -32,3 +32,15 @@ NDefines.NNavy.CAPITAL_RATIO_FOR_FULL_SCREENING_FOR_CARRIERS= 0.0
 -- 1.20: o mod nao tem carvao no mapa, entao as fabricas nao gastam energia
 NDefines.NProduction.BASE_ENERGY_COST = 0.0
 NDefines.NProduction.ENERGY_SCALING_COST_BY_FACTORY_COUNT = 0.0
+-- IA mais agressiva (no fim de cada linha, o valor do jogo original)
+NDefines.NAI.MAX_DISTANCE_NAVAL_INVASION = 800.0	-- 200: a galaxia e bem maior que a Terra; Batonn fica a 325 do porto imperial mais perto
+NDefines.NAI.MIN_INVASION_PLAN_VALUE_TO_EXECUTE = 0.2	-- 0.3
+NDefines.NAI.FAILED_INVASION_AREA_PRIO_FACTOR = 0.8	-- 0.5: nao desiste do alvo depois de uma invasao que falhou
+NDefines.NAI.AGGRESSIVENESS_CHECK_BASE = 1.2	-- 1.5
+NDefines.NAI.AGGRESSIVENESS_CHECK_CAREFUL = 0.45	-- 0.6
+NDefines.NAI.AGGRESSIVENESS_CHECK_PARTLY_FORTIFIED = 1.5	-- 2.0
+NDefines.NAI.AGGRESSIVENESS_CHECK_FULLY_FORTIFIED = 5	-- 10
+NDefines.NAI.AGGRESSIVENESS_CHECK_FULLY_FORTIFIED_POCKET = 3	-- 6
+NDefines.NAI.PLAN_ACTIVATION_SUPERIORITY_AGGRO = 1.5	-- 1.0
+NDefines.NAI.PLAN_AVG_PREPARATION_TO_EXECUTE = 0.35	-- 0.5
+NDefines.NAI.ATTACK_HEAVILY_DEFENDED_LIMIT = 0.35	-- 0.5

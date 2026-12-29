@@ -1,0 +1,79 @@
+# invasoes navais: sem ordem propria a IA ficava parada quando o inimigo nao tem fronteira por terra
+AI_naval_invasions_overseas = {
+	allowed = { always = yes }
+	enable = {
+		has_war = yes
+		any_enemy_country = {
+			has_capitulated = no
+			NOT = { is_neighbor_of = PREV }
+		}
+	}
+	abort_when_not_enabled = yes
+
+	ai_strategy = {
+		type = naval_invasion_focus
+		value = 100
+	}
+	ai_strategy = {
+		type = naval_invasion_dominance_weight
+		value = 50
+	}
+}
+
+# a guerra contra Batonn: uma ilha com um porto so
+EMP_invade_batonn = {
+	allowed = {
+		OR = {
+			original_tag = EMP
+			original_tag = ORA
+		}
+	}
+	enable = {
+		country_exists = BAT
+		has_war_with = BAT
+	}
+	abort_when_not_enabled = yes
+
+	ai_strategy = {
+		type = invade
+		id = BAT
+		value = 500
+	}
+	ai_strategy = {
+		type = invasion_unit_request
+		tag = BAT
+		value = 500
+	}
+	ai_strategy = {
+		type = naval_invasion_focus
+		value = 200
+	}
+	ai_strategy = {
+		type = naval_invasion_dominance_weight
+		value = 100
+	}
+	ai_strategy = {
+		type = naval_dominance
+		id = 421
+		value = 90
+	}
+	ai_strategy = {
+		type = naval_dominance
+		id = 428
+		value = 90
+	}
+	# depois do desembarque: ataca sem parar
+	ai_strategy = {
+		type = front_unit_request
+		tag = BAT
+		value = 300
+	}
+	ai_strategy = {
+		type = front_control
+		tag = BAT
+		ordertype = front
+		execution_type = rush
+		execute_order = yes
+		priority = 1000
+	}
+}
