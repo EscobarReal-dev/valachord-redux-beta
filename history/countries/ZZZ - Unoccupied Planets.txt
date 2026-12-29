@@ -277,7 +277,7 @@ create_equipment_variant = {
 		fixed_ship_secondaries_slot = dp_ship_secondaries_1
 		mid_1_custom_slot = empty
 		mid_2_custom_slot = empty
-		rear_1_custom_slot = empty
+		rear_1_custom_slot = ship_light_medium_battery_2
 	}
 }
 create_equipment_variant = {
