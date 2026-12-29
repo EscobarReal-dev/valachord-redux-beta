@@ -19,5 +19,34 @@ ideas = {
 				conscription = 0.03
 			}
 		}
+		kar_from_war_to_work_idea = {
+			picture = generic_build_infrastructure
+			allowed = { always = no }
+			allowed_civil_war = { always = yes }
+			removal_cost = -1
+			modifier = {
+				production_speed_buildings_factor = 0.15
+			}
+		}
+		kar_markets_of_kachirho_idea = {
+			picture = generic_goods_red_bonus
+			allowed = { always = no }
+			allowed_civil_war = { always = yes }
+			removal_cost = -1
+			modifier = {
+				consumer_goods_factor = -0.05
+			}
+		}
+		kar_kashyyyk_rebuilt_idea = {
+			picture = kashyyyk_above_ideology
+			allowed = { always = no }
+			allowed_civil_war = { always = yes }
+			removal_cost = -1
+			modifier = {
+				industrial_capacity_factory = 0.10
+				production_speed_buildings_factor = 0.10
+				stability_factor = 0.05
+			}
+		}
 	}
 }

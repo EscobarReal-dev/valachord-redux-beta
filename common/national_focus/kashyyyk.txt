@@ -3010,4 +3010,393 @@ focus_tree = {
 			custom_effect_tooltip = kar_fleet_planes_tt
 		}
 	}
+	### INDUSTRIA DEPOIS DA GUERRA: exige a guerra ganha (os 5 estados do planeta)
+	focus = {
+		id = kar_from_war_to_work
+		icon = GFX_goal_industrial_rebuilding
+		x = 30
+		y = 6
+		cost = 5
+		search_filters = { FOCUS_FILTER_INDUSTRY }
+		prerequisite = { focus = kar_tailor_economic_needs }
+		available = {
+			custom_trigger_tooltip = {
+				tooltip = kar_needs_all_kashyyyk_tt
+				owns_state = 141
+				owns_state = 142
+				owns_state = 143
+				owns_state = 144
+				owns_state = 145
+			}
+		}
+		cancel_if_invalid = no
+		continue_if_invalid = no
+		available_if_capitulated = no
+		ai_will_do = { factor = 1 }
+		completion_reward = {
+			add_political_power = 100
+			add_timed_idea = {
+				idea = kar_from_war_to_work_idea
+				days = 730
+			}
+		}
+	}
+	focus = {
+		id = kar_roads_between_the_trees
+		icon = GFX_goal_generic_infrastructure_effort
+		x = 27
+		y = 7
+		cost = 8
+		search_filters = { FOCUS_FILTER_INDUSTRY }
+		prerequisite = { focus = kar_from_war_to_work }
+		available = {
+			custom_trigger_tooltip = {
+				tooltip = kar_needs_all_kashyyyk_tt
+				owns_state = 141
+				owns_state = 142
+				owns_state = 143
+				owns_state = 144
+				owns_state = 145
+			}
+		}
+		cancel_if_invalid = no
+		continue_if_invalid = no
+		available_if_capitulated = no
+		ai_will_do = { factor = 1 }
+		completion_reward = {
+			144 = {
+				add_building_construction = {
+					type = infrastructure
+					level = 2
+					instant_build = yes
+				}
+			}
+			145 = {
+				add_building_construction = {
+					type = infrastructure
+					level = 2
+					instant_build = yes
+				}
+			}
+			141 = {
+				add_building_construction = {
+					type = infrastructure
+					level = 1
+					instant_build = yes
+				}
+			}
+			142 = {
+				add_building_construction = {
+					type = infrastructure
+					level = 1
+					instant_build = yes
+				}
+			}
+			143 = {
+				add_building_construction = {
+					type = infrastructure
+					level = 1
+					instant_build = yes
+				}
+			}
+		}
+	}
+	focus = {
+		id = kar_the_claatuvac_guild
+		icon = GFX_goal_kashyyyk_galaxy
+		x = 30
+		y = 7
+		cost = 8
+		search_filters = { FOCUS_FILTER_RESEARCH }
+		prerequisite = { focus = kar_from_war_to_work }
+		available = {
+			custom_trigger_tooltip = {
+				tooltip = kar_needs_all_kashyyyk_tt
+				owns_state = 141
+				owns_state = 142
+				owns_state = 143
+				owns_state = 144
+				owns_state = 145
+			}
+		}
+		cancel_if_invalid = no
+		continue_if_invalid = no
+		available_if_capitulated = no
+		ai_will_do = { factor = 1 }
+		completion_reward = {
+			add_tech_bonus = {
+				name = kar_the_claatuvac_guild
+				bonus = 1
+				uses = 2
+				category = industry
+			}
+			add_tech_bonus = {
+				name = kar_the_claatuvac_guild_elec
+				bonus = 1
+				uses = 2
+				category = electronics
+			}
+		}
+	}
+	focus = {
+		id = kar_reclaim_the_slaver_mines
+		icon = GFX_goal_kar_extraction
+		x = 33
+		y = 7
+		cost = 8
+		search_filters = { FOCUS_FILTER_INDUSTRY }
+		prerequisite = { focus = kar_from_war_to_work }
+		available = {
+			custom_trigger_tooltip = {
+				tooltip = kar_needs_all_kashyyyk_tt
+				owns_state = 141
+				owns_state = 142
+				owns_state = 143
+				owns_state = 144
+				owns_state = 145
+			}
+		}
+		cancel_if_invalid = no
+		continue_if_invalid = no
+		available_if_capitulated = no
+		ai_will_do = { factor = 1 }
+		completion_reward = {
+			add_resource = {
+				type = steel
+				amount = 20
+				state = 145
+			}
+			add_resource = {
+				type = chromium
+				amount = 16
+				state = 144
+			}
+			add_resource = {
+				type = tungsten
+				amount = 12
+				state = 141
+			}
+		}
+	}
+	focus = {
+		id = kar_wroshyr_timber_trade
+		icon = GFX_goal_wroshyr_extraction
+		x = 27
+		y = 8
+		cost = 8
+		search_filters = { FOCUS_FILTER_INDUSTRY }
+		prerequisite = { focus = kar_roads_between_the_trees }
+		available = {
+			custom_trigger_tooltip = {
+				tooltip = kar_needs_all_kashyyyk_tt
+				owns_state = 141
+				owns_state = 142
+				owns_state = 143
+				owns_state = 144
+				owns_state = 145
+			}
+		}
+		cancel_if_invalid = no
+		continue_if_invalid = no
+		available_if_capitulated = no
+		ai_will_do = { factor = 1 }
+		completion_reward = {
+			141 = {
+				add_extra_state_shared_building_slots = 2
+				add_building_construction = {
+					type = industrial_complex
+					level = 2
+					instant_build = yes
+				}
+			}
+			143 = {
+				add_extra_state_shared_building_slots = 2
+				add_building_construction = {
+					type = industrial_complex
+					level = 2
+					instant_build = yes
+				}
+			}
+		}
+	}
+	focus = {
+		id = kar_schools_of_the_elders
+		icon = GFX_goal_expand_research
+		x = 30
+		y = 8
+		cost = 8
+		search_filters = { FOCUS_FILTER_RESEARCH }
+		prerequisite = { focus = kar_the_claatuvac_guild }
+		available = {
+			custom_trigger_tooltip = {
+				tooltip = kar_needs_all_kashyyyk_tt
+				owns_state = 141
+				owns_state = 142
+				owns_state = 143
+				owns_state = 144
+				owns_state = 145
+			}
+		}
+		cancel_if_invalid = no
+		continue_if_invalid = no
+		available_if_capitulated = no
+		ai_will_do = { factor = 1 }
+		completion_reward = {
+			add_research_slot = 1
+		}
+	}
+	focus = {
+		id = kar_shadowlands_refineries
+		icon = GFX_goal_generic_refineries
+		x = 33
+		y = 8
+		cost = 8
+		search_filters = { FOCUS_FILTER_INDUSTRY }
+		prerequisite = { focus = kar_reclaim_the_slaver_mines }
+		available = {
+			custom_trigger_tooltip = {
+				tooltip = kar_needs_all_kashyyyk_tt
+				owns_state = 141
+				owns_state = 142
+				owns_state = 143
+				owns_state = 144
+				owns_state = 145
+			}
+		}
+		cancel_if_invalid = no
+		continue_if_invalid = no
+		available_if_capitulated = no
+		ai_will_do = { factor = 1 }
+		completion_reward = {
+			145 = {
+				add_extra_state_shared_building_slots = 4
+				add_building_construction = {
+					type = synthetic_refinery
+					level = 2
+					instant_build = yes
+				}
+				add_building_construction = {
+					type = fuel_silo
+					level = 2
+					instant_build = yes
+				}
+			}
+		}
+	}
+	focus = {
+		id = kar_markets_of_kachirho
+		icon = GFX_goal_establish_trade_networks
+		x = 27
+		y = 9
+		cost = 8
+		search_filters = { FOCUS_FILTER_INDUSTRY }
+		prerequisite = { focus = kar_wroshyr_timber_trade }
+		available = {
+			custom_trigger_tooltip = {
+				tooltip = kar_needs_all_kashyyyk_tt
+				owns_state = 141
+				owns_state = 142
+				owns_state = 143
+				owns_state = 144
+				owns_state = 145
+			}
+		}
+		cancel_if_invalid = no
+		continue_if_invalid = no
+		available_if_capitulated = no
+		ai_will_do = { factor = 1 }
+		completion_reward = {
+			141 = {
+				add_extra_state_shared_building_slots = 1
+				add_building_construction = {
+					type = industrial_complex
+					level = 1
+					instant_build = yes
+				}
+			}
+			142 = {
+				add_extra_state_shared_building_slots = 1
+				add_building_construction = {
+					type = industrial_complex
+					level = 1
+					instant_build = yes
+				}
+			}
+			add_ideas = kar_markets_of_kachirho_idea
+		}
+	}
+	focus = {
+		id = kar_workshops_of_the_free_clans
+		icon = GFX_goal_kar_local_workshops
+		x = 33
+		y = 9
+		cost = 8
+		search_filters = { FOCUS_FILTER_INDUSTRY }
+		prerequisite = { focus = kar_shadowlands_refineries }
+		available = {
+			custom_trigger_tooltip = {
+				tooltip = kar_needs_all_kashyyyk_tt
+				owns_state = 141
+				owns_state = 142
+				owns_state = 143
+				owns_state = 144
+				owns_state = 145
+			}
+		}
+		cancel_if_invalid = no
+		continue_if_invalid = no
+		available_if_capitulated = no
+		ai_will_do = { factor = 1 }
+		completion_reward = {
+			142 = {
+				add_extra_state_shared_building_slots = 2
+				add_building_construction = {
+					type = arms_factory
+					level = 2
+					instant_build = yes
+				}
+			}
+			145 = {
+				add_extra_state_shared_building_slots = 2
+				add_building_construction = {
+					type = arms_factory
+					level = 2
+					instant_build = yes
+				}
+			}
+		}
+	}
+	focus = {
+		id = kar_kashyyyk_rebuilt
+		icon = GFX_goal_rebuilding_the_rim
+		x = 30
+		y = 10
+		cost = 8
+		search_filters = { FOCUS_FILTER_INDUSTRY }
+		prerequisite = { focus = kar_markets_of_kachirho }
+		prerequisite = { focus = kar_schools_of_the_elders }
+		prerequisite = { focus = kar_workshops_of_the_free_clans }
+		available = {
+			custom_trigger_tooltip = {
+				tooltip = kar_needs_all_kashyyyk_tt
+				owns_state = 141
+				owns_state = 142
+				owns_state = 143
+				owns_state = 144
+				owns_state = 145
+			}
+		}
+		cancel_if_invalid = no
+		continue_if_invalid = no
+		available_if_capitulated = no
+		ai_will_do = { factor = 1 }
+		completion_reward = {
+			141 = { add_extra_state_shared_building_slots = 2 }
+			142 = { add_extra_state_shared_building_slots = 2 }
+			143 = { add_extra_state_shared_building_slots = 2 }
+			144 = { add_extra_state_shared_building_slots = 2 }
+			145 = { add_extra_state_shared_building_slots = 2 }
+			add_ideas = kar_kashyyyk_rebuilt_idea
+		}
+	}
 }
