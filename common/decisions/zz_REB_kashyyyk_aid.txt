@@ -81,7 +81,11 @@ REB_kashyyyk_aid_category = {
 				original_tag = ALD
 			}
 		}
-		visible = { NOT = { has_idea = REB_volunteers_for_kashyyyk } }
+		visible = {
+			# so aparece com a guerra ja comecada
+			KAR = { any_enemy_country = { has_government = imperial } }
+			NOT = { has_idea = REB_volunteers_for_kashyyyk }
+		}
 		cost = 35
 		fire_only_once = no
 		days_remove = 14

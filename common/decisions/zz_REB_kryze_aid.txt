@@ -105,7 +105,11 @@ REB_kryze_aid_category = {
 				original_tag = ALD
 			}
 		}
-		visible = { NOT = { has_idea = REB_volunteers_for_kryze } }
+		visible = {
+			# so aparece com a guerra ja comecada
+			KLV = { has_war_with = MDP }
+			NOT = { has_idea = REB_volunteers_for_kryze }
+		}
 		cost = 35
 		fire_only_once = no
 		days_remove = 14
