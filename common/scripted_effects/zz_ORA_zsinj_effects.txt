@@ -81,14 +81,21 @@ ORA_zsinj_seize_power = {
 		ruling_party = neutrality
 		elections_allowed = no
 	}
-	add_country_leader_role = {
-		character = ORA_zsinj
-		promote_leader = yes
-		country_leader = {
-			desc = POLITICS_ZSINJ_DESC
-			ideology = despotism
-			expire = "3000.01.01.01"
-			traits = { autocratic_imperialist }
+	# ele ja lidera o partido neutro; o else e para saves antigos
+	if = {
+		limit = { has_country_leader = { character = ORA_zsinj ruling_only = no } }
+		promote_character = { character = ORA_zsinj ideology = despotism }
+	}
+	else = {
+		add_country_leader_role = {
+			character = ORA_zsinj
+			promote_leader = yes
+			country_leader = {
+				desc = POLITICS_ZSINJ_DESC
+				ideology = despotism
+				expire = "3000.01.01.01"
+				traits = { autocratic_imperialist }
+			}
 		}
 	}
 }

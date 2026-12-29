@@ -230,6 +230,13 @@ characters = {
 	}
 	ORA_zsinj = {
 		name = "Zsinj"
+		# lidera o partido neutro (Corrupt Officials) desde o comeco
+		country_leader = {
+			ideology = despotism
+			traits = { autocratic_imperialist }
+			expire = "3000.01.01.01"
+			desc = POLITICS_ZSINJ_DESC
+		}
 		navy_leader = {
 			traits = { naval_lineage navy_media_personality bold superior_tactician navy_clonewars_veteran emp_commodore }
 			skill = 5

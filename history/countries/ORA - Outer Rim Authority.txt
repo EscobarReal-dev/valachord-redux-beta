@@ -128,6 +128,7 @@ recruit_character = ORA_ardus_kaine
 #generals/admirals
 recruit_character = ORA_fulik
 recruit_character = ORA_zsinj
+promote_character = { character = ORA_zsinj ideology = despotism }
 recruit_character = ORA_natasi_daala
 recruit_character = ORA_bernard_vota
 recruit_character = ORA_sander_delvardus
