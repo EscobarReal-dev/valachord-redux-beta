@@ -62,6 +62,16 @@ ideas = {
 				industrial_capacity_dockyard = 0.10
 			}
 		}
+		ORA_informants_idea = {
+			allowed = { always = no }
+			allowed_civil_war = { always = yes }
+			removal_cost = -1
+			picture = luthen_spy_network
+			modifier = {
+				intel_network_gain_factor = 0.15
+				decryption_power_factor = 0.15
+			}
+		}
 		ORA_noghri_assassins_idea = {
 			allowed = { always = no }
 			allowed_civil_war = { always = yes }

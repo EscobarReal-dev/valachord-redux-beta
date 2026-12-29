@@ -12,7 +12,7 @@ focus_tree = {
 		}
 	}
 	
-	continuous_focus_position = { x = 300 y = 2650 }
+	continuous_focus_position = { x = 300 y = 3560 }
 
      focus = {
 		id = The_empire_subjects
@@ -892,14 +892,240 @@ focus = {
 			}
 		}
 	}
+	# caminho do Tarkin: focos entre os recrutas e o desfecho (uns 3 anos de jogo no total)
+	focus = {
+		id = ORA_doctrine_in_practice
+		icon = GFX_goal_rule_by_fear
+		x = 5
+		y = 6
+		cost = 8
+		search_filters = { FOCUS_FILTER_POLITICAL FOCUS_FILTER_WAR_SUPPORT }
+		prerequisite = { focus = ORA_recruit_core_officers focus = ORA_enlist_alien_mercenaries }
+		completion_reward = {
+			add_political_power = 50
+			add_war_support = 0.02
+		}
+	}
+	focus = {
+		id = ORA_siege_batteries
+		icon = GFX_goal_generic_artillery_at_dt
+		x = 4
+		y = 7
+		cost = 8
+		search_filters = { FOCUS_FILTER_RESEARCH }
+		prerequisite = { focus = ORA_doctrine_in_practice }
+		completion_reward = {
+			add_tech_bonus = {
+				name = ORA_siege_batteries
+				bonus = 1.0
+				uses = 2
+				category = artillery
+			}
+		}
+	}
+	focus = {
+		id = ORA_motorized_patrols
+		icon = GFX_goal_generic_v35_speeder
+		x = 6
+		y = 7
+		cost = 8
+		search_filters = { FOCUS_FILTER_RESEARCH }
+		prerequisite = { focus = ORA_doctrine_in_practice }
+		completion_reward = {
+			add_tech_bonus = {
+				name = ORA_motorized_patrols
+				bonus = 1.0
+				uses = 2
+				category = motorized_equipment
+			}
+		}
+	}
+	focus = {
+		id = ORA_eriadu_research_bureau
+		icon = GFX_goal_establish_research_division
+		x = 5
+		y = 8
+		cost = 8
+		search_filters = { FOCUS_FILTER_RESEARCH }
+		prerequisite = { focus = ORA_siege_batteries }
+		prerequisite = { focus = ORA_motorized_patrols }
+		completion_reward = {
+			add_tech_bonus = {
+				name = ORA_eriadu_research_bureau
+				bonus = 1.0
+				uses = 2
+				category = industry
+			}
+		}
+	}
+	focus = {
+		id = ORA_informants_in_every_port
+		icon = GFX_goal_luthen_spy_network
+		x = 5
+		y = 9
+		cost = 8
+		search_filters = { FOCUS_FILTER_POLITICAL }
+		prerequisite = { focus = ORA_eriadu_research_bureau }
+		completion_reward = {
+			add_ideas = ORA_informants_idea
+		}
+	}
+	focus = {
+		id = ORA_standardized_production
+		icon = GFX_goal_industry_wrench1
+		x = 3
+		y = 10
+		cost = 8
+		search_filters = { FOCUS_FILTER_RESEARCH }
+		prerequisite = { focus = ORA_informants_in_every_port }
+		completion_reward = {
+			add_tech_bonus = {
+				name = ORA_standardized_production
+				bonus = 1.0
+				uses = 2
+				category = cat_production
+			}
+		}
+	}
+	focus = {
+		id = ORA_frontier_construction_corps
+		icon = GFX_goal_industrial_rebuilding
+		x = 5
+		y = 10
+		cost = 8
+		search_filters = { FOCUS_FILTER_RESEARCH }
+		prerequisite = { focus = ORA_informants_in_every_port }
+		completion_reward = {
+			add_tech_bonus = {
+				name = ORA_frontier_construction_corps
+				bonus = 1.0
+				uses = 2
+				category = construction_tech
+			}
+		}
+	}
+	focus = {
+		id = ORA_early_warning_network
+		icon = GFX_goal_develop_listening_posts
+		x = 7
+		y = 10
+		cost = 8
+		search_filters = { FOCUS_FILTER_RESEARCH }
+		prerequisite = { focus = ORA_informants_in_every_port }
+		completion_reward = {
+			set_technology = { radio_detection = 1 }
+			if = {
+				limit = {
+					owns_state = 26
+					controls_state = 26
+				}
+				26 = {
+					add_building_construction = {
+						type = radar_station
+						level = 1
+						instant_build = yes
+					}
+				}
+			}
+			else = {
+				random_owned_controlled_state = {
+					limit = { is_core_of = ORA }
+					add_building_construction = {
+						type = radar_station
+						level = 1
+						instant_build = yes
+					}
+				}
+			}
+		}
+	}
+	focus = {
+		id = ORA_long_range_sensors
+		icon = GFX_goal_generic_holonet_mic
+		x = 7
+		y = 11
+		cost = 8
+		search_filters = { FOCUS_FILTER_RESEARCH }
+		prerequisite = { focus = ORA_early_warning_network }
+		completion_reward = {
+			add_tech_bonus = {
+				name = ORA_long_range_sensors
+				bonus = 1.0
+				uses = 2
+				category = radar_tech
+			}
+		}
+	}
+	focus = {
+		id = ORA_conference_of_governors
+		icon = GFX_goal_generic_joint_chiefs_table
+		x = 5
+		y = 11
+		cost = 8
+		search_filters = { FOCUS_FILTER_POLITICAL FOCUS_FILTER_STABILITY }
+		prerequisite = { focus = ORA_standardized_production }
+		prerequisite = { focus = ORA_frontier_construction_corps }
+		prerequisite = { focus = ORA_early_warning_network }
+		completion_reward = {
+			add_political_power = 50
+			add_stability = 0.02
+		}
+	}
+	focus = {
+		id = ORA_rolling_bombardment
+		icon = GFX_goal_generic_artillery_spma
+		x = 4
+		y = 12
+		cost = 8
+		search_filters = { FOCUS_FILTER_RESEARCH }
+		prerequisite = { focus = ORA_conference_of_governors }
+		completion_reward = {
+			add_tech_bonus = {
+				name = ORA_rolling_bombardment
+				bonus = 1.0
+				uses = 2
+				category = artillery
+			}
+		}
+	}
+	focus = {
+		id = ORA_rapid_reaction_columns
+		icon = GFX_goal_generic_gian_speeder
+		x = 6
+		y = 12
+		cost = 8
+		search_filters = { FOCUS_FILTER_RESEARCH }
+		prerequisite = { focus = ORA_conference_of_governors }
+		completion_reward = {
+			add_tech_bonus = {
+				name = ORA_rapid_reaction_columns
+				bonus = 1.0
+				uses = 2
+				category = motorized_equipment
+			}
+		}
+	}
+	focus = {
+		id = ORA_eve_of_judgment
+		icon = GFX_goal_tarkin_doctrine_generic
+		x = 5
+		y = 13
+		cost = 8
+		search_filters = { FOCUS_FILTER_POLITICAL }
+		prerequisite = { focus = ORA_rolling_bombardment }
+		prerequisite = { focus = ORA_rapid_reaction_columns }
+		completion_reward = {
+			add_political_power = 75
+		}
+	}
 	focus = {
 		id = ORA_impending_doom
 		icon = GFX_goal_terminate_tarkin_doct
 		x = 6
-		y = 7
+		y = 14
 		cost = 5
 		search_filters = { FOCUS_FILTER_POLITICAL }
-		prerequisite = { focus = ORA_recruit_core_officers focus = ORA_enlist_alien_mercenaries }
+		prerequisite = { focus = ORA_eve_of_judgment }
 		mutually_exclusive = { focus = ORA_tarkin_doctrine_success }
 		cancel_if_invalid = no
 		available = {
@@ -917,10 +1143,10 @@ focus = {
 		id = ORA_tarkin_doctrine_success
 		icon = GFX_goal_expand_tarkin_doctrine
 		x = 4
-		y = 7
+		y = 14
 		cost = 5
 		search_filters = { FOCUS_FILTER_POLITICAL FOCUS_FILTER_STABILITY }
-		prerequisite = { focus = ORA_recruit_core_officers focus = ORA_enlist_alien_mercenaries }
+		prerequisite = { focus = ORA_eve_of_judgment }
 		mutually_exclusive = { focus = ORA_impending_doom }
 		cancel_if_invalid = no
 		available = {
@@ -982,7 +1208,7 @@ focus = {
 		id = ORA_successor_of_tarkin
 		icon = GFX_goal_generic_imperial_officer_salute
 		x = 3
-		y = 9
+		y = 16
 		cost = 8
 		search_filters = { FOCUS_FILTER_POLITICAL }
 		prerequisite = { focus = ORA_tarkin_doctrine_success }
@@ -999,7 +1225,7 @@ focus = {
 		id = ORA_purge_the_hesitant
 		icon = GFX_goal_house_arrest
 		x = 2
-		y = 10
+		y = 17
 		cost = 8
 		search_filters = { FOCUS_FILTER_POLITICAL FOCUS_FILTER_WAR_SUPPORT }
 		prerequisite = { focus = ORA_successor_of_tarkin }
@@ -1013,7 +1239,7 @@ focus = {
 		id = ORA_eriadu_garrison
 		icon = GFX_goal_press_the_imperial_garrison
 		x = 4
-		y = 10
+		y = 17
 		cost = 8
 		search_filters = { FOCUS_FILTER_MANPOWER }
 		prerequisite = { focus = ORA_successor_of_tarkin }
@@ -1118,7 +1344,7 @@ focus = {
 		id = ORA_rule_through_terror
 		icon = GFX_goal_rule_by_fear
 		x = 2
-		y = 11
+		y = 18
 		cost = 8
 		search_filters = { FOCUS_FILTER_POLITICAL }
 		prerequisite = { focus = ORA_purge_the_hesitant }
@@ -1130,7 +1356,7 @@ focus = {
 		id = ORA_army_of_the_outer_rim
 		icon = GFX_goal_generic_stormtrooper_finest
 		x = 4
-		y = 11
+		y = 18
 		cost = 8
 		search_filters = { FOCUS_FILTER_ARMY_XP }
 		prerequisite = { focus = ORA_eriadu_garrison }
@@ -1142,7 +1368,7 @@ focus = {
 		id = ORA_reinforce_kamino
 		icon = GFX_goal_kamino_strategy
 		x = 2
-		y = 14
+		y = 21
 		cost = 8
 		search_filters = { FOCUS_FILTER_INDUSTRY }
 		prerequisite = { focus = ORA_secret_of_kampe }
@@ -1202,7 +1428,7 @@ focus = {
 		id = ORA_reinforce_mon_cala
 		icon = GFX_goal_seek_out_cala_cruisers
 		x = 4
-		y = 14
+		y = 21
 		cost = 8
 		search_filters = { FOCUS_FILTER_INDUSTRY }
 		prerequisite = { focus = ORA_no_world_unpunished }
@@ -1271,7 +1497,7 @@ focus = {
 		id = ORA_reinforce_kashyyyk
 		icon = GFX_goal_kashyyyk_galaxy
 		x = 2
-		y = 15
+		y = 22
 		cost = 8
 		search_filters = { FOCUS_FILTER_INDUSTRY }
 		prerequisite = { focus = ORA_reinforce_kamino }
@@ -1339,7 +1565,7 @@ focus = {
 		id = ORA_reinforce_lothal
 		icon = GFX_goal_revive_defender_program
 		x = 4
-		y = 15
+		y = 22
 		cost = 8
 		search_filters = { FOCUS_FILTER_INDUSTRY }
 		prerequisite = { focus = ORA_reinforce_mon_cala }
@@ -1407,7 +1633,7 @@ focus = {
 		id = ORA_night_hammer_project
 		icon = GFX_goal_finalize_superstructure
 		x = 3
-		y = 16
+		y = 23
 		cost = 8
 		search_filters = { FOCUS_FILTER_INDUSTRY FOCUS_FILTER_RESEARCH }
 		prerequisite = { focus = ORA_reinforce_kashyyyk }
@@ -1451,7 +1677,7 @@ focus = {
 		id = ORA_launch_night_hammer
 		icon = GFX_goal_vaders_star_dreadnoughts
 		x = 4
-		y = 17
+		y = 24
 		cost = 8
 		search_filters = { FOCUS_FILTER_NAVY_XP }
 		prerequisite = { focus = ORA_night_hammer_project }
@@ -1511,7 +1737,7 @@ focus = {
 		id = ORA_eriadu_authority
 		icon = GFX_goal_tarkin_doctrine_generic
 		x = 3
-		y = 18
+		y = 25
 		cost = 8
 		search_filters = { FOCUS_FILTER_POLITICAL }
 		prerequisite = { focus = ORA_praetor_program }
@@ -1540,7 +1766,7 @@ focus = {
 		id = ORA_seswenna_sector
 		icon = GFX_goal_industry_empire_logo
 		x = 0
-		y = 10
+		y = 17
 		cost = 8
 		search_filters = { FOCUS_FILTER_INDUSTRY }
 		prerequisite = { focus = ORA_successor_of_tarkin }
@@ -1574,7 +1800,7 @@ focus = {
 		id = ORA_conscript_the_workshops
 		icon = GFX_goal_kar_local_workshops
 		x = 0
-		y = 11
+		y = 18
 		cost = 8
 		search_filters = { FOCUS_FILTER_INDUSTRY }
 		prerequisite = { focus = ORA_seswenna_sector }
@@ -1617,7 +1843,7 @@ focus = {
 		id = ORA_total_mobilization
 		icon = GFX_goal_planetary_mobilization
 		x = 0
-		y = 12
+		y = 19
 		cost = 8
 		search_filters = { FOCUS_FILTER_INDUSTRY FOCUS_FILTER_MANPOWER }
 		prerequisite = { focus = ORA_conscript_the_workshops }
@@ -1638,7 +1864,7 @@ focus = {
 		id = ORA_secret_of_kampe
 		icon = GFX_goal_generic_shipyard
 		x = 0
-		y = 13
+		y = 20
 		cost = 8
 		search_filters = { FOCUS_FILTER_INDUSTRY }
 		prerequisite = { focus = ORA_total_mobilization }
@@ -1651,7 +1877,7 @@ focus = {
 		id = ORA_hidden_fleet
 		icon = GFX_goal_generic_isd_1
 		x = 0
-		y = 14
+		y = 21
 		cost = 8
 		search_filters = { FOCUS_FILTER_NAVY_XP }
 		prerequisite = { focus = ORA_secret_of_kampe }
@@ -1696,7 +1922,7 @@ focus = {
 		id = ORA_tarkin_initiative
 		icon = GFX_goal_establish_research_division
 		x = 2
-		y = 12
+		y = 19
 		cost = 8
 		search_filters = { FOCUS_FILTER_RESEARCH }
 		prerequisite = { focus = ORA_rule_through_terror }
@@ -1708,7 +1934,7 @@ focus = {
 		id = ORA_no_world_unpunished
 		icon = GFX_goal_expand_tarkin_doctrine
 		x = 2
-		y = 13
+		y = 20
 		cost = 8
 		search_filters = { FOCUS_FILTER_WAR_SUPPORT }
 		prerequisite = { focus = ORA_tarkin_initiative }
@@ -1721,7 +1947,7 @@ focus = {
 		id = ORA_black_legions
 		icon = GFX_goal_march_legions_onwards
 		x = 4
-		y = 12
+		y = 19
 		cost = 8
 		search_filters = { FOCUS_FILTER_MANPOWER }
 		prerequisite = { focus = ORA_army_of_the_outer_rim }
@@ -1830,7 +2056,7 @@ focus = {
 		id = ORA_tarkins_officers
 		icon = GFX_goal_new_generation_officers
 		x = 4
-		y = 13
+		y = 20
 		cost = 8
 		search_filters = { FOCUS_FILTER_ARMY_XP }
 		prerequisite = { focus = ORA_black_legions }
@@ -1857,7 +2083,7 @@ focus = {
 		id = ORA_praetor_program
 		icon = GFX_goal_Dreadnoughts_Three
 		x = 2
-		y = 17
+		y = 24
 		cost = 8
 		search_filters = { FOCUS_FILTER_NAVY_XP }
 		prerequisite = { focus = ORA_night_hammer_project }
@@ -1898,7 +2124,7 @@ focus = {
 		id = ORA_reform_the_system
 		icon = GFX_goal_empire_senate_scale
 		x = 9
-		y = 9
+		y = 16
 		cost = 8
 		search_filters = { FOCUS_FILTER_POLITICAL FOCUS_FILTER_STABILITY }
 		prerequisite = { focus = ORA_impending_doom }
@@ -1919,7 +2145,7 @@ focus = {
 		id = ORA_velcar_commerce_zone
 		icon = GFX_goal_establish_trade_networks
 		x = 7
-		y = 10
+		y = 17
 		cost = 8
 		search_filters = { FOCUS_FILTER_INDUSTRY }
 		prerequisite = { focus = ORA_reform_the_system }
@@ -1964,7 +2190,7 @@ focus = {
 		id = ORA_pentastar_patrol
 		icon = GFX_goal_generic_patroltrooper
 		x = 11
-		y = 10
+		y = 17
 		cost = 8
 		search_filters = { FOCUS_FILTER_MANPOWER }
 		prerequisite = { focus = ORA_reform_the_system }
@@ -2018,7 +2244,7 @@ focus = {
 		id = ORA_high_inquisitor
 		icon = GFX_goal_order_of_sith
 		x = 13
-		y = 11
+		y = 18
 		cost = 8
 		search_filters = { FOCUS_FILTER_ARMY_XP }
 		prerequisite = { focus = ORA_pentastar_patrol }
@@ -2067,7 +2293,7 @@ focus = {
 		id = ORA_corporate_partners
 		icon = GFX_goal_imperial_credits_handshake
 		x = 7
-		y = 11
+		y = 18
 		cost = 8
 		search_filters = { FOCUS_FILTER_INDUSTRY }
 		prerequisite = { focus = ORA_velcar_commerce_zone }
@@ -2110,7 +2336,7 @@ focus = {
 		id = ORA_enforcers_of_order
 		icon = GFX_goal_restore_order
 		x = 11
-		y = 11
+		y = 18
 		cost = 8
 		search_filters = { FOCUS_FILTER_STABILITY }
 		prerequisite = { focus = ORA_pentastar_patrol }
@@ -2122,7 +2348,7 @@ focus = {
 		id = ORA_rebuild_what_remains
 		icon = GFX_goal_industry_factory1
 		x = 9
-		y = 10
+		y = 17
 		cost = 8
 		search_filters = { FOCUS_FILTER_INDUSTRY }
 		prerequisite = { focus = ORA_reform_the_system }
@@ -2162,7 +2388,7 @@ focus = {
 		id = ORA_yaga_minor_shipyards
 		icon = GFX_goal_shipyard_rothana
 		x = 9
-		y = 11
+		y = 18
 		cost = 8
 		search_filters = { FOCUS_FILTER_INDUSTRY }
 		prerequisite = { focus = ORA_rebuild_what_remains }
@@ -2174,7 +2400,7 @@ focus = {
 		id = ORA_arkanis_academy
 		icon = GFX_goal_stormtrooper_training_programs
 		x = 9
-		y = 12
+		y = 19
 		cost = 8
 		search_filters = { FOCUS_FILTER_INDUSTRY FOCUS_FILTER_ARMY_XP }
 		prerequisite = { focus = ORA_yaga_minor_shipyards }
@@ -2210,7 +2436,7 @@ focus = {
 		id = ORA_pentastar_currency
 		icon = GFX_goal_generic_credits
 		x = 7
-		y = 12
+		y = 19
 		cost = 8
 		search_filters = { FOCUS_FILTER_INDUSTRY }
 		prerequisite = { focus = ORA_corporate_partners }
@@ -2231,7 +2457,7 @@ focus = {
 		id = ORA_fortress_worlds
 		icon = GFX_goal_generic_big_forts
 		x = 11
-		y = 12
+		y = 19
 		cost = 8
 		search_filters = { FOCUS_FILTER_INDUSTRY }
 		prerequisite = { focus = ORA_enforcers_of_order }
@@ -2262,7 +2488,7 @@ focus = {
 		id = ORA_self_sufficient_worlds
 		icon = GFX_goal_industry_empire_logo
 		x = 9
-		y = 13
+		y = 20
 		cost = 8
 		search_filters = { FOCUS_FILTER_INDUSTRY }
 		prerequisite = { focus = ORA_pentastar_currency }
@@ -2314,7 +2540,7 @@ focus = {
 		id = ORA_entralla_route
 		icon = GFX_goal_ease_border_inspections
 		x = 6
-		y = 14
+		y = 21
 		cost = 8
 		search_filters = { FOCUS_FILTER_INDUSTRY }
 		prerequisite = { focus = ORA_self_sufficient_worlds }
@@ -2357,7 +2583,7 @@ focus = {
 		id = ORA_pentastar_institute
 		icon = GFX_goal_imperial_officer_datapad
 		x = 8
-		y = 14
+		y = 21
 		cost = 8
 		search_filters = { FOCUS_FILTER_RESEARCH }
 		prerequisite = { focus = ORA_self_sufficient_worlds }
@@ -2369,7 +2595,7 @@ focus = {
 		id = ORA_mandator_program
 		icon = GFX_goal_generic_dreadnought_fleet
 		x = 10
-		y = 14
+		y = 21
 		cost = 8
 		search_filters = { FOCUS_FILTER_NAVY_XP }
 		prerequisite = { focus = ORA_self_sufficient_worlds }
@@ -2409,7 +2635,7 @@ focus = {
 		id = ORA_the_reaper
 		icon = GFX_goal_vaders_star_dreadnoughts
 		x = 12
-		y = 14
+		y = 21
 		cost = 8
 		search_filters = { FOCUS_FILTER_NAVY_XP }
 		prerequisite = { focus = ORA_self_sufficient_worlds }
@@ -2459,7 +2685,7 @@ focus = {
 		id = ORA_take_back
 		icon = GFX_goal_imperial_offense
 		x = 9
-		y = 15
+		y = 22
 		cost = 8
 		search_filters = { FOCUS_FILTER_WAR_SUPPORT FOCUS_FILTER_ARMY_XP }
 		prerequisite = { focus = ORA_entralla_route }
@@ -2476,7 +2702,7 @@ focus = {
 		id = ORA_retake_kamino
 		icon = GFX_goal_second_battle_of_kamino
 		x = 6
-		y = 16
+		y = 23
 		cost = 5
 		search_filters = { FOCUS_FILTER_POLITICAL }
 		prerequisite = { focus = ORA_take_back }
@@ -2502,7 +2728,7 @@ focus = {
 		id = ORA_retake_mon_cala
 		icon = GFX_goal_generic_quarren_corvette
 		x = 8
-		y = 16
+		y = 23
 		cost = 5
 		search_filters = { FOCUS_FILTER_POLITICAL }
 		prerequisite = { focus = ORA_take_back }
@@ -2528,7 +2754,7 @@ focus = {
 		id = ORA_retake_kashyyyk
 		icon = GFX_goal_kashyyyk_midnight_raids
 		x = 10
-		y = 16
+		y = 23
 		cost = 5
 		search_filters = { FOCUS_FILTER_POLITICAL }
 		prerequisite = { focus = ORA_take_back }
@@ -2554,7 +2780,7 @@ focus = {
 		id = ORA_retake_lothal
 		icon = GFX_goal_storm_governor_palace
 		x = 12
-		y = 16
+		y = 23
 		cost = 5
 		search_filters = { FOCUS_FILTER_POLITICAL }
 		prerequisite = { focus = ORA_take_back }
@@ -2580,7 +2806,7 @@ focus = {
 		id = ORA_pentastar_alignment
 		icon = GFX_goal_beacon_of_the_order
 		x = 9
-		y = 17
+		y = 24
 		cost = 8
 		search_filters = { FOCUS_FILTER_POLITICAL }
 		prerequisite = { focus = ORA_retake_kamino }
