@@ -1,0 +1,11 @@
+# liga o espirito da frota dos Wookiees na primeira vez que um foco naval mexe nele
+KAR_enable_wookiee_fleet = {
+	hidden_effect = {
+		if = {
+			limit = {
+				NOT = { has_dynamic_modifier = { modifier = KAR_wookiee_fleet_dynamic_modifier } }
+			}
+			add_dynamic_modifier = { modifier = KAR_wookiee_fleet_dynamic_modifier }
+		}
+	}
+}

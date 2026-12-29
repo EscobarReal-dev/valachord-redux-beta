@@ -2084,5 +2084,409 @@ focus_tree = {
 			}
 		}
 	}
-	
+	### RAMO NAVAL
+	focus = {
+		id = kar_wroshyr_shipwrights
+		icon = GFX_goal_generic_shipyard
+		x = 33
+		y = 0
+		cost = 5
+		search_filters = { FOCUS_FILTER_RESEARCH }
+		cancel_if_invalid = yes
+		continue_if_invalid = no
+		available_if_capitulated = no
+		ai_will_do = { factor = 1 }
+		completion_reward = {
+			navy_experience = 15
+			add_tech_bonus = {
+				name = kar_wroshyr_shipwrights
+				bonus = 1.0
+				uses = 2
+				category = naval_equipment
+			}
+		}
+	}
+	focus = {
+		id = kar_shipyards_on_the_coast
+		icon = GFX_goal_generic_dockyard
+		x = 33
+		y = 1
+		cost = 8
+		search_filters = { FOCUS_FILTER_INDUSTRY }
+		prerequisite = { focus = kar_wroshyr_shipwrights }
+		available = {
+			custom_trigger_tooltip = {
+				tooltip = kar_needs_coast_tt
+				OR = {
+					controls_state = 141
+					controls_state = 142
+					controls_state = 143
+					controls_state = 144
+				}
+			}
+		}
+		cancel_if_invalid = yes
+		continue_if_invalid = no
+		available_if_capitulated = no
+		ai_will_do = { factor = 1 }
+		completion_reward = {
+			random_controlled_state = {
+				limit = {
+					OR = {
+						state = 141
+						state = 142
+						state = 143
+						state = 144
+					}
+				}
+				prioritize = { 141 142 }
+				add_extra_state_shared_building_slots = 2
+				add_building_construction = {
+					type = dockyard
+					level = 2
+					instant_build = yes
+				}
+				if = {
+					limit = { state = 141 }
+					add_building_construction = {
+						type = naval_base
+						province = 1235
+						level = 1
+						instant_build = yes
+					}
+				}
+				if = {
+					limit = { state = 142 }
+					add_building_construction = {
+						type = naval_base
+						province = 1295
+						level = 1
+						instant_build = yes
+					}
+				}
+				if = {
+					limit = { state = 143 }
+					add_building_construction = {
+						type = naval_base
+						province = 787
+						level = 1
+						instant_build = yes
+					}
+				}
+				if = {
+					limit = { state = 144 }
+					add_building_construction = {
+						type = naval_base
+						province = 1252
+						level = 1
+						instant_build = yes
+					}
+				}
+			}
+		}
+	}
+	focus = {
+		id = kar_hunters_of_the_shoals
+		icon = GFX_goal_generic_destroyer_2
+		x = 30
+		y = 2
+		cost = 8
+		search_filters = { FOCUS_FILTER_RESEARCH }
+		prerequisite = { focus = kar_shipyards_on_the_coast }
+		cancel_if_invalid = yes
+		continue_if_invalid = no
+		available_if_capitulated = no
+		ai_will_do = { factor = 1 }
+		completion_reward = {
+			add_tech_bonus = {
+				name = kar_hunters_of_the_shoals
+				bonus = 1.0
+				uses = 2
+				category = dd_tech
+			}
+			KAR_enable_wookiee_fleet = yes
+			hidden_effect = {
+				add_to_variable = { KAR_screen_attack_modifier = 0.05 }
+				force_update_dynamic_modifier = yes
+			}
+			custom_effect_tooltip = kar_hunters_of_the_shoals_tt
+		}
+	}
+	focus = {
+		id = kar_expand_the_shipyards
+		icon = GFX_goal_first_rebel_fleet
+		x = 33
+		y = 2
+		cost = 8
+		search_filters = { FOCUS_FILTER_INDUSTRY }
+		prerequisite = { focus = kar_shipyards_on_the_coast }
+		available = {
+			custom_trigger_tooltip = {
+				tooltip = kar_needs_coast_tt
+				OR = {
+					controls_state = 141
+					controls_state = 142
+					controls_state = 143
+					controls_state = 144
+				}
+			}
+		}
+		cancel_if_invalid = yes
+		continue_if_invalid = no
+		available_if_capitulated = no
+		ai_will_do = { factor = 1 }
+		completion_reward = {
+			random_controlled_state = {
+				limit = {
+					OR = {
+						state = 141
+						state = 142
+						state = 143
+						state = 144
+					}
+				}
+				prioritize = { 141 142 }
+				add_extra_state_shared_building_slots = 2
+				add_building_construction = {
+					type = dockyard
+					level = 2
+					instant_build = yes
+				}
+				add_building_construction = {
+					type = infrastructure
+					level = 1
+					instant_build = yes
+				}
+			}
+		}
+	}
+	focus = {
+		id = kar_raiders_beneath_the_canopy
+		icon = GFX_goal_fleet_from_nothing
+		x = 36
+		y = 2
+		cost = 8
+		search_filters = { FOCUS_FILTER_RESEARCH }
+		prerequisite = { focus = kar_shipyards_on_the_coast }
+		cancel_if_invalid = yes
+		continue_if_invalid = no
+		available_if_capitulated = no
+		ai_will_do = { factor = 1 }
+		completion_reward = {
+			add_tech_bonus = {
+				name = kar_raiders_beneath_the_canopy
+				bonus = 1.0
+				uses = 2
+				category = ss_tech
+			}
+			KAR_enable_wookiee_fleet = yes
+			hidden_effect = {
+				add_to_variable = { KAR_convoy_raiding_modifier = 0.1 }
+				force_update_dynamic_modifier = yes
+			}
+			custom_effect_tooltip = kar_raiders_beneath_the_canopy_tt
+		}
+	}
+	focus = {
+		id = kar_clan_cruisers
+		icon = GFX_goal_generic_cruiser2
+		x = 30
+		y = 3
+		cost = 8
+		search_filters = { FOCUS_FILTER_RESEARCH }
+		prerequisite = { focus = kar_hunters_of_the_shoals }
+		cancel_if_invalid = yes
+		continue_if_invalid = no
+		available_if_capitulated = no
+		ai_will_do = { factor = 1 }
+		completion_reward = {
+			navy_experience = 15
+			add_tech_bonus = {
+				name = kar_clan_cruisers
+				bonus = 1.0
+				uses = 2
+				category = cl_tech
+				category = ca_tech
+			}
+		}
+	}
+	focus = {
+		id = kar_school_of_the_deep_water
+		icon = GFX_goal_firecoral_naval_academy
+		x = 33
+		y = 3
+		cost = 5
+		search_filters = { FOCUS_FILTER_NAVY_XP }
+		prerequisite = { focus = kar_expand_the_shipyards }
+		cancel_if_invalid = yes
+		continue_if_invalid = no
+		available_if_capitulated = no
+		ai_will_do = { factor = 1 }
+		completion_reward = {
+			navy_experience = 40
+			KAR_enable_wookiee_fleet = yes
+			hidden_effect = {
+				add_to_variable = { KAR_navy_xp_modifier = 0.1 }
+				force_update_dynamic_modifier = yes
+			}
+			custom_effect_tooltip = kar_school_of_the_deep_water_tt
+		}
+	}
+	focus = {
+		id = kar_guns_mines_and_torpedoes
+		icon = GFX_goal_flexible_navy
+		x = 36
+		y = 3
+		cost = 8
+		search_filters = { FOCUS_FILTER_RESEARCH }
+		prerequisite = { focus = kar_raiders_beneath_the_canopy }
+		cancel_if_invalid = yes
+		continue_if_invalid = no
+		available_if_capitulated = no
+		ai_will_do = { factor = 1 }
+		completion_reward = {
+			add_tech_bonus = {
+				name = kar_guns_mines_and_torpedoes
+				bonus = 0.5
+				uses = 3
+				category = ship_modules_tech
+				category = naval_mines
+				category = cat_torpedoes
+			}
+		}
+	}
+	focus = {
+		id = kar_fleet_of_free_kashyyyk
+		icon = GFX_goal_large_navy
+		x = 33
+		y = 4
+		cost = 8
+		search_filters = { FOCUS_FILTER_INDUSTRY }
+		prerequisite = { focus = kar_clan_cruisers }
+		prerequisite = { focus = kar_school_of_the_deep_water }
+		prerequisite = { focus = kar_guns_mines_and_torpedoes }
+		available = {
+			custom_trigger_tooltip = {
+				tooltip = kar_needs_coast_tt
+				OR = {
+					controls_state = 141
+					controls_state = 142
+					controls_state = 143
+					controls_state = 144
+				}
+			}
+		}
+		cancel_if_invalid = yes
+		continue_if_invalid = no
+		available_if_capitulated = no
+		ai_will_do = { factor = 1 }
+		completion_reward = {
+			random_controlled_state = {
+				limit = {
+					OR = {
+						state = 141
+						state = 142
+						state = 143
+						state = 144
+					}
+				}
+				prioritize = { 141 142 }
+				add_extra_state_shared_building_slots = 2
+				add_building_construction = {
+					type = dockyard
+					level = 2
+					instant_build = yes
+				}
+			}
+			KAR_enable_wookiee_fleet = yes
+			hidden_effect = {
+				add_to_variable = { KAR_dockyard_output_modifier = 0.1 }
+				force_update_dynamic_modifier = yes
+			}
+			custom_effect_tooltip = kar_fleet_of_free_kashyyyk_tt
+			hidden_effect = {
+				if = {
+					limit = { has_dlc = "Man the Guns" }
+					create_equipment_variant = {
+						name = "Hammerhead Class"
+						type = ship_hull_light_2
+						name_group = ALD_DD_HISTORICAL
+						model = "REB_destroyer_0_entity"
+						allow_without_tech = yes
+						parent_version = 0
+						modules = {
+							fixed_ship_battery_slot = ship_light_battery_2
+							fixed_ship_anti_air_slot = ship_anti_air_1
+							fixed_ship_fire_control_system_slot = ship_fire_control_system_0
+							fixed_ship_radar_slot = ship_sonar_1
+							fixed_ship_engine_slot = light_ship_engine_2
+							fixed_ship_torpedo_slot = ship_torpedo_1
+							mid_1_custom_slot = ship_torpedo_1
+							rear_1_custom_slot = ship_depth_charge_1
+						}
+					}
+					create_equipment_variant = {
+						name = "Quasar Fire-Class"
+						type = ship_hull_light_carrier
+						name_group = ALD_CV_HISTORICAL
+						model = "REB_carrier_1_entity"
+						allow_without_tech = yes
+						parent_version = 0
+						modules = {
+							fixed_ship_battery_slot = ship_light_medium_battery_1
+							fixed_ship_anti_air_slot = ship_anti_air_2
+							fixed_ship_fire_control_system_slot = empty
+							fixed_ship_radar_slot = empty
+							fixed_ship_engine_slot = cruiser_ship_engine_1
+							fixed_ship_secondaries_slot = ship_secondaries_1
+							fixed_ship_armor_slot = ship_armor_cruiser_2
+							front_1_custom_slot = empty
+							mid_1_custom_slot = capital_ship_hangar
+							mid_2_custom_slot = capital_ship_hangar
+							rear_1_custom_slot = empty
+						}
+					}
+					create_equipment_variant = {
+						name = "MC75 Class"
+						type = ship_hull_heavy_2
+						name_group = ALD_BB_HISTORICAL
+						allow_without_tech = yes
+						parent_version = 0
+						modules = {
+							fixed_ship_battery_slot = ship_heavy_battery_2
+							fixed_ship_anti_air_slot = ship_anti_air_2
+							fixed_ship_fire_control_system_slot = ship_fire_control_system_2
+							fixed_ship_radar_slot = ship_radar_2
+							fixed_ship_engine_slot = heavy_ship_engine_2
+							fixed_ship_secondaries_slot = dp_ship_secondaries_1
+							fixed_ship_armor_slot = ship_armor_bb_2
+							front_1_custom_slot = ship_anti_air_2
+							mid_1_custom_slot = ship_airplane_launcher_1
+							mid_2_custom_slot = ship_airplane_launcher_1
+							rear_1_custom_slot = ship_heavy_battery_2
+						}
+					}
+					create_ship = {
+						type = ship_hull_light_2
+						equipment_variant = "Hammerhead Class"
+						creator = KAR
+						amount = 20
+					}
+					create_ship = {
+						type = ship_hull_light_carrier
+						equipment_variant = "Quasar Fire-Class"
+						creator = KAR
+						amount = 10
+					}
+					create_ship = {
+						type = ship_hull_heavy_2
+						equipment_variant = "MC75 Class"
+						creator = KAR
+						name = "Spirit of Kashyyyk"
+					}
+				}
+			}
+			custom_effect_tooltip = kar_fleet_ships_tt
+		}
+	}
 }
