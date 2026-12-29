@@ -1,0 +1,367 @@
+music_station = "rebel_radio"
+
+music = {
+	song = "maintheme"
+	chance = {
+		base = 0.6
+
+		modifier = {
+			factor = 2
+			original_tag = KOT
+		}
+	}
+}
+
+music = {
+	song = "TheNewRepublic"
+	chance = {
+		base = 1
+
+		modifier = {
+			factor = 0.2
+			has_government = radical
+		}
+	}
+}
+
+music = {
+	song = "KotaSuite"
+	chance = {
+		base = 1
+
+		modifier = {
+			factor = 1.2
+			original_tag = KOT
+		}
+		modifier = {
+			add = 100
+			date < 995.01.05
+			original_tag = KOT
+		}
+	}
+}
+
+music = {
+	song = "GalaxyIsWatching"
+	chance = {
+		base = 0.2
+
+		modifier = {
+			factor = 6
+			threat > 0.25
+		}
+	}
+}
+
+music = {
+	song = "MonMothmaSuite"
+	chance = {
+		base = 1
+	}
+}
+
+music = {
+	song = "PastPresentSuite"
+	chance = {
+		base = 1
+	}
+}
+
+music = {
+	song = "WeAreGhor"
+	chance = {
+			base = 0.9
+	}
+}
+
+music = {
+	song = "RogueOne"
+	chance = {
+			base = 0.3
+			modifier = {
+				add = 0.2
+				threat >0.4
+			}
+			modifier = {
+				factor = 2
+				has_war = yes
+			}
+	}
+}
+
+music = {
+	song = "RebellionsAreBuiltOnHope"
+	chance = {
+		base = 1
+		modifier = {
+			factor = 0
+			has_war = yes
+		}
+	}
+}
+
+music = {
+	song = "ScrambleTheRebelFleet"
+	chance = {
+		base = 0
+		modifier = {
+			add = 1
+			has_war = yes
+		}
+	}
+}
+
+music = {
+	song = "Stardust"
+	chance = {
+		base = 1
+	}
+	
+}
+
+music = {
+	song = "HereTheyCome"
+	chance = {
+		base = 0
+		modifier = {
+			add = 1
+			has_war = yes
+		}
+	}
+}
+
+music = {
+	song = "IntoTheTrap"
+	chance = {
+		base = 0
+		modifier = {
+			add = 1
+			has_war = yes
+		}
+	}
+}
+
+music = {
+	song = "RebelBriefing"
+	chance = {
+		base = 1
+		modifier = {
+			factor = 0.5
+			has_war = yes
+		}
+		modifier = {
+			add = 100
+			date < 995.01.05
+			original_tag = ALD
+		}
+	}
+}
+
+music = {
+	song = "LukeAndLeia"
+	chance = {
+		base = 0
+		modifier = {
+			add = 1.1
+			has_war = no
+			original_tag = ALD
+		}
+		modifier = {
+			add = 0.5
+			has_war = no
+		}
+	}
+}
+
+music = {
+	song = "PrincessAppears"
+	chance = {
+		base = 1
+		modifier = {
+			factor = 0
+			has_war = no
+		}
+	}
+}
+
+music = {
+	song = "PrincessLeiaTheme"
+	chance = {
+		base = 0.4
+		modifier = {
+			factor = 2.5
+			original_tag = ALD
+		}
+	}
+}
+
+music = {
+	song = "TalesOfAJediKnight"
+	chance = {
+		base = 0
+		modifier = {
+			add = 0.6
+			original_tag = ALD
+		}
+		modifier = {
+			add = 0.5
+			date > 1000.01.01
+		}
+	}
+}
+
+music = {
+	song = "DrawingBattleLines"
+	chance = {
+		base = 0
+		modifier = {
+			add = 0.5
+			has_war = yes
+		}
+		modifier = {
+			add = 0.5
+			threat > 0.5
+		}
+	}
+}
+
+music = {
+	song = "Hyperspace"
+	chance = {
+		base = 0
+		modifier = {
+			add = 0.3
+			has_war = yes
+		}
+		modifier = {
+			surrender_progress > 0.1
+			add = 0.8
+		}
+	}
+}
+music = {
+	song = "TheDuel"
+	chance = {
+		base = 0.2
+		modifier = {
+			add 0.8
+			has_war = yes
+		}
+	}
+}
+
+music = {
+	song = "ESBFinale"
+	chance = {
+		base = 0.8
+	}
+}
+
+music = {
+	song = "RebelAdvantage"
+		chance = {
+			base = 0
+			modifier = {
+				add = 1
+				has_war = yes
+			}
+		}
+}
+
+music = {
+	song = "KyleKatarn"
+		chance = {
+			base = 0
+			modifier = {
+				add = 1
+				threat > 0.1
+				OR = {
+					date > 997.01.01
+					has_intelligence_agency = YES
+				}
+			}
+		}
+}
+
+music = {
+	song = "RebelResistance"
+		chance = {
+			base = 0
+			modifier = {
+				add = 0.8
+				has_war = yes
+			}
+		}
+}
+
+music = {
+	song = "GoSurviveLive"
+		chance = {
+			base = 1
+		}
+}
+
+music = {
+	song = "ChasingTheSpy"
+		chance = {
+			base = 0
+			modifier = {
+				add = 1
+				has_war = yes
+			}
+		}
+}
+
+music = {
+	song = "WhiteLothwolf"
+		chance = {
+			base = 0.8
+			modifier = {
+				factor = 0
+				has_war = yes
+			}
+			modifier = {
+				add = 100
+				date < 995.01.05
+				original_tag = SPE
+			}
+		}
+}
+
+music = {
+	song = "JedhaSuite"
+		chance = {
+			base = 0
+			modifier = {
+				add = 1.1
+				original_tag = PAR
+				owns_any_state_of = {
+					71
+					268
+					69
+					267
+					266
+					70
+				}
+			}
+		}
+}
+
+music = {
+	song = "SawGerrera"
+		chance = {
+			base = 0
+			modifier = {
+				add = 1.1
+				has_country_leader = {
+					character = PAR_saw_gerrera
+					ruling_only = yes
+				}
+			}
+			modifier = {
+			add = 100
+			date < 995.01.05
+			original_tag = PAR
+			}
+		}
+}

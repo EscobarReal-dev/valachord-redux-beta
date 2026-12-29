@@ -1,0 +1,1196 @@
+# estacao padrao do jogo: todas as musicas do Valachord
+music_station = "base_music"
+
+
+music = {
+	song = "vc_ImperialMarch"
+	chance = {
+		base = 1.1
+	}
+}
+
+music = {
+	song = "vc_BattleInSnow"
+	chance = {
+		base = 0.2
+		modifier = {
+			add = 0.9
+			has_war = yes
+		}
+	}
+}
+
+music = {
+	song = "vc_ImperialProbe"
+	chance = {
+		base = 1
+		modifier = {
+			add = 25
+			date < 995.1.5
+			original_tag = EMP
+		}
+		modifier = {
+			factor = 0.2
+			has_war = yes
+		}
+	}
+}
+
+music = {
+	song = "vc_TheExecutor"
+	chance = {
+		base = 1
+	}
+}
+
+music = {
+	song = "vc_ThrawnsArrival"
+	chance = {
+		base = 0.5
+		modifier = {
+			add = 0.5
+			has_war = yes
+		}
+	}
+}
+
+music = {
+	song = "vc_AWeapon"
+	chance = {
+		base = 0.8
+		modifier = {
+			add = 0.2
+			date > 997.01.01
+		}
+		modifier = {
+			factor = 0.5
+			has_war = yes
+		}
+	}
+}
+
+music = {
+	song = "vc_SyrilSuite"
+	chance = {
+		base = 1
+		modifier = {
+			factor = 0.7
+			has_war = yes
+		}
+	}
+}
+
+music = {
+	song = "vc_InnerCity"
+	chance = {
+		base = 1
+	}
+}
+
+music = {
+	song = "vc_RebelBlockadeRunner"
+	chance = {
+		base = 0.7
+		modifier = {
+			add = 0.3
+			threat > 0.2
+		}
+	}
+}
+
+music = {
+	song = "vc_DeathStarLoading"
+	chance = {
+		base = 1
+		modifier = {
+			factor = 0.7
+			has_war = yes
+		}
+	}
+}
+
+music = {
+	song = "vc_PrologueAndEscape"
+	chance = {
+		base = 0.5
+		modifier = {
+			factor = 2
+			threat > 0.5
+		}
+	}
+}
+
+music = {
+	song = "vc_ContemptableOfficer"
+	chance = {
+		base = 0.4
+		modifier = {
+			factor = 2
+			date > 998.01.01
+		}
+	}
+}
+
+music = {
+	song = "vc_Orinackra"
+	chance = {
+		base = 1
+	}
+}
+
+music = {
+	song = "vc_AdvanceOnCity"
+	chance = {
+		base = 0
+		modifier = {
+			add = 1
+			has_war = yes
+		}
+	}
+}
+
+music = {
+	song = "vc_AttackBlockade"
+	chance = {
+		base = 0
+		modifier = {
+			add = 1
+			has_war = yes
+		}
+	}
+}
+
+music = {
+	song = "vc_AtAtAssault"
+	chance = {
+		base = 0
+		modifier = {
+			add = 1
+			has_war = yes
+		}
+	}
+}
+
+music = {
+	song = "vc_Inquisition"
+	chance = {
+		base = 0.5
+		modifier = {
+			add = 0.2
+			date > 997.01.01
+		}
+		modifier = {
+			add = 0.3
+			date > 999.01.01
+		}
+		modifier = {
+			factor = 0
+			has_war = yes
+		}
+	}
+}
+
+music = {
+	song = "vc_DarkTimes"
+	chance = {
+		base = 1
+		modifier = {
+			factor = 0.5
+			has_war = yes
+		}
+		modifier = {
+			factor = 0
+			EMP = {
+				exists = no
+			}
+		}
+	}
+}
+
+music = {
+	song = "vc_Ewebb"
+	chance = {
+		base = 0.4
+		modifier = {
+			add = 0.4
+			has_war = yes
+		}
+		modifier = {
+			add = 0.2
+			threat > 0.5
+		}
+	}
+}
+
+music = {
+	song = "vc_ImpAssault"
+	chance = {
+		base = 0
+		modifier = {
+			add = 0.8
+			has_war = yes
+		}
+	}
+}
+
+music = {
+	song = "vc_ThrawnsDeductions"
+	chance = {
+		base = 1
+	}
+}
+
+music = {
+	song = "vc_ImpSuite"
+	chance = {
+		base = 1
+		modifier = {
+			add = 0.3
+			original_tag = SCA
+		}
+	}
+}
+
+music = {
+	song = "vc_ApproachingDeathStar"
+	chance = {
+		base = 1
+		modifier = {
+			factor = 0.7
+			has_war = yes
+		}
+	}
+}
+
+music = {
+	song = "vc_EmperorThroneRoom"
+	chance = {
+		base = 1
+	}
+}
+
+music = {
+	song = "vc_DarkArmy"
+	chance = {
+		base = 0.8
+	}
+}
+
+music = {
+	song = "vc_MimbanBattle"
+	chance = {
+		base = 0
+		modifier = {
+			add = 1
+			has_war = yes
+		}
+	}
+
+}
+
+music = {
+	song = "vc_ImpVictory"
+	chance = {
+		base = 0.6
+		modifier = {
+			add = 0.4
+			has_war = yes
+		}
+	}
+}
+
+music = {
+	song = "vc_Retaliation"
+	chance = {
+		base = 0.5
+		modifier = {
+			add = 0.5
+			has_war = yes
+		}
+	}
+}
+
+music = {
+	song = "vc_ThreeWay"
+	chance = {
+		base = 0.3
+		modifier = {
+			add = 0.7
+			has_war = yes
+		}
+	}
+}
+
+music = {
+	song = "vc_VaderBoss"
+	chance = {
+		base = 0
+		modifier = {
+			add = 1
+			has_war = yes
+		}
+	}
+}
+
+
+music = {
+	song = "vc_maintheme"
+	chance = {
+		base = 0.6
+
+		modifier = {
+			factor = 2
+			original_tag = KOT
+		}
+	}
+}
+
+music = {
+	song = "vc_TheNewRepublic"
+	chance = {
+		base = 1
+
+		modifier = {
+			factor = 0.2
+			has_government = radical
+		}
+	}
+}
+
+music = {
+	song = "vc_KotaSuite"
+	chance = {
+		base = 1
+
+		modifier = {
+			factor = 1.2
+			original_tag = KOT
+		}
+		modifier = {
+			add = 100
+			date < 995.01.05
+			original_tag = KOT
+		}
+	}
+}
+
+music = {
+	song = "vc_GalaxyIsWatching"
+	chance = {
+		base = 0.2
+
+		modifier = {
+			factor = 6
+			threat > 0.25
+		}
+	}
+}
+
+music = {
+	song = "vc_MonMothmaSuite"
+	chance = {
+		base = 1
+	}
+}
+
+music = {
+	song = "vc_PastPresentSuite"
+	chance = {
+		base = 1
+	}
+}
+
+music = {
+	song = "vc_WeAreGhor"
+	chance = {
+			base = 0.9
+	}
+}
+
+music = {
+	song = "vc_RogueOne"
+	chance = {
+			base = 0.3
+			modifier = {
+				add = 0.2
+				threat >0.4
+			}
+			modifier = {
+				factor = 2
+				has_war = yes
+			}
+	}
+}
+
+music = {
+	song = "vc_RebellionsAreBuiltOnHope"
+	chance = {
+		base = 1
+		modifier = {
+			factor = 0
+			has_war = yes
+		}
+	}
+}
+
+music = {
+	song = "vc_ScrambleTheRebelFleet"
+	chance = {
+		base = 0
+		modifier = {
+			add = 1
+			has_war = yes
+		}
+	}
+}
+
+music = {
+	song = "vc_Stardust"
+	chance = {
+		base = 1
+	}
+	
+}
+
+music = {
+	song = "vc_HereTheyCome"
+	chance = {
+		base = 0
+		modifier = {
+			add = 1
+			has_war = yes
+		}
+	}
+}
+
+music = {
+	song = "vc_IntoTheTrap"
+	chance = {
+		base = 0
+		modifier = {
+			add = 1
+			has_war = yes
+		}
+	}
+}
+
+music = {
+	song = "vc_RebelBriefing"
+	chance = {
+		base = 1
+		modifier = {
+			factor = 0.5
+			has_war = yes
+		}
+		modifier = {
+			add = 100
+			date < 995.01.05
+			original_tag = ALD
+		}
+	}
+}
+
+music = {
+	song = "vc_LukeAndLeia"
+	chance = {
+		base = 0
+		modifier = {
+			add = 1.1
+			has_war = no
+			original_tag = ALD
+		}
+		modifier = {
+			add = 0.5
+			has_war = no
+		}
+	}
+}
+
+music = {
+	song = "vc_PrincessAppears"
+	chance = {
+		base = 1
+		modifier = {
+			factor = 0
+			has_war = no
+		}
+	}
+}
+
+music = {
+	song = "vc_PrincessLeiaTheme"
+	chance = {
+		base = 0.4
+		modifier = {
+			factor = 2.5
+			original_tag = ALD
+		}
+	}
+}
+
+music = {
+	song = "vc_TalesOfAJediKnight"
+	chance = {
+		base = 0
+		modifier = {
+			add = 0.6
+			original_tag = ALD
+		}
+		modifier = {
+			add = 0.5
+			date > 1000.01.01
+		}
+	}
+}
+
+music = {
+	song = "vc_DrawingBattleLines"
+	chance = {
+		base = 0
+		modifier = {
+			add = 0.5
+			has_war = yes
+		}
+		modifier = {
+			add = 0.5
+			threat > 0.5
+		}
+	}
+}
+
+music = {
+	song = "vc_Hyperspace"
+	chance = {
+		base = 0
+		modifier = {
+			add = 0.3
+			has_war = yes
+		}
+		modifier = {
+			surrender_progress > 0.1
+			add = 0.8
+		}
+	}
+}
+music = {
+	song = "vc_TheDuel"
+	chance = {
+		base = 0.2
+		modifier = {
+			add 0.8
+			has_war = yes
+		}
+	}
+}
+
+music = {
+	song = "vc_ESBFinale"
+	chance = {
+		base = 0.8
+	}
+}
+
+music = {
+	song = "vc_RebelAdvantage"
+		chance = {
+			base = 0
+			modifier = {
+				add = 1
+				has_war = yes
+			}
+		}
+}
+
+music = {
+	song = "vc_KyleKatarn"
+		chance = {
+			base = 0
+			modifier = {
+				add = 1
+				threat > 0.1
+				OR = {
+					date > 997.01.01
+					has_intelligence_agency = YES
+				}
+			}
+		}
+}
+
+music = {
+	song = "vc_RebelResistance"
+		chance = {
+			base = 0
+			modifier = {
+				add = 0.8
+				has_war = yes
+			}
+		}
+}
+
+music = {
+	song = "vc_GoSurviveLive"
+		chance = {
+			base = 1
+		}
+}
+
+music = {
+	song = "vc_ChasingTheSpy"
+		chance = {
+			base = 0
+			modifier = {
+				add = 1
+				has_war = yes
+			}
+		}
+}
+
+music = {
+	song = "vc_WhiteLothwolf"
+		chance = {
+			base = 0.8
+			modifier = {
+				factor = 0
+				has_war = yes
+			}
+			modifier = {
+				add = 100
+				date < 995.01.05
+				original_tag = SPE
+			}
+		}
+}
+
+music = {
+	song = "vc_JedhaSuite"
+		chance = {
+			base = 0
+			modifier = {
+				add = 1.1
+				original_tag = PAR
+				owns_any_state_of = {
+					71
+					268
+					69
+					267
+					266
+					70
+				}
+			}
+		}
+}
+
+music = {
+	song = "vc_SawGerrera"
+		chance = {
+			base = 0
+			modifier = {
+				add = 1.1
+				has_country_leader = {
+					character = PAR_saw_gerrera
+					ruling_only = yes
+				}
+			}
+			modifier = {
+			add = 100
+			date < 995.01.05
+			original_tag = PAR
+			}
+		}
+}
+
+
+music = {
+	song = "vc_VodeAn"
+	chance = {
+		base = 0.7
+		modifier = {
+			add = 0.3
+			has_war = yes
+		}
+	}
+}
+
+music = {
+	song = "vc_DhaWerdaVerda"
+	chance = {
+		base = 0
+		modifier = {
+			add = 1.1
+			has_war = yes
+		}
+	}
+}
+
+music = {
+	song = "vc_GratuaCuun"
+	chance = {
+		base = 0
+		modifier = {
+			add = 1
+			has_war = yes
+		}
+	}
+}
+
+music = {
+	song = "vc_KartaTor"
+	chance = {
+		base = 0
+		modifier = {
+			add = 1
+			has_war = yes
+		}
+	}
+}
+
+music = {
+	song = "vc_Mandalorian"
+	chance = {
+		base = 1
+		modifier = {
+			factor = 0.5
+			has_war = yes
+		}
+	}
+}
+
+music = {
+	song = "vc_BackTogether"
+	chance = {
+		base = 1
+		modifier = {
+			factor = 0
+			has_war = yes
+		}
+	}
+}
+
+music = {
+	song = "vc_LivingWaters"
+	chance = {
+		base = 0.5
+		modifier = {
+			add = 0.5
+			threat >0.2
+		}
+	}
+}
+
+music = {
+	song = "vc_ShipoHoj"
+	chance = {
+		base = 0.8
+		modifier = {
+			add = 0.4
+			original_tag = KLV
+		}
+		modifier = {
+			add = 100
+			original_tag = KLV
+			date < 995.1.5
+		}
+	}
+}
+
+music = {
+	song = "vc_TakeBackOurPlanet"
+	chance = {
+		base = 0
+		modifier = {
+			add = 0.6
+			has_war_with = MDP
+	}
+		modifier = {
+			add = 0.5
+			has_war = yes
+		}
+	}
+}
+
+music = {
+	song = "vc_TheOldMines"
+	chance = {
+		base = 1
+		modifier = {
+			factor = 0.5
+			has_war = yes
+		}
+	}
+}
+
+music = {
+	song = "vc_ThousandTears"
+	chance = {
+		base = 0.8
+		modifier = {
+			add = 0.4
+			has_war_with = EMP
+		}
+	}
+}
+
+music = {
+	song = "vc_JangoEscape"
+	chance = {
+		base = 0.7
+		modifier = {
+		add = 0.4
+		has_war = yes
+		}
+	}
+}
+
+music = {
+	song = "vc_BHMainTheme"
+	chance = {
+	base = 0.8
+	modifier = {
+		add = 0.4
+		original_tag = GRG
+		}
+	modifier = {
+		add = 100
+		original_tag = GRG
+		date < 995.1.5
+	}
+	}
+}
+
+music = {
+	song = "vc_BookOfFett"
+	chance = {
+		base = 0.4
+	modifier = {
+		add = 0.9
+		has_country_leader = {
+			character = BHG_boba
+			ruling_only = yes
+			}
+		}
+	}
+}
+
+music = {
+	song = "vc_CountessOfKrownest"
+	chance = { 
+		base = 0.8
+		modifier = {
+			add = 0.4
+			original_tag = KWN
+		}
+		modifier = {
+			add = 100
+			original_tag = KWN
+			date < 995.1.5
+		}
+	}
+}
+
+music = {
+	song = "vc_MandoWarRoom"
+	chance = {
+		base = 0.6
+		modifier = {
+			add = 0.4
+			has_war = yes
+		}
+	}
+}
+
+music = {
+	song = "vc_SabineSpeech"
+	chance = {
+		base = 1
+		modifier = {
+			factor = 0.5
+			has_war = yes
+		}
+	}
+}
+
+music = {
+	song = "vc_TheProtectors"
+	chance = {
+		base =0.6
+		modifier = {
+			add = 0.6
+			original_tag = MND
+		}
+		modifier = {
+			add = 100
+			original_tag = MND
+			date < 995.1.5
+		}
+	}
+}
+
+music = {
+	song = "vc_DarthMaulBreaks"
+	chance = {
+		base = 0.4
+		modifier = {
+			add = 0.8
+			original_tag = CRD
+		}
+		modifier = {
+			add = 100
+			original_tag = CRD
+			date < 995.1.5
+		}
+	}
+}
+
+music = {
+	song = "vc_DeathWatch"
+	chance = {
+		base = 0.2
+		modifier = {
+			add = 1
+			original_tag = CRD
+		}
+		modifier = {
+			add = 100
+			original_tag = CRD
+			date < 995.1.5
+		}
+	}
+}
+
+
+
+music = {
+	song = "vc_SoteTheme"
+	chance = {
+		base = 0.9
+		modifier = {
+			add = 0.4
+			original_tag = MDP
+			has_completed_focus = MDP_clear_spice_fields
+		}
+	}
+}
+
+music = {
+	song = "vc_Unveiling"
+	chance = {
+		base = 0.2
+		modifier = {
+			add = 0.6
+			has_war = yes
+		}
+		modifier = {
+			add = 0.2
+			threat > 0.20
+		}
+	}
+}
+
+music = {
+	song = "vc_TyberZann"
+	chance = {
+		base = 0.5
+		modifier = {
+			add = 0.5
+			has_war = yes
+		}
+		modifier = {
+			add = 0.2
+			original_tag = BLS
+		}
+	}
+}
+
+music = {
+	song = "vc_Underhanded"
+	chance = {
+		base = 0.4
+		modifier = {
+			add = 0.5
+			has_war = yes
+		}
+	}
+}
+
+music = {
+	song = "vc_CorruptionHasBegun"
+	chance = {
+		base = 1
+		modifier = {
+			factor = 0.4
+			has_war = yes
+		}
+	}
+}
+
+music = {
+	song = "vc_DepartureOfFett"
+	chance = {
+		base = 1
+	}
+}
+
+music = {
+	song = "vc_MosEspaFamilies"
+	chance = {
+		base = 0.9
+		modifier = {
+			factor = 0.5
+			has_war = yes
+		}
+		modifier = {
+			add = 0.3
+			owns_state = 42
+		}
+	}
+}
+
+music = {
+	song = "vc_BountyHunterBack"
+	chance = {
+		base = 0.5
+		modifier = {
+			add = 0.5
+			has_war = yes
+		}
+	}
+}
+
+music = {
+	song = "vc_SavareenStandOff"
+	chance = {
+		base = 0.8
+	}
+}
+
+music = {
+	song = "vc_XizorsTheme"
+	chance = {
+		base = 0.8
+		modifier = {
+			add = 0.4
+			original_tag = BLS
+		}
+	}
+}
+
+music = {
+	song = "vc_SabaccGame"
+	chance = {
+		base = 1
+		modifier = {
+			factor = 0.4
+			has_war = yes
+		}
+	}
+}
+
+music = {
+	song = "vc_SyndicateSuite"
+	chance = {
+		base = 0.8
+		modifier = {
+			add = 0.5
+			original_tag = PYK
+		}
+	}
+}
+
+music = {
+	song = "vc_PykeSyndicate"
+	chance = {
+		base = 0.8
+		modifier = {
+			add = 0.2
+			original_tag = PYK
+		}
+	}
+}
+
+music = {
+	song = "vc_Explosives"
+	chance = {
+		base = 0.9
+		modifier = {
+			add = 0.1
+			original_tag = PYK
+		}
+	}
+}
+
+music = {
+	song = "vc_Spices"
+	chance = {
+		base = 0.9
+		modifier = {
+			add = 0.1
+			original_tag = PYK
+		}
+		modifier = {
+			add = 0.3
+			original_tag = MDP
+			has_completed_focus = MDP_clear_spice_fields
+		}
+	}
+}
+
+music = {
+	song = "vc_CantinaBand"
+	chance = {
+		base = 0.5
+		modifier = {
+			add = 0.5
+			owns_any_state_of = {
+				42
+				44
+				249
+			}
+		}
+	}
+}
+
+music = {
+	song = "vc_HanReturns"
+	chance = {
+		base = 1
+		modifier = {
+			factor = 0.5
+			has_war = yes
+		}
+	}
+}
+
+music = {
+	song = "vc_LaptiNek"
+	chance = {
+		base = 0.2
+		modifier = {
+			add = 0.8
+			owns_state = 249
+		}
+	}
+}
+
+music = {
+	song = "vc_CloudCityUnderworld"
+	chance = {
+		base = 0.8
+		modifier = {
+			add = 0.2
+			owns_state = 14
+		}
+		modifier = {
+			add = 0.4
+			has_completed_focus = GRG_one_eyed_kingpin
+			original_tag = GRG
+		}
+	}
+}
+
+music = {
+	song = "vc_Heist"
+	chance = {
+		base = 1
+	}
+}
+

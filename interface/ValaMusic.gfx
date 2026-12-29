@@ -1,0 +1,32 @@
+spriteTypes = {
+    spriteType = {
+      name = "gfx_ifn_art"
+      textureFile = "gfx/ifn_art.dds"
+      noOfFrames = 2
+    }
+}
+
+spriteTypes = {
+    spriteType = {
+      name = "gfx_crime_art"
+      textureFile = "gfx/crime_art.dds"
+      noOfFrames = 2
+    }
+}
+
+spriteTypes = {
+    spriteType = {
+      name = "gfx_mando_art"
+      textureFile = "gfx/mando_art.dds"
+      noOfFrames = 2
+    }
+}
+
+spriteTypes = {
+    spriteType = {
+      name = "gfx_rebel_art"
+      textureFile = "gfx/rebel_art.dds"
+      noOfFrames = 2
+    }
+}
+

@@ -1,0 +1,1216 @@
+
+# MAIN THEME
+music = {
+	name = "maintheme"
+	file = "tfu_StarkillerSuite.ogg"
+	volume = 0.65
+}
+
+# REBELS
+music = {
+	name = "KotaSuite"
+	file = "tfu_KotaSuite.ogg"
+	volume = 0.65
+}
+
+music = {
+	name = "TheNewRepublic"
+	file = "ahs_TheNewRepublic.ogg"
+	volume = 0.65
+}
+
+
+music = {
+	name = "GalaxyIsWatching"
+	file = "and_GalaxyIsWatching.ogg"
+	volume = 0.65
+}
+
+
+music = {
+	name = "MonMothmaSuite"
+	file = "and_MonMothmaSuite.ogg"
+	volume = 0.65
+}
+
+music = {
+	name = "PastPresentSuite"
+	file = "and_PastPresentSuite.ogg"
+	volume = 0.65
+}
+
+music = {
+	name = "SawGerrera"
+	file = "and_SawGerrera.ogg"
+	volume = 0.65
+}
+
+music = {
+	name = "WeAreGhor"
+	file = "and_WeAreGhor.ogg"
+	volume = 0.65
+}
+
+music = {
+	name = "HereTheyCome"
+	file = "anh_HereTheyCome.ogg"
+	volume = 0.65
+}
+
+music = {
+	name = "LukeAndLeia"
+	file = "anh_LukeAndLeia.ogg"
+	volume = 0.65
+}
+
+music = {
+	name = "PrincessAppears"
+	file = "anh_PrincessAppears.ogg"
+	volume = 0.65
+}
+
+music = {
+	name = "PrincessLeiaTheme"
+	file = "anh_PrincessLeiaTheme.ogg"
+	volume = 0.65
+}
+
+music = {
+	name = "TalesOfAJediKnight"
+	file = "anh_TalesOfAJediKnight.ogg"
+	volume = 0.65
+}
+
+music = {
+	name = "RebelResistance"
+	file = "bf1_RebelResistance.ogg"
+	volume = 0.65
+}
+
+music = {
+	name = "GoSurviveLive"
+	file = "bf2_GoSurviveLive.ogg"
+	volume = 0.65
+}
+
+music = {
+	name = "KyleKatarn"
+	file = "df_KyleKatarn.ogg"
+	volume = 0.65
+}
+
+music = {
+	name = "ESBFinale"
+	file = "esb_Finale.ogg"
+	volume = 0.65
+}
+
+music = {
+	name = "RebelAdvantage"
+	file = "eaw_RebelAdvantage.ogg"
+	volume = 0.65
+}
+
+music = {
+	name = "DrawingBattleLines"
+	file = "esb_DrawingBattleLines.ogg"
+	volume = 0.65
+}
+
+music = {
+	name = "Hyperspace"
+	file = "esb_Hyperspace.ogg"
+	volume = 0.65
+}
+
+music = {
+	name = "TheDuel"
+	file = "esb_TheDuel.ogg"
+	volume = 0.65
+}
+
+music = {
+	name = "WhiteLothwolf"
+	file = "reb_WhiteLothwolf.ogg"
+	volume = 0.65
+}
+
+music = {
+	name = "JedhaSuite"
+	file = "ro_JedhaSuite.ogg"
+	volume = 0.8
+}
+
+music = {
+	name = "RogueOne"
+	file = "ro_RogueOne.ogg"
+	volume = 0.65
+}
+
+music = {
+	name = "RebellionsAreBuiltOnHope"
+	file = "ro_RebellionsAreBuiltOnHope.ogg"
+	volume = 0.65
+}
+
+music = {
+	name = "ScrambleTheRebelFleet"
+	file = "ro_ScrambleTheRebelFleet.ogg"
+	volume = 0.65
+}
+
+music = {
+	name = "Stardust"
+	file = "ro_Stardust.ogg"
+	volume = 0.65
+}
+
+music = {
+	name = "IntoTheTrap"
+	file = "rotj_IntoTheTrap.ogg"
+	volume = 0.65
+}
+
+music = {
+	name = "RebelBriefing"
+	file = "rotj_RebelBriefing.ogg"
+	volume = 0.65
+}
+
+music = {
+	name = "ChasingTheSpy"
+	file = "Sq_ChasingTheSpy.ogg"
+	volume = 0.65
+}
+
+### Empire
+
+music = {
+	name = "ThrawnsArrival"
+	file = "ahs_ThrawnsArrival.ogg"
+	volume = 0.65
+}
+
+music = {
+	name = "AWeapon"
+	file = "and_AWeapon.ogg"
+	volume = 0.65
+}
+
+music = {
+	name = "SyrilSuite"
+	file = "and_SyrilSuite.ogg"
+	volume = 0.65
+}
+
+music = {
+	name = "InnerCity"
+	file = "anh_InnerCity.ogg"
+	volume = 0.65
+}
+
+music = {
+	name = "RebelBlockadeRunner"
+	file = "anh_RebelBlockadeRunner.ogg"
+	volume = 0.65
+}
+
+music = {
+	name = "DeathStarLoading"
+	file = "bf1_DeathStarLoading.ogg"
+	volume = 0.65
+}
+
+music = {
+	name = "PrologueAndEscape"
+	file = "bf2_PrologueAndEscape.ogg"
+	volume = 0.65
+}
+
+music = {
+	name = "ContemptableOfficer"
+	file = "df_ContemptableOfficer.ogg"
+	volume = 0.65
+}
+
+music = {
+	name = "Orinackra"
+	file = "df_Orinackra.ogg"
+	volume = 0.65
+}
+
+music = {
+	name = "AdvanceOnCity"
+	file = "eaw_AdvanceOnCity.ogg"
+	volume = 0.65
+}
+
+music = {
+	name = "AttackBlockade"
+	file = "eaw_AttackBlockade.ogg"
+	volume = 0.65
+}
+
+music = {
+	name = "BattleInSnow"
+	file = "esb_BattleInSnow.ogg"
+	volume = 0.65
+}
+
+music = {
+	name = "ImperialMarch"
+	file = "esb_ImperialMarch.ogg"
+	volume = 0.65
+}
+
+music = {
+	name = "ImperialProbe"
+	file = "esb_ImperialProbe.ogg"
+	volume = 0.65
+}
+
+music = {
+	name = "TheExecutor"
+	file = "esb_TheExecutor.ogg"
+	volume = 0.65
+}
+
+music = {
+	name = "AtAtAssault"
+	file = "jfo_AtAtAssault.ogg"
+	volume = 0.65
+}
+
+music = {
+	name = "Inquisition"
+	file = "jfo_Inquisition.ogg"
+	volume = 0.65
+}
+
+music = {
+	name = "DarkTimes"
+	file = "js_DarkTimes.ogg"
+	volume = 0.65
+}
+
+music = {
+	name = "Ewebb"
+	file = "man_Ewebb.ogg"
+	volume = 0.65
+}
+
+music = {
+	name = "ImpAssault"
+	file = "reb_ImpAssault.ogg"
+	volume = 0.65
+}
+
+music = {
+	name = "ThrawnsDeductions"
+	file = "reb_ThrawnsDeductions.ogg"
+	volume = 0.65
+}
+
+music = {
+	name = "ImpSuite"
+	file = "ro_ImpSuite.ogg"
+	volume = 0.65
+}
+
+music = {
+	name = "ApproachingDeathStar"
+	file = "rotj_ApproachingDeathStar.ogg"
+	volume = 0.65
+}
+
+music = {
+	name = "EmperorThroneRoom"
+	file = "rotj_EmperorThroneRoom.ogg"
+	volume = 0.65
+}
+
+music = {
+	name = "DarkArmy"
+	file = "rs3_DarkArmy.ogg"
+	volume = 0.65
+}
+
+music = {
+	name = "MimbanBattle"
+	file = "sol_MimbanBattle.ogg"
+	volume = 0.65
+}
+
+music = {
+	name = "ImpVictory"
+	file = "sq_ImpVictory.ogg"
+	volume = 0.65
+}
+
+music = {
+	name = "Retaliation"
+	file = "sq_Retaliation.ogg"
+	volume = 0.65
+}
+
+music = {
+	name = "ThreeWay"
+	file = "Sq_ThreeWay.ogg"
+	volume = 0.65
+}
+
+music = {
+	name = "VaderBoss"
+	file = "tfu_VaderBoss.ogg"
+	volume = 0.65
+}
+
+### MANDO
+
+music = {
+	name = "VodeAn"
+	file = "Rc_VodeAn.ogg"
+	volume = 0.65
+}
+
+music = {
+	name = "DhaWerdaVerda"
+	file = "Rc_DhaWerdaVerda.ogg"
+	volume = 0.65
+}
+
+music = {
+	name = "GratuaCuun"
+	file = "Rc_GratuaCuun.ogg"
+	volume = 0.65
+}
+
+music = {
+	name = "KartaTor"
+	file = "Rc_KartaTor.ogg"
+	volume = 0.65
+}
+
+music = {
+	name = "Mandalorian"
+	file = "man_Mandalorian.ogg"
+	volume = 0.65
+}
+
+music = {
+	name = "BackTogether"
+	file = "man_BackTogether.ogg"
+	volume = 0.65
+}
+
+music = {
+	name = "LivingWaters"
+	file = "man_LivingWaters.ogg"
+	volume = 0.65
+}
+
+music = {
+	name = "ShipoHoj"
+	file = "man_ShipoHoj.ogg"
+	volume = 0.5
+}
+
+music = {
+	name = "TakeBackOurPlanet"
+	file = "man_TakeBackOurPlanet.ogg"
+	volume = 0.65
+}
+
+music = {
+	name = "TheOldMines"
+	file = "man_TheOldMines.ogg"
+	volume = 0.65
+}
+
+music = {
+	name = "ThousandTears"
+	file = "man_ThousandTears.ogg"
+	volume = 0.65
+}
+
+music = {
+	name = "JangoEscape"
+	file = "aotc_JangoEscape.ogg"
+	volume = 0.65
+}
+
+music = {
+	name = "BHMainTheme"
+	file = "bh_MainTheme.ogg"
+	volume = 0.75
+}
+
+music = {
+	name = "BookOfFett"
+	file = "bobf_BookOfFett.ogg"
+	volume = 0.65
+}
+
+music = {
+	name = "CountessOfKrownest"
+	file = "Reb_CountessOfKrownest.ogg"
+	volume = 0.65
+}
+
+music = {
+	name = "MandoWarRoom"
+	file = "Reb_MandoWarRoom.ogg"
+	volume = 0.65
+}
+
+music = {
+	name = "SabineSpeech"
+	file = "Reb_SabineSpeech.ogg"
+	volume = 0.65
+}
+
+music = {
+	name = "TheProtectors"
+	file = "Reb_TheProtectors.ogg"
+	volume = 0.65
+}
+
+music = {
+	name = "DarthMaulBreaks"
+	file = "tcw_DarthMaulBreaks.ogg"
+	volume = 0.65
+}
+
+music = {
+	name = "DeathWatch"
+	file = "tcw_DeathWatch.ogg"
+	volume = 0.65
+}
+
+### CRIME
+
+music = {
+	name = "SoteTheme"
+	file = "sote_SoteTheme.ogg"
+	volume = 0.65
+}
+
+music = {
+	name = "Unveiling"
+	file = "eaw_Unveiling.ogg"
+	volume = 0.65
+}
+
+music = {
+	name = "TyberZann"
+	file = "eaw_TyberZann.ogg"
+	volume = 0.65
+}
+
+music = {
+	name = "Underhanded"
+	file = "eaw_Underhanded.ogg"
+	volume = 0.65
+}
+
+music = {
+	name = "CorruptionHasBegun"
+	file = "eaw_CorruptionHasBegun.ogg"
+	volume = 0.65
+}
+
+music = {
+	name = "DepartureOfFett"
+	file = "esb_DepartureOfFett.ogg"
+	volume = 0.65
+}
+
+music = {
+	name = "MosEspaFamilies"
+	file = "bobf_MosEspaFamilies.ogg"
+	volume = 0.65
+}
+
+music = {
+	name = "BountyHunterBack"
+	file = "bb_BountyHunterBack.ogg"
+	volume = 0.65
+}
+
+music = {
+	name = "SavareenStandOff"
+	file = "sol_SavareenStandOff.ogg"
+	volume = 0.65
+}
+
+music = {
+	name = "XizorsTheme"
+	file = "sote_XizorsTheme.ogg"
+	volume = 0.65
+}
+
+music = {
+	name = "SabaccGame"
+	file = "sol_SabaccGame.ogg"
+	volume = 0.65
+}
+
+music = {
+	name = "SyndicateSuite"
+	file = "bobf_SyndicateSuite.ogg"
+	volume = 0.65
+}
+
+music = {
+	name = "PykeSyndicate"
+	file = "out_PykeSyndicate.ogg"
+	volume = 0.65
+}
+
+music = {
+	name = "Explosives"
+	file = "tcw_Explosives.ogg"
+	volume = 0.65
+}
+
+music = {
+	name = "Spices"
+	file = "tcw_Spices.ogg"
+	volume = 0.65
+}
+
+music = {
+	name = "CantinaBand"
+	file = "anh_CantinaBand.ogg"
+	volume = 0.65
+}
+
+music = {
+	name = "HanReturns"
+	file = "rotj_HanReturns.ogg"
+	volume = 0.65
+}
+
+music = {
+	name = "LaptiNek"
+	file = "rotj_LaptiNek.ogg"
+	volume = 0.65
+}
+
+music = {
+	name = "CloudCityUnderworld"
+	file = "tfu_CloudCityUnderworld.ogg"
+	volume = 0.65
+}
+
+music = {
+	name = "Heist"
+	file = "out_Heist.ogg"
+	volume = 0.65
+}
+
+# os mesmos arquivos para a estacao padrao (zz_valachord_base.txt)
+music = {
+	name = "vc_maintheme"
+	file = "tfu_StarkillerSuite.ogg"
+	volume = 0.65
+}
+
+music = {
+	name = "vc_KotaSuite"
+	file = "tfu_KotaSuite.ogg"
+	volume = 0.65
+}
+
+music = {
+	name = "vc_TheNewRepublic"
+	file = "ahs_TheNewRepublic.ogg"
+	volume = 0.65
+}
+
+
+music = {
+	name = "vc_GalaxyIsWatching"
+	file = "and_GalaxyIsWatching.ogg"
+	volume = 0.65
+}
+
+
+music = {
+	name = "vc_MonMothmaSuite"
+	file = "and_MonMothmaSuite.ogg"
+	volume = 0.65
+}
+
+music = {
+	name = "vc_PastPresentSuite"
+	file = "and_PastPresentSuite.ogg"
+	volume = 0.65
+}
+
+music = {
+	name = "vc_SawGerrera"
+	file = "and_SawGerrera.ogg"
+	volume = 0.65
+}
+
+music = {
+	name = "vc_WeAreGhor"
+	file = "and_WeAreGhor.ogg"
+	volume = 0.65
+}
+
+music = {
+	name = "vc_HereTheyCome"
+	file = "anh_HereTheyCome.ogg"
+	volume = 0.65
+}
+
+music = {
+	name = "vc_LukeAndLeia"
+	file = "anh_LukeAndLeia.ogg"
+	volume = 0.65
+}
+
+music = {
+	name = "vc_PrincessAppears"
+	file = "anh_PrincessAppears.ogg"
+	volume = 0.65
+}
+
+music = {
+	name = "vc_PrincessLeiaTheme"
+	file = "anh_PrincessLeiaTheme.ogg"
+	volume = 0.65
+}
+
+music = {
+	name = "vc_TalesOfAJediKnight"
+	file = "anh_TalesOfAJediKnight.ogg"
+	volume = 0.65
+}
+
+music = {
+	name = "vc_RebelResistance"
+	file = "bf1_RebelResistance.ogg"
+	volume = 0.65
+}
+
+music = {
+	name = "vc_GoSurviveLive"
+	file = "bf2_GoSurviveLive.ogg"
+	volume = 0.65
+}
+
+music = {
+	name = "vc_KyleKatarn"
+	file = "df_KyleKatarn.ogg"
+	volume = 0.65
+}
+
+music = {
+	name = "vc_ESBFinale"
+	file = "esb_Finale.ogg"
+	volume = 0.65
+}
+
+music = {
+	name = "vc_RebelAdvantage"
+	file = "eaw_RebelAdvantage.ogg"
+	volume = 0.65
+}
+
+music = {
+	name = "vc_DrawingBattleLines"
+	file = "esb_DrawingBattleLines.ogg"
+	volume = 0.65
+}
+
+music = {
+	name = "vc_Hyperspace"
+	file = "esb_Hyperspace.ogg"
+	volume = 0.65
+}
+
+music = {
+	name = "vc_TheDuel"
+	file = "esb_TheDuel.ogg"
+	volume = 0.65
+}
+
+music = {
+	name = "vc_WhiteLothwolf"
+	file = "reb_WhiteLothwolf.ogg"
+	volume = 0.65
+}
+
+music = {
+	name = "vc_JedhaSuite"
+	file = "ro_JedhaSuite.ogg"
+	volume = 0.8
+}
+
+music = {
+	name = "vc_RogueOne"
+	file = "ro_RogueOne.ogg"
+	volume = 0.65
+}
+
+music = {
+	name = "vc_RebellionsAreBuiltOnHope"
+	file = "ro_RebellionsAreBuiltOnHope.ogg"
+	volume = 0.65
+}
+
+music = {
+	name = "vc_ScrambleTheRebelFleet"
+	file = "ro_ScrambleTheRebelFleet.ogg"
+	volume = 0.65
+}
+
+music = {
+	name = "vc_Stardust"
+	file = "ro_Stardust.ogg"
+	volume = 0.65
+}
+
+music = {
+	name = "vc_IntoTheTrap"
+	file = "rotj_IntoTheTrap.ogg"
+	volume = 0.65
+}
+
+music = {
+	name = "vc_RebelBriefing"
+	file = "rotj_RebelBriefing.ogg"
+	volume = 0.65
+}
+
+music = {
+	name = "vc_ChasingTheSpy"
+	file = "Sq_ChasingTheSpy.ogg"
+	volume = 0.65
+}
+
+
+music = {
+	name = "vc_ThrawnsArrival"
+	file = "ahs_ThrawnsArrival.ogg"
+	volume = 0.65
+}
+
+music = {
+	name = "vc_AWeapon"
+	file = "and_AWeapon.ogg"
+	volume = 0.65
+}
+
+music = {
+	name = "vc_SyrilSuite"
+	file = "and_SyrilSuite.ogg"
+	volume = 0.65
+}
+
+music = {
+	name = "vc_InnerCity"
+	file = "anh_InnerCity.ogg"
+	volume = 0.65
+}
+
+music = {
+	name = "vc_RebelBlockadeRunner"
+	file = "anh_RebelBlockadeRunner.ogg"
+	volume = 0.65
+}
+
+music = {
+	name = "vc_DeathStarLoading"
+	file = "bf1_DeathStarLoading.ogg"
+	volume = 0.65
+}
+
+music = {
+	name = "vc_PrologueAndEscape"
+	file = "bf2_PrologueAndEscape.ogg"
+	volume = 0.65
+}
+
+music = {
+	name = "vc_ContemptableOfficer"
+	file = "df_ContemptableOfficer.ogg"
+	volume = 0.65
+}
+
+music = {
+	name = "vc_Orinackra"
+	file = "df_Orinackra.ogg"
+	volume = 0.65
+}
+
+music = {
+	name = "vc_AdvanceOnCity"
+	file = "eaw_AdvanceOnCity.ogg"
+	volume = 0.65
+}
+
+music = {
+	name = "vc_AttackBlockade"
+	file = "eaw_AttackBlockade.ogg"
+	volume = 0.65
+}
+
+music = {
+	name = "vc_BattleInSnow"
+	file = "esb_BattleInSnow.ogg"
+	volume = 0.65
+}
+
+music = {
+	name = "vc_ImperialMarch"
+	file = "esb_ImperialMarch.ogg"
+	volume = 0.65
+}
+
+music = {
+	name = "vc_ImperialProbe"
+	file = "esb_ImperialProbe.ogg"
+	volume = 0.65
+}
+
+music = {
+	name = "vc_TheExecutor"
+	file = "esb_TheExecutor.ogg"
+	volume = 0.65
+}
+
+music = {
+	name = "vc_AtAtAssault"
+	file = "jfo_AtAtAssault.ogg"
+	volume = 0.65
+}
+
+music = {
+	name = "vc_Inquisition"
+	file = "jfo_Inquisition.ogg"
+	volume = 0.65
+}
+
+music = {
+	name = "vc_DarkTimes"
+	file = "js_DarkTimes.ogg"
+	volume = 0.65
+}
+
+music = {
+	name = "vc_Ewebb"
+	file = "man_Ewebb.ogg"
+	volume = 0.65
+}
+
+music = {
+	name = "vc_ImpAssault"
+	file = "reb_ImpAssault.ogg"
+	volume = 0.65
+}
+
+music = {
+	name = "vc_ThrawnsDeductions"
+	file = "reb_ThrawnsDeductions.ogg"
+	volume = 0.65
+}
+
+music = {
+	name = "vc_ImpSuite"
+	file = "ro_ImpSuite.ogg"
+	volume = 0.65
+}
+
+music = {
+	name = "vc_ApproachingDeathStar"
+	file = "rotj_ApproachingDeathStar.ogg"
+	volume = 0.65
+}
+
+music = {
+	name = "vc_EmperorThroneRoom"
+	file = "rotj_EmperorThroneRoom.ogg"
+	volume = 0.65
+}
+
+music = {
+	name = "vc_DarkArmy"
+	file = "rs3_DarkArmy.ogg"
+	volume = 0.65
+}
+
+music = {
+	name = "vc_MimbanBattle"
+	file = "sol_MimbanBattle.ogg"
+	volume = 0.65
+}
+
+music = {
+	name = "vc_ImpVictory"
+	file = "sq_ImpVictory.ogg"
+	volume = 0.65
+}
+
+music = {
+	name = "vc_Retaliation"
+	file = "sq_Retaliation.ogg"
+	volume = 0.65
+}
+
+music = {
+	name = "vc_ThreeWay"
+	file = "Sq_ThreeWay.ogg"
+	volume = 0.65
+}
+
+music = {
+	name = "vc_VaderBoss"
+	file = "tfu_VaderBoss.ogg"
+	volume = 0.65
+}
+
+
+music = {
+	name = "vc_VodeAn"
+	file = "Rc_VodeAn.ogg"
+	volume = 0.65
+}
+
+music = {
+	name = "vc_DhaWerdaVerda"
+	file = "Rc_DhaWerdaVerda.ogg"
+	volume = 0.65
+}
+
+music = {
+	name = "vc_GratuaCuun"
+	file = "Rc_GratuaCuun.ogg"
+	volume = 0.65
+}
+
+music = {
+	name = "vc_KartaTor"
+	file = "Rc_KartaTor.ogg"
+	volume = 0.65
+}
+
+music = {
+	name = "vc_Mandalorian"
+	file = "man_Mandalorian.ogg"
+	volume = 0.65
+}
+
+music = {
+	name = "vc_BackTogether"
+	file = "man_BackTogether.ogg"
+	volume = 0.65
+}
+
+music = {
+	name = "vc_LivingWaters"
+	file = "man_LivingWaters.ogg"
+	volume = 0.65
+}
+
+music = {
+	name = "vc_ShipoHoj"
+	file = "man_ShipoHoj.ogg"
+	volume = 0.5
+}
+
+music = {
+	name = "vc_TakeBackOurPlanet"
+	file = "man_TakeBackOurPlanet.ogg"
+	volume = 0.65
+}
+
+music = {
+	name = "vc_TheOldMines"
+	file = "man_TheOldMines.ogg"
+	volume = 0.65
+}
+
+music = {
+	name = "vc_ThousandTears"
+	file = "man_ThousandTears.ogg"
+	volume = 0.65
+}
+
+music = {
+	name = "vc_JangoEscape"
+	file = "aotc_JangoEscape.ogg"
+	volume = 0.65
+}
+
+music = {
+	name = "vc_BHMainTheme"
+	file = "bh_MainTheme.ogg"
+	volume = 0.75
+}
+
+music = {
+	name = "vc_BookOfFett"
+	file = "bobf_BookOfFett.ogg"
+	volume = 0.65
+}
+
+music = {
+	name = "vc_CountessOfKrownest"
+	file = "Reb_CountessOfKrownest.ogg"
+	volume = 0.65
+}
+
+music = {
+	name = "vc_MandoWarRoom"
+	file = "Reb_MandoWarRoom.ogg"
+	volume = 0.65
+}
+
+music = {
+	name = "vc_SabineSpeech"
+	file = "Reb_SabineSpeech.ogg"
+	volume = 0.65
+}
+
+music = {
+	name = "vc_TheProtectors"
+	file = "Reb_TheProtectors.ogg"
+	volume = 0.65
+}
+
+music = {
+	name = "vc_DarthMaulBreaks"
+	file = "tcw_DarthMaulBreaks.ogg"
+	volume = 0.65
+}
+
+music = {
+	name = "vc_DeathWatch"
+	file = "tcw_DeathWatch.ogg"
+	volume = 0.65
+}
+
+
+music = {
+	name = "vc_SoteTheme"
+	file = "sote_SoteTheme.ogg"
+	volume = 0.65
+}
+
+music = {
+	name = "vc_Unveiling"
+	file = "eaw_Unveiling.ogg"
+	volume = 0.65
+}
+
+music = {
+	name = "vc_TyberZann"
+	file = "eaw_TyberZann.ogg"
+	volume = 0.65
+}
+
+music = {
+	name = "vc_Underhanded"
+	file = "eaw_Underhanded.ogg"
+	volume = 0.65
+}
+
+music = {
+	name = "vc_CorruptionHasBegun"
+	file = "eaw_CorruptionHasBegun.ogg"
+	volume = 0.65
+}
+
+music = {
+	name = "vc_DepartureOfFett"
+	file = "esb_DepartureOfFett.ogg"
+	volume = 0.65
+}
+
+music = {
+	name = "vc_MosEspaFamilies"
+	file = "bobf_MosEspaFamilies.ogg"
+	volume = 0.65
+}
+
+music = {
+	name = "vc_BountyHunterBack"
+	file = "bb_BountyHunterBack.ogg"
+	volume = 0.65
+}
+
+music = {
+	name = "vc_SavareenStandOff"
+	file = "sol_SavareenStandOff.ogg"
+	volume = 0.65
+}
+
+music = {
+	name = "vc_XizorsTheme"
+	file = "sote_XizorsTheme.ogg"
+	volume = 0.65
+}
+
+music = {
+	name = "vc_SabaccGame"
+	file = "sol_SabaccGame.ogg"
+	volume = 0.65
+}
+
+music = {
+	name = "vc_SyndicateSuite"
+	file = "bobf_SyndicateSuite.ogg"
+	volume = 0.65
+}
+
+music = {
+	name = "vc_PykeSyndicate"
+	file = "out_PykeSyndicate.ogg"
+	volume = 0.65
+}
+
+music = {
+	name = "vc_Explosives"
+	file = "tcw_Explosives.ogg"
+	volume = 0.65
+}
+
+music = {
+	name = "vc_Spices"
+	file = "tcw_Spices.ogg"
+	volume = 0.65
+}
+
+music = {
+	name = "vc_CantinaBand"
+	file = "anh_CantinaBand.ogg"
+	volume = 0.65
+}
+
+music = {
+	name = "vc_HanReturns"
+	file = "rotj_HanReturns.ogg"
+	volume = 0.65
+}
+
+music = {
+	name = "vc_LaptiNek"
+	file = "rotj_LaptiNek.ogg"
+	volume = 0.65
+}
+
+music = {
+	name = "vc_CloudCityUnderworld"
+	file = "tfu_CloudCityUnderworld.ogg"
+	volume = 0.65
+}
+
+music = {
+	name = "vc_Heist"
+	file = "out_Heist.ogg"
+	volume = 0.65
+}

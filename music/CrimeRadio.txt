@@ -1,0 +1,236 @@
+music_station = "crime_radio"
+
+music = {
+	song = "SoteTheme"
+	chance = {
+		base = 0.9
+		modifier = {
+			add = 0.4
+			original_tag = MDP
+			has_completed_focus = MDP_clear_spice_fields
+		}
+	}
+}
+
+music = {
+	song = "Unveiling"
+	chance = {
+		base = 0.2
+		modifier = {
+			add = 0.6
+			has_war = yes
+		}
+		modifier = {
+			add = 0.2
+			threat > 0.20
+		}
+	}
+}
+
+music = {
+	song = "TyberZann"
+	chance = {
+		base = 0.5
+		modifier = {
+			add = 0.5
+			has_war = yes
+		}
+		modifier = {
+			add = 0.2
+			original_tag = BLS
+		}
+	}
+}
+
+music = {
+	song = "Underhanded"
+	chance = {
+		base = 0.4
+		modifier = {
+			add = 0.5
+			has_war = yes
+		}
+	}
+}
+
+music = {
+	song = "CorruptionHasBegun"
+	chance = {
+		base = 1
+		modifier = {
+			factor = 0.4
+			has_war = yes
+		}
+	}
+}
+
+music = {
+	song = "DepartureOfFett"
+	chance = {
+		base = 1
+	}
+}
+
+music = {
+	song = "MosEspaFamilies"
+	chance = {
+		base = 0.9
+		modifier = {
+			factor = 0.5
+			has_war = yes
+		}
+		modifier = {
+			add = 0.3
+			owns_state = 42
+		}
+	}
+}
+
+music = {
+	song = "BountyHunterBack"
+	chance = {
+		base = 0.5
+		modifier = {
+			add = 0.5
+			has_war = yes
+		}
+	}
+}
+
+music = {
+	song = "SavareenStandOff"
+	chance = {
+		base = 0.8
+	}
+}
+
+music = {
+	song = "XizorsTheme"
+	chance = {
+		base = 0.8
+		modifier = {
+			add = 0.4
+			original_tag = BLS
+		}
+	}
+}
+
+music = {
+	song = "SabaccGame"
+	chance = {
+		base = 1
+		modifier = {
+			factor = 0.4
+			has_war = yes
+		}
+	}
+}
+
+music = {
+	song = "SyndicateSuite"
+	chance = {
+		base = 0.8
+		modifier = {
+			add = 0.5
+			original_tag = PYK
+		}
+	}
+}
+
+music = {
+	song = "PykeSyndicate"
+	chance = {
+		base = 0.8
+		modifier = {
+			add = 0.2
+			original_tag = PYK
+		}
+	}
+}
+
+music = {
+	song = "Explosives"
+	chance = {
+		base = 0.9
+		modifier = {
+			add = 0.1
+			original_tag = PYK
+		}
+	}
+}
+
+music = {
+	song = "Spices"
+	chance = {
+		base = 0.9
+		modifier = {
+			add = 0.1
+			original_tag = PYK
+		}
+		modifier = {
+			add = 0.3
+			original_tag = MDP
+			has_completed_focus = MDP_clear_spice_fields
+		}
+	}
+}
+
+music = {
+	song = "CantinaBand"
+	chance = {
+		base = 0.5
+		modifier = {
+			add = 0.5
+			owns_any_state_of = {
+				42
+				44
+				249
+			}
+		}
+	}
+}
+
+music = {
+	song = "HanReturns"
+	chance = {
+		base = 1
+		modifier = {
+			factor = 0.5
+			has_war = yes
+		}
+	}
+}
+
+music = {
+	song = "LaptiNek"
+	chance = {
+		base = 0.2
+		modifier = {
+			add = 0.8
+			owns_state = 249
+		}
+	}
+}
+
+music = {
+	song = "CloudCityUnderworld"
+	chance = {
+		base = 0.8
+		modifier = {
+			add = 0.2
+			owns_state = 14
+		}
+		modifier = {
+			add = 0.4
+			has_completed_focus = GRG_one_eyed_kingpin
+			original_tag = GRG
+		}
+	}
+}
+
+music = {
+	song = "Heist"
+	chance = {
+		base = 1
+	}
+}

@@ -1,0 +1,258 @@
+music_station = "mando_radio"
+
+music = {
+	song = "VodeAn"
+	chance = {
+		base = 0.7
+		modifier = {
+			add = 0.3
+			has_war = yes
+		}
+	}
+}
+
+music = {
+	song = "DhaWerdaVerda"
+	chance = {
+		base = 0
+		modifier = {
+			add = 1.1
+			has_war = yes
+		}
+	}
+}
+
+music = {
+	song = "GratuaCuun"
+	chance = {
+		base = 0
+		modifier = {
+			add = 1
+			has_war = yes
+		}
+	}
+}
+
+music = {
+	song = "KartaTor"
+	chance = {
+		base = 0
+		modifier = {
+			add = 1
+			has_war = yes
+		}
+	}
+}
+
+music = {
+	song = "Mandalorian"
+	chance = {
+		base = 1
+		modifier = {
+			factor = 0.5
+			has_war = yes
+		}
+	}
+}
+
+music = {
+	song = "BackTogether"
+	chance = {
+		base = 1
+		modifier = {
+			factor = 0
+			has_war = yes
+		}
+	}
+}
+
+music = {
+	song = "LivingWaters"
+	chance = {
+		base = 0.5
+		modifier = {
+			add = 0.5
+			threat >0.2
+		}
+	}
+}
+
+music = {
+	song = "ShipoHoj"
+	chance = {
+		base = 0.8
+		modifier = {
+			add = 0.4
+			original_tag = KLV
+		}
+		modifier = {
+			add = 100
+			original_tag = KLV
+			date < 995.1.5
+		}
+	}
+}
+
+music = {
+	song = "TakeBackOurPlanet"
+	chance = {
+		base = 0
+		modifier = {
+			add = 0.6
+			has_war_with = MDP
+	}
+		modifier = {
+			add = 0.5
+			has_war = yes
+		}
+	}
+}
+
+music = {
+	song = "TheOldMines"
+	chance = {
+		base = 1
+		modifier = {
+			factor = 0.5
+			has_war = yes
+		}
+	}
+}
+
+music = {
+	song = "ThousandTears"
+	chance = {
+		base = 0.8
+		modifier = {
+			add = 0.4
+			has_war_with = EMP
+		}
+	}
+}
+
+music = {
+	song = "JangoEscape"
+	chance = {
+		base = 0.7
+		modifier = {
+		add = 0.4
+		has_war = yes
+		}
+	}
+}
+
+music = {
+	song = "BHMainTheme"
+	chance = {
+	base = 0.8
+	modifier = {
+		add = 0.4
+		original_tag = GRG
+		}
+	modifier = {
+		add = 100
+		original_tag = GRG
+		date < 995.1.5
+	}
+	}
+}
+
+music = {
+	song = "BookOfFett"
+	chance = {
+		base = 0.4
+	modifier = {
+		add = 0.9
+		has_country_leader = {
+			character = BHG_boba
+			ruling_only = yes
+			}
+		}
+	}
+}
+
+music = {
+	song = "CountessOfKrownest"
+	chance = { 
+		base = 0.8
+		modifier = {
+			add = 0.4
+			original_tag = KWN
+		}
+		modifier = {
+			add = 100
+			original_tag = KWN
+			date < 995.1.5
+		}
+	}
+}
+
+music = {
+	song = "MandoWarRoom"
+	chance = {
+		base = 0.6
+		modifier = {
+			add = 0.4
+			has_war = yes
+		}
+	}
+}
+
+music = {
+	song = "SabineSpeech"
+	chance = {
+		base = 1
+		modifier = {
+			factor = 0.5
+			has_war = yes
+		}
+	}
+}
+
+music = {
+	song = "TheProtectors"
+	chance = {
+		base =0.6
+		modifier = {
+			add = 0.6
+			original_tag = MND
+		}
+		modifier = {
+			add = 100
+			original_tag = MND
+			date < 995.1.5
+		}
+	}
+}
+
+music = {
+	song = "DarthMaulBreaks"
+	chance = {
+		base = 0.4
+		modifier = {
+			add = 0.8
+			original_tag = CRD
+		}
+		modifier = {
+			add = 100
+			original_tag = CRD
+			date < 995.1.5
+		}
+	}
+}
+
+music = {
+	song = "DeathWatch"
+	chance = {
+		base = 0.2
+		modifier = {
+			add = 1
+			original_tag = CRD
+		}
+		modifier = {
+			add = 100
+			original_tag = CRD
+			date < 995.1.5
+		}
+	}
+}

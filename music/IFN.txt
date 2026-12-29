@@ -1,0 +1,331 @@
+music_station = "ifn_radio"
+
+music = {
+	song = "ImperialMarch"
+	chance = {
+		base = 1.1
+	}
+}
+
+music = {
+	song = "BattleInSnow"
+	chance = {
+		base = 0.2
+		modifier = {
+			add = 0.9
+			has_war = yes
+		}
+	}
+}
+
+music = {
+	song = "ImperialProbe"
+	chance = {
+		base = 1
+		modifier = {
+			add = 25
+			date < 995.1.5
+			original_tag = EMP
+		}
+		modifier = {
+			factor = 0.2
+			has_war = yes
+		}
+	}
+}
+
+music = {
+	song = "TheExecutor"
+	chance = {
+		base = 1
+	}
+}
+
+music = {
+	song = "ThrawnsArrival"
+	chance = {
+		base = 0.5
+		modifier = {
+			add = 0.5
+			has_war = yes
+		}
+	}
+}
+
+music = {
+	song = "AWeapon"
+	chance = {
+		base = 0.8
+		modifier = {
+			add = 0.2
+			date > 997.01.01
+		}
+		modifier = {
+			factor = 0.5
+			has_war = yes
+		}
+	}
+}
+
+music = {
+	song = "SyrilSuite"
+	chance = {
+		base = 1
+		modifier = {
+			factor = 0.7
+			has_war = yes
+		}
+	}
+}
+
+music = {
+	song = "InnerCity"
+	chance = {
+		base = 1
+	}
+}
+
+music = {
+	song = "RebelBlockadeRunner"
+	chance = {
+		base = 0.7
+		modifier = {
+			add = 0.3
+			threat > 0.2
+		}
+	}
+}
+
+music = {
+	song = "DeathStarLoading"
+	chance = {
+		base = 1
+		modifier = {
+			factor = 0.7
+			has_war = yes
+		}
+	}
+}
+
+music = {
+	song = "PrologueAndEscape"
+	chance = {
+		base = 0.5
+		modifier = {
+			factor = 2
+			threat > 0.5
+		}
+	}
+}
+
+music = {
+	song = "ContemptableOfficer"
+	chance = {
+		base = 0.4
+		modifier = {
+			factor = 2
+			date > 998.01.01
+		}
+	}
+}
+
+music = {
+	song = "Orinackra"
+	chance = {
+		base = 1
+	}
+}
+
+music = {
+	song = "AdvanceOnCity"
+	chance = {
+		base = 0
+		modifier = {
+			add = 1
+			has_war = yes
+		}
+	}
+}
+
+music = {
+	song = "AttackBlockade"
+	chance = {
+		base = 0
+		modifier = {
+			add = 1
+			has_war = yes
+		}
+	}
+}
+
+music = {
+	song = "AtAtAssault"
+	chance = {
+		base = 0
+		modifier = {
+			add = 1
+			has_war = yes
+		}
+	}
+}
+
+music = {
+	song = "Inquisition"
+	chance = {
+		base = 0.5
+		modifier = {
+			add = 0.2
+			date > 997.01.01
+		}
+		modifier = {
+			add = 0.3
+			date > 999.01.01
+		}
+		modifier = {
+			factor = 0
+			has_war = yes
+		}
+	}
+}
+
+music = {
+	song = "DarkTimes"
+	chance = {
+		base = 1
+		modifier = {
+			factor = 0.5
+			has_war = yes
+		}
+		modifier = {
+			factor = 0
+			EMP = {
+				exists = no
+			}
+		}
+	}
+}
+
+music = {
+	song = "Ewebb"
+	chance = {
+		base = 0.4
+		modifier = {
+			add = 0.4
+			has_war = yes
+		}
+		modifier = {
+			add = 0.2
+			threat > 0.5
+		}
+	}
+}
+
+music = {
+	song = "ImpAssault"
+	chance = {
+		base = 0
+		modifier = {
+			add = 0.8
+			has_war = yes
+		}
+	}
+}
+
+music = {
+	song = "ThrawnsDeductions"
+	chance = {
+		base = 1
+	}
+}
+
+music = {
+	song = "ImpSuite"
+	chance = {
+		base = 1
+		modifier = {
+			add = 0.3
+			original_tag = SCA
+		}
+	}
+}
+
+music = {
+	song = "ApproachingDeathStar"
+	chance = {
+		base = 1
+		modifier = {
+			factor = 0.7
+			has_war = yes
+		}
+	}
+}
+
+music = {
+	song = "EmperorThroneRoom"
+	chance = {
+		base = 1
+	}
+}
+
+music = {
+	song = "DarkArmy"
+	chance = {
+		base = 0.8
+	}
+}
+
+music = {
+	song = "MimbanBattle"
+	chance = {
+		base = 0
+		modifier = {
+			add = 1
+			has_war = yes
+		}
+	}
+
+}
+
+music = {
+	song = "ImpVictory"
+	chance = {
+		base = 0.6
+		modifier = {
+			add = 0.4
+			has_war = yes
+		}
+	}
+}
+
+music = {
+	song = "Retaliation"
+	chance = {
+		base = 0.5
+		modifier = {
+			add = 0.5
+			has_war = yes
+		}
+	}
+}
+
+music = {
+	song = "ThreeWay"
+	chance = {
+		base = 0.3
+		modifier = {
+			add = 0.7
+			has_war = yes
+		}
+	}
+}
+
+music = {
+	song = "VaderBoss"
+	chance = {
+		base = 0
+		modifier = {
+			add = 1
+			has_war = yes
+		}
+	}
+}
