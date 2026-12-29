@@ -1,0 +1,7 @@
+# marcador invisivel: so libera o HQ dos usuarios de sabre (scripted_effects\zz_saber_hq_effects.txt)
+technologies = {
+	saber_hq_tech = {
+		allow = { always = no }
+		enable_subunits = { hq_saber hq_support_company }
+	}
+}

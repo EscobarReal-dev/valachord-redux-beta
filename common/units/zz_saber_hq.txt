@@ -1,0 +1,56 @@
+# HQ dos usuarios de sabre. Os tracos de sabre, Jedi e Sith (unit_leader\ZZZ_traits.txt) multiplicam o ataque e a defesa so deste batalhao
+sub_units = {
+	hq_saber = {
+		abbreviation = "SBR"
+		sprite = infantry
+		map_icon_category = infantry
+		priority = 0
+		ai_priority = 0
+		active = no
+
+		type = {
+			infantry
+		}
+
+		group = infantry
+
+		categories = {
+			category_front_line
+			category_light_infantry
+			category_all_infantry
+			category_army
+		}
+
+		regimental = no
+		combat_width = 4
+		allow_in_army_hq = yes
+		allow_in_non_army_hq = no
+		required_dlc = { "Thunder at Our Gates" }
+
+		#Size Definitions
+		max_strength = 300
+		max_organisation = 150
+		default_morale = 1.0
+		manpower = 2000
+		deployment_cost = 10
+		training_time = 120
+		maximum_speed = 0.5
+
+		# multiplicam o que vem da arma de infantaria
+		soft_attack = 19
+		hard_attack = 49
+		ap_attack = 19
+		defense = 14
+		breakthrough = 79
+
+		#Misc Abilities
+		weight = 0.5
+		suppression = 5
+		supply_consumption = 0.2
+		can_be_parachuted = yes
+
+		need = {
+			infantry_equipment = 400
+		}
+	}
+}

@@ -5,7 +5,7 @@ sub_units = {
 		map_icon_category = infantry
 		priority = 0
 		ai_priority = 0
-		active = yes
+		active = no
 		affects_speed = no
 
 		type = {
@@ -478,7 +478,7 @@ sub_units = {
 		map_icon_category = infantry
 		priority = 0
 		ai_priority = 0
-		active = yes
+		active = no
 		affects_speed = no
 
 		type = {
@@ -534,7 +534,7 @@ sub_units = {
 		map_icon_category = infantry
 		priority = 0
 		ai_priority = 0
-		active = yes
+		active = no
 		affects_speed = no
 
 		type = {
@@ -590,7 +590,7 @@ sub_units = {
 		map_icon_category = infantry
 		priority = 0
 		ai_priority = 0
-		active = yes
+		active = no
 		affects_speed = no
 
 		type = {
@@ -647,7 +647,7 @@ sub_units = {
 		map_icon_category = infantry
 		priority = 0
 		ai_priority = 0
-		active = yes
+		active = no
 
 		type = {
 			infantry
@@ -764,7 +764,7 @@ sub_units = {
 		map_icon_category = armored
 		priority = 0
 		ai_priority = 0
-		active = yes
+		active = no
 
 		type = {
 			motorized
@@ -886,7 +886,7 @@ sub_units = {
 		map_icon_category = armored
 		priority = 0
 		ai_priority = 0
-		active = yes
+		active = no
 
 		type = {
 			armor
@@ -958,7 +958,7 @@ sub_units = {
 		map_icon_category = armored
 		priority = 0
 		ai_priority = 0
-		active = yes
+		active = no
 
 		type = {
 			armor
@@ -1033,7 +1033,7 @@ sub_units = {
 		map_icon_category = armored
 		priority = 0
 		ai_priority = 0
-		active = yes
+		active = no
 
 		type = {
 			armor

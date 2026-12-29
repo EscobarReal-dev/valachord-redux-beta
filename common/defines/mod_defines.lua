@@ -53,3 +53,6 @@ NDefines.NAI.MIN_INVASION_UNITS_READY_TO_EXECUTE = 0.6	-- 0.25: so parte com a m
 NDefines.NAI.INVASION_UNITS_READY_AT_MAX_PLAN = 0.6	-- 0.25
 NDefines.NAI.INVASION_COASTAL_PROVS_PER_ORDER = 48	-- 24: menos invasoes ao mesmo tempo, cada uma maior
 NDefines.NAI.ASSIGN_INVASION_AMPHIBIOUS_ATTACK_FACTOR = 250.0	-- 50.0: marines primeiro
+-- HQ dos usuarios de sabre: um espaco so no editor, para nao ser alterado (jogo original: 4)
+NDefines.NMilitary.MAX_HQ_BATTALION_HEIGHT = 1
+NDefines.NMilitary.MAX_HQ_SUPPORT_HEIGHT = 1

@@ -1,0 +1,16 @@
+# escopo: pais com usuario de sabre. Libera o batalhao e da o modelo, ja travado
+saber_hq_setup = {
+	set_technology = { saber_hq_tech = 1 popup = no }
+	division_template = {
+		name = "Force Wielder HQ"
+		is_army_hq = yes
+		regiments = {
+			hq_saber = { x = 0 y = 0 }
+		}
+		support = {
+			hq_support_company = { x = 0 y = 0 }
+		}
+	}
+	set_division_template_lock = { division_template = "Force Wielder HQ" is_locked = yes }
+	clr_country_flag = saber_hq_open
+}

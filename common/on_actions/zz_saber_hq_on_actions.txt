@@ -1,0 +1,57 @@
+# HQ so para usuarios de sabre: o modelo destrava enquanto houver um deles comandando um exercito sem HQ no mapa
+on_actions = {
+	on_startup = {
+		effect = {
+			every_country = {
+				limit = {
+					has_dlc = "Thunder at Our Gates"
+					NOT = { has_template = "Force Wielder HQ" }
+					any_army_leader = { is_saber_wielder = yes }
+				}
+				saber_hq_setup = yes
+			}
+		}
+	}
+	on_weekly = {
+		effect = {
+			if = {
+				limit = {
+					has_dlc = "Thunder at Our Gates"
+					NOT = { has_template = "Force Wielder HQ" }
+					any_army_leader = { is_saber_wielder = yes }
+				}
+				saber_hq_setup = yes
+			}
+		}
+	}
+	on_daily = {
+		effect = {
+			if = {
+				limit = {
+					has_tech = saber_hq_tech
+					has_template = "Force Wielder HQ"
+				}
+				if = {
+					limit = {
+						any_army_leader = {
+							is_saber_wielder = yes
+							is_leading_army = yes
+							is_deployed = no
+							is_general_captured = no
+						}
+					}
+					if = {
+						limit = { NOT = { has_country_flag = saber_hq_open } }
+						set_country_flag = saber_hq_open
+						set_division_template_lock = { division_template = "Force Wielder HQ" is_locked = no }
+					}
+				}
+				else_if = {
+					limit = { has_country_flag = saber_hq_open }
+					clr_country_flag = saber_hq_open
+					set_division_template_lock = { division_template = "Force Wielder HQ" is_locked = yes }
+				}
+			}
+		}
+	}
+}

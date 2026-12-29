@@ -1,0 +1,17 @@
+# escopo: general
+is_saber_wielder = {
+	OR = {
+		has_trait = blue_lightsaber
+		has_trait = green_lightsaber
+		has_trait = red_lightsaber
+		has_trait = magenta_lightsaber
+		has_trait = yellow_lightsaber
+		has_trait = darksaber
+		has_trait = padawan
+		has_trait = knight
+		has_trait = master
+		has_trait = grand_master
+		has_trait = jedi_trait
+		has_trait = sith
+	}
+}

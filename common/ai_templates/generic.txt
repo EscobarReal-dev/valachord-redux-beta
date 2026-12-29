@@ -601,7 +601,7 @@ hq_generic = {
 			}
 			
 			regiments = {
-				infantry = 4
+				hq_saber = 1
 			}
 		}
 	}
