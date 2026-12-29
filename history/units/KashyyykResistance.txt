@@ -119,6 +119,7 @@ units = {
 		division_template = "Wookiee Warchiefs"
 		start_experience_factor = 0.75
 		start_equipment_factor = 1.0
+		start_manpower_factor = 1.0
 	}
 	division= {
 		name = "2nd Wookiee Warchiefs"
@@ -126,6 +127,7 @@ units = {
 		division_template = "Wookiee Warchiefs"
 		start_experience_factor = 0.75
 		start_equipment_factor = 1.0
+		start_manpower_factor = 1.0
 	}
 	division= {
 		name = "3rd Wookiee Warchiefs"
@@ -133,5 +135,6 @@ units = {
 		division_template = "Wookiee Warchiefs"
 		start_experience_factor = 0.75
 		start_equipment_factor = 1.0
+		start_manpower_factor = 1.0
 	}
 }

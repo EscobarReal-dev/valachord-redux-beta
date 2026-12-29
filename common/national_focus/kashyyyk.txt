@@ -2021,11 +2021,11 @@ focus_tree = {
 			}
 			capital_scope = {
 				create_unit = {
-					division = "name = \"4th Wookiee Warchiefs\" division_template = \"Wookiee Warchiefs\" start_experience_factor = 0.75 start_equipment_factor = 1.0"
+					division = "name = \"4th Wookiee Warchiefs\" division_template = \"Wookiee Warchiefs\" start_experience_factor = 0.75 start_equipment_factor = 1.0 start_manpower_factor = 1.0"
 					owner = KAR
 				}
 				create_unit = {
-					division = "name = \"5th Wookiee Warchiefs\" division_template = \"Wookiee Warchiefs\" start_experience_factor = 0.75 start_equipment_factor = 1.0"
+					division = "name = \"5th Wookiee Warchiefs\" division_template = \"Wookiee Warchiefs\" start_experience_factor = 0.75 start_equipment_factor = 1.0 start_manpower_factor = 1.0"
 					owner = KAR
 				}
 			}
@@ -2397,11 +2397,11 @@ focus_tree = {
 			}
 			capital_scope = {
 				create_unit = {
-					division = "name = \"6th Wookiee Warchiefs\" division_template = \"Wookiee Warchiefs\" start_experience_factor = 0.75 start_equipment_factor = 1.0"
+					division = "name = \"6th Wookiee Warchiefs\" division_template = \"Wookiee Warchiefs\" start_experience_factor = 0.75 start_equipment_factor = 1.0 start_manpower_factor = 1.0"
 					owner = KAR
 				}
 				create_unit = {
-					division = "name = \"7th Wookiee Warchiefs\" division_template = \"Wookiee Warchiefs\" start_experience_factor = 0.75 start_equipment_factor = 1.0"
+					division = "name = \"7th Wookiee Warchiefs\" division_template = \"Wookiee Warchiefs\" start_experience_factor = 0.75 start_equipment_factor = 1.0 start_manpower_factor = 1.0"
 					owner = KAR
 				}
 			}
