@@ -2510,7 +2510,7 @@ focus_tree = {
 						modules = {
 							fixed_main_weapon_slot = torpedo_mounting
 							fixed_auxiliary_weapon_slot_1 = bomb_locks
-							engine_type_slot = engine_2_1x
+							engine_type_slot = engine_2_2x
 							special_type_slot_1 = armor_plate_small
 							special_type_slot_2 = self_sealing_fuel_tanks_small
 						}

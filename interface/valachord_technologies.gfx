@@ -4370,12 +4370,12 @@ spriteTypes = {
 	
 	SpriteType = {
 		name = "GFX_basic_large_airframe_medium"
-		texturefile = "gfx/interface/technologies/BTL-B Y-Wing.png"
+		texturefile = "gfx/interface/technologies/ARC-170_Starfighter.png"
 	}		
 
 	SpriteType = {
 		name = "GFX_improved_large_airframe_medium"
-		texturefile = "gfx/interface/technologies/BTL-A4 Y-Wing.png"
+		texturefile = "gfx/interface/technologies/BTL-S8 K-Wing.png"
 	}
 	
 	SpriteType = {
