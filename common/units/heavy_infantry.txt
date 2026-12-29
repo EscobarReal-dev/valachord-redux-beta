@@ -34,6 +34,8 @@ sub_units = {
 		weight = 0.65
 		
 		supply_consumption = 0.08
+		# as Heavy Weapons dao 35 de armor so para as forcas especiais (Heavy Trandoshan e Wookiee Warchiefs)
+		armor_value = -1.0
 	
 		need = {
 			heavy_weapons = 100

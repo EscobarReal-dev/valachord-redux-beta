@@ -62,7 +62,7 @@ equipments = {
 		defense = 10
 		breakthrough = 9
 		hardness = 0
-		armor_value = 0
+		armor_value = 35
 
 		#Offensive Abilities
 		soft_attack = 15
@@ -208,6 +208,7 @@ equipments = {
 		#Defensive Abilities
 		defense = 10
 		breakthrough = 9
+		armor_value = 35
 
 		#Offensive Abilities
 		soft_attack = 15

@@ -1941,6 +1941,472 @@ focus_tree = {
 			}
 		}
 	}
+	### KASHYYYK UNIDA: depois de anexar os 5 estados do planeta
+	focus = {
+		id = kar_kashyyyk_united
+		icon = GFX_goal_clan_unification
+		x = 3
+		y = 7
+		cost = 5
+		search_filters = { FOCUS_FILTER_STABILITY FOCUS_FILTER_WAR_SUPPORT }
+		prerequisite = { focus = kar_slaves_no_longer }
+		available = {
+			custom_trigger_tooltip = {
+				tooltip = kar_needs_all_kashyyyk_tt
+				owns_state = 141
+				owns_state = 142
+				owns_state = 143
+				owns_state = 144
+				owns_state = 145
+			}
+		}
+		cancel_if_invalid = no
+		continue_if_invalid = no
+		available_if_capitulated = no
+		ai_will_do = { factor = 1 }
+		completion_reward = {
+			add_stability = 0.10
+			add_war_support = 0.10
+		}
+	}
+	focus = {
+		id = kar_council_of_the_warchiefs
+		icon = GFX_goal_tarfful
+		x = 0
+		y = 8
+		cost = 8
+		search_filters = { FOCUS_FILTER_ARMY_XP }
+		prerequisite = { focus = kar_kashyyyk_united }
+		available = {
+			custom_trigger_tooltip = {
+				tooltip = kar_needs_all_kashyyyk_tt
+				owns_state = 141
+				owns_state = 142
+				owns_state = 143
+				owns_state = 144
+				owns_state = 145
+			}
+		}
+		cancel_if_invalid = no
+		continue_if_invalid = no
+		available_if_capitulated = no
+		ai_will_do = { factor = 1 }
+		completion_reward = {
+			custom_effect_tooltip = kar_council_of_the_warchiefs_tt
+			hidden_effect = { set_technology = { kar_warchiefs_tech = 1 blaster_cannons = 1 popup = no } }
+			if = {
+				limit = { has_template = "Wookiee Warchiefs" }
+				set_division_template_lock = { division_template = "Wookiee Warchiefs" is_locked = no }
+			}
+			if = {
+				limit = { NOT = { has_template = "Wookiee Warchiefs" } }
+				division_template = {
+					name = "Wookiee Warchiefs"
+					regiments = {
+						wookiee_warchiefs = { x = 0 y = 0 }
+						wookiee_warchiefs = { x = 0 y = 1 }
+						wookiee_warchiefs = { x = 0 y = 2 }
+						wookiee_warchiefs = { x = 1 y = 0 }
+						wookiee_warchiefs = { x = 1 y = 1 }
+						wookiee_warchiefs = { x = 1 y = 2 }
+						wookiee_warchiefs = { x = 2 y = 0 }
+						wookiee_warchiefs = { x = 2 y = 1 }
+						wookiee_warchiefs = { x = 2 y = 2 }
+					}
+					support = {
+						engineer = { x = 0 y = 0 }
+						recon = { x = 0 y = 1 }
+					}
+				}
+			}
+			capital_scope = {
+				create_unit = {
+					division = "name = \"4th Wookiee Warchiefs\" division_template = \"Wookiee Warchiefs\" start_experience_factor = 0.75 start_equipment_factor = 1.0"
+					owner = KAR
+				}
+				create_unit = {
+					division = "name = \"5th Wookiee Warchiefs\" division_template = \"Wookiee Warchiefs\" start_experience_factor = 0.75 start_equipment_factor = 1.0"
+					owner = KAR
+				}
+			}
+		}
+	}
+	focus = {
+		id = kar_rebuild_the_tree_cities
+		icon = GFX_goal_wroshyr_extraction
+		x = 3
+		y = 8
+		cost = 8
+		search_filters = { FOCUS_FILTER_INDUSTRY }
+		prerequisite = { focus = kar_kashyyyk_united }
+		available = {
+			custom_trigger_tooltip = {
+				tooltip = kar_needs_all_kashyyyk_tt
+				owns_state = 141
+				owns_state = 142
+				owns_state = 143
+				owns_state = 144
+				owns_state = 145
+			}
+		}
+		cancel_if_invalid = no
+		continue_if_invalid = no
+		available_if_capitulated = no
+		ai_will_do = { factor = 1 }
+		completion_reward = {
+			141 = {
+				add_extra_state_shared_building_slots = 1
+				add_building_construction = {
+					type = industrial_complex
+					level = 1
+					instant_build = yes
+				}
+				add_building_construction = {
+					type = infrastructure
+					level = 1
+					instant_build = yes
+				}
+			}
+			142 = {
+				add_extra_state_shared_building_slots = 1
+				add_building_construction = {
+					type = industrial_complex
+					level = 1
+					instant_build = yes
+				}
+				add_building_construction = {
+					type = infrastructure
+					level = 1
+					instant_build = yes
+				}
+			}
+			143 = {
+				add_extra_state_shared_building_slots = 1
+				add_building_construction = {
+					type = industrial_complex
+					level = 1
+					instant_build = yes
+				}
+				add_building_construction = {
+					type = infrastructure
+					level = 1
+					instant_build = yes
+				}
+			}
+		}
+	}
+	focus = {
+		id = kar_bowcaster_foundries
+		icon = GFX_kar_bowcaster
+		x = 6
+		y = 8
+		cost = 8
+		search_filters = { FOCUS_FILTER_INDUSTRY }
+		prerequisite = { focus = kar_kashyyyk_united }
+		available = {
+			custom_trigger_tooltip = {
+				tooltip = kar_needs_all_kashyyyk_tt
+				owns_state = 141
+				owns_state = 142
+				owns_state = 143
+				owns_state = 144
+				owns_state = 145
+			}
+		}
+		cancel_if_invalid = no
+		continue_if_invalid = no
+		available_if_capitulated = no
+		ai_will_do = { factor = 1 }
+		completion_reward = {
+			142 = {
+				add_extra_state_shared_building_slots = 1
+				add_building_construction = {
+					type = arms_factory
+					level = 1
+					instant_build = yes
+				}
+			}
+			144 = {
+				add_extra_state_shared_building_slots = 1
+				add_building_construction = {
+					type = arms_factory
+					level = 1
+					instant_build = yes
+				}
+			}
+			145 = {
+				add_extra_state_shared_building_slots = 1
+				add_building_construction = {
+					type = arms_factory
+					level = 1
+					instant_build = yes
+				}
+			}
+		}
+	}
+	focus = {
+		id = kar_oath_of_the_warchiefs
+		icon = GFX_kar_rite_of_passage
+		x = 0
+		y = 9
+		cost = 8
+		search_filters = { FOCUS_FILTER_ARMY_XP }
+		prerequisite = { focus = kar_council_of_the_warchiefs }
+		available = {
+			custom_trigger_tooltip = {
+				tooltip = kar_needs_all_kashyyyk_tt
+				owns_state = 141
+				owns_state = 142
+				owns_state = 143
+				owns_state = 144
+				owns_state = 145
+			}
+		}
+		cancel_if_invalid = no
+		continue_if_invalid = no
+		available_if_capitulated = no
+		ai_will_do = { factor = 1 }
+		completion_reward = {
+			army_experience = 40
+			add_ideas = kar_oath_of_the_warchiefs_idea
+			custom_effect_tooltip = kar_oath_of_the_warchiefs_tt
+			hidden_effect = { set_technology = { kar_warchiefs_oath_tech = 1 popup = no } }
+		}
+	}
+	focus = {
+		id = kar_every_clan_answers
+		icon = GFX_kar_army_focus
+		x = 3
+		y = 9
+		cost = 8
+		search_filters = { FOCUS_FILTER_MANPOWER }
+		prerequisite = { focus = kar_rebuild_the_tree_cities }
+		available = {
+			custom_trigger_tooltip = {
+				tooltip = kar_needs_all_kashyyyk_tt
+				owns_state = 141
+				owns_state = 142
+				owns_state = 143
+				owns_state = 144
+				owns_state = 145
+			}
+		}
+		cancel_if_invalid = no
+		continue_if_invalid = no
+		available_if_capitulated = no
+		ai_will_do = { factor = 1 }
+		completion_reward = {
+			add_ideas = kar_every_clan_answers_idea
+			if = {
+				limit = { NOT = { has_template = "Wookie Warrior Clan" } }
+				division_template = {
+					name = "Wookie Warrior Clan"
+					regiments = {
+						wookiee_infantry = { x = 0 y = 0 }
+						wookiee_infantry = { x = 0 y = 1 }
+						wookiee_infantry = { x = 0 y = 2 }
+						wookiee_infantry = { x = 1 y = 0 }
+						wookiee_infantry = { x = 1 y = 1 }
+						wookiee_infantry = { x = 1 y = 2 }
+						wookiee_infantry = { x = 2 y = 0 }
+						wookiee_infantry = { x = 2 y = 1 }
+						wookiee_infantry = { x = 2 y = 2 }
+					}
+					support = {
+						engineer = { x = 0 y = 0 }
+						recon = { x = 0 y = 1 }
+					}
+				}
+			}
+			capital_scope = {
+				create_unit = {
+					division = "name = \"1st Clan Host\" division_template = \"Wookie Warrior Clan\" start_experience_factor = 0.3 start_equipment_factor = 1.0"
+					owner = KAR
+				}
+				create_unit = {
+					division = "name = \"2nd Clan Host\" division_template = \"Wookie Warrior Clan\" start_experience_factor = 0.3 start_equipment_factor = 1.0"
+					owner = KAR
+				}
+				create_unit = {
+					division = "name = \"3rd Clan Host\" division_template = \"Wookie Warrior Clan\" start_experience_factor = 0.3 start_equipment_factor = 1.0"
+					owner = KAR
+				}
+				create_unit = {
+					division = "name = \"4th Clan Host\" division_template = \"Wookie Warrior Clan\" start_experience_factor = 0.3 start_equipment_factor = 1.0"
+					owner = KAR
+				}
+			}
+		}
+	}
+	focus = {
+		id = kar_weapons_for_every_warrior
+		icon = GFX_arm_liberators
+		x = 6
+		y = 9
+		cost = 8
+		search_filters = { FOCUS_FILTER_RESEARCH }
+		prerequisite = { focus = kar_bowcaster_foundries }
+		available = {
+			custom_trigger_tooltip = {
+				tooltip = kar_needs_all_kashyyyk_tt
+				owns_state = 141
+				owns_state = 142
+				owns_state = 143
+				owns_state = 144
+				owns_state = 145
+			}
+		}
+		cancel_if_invalid = no
+		continue_if_invalid = no
+		available_if_capitulated = no
+		ai_will_do = { factor = 1 }
+		completion_reward = {
+			add_tech_bonus = {
+				name = kar_weapons_for_every_warrior
+				bonus = 1.0
+				uses = 2
+				category = infantry_weapons
+			}
+			add_tech_bonus = {
+				name = kar_weapons_for_every_warrior_art
+				bonus = 1.0
+				uses = 2
+				category = artillery
+			}
+		}
+	}
+	focus = {
+		id = kar_the_hunters_become_the_prey
+		icon = GFX_kar_terrain_expertise
+		x = 1
+		y = 10
+		cost = 5
+		search_filters = { FOCUS_FILTER_ANNEXATION }
+		prerequisite = { focus = kar_oath_of_the_warchiefs }
+		prerequisite = { focus = kar_every_clan_answers }
+		available = {
+			custom_trigger_tooltip = {
+				tooltip = kar_needs_all_kashyyyk_tt
+				owns_state = 141
+				owns_state = 142
+				owns_state = 143
+				owns_state = 144
+				owns_state = 145
+			}
+			NOT = { is_in_faction_with = KAE }
+		}
+		bypass = {
+			NOT = { country_exists = KAE }
+		}
+		cancel_if_invalid = no
+		continue_if_invalid = no
+		available_if_capitulated = no
+		ai_will_do = { factor = 1 modifier = { factor = 0 KAE = { is_subject = yes } NOT = { has_war_with = EMP } } }
+		completion_reward = {
+			army_experience = 30
+			create_wargoal = {
+				type = annex_everything
+				target = KAE
+			}
+		}
+	}
+	focus = {
+		id = kar_break_the_slave_empire
+		icon = GFX_goal_counter_imperials
+		x = 5
+		y = 10
+		cost = 5
+		search_filters = { FOCUS_FILTER_ANNEXATION }
+		prerequisite = { focus = kar_every_clan_answers }
+		prerequisite = { focus = kar_weapons_for_every_warrior }
+		available = {
+			custom_trigger_tooltip = {
+				tooltip = kar_needs_all_kashyyyk_tt
+				owns_state = 141
+				owns_state = 142
+				owns_state = 143
+				owns_state = 144
+				owns_state = 145
+			}
+			NOT = { is_in_faction_with = EMP }
+		}
+		bypass = {
+			OR = {
+				NOT = { country_exists = EMP }
+				has_war_with = EMP
+			}
+		}
+		cancel_if_invalid = no
+		continue_if_invalid = no
+		available_if_capitulated = no
+		ai_will_do = { factor = 0 }
+		completion_reward = {
+			army_experience = 30
+			create_wargoal = {
+				type = annex_everything
+				target = EMP
+			}
+		}
+	}
+	focus = {
+		id = kar_fury_of_kashyyyk
+		icon = GFX_kar_victory_or_death
+		x = 3
+		y = 11
+		cost = 8
+		search_filters = { FOCUS_FILTER_ARMY_XP }
+		prerequisite = { focus = kar_the_hunters_become_the_prey focus = kar_break_the_slave_empire }
+		available = {
+			custom_trigger_tooltip = {
+				tooltip = kar_needs_all_kashyyyk_tt
+				owns_state = 141
+				owns_state = 142
+				owns_state = 143
+				owns_state = 144
+				owns_state = 145
+			}
+		}
+		cancel_if_invalid = no
+		continue_if_invalid = no
+		available_if_capitulated = no
+		ai_will_do = { factor = 1 }
+		completion_reward = {
+			add_to_variable = { KAR_attack_modifier = 0.1 }
+			add_to_variable = { KAR_defense_modifier = 0.05 }
+			custom_effect_tooltip = kar_fury_of_kashyyyk_tt
+			if = {
+				limit = { NOT = { has_template = "Wookiee Warchiefs" } }
+				division_template = {
+					name = "Wookiee Warchiefs"
+					regiments = {
+						wookiee_warchiefs = { x = 0 y = 0 }
+						wookiee_warchiefs = { x = 0 y = 1 }
+						wookiee_warchiefs = { x = 0 y = 2 }
+						wookiee_warchiefs = { x = 1 y = 0 }
+						wookiee_warchiefs = { x = 1 y = 1 }
+						wookiee_warchiefs = { x = 1 y = 2 }
+						wookiee_warchiefs = { x = 2 y = 0 }
+						wookiee_warchiefs = { x = 2 y = 1 }
+						wookiee_warchiefs = { x = 2 y = 2 }
+					}
+					support = {
+						engineer = { x = 0 y = 0 }
+						recon = { x = 0 y = 1 }
+					}
+				}
+			}
+			capital_scope = {
+				create_unit = {
+					division = "name = \"6th Wookiee Warchiefs\" division_template = \"Wookiee Warchiefs\" start_experience_factor = 0.75 start_equipment_factor = 1.0"
+					owner = KAR
+				}
+				create_unit = {
+					division = "name = \"7th Wookiee Warchiefs\" division_template = \"Wookiee Warchiefs\" start_experience_factor = 0.75 start_equipment_factor = 1.0"
+					owner = KAR
+				}
+			}
+		}
+	}
 	###SLAVE
 	focus = {
 		id = kar_increase_camoflauge

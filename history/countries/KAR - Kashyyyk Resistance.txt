@@ -42,6 +42,7 @@ set_technology = {
 	coastal_defense_ships = 1
 	mtg_transport = 1
 	kar_bowcasters = 1
+	blaster_cannons = 1 # Heavy Weapons das 3 divisoes de Warchiefs iniciais
 }
 
 

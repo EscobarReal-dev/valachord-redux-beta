@@ -1,0 +1,15 @@
+# marcadores invisiveis dos focos de Kashyyyk
+technologies = {
+	kar_warchiefs_tech = {
+		allow = { always = no }
+		enable_subunits = { wookiee_warchiefs }
+	}
+	kar_warchiefs_oath_tech = {
+		allow = { always = no }
+		wookiee_warchiefs = {
+			soft_attack = 0.10
+			hard_attack = 0.10
+			breakthrough = 0.10
+		}
+	}
+}

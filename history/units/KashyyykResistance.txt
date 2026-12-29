@@ -26,6 +26,27 @@ division_template = {
 	}
 }
 
+# travado ate o foco kar_council_of_the_warchiefs
+division_template = {
+	name = "Wookiee Warchiefs"
+	is_locked = yes
+	regiments = {
+		wookiee_warchiefs = { x = 0 y = 0 }
+		wookiee_warchiefs = { x = 0 y = 1 }
+		wookiee_warchiefs = { x = 0 y = 2 }
+		wookiee_warchiefs = { x = 1 y = 0 }
+		wookiee_warchiefs = { x = 1 y = 1 }
+		wookiee_warchiefs = { x = 1 y = 2 }
+		wookiee_warchiefs = { x = 2 y = 0 }
+		wookiee_warchiefs = { x = 2 y = 1 }
+		wookiee_warchiefs = { x = 2 y = 2 }
+	}
+	support = {
+		engineer = { x = 0 y = 0 }
+		recon = { x = 0 y = 1 }
+	}
+}
+
 units = {
 
 	division= {
@@ -92,4 +113,25 @@ units = {
 		start_equipment_factor = 0.7
 	}
 
+	division= {
+		name = "1st Wookiee Warchiefs"
+		location = 1251
+		division_template = "Wookiee Warchiefs"
+		start_experience_factor = 0.75
+		start_equipment_factor = 1.0
+	}
+	division= {
+		name = "2nd Wookiee Warchiefs"
+		location = 106
+		division_template = "Wookiee Warchiefs"
+		start_experience_factor = 0.75
+		start_equipment_factor = 1.0
+	}
+	division= {
+		name = "3rd Wookiee Warchiefs"
+		location = 279
+		division_template = "Wookiee Warchiefs"
+		start_experience_factor = 0.75
+		start_equipment_factor = 1.0
+	}
 }

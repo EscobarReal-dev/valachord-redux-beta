@@ -1,0 +1,23 @@
+ideas = {
+	country = {
+		kar_oath_of_the_warchiefs_idea = {
+			picture = uniting_the_tribes
+			allowed = { always = no }
+			allowed_civil_war = { always = yes }
+			removal_cost = -1
+			modifier = {
+				special_forces_cap = 0.10
+				special_forces_min = 18
+			}
+		}
+		kar_every_clan_answers_idea = {
+			picture = return_of_the_exiles
+			allowed = { always = no }
+			allowed_civil_war = { always = yes }
+			removal_cost = -1
+			modifier = {
+				conscription = 0.03
+			}
+		}
+	}
+}
