@@ -170,6 +170,690 @@ units = {
 			}
 		}
 	}
+	fleet = {
+		name = "Outer Rim Patrol Fleet"
+		naval_base = 755
+		task_force = {
+			name = "Patrol Group 1"
+			location = 755
+			ship = {
+				name = "Retribution"
+				definition = heavy_cruiser
+				equipment = {
+					ship_hull_cruiser_2 = {
+						amount = 1
+						owner = ORA
+						version_name = "Dreadnought Class"
+					}
+				}
+			}
+			ship = {
+				name = "Agility"
+				definition = light_cruiser
+				equipment = {
+					ship_hull_cruiser_2 = {
+						amount = 1
+						owner = EMP
+						version_name = "Arquitens Class"
+					}
+				}
+			}
+			ship = {
+				name = "Aspirant"
+				definition = light_cruiser
+				equipment = {
+					ship_hull_cruiser_2 = {
+						amount = 1
+						owner = EMP
+						version_name = "Arquitens Class"
+					}
+				}
+			}
+			ship = {
+				name = "IPV-101"
+				definition = destroyer
+				equipment = {
+					ship_hull_light_2 = {
+						amount = 1
+						owner = ORA
+						version_name = "Broadside Class"
+					}
+				}
+			}
+			ship = {
+				name = "IPV-102"
+				definition = destroyer
+				equipment = {
+					ship_hull_light_2 = {
+						amount = 1
+						owner = ORA
+						version_name = "Broadside Class"
+					}
+				}
+			}
+			ship = {
+				name = "IPV-103"
+				definition = destroyer
+				equipment = {
+					ship_hull_light_2 = {
+						amount = 1
+						owner = ORA
+						version_name = "Broadside Class"
+					}
+				}
+			}
+			ship = {
+				name = "IPV-104"
+				definition = destroyer
+				equipment = {
+					ship_hull_light_2 = {
+						amount = 1
+						owner = ORA
+						version_name = "Broadside Class"
+					}
+				}
+			}
+			ship = {
+				name = "IPV-105"
+				definition = destroyer
+				equipment = {
+					ship_hull_light_2 = {
+						amount = 1
+						owner = ORA
+						version_name = "Broadside Class"
+					}
+				}
+			}
+			ship = {
+				name = "IPV-106"
+				definition = destroyer
+				equipment = {
+					ship_hull_light_2 = {
+						amount = 1
+						owner = ORA
+						version_name = "Broadside Class"
+					}
+				}
+			}
+			ship = {
+				name = "IPV-107"
+				definition = destroyer
+				equipment = {
+					ship_hull_light_2 = {
+						amount = 1
+						owner = ORA
+						version_name = "Broadside Class"
+					}
+				}
+			}
+			ship = {
+				name = "IPV-108"
+				definition = destroyer
+				equipment = {
+					ship_hull_light_2 = {
+						amount = 1
+						owner = ORA
+						version_name = "Broadside Class"
+					}
+				}
+			}
+			ship = {
+				name = "IPV-109"
+				definition = destroyer
+				equipment = {
+					ship_hull_light_2 = {
+						amount = 1
+						owner = ORA
+						version_name = "Broadside Class"
+					}
+				}
+			}
+		}
+		task_force = {
+			name = "Patrol Group 2"
+			location = 755
+			ship = {
+				name = "Turmoil"
+				definition = heavy_cruiser
+				equipment = {
+					ship_hull_cruiser_2 = {
+						amount = 1
+						owner = ORA
+						version_name = "Dreadnought Class"
+					}
+				}
+			}
+			ship = {
+				name = "Attentive"
+				definition = light_cruiser
+				equipment = {
+					ship_hull_cruiser_2 = {
+						amount = 1
+						owner = EMP
+						version_name = "Arquitens Class"
+					}
+				}
+			}
+			ship = {
+				name = "Battler"
+				definition = light_cruiser
+				equipment = {
+					ship_hull_cruiser_2 = {
+						amount = 1
+						owner = EMP
+						version_name = "Arquitens Class"
+					}
+				}
+			}
+			ship = {
+				name = "IPV-110"
+				definition = destroyer
+				equipment = {
+					ship_hull_light_2 = {
+						amount = 1
+						owner = ORA
+						version_name = "Broadside Class"
+					}
+				}
+			}
+			ship = {
+				name = "IPV-111"
+				definition = destroyer
+				equipment = {
+					ship_hull_light_2 = {
+						amount = 1
+						owner = ORA
+						version_name = "Broadside Class"
+					}
+				}
+			}
+			ship = {
+				name = "IPV-112"
+				definition = destroyer
+				equipment = {
+					ship_hull_light_2 = {
+						amount = 1
+						owner = ORA
+						version_name = "Broadside Class"
+					}
+				}
+			}
+			ship = {
+				name = "IPV-113"
+				definition = destroyer
+				equipment = {
+					ship_hull_light_2 = {
+						amount = 1
+						owner = ORA
+						version_name = "Broadside Class"
+					}
+				}
+			}
+			ship = {
+				name = "IPV-114"
+				definition = destroyer
+				equipment = {
+					ship_hull_light_2 = {
+						amount = 1
+						owner = ORA
+						version_name = "Broadside Class"
+					}
+				}
+			}
+			ship = {
+				name = "IPV-115"
+				definition = destroyer
+				equipment = {
+					ship_hull_light_2 = {
+						amount = 1
+						owner = ORA
+						version_name = "Broadside Class"
+					}
+				}
+			}
+			ship = {
+				name = "IPV-116"
+				definition = destroyer
+				equipment = {
+					ship_hull_light_2 = {
+						amount = 1
+						owner = ORA
+						version_name = "Broadside Class"
+					}
+				}
+			}
+			ship = {
+				name = "IPV-117"
+				definition = destroyer
+				equipment = {
+					ship_hull_light_2 = {
+						amount = 1
+						owner = ORA
+						version_name = "Broadside Class"
+					}
+				}
+			}
+			ship = {
+				name = "IPV-118"
+				definition = destroyer
+				equipment = {
+					ship_hull_light_2 = {
+						amount = 1
+						owner = ORA
+						version_name = "Broadside Class"
+					}
+				}
+			}
+		}
+		task_force = {
+			name = "Patrol Group 3"
+			location = 755
+			ship = {
+				name = "Dominant"
+				definition = heavy_cruiser
+				equipment = {
+					ship_hull_cruiser_2 = {
+						amount = 1
+						owner = ORA
+						version_name = "Dreadnought Class"
+					}
+				}
+			}
+			ship = {
+				name = "Encounter"
+				definition = light_cruiser
+				equipment = {
+					ship_hull_cruiser_2 = {
+						amount = 1
+						owner = EMP
+						version_name = "Arquitens Class"
+					}
+				}
+			}
+			ship = {
+				name = "Executioner"
+				definition = light_cruiser
+				equipment = {
+					ship_hull_cruiser_2 = {
+						amount = 1
+						owner = EMP
+						version_name = "Arquitens Class"
+					}
+				}
+			}
+			ship = {
+				name = "IPV-119"
+				definition = destroyer
+				equipment = {
+					ship_hull_light_2 = {
+						amount = 1
+						owner = ORA
+						version_name = "Broadside Class"
+					}
+				}
+			}
+			ship = {
+				name = "IPV-120"
+				definition = destroyer
+				equipment = {
+					ship_hull_light_2 = {
+						amount = 1
+						owner = ORA
+						version_name = "Broadside Class"
+					}
+				}
+			}
+			ship = {
+				name = "IPV-121"
+				definition = destroyer
+				equipment = {
+					ship_hull_light_2 = {
+						amount = 1
+						owner = ORA
+						version_name = "Broadside Class"
+					}
+				}
+			}
+			ship = {
+				name = "IPV-122"
+				definition = destroyer
+				equipment = {
+					ship_hull_light_2 = {
+						amount = 1
+						owner = ORA
+						version_name = "Broadside Class"
+					}
+				}
+			}
+			ship = {
+				name = "IPV-123"
+				definition = destroyer
+				equipment = {
+					ship_hull_light_2 = {
+						amount = 1
+						owner = ORA
+						version_name = "Broadside Class"
+					}
+				}
+			}
+			ship = {
+				name = "IPV-124"
+				definition = destroyer
+				equipment = {
+					ship_hull_light_2 = {
+						amount = 1
+						owner = ORA
+						version_name = "Broadside Class"
+					}
+				}
+			}
+			ship = {
+				name = "IPV-125"
+				definition = destroyer
+				equipment = {
+					ship_hull_light_2 = {
+						amount = 1
+						owner = ORA
+						version_name = "Broadside Class"
+					}
+				}
+			}
+			ship = {
+				name = "IPV-126"
+				definition = destroyer
+				equipment = {
+					ship_hull_light_2 = {
+						amount = 1
+						owner = ORA
+						version_name = "Broadside Class"
+					}
+				}
+			}
+			ship = {
+				name = "IPV-127"
+				definition = destroyer
+				equipment = {
+					ship_hull_light_2 = {
+						amount = 1
+						owner = ORA
+						version_name = "Broadside Class"
+					}
+				}
+			}
+		}
+		task_force = {
+			name = "Patrol Group 4"
+			location = 1499
+			ship = {
+				name = "Oculus"
+				definition = heavy_cruiser
+				equipment = {
+					ship_hull_cruiser_2 = {
+						amount = 1
+						owner = ORA
+						version_name = "Dreadnought Class"
+					}
+				}
+			}
+			ship = {
+				name = "Fantome"
+				definition = light_cruiser
+				equipment = {
+					ship_hull_cruiser_2 = {
+						amount = 1
+						owner = EMP
+						version_name = "Arquitens Class"
+					}
+				}
+			}
+			ship = {
+				name = "Impeccable"
+				definition = light_cruiser
+				equipment = {
+					ship_hull_cruiser_2 = {
+						amount = 1
+						owner = EMP
+						version_name = "Arquitens Class"
+					}
+				}
+			}
+			ship = {
+				name = "IPV-128"
+				definition = destroyer
+				equipment = {
+					ship_hull_light_2 = {
+						amount = 1
+						owner = ORA
+						version_name = "Broadside Class"
+					}
+				}
+			}
+			ship = {
+				name = "IPV-129"
+				definition = destroyer
+				equipment = {
+					ship_hull_light_2 = {
+						amount = 1
+						owner = ORA
+						version_name = "Broadside Class"
+					}
+				}
+			}
+			ship = {
+				name = "IPV-130"
+				definition = destroyer
+				equipment = {
+					ship_hull_light_2 = {
+						amount = 1
+						owner = ORA
+						version_name = "Broadside Class"
+					}
+				}
+			}
+			ship = {
+				name = "IPV-131"
+				definition = destroyer
+				equipment = {
+					ship_hull_light_2 = {
+						amount = 1
+						owner = ORA
+						version_name = "Broadside Class"
+					}
+				}
+			}
+			ship = {
+				name = "IPV-132"
+				definition = destroyer
+				equipment = {
+					ship_hull_light_2 = {
+						amount = 1
+						owner = ORA
+						version_name = "Broadside Class"
+					}
+				}
+			}
+			ship = {
+				name = "IPV-133"
+				definition = destroyer
+				equipment = {
+					ship_hull_light_2 = {
+						amount = 1
+						owner = ORA
+						version_name = "Broadside Class"
+					}
+				}
+			}
+			ship = {
+				name = "IPV-134"
+				definition = destroyer
+				equipment = {
+					ship_hull_light_2 = {
+						amount = 1
+						owner = ORA
+						version_name = "Broadside Class"
+					}
+				}
+			}
+			ship = {
+				name = "IPV-135"
+				definition = destroyer
+				equipment = {
+					ship_hull_light_2 = {
+						amount = 1
+						owner = ORA
+						version_name = "Broadside Class"
+					}
+				}
+			}
+			ship = {
+				name = "IPV-136"
+				definition = destroyer
+				equipment = {
+					ship_hull_light_2 = {
+						amount = 1
+						owner = ORA
+						version_name = "Broadside Class"
+					}
+				}
+			}
+		}
+		task_force = {
+			name = "Patrol Group 5"
+			location = 1499
+			ship = {
+				name = "Aggressor"
+				definition = heavy_cruiser
+				equipment = {
+					ship_hull_cruiser_2 = {
+						amount = 1
+						owner = ORA
+						version_name = "Dreadnought Class"
+					}
+				}
+			}
+			ship = {
+				name = "Inveterate"
+				definition = light_cruiser
+				equipment = {
+					ship_hull_cruiser_2 = {
+						amount = 1
+						owner = EMP
+						version_name = "Arquitens Class"
+					}
+				}
+			}
+			ship = {
+				name = "Vindictive"
+				definition = light_cruiser
+				equipment = {
+					ship_hull_cruiser_2 = {
+						amount = 1
+						owner = EMP
+						version_name = "Arquitens Class"
+					}
+				}
+			}
+			ship = {
+				name = "IPV-137"
+				definition = destroyer
+				equipment = {
+					ship_hull_light_2 = {
+						amount = 1
+						owner = ORA
+						version_name = "Broadside Class"
+					}
+				}
+			}
+			ship = {
+				name = "IPV-138"
+				definition = destroyer
+				equipment = {
+					ship_hull_light_2 = {
+						amount = 1
+						owner = ORA
+						version_name = "Broadside Class"
+					}
+				}
+			}
+			ship = {
+				name = "IPV-139"
+				definition = destroyer
+				equipment = {
+					ship_hull_light_2 = {
+						amount = 1
+						owner = ORA
+						version_name = "Broadside Class"
+					}
+				}
+			}
+			ship = {
+				name = "IPV-140"
+				definition = destroyer
+				equipment = {
+					ship_hull_light_2 = {
+						amount = 1
+						owner = ORA
+						version_name = "Broadside Class"
+					}
+				}
+			}
+			ship = {
+				name = "IPV-141"
+				definition = destroyer
+				equipment = {
+					ship_hull_light_2 = {
+						amount = 1
+						owner = ORA
+						version_name = "Broadside Class"
+					}
+				}
+			}
+			ship = {
+				name = "IPV-142"
+				definition = destroyer
+				equipment = {
+					ship_hull_light_2 = {
+						amount = 1
+						owner = ORA
+						version_name = "Broadside Class"
+					}
+				}
+			}
+			ship = {
+				name = "IPV-143"
+				definition = destroyer
+				equipment = {
+					ship_hull_light_2 = {
+						amount = 1
+						owner = ORA
+						version_name = "Broadside Class"
+					}
+				}
+			}
+			ship = {
+				name = "IPV-144"
+				definition = destroyer
+				equipment = {
+					ship_hull_light_2 = {
+						amount = 1
+						owner = ORA
+						version_name = "Broadside Class"
+					}
+				}
+			}
+			ship = {
+				name = "IPV-145"
+				definition = destroyer
+				equipment = {
+					ship_hull_light_2 = {
+						amount = 1
+						owner = ORA
+						version_name = "Broadside Class"
+					}
+				}
+			}
+		}
+	}
 }
 
 instant_effect = {
