@@ -10,7 +10,7 @@ focus_tree = {
 		}
 	}
 
-	continuous_focus_position = { x = 2000 y = 100 }
+	continuous_focus_position = { x = 2150 y = 100 }
 
 	focus = {
 		id = MON_jewel_in_chains
