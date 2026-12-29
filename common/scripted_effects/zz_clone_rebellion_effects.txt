@@ -342,29 +342,7 @@ clone_rebellion_clones_win = {
 				}
 			}
 			KOT = { set_country_flag = KOT_clones_freed_kamino }
-			CLN = {
-				CLN_cody = {
-					remove_country_leader_role = { ideology = republican_subtype }
-					set_nationality = KOT
-				}
-				if = {
-					limit = { has_character = KAM_arlan }
-					KAM_arlan = { set_nationality = KOT }
-				}
-			}
-			KOT = {
-				annex_country = {
-					target = CLN
-					transfer_troops = yes
-				}
-			}
-			149 = { add_core_of = KOT }
-			150 = { add_core_of = KOT }
-			151 = { add_core_of = KOT }
-			152 = { add_core_of = KOT }
-			220 = { add_core_of = KOT }
-			221 = { add_core_of = KOT }
-			222 = { add_core_of = KOT }
+			clone_rebellion_join_kota = yes
 			KOT = { country_event = { id = clone_rebellion.4 } }
 			KOT = { news_event = { id = clone_rebellion.2 hours = 1 } }
 		}
@@ -403,4 +381,57 @@ clone_rebellion_empire_wins = {
 		}
 		KAM = { news_event = { id = clone_rebellion.3 hours = 1 } }
 	}
+}
+
+# os clones entram para o Kota com o Cody, os outros generais, as divisoes e os navios; Kamino vira core dele
+clone_rebellion_join_kota = {
+	CLN = {
+		if = {
+			limit = { has_character = CLN_cody }
+			CLN_cody = {
+				remove_country_leader_role = { ideology = republican_subtype }
+				set_nationality = KOT
+			}
+		}
+		every_unit_leader = {
+			set_nationality = KOT
+		}
+		transfer_navy = { target = KOT }
+	}
+	KOT = {
+		annex_country = {
+			target = CLN
+			transfer_troops = yes
+		}
+	}
+	149 = { add_core_of = KOT }
+	150 = { add_core_of = KOT }
+	151 = { add_core_of = KOT }
+	152 = { add_core_of = KOT }
+	220 = { add_core_of = KOT }
+	221 = { add_core_of = KOT }
+	222 = { add_core_of = KOT }
+}
+
+# foco kot_second_battle_of_kamino no meio da rebeliao: o Kota anexa os clones e assume a guerra contra a KAM
+clone_rebellion_kota_intervenes = {
+	clr_global_flag = KAM_clone_war_active
+	KOT = { set_country_flag = KOT_joined_clone_rebellion }
+	CLN = { white_peace = KAM }
+	clone_rebellion_join_kota = yes
+	# a KAM agora luta contra o Kota: sai do sistema de volta para a ORA
+	KAM = {
+		clear_rule = { can_join_factions = no }
+		if = {
+			limit = { has_idea = puppet_war_resolve }
+			remove_ideas = puppet_war_resolve
+		}
+		clr_country_flag = puppet_war_active
+		clr_country_flag = puppet_war_was_oversector
+		clr_country_flag = puppet_war_was_authority
+		clr_country_flag = puppet_war_was_in_faction
+		clr_country_flag = puppet_war_overlord_ORA
+		clr_country_flag = puppet_war_overlord_EMP
+	}
+	KOT = { news_event = { id = clone_rebellion.6 hours = 1 } }
 }

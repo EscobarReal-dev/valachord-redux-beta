@@ -1805,10 +1805,6 @@ focus_tree = {
 		search_filters = { FOCUS_FILTER_ANNEXATION }
 		
 		available = {
-			custom_trigger_tooltip = {
-				tooltip = KAM_clone_war_not_active_tt
-				NOT = { has_global_flag = KAM_clone_war_active }
-			}
 			if = {
 				limit = {
 					is_ai = no
@@ -1823,7 +1819,18 @@ focus_tree = {
 		}
 
 		completion_reward = {
+			if = {
+				limit = { has_global_flag = KAM_clone_war_active }
+				custom_effect_tooltip = KOT_joins_clone_rebellion_tt
+			}
 			hidden_effect = {
+				if = {
+					limit = {
+						has_global_flag = KAM_clone_war_active
+						country_exists = CLN
+					}
+					clone_rebellion_kota_intervenes = yes
+				}
 				# Kamino costuma ser puppet da ORA: ela tambem solta, para nao entrar na guerra
 				if = {
 					limit = {
@@ -1901,10 +1908,20 @@ focus_tree = {
 					}
 				}
 			}
-			declare_war_on = {
-				target = KAM
-				type = take_claimed_state
-				generator = { 152 222 221 151 220 149 150 }
+			if = {
+				limit = { has_country_flag = KOT_joined_clone_rebellion }
+				declare_war_on = {
+					target = KAM
+					type = take_claimed_state
+					generator = { 149 220 152 221 }
+				}
+			}
+			else = {
+				declare_war_on = {
+					target = KAM
+					type = take_claimed_state
+					generator = { 152 222 221 151 220 149 150 }
+				}
 			}
 			custom_effect_tooltip = kamino_comms_blackout
 			add_timed_idea = {
