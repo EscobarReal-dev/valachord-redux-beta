@@ -1,0 +1,1378 @@
+# frota inicial da Corporate Sector Authority: so naves interwar (cascos nivel 1): 12 BB, 15 CA, 25 CL, 70 DD
+units = {
+	fleet = {
+		name = "Etti Home Fleet"
+		naval_base = 12854
+		task_force = {
+			name = "Etti Home Fleet"
+			location = 12854
+			ship = {
+				name = "Majority Shareholder"
+				definition = battleship
+				pride_of_the_fleet = yes
+				equipment = {
+					ship_hull_heavy_1 = {
+						amount = 1
+						owner = CSA
+						version_name = "Victory I Class"
+					}
+				}
+			}
+			ship = {
+				name = "Monopoly"
+				definition = battleship
+				equipment = {
+					ship_hull_heavy_1 = {
+						amount = 1
+						owner = CSA
+						version_name = "Victory I Class"
+					}
+				}
+			}
+			ship = {
+				name = "Corporate Mandate"
+				definition = battleship
+				equipment = {
+					ship_hull_heavy_1 = {
+						amount = 1
+						owner = CSA
+						version_name = "Victory I Class"
+					}
+				}
+			}
+			ship = {
+				name = "Asset Seizure"
+				definition = heavy_cruiser
+				equipment = {
+					ship_hull_cruiser_1 = {
+						amount = 1
+						owner = CSA
+						version_name = "Invincible Class"
+					}
+				}
+			}
+			ship = {
+				name = "Leveraged Buyout"
+				definition = heavy_cruiser
+				equipment = {
+					ship_hull_cruiser_1 = {
+						amount = 1
+						owner = CSA
+						version_name = "Invincible Class"
+					}
+				}
+			}
+			ship = {
+				name = "Penalty Clause"
+				definition = heavy_cruiser
+				equipment = {
+					ship_hull_cruiser_1 = {
+						amount = 1
+						owner = CSA
+						version_name = "Invincible Class"
+					}
+				}
+			}
+			ship = {
+				name = "Exclusive Rights"
+				definition = heavy_cruiser
+				equipment = {
+					ship_hull_cruiser_1 = {
+						amount = 1
+						owner = CSA
+						version_name = "Invincible Class"
+					}
+				}
+			}
+			ship = {
+				name = "Audit"
+				definition = light_cruiser
+				equipment = {
+					ship_hull_cruiser_1 = {
+						amount = 1
+						owner = CSA
+						version_name = "Etti Class"
+					}
+				}
+			}
+			ship = {
+				name = "Embargo"
+				definition = light_cruiser
+				equipment = {
+					ship_hull_cruiser_1 = {
+						amount = 1
+						owner = CSA
+						version_name = "Etti Class"
+					}
+				}
+			}
+			ship = {
+				name = "Ledger"
+				definition = light_cruiser
+				equipment = {
+					ship_hull_cruiser_1 = {
+						amount = 1
+						owner = CSA
+						version_name = "Etti Class"
+					}
+				}
+			}
+			ship = {
+				name = "Premium"
+				definition = light_cruiser
+				equipment = {
+					ship_hull_cruiser_1 = {
+						amount = 1
+						owner = CSA
+						version_name = "Etti Class"
+					}
+				}
+			}
+			ship = {
+				name = "Retainer"
+				definition = light_cruiser
+				equipment = {
+					ship_hull_cruiser_1 = {
+						amount = 1
+						owner = CSA
+						version_name = "Etti Class"
+					}
+				}
+			}
+			ship = {
+				name = "Syndicate"
+				definition = light_cruiser
+				equipment = {
+					ship_hull_cruiser_1 = {
+						amount = 1
+						owner = CSA
+						version_name = "Etti Class"
+					}
+				}
+			}
+			ship = {
+				name = "Etti"
+				definition = light_cruiser
+				equipment = {
+					ship_hull_cruiser_1 = {
+						amount = 1
+						owner = CSA
+						version_name = "Etti Class"
+					}
+				}
+			}
+			ship = {
+				name = "Accrual"
+				definition = destroyer
+				equipment = {
+					ship_hull_light_1 = {
+						amount = 1
+						owner = CSA
+						version_name = "Marauder Class"
+					}
+				}
+			}
+			ship = {
+				name = "Allotment"
+				definition = destroyer
+				equipment = {
+					ship_hull_light_1 = {
+						amount = 1
+						owner = CSA
+						version_name = "Marauder Class"
+					}
+				}
+			}
+			ship = {
+				name = "Assessor"
+				definition = destroyer
+				equipment = {
+					ship_hull_light_1 = {
+						amount = 1
+						owner = CSA
+						version_name = "Marauder Class"
+					}
+				}
+			}
+			ship = {
+				name = "Bearer"
+				definition = destroyer
+				equipment = {
+					ship_hull_light_1 = {
+						amount = 1
+						owner = CSA
+						version_name = "Marauder Class"
+					}
+				}
+			}
+			ship = {
+				name = "Bondholder"
+				definition = destroyer
+				equipment = {
+					ship_hull_light_1 = {
+						amount = 1
+						owner = CSA
+						version_name = "Marauder Class"
+					}
+				}
+			}
+			ship = {
+				name = "Capital Gain"
+				definition = destroyer
+				equipment = {
+					ship_hull_light_1 = {
+						amount = 1
+						owner = CSA
+						version_name = "Marauder Class"
+					}
+				}
+			}
+			ship = {
+				name = "Collateral"
+				definition = destroyer
+				equipment = {
+					ship_hull_light_1 = {
+						amount = 1
+						owner = CSA
+						version_name = "Marauder Class"
+					}
+				}
+			}
+			ship = {
+				name = "Counteroffer"
+				definition = destroyer
+				equipment = {
+					ship_hull_light_1 = {
+						amount = 1
+						owner = CSA
+						version_name = "Marauder Class"
+					}
+				}
+			}
+			ship = {
+				name = "Deductible"
+				definition = destroyer
+				equipment = {
+					ship_hull_light_1 = {
+						amount = 1
+						owner = CSA
+						version_name = "Marauder Class"
+					}
+				}
+			}
+			ship = {
+				name = "Endowment"
+				definition = destroyer
+				equipment = {
+					ship_hull_light_1 = {
+						amount = 1
+						owner = CSA
+						version_name = "Marauder Class"
+					}
+				}
+			}
+			ship = {
+				name = "Fine Print"
+				definition = destroyer
+				equipment = {
+					ship_hull_light_1 = {
+						amount = 1
+						owner = CSA
+						version_name = "Marauder Class"
+					}
+				}
+			}
+			ship = {
+				name = "Grace Period"
+				definition = destroyer
+				equipment = {
+					ship_hull_light_1 = {
+						amount = 1
+						owner = CSA
+						version_name = "Marauder Class"
+					}
+				}
+			}
+			ship = {
+				name = "Indemnity"
+				definition = destroyer
+				equipment = {
+					ship_hull_light_1 = {
+						amount = 1
+						owner = CSA
+						version_name = "Marauder Class"
+					}
+				}
+			}
+			ship = {
+				name = "Levy"
+				definition = destroyer
+				equipment = {
+					ship_hull_light_1 = {
+						amount = 1
+						owner = CSA
+						version_name = "Marauder Class"
+					}
+				}
+			}
+			ship = {
+				name = "Net Worth"
+				definition = destroyer
+				equipment = {
+					ship_hull_light_1 = {
+						amount = 1
+						owner = CSA
+						version_name = "Marauder Class"
+					}
+				}
+			}
+			ship = {
+				name = "Patent"
+				definition = destroyer
+				equipment = {
+					ship_hull_light_1 = {
+						amount = 1
+						owner = CSA
+						version_name = "Marauder Class"
+					}
+				}
+			}
+			ship = {
+				name = "Rebate"
+				definition = destroyer
+				equipment = {
+					ship_hull_light_1 = {
+						amount = 1
+						owner = CSA
+						version_name = "Marauder Class"
+					}
+				}
+			}
+			ship = {
+				name = "Surplus"
+				definition = destroyer
+				equipment = {
+					ship_hull_light_1 = {
+						amount = 1
+						owner = CSA
+						version_name = "Marauder Class"
+					}
+				}
+			}
+		}
+	}
+	fleet = {
+		name = "Etti Reserve Fleet"
+		naval_base = 12872
+		task_force = {
+			name = "Etti Reserve Fleet"
+			location = 12872
+			ship = {
+				name = "Controlling Interest"
+				definition = battleship
+				equipment = {
+					ship_hull_heavy_1 = {
+						amount = 1
+						owner = CSA
+						version_name = "Victory I Class"
+					}
+				}
+			}
+			ship = {
+				name = "Final Dividend"
+				definition = battleship
+				equipment = {
+					ship_hull_heavy_1 = {
+						amount = 1
+						owner = CSA
+						version_name = "Victory I Class"
+					}
+				}
+			}
+			ship = {
+				name = "Gross Profit"
+				definition = battleship
+				equipment = {
+					ship_hull_heavy_1 = {
+						amount = 1
+						owner = CSA
+						version_name = "Victory I Class"
+					}
+				}
+			}
+			ship = {
+				name = "Binding Arbitration"
+				definition = heavy_cruiser
+				equipment = {
+					ship_hull_cruiser_1 = {
+						amount = 1
+						owner = CSA
+						version_name = "Invincible Class"
+					}
+				}
+			}
+			ship = {
+				name = "Market Dominance"
+				definition = heavy_cruiser
+				equipment = {
+					ship_hull_cruiser_1 = {
+						amount = 1
+						owner = CSA
+						version_name = "Invincible Class"
+					}
+				}
+			}
+			ship = {
+				name = "Hard Bargain"
+				definition = heavy_cruiser
+				equipment = {
+					ship_hull_cruiser_1 = {
+						amount = 1
+						owner = CSA
+						version_name = "Invincible Class"
+					}
+				}
+			}
+			ship = {
+				name = "Due Diligence"
+				definition = heavy_cruiser
+				equipment = {
+					ship_hull_cruiser_1 = {
+						amount = 1
+						owner = CSA
+						version_name = "Invincible Class"
+					}
+				}
+			}
+			ship = {
+				name = "Invoice"
+				definition = light_cruiser
+				equipment = {
+					ship_hull_cruiser_1 = {
+						amount = 1
+						owner = CSA
+						version_name = "Etti Class"
+					}
+				}
+			}
+			ship = {
+				name = "Injunction"
+				definition = light_cruiser
+				equipment = {
+					ship_hull_cruiser_1 = {
+						amount = 1
+						owner = CSA
+						version_name = "Etti Class"
+					}
+				}
+			}
+			ship = {
+				name = "Margin"
+				definition = light_cruiser
+				equipment = {
+					ship_hull_cruiser_1 = {
+						amount = 1
+						owner = CSA
+						version_name = "Etti Class"
+					}
+				}
+			}
+			ship = {
+				name = "Prospectus"
+				definition = light_cruiser
+				equipment = {
+					ship_hull_cruiser_1 = {
+						amount = 1
+						owner = CSA
+						version_name = "Etti Class"
+					}
+				}
+			}
+			ship = {
+				name = "Severance"
+				definition = light_cruiser
+				equipment = {
+					ship_hull_cruiser_1 = {
+						amount = 1
+						owner = CSA
+						version_name = "Etti Class"
+					}
+				}
+			}
+			ship = {
+				name = "Turnover"
+				definition = light_cruiser
+				equipment = {
+					ship_hull_cruiser_1 = {
+						amount = 1
+						owner = CSA
+						version_name = "Etti Class"
+					}
+				}
+			}
+			ship = {
+				name = "Actuary"
+				definition = destroyer
+				equipment = {
+					ship_hull_light_1 = {
+						amount = 1
+						owner = CSA
+						version_name = "Marauder Class"
+					}
+				}
+			}
+			ship = {
+				name = "Annuity"
+				definition = destroyer
+				equipment = {
+					ship_hull_light_1 = {
+						amount = 1
+						owner = CSA
+						version_name = "Marauder Class"
+					}
+				}
+			}
+			ship = {
+				name = "Auctioneer"
+				definition = destroyer
+				equipment = {
+					ship_hull_light_1 = {
+						amount = 1
+						owner = CSA
+						version_name = "Marauder Class"
+					}
+				}
+			}
+			ship = {
+				name = "Benchmark"
+				definition = destroyer
+				equipment = {
+					ship_hull_light_1 = {
+						amount = 1
+						owner = CSA
+						version_name = "Marauder Class"
+					}
+				}
+			}
+			ship = {
+				name = "Bookkeeper"
+				definition = destroyer
+				equipment = {
+					ship_hull_light_1 = {
+						amount = 1
+						owner = CSA
+						version_name = "Marauder Class"
+					}
+				}
+			}
+			ship = {
+				name = "Cashier"
+				definition = destroyer
+				equipment = {
+					ship_hull_light_1 = {
+						amount = 1
+						owner = CSA
+						version_name = "Marauder Class"
+					}
+				}
+			}
+			ship = {
+				name = "Comptroller"
+				definition = destroyer
+				equipment = {
+					ship_hull_light_1 = {
+						amount = 1
+						owner = CSA
+						version_name = "Marauder Class"
+					}
+				}
+			}
+			ship = {
+				name = "Creditor"
+				definition = destroyer
+				equipment = {
+					ship_hull_light_1 = {
+						amount = 1
+						owner = CSA
+						version_name = "Marauder Class"
+					}
+				}
+			}
+			ship = {
+				name = "Deposit"
+				definition = destroyer
+				equipment = {
+					ship_hull_light_1 = {
+						amount = 1
+						owner = CSA
+						version_name = "Marauder Class"
+					}
+				}
+			}
+			ship = {
+				name = "Escrow"
+				definition = destroyer
+				equipment = {
+					ship_hull_light_1 = {
+						amount = 1
+						owner = CSA
+						version_name = "Marauder Class"
+					}
+				}
+			}
+			ship = {
+				name = "Fiscal Year"
+				definition = destroyer
+				equipment = {
+					ship_hull_light_1 = {
+						amount = 1
+						owner = CSA
+						version_name = "Marauder Class"
+					}
+				}
+			}
+			ship = {
+				name = "Guarantor"
+				definition = destroyer
+				equipment = {
+					ship_hull_light_1 = {
+						amount = 1
+						owner = CSA
+						version_name = "Marauder Class"
+					}
+				}
+			}
+			ship = {
+				name = "Inventory"
+				definition = destroyer
+				equipment = {
+					ship_hull_light_1 = {
+						amount = 1
+						owner = CSA
+						version_name = "Marauder Class"
+					}
+				}
+			}
+			ship = {
+				name = "Liquidator"
+				definition = destroyer
+				equipment = {
+					ship_hull_light_1 = {
+						amount = 1
+						owner = CSA
+						version_name = "Marauder Class"
+					}
+				}
+			}
+			ship = {
+				name = "Notary"
+				definition = destroyer
+				equipment = {
+					ship_hull_light_1 = {
+						amount = 1
+						owner = CSA
+						version_name = "Marauder Class"
+					}
+				}
+			}
+			ship = {
+				name = "Payroll"
+				definition = destroyer
+				equipment = {
+					ship_hull_light_1 = {
+						amount = 1
+						owner = CSA
+						version_name = "Marauder Class"
+					}
+				}
+			}
+			ship = {
+				name = "Receipt"
+				definition = destroyer
+				equipment = {
+					ship_hull_light_1 = {
+						amount = 1
+						owner = CSA
+						version_name = "Marauder Class"
+					}
+				}
+			}
+			ship = {
+				name = "Tender Offer"
+				definition = destroyer
+				equipment = {
+					ship_hull_light_1 = {
+						amount = 1
+						owner = CSA
+						version_name = "Marauder Class"
+					}
+				}
+			}
+		}
+	}
+	fleet = {
+		name = "Bonadan Fleet"
+		naval_base = 12881
+		task_force = {
+			name = "Bonadan Fleet"
+			location = 12881
+			ship = {
+				name = "Board of Directors"
+				definition = battleship
+				equipment = {
+					ship_hull_heavy_1 = {
+						amount = 1
+						owner = CSA
+						version_name = "Victory I Class"
+					}
+				}
+			}
+			ship = {
+				name = "Golden Parachute"
+				definition = battleship
+				equipment = {
+					ship_hull_heavy_1 = {
+						amount = 1
+						owner = CSA
+						version_name = "Victory I Class"
+					}
+				}
+			}
+			ship = {
+				name = "Limited Liability"
+				definition = battleship
+				equipment = {
+					ship_hull_heavy_1 = {
+						amount = 1
+						owner = CSA
+						version_name = "Victory I Class"
+					}
+				}
+			}
+			ship = {
+				name = "Breach of Contract"
+				definition = heavy_cruiser
+				equipment = {
+					ship_hull_cruiser_1 = {
+						amount = 1
+						owner = CSA
+						version_name = "Invincible Class"
+					}
+				}
+			}
+			ship = {
+				name = "Foreclosure"
+				definition = heavy_cruiser
+				equipment = {
+					ship_hull_cruiser_1 = {
+						amount = 1
+						owner = CSA
+						version_name = "Invincible Class"
+					}
+				}
+			}
+			ship = {
+				name = "Quarterly Target"
+				definition = heavy_cruiser
+				equipment = {
+					ship_hull_cruiser_1 = {
+						amount = 1
+						owner = CSA
+						version_name = "Invincible Class"
+					}
+				}
+			}
+			ship = {
+				name = "Bonadan"
+				definition = heavy_cruiser
+				equipment = {
+					ship_hull_cruiser_1 = {
+						amount = 1
+						owner = CSA
+						version_name = "Invincible Class"
+					}
+				}
+			}
+			ship = {
+				name = "Surcharge"
+				definition = light_cruiser
+				equipment = {
+					ship_hull_cruiser_1 = {
+						amount = 1
+						owner = CSA
+						version_name = "Etti Class"
+					}
+				}
+			}
+			ship = {
+				name = "Subsidiary"
+				definition = light_cruiser
+				equipment = {
+					ship_hull_cruiser_1 = {
+						amount = 1
+						owner = CSA
+						version_name = "Etti Class"
+					}
+				}
+			}
+			ship = {
+				name = "Merger"
+				definition = light_cruiser
+				equipment = {
+					ship_hull_cruiser_1 = {
+						amount = 1
+						owner = CSA
+						version_name = "Etti Class"
+					}
+				}
+			}
+			ship = {
+				name = "Quota"
+				definition = light_cruiser
+				equipment = {
+					ship_hull_cruiser_1 = {
+						amount = 1
+						owner = CSA
+						version_name = "Etti Class"
+					}
+				}
+			}
+			ship = {
+				name = "Solvency"
+				definition = light_cruiser
+				equipment = {
+					ship_hull_cruiser_1 = {
+						amount = 1
+						owner = CSA
+						version_name = "Etti Class"
+					}
+				}
+			}
+			ship = {
+				name = "Underwriter"
+				definition = light_cruiser
+				equipment = {
+					ship_hull_cruiser_1 = {
+						amount = 1
+						owner = CSA
+						version_name = "Etti Class"
+					}
+				}
+			}
+			ship = {
+				name = "Addendum"
+				definition = destroyer
+				equipment = {
+					ship_hull_light_1 = {
+						amount = 1
+						owner = CSA
+						version_name = "Marauder Class"
+					}
+				}
+			}
+			ship = {
+				name = "Appraisal"
+				definition = destroyer
+				equipment = {
+					ship_hull_light_1 = {
+						amount = 1
+						owner = CSA
+						version_name = "Marauder Class"
+					}
+				}
+			}
+			ship = {
+				name = "Bailiff"
+				definition = destroyer
+				equipment = {
+					ship_hull_light_1 = {
+						amount = 1
+						owner = CSA
+						version_name = "Marauder Class"
+					}
+				}
+			}
+			ship = {
+				name = "Beneficiary"
+				definition = destroyer
+				equipment = {
+					ship_hull_light_1 = {
+						amount = 1
+						owner = CSA
+						version_name = "Marauder Class"
+					}
+				}
+			}
+			ship = {
+				name = "Broker"
+				definition = destroyer
+				equipment = {
+					ship_hull_light_1 = {
+						amount = 1
+						owner = CSA
+						version_name = "Marauder Class"
+					}
+				}
+			}
+			ship = {
+				name = "Claimant"
+				definition = destroyer
+				equipment = {
+					ship_hull_light_1 = {
+						amount = 1
+						owner = CSA
+						version_name = "Marauder Class"
+					}
+				}
+			}
+			ship = {
+				name = "Consignment"
+				definition = destroyer
+				equipment = {
+					ship_hull_light_1 = {
+						amount = 1
+						owner = CSA
+						version_name = "Marauder Class"
+					}
+				}
+			}
+			ship = {
+				name = "Debenture"
+				definition = destroyer
+				equipment = {
+					ship_hull_light_1 = {
+						amount = 1
+						owner = CSA
+						version_name = "Marauder Class"
+					}
+				}
+			}
+			ship = {
+				name = "Depreciation"
+				definition = destroyer
+				equipment = {
+					ship_hull_light_1 = {
+						amount = 1
+						owner = CSA
+						version_name = "Marauder Class"
+					}
+				}
+			}
+			ship = {
+				name = "Estimate"
+				definition = destroyer
+				equipment = {
+					ship_hull_light_1 = {
+						amount = 1
+						owner = CSA
+						version_name = "Marauder Class"
+					}
+				}
+			}
+			ship = {
+				name = "Fixed Rate"
+				definition = destroyer
+				equipment = {
+					ship_hull_light_1 = {
+						amount = 1
+						owner = CSA
+						version_name = "Marauder Class"
+					}
+				}
+			}
+			ship = {
+				name = "Holding Fee"
+				definition = destroyer
+				equipment = {
+					ship_hull_light_1 = {
+						amount = 1
+						owner = CSA
+						version_name = "Marauder Class"
+					}
+				}
+			}
+			ship = {
+				name = "Late Fee"
+				definition = destroyer
+				equipment = {
+					ship_hull_light_1 = {
+						amount = 1
+						owner = CSA
+						version_name = "Marauder Class"
+					}
+				}
+			}
+			ship = {
+				name = "Markup"
+				definition = destroyer
+				equipment = {
+					ship_hull_light_1 = {
+						amount = 1
+						owner = CSA
+						version_name = "Marauder Class"
+					}
+				}
+			}
+			ship = {
+				name = "Overdraft"
+				definition = destroyer
+				equipment = {
+					ship_hull_light_1 = {
+						amount = 1
+						owner = CSA
+						version_name = "Marauder Class"
+					}
+				}
+			}
+			ship = {
+				name = "Petty Cash"
+				definition = destroyer
+				equipment = {
+					ship_hull_light_1 = {
+						amount = 1
+						owner = CSA
+						version_name = "Marauder Class"
+					}
+				}
+			}
+			ship = {
+				name = "Retail Value"
+				definition = destroyer
+				equipment = {
+					ship_hull_light_1 = {
+						amount = 1
+						owner = CSA
+						version_name = "Marauder Class"
+					}
+				}
+			}
+		}
+	}
+	fleet = {
+		name = "Bonadan Escort Fleet"
+		naval_base = 12873
+		task_force = {
+			name = "Bonadan Escort Fleet"
+			location = 12873
+			ship = {
+				name = "Hostile Takeover"
+				definition = battleship
+				equipment = {
+					ship_hull_heavy_1 = {
+						amount = 1
+						owner = CSA
+						version_name = "Victory I Class"
+					}
+				}
+			}
+			ship = {
+				name = "Executive Decision"
+				definition = battleship
+				equipment = {
+					ship_hull_heavy_1 = {
+						amount = 1
+						owner = CSA
+						version_name = "Victory I Class"
+					}
+				}
+			}
+			ship = {
+				name = "Direx"
+				definition = battleship
+				equipment = {
+					ship_hull_heavy_1 = {
+						amount = 1
+						owner = CSA
+						version_name = "Victory I Class"
+					}
+				}
+			}
+			ship = {
+				name = "Price Correction"
+				definition = heavy_cruiser
+				equipment = {
+					ship_hull_cruiser_1 = {
+						amount = 1
+						owner = CSA
+						version_name = "Invincible Class"
+					}
+				}
+			}
+			ship = {
+				name = "Collection Notice"
+				definition = heavy_cruiser
+				equipment = {
+					ship_hull_cruiser_1 = {
+						amount = 1
+						owner = CSA
+						version_name = "Invincible Class"
+					}
+				}
+			}
+			ship = {
+				name = "Zero Tolerance"
+				definition = heavy_cruiser
+				equipment = {
+					ship_hull_cruiser_1 = {
+						amount = 1
+						owner = CSA
+						version_name = "Invincible Class"
+					}
+				}
+			}
+			ship = {
+				name = "Tariff"
+				definition = light_cruiser
+				equipment = {
+					ship_hull_cruiser_1 = {
+						amount = 1
+						owner = CSA
+						version_name = "Etti Class"
+					}
+				}
+			}
+			ship = {
+				name = "Franchise"
+				definition = light_cruiser
+				equipment = {
+					ship_hull_cruiser_1 = {
+						amount = 1
+						owner = CSA
+						version_name = "Etti Class"
+					}
+				}
+			}
+			ship = {
+				name = "Overhead"
+				definition = light_cruiser
+				equipment = {
+					ship_hull_cruiser_1 = {
+						amount = 1
+						owner = CSA
+						version_name = "Etti Class"
+					}
+				}
+			}
+			ship = {
+				name = "Receivership"
+				definition = light_cruiser
+				equipment = {
+					ship_hull_cruiser_1 = {
+						amount = 1
+						owner = CSA
+						version_name = "Etti Class"
+					}
+				}
+			}
+			ship = {
+				name = "Subpoena"
+				definition = light_cruiser
+				equipment = {
+					ship_hull_cruiser_1 = {
+						amount = 1
+						owner = CSA
+						version_name = "Etti Class"
+					}
+				}
+			}
+			ship = {
+				name = "Vested Interest"
+				definition = light_cruiser
+				equipment = {
+					ship_hull_cruiser_1 = {
+						amount = 1
+						owner = CSA
+						version_name = "Etti Class"
+					}
+				}
+			}
+			ship = {
+				name = "Adjuster"
+				definition = destroyer
+				equipment = {
+					ship_hull_light_1 = {
+						amount = 1
+						owner = CSA
+						version_name = "Marauder Class"
+					}
+				}
+			}
+			ship = {
+				name = "Arbiter"
+				definition = destroyer
+				equipment = {
+					ship_hull_light_1 = {
+						amount = 1
+						owner = CSA
+						version_name = "Marauder Class"
+					}
+				}
+			}
+			ship = {
+				name = "Balance Sheet"
+				definition = destroyer
+				equipment = {
+					ship_hull_light_1 = {
+						amount = 1
+						owner = CSA
+						version_name = "Marauder Class"
+					}
+				}
+			}
+			ship = {
+				name = "Bidder"
+				definition = destroyer
+				equipment = {
+					ship_hull_light_1 = {
+						amount = 1
+						owner = CSA
+						version_name = "Marauder Class"
+					}
+				}
+			}
+			ship = {
+				name = "Bursar"
+				definition = destroyer
+				equipment = {
+					ship_hull_light_1 = {
+						amount = 1
+						owner = CSA
+						version_name = "Marauder Class"
+					}
+				}
+			}
+			ship = {
+				name = "Clearing House"
+				definition = destroyer
+				equipment = {
+					ship_hull_light_1 = {
+						amount = 1
+						owner = CSA
+						version_name = "Marauder Class"
+					}
+				}
+			}
+			ship = {
+				name = "Copyright"
+				definition = destroyer
+				equipment = {
+					ship_hull_light_1 = {
+						amount = 1
+						owner = CSA
+						version_name = "Marauder Class"
+					}
+				}
+			}
+			ship = {
+				name = "Debtor"
+				definition = destroyer
+				equipment = {
+					ship_hull_light_1 = {
+						amount = 1
+						owner = CSA
+						version_name = "Marauder Class"
+					}
+				}
+			}
+			ship = {
+				name = "Down Payment"
+				definition = destroyer
+				equipment = {
+					ship_hull_light_1 = {
+						amount = 1
+						owner = CSA
+						version_name = "Marauder Class"
+					}
+				}
+			}
+			ship = {
+				name = "Excise"
+				definition = destroyer
+				equipment = {
+					ship_hull_light_1 = {
+						amount = 1
+						owner = CSA
+						version_name = "Marauder Class"
+					}
+				}
+			}
+			ship = {
+				name = "Garnishment"
+				definition = destroyer
+				equipment = {
+					ship_hull_light_1 = {
+						amount = 1
+						owner = CSA
+						version_name = "Marauder Class"
+					}
+				}
+			}
+			ship = {
+				name = "Incentive"
+				definition = destroyer
+				equipment = {
+					ship_hull_light_1 = {
+						amount = 1
+						owner = CSA
+						version_name = "Marauder Class"
+					}
+				}
+			}
+			ship = {
+				name = "Lessor"
+				definition = destroyer
+				equipment = {
+					ship_hull_light_1 = {
+						amount = 1
+						owner = CSA
+						version_name = "Marauder Class"
+					}
+				}
+			}
+			ship = {
+				name = "Middleman"
+				definition = destroyer
+				equipment = {
+					ship_hull_light_1 = {
+						amount = 1
+						owner = CSA
+						version_name = "Marauder Class"
+					}
+				}
+			}
+			ship = {
+				name = "Overtime"
+				definition = destroyer
+				equipment = {
+					ship_hull_light_1 = {
+						amount = 1
+						owner = CSA
+						version_name = "Marauder Class"
+					}
+				}
+			}
+			ship = {
+				name = "Proxy"
+				definition = destroyer
+				equipment = {
+					ship_hull_light_1 = {
+						amount = 1
+						owner = CSA
+						version_name = "Marauder Class"
+					}
+				}
+			}
+			ship = {
+				name = "Stockholder"
+				definition = destroyer
+				equipment = {
+					ship_hull_light_1 = {
+						amount = 1
+						owner = CSA
+						version_name = "Marauder Class"
+					}
+				}
+			}
+		}
+	}
+}
