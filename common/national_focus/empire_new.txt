@@ -333,6 +333,26 @@ focus_tree = {
 		}
 	}
 	focus = {
+		id = EMP_inquisitorius
+		icon = GFX_goal_schemes_in_the_dark
+		x = -4
+		y = 5
+		cost = 5
+		prerequisite = { focus = EMP_results_of_project_harvester }
+		relative_position_id = EMP_rule_by_fear
+
+		search_filters = { FOCUS_FILTER_EMP_SPECIALPROJ }
+
+		ai_will_do = {
+			factor = 1
+		}
+
+		completion_reward = {
+			show_unit_leaders_tooltip = EMP_marrok
+			show_unit_leaders_tooltip = EMP_eleventh_brother
+		}
+	}
+	focus = {
 		id = EMP_investigate_organas
 		icon = GFX_goal_investigate_the_organas
 		x = -2

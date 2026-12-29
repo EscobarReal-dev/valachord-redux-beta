@@ -3,6 +3,7 @@ spriteTypes = {
 	spriteType = { name = "GFX_unit_hq_saber_icon_medium_white" textureFile = "gfx/interface/counters/divisions_small/onmap_unit_stormtrooper_icon.png" noOfFrames = 2 }
 	spriteType = { name = "GFX_unit_hq_saber_icon_small" texturefile = "gfx/texticons/unit_stormtrooper_icon_small.png" legacy_lazy_load = no }
 	spriteType = { name = "GFX_trait_inquisitor" texturefile = "gfx/interface/traits/trait_sith.png" }
+	spriteType = { name = "GFX_trait_inquisitor_brother" texturefile = "gfx/interface/traits/trait_sith.png" }
 	spriteType = { name = "GFX_trait_former_sith" texturefile = "gfx/interface/traits/trait_sith.png" }
 	spriteType = { name = "GFX_trait_jedi_legend" texturefile = "gfx/interface/traits/personal/trait_grand_master.dds" }
 }

@@ -1159,6 +1159,46 @@ characters = {
 		}
 	}
 	
+	EMP_marrok = {
+		name = "1st Brother"
+		corps_commander = {
+			traits = { trait_reckless red_lightsaber inquisitor_brother }
+			skill = 3
+			attack_skill = 3
+			defense_skill = 2
+			planning_skill = 2
+			logistics_skill = 2
+			visible = {
+				has_completed_focus = EMP_inquisitorius
+			}
+		}
+		portraits = {
+			army = {
+				large = "gfx/leaders/EMP/Marrok.png"
+				small = "gfx/interface/ideas/EMP/Minister_Marrok.png"
+			}
+		}
+	}
+	EMP_eleventh_brother = {
+		name = "11th Brother"
+		corps_commander = {
+			traits = { trickster red_lightsaber inquisitor_brother }
+			skill = 3
+			attack_skill = 3
+			defense_skill = 2
+			planning_skill = 3
+			logistics_skill = 2
+			visible = {
+				has_completed_focus = EMP_inquisitorius
+			}
+		}
+		portraits = {
+			army = {
+				large = "gfx/leaders/EMP/Eleventh_Brother.png"
+				small = "gfx/interface/ideas/EMP/Minister_Eleventh_Brother.png"
+			}
+		}
+	}
 	EMP_kanchar = {
 		name = "Kanchar"
 		corps_commander = {
