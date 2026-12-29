@@ -7,7 +7,7 @@ characters = {
 			traits = { clone_war_hero }
 		}
 		field_marshal = {
-			traits = { land_clonewars_vet cavalry_officer old_guard organizer war_hero }
+			traits = { land_clonewars_veteran cavalry_officer old_guard organizer war_hero }
 			skill = 2
 			attack_skill= 3 
 			defense_skill = 1
