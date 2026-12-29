@@ -144,7 +144,8 @@ characters = {
 		name = "Kohl Seerdon"
 		portraits = {
 			army = {
-				large = "gfx/leaders/EMP/Generic_Imperial_6.png"
+				large = "gfx/leaders/ORA/Kohl_Seerdon.png"
+				small = "gfx/interface/ideas/ORA/Minister_Seerdon.png"
 			}
 		}
 	}
