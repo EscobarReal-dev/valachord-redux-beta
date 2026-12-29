@@ -2930,6 +2930,7 @@ focus = {
 				limit = { has_dlc = "By Blood Alone" }
 				set_technology = { modern_small_airframe = 1 popup = no }
 				custom_effect_tooltip = ORA_tie_avenger_program_tt
+				add_ideas = ORA_tie_avenger_costs_idea
 				create_equipment_variant = {
 					name = "TIE/ad Avenger"
 					type = small_plane_airframe_4
