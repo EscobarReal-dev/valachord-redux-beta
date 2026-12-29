@@ -484,11 +484,6 @@ mountaineers_generic = {
 
 marines_generic = {
 
-	blocked_for = {
-		EMP
-		ALD
-	}
-
 	role = marines
 	
 	upgrade_prio = {

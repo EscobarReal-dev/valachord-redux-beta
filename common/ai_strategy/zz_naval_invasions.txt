@@ -12,7 +12,12 @@ AI_naval_invasions_overseas = {
 
 	ai_strategy = {
 		type = naval_invasion_focus
-		value = 100
+		value = 200
+	}
+	ai_strategy = {
+		type = invasion_unit_request
+		country_trigger = { has_war_with = FROM }
+		value = 200
 	}
 	ai_strategy = {
 		type = naval_invasion_dominance_weight
@@ -75,5 +80,71 @@ EMP_invade_batonn = {
 		execution_type = rush
 		execute_order = yes
 		priority = 1000
+	}
+}
+
+# todo pais com litoral: pesquisa transporte e marines logo e treina marines
+AI_research_marines = {
+	allowed = { always = yes }
+	enable = {
+		NOT = { has_tech = marines }
+		any_owned_state = { is_coastal = yes }
+	}
+	abort_when_not_enabled = yes
+
+	ai_strategy = {
+		type = research_tech
+		id = marines
+		value = 100
+	}
+}
+
+AI_research_transport_mtg = {
+	allowed = { has_dlc = "Man the Guns" }
+	enable = {
+		NOT = { has_tech = mtg_transport }
+		any_owned_state = { is_coastal = yes }
+	}
+	abort_when_not_enabled = yes
+
+	ai_strategy = {
+		type = research_tech
+		id = mtg_transport
+		value = 100
+	}
+}
+
+AI_research_transport = {
+	allowed = { NOT = { has_dlc = "Man the Guns" } }
+	enable = {
+		NOT = { has_tech = transport }
+		any_owned_state = { is_coastal = yes }
+	}
+	abort_when_not_enabled = yes
+
+	ai_strategy = {
+		type = research_tech
+		id = transport
+		value = 100
+	}
+}
+
+AI_train_marines = {
+	allowed = { always = yes }
+	enable = {
+		has_tech = marines
+		any_owned_state = { is_coastal = yes }
+	}
+	abort_when_not_enabled = yes
+
+	ai_strategy = {
+		type = role_ratio
+		id = marines
+		value = 20
+	}
+	ai_strategy = {
+		type = template_prio
+		id = marines
+		value = 20
 	}
 }

@@ -44,3 +44,12 @@ NDefines.NAI.AGGRESSIVENESS_CHECK_FULLY_FORTIFIED_POCKET = 3	-- 6
 NDefines.NAI.PLAN_ACTIVATION_SUPERIORITY_AGGRO = 1.5	-- 1.0
 NDefines.NAI.PLAN_AVG_PREPARATION_TO_EXECUTE = 0.35	-- 0.5
 NDefines.NAI.ATTACK_HEAVILY_DEFENDED_LIMIT = 0.35	-- 0.5
+-- invasoes navais maiores e com marines (no fim de cada linha, o valor do jogo original)
+NDefines.NAI.MIN_UNITS_FACTOR_INVASION_ORDER = 3.0	-- 1.0: invasoes com varias divisoes, nunca uma so
+NDefines.NAI.DESIRED_UNITS_FACTOR_INVASION_ORDER = 2.0	-- 1.0
+NDefines.NAI.MAX_UNITS_FACTOR_INVASION_ORDER = 3.0	-- 1.0
+NDefines.NAI.MIN_UNIT_RATIO_FOR_INVASIONS = 0.15	-- 0.1
+NDefines.NAI.MIN_INVASION_UNITS_READY_TO_EXECUTE = 0.6	-- 0.25: so parte com a maioria das divisoes prontas
+NDefines.NAI.INVASION_UNITS_READY_AT_MAX_PLAN = 0.6	-- 0.25
+NDefines.NAI.INVASION_COASTAL_PROVS_PER_ORDER = 48	-- 24: menos invasoes ao mesmo tempo, cada uma maior
+NDefines.NAI.ASSIGN_INVASION_AMPHIBIOUS_ATTACK_FACTOR = 250.0	-- 50.0: marines primeiro
