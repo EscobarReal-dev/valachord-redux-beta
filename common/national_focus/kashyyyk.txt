@@ -1925,6 +1925,20 @@ focus_tree = {
 				type = take_core_state
 				target = KAE
 			}
+			# a IA declara guerra na hora; o jogador fica so com o objetivo de guerra
+			hidden_effect = {
+				if = {
+					limit = {
+						is_ai = yes
+						country_exists = KAE
+						NOT = { has_war_with = KAE }
+					}
+					declare_war_on = {
+						target = KAE
+						type = take_core_state
+					}
+				}
+			}
 		}
 	}
 	###SLAVE
