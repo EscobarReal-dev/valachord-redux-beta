@@ -1651,4 +1651,366 @@ focus_tree = {
 			add_ideas = MNR_beating_heart_spirit
 		}
 	}
+
+	# ---- reconstrucao de Mon Cala: ramo separado, abre depois da vitoria ----
+	focus = {
+		id = MNR_from_the_wreckage
+		icon = GFX_goal_liberation_mon_cala
+		x = 27
+		y = 5
+		cost = 5
+		search_filters = { FOCUS_FILTER_POLITICAL }
+		available = {
+			has_global_flag = mon_cala_uprising
+			NOT = { has_war_with = MON }
+			owns_state = 9
+			controls_state = 9
+		}
+		ai_will_do = { factor = 10 }
+		completion_reward = {
+			add_political_power = 100
+			add_stability = 0.05
+		}
+	}
+
+	focus = {
+		id = MNR_defuse_the_charges
+		icon = GFX_goal_generic_prox_mine
+		x = 24
+		y = 6
+		cost = 5
+		search_filters = { FOCUS_FILTER_INDUSTRY }
+		prerequisite = { focus = MNR_from_the_wreckage }
+		ai_will_do = { factor = 10 }
+		completion_reward = {
+			if = {
+				limit = { has_idea = MNR_sabotaged_shipyards }
+				swap_ideas = {
+					remove_idea = MNR_sabotaged_shipyards
+					add_idea = MNR_sabotaged_shipyards_2
+				}
+			}
+			navy_experience = 15
+		}
+	}
+
+	focus = {
+		id = MNR_salvage_the_orbital_docks
+		icon = GFX_goal_generic_shipyard
+		x = 23
+		y = 7
+		cost = 6
+		search_filters = { FOCUS_FILTER_INDUSTRY }
+		prerequisite = { focus = MNR_defuse_the_charges }
+		ai_will_do = { factor = 10 }
+		completion_reward = {
+			random_owned_controlled_state = {
+				limit = {
+					is_core_of = MNR
+					NOT = { state = 239 }
+					is_coastal = yes
+				}
+				add_extra_state_shared_building_slots = 2
+				add_building_construction = {
+					type = dockyard
+					level = 2
+					instant_build = yes
+				}
+			}
+			add_resource = { type = steel amount = 10 state = 9 }
+		}
+	}
+
+	focus = {
+		id = MNR_the_shipwrights_return
+		icon = GFX_goal_generic_hands_together
+		x = 25
+		y = 7
+		cost = 6
+		search_filters = { FOCUS_FILTER_INDUSTRY }
+		prerequisite = { focus = MNR_defuse_the_charges }
+		ai_will_do = { factor = 10 }
+		completion_reward = {
+			random_owned_controlled_state = {
+				limit = {
+					is_core_of = MNR
+					NOT = { state = 239 }
+					is_coastal = yes
+				}
+				add_extra_state_shared_building_slots = 2
+				add_building_construction = {
+					type = dockyard
+					level = 2
+					instant_build = yes
+				}
+			}
+			add_ideas = MNR_the_shipwrights_return_spirit
+		}
+	}
+
+	focus = {
+		id = MNR_relight_the_slipways
+		icon = GFX_goal_capital_ship_effort
+		x = 24
+		y = 8
+		cost = 8
+		search_filters = { FOCUS_FILTER_NAVY_XP }
+		prerequisite = { focus = MNR_salvage_the_orbital_docks }
+		prerequisite = { focus = MNR_the_shipwrights_return }
+		ai_will_do = { factor = 10 }
+		completion_reward = {
+			if = {
+				limit = { has_idea = MNR_sabotaged_shipyards }
+				remove_ideas = MNR_sabotaged_shipyards
+			}
+			if = {
+				limit = { has_idea = MNR_sabotaged_shipyards_2 }
+				remove_ideas = MNR_sabotaged_shipyards_2
+			}
+			add_tech_bonus = { name = MNR_relight_the_slipways bonus = 1.0 uses = 2 category = naval_equipment }
+		}
+	}
+
+	focus = {
+		id = MNR_shelter_the_displaced
+		icon = GFX_goal_rebel_support
+		x = 27
+		y = 6
+		cost = 5
+		search_filters = { FOCUS_FILTER_STABILITY }
+		prerequisite = { focus = MNR_from_the_wreckage }
+		ai_will_do = { factor = 10 }
+		completion_reward = {
+			add_stability = 0.05
+			if = {
+				limit = { has_country_flag = MNR_cities_bombed }
+				custom_effect_tooltip = MNR_population_returns_5_tt
+				hidden_effect = {
+					every_owned_state = {
+						limit = { OR = { state = 7 state = 8 state = 9 state = 10 state = 11 state = 238 state = 239 } }
+						set_temp_variable = { dac_gain = state_population_k }
+						multiply_temp_variable = { dac_gain = 58.8 }
+						add_manpower = dac_gain
+					}
+				}
+			}
+		}
+	}
+
+	focus = {
+		id = MNR_rebuild_the_reef_towns
+		icon = GFX_goal_generic_infrastructure_effort
+		x = 27
+		y = 7
+		cost = 7
+		search_filters = { FOCUS_FILTER_INDUSTRY }
+		prerequisite = { focus = MNR_shelter_the_displaced }
+		ai_will_do = { factor = 10 }
+		completion_reward = {
+			7 = {
+				add_building_construction = {
+					type = infrastructure
+					level = 1
+					instant_build = yes
+				}
+			}
+			8 = {
+				add_building_construction = {
+					type = infrastructure
+					level = 1
+					instant_build = yes
+				}
+			}
+			9 = {
+				add_building_construction = {
+					type = infrastructure
+					level = 1
+					instant_build = yes
+				}
+			}
+			10 = {
+				add_building_construction = {
+					type = infrastructure
+					level = 1
+					instant_build = yes
+				}
+			}
+			11 = {
+				add_building_construction = {
+					type = infrastructure
+					level = 1
+					instant_build = yes
+				}
+			}
+			238 = {
+				add_building_construction = {
+					type = infrastructure
+					level = 1
+					instant_build = yes
+				}
+			}
+		}
+	}
+
+	focus = {
+		id = MNR_return_of_the_exiles
+		icon = GFX_goal_befriend_mon_cala
+		x = 27
+		y = 8
+		cost = 7
+		search_filters = { FOCUS_FILTER_MANPOWER }
+		prerequisite = { focus = MNR_rebuild_the_reef_towns }
+		ai_will_do = { factor = 10 }
+		completion_reward = {
+			add_manpower = 40000
+			if = {
+				limit = { has_country_flag = MNR_cities_bombed }
+				custom_effect_tooltip = MNR_population_returns_10_tt
+				hidden_effect = {
+					every_owned_state = {
+						limit = { OR = { state = 7 state = 8 state = 9 state = 10 state = 11 state = 238 state = 239 } }
+						set_temp_variable = { dac_gain = state_population_k }
+						multiply_temp_variable = { dac_gain = 111.1 }
+						add_manpower = dac_gain
+					}
+					clr_country_flag = MNR_cities_bombed
+				}
+			}
+		}
+	}
+
+	focus = {
+		id = MNR_clear_the_sea_lanes
+		icon = GFX_goal_establish_trade_networks
+		x = 30
+		y = 6
+		cost = 5
+		search_filters = { FOCUS_FILTER_INDUSTRY }
+		prerequisite = { focus = MNR_from_the_wreckage }
+		ai_will_do = { factor = 10 }
+		completion_reward = {
+			add_equipment_to_stockpile = { type = convoy amount = 40 producer = MNR }
+			7 = {
+				add_building_construction = {
+					type = infrastructure
+					level = 1
+					instant_build = yes
+				}
+			}
+			9 = {
+				add_building_construction = {
+					type = infrastructure
+					level = 1
+					instant_build = yes
+				}
+			}
+			11 = {
+				add_building_construction = {
+					type = infrastructure
+					level = 1
+					instant_build = yes
+				}
+			}
+		}
+	}
+
+	focus = {
+		id = MNR_reopen_the_factories
+		icon = GFX_goal_industrial_rebuilding
+		x = 29
+		y = 7
+		cost = 7
+		search_filters = { FOCUS_FILTER_INDUSTRY }
+		prerequisite = { focus = MNR_clear_the_sea_lanes }
+		ai_will_do = { factor = 10 }
+		completion_reward = {
+			random_owned_controlled_state = {
+				limit = {
+					is_core_of = MNR
+					NOT = { state = 239 }
+				}
+				add_extra_state_shared_building_slots = 3
+				add_building_construction = {
+					type = industrial_complex
+					level = 3
+					instant_build = yes
+				}
+			}
+		}
+	}
+
+	focus = {
+		id = MNR_heal_the_dying_reefs
+		icon = GFX_goal_crystal_mining_worlds
+		x = 31
+		y = 7
+		cost = 6
+		search_filters = { FOCUS_FILTER_INDUSTRY }
+		prerequisite = { focus = MNR_clear_the_sea_lanes }
+		ai_will_do = { factor = 10 }
+		completion_reward = {
+			7 = { add_extra_state_shared_building_slots = 2 }
+			9 = { add_extra_state_shared_building_slots = 2 }
+			11 = { add_extra_state_shared_building_slots = 2 }
+			add_ideas = MNR_healing_reefs_spirit
+		}
+	}
+
+	focus = {
+		id = MNR_never_again
+		icon = GFX_goal_generic_shield
+		x = 30
+		y = 8
+		cost = 6
+		search_filters = { FOCUS_FILTER_INDUSTRY }
+		prerequisite = { focus = MNR_reopen_the_factories }
+		prerequisite = { focus = MNR_heal_the_dying_reefs }
+		ai_will_do = { factor = 10 }
+		completion_reward = {
+			9 = {
+				add_building_construction = {
+					type = anti_air_building
+					level = 3
+					instant_build = yes
+				}
+			}
+			7 = {
+				add_building_construction = {
+					type = anti_air_building
+					level = 2
+					instant_build = yes
+				}
+			}
+			11 = {
+				add_building_construction = {
+					type = anti_air_building
+					level = 2
+					instant_build = yes
+				}
+			}
+			9 = {
+				add_building_construction = {
+					type = radar_station
+					level = 2
+					instant_build = yes
+				}
+			}
+		}
+	}
+
+	focus = {
+		id = MNR_mon_cala_reborn
+		icon = GFX_goal_rebuilding_the_rim
+		x = 27
+		y = 9
+		cost = 8
+		search_filters = { FOCUS_FILTER_STABILITY }
+		prerequisite = { focus = MNR_relight_the_slipways }
+		prerequisite = { focus = MNR_return_of_the_exiles }
+		prerequisite = { focus = MNR_never_again }
+		ai_will_do = { factor = 10 }
+		completion_reward = {
+			add_ideas = MNR_mon_cala_reborn_spirit
+		}
+	}
 }

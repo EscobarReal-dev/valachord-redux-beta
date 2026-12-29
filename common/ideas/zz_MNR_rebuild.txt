@@ -1,0 +1,44 @@
+# reconstrucao da Mon Cala rebelde (focos no fim de zz_mon_cala_rebel.txt)
+ideas = {
+	country = {
+		MNR_sabotaged_shipyards_2 = {
+			allowed = { always = no }
+			allowed_civil_war = { always = no }
+			removal_cost = -1
+			picture = shipyard_bad
+			modifier = {
+				industrial_capacity_dockyard = -0.15
+				repair_speed_factor = -0.12
+			}
+		}
+		MNR_the_shipwrights_return_spirit = {
+			allowed = { always = no }
+			allowed_civil_war = { always = no }
+			removal_cost = -1
+			picture = mon_calamari_shipyards
+			modifier = {
+				repair_speed_factor = 0.1
+			}
+		}
+		MNR_healing_reefs_spirit = {
+			allowed = { always = no }
+			allowed_civil_war = { always = no }
+			removal_cost = -1
+			picture = generic_exploit_mines
+			modifier = {
+				production_speed_buildings_factor = 0.1
+			}
+		}
+		MNR_mon_cala_reborn_spirit = {
+			allowed = { always = no }
+			allowed_civil_war = { always = no }
+			removal_cost = -1
+			picture = liberation_army
+			modifier = {
+				stability_factor = 0.1
+				conscription_factor = 0.1
+				industrial_capacity_dockyard = 0.1
+			}
+		}
+	}
+}

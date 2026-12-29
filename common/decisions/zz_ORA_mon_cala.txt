@@ -170,7 +170,10 @@ ORA_mon_cala_category = {
 					add_manpower = dac_loss
 					add_manpower = dac_loss
 				}
-				MNR = { country_event = { id = moncal.33 } }
+				MNR = {
+					set_country_flag = MNR_cities_bombed
+					country_event = { id = moncal.33 }
+				}
 			}
 			hidden_effect = { set_variable = { ORA_dac_stage = 5 } }
 		}
