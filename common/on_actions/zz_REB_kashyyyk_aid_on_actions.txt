@@ -1,0 +1,48 @@
+on_actions = {
+	# a guerra dos Wookiees acabou: a ajuda termina e as etapas recomecam
+	on_daily_KOT = {
+		effect = {
+			if = {
+				limit = {
+					check_variable = { KAR_aid_stage > 0 }
+					NOT = { KAR_fights_the_empire = yes }
+				}
+				set_variable = { KAR_aid_stage = 0 }
+				if = {
+					limit = { has_idea = REB_volunteers_for_kashyyyk }
+					remove_ideas = REB_volunteers_for_kashyyyk
+				}
+			}
+		}
+	}
+	on_daily_PAR = {
+		effect = {
+			if = {
+				limit = {
+					check_variable = { KAR_aid_stage > 0 }
+					NOT = { KAR_fights_the_empire = yes }
+				}
+				set_variable = { KAR_aid_stage = 0 }
+				if = {
+					limit = { has_idea = REB_volunteers_for_kashyyyk }
+					remove_ideas = REB_volunteers_for_kashyyyk
+				}
+			}
+		}
+	}
+	on_daily_ALD = {
+		effect = {
+			if = {
+				limit = {
+					check_variable = { KAR_aid_stage > 0 }
+					NOT = { KAR_fights_the_empire = yes }
+				}
+				set_variable = { KAR_aid_stage = 0 }
+				if = {
+					limit = { has_idea = REB_volunteers_for_kashyyyk }
+					remove_ideas = REB_volunteers_for_kashyyyk
+				}
+			}
+		}
+	}
+}

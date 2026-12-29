@@ -1,0 +1,47 @@
+# ajuda rebelde aos Wookiees (zz_REB_kashyyyk_aid.txt nas decisoes)
+ideas = {
+	country = {
+		REB_volunteers_for_kashyyyk = {
+			allowed = { always = no }
+			allowed_civil_war = { always = no }
+			removal_cost = -1
+			picture = send_volunteers
+			rule = { can_send_volunteers = yes }
+			modifier = {
+				send_volunteer_size = 2
+				send_volunteer_divisions_required = -1
+				send_volunteers_tension = -1
+			}
+		}
+		KAR_kota_instructors = {
+			allowed = { always = no }
+			allowed_civil_war = { always = no }
+			removal_cost = -1
+			picture = rahm_kota
+			modifier = {
+				army_defence_factor = 0.05
+				training_time_army_factor = -0.1
+			}
+		}
+		KAR_partisan_saboteurs = {
+			allowed = { always = no }
+			allowed_civil_war = { always = no }
+			removal_cost = -1
+			picture = generic_army_war_college
+			modifier = {
+				army_attack_factor = 0.05
+				land_night_attack = 0.1
+			}
+		}
+		KAR_alderaan_medics = {
+			allowed = { always = no }
+			allowed_civil_war = { always = no }
+			removal_cost = -1
+			picture = generic_production_bonus
+			modifier = {
+				experience_loss_factor = -0.1
+				army_morale_factor = 0.05
+			}
+		}
+	}
+}

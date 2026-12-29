@@ -1,0 +1,7 @@
+# os Wookiees estao em guerra com o Imperio ou com um dos governos dele
+KAR_fights_the_empire = {
+	KAR = {
+		exists = yes
+		any_enemy_country = { has_government = imperial }
+	}
+}

@@ -1,0 +1,479 @@
+# a IA de Kota, Saw e Alderaan manda voluntarios para qualquer planeta rebelde em guerra com um governo imperial
+# (a guerra civil de Mon Cala fica em zz_mon_cala_volunteers.txt)
+REB_volunteers_to_KAR = {
+	allowed = {
+		OR = {
+			original_tag = KOT
+			original_tag = PAR
+			original_tag = ALD
+		}
+	}
+	enable = {
+		country_exists = KAR
+		KAR = {
+			NOT = { has_government = imperial }
+			any_enemy_country = { has_government = imperial }
+		}
+		NOT = { has_war_with = KAR }
+		NOT = { has_government = imperial }
+	}
+	abort_when_not_enabled = yes
+
+	ai_strategy = {
+		type = send_volunteers_desire
+		id = KAR
+		value = 400
+	}
+	ai_strategy = {
+		type = support
+		id = KAR
+		value = 150
+	}
+}
+REB_volunteers_to_RYL = {
+	allowed = {
+		OR = {
+			original_tag = KOT
+			original_tag = PAR
+			original_tag = ALD
+		}
+	}
+	enable = {
+		country_exists = RYL
+		RYL = {
+			NOT = { has_government = imperial }
+			any_enemy_country = { has_government = imperial }
+		}
+		NOT = { has_war_with = RYL }
+		NOT = { has_government = imperial }
+	}
+	abort_when_not_enabled = yes
+
+	ai_strategy = {
+		type = send_volunteers_desire
+		id = RYL
+		value = 300
+	}
+	ai_strategy = {
+		type = support
+		id = RYL
+		value = 150
+	}
+}
+REB_volunteers_to_CRL = {
+	allowed = {
+		OR = {
+			original_tag = KOT
+			original_tag = PAR
+			original_tag = ALD
+		}
+	}
+	enable = {
+		country_exists = CRL
+		CRL = {
+			NOT = { has_government = imperial }
+			any_enemy_country = { has_government = imperial }
+		}
+		NOT = { has_war_with = CRL }
+		NOT = { has_government = imperial }
+	}
+	abort_when_not_enabled = yes
+
+	ai_strategy = {
+		type = send_volunteers_desire
+		id = CRL
+		value = 300
+	}
+	ai_strategy = {
+		type = support
+		id = CRL
+		value = 150
+	}
+}
+REB_volunteers_to_SLR = {
+	allowed = {
+		OR = {
+			original_tag = KOT
+			original_tag = PAR
+			original_tag = ALD
+		}
+	}
+	enable = {
+		country_exists = SLR
+		SLR = {
+			NOT = { has_government = imperial }
+			any_enemy_country = { has_government = imperial }
+		}
+		NOT = { has_war_with = SLR }
+		NOT = { has_government = imperial }
+	}
+	abort_when_not_enabled = yes
+
+	ai_strategy = {
+		type = send_volunteers_desire
+		id = SLR
+		value = 300
+	}
+	ai_strategy = {
+		type = support
+		id = SLR
+		value = 150
+	}
+}
+REB_volunteers_to_MIM = {
+	allowed = {
+		OR = {
+			original_tag = KOT
+			original_tag = PAR
+			original_tag = ALD
+		}
+	}
+	enable = {
+		country_exists = MIM
+		MIM = {
+			NOT = { has_government = imperial }
+			any_enemy_country = { has_government = imperial }
+		}
+		NOT = { has_war_with = MIM }
+		NOT = { has_government = imperial }
+	}
+	abort_when_not_enabled = yes
+
+	ai_strategy = {
+		type = send_volunteers_desire
+		id = MIM
+		value = 300
+	}
+	ai_strategy = {
+		type = support
+		id = MIM
+		value = 150
+	}
+}
+REB_volunteers_to_BAT = {
+	allowed = {
+		OR = {
+			original_tag = KOT
+			original_tag = PAR
+			original_tag = ALD
+		}
+	}
+	enable = {
+		country_exists = BAT
+		BAT = {
+			NOT = { has_government = imperial }
+			any_enemy_country = { has_government = imperial }
+		}
+		NOT = { has_war_with = BAT }
+		NOT = { has_government = imperial }
+	}
+	abort_when_not_enabled = yes
+
+	ai_strategy = {
+		type = send_volunteers_desire
+		id = BAT
+		value = 300
+	}
+	ai_strategy = {
+		type = support
+		id = BAT
+		value = 150
+	}
+}
+REB_volunteers_to_CHA = {
+	allowed = {
+		OR = {
+			original_tag = KOT
+			original_tag = PAR
+			original_tag = ALD
+		}
+	}
+	enable = {
+		country_exists = CHA
+		CHA = {
+			NOT = { has_government = imperial }
+			any_enemy_country = { has_government = imperial }
+		}
+		NOT = { has_war_with = CHA }
+		NOT = { has_government = imperial }
+	}
+	abort_when_not_enabled = yes
+
+	ai_strategy = {
+		type = send_volunteers_desire
+		id = CHA
+		value = 300
+	}
+	ai_strategy = {
+		type = support
+		id = CHA
+		value = 150
+	}
+}
+REB_volunteers_to_VIR = {
+	allowed = {
+		OR = {
+			original_tag = KOT
+			original_tag = PAR
+			original_tag = ALD
+		}
+	}
+	enable = {
+		country_exists = VIR
+		VIR = {
+			NOT = { has_government = imperial }
+			any_enemy_country = { has_government = imperial }
+		}
+		NOT = { has_war_with = VIR }
+		NOT = { has_government = imperial }
+	}
+	abort_when_not_enabled = yes
+
+	ai_strategy = {
+		type = send_volunteers_desire
+		id = VIR
+		value = 300
+	}
+	ai_strategy = {
+		type = support
+		id = VIR
+		value = 150
+	}
+}
+REB_volunteers_to_SPE = {
+	allowed = {
+		OR = {
+			original_tag = KOT
+			original_tag = PAR
+			original_tag = ALD
+		}
+	}
+	enable = {
+		country_exists = SPE
+		SPE = {
+			NOT = { has_government = imperial }
+			any_enemy_country = { has_government = imperial }
+		}
+		NOT = { has_war_with = SPE }
+		NOT = { has_government = imperial }
+	}
+	abort_when_not_enabled = yes
+
+	ai_strategy = {
+		type = send_volunteers_desire
+		id = SPE
+		value = 300
+	}
+	ai_strategy = {
+		type = support
+		id = SPE
+		value = 150
+	}
+}
+REB_volunteers_to_JED = {
+	allowed = {
+		OR = {
+			original_tag = KOT
+			original_tag = PAR
+			original_tag = ALD
+		}
+	}
+	enable = {
+		country_exists = JED
+		JED = {
+			NOT = { has_government = imperial }
+			any_enemy_country = { has_government = imperial }
+		}
+		NOT = { has_war_with = JED }
+		NOT = { has_government = imperial }
+	}
+	abort_when_not_enabled = yes
+
+	ai_strategy = {
+		type = send_volunteers_desire
+		id = JED
+		value = 300
+	}
+	ai_strategy = {
+		type = support
+		id = JED
+		value = 150
+	}
+}
+REB_volunteers_to_BIX = {
+	allowed = {
+		OR = {
+			original_tag = KOT
+			original_tag = PAR
+			original_tag = ALD
+		}
+	}
+	enable = {
+		country_exists = BIX
+		BIX = {
+			NOT = { has_government = imperial }
+			any_enemy_country = { has_government = imperial }
+		}
+		NOT = { has_war_with = BIX }
+		NOT = { has_government = imperial }
+	}
+	abort_when_not_enabled = yes
+
+	ai_strategy = {
+		type = send_volunteers_desire
+		id = BIX
+		value = 300
+	}
+	ai_strategy = {
+		type = support
+		id = BIX
+		value = 150
+	}
+}
+REB_volunteers_to_TIB = {
+	allowed = {
+		OR = {
+			original_tag = KOT
+			original_tag = PAR
+			original_tag = ALD
+		}
+	}
+	enable = {
+		country_exists = TIB
+		TIB = {
+			NOT = { has_government = imperial }
+			any_enemy_country = { has_government = imperial }
+		}
+		NOT = { has_war_with = TIB }
+		NOT = { has_government = imperial }
+	}
+	abort_when_not_enabled = yes
+
+	ai_strategy = {
+		type = send_volunteers_desire
+		id = TIB
+		value = 300
+	}
+	ai_strategy = {
+		type = support
+		id = TIB
+		value = 150
+	}
+}
+REB_volunteers_to_MAS = {
+	allowed = {
+		OR = {
+			original_tag = KOT
+			original_tag = PAR
+			original_tag = ALD
+		}
+	}
+	enable = {
+		country_exists = MAS
+		MAS = {
+			NOT = { has_government = imperial }
+			any_enemy_country = { has_government = imperial }
+		}
+		NOT = { has_war_with = MAS }
+		NOT = { has_government = imperial }
+	}
+	abort_when_not_enabled = yes
+
+	ai_strategy = {
+		type = send_volunteers_desire
+		id = MAS
+		value = 300
+	}
+	ai_strategy = {
+		type = support
+		id = MAS
+		value = 150
+	}
+}
+REB_volunteers_to_KOT = {
+	allowed = {
+		OR = {
+			original_tag = PAR
+			original_tag = ALD
+		}
+	}
+	enable = {
+		country_exists = KOT
+		KOT = {
+			NOT = { has_government = imperial }
+			any_enemy_country = { has_government = imperial }
+		}
+		NOT = { has_war_with = KOT }
+		NOT = { has_government = imperial }
+	}
+	abort_when_not_enabled = yes
+
+	ai_strategy = {
+		type = send_volunteers_desire
+		id = KOT
+		value = 300
+	}
+	ai_strategy = {
+		type = support
+		id = KOT
+		value = 150
+	}
+}
+REB_volunteers_to_PAR = {
+	allowed = {
+		OR = {
+			original_tag = KOT
+			original_tag = ALD
+		}
+	}
+	enable = {
+		country_exists = PAR
+		PAR = {
+			NOT = { has_government = imperial }
+			any_enemy_country = { has_government = imperial }
+		}
+		NOT = { has_war_with = PAR }
+		NOT = { has_government = imperial }
+	}
+	abort_when_not_enabled = yes
+
+	ai_strategy = {
+		type = send_volunteers_desire
+		id = PAR
+		value = 300
+	}
+	ai_strategy = {
+		type = support
+		id = PAR
+		value = 150
+	}
+}
+REB_volunteers_to_ALD = {
+	allowed = {
+		OR = {
+			original_tag = KOT
+			original_tag = PAR
+		}
+	}
+	enable = {
+		country_exists = ALD
+		ALD = {
+			NOT = { has_government = imperial }
+			any_enemy_country = { has_government = imperial }
+		}
+		NOT = { has_war_with = ALD }
+		NOT = { has_government = imperial }
+	}
+	abort_when_not_enabled = yes
+
+	ai_strategy = {
+		type = send_volunteers_desire
+		id = ALD
+		value = 300
+	}
+	ai_strategy = {
+		type = support
+		id = ALD
+		value = 150
+	}
+}
