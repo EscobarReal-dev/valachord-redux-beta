@@ -1074,7 +1074,7 @@ focus = {
 	}
 	focus = {
 		id = ORA_rolling_bombardment
-		icon = GFX_goal_generic_artillery_spma
+		icon = GFX_goal_generic_military_factory1
 		x = 6
 		y = 12
 		cost = 8
@@ -1121,7 +1121,7 @@ focus = {
 	}
 	focus = {
 		id = ORA_rapid_reaction_columns
-		icon = GFX_goal_generic_gian_speeder
+		icon = GFX_goal_industry_factory1
 		x = 10
 		y = 12
 		cost = 8
