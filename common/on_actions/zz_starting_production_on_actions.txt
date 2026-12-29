@@ -1,0 +1,1446 @@
+# linhas de producao prontas no comeco do jogo: usam as fabricas que sobravam em cada pais
+# as linhas antigas continuam nos arquivos de history/units
+on_actions = {
+	on_startup = {
+		effect = {
+			if = {
+				limit = { country_exists = ALD }
+				ALD = {
+					if = {
+						limit = { has_dlc = "Man the Guns" }
+						add_equipment_production = {
+							equipment = {
+								type = ship_hull_light_2
+								creator = "ALD"
+								version_name = "Hammerhead Class"
+							}
+							requested_factories = 5
+							progress = 0.1
+							amount = 10
+						}
+					}
+					add_equipment_production = {
+						equipment = {
+							type = convoy_1
+							creator = "ALD"
+						}
+						requested_factories = 1
+						progress = 0.1
+						efficiency = 50
+					}
+				}
+			}
+			if = {
+				limit = { country_exists = AZA }
+				AZA = {
+					add_equipment_production = {
+						equipment = {
+							type = infantry_equipment_0
+							creator = "AZA"
+						}
+						requested_factories = 1
+						progress = 0.1
+						efficiency = 50
+					}
+					if = {
+						limit = { has_dlc = "Man the Guns" }
+						add_equipment_production = {
+							equipment = {
+								type = ship_hull_submarine_1
+								creator = "AZA"
+								version_name = "YT-1300"
+							}
+							requested_factories = 2
+							progress = 0.1
+							amount = 10
+						}
+					}
+					add_equipment_production = {
+						equipment = {
+							type = convoy_1
+							creator = "AZA"
+						}
+						requested_factories = 1
+						progress = 0.1
+						efficiency = 50
+					}
+				}
+			}
+			if = {
+				limit = { country_exists = BAT }
+				BAT = {
+					add_equipment_production = {
+						equipment = {
+							type = infantry_equipment_0
+							creator = "BAT"
+						}
+						requested_factories = 1
+						progress = 0.1
+						efficiency = 50
+					}
+				}
+			}
+			if = {
+				limit = { country_exists = BKR }
+				BKR = {
+					add_equipment_production = {
+						equipment = {
+							type = infantry_equipment_1
+							creator = "BKR"
+						}
+						requested_factories = 1
+						progress = 0.1
+						efficiency = 50
+					}
+					add_equipment_production = {
+						equipment = {
+							type = convoy_1
+							creator = "BKR"
+						}
+						requested_factories = 2
+						progress = 0.1
+						efficiency = 50
+					}
+				}
+			}
+			if = {
+				limit = { country_exists = BLS }
+				BLS = {
+					add_equipment_production = {
+						equipment = {
+							type = convoy_1
+							creator = "BLS"
+						}
+						requested_factories = 7
+						progress = 0.1
+						efficiency = 50
+					}
+				}
+			}
+			if = {
+				limit = { country_exists = BRO }
+				BRO = {
+					add_equipment_production = {
+						equipment = {
+							type = infantry_equipment_0
+							creator = "BRO"
+						}
+						requested_factories = 1
+						progress = 0.1
+						efficiency = 50
+					}
+					add_equipment_production = {
+						equipment = {
+							type = convoy_1
+							creator = "BRO"
+						}
+						requested_factories = 3
+						progress = 0.1
+						efficiency = 50
+					}
+				}
+			}
+			if = {
+				limit = { country_exists = BSP }
+				BSP = {
+					add_equipment_production = {
+						equipment = {
+							type = infantry_equipment_0
+							creator = "BSP"
+						}
+						requested_factories = 1
+						progress = 0.1
+						efficiency = 50
+					}
+				}
+			}
+			if = {
+				limit = { country_exists = CHA }
+				CHA = {
+					add_equipment_production = {
+						equipment = {
+							type = infantry_equipment_0
+							creator = "CHA"
+						}
+						requested_factories = 1
+						progress = 0.1
+						efficiency = 50
+					}
+					add_equipment_production = {
+						equipment = {
+							type = support_equipment_1
+							creator = "CHA"
+						}
+						requested_factories = 1
+						progress = 0.1
+						efficiency = 50
+					}
+					add_equipment_production = {
+						equipment = {
+							type = convoy_1
+							creator = "CHA"
+						}
+						requested_factories = 1
+						progress = 0.1
+						efficiency = 50
+					}
+				}
+			}
+			if = {
+				limit = { country_exists = CHS }
+				CHS = {
+					add_equipment_production = {
+						equipment = {
+							type = infantry_equipment_1
+							creator = "CHS"
+						}
+						requested_factories = 3
+						progress = 0.1
+						efficiency = 50
+					}
+					add_equipment_production = {
+						equipment = {
+							type = support_equipment_1
+							creator = "CHS"
+						}
+						requested_factories = 1
+						progress = 0.1
+						efficiency = 50
+					}
+					add_equipment_production = {
+						equipment = {
+							type = artillery_equipment_1
+							creator = "CHS"
+						}
+						requested_factories = 1
+						progress = 0.1
+						efficiency = 50
+					}
+					add_equipment_production = {
+						equipment = {
+							type = motorized_equipment_0
+							creator = "CHS"
+						}
+						requested_factories = 1
+						progress = 0.1
+						efficiency = 50
+					}
+					add_equipment_production = {
+						equipment = {
+							type = convoy_1
+							creator = "CHS"
+						}
+						requested_factories = 4
+						progress = 0.1
+						efficiency = 50
+					}
+				}
+			}
+			if = {
+				limit = { country_exists = CLR }
+				CLR = {
+					add_equipment_production = {
+						equipment = {
+							type = infantry_equipment_0
+							creator = "CLR"
+						}
+						requested_factories = 1
+						progress = 0.1
+						efficiency = 50
+					}
+					add_equipment_production = {
+						equipment = {
+							type = artillery_equipment_1
+							creator = "CLR"
+						}
+						requested_factories = 1
+						progress = 0.1
+						efficiency = 50
+					}
+				}
+			}
+			if = {
+				limit = { country_exists = CSA }
+				CSA = {
+					add_equipment_production = {
+						equipment = {
+							type = infantry_equipment_1
+							creator = "CSA"
+						}
+						requested_factories = 9
+						progress = 0.1
+						efficiency = 50
+					}
+					add_equipment_production = {
+						equipment = {
+							type = support_equipment_1
+							creator = "CSA"
+						}
+						requested_factories = 3
+						progress = 0.1
+						efficiency = 50
+					}
+					add_equipment_production = {
+						equipment = {
+							type = artillery_equipment_1
+							creator = "CSA"
+						}
+						requested_factories = 4
+						progress = 0.1
+						efficiency = 50
+					}
+					add_equipment_production = {
+						equipment = {
+							type = motorized_equipment_0
+							creator = "CSA"
+						}
+						requested_factories = 2
+						progress = 0.1
+						efficiency = 50
+					}
+					add_equipment_production = {
+						equipment = {
+							type = anti_air_equipment_1
+							creator = "CSA"
+						}
+						requested_factories = 2
+						progress = 0.1
+						efficiency = 50
+					}
+					if = {
+						limit = { has_dlc = "Man the Guns" }
+						add_equipment_production = {
+							equipment = {
+								type = ship_hull_light_1
+								creator = "CSA"
+								version_name = "Marauder Class"
+							}
+							requested_factories = 5
+							progress = 0.1
+							amount = 10
+						}
+						add_equipment_production = {
+							equipment = {
+								type = ship_hull_cruiser_1
+								creator = "CSA"
+								version_name = "Invincible Class"
+							}
+							requested_factories = 1
+							progress = 0.1
+							amount = 5
+						}
+					}
+					add_equipment_production = {
+						equipment = {
+							type = convoy_1
+							creator = "CSA"
+						}
+						requested_factories = 1
+						progress = 0.1
+						efficiency = 50
+					}
+				}
+			}
+			if = {
+				limit = { country_exists = DKJ }
+				DKJ = {
+					add_equipment_production = {
+						equipment = {
+							type = infantry_equipment_1
+							creator = "DKJ"
+						}
+						requested_factories = 1
+						progress = 0.1
+						efficiency = 50
+					}
+				}
+			}
+			if = {
+				limit = { country_exists = DOR }
+				DOR = {
+					add_equipment_production = {
+						equipment = {
+							type = infantry_equipment_0
+							creator = "DOR"
+						}
+						requested_factories = 1
+						progress = 0.1
+						efficiency = 50
+					}
+				}
+			}
+			if = {
+				limit = { country_exists = EMP }
+				EMP = {
+					add_equipment_production = {
+						equipment = {
+							type = artillery_equipment_1
+							creator = "EMP"
+						}
+						requested_factories = 2
+						progress = 0.1
+						efficiency = 50
+					}
+					add_equipment_production = {
+						equipment = {
+							type = motorized_equipment_0
+							creator = "EMP"
+						}
+						requested_factories = 1
+						progress = 0.1
+						efficiency = 50
+					}
+					add_equipment_production = {
+						equipment = {
+							type = anti_air_equipment_1
+							creator = "EMP"
+						}
+						requested_factories = 1
+						progress = 0.1
+						efficiency = 50
+					}
+					if = {
+						limit = { has_dlc = "Man the Guns" }
+						add_equipment_production = {
+							equipment = {
+								type = ship_hull_cruiser_2
+								creator = "EMP"
+								version_name = "Arquitens Class"
+							}
+							requested_factories = 5
+							progress = 0.1
+							amount = 5
+						}
+						add_equipment_production = {
+							equipment = {
+								type = ship_hull_heavy_2
+								creator = "EMP"
+								version_name = "Imperial Class"
+							}
+							requested_factories = 5
+							progress = 0.1
+							amount = 2
+						}
+						add_equipment_production = {
+							equipment = {
+								type = ship_hull_submarine_1
+								creator = "EMP"
+								version_name = "Gozanti-Class"
+							}
+							requested_factories = 5
+							progress = 0.1
+							amount = 10
+						}
+						add_equipment_production = {
+							equipment = {
+								type = ship_hull_cruiser_2
+								creator = "EMP"
+								version_name = "Arquitens Class"
+							}
+							requested_factories = 5
+							progress = 0.1
+							amount = 5
+						}
+						add_equipment_production = {
+							equipment = {
+								type = ship_hull_heavy_2
+								creator = "EMP"
+								version_name = "Imperial Class"
+							}
+							requested_factories = 5
+							progress = 0.1
+							amount = 2
+						}
+						add_equipment_production = {
+							equipment = {
+								type = ship_hull_submarine_1
+								creator = "EMP"
+								version_name = "Gozanti-Class"
+							}
+							requested_factories = 5
+							progress = 0.1
+							amount = 10
+						}
+						add_equipment_production = {
+							equipment = {
+								type = ship_hull_cruiser_2
+								creator = "EMP"
+								version_name = "Arquitens Class"
+							}
+							requested_factories = 1
+							progress = 0.1
+							amount = 5
+						}
+					}
+					add_equipment_production = {
+						equipment = {
+							type = convoy_1
+							creator = "EMP"
+						}
+						requested_factories = 4
+						progress = 0.1
+						efficiency = 50
+					}
+				}
+			}
+			if = {
+				limit = { country_exists = FED }
+				FED = {
+					add_equipment_production = {
+						equipment = {
+							type = infantry_equipment_1
+							creator = "FED"
+						}
+						requested_factories = 1
+						progress = 0.1
+						efficiency = 50
+					}
+					add_equipment_production = {
+						equipment = {
+							type = support_equipment_1
+							creator = "FED"
+						}
+						requested_factories = 1
+						progress = 0.1
+						efficiency = 50
+					}
+					if = {
+						limit = { has_dlc = "Man the Guns" }
+						add_equipment_production = {
+							equipment = {
+								type = ship_hull_cruiser_1
+								creator = "FED"
+								version_name = "Carrack Class"
+							}
+							requested_factories = 3
+							progress = 0.1
+							amount = 5
+						}
+					}
+					add_equipment_production = {
+						equipment = {
+							type = convoy_1
+							creator = "FED"
+						}
+						requested_factories = 1
+						progress = 0.1
+						efficiency = 50
+					}
+				}
+			}
+			if = {
+				limit = { country_exists = HAP }
+				HAP = {
+					if = {
+						limit = { has_dlc = "Man the Guns" }
+						add_equipment_production = {
+							equipment = {
+								type = ship_hull_light_1
+								creator = "HAP"
+								version_name = "Baidam Class"
+							}
+							requested_factories = 3
+							progress = 0.1
+							amount = 10
+						}
+					}
+					add_equipment_production = {
+						equipment = {
+							type = convoy_1
+							creator = "HAP"
+						}
+						requested_factories = 1
+						progress = 0.1
+						efficiency = 50
+					}
+				}
+			}
+			if = {
+				limit = { country_exists = HUT }
+				HUT = {
+					if = {
+						limit = { has_dlc = "Man the Guns" }
+						add_equipment_production = {
+							equipment = {
+								type = ship_hull_light_1
+								creator = "HUT"
+								version_name = "Crusader Class"
+							}
+							requested_factories = 2
+							progress = 0.1
+							amount = 10
+						}
+					}
+				}
+			}
+			if = {
+				limit = { country_exists = JAB }
+				JAB = {
+					add_equipment_production = {
+						equipment = {
+							type = infantry_equipment_0
+							creator = "JAB"
+						}
+						requested_factories = 1
+						progress = 0.1
+						efficiency = 50
+					}
+				}
+			}
+			if = {
+				limit = { country_exists = KAE }
+				KAE = {
+					add_equipment_production = {
+						equipment = {
+							type = infantry_equipment_0
+							creator = "KAE"
+						}
+						requested_factories = 2
+						progress = 0.1
+						efficiency = 50
+					}
+					add_equipment_production = {
+						equipment = {
+							type = support_equipment_1
+							creator = "KAE"
+						}
+						requested_factories = 1
+						progress = 0.1
+						efficiency = 50
+					}
+					add_equipment_production = {
+						equipment = {
+							type = artillery_equipment_1
+							creator = "KAE"
+						}
+						requested_factories = 1
+						progress = 0.1
+						efficiency = 50
+					}
+					if = {
+						limit = { has_dlc = "By Blood Alone" }
+						add_equipment_production = {
+							equipment = {
+								type = small_plane_airframe_1
+								creator = "KAE"
+								version_name = "TIE Fighter"
+							}
+							requested_factories = 1
+							progress = 0.1
+							efficiency = 50
+						}
+					}
+				}
+			}
+			if = {
+				limit = { country_exists = KAM }
+				KAM = {
+					add_equipment_production = {
+						equipment = {
+							type = artillery_equipment_1
+							creator = "KAM"
+						}
+						requested_factories = 1
+						progress = 0.1
+						efficiency = 50
+					}
+					if = {
+						limit = { has_dlc = "By Blood Alone" }
+						add_equipment_production = {
+							equipment = {
+								type = small_plane_airframe_1
+								creator = "KAM"
+								version_name = "TIE Fighter"
+							}
+							requested_factories = 1
+							progress = 0.1
+							efficiency = 50
+						}
+					}
+					else = {
+						add_equipment_production = {
+							equipment = {
+								type = fighter_equipment_1
+								creator = "KAM"
+							}
+							requested_factories = 1
+							progress = 0.1
+							efficiency = 50
+						}
+					}
+				}
+			}
+			if = {
+				limit = { country_exists = KAR }
+				KAR = {
+					add_equipment_production = {
+						equipment = {
+							type = infantry_equipment_0
+							creator = "KAR"
+						}
+						requested_factories = 1
+						progress = 0.1
+						efficiency = 50
+					}
+					add_equipment_production = {
+						equipment = {
+							type = support_equipment_1
+							creator = "KAR"
+						}
+						requested_factories = 1
+						progress = 0.1
+						efficiency = 50
+					}
+					add_equipment_production = {
+						equipment = {
+							type = artillery_equipment_1
+							creator = "KAR"
+						}
+						requested_factories = 1
+						progress = 0.1
+						efficiency = 50
+					}
+				}
+			}
+			if = {
+				limit = { country_exists = KLV }
+				KLV = {
+					if = {
+						limit = { has_dlc = "Man the Guns" }
+						add_equipment_production = {
+							equipment = {
+								type = ship_hull_light_1
+								creator = "KLV"
+								version_name = "Crusader Class"
+							}
+							requested_factories = 1
+							progress = 0.1
+							amount = 10
+						}
+					}
+				}
+			}
+			if = {
+				limit = { country_exists = KOT }
+				KOT = {
+					add_equipment_production = {
+						equipment = {
+							type = convoy_1
+							creator = "KOT"
+						}
+						requested_factories = 1
+						progress = 0.1
+						efficiency = 50
+					}
+				}
+			}
+			if = {
+				limit = { country_exists = LOK }
+				LOK = {
+					add_equipment_production = {
+						equipment = {
+							type = infantry_equipment_0
+							creator = "LOK"
+						}
+						requested_factories = 1
+						progress = 0.1
+						efficiency = 50
+					}
+				}
+			}
+			if = {
+				limit = { country_exists = LOT }
+				LOT = {
+					add_equipment_production = {
+						equipment = {
+							type = infantry_equipment_0
+							creator = "LOT"
+						}
+						requested_factories = 1
+						progress = 0.1
+						efficiency = 50
+					}
+					add_equipment_production = {
+						equipment = {
+							type = support_equipment_1
+							creator = "LOT"
+						}
+						requested_factories = 1
+						progress = 0.1
+						efficiency = 50
+					}
+				}
+			}
+			if = {
+				limit = { country_exists = MAL }
+				MAL = {
+					add_equipment_production = {
+						equipment = {
+							type = infantry_equipment_1
+							creator = "MAL"
+						}
+						requested_factories = 1
+						progress = 0.1
+						efficiency = 50
+					}
+				}
+			}
+			if = {
+				limit = { country_exists = MAS }
+				MAS = {
+					add_equipment_production = {
+						equipment = {
+							type = infantry_equipment_1
+							creator = "MAS"
+						}
+						requested_factories = 1
+						progress = 0.1
+						efficiency = 50
+					}
+					add_equipment_production = {
+						equipment = {
+							type = support_equipment_1
+							creator = "MAS"
+						}
+						requested_factories = 1
+						progress = 0.1
+						efficiency = 50
+					}
+				}
+			}
+			if = {
+				limit = { country_exists = MDP }
+				MDP = {
+					add_equipment_production = {
+						equipment = {
+							type = convoy_1
+							creator = "MDP"
+						}
+						requested_factories = 1
+						progress = 0.1
+						efficiency = 50
+					}
+				}
+			}
+			if = {
+				limit = { country_exists = MON }
+				MON = {
+					add_equipment_production = {
+						equipment = {
+							type = infantry_equipment_0
+							creator = "MON"
+						}
+						requested_factories = 3
+						progress = 0.1
+						efficiency = 50
+					}
+					add_equipment_production = {
+						equipment = {
+							type = support_equipment_1
+							creator = "MON"
+						}
+						requested_factories = 1
+						progress = 0.1
+						efficiency = 50
+					}
+					add_equipment_production = {
+						equipment = {
+							type = artillery_equipment_1
+							creator = "MON"
+						}
+						requested_factories = 1
+						progress = 0.1
+						efficiency = 50
+					}
+					if = {
+						limit = { has_dlc = "By Blood Alone" }
+						add_equipment_production = {
+							equipment = {
+								type = small_plane_airframe_1
+								creator = "MON"
+								version_name = "TIE Fighter"
+							}
+							requested_factories = 1
+							progress = 0.1
+							efficiency = 50
+						}
+					}
+					add_equipment_production = {
+						equipment = {
+							type = motorized_equipment_0
+							creator = "MON"
+						}
+						requested_factories = 1
+						progress = 0.1
+						efficiency = 50
+					}
+				}
+			}
+			if = {
+				limit = { country_exists = MUN }
+				MUN = {
+					add_equipment_production = {
+						equipment = {
+							type = infantry_equipment_0
+							creator = "MUN"
+						}
+						requested_factories = 1
+						progress = 0.1
+						efficiency = 50
+					}
+				}
+			}
+			if = {
+				limit = { country_exists = ORA }
+				ORA = {
+					add_equipment_production = {
+						equipment = {
+							type = infantry_equipment_0
+							creator = "ORA"
+						}
+						requested_factories = 4
+						progress = 0.1
+						efficiency = 50
+					}
+					add_equipment_production = {
+						equipment = {
+							type = support_equipment_1
+							creator = "ORA"
+						}
+						requested_factories = 1
+						progress = 0.1
+						efficiency = 50
+					}
+					add_equipment_production = {
+						equipment = {
+							type = artillery_equipment_1
+							creator = "ORA"
+						}
+						requested_factories = 2
+						progress = 0.1
+						efficiency = 50
+					}
+					if = {
+						limit = { has_dlc = "By Blood Alone" }
+						add_equipment_production = {
+							equipment = {
+								type = small_plane_airframe_1
+								creator = "ORA"
+								version_name = "TIE Fighter"
+							}
+							requested_factories = 2
+							progress = 0.1
+							efficiency = 50
+						}
+					}
+					else = {
+						add_equipment_production = {
+							equipment = {
+								type = fighter_equipment_2
+								creator = "ORA"
+							}
+							requested_factories = 2
+							progress = 0.1
+							efficiency = 50
+						}
+					}
+					add_equipment_production = {
+						equipment = {
+							type = motorized_equipment_0
+							creator = "ORA"
+						}
+						requested_factories = 1
+						progress = 0.1
+						efficiency = 50
+					}
+					add_equipment_production = {
+						equipment = {
+							type = anti_air_equipment_1
+							creator = "ORA"
+						}
+						requested_factories = 1
+						progress = 0.1
+						efficiency = 50
+					}
+					if = {
+						limit = { has_dlc = "Man the Guns" }
+						add_equipment_production = {
+							equipment = {
+								type = ship_hull_light_2
+								creator = "ORA"
+								version_name = "Broadside Class"
+							}
+							requested_factories = 5
+							progress = 0.1
+							amount = 10
+						}
+						add_equipment_production = {
+							equipment = {
+								type = ship_hull_cruiser_2
+								creator = "ORA"
+								version_name = "Arquitens Class"
+							}
+							requested_factories = 5
+							progress = 0.1
+							amount = 5
+						}
+						add_equipment_production = {
+							equipment = {
+								type = ship_hull_light_2
+								creator = "ORA"
+								version_name = "Broadside Class"
+							}
+							requested_factories = 4
+							progress = 0.1
+							amount = 10
+						}
+					}
+					add_equipment_production = {
+						equipment = {
+							type = convoy_1
+							creator = "ORA"
+						}
+						requested_factories = 2
+						progress = 0.1
+						efficiency = 50
+					}
+				}
+			}
+			if = {
+				limit = { country_exists = PAN }
+				PAN = {
+					add_equipment_production = {
+						equipment = {
+							type = infantry_equipment_0
+							creator = "PAN"
+						}
+						requested_factories = 1
+						progress = 0.1
+						efficiency = 50
+					}
+				}
+			}
+			if = {
+				limit = { country_exists = PAR }
+				PAR = {
+					add_equipment_production = {
+						equipment = {
+							type = support_equipment_1
+							creator = "PAR"
+						}
+						requested_factories = 1
+						progress = 0.1
+						efficiency = 50
+					}
+					add_equipment_production = {
+						equipment = {
+							type = artillery_equipment_1
+							creator = "PAR"
+						}
+						requested_factories = 1
+						progress = 0.1
+						efficiency = 50
+					}
+					if = {
+						limit = { has_dlc = "By Blood Alone" }
+						add_equipment_production = {
+							equipment = {
+								type = small_plane_airframe_1
+								creator = "PAR"
+								version_name = "A-wing"
+							}
+							requested_factories = 1
+							progress = 0.1
+							efficiency = 50
+						}
+					}
+					else = {
+						add_equipment_production = {
+							equipment = {
+								type = fighter_equipment_1
+								creator = "PAR"
+							}
+							requested_factories = 1
+							progress = 0.1
+							efficiency = 50
+						}
+					}
+					add_equipment_production = {
+						equipment = {
+							type = convoy_1
+							creator = "PAR"
+						}
+						requested_factories = 1
+						progress = 0.1
+						efficiency = 50
+					}
+				}
+			}
+			if = {
+				limit = { country_exists = PRE }
+				PRE = {
+					add_equipment_production = {
+						equipment = {
+							type = infantry_equipment_0
+							creator = "PRE"
+						}
+						requested_factories = 1
+						progress = 0.1
+						efficiency = 50
+					}
+				}
+			}
+			if = {
+				limit = { country_exists = PYK }
+				PYK = {
+					add_equipment_production = {
+						equipment = {
+							type = artillery_equipment_1
+							creator = "PYK"
+						}
+						requested_factories = 1
+						progress = 0.1
+						efficiency = 50
+					}
+					add_equipment_production = {
+						equipment = {
+							type = motorized_equipment_0
+							creator = "PYK"
+						}
+						requested_factories = 1
+						progress = 0.1
+						efficiency = 50
+					}
+				}
+			}
+			if = {
+				limit = { country_exists = RYL }
+				RYL = {
+					add_equipment_production = {
+						equipment = {
+							type = support_equipment_1
+							creator = "RYL"
+						}
+						requested_factories = 1
+						progress = 0.1
+						efficiency = 50
+					}
+					add_equipment_production = {
+						equipment = {
+							type = convoy_1
+							creator = "RYL"
+						}
+						requested_factories = 2
+						progress = 0.1
+						efficiency = 50
+					}
+				}
+			}
+			if = {
+				limit = { country_exists = SCA }
+				SCA = {
+					add_equipment_production = {
+						equipment = {
+							type = infantry_equipment_1
+							creator = "SCA"
+						}
+						requested_factories = 1
+						progress = 0.1
+						efficiency = 50
+					}
+					if = {
+						limit = { has_dlc = "Man the Guns" }
+						add_equipment_production = {
+							equipment = {
+								type = ship_hull_cruiser_1
+								creator = "SCA"
+								version_name = "Carrack Class"
+							}
+							requested_factories = 2
+							progress = 0.1
+							amount = 5
+						}
+					}
+				}
+			}
+			if = {
+				limit = { country_exists = SER }
+				SER = {
+					add_equipment_production = {
+						equipment = {
+							type = infantry_equipment_1
+							creator = "SER"
+						}
+						requested_factories = 1
+						progress = 0.1
+						efficiency = 50
+					}
+				}
+			}
+			if = {
+				limit = { country_exists = SHA }
+				SHA = {
+					add_equipment_production = {
+						equipment = {
+							type = infantry_equipment_0
+							creator = "SHA"
+						}
+						requested_factories = 1
+						progress = 0.1
+						efficiency = 50
+					}
+					add_equipment_production = {
+						equipment = {
+							type = convoy_1
+							creator = "SHA"
+						}
+						requested_factories = 1
+						progress = 0.1
+						efficiency = 50
+					}
+				}
+			}
+			if = {
+				limit = { country_exists = SHU }
+				SHU = {
+					add_equipment_production = {
+						equipment = {
+							type = infantry_equipment_0
+							creator = "SHU"
+						}
+						requested_factories = 1
+						progress = 0.1
+						efficiency = 50
+					}
+					add_equipment_production = {
+						equipment = {
+							type = support_equipment_1
+							creator = "SHU"
+						}
+						requested_factories = 1
+						progress = 0.1
+						efficiency = 50
+					}
+				}
+			}
+			if = {
+				limit = { country_exists = SPE }
+				SPE = {
+					add_equipment_production = {
+						equipment = {
+							type = infantry_equipment_1
+							creator = "SPE"
+						}
+						requested_factories = 1
+						progress = 0.1
+						efficiency = 50
+					}
+				}
+			}
+			if = {
+				limit = { country_exists = SUL }
+				SUL = {
+					add_equipment_production = {
+						equipment = {
+							type = artillery_equipment_1
+							creator = "SUL"
+						}
+						requested_factories = 3
+						progress = 0.1
+						efficiency = 50
+					}
+					if = {
+						limit = { has_dlc = "By Blood Alone" }
+						add_equipment_production = {
+							equipment = {
+								type = small_plane_airframe_1
+								creator = "SUL"
+								version_name = "TIE Fighter"
+							}
+							requested_factories = 3
+							progress = 0.1
+							efficiency = 50
+						}
+					}
+					add_equipment_production = {
+						equipment = {
+							type = motorized_equipment_0
+							creator = "SUL"
+						}
+						requested_factories = 1
+						progress = 0.1
+						efficiency = 50
+					}
+					add_equipment_production = {
+						equipment = {
+							type = anti_air_equipment_1
+							creator = "SUL"
+						}
+						requested_factories = 1
+						progress = 0.1
+						efficiency = 50
+					}
+				}
+			}
+			if = {
+				limit = { country_exists = TIB }
+				TIB = {
+					if = {
+						limit = { has_dlc = "Man the Guns" }
+						add_equipment_production = {
+							equipment = {
+								type = ship_hull_cruiser_2
+								creator = "TIB"
+								version_name = "Marsheem Class"
+							}
+							requested_factories = 2
+							progress = 0.1
+							amount = 5
+						}
+					}
+					add_equipment_production = {
+						equipment = {
+							type = convoy_1
+							creator = "TIB"
+						}
+						requested_factories = 1
+						progress = 0.1
+						efficiency = 50
+					}
+				}
+			}
+			if = {
+				limit = { country_exists = TOY }
+				TOY = {
+					add_equipment_production = {
+						equipment = {
+							type = infantry_equipment_0
+							creator = "TOY"
+						}
+						requested_factories = 1
+						progress = 0.1
+						efficiency = 50
+					}
+				}
+			}
+			if = {
+				limit = { country_exists = UMB }
+				UMB = {
+					add_equipment_production = {
+						equipment = {
+							type = artillery_equipment_1
+							creator = "UMB"
+						}
+						requested_factories = 1
+						progress = 0.1
+						efficiency = 50
+					}
+					add_equipment_production = {
+						equipment = {
+							type = convoy_1
+							creator = "UMB"
+						}
+						requested_factories = 2
+						progress = 0.1
+						efficiency = 50
+					}
+				}
+			}
+			if = {
+				limit = { country_exists = UTA }
+				UTA = {
+					add_equipment_production = {
+						equipment = {
+							type = infantry_equipment_0
+							creator = "UTA"
+						}
+						requested_factories = 1
+						progress = 0.1
+						efficiency = 50
+					}
+				}
+			}
+			if = {
+				limit = { country_exists = WIL }
+				WIL = {
+					add_equipment_production = {
+						equipment = {
+							type = infantry_equipment_0
+							creator = "WIL"
+						}
+						requested_factories = 3
+						progress = 0.1
+						efficiency = 50
+					}
+					add_equipment_production = {
+						equipment = {
+							type = support_equipment_1
+							creator = "WIL"
+						}
+						requested_factories = 1
+						progress = 0.1
+						efficiency = 50
+					}
+					add_equipment_production = {
+						equipment = {
+							type = artillery_equipment_1
+							creator = "WIL"
+						}
+						requested_factories = 1
+						progress = 0.1
+						efficiency = 50
+					}
+					if = {
+						limit = { has_dlc = "By Blood Alone" }
+						add_equipment_production = {
+							equipment = {
+								type = small_plane_airframe_1
+								creator = "WIL"
+								version_name = "TIE Fighter"
+							}
+							requested_factories = 1
+							progress = 0.1
+							efficiency = 50
+						}
+					}
+					if = {
+						limit = { has_dlc = "Man the Guns" }
+						add_equipment_production = {
+							equipment = {
+								type = ship_hull_cruiser_2
+								creator = "WIL"
+								version_name = "Arquitens Class"
+							}
+							requested_factories = 2
+							progress = 0.1
+							amount = 5
+						}
+					}
+					add_equipment_production = {
+						equipment = {
+							type = convoy_1
+							creator = "WIL"
+						}
+						requested_factories = 1
+						progress = 0.1
+						efficiency = 50
+					}
+				}
+			}
+			if = {
+				limit = { country_exists = YIN }
+				YIN = {
+					add_equipment_production = {
+						equipment = {
+							type = infantry_equipment_0
+							creator = "YIN"
+						}
+						requested_factories = 1
+						progress = 0.1
+						efficiency = 50
+					}
+				}
+			}
+		}
+	}
+}
