@@ -7,7 +7,7 @@ characters = {
 			traits = { phantom_apprentice }
 		}
 		field_marshal = {
-			traits = { land_clonewars_veteran trait_reckless aggressive_assaulter sith darksaber }
+			traits = { land_clonewars_veteran trait_reckless aggressive_assaulter former_sith darksaber }
 			skill = 3
 			attack_skill = 6
 			defense_skill = 2
