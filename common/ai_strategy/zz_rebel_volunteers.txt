@@ -477,3 +477,35 @@ REB_volunteers_to_ALD = {
 		value = 150
 	}
 }
+
+# cla Kryze: so quando ele esta em guerra
+REB_volunteers_to_KLV = {
+	allowed = {
+		OR = {
+			original_tag = KOT
+			original_tag = PAR
+			original_tag = ALD
+		}
+	}
+	enable = {
+		country_exists = KLV
+		KLV = {
+			has_war = yes
+			NOT = { has_government = imperial }
+		}
+		NOT = { has_war_with = KLV }
+		NOT = { has_government = imperial }
+	}
+	abort_when_not_enabled = yes
+
+	ai_strategy = {
+		type = send_volunteers_desire
+		id = KLV
+		value = 400
+	}
+	ai_strategy = {
+		type = support
+		id = KLV
+		value = 150
+	}
+}
