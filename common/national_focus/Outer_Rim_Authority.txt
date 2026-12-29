@@ -928,6 +928,10 @@ focus = {
 				tooltip = ORA_needs_no_lost_planet_tt
 				NOT = { ORA_any_morale_planet_lost = yes }
 			}
+			custom_trigger_tooltip = {
+				tooltip = ORA_needs_no_planet_at_war_tt
+				NOT = { ORA_any_morale_planet_at_war = yes }
+			}
 		}
 		completion_reward = {
 			add_political_power = 150

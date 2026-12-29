@@ -483,3 +483,16 @@ country_event = {
 
 	option = { name = moncal.34.a }
 }
+
+country_event = {
+	id = moncal.35
+	title = moncal.35.t
+	desc = moncal.35.d
+	picture = GFX_report_event_generic_isd
+	is_triggered_only = yes
+
+	option = {
+		name = moncal.35.a
+		add_war_support = 0.05
+	}
+}

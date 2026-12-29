@@ -40,3 +40,43 @@ ORA_any_morale_planet_lost = {
 		}
 	}
 }
+
+# ha luta em um desses planetas, mesmo que ele ainda seja nosso
+# Tropa inimiga em qualquer estado do planeta, guerra civil ou a revolta local
+ORA_any_morale_planet_at_war = {
+	OR = {
+		MON = {
+			exists = yes
+			OR = {
+				has_war_with = MNR
+				any_enemy_country = { any_controlled_state = { is_core_of = MON } }
+			}
+		}
+		KAE = {
+			exists = yes
+			OR = {
+				has_war_with = KAR
+				any_enemy_country = { any_controlled_state = { is_core_of = KAE } }
+			}
+		}
+		MDP = {
+			exists = yes
+			OR = {
+				has_civil_war = yes
+				any_enemy_country = {
+					OR = {
+						MANDO_is_mandalorian_splinter_tag = yes
+						any_controlled_state = { is_core_of = MDP }
+					}
+				}
+			}
+		}
+		KAM = {
+			exists = yes
+			OR = {
+				has_civil_war = yes
+				any_enemy_country = { any_controlled_state = { is_core_of = KAM } }
+			}
+		}
+	}
+}

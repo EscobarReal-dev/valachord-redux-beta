@@ -14,6 +14,41 @@ on_actions = {
 				}
 				set_variable = { ORA_dac_stage = 0 }
 			}
+			if = {
+				limit = {
+					has_country_flag = ORA_intervened_in_mon_cala
+					NOT = { has_war_with = MNR }
+				}
+				clr_country_flag = ORA_intervened_in_mon_cala
+			}
+		}
+	}
+	# a Outer Rim interveio e a revolta capitulou: Mon Cala inteira volta para a MON, sem conferencia de paz
+	on_capitulation_immediate = {
+		effect = {
+			if = {
+				limit = {
+					ROOT = {
+						tag = MNR
+						has_war_with = MON
+						has_war_with = ORA
+					}
+					ORA = { has_country_flag = ORA_intervened_in_mon_cala }
+				}
+				MON = {
+					annex_country = {
+						target = MNR
+						transfer_troops = no
+					}
+					every_owned_state = {
+						limit = {
+							is_core_of = MON
+							NOT = { is_controlled_by = MON }
+						}
+						set_state_controller_to = MON
+					}
+				}
+			}
 		}
 	}
 	# o bloqueio so dura enquanto a guerra acontece

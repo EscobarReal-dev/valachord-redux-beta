@@ -205,4 +205,35 @@ ORA_mon_cala_category = {
 			hidden_effect = { set_variable = { ORA_dac_stage = 6 } }
 		}
 	}
+	# fora das etapas: aparece quando a guerra civil passa de um ano
+	ORA_dac_intervene = {
+		icon = generic_prepare_civil_war
+		allowed = { original_tag = ORA }
+		visible = {
+			NOT = { has_war_with = MNR }
+			OR = {
+				AND = {
+					has_global_flag = { flag = mon_cala_uprising days > 364 }
+					MON = { NOT = { has_country_flag = MON_uprising_won } }
+				}
+				MON = { has_country_flag = { flag = MON_second_war days > 364 } }
+			}
+		}
+		cost = 100
+		fire_only_once = no
+		ai_will_do = {
+			base = 50
+		}
+		complete_effect = {
+			custom_effect_tooltip = ORA_dac_intervene_tt
+			set_country_flag = ORA_intervened_in_mon_cala
+			add_to_war = {
+				targeted_alliance = MON
+				enemy = MNR
+				hostility_reason = asked_to_join
+				single_target_only = yes
+			}
+			hidden_effect = { MNR = { country_event = { id = moncal.35 } } }
+		}
+	}
 }

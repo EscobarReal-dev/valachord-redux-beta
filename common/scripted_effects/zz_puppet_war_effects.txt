@@ -275,6 +275,17 @@ puppet_war_treaty_kashyyyk = {
 
 # tratado: a revolta fica com Mon Calamari inteira e a MON imperial deixa de existir
 puppet_war_treaty_mon_cala = {
+	# a Outer Rim interveio (ORA_dac_intervene): sai da guerra junto
+	if = {
+		limit = {
+			country_exists = ORA
+			ORA = {
+				has_country_flag = ORA_intervened_in_mon_cala
+				has_war_with = MNR
+			}
+		}
+		ORA = { white_peace = MNR }
+	}
 	MNR = {
 		annex_country = {
 			target = MON
