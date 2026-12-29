@@ -1,0 +1,24 @@
+# Lothal tomada por um inimigo do Imperio: o Grande Inquisidor morre (so depois do Project Harvester)
+# ROOT = novo controlador, FROM = antigo, FROM.FROM = estado
+on_actions = {
+	on_state_control_changed = {
+		effect = {
+			if = {
+				limit = {
+					FROM.FROM = { state = 1 }
+					has_war_with = EMP
+					FROM = { NOT = { has_war_with = EMP } }
+					EMP = {
+						has_completed_focus = EMP_results_of_project_harvester
+						has_character = EMP_grand_inquisitor
+						NOT = { has_country_flag = EMP_grand_inquisitor_dead }
+					}
+				}
+				EMP = {
+					set_country_flag = EMP_grand_inquisitor_dead
+					country_event = { id = inquisitors.1 }
+				}
+			}
+		}
+	}
+}

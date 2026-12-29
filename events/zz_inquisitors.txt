@@ -1,0 +1,20 @@
+add_namespace = inquisitors
+
+# Lothal caiu: morte do Grande Inquisidor
+country_event = {
+	id = inquisitors.1
+	title = inquisitors.1.t
+	desc = inquisitors.1.d
+	picture = GFX_report_event_generic_two_imperials
+
+	fire_only_once = yes
+	is_triggered_only = yes
+
+	option = {
+		name = inquisitors.1.a
+		custom_effect_tooltip = EMP_grand_inquisitor_dies_tt
+		hidden_effect = {
+			retire_character = EMP_grand_inquisitor
+		}
+	}
+}
