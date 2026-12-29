@@ -7,11 +7,11 @@ characters = {
 		}
 		field_marshal = {
 			traits = { land_clonewars_vet war_hero trait_reckless }
-			skill = 2
-			attack_skill = 3
-			defense_skill = 2
-			planning_skill = 2
-			logistics_skill = 1
+			skill = 5
+			attack_skill = 5
+			defense_skill = 4
+			planning_skill = 4
+			logistics_skill = 3
 		}
 		advisor = {
 			slot = army_chief
