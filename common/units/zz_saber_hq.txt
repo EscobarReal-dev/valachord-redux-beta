@@ -37,11 +37,11 @@ sub_units = {
 		maximum_speed = 0.5
 
 		# multiplicam o que vem da arma de infantaria
-		soft_attack = 29
-		hard_attack = 99
+		soft_attack = 19
+		hard_attack = 65.67
 		ap_attack = 19
-		defense = 19
-		breakthrough = 119
+		defense = 12.33
+		breakthrough = 79
 
 		#Misc Abilities
 		weight = 0.5
