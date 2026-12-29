@@ -6,7 +6,7 @@ characters = {
 			desc = "POLITICS_TARFFUL_DESC"
 		}
 		field_marshal = {
-			traits = { land_clonewars_vet war_hero trait_reckless }
+			traits = { land_clonewars_veteran war_hero trait_reckless }
 			skill = 5
 			attack_skill = 5
 			defense_skill = 4
