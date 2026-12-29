@@ -361,8 +361,8 @@ leader_traits = {
 		trait_type = personality_trait
 		
 		modifier = {
-			modifier_army_sub_unit_hq_saber_attack_factor = 0.5
-			modifier_army_sub_unit_hq_saber_defence_factor = 0.25
+			modifier_army_sub_unit_hq_saber_attack_factor = 1.0
+			modifier_army_sub_unit_hq_saber_defence_factor = 0.5
 			sickness_chance = -0.15
 			wounded_chance_factor = -0.15
 		}
@@ -379,8 +379,8 @@ leader_traits = {
 		trait_type = personality_trait
 		
 		modifier = {
-			modifier_army_sub_unit_hq_saber_attack_factor = 1.0
-			modifier_army_sub_unit_hq_saber_defence_factor = 0.5
+			modifier_army_sub_unit_hq_saber_attack_factor = 2.0
+			modifier_army_sub_unit_hq_saber_defence_factor = 1.0
 			sickness_chance = -0.2
 			wounded_chance_factor = -0.2
 			max_commander_army_size = 2		
@@ -399,8 +399,8 @@ leader_traits = {
 		trait_type = personality_trait
 		
 		modifier = {
-			modifier_army_sub_unit_hq_saber_attack_factor = 2.0
-			modifier_army_sub_unit_hq_saber_defence_factor = 1.0
+			modifier_army_sub_unit_hq_saber_attack_factor = 4.0
+			modifier_army_sub_unit_hq_saber_defence_factor = 2.0
 			sickness_chance = -0.5
 			wounded_chance_factor = -0.5
 			max_commander_army_size = 6		
@@ -419,8 +419,8 @@ leader_traits = {
 		trait_type = personality_trait
 		
 		modifier = {
-			modifier_army_sub_unit_hq_saber_attack_factor = 3.0
-			modifier_army_sub_unit_hq_saber_defence_factor = 1.5
+			modifier_army_sub_unit_hq_saber_attack_factor = 6.0
+			modifier_army_sub_unit_hq_saber_defence_factor = 3.0
 			sickness_chance = -1
 			wounded_chance_factor = -1
 			max_commander_army_size = 11		
@@ -1290,8 +1290,8 @@ leader_traits = {
 		trait_type = personality_trait
 		
 		modifier = {
-			modifier_army_sub_unit_hq_saber_attack_factor = 3.0
-			modifier_army_sub_unit_hq_saber_defence_factor = 1.5
+			modifier_army_sub_unit_hq_saber_attack_factor = 5.0
+			modifier_army_sub_unit_hq_saber_defence_factor = 2.5
 			sickness_chance = -1
 			wounded_chance_factor = -0.5
 		}
@@ -1467,8 +1467,8 @@ leader_traits = {
 		trait_type = personality_trait
 		
 		modifier = {
-			modifier_army_sub_unit_hq_saber_attack_factor = 3.0
-			modifier_army_sub_unit_hq_saber_defence_factor = 1.5
+			modifier_army_sub_unit_hq_saber_attack_factor = 6.0
+			modifier_army_sub_unit_hq_saber_defence_factor = 3.0
 			sickness_chance = -0.1
 			wounded_chance_factor = -0.1
 		}
@@ -1489,8 +1489,8 @@ leader_traits = {
 		trait_type = personality_trait
 		
 		modifier = {
-			modifier_army_sub_unit_hq_saber_attack_factor = 2.0
-			modifier_army_sub_unit_hq_saber_defence_factor = 1.0
+			modifier_army_sub_unit_hq_saber_attack_factor = 3.0
+			modifier_army_sub_unit_hq_saber_defence_factor = 1.5
 			army_morale_factor = 0.3
 			army_infantry_attack_factor = 0.2
 			army_infantry_defence_factor = 0.2
@@ -1509,8 +1509,8 @@ leader_traits = {
 		trait_type = personality_trait
 		
 		modifier = {
-			modifier_army_sub_unit_hq_saber_attack_factor = 2.0
-			modifier_army_sub_unit_hq_saber_defence_factor = 1.0
+			modifier_army_sub_unit_hq_saber_attack_factor = 3.0
+			modifier_army_sub_unit_hq_saber_defence_factor = 1.5
 			army_morale_factor = 0.3
 			army_infantry_attack_factor = 0.2
 			army_infantry_defence_factor = 0.2
@@ -1529,8 +1529,8 @@ leader_traits = {
 		trait_type = personality_trait
 		
 		modifier = {
-			modifier_army_sub_unit_hq_saber_attack_factor = 2.0
-			modifier_army_sub_unit_hq_saber_defence_factor = 1.0
+			modifier_army_sub_unit_hq_saber_attack_factor = 3.0
+			modifier_army_sub_unit_hq_saber_defence_factor = 1.5
 			army_morale_factor = 0.3
 			army_infantry_attack_factor = 0.2
 			army_infantry_defence_factor = 0.2
@@ -1549,8 +1549,8 @@ leader_traits = {
 		trait_type = personality_trait
 		
 		modifier = {
-			modifier_army_sub_unit_hq_saber_attack_factor = 2.0
-			modifier_army_sub_unit_hq_saber_defence_factor = 1.0
+			modifier_army_sub_unit_hq_saber_attack_factor = 3.0
+			modifier_army_sub_unit_hq_saber_defence_factor = 1.5
 			army_morale_factor = 0.3
 			army_infantry_attack_factor = 0.2
 			army_infantry_defence_factor = 0.2
@@ -1569,8 +1569,8 @@ leader_traits = {
 		trait_type = personality_trait
 		
 		modifier = {
-			modifier_army_sub_unit_hq_saber_attack_factor = 2.0
-			modifier_army_sub_unit_hq_saber_defence_factor = 1.0
+			modifier_army_sub_unit_hq_saber_attack_factor = 3.0
+			modifier_army_sub_unit_hq_saber_defence_factor = 1.5
 			army_morale_factor = 0.3
 			army_infantry_attack_factor = 0.2
 			army_infantry_defence_factor = 0.2
@@ -1589,8 +1589,8 @@ leader_traits = {
 		trait_type = personality_trait
 		
 		modifier = {
-			modifier_army_sub_unit_hq_saber_attack_factor = 2.0
-			modifier_army_sub_unit_hq_saber_defence_factor = 1.0
+			modifier_army_sub_unit_hq_saber_attack_factor = 3.0
+			modifier_army_sub_unit_hq_saber_defence_factor = 1.5
 			army_morale_factor = 0.3
 			army_infantry_attack_factor = 0.2
 			army_infantry_defence_factor = 0.2
