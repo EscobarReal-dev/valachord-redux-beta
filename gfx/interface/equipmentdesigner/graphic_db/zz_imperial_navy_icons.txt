@@ -1,0 +1,167 @@
+# naves dos paises imperiais no designer (o ultimo icone de cada lista aparece primeiro)
+default = {
+	ship_hull_light_4 = {
+		pool = {
+			icons_weight = 5001.2
+			models_weight = 0.1
+			cultures = { imperial_gfx }
+			icons = {
+				GFX_imperial_2d_early_ship_hull_light_medium
+				GFX_imperial_2d_basic_ship_hull_light_medium
+				GFX_imperial_2d_improved_ship_hull_light_medium
+				GFX_imperial_2d_advanced_ship_hull_light_medium
+			}
+			models = {
+				destroyer_entity
+			}
+		}
+	}
+	ship_hull_heavy_1 = {
+		pool = {
+			icons_weight = 5001.2
+			models_weight = 0.1
+			cultures = { imperial_gfx }
+			icons = {
+				GFX_imperial_2d_early_ship_hull_heavy_medium
+			}
+			models = {
+			}
+		}
+	}
+	ship_hull_heavy_2 = {
+		pool = {
+			icons_weight = 5001.2
+			models_weight = 0.1
+			cultures = { imperial_gfx }
+			icons = {
+				GFX_imperial_2d_early_ship_hull_heavy_medium
+				GFX_imperial_2d_basic_ship_hull_heavy_medium
+			}
+			models = {
+			}
+		}
+	}
+	ship_hull_heavy_3 = {
+		pool = {
+			icons_weight = 5001.2
+			models_weight = 0.1
+			cultures = { imperial_gfx }
+			icons = {
+				GFX_imperial_2d_early_ship_hull_heavy_medium
+				GFX_imperial_2d_basic_ship_hull_heavy_medium
+				GFX_imperial_2d_improved_ship_hull_heavy_medium
+			}
+			models = {
+			}
+		}
+	}
+	ship_hull_heavy_4 = {
+		pool = {
+			icons_weight = 5001.2
+			models_weight = 0.1
+			cultures = { imperial_gfx }
+			icons = {
+				GFX_imperial_2d_early_ship_hull_heavy_medium
+				GFX_imperial_2d_basic_ship_hull_heavy_medium
+				GFX_imperial_2d_improved_ship_hull_heavy_medium
+				GFX_imperial_2d_advanced_ship_hull_heavy_medium
+			}
+			models = {
+			}
+		}
+	}
+	ship_hull_super_heavy_1 = {
+		pool = {
+			icons_weight = 5500
+			models_weight = 5500
+			cultures = { imperial_gfx }
+			icons = {
+				GFX_imperial_2d_ship_hull_super_heavy_medium
+			}
+			models = {
+				super_heavy_battleship_entity
+			}
+		}
+	}
+}
+
+# Mon Cala imperial: a cultura 3D dela e a galactica, por isso vai pela tag
+MON = {
+	ship_hull_light_4 = {
+		pool = {
+			icons_weight = 5001.2
+			models_weight = 0.1
+			icons = {
+				GFX_imperial_2d_early_ship_hull_light_medium
+				GFX_imperial_2d_basic_ship_hull_light_medium
+				GFX_imperial_2d_improved_ship_hull_light_medium
+				GFX_imperial_2d_advanced_ship_hull_light_medium
+			}
+			models = {
+				destroyer_entity
+			}
+		}
+	}
+	ship_hull_heavy_1 = {
+		pool = {
+			icons_weight = 5001.2
+			models_weight = 0.1
+			icons = {
+				GFX_imperial_2d_early_ship_hull_heavy_medium
+			}
+			models = {
+			}
+		}
+	}
+	ship_hull_heavy_2 = {
+		pool = {
+			icons_weight = 5001.2
+			models_weight = 0.1
+			icons = {
+				GFX_imperial_2d_early_ship_hull_heavy_medium
+				GFX_imperial_2d_basic_ship_hull_heavy_medium
+			}
+			models = {
+			}
+		}
+	}
+	ship_hull_heavy_3 = {
+		pool = {
+			icons_weight = 5001.2
+			models_weight = 0.1
+			icons = {
+				GFX_imperial_2d_early_ship_hull_heavy_medium
+				GFX_imperial_2d_basic_ship_hull_heavy_medium
+				GFX_imperial_2d_improved_ship_hull_heavy_medium
+			}
+			models = {
+			}
+		}
+	}
+	ship_hull_heavy_4 = {
+		pool = {
+			icons_weight = 5001.2
+			models_weight = 0.1
+			icons = {
+				GFX_imperial_2d_early_ship_hull_heavy_medium
+				GFX_imperial_2d_basic_ship_hull_heavy_medium
+				GFX_imperial_2d_improved_ship_hull_heavy_medium
+				GFX_imperial_2d_advanced_ship_hull_heavy_medium
+			}
+			models = {
+			}
+		}
+	}
+	ship_hull_super_heavy_1 = {
+		pool = {
+			icons_weight = 5500
+			models_weight = 5500
+			icons = {
+				GFX_imperial_2d_ship_hull_super_heavy_medium
+			}
+			models = {
+				super_heavy_battleship_entity
+			}
+		}
+	}
+}
