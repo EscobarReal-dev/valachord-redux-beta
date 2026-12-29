@@ -1,17 +1,13 @@
 on_actions = {
-	# a guerra dos Wookiees acabou: a ajuda termina e as etapas recomecam
+	# a guerra dos Wookiees acabou: o bonus de voluntarios termina
 	on_daily_KOT = {
 		effect = {
 			if = {
 				limit = {
-					check_variable = { KAR_aid_stage > 0 }
+					has_idea = REB_volunteers_for_kashyyyk
 					NOT = { KAR_fights_the_empire = yes }
 				}
-				set_variable = { KAR_aid_stage = 0 }
-				if = {
-					limit = { has_idea = REB_volunteers_for_kashyyyk }
-					remove_ideas = REB_volunteers_for_kashyyyk
-				}
+				remove_ideas = REB_volunteers_for_kashyyyk
 			}
 		}
 	}
@@ -19,14 +15,10 @@ on_actions = {
 		effect = {
 			if = {
 				limit = {
-					check_variable = { KAR_aid_stage > 0 }
+					has_idea = REB_volunteers_for_kashyyyk
 					NOT = { KAR_fights_the_empire = yes }
 				}
-				set_variable = { KAR_aid_stage = 0 }
-				if = {
-					limit = { has_idea = REB_volunteers_for_kashyyyk }
-					remove_ideas = REB_volunteers_for_kashyyyk
-				}
+				remove_ideas = REB_volunteers_for_kashyyyk
 			}
 		}
 	}
@@ -34,14 +26,10 @@ on_actions = {
 		effect = {
 			if = {
 				limit = {
-					check_variable = { KAR_aid_stage > 0 }
+					has_idea = REB_volunteers_for_kashyyyk
 					NOT = { KAR_fights_the_empire = yes }
 				}
-				set_variable = { KAR_aid_stage = 0 }
-				if = {
-					limit = { has_idea = REB_volunteers_for_kashyyyk }
-					remove_ideas = REB_volunteers_for_kashyyyk
-				}
+				remove_ideas = REB_volunteers_for_kashyyyk
 			}
 		}
 	}

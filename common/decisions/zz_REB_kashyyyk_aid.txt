@@ -1,13 +1,18 @@
-# Kota, Saw e Alderaan ajudam os Wookiees. Cada etapa libera a seguinte (variavel KAR_aid_stage, em quem ajuda)
+# Kota, Saw e Alderaan ajudam os Wookiees: as mesmas 4 decisoes para os tres, sem etapas
 REB_kashyyyk_aid_category = {
-	REB_arm_the_wookiees = {
+	REB_send_weapons_to_kashyyyk = {
 		icon = generic_army_support
-		allowed = { OR = { original_tag = KOT original_tag = PAR original_tag = ALD } }
-		visible = { check_variable = { KAR_aid_stage = 0 } }
-		available = {
-			has_equipment = { infantry_equipment > 749 }
+		allowed = {
+			OR = {
+				original_tag = KOT
+				original_tag = PAR
+				original_tag = ALD
+			}
 		}
+		available = { has_equipment = { infantry_equipment > 749 } }
 		cost = 25
+		fire_only_once = no
+		days_re_enable = 90
 		days_remove = 14
 		cancel_trigger = { NOT = { KAR_fights_the_empire = yes } }
 		ai_will_do = { base = 100 }
@@ -17,102 +22,75 @@ REB_kashyyyk_aid_category = {
 				amount = 500
 				target = KAR
 			}
-			hidden_effect = { set_variable = { KAR_aid_stage = 1 } }
 		}
 	}
-	REB_volunteers_to_kashyyyk = {
-		icon = generic_rebel_helm
-		allowed = { OR = { original_tag = KOT original_tag = PAR original_tag = ALD } }
-		visible = { check_variable = { KAR_aid_stage = 1 } }
-		cost = 35
-		days_remove = 14
-		cancel_trigger = { NOT = { KAR_fights_the_empire = yes } }
-		ai_will_do = { base = 100 }
-		remove_effect = {
-			custom_effect_tooltip = REB_kashyyyk_while_war_tt
-			add_ideas = REB_volunteers_for_kashyyyk
-			hidden_effect = { set_variable = { KAR_aid_stage = 2 } }
+	REB_help_rebel_workshops = {
+		icon = generic_factory
+		allowed = {
+			OR = {
+				original_tag = KOT
+				original_tag = PAR
+				original_tag = ALD
+			}
 		}
-	}
-	KOT_wookiee_instructors = {
-		icon = generic_military
-		allowed = { original_tag = KOT }
-		visible = { check_variable = { KAR_aid_stage = 2 } }
-		cost = 40
-		days_remove = 21
+		cost = 50
+		fire_only_once = yes
+		days_remove = 45
 		cancel_trigger = { NOT = { KAR_fights_the_empire = yes } }
 		ai_will_do = { base = 100 }
 		remove_effect = {
 			KAR = {
-				add_timed_idea = {
-					idea = KAR_kota_instructors
-					days = 180
+				random_owned_controlled_state = {
+					limit = { is_core_of = KAR }
+					add_extra_state_shared_building_slots = 1
+					add_building_construction = {
+						type = arms_factory
+						level = 1
+						instant_build = yes
+					}
 				}
 			}
-			hidden_effect = { set_variable = { KAR_aid_stage = 3 } }
 		}
 	}
-	PAR_wookiee_saboteurs = {
-		icon = generic_thermal_detonator
-		allowed = { original_tag = PAR }
-		visible = { check_variable = { KAR_aid_stage = 2 } }
-		cost = 40
-		days_remove = 21
-		cancel_trigger = { NOT = { KAR_fights_the_empire = yes } }
-		ai_will_do = { base = 100 }
-		remove_effect = {
-			KAR = {
-				add_timed_idea = {
-					idea = KAR_partisan_saboteurs
-					days = 180
-				}
+	REB_send_manpower_to_kashyyyk = {
+		icon = generic_people
+		allowed = {
+			OR = {
+				original_tag = KOT
+				original_tag = PAR
+				original_tag = ALD
 			}
-			hidden_effect = { set_variable = { KAR_aid_stage = 3 } }
 		}
-	}
-	ALD_wookiee_medics = {
-		icon = generic_civil_support
-		allowed = { original_tag = ALD }
-		visible = { check_variable = { KAR_aid_stage = 2 } }
-		cost = 40
-		days_remove = 21
-		cancel_trigger = { NOT = { KAR_fights_the_empire = yes } }
-		ai_will_do = { base = 100 }
-		remove_effect = {
-			KAR = {
-				add_timed_idea = {
-					idea = KAR_alderaan_medics
-					days = 180
-				}
-			}
-			hidden_effect = { set_variable = { KAR_aid_stage = 3 } }
-		}
-	}
-	REB_supply_run_to_kashyyyk = {
-		icon = generic_army_support
-		allowed = { OR = { original_tag = KOT original_tag = PAR original_tag = ALD } }
-		visible = { check_variable = { KAR_aid_stage = 3 } }
-		available = {
-			has_equipment = { infantry_equipment > 749 }
-			has_equipment = { support_equipment > 74 }
-		}
-		cost = 30
+		available = { has_manpower > 9999 }
+		cost = 25
 		fire_only_once = no
 		days_re_enable = 90
 		days_remove = 21
 		cancel_trigger = { NOT = { KAR_fights_the_empire = yes } }
 		ai_will_do = { base = 80 }
 		remove_effect = {
-			send_equipment = {
-				equipment = infantry_equipment
-				amount = 500
-				target = KAR
+			add_manpower = -5000
+			KAR = { add_manpower = 5000 }
+		}
+	}
+	REB_volunteers_to_kashyyyk = {
+		icon = generic_rebel_helm
+		allowed = {
+			OR = {
+				original_tag = KOT
+				original_tag = PAR
+				original_tag = ALD
 			}
-			send_equipment = {
-				equipment = support_equipment
-				amount = 50
-				target = KAR
-			}
+		}
+		visible = { NOT = { has_idea = REB_volunteers_for_kashyyyk } }
+		cost = 35
+		fire_only_once = no
+		days_remove = 14
+		cancel_trigger = { NOT = { KAR_fights_the_empire = yes } }
+		ai_will_do = { base = 100 }
+		remove_effect = {
+			custom_effect_tooltip = REB_kashyyyk_while_war_tt
+			add_ideas = REB_volunteers_for_kashyyyk
 		}
 	}
 }
