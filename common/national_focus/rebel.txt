@@ -3913,19 +3913,63 @@ focus_tree = {
 		completion_reward = {
 			add_political_power = 50
 			air_experience = 50
-			ALD = {
-				add_equipment_to_stockpile = {
-					type = small_plane_airframe_2
-					variant_name = "T-65B X-WING"
-					amount = 500
-					producer = ALD
+			# Rogue Squadron pronta com o Wedge, na primeira base aerea ainda controlada: Crait, Bothawui ou Aldera
+			if = {
+				limit = { has_dlc = "By Blood Alone" }
+				custom_effect_tooltip = REB_rogue_squadron_tt
+				hidden_effect = {
+					if = {
+						limit = { ALD = { controls_state = 31 } }
+						ALD = { load_oob = "REB_rogue_squadron_31" }
+					}
+					else_if = {
+						limit = { ALD = { controls_state = 126 } }
+						ALD = { load_oob = "REB_rogue_squadron_126" }
+					}
+					else_if = {
+						limit = { ALD = { controls_state = 91 } }
+						ALD = { load_oob = "REB_rogue_squadron_91" }
+					}
+					else = {
+						ALD = {
+							add_equipment_to_stockpile = {
+								type = small_plane_airframe_2
+								variant_name = "T-65B X-WING"
+								amount = 100
+								producer = ALD
+							}
+						}
+						add_ace = {
+							name = "Wedge"
+							surname = "Antilles"
+							callsign = "Rogue Leader"
+							type = fighter_rogue_leader
+						}
+					}
+				}
+				ALD = {
+					add_equipment_to_stockpile = {
+						type = small_plane_airframe_2
+						variant_name = "T-65B X-WING"
+						amount = 400
+						producer = ALD
+					}
 				}
 			}
-			add_ace = {
-				name = "Wedge"
-				surname = "Antilles"
-				callsign = "Rogue Leader"
-				type = fighter_rogue_leader
+			else = {
+				ALD = {
+					add_equipment_to_stockpile = {
+						type = fighter_equipment_2
+						amount = 500
+						producer = ALD
+					}
+				}
+				add_ace = {
+					name = "Wedge"
+					surname = "Antilles"
+					callsign = "Rogue Leader"
+					type = fighter_rogue_leader
+				}
 			}
 			add_ace = {
 				name = "Tycho"

@@ -1,0 +1,12 @@
+air_wings = {
+	91 = {
+		small_plane_airframe_2 = { owner = "ALD" version_name = "T-65B X-WING" amount = 100 }
+		name = "Rogue Squadron"
+		ace = { # a ordem importa: o as vai para a esquadrilha logo acima
+			modifier = "fighter_rogue_leader"
+			name = "Wedge"
+			surname = "Antilles"
+			callsign = "Rogue Leader"
+		}
+	}
+}
