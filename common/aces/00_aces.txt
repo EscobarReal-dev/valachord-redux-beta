@@ -30,6 +30,17 @@ modifiers = {
 		}
 	}
 
+	# so do Wedge Antilles (foco REB_backdoor_into_incom); chance 0 = nunca sai por sorteio
+	fighter_rogue_leader = {
+		type = { fighter interceptor }
+		chance = 0
+		effect = {
+			air_attack_factor = 0.20
+			air_maximum_speed_factor = 0.25
+			air_agility_factor = 0.35
+		}
+	}
+
 	### Bombers ###
 	bomber_good = {
 		type = strategic_bomber

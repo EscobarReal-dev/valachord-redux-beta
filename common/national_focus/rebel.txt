@@ -3925,7 +3925,7 @@ focus_tree = {
 				name = "Wedge"
 				surname = "Antilles"
 				callsign = "Rogue Leader"
-				type = fighter_genius
+				type = fighter_rogue_leader
 			}
 			add_ace = {
 				name = "Tycho"
