@@ -10,7 +10,7 @@ focus_tree = {
 		}
 	}
 
-	continuous_focus_position = { x = 2150 y = 100 }
+	continuous_focus_position = { x = 2650 y = 100 }
 
 	focus = {
 		id = MON_jewel_in_chains
@@ -19,7 +19,14 @@ focus_tree = {
 		y = 0
 		cost = 8
 		search_filters = { FOCUS_FILTER_POLITICAL }
-		ai_will_do = { factor = 10 }
+		mutually_exclusive = { focus = MON_free_seas_of_dac }
+		ai_will_do = {
+			factor = 10
+			modifier = {
+				factor = 0
+				is_historical_focus_on = yes
+			}
+		}
 		completion_reward = {
 			add_political_power = 75
 		}
@@ -303,10 +310,184 @@ focus_tree = {
 		}
 	}
 
+	# caminho rebelde: prepara a revolta antes da guerra (as bandeiras sao lidas em zz_mon_cala_war_effects.txt)
+	focus = {
+		id = MON_free_seas_of_dac
+		icon = GFX_goal_liberation_mon_cala
+		x = 15
+		y = 0
+		cost = 5
+		search_filters = { FOCUS_FILTER_POLITICAL }
+		mutually_exclusive = { focus = MON_jewel_in_chains }
+		available = {
+			NOT = { has_global_flag = mon_cala_uprising }
+		}
+		ai_will_do = {
+			factor = 5
+			modifier = {
+				factor = 20
+				is_historical_focus_on = yes
+			}
+		}
+		completion_reward = {
+			add_political_power = 75
+		}
+	}
+	focus = {
+		id = MON_hidden_armories
+		icon = GFX_goal_gobi_smuggling
+		x = 13
+		y = 1
+		cost = 5
+		search_filters = { FOCUS_FILTER_WAR_SUPPORT }
+		prerequisite = { focus = MON_free_seas_of_dac }
+		available = {
+			NOT = { has_global_flag = mon_cala_uprising }
+		}
+		ai_will_do = { factor = 10 }
+		completion_reward = {
+			custom_effect_tooltip = MON_rebel_armories_tt
+			hidden_effect = { set_global_flag = MON_rebel_armories }
+		}
+	}
+	focus = {
+		id = MON_whispers_in_the_council
+		icon = GFX_goal_contacts_in_senate
+		x = 17
+		y = 1
+		cost = 5
+		search_filters = { FOCUS_FILTER_POLITICAL }
+		prerequisite = { focus = MON_free_seas_of_dac }
+		available = {
+			NOT = { has_global_flag = mon_cala_uprising }
+		}
+		ai_will_do = { factor = 10 }
+		completion_reward = {
+			add_political_power = 50
+			custom_effect_tooltip = MON_hasten_uprising_20_tt
+			hidden_effect = { MON_hasten_uprising_20 = yes }
+		}
+	}
+	focus = {
+		id = MON_shelter_the_knights
+		icon = GFX_goal_recruit_loyal_resistance_leaders
+		x = 12
+		y = 2
+		cost = 5
+		search_filters = { FOCUS_FILTER_MANPOWER }
+		prerequisite = { focus = MON_hidden_armories }
+		available = {
+			NOT = { has_global_flag = mon_cala_uprising }
+		}
+		ai_will_do = { factor = 10 }
+		completion_reward = {
+			custom_effect_tooltip = MON_rebel_knights_tt
+			hidden_effect = { set_global_flag = MON_rebel_knights }
+		}
+	}
+	focus = {
+		id = MON_forged_quotas
+		icon = GFX_goal_generic_rebel_construction
+		x = 14
+		y = 2
+		cost = 5
+		search_filters = { FOCUS_FILTER_INDUSTRY }
+		prerequisite = { focus = MON_hidden_armories }
+		available = {
+			NOT = { has_global_flag = mon_cala_uprising }
+		}
+		ai_will_do = { factor = 10 }
+		completion_reward = {
+			10 = {
+				add_extra_state_shared_building_slots = 2
+				add_building_construction = {
+					type = dockyard
+					level = 2
+					instant_build = yes
+				}
+			}
+			custom_effect_tooltip = MON_forged_quotas_tt
+		}
+	}
+	focus = {
+		id = MON_pact_with_the_quarren
+		icon = GFX_goal_rebel_support
+		x = 16
+		y = 2
+		cost = 5
+		search_filters = { FOCUS_FILTER_MANPOWER }
+		prerequisite = { focus = MON_whispers_in_the_council }
+		available = {
+			NOT = { has_global_flag = mon_cala_uprising }
+		}
+		ai_will_do = { factor = 10 }
+		completion_reward = {
+			if = {
+				limit = { has_idea = MON_quarren_feud }
+				swap_ideas = {
+					remove_idea = MON_quarren_feud
+					add_idea = MON_quarren_feud_2
+				}
+			}
+			custom_effect_tooltip = MON_rebel_quarren_tt
+			hidden_effect = { set_global_flag = MON_rebel_quarren }
+		}
+	}
+	focus = {
+		id = MON_cruisers_in_disguise
+		icon = GFX_goal_first_rebel_fleet
+		x = 18
+		y = 2
+		cost = 5
+		search_filters = { FOCUS_FILTER_NAVY_XP }
+		prerequisite = { focus = MON_whispers_in_the_council }
+		available = {
+			NOT = { has_global_flag = mon_cala_uprising }
+		}
+		ai_will_do = { factor = 10 }
+		completion_reward = {
+			navy_experience = 15
+			custom_effect_tooltip = MON_rebel_cruisers_tt
+			hidden_effect = { set_global_flag = MON_rebel_cruisers }
+		}
+	}
+	focus = {
+		id = MON_the_tide_turns
+		icon = GFX_goal_selkath_popular_uprising
+		x = 15
+		y = 3
+		cost = 5
+		search_filters = { FOCUS_FILTER_WAR_SUPPORT }
+		prerequisite = { focus = MON_shelter_the_knights focus = MON_forged_quotas focus = MON_pact_with_the_quarren focus = MON_cruisers_in_disguise }
+		available = {
+			NOT = { has_global_flag = mon_cala_uprising }
+		}
+		ai_will_do = {
+			factor = 10
+			# adianta a revolta: a IA termina os outros antes
+			modifier = {
+				factor = 0
+				NOT = {
+					AND = {
+						has_completed_focus = MON_shelter_the_knights
+						has_completed_focus = MON_forged_quotas
+						has_completed_focus = MON_pact_with_the_quarren
+						has_completed_focus = MON_cruisers_in_disguise
+					}
+				}
+			}
+		}
+		completion_reward = {
+			custom_effect_tooltip = MON_hasten_uprising_45_tt
+			hidden_effect = { MON_hasten_uprising_45 = yes }
+			custom_effect_tooltip = MON_rebel_tide_tt
+			hidden_effect = { set_global_flag = MON_rebel_tide }
+		}
+	}
 	focus = {
 		id = MON_hold_the_capital
 		icon = GFX_goal_imperial_base
-		x = 17
+		x = 23
 		y = 0
 		cost = 4
 		search_filters = { FOCUS_FILTER_WAR_SUPPORT }
@@ -328,7 +509,7 @@ focus_tree = {
 	focus = {
 		id = MON_restore_the_chain
 		icon = GFX_goal_establish_proper_chain_of_command
-		x = 15
+		x = 21
 		y = 1
 		cost = 5
 		search_filters = { FOCUS_FILTER_POLITICAL }
@@ -356,7 +537,7 @@ focus_tree = {
 	focus = {
 		id = MON_seatroopers
 		icon = GFX_goal_stormtrooper_armor
-		x = 17
+		x = 23
 		y = 1
 		cost = 5
 		search_filters = { FOCUS_FILTER_MANPOWER }
@@ -400,7 +581,7 @@ focus_tree = {
 	focus = {
 		id = MON_blockade_the_planet
 		icon = GFX_goal_generic_isd_1
-		x = 19
+		x = 25
 		y = 1
 		cost = 5
 		search_filters = { FOCUS_FILTER_NAVY_XP }
@@ -436,7 +617,7 @@ focus_tree = {
 	focus = {
 		id = MON_turn_the_quarren
 		icon = GFX_goal_isb_symbol
-		x = 15
+		x = 21
 		y = 2
 		cost = 5
 		search_filters = { FOCUS_FILTER_POLITICAL }
@@ -495,7 +676,7 @@ focus_tree = {
 	focus = {
 		id = MON_clear_the_trenches
 		icon = GFX_goal_generic_stormtroopers1
-		x = 17
+		x = 23
 		y = 2
 		cost = 5
 		search_filters = { FOCUS_FILTER_MANPOWER }
@@ -518,7 +699,7 @@ focus_tree = {
 	focus = {
 		id = MON_call_for_reinforcements
 		icon = GFX_goal_imperial_shuttle
-		x = 19
+		x = 25
 		y = 2
 		cost = 5
 		search_filters = { FOCUS_FILTER_MANPOWER }
@@ -565,7 +746,7 @@ focus_tree = {
 	focus = {
 		id = MON_break_the_uprising
 		icon = GFX_goal_imperial_offense
-		x = 17
+		x = 23
 		y = 3
 		cost = 5
 		search_filters = { FOCUS_FILTER_WAR_SUPPORT }

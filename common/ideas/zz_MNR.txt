@@ -1,5 +1,14 @@
 ideas = {
 	country = {
+		MNR_the_tide_turns_spirit = {
+			allowed = { always = no }
+			allowed_civil_war = { always = yes }
+			removal_cost = -1
+			picture = liberation_army
+			modifier = {
+				army_attack_factor = 0.1
+			}
+		}
 		MNR_mon_cala_mobilized = {
 			allowed = { always = no }
 			allowed_civil_war = { always = yes }

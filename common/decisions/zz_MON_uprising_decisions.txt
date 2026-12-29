@@ -13,7 +13,13 @@ inevitable_uprising = {
 		fire_only_once = no
 		days_re_enable = 365
 		days_remove = 30
-		ai_will_do = { base = 50 }
+		ai_will_do = {
+			base = 50
+			modifier = {
+				factor = 0
+				has_completed_focus = MON_free_seas_of_dac
+			}
+		}
 		complete_effect = {
 			hidden_effect = { set_country_flag = MON_uprising_decision_flag }
 		}
@@ -53,7 +59,13 @@ inevitable_uprising = {
 		fire_only_once = no
 		days_re_enable = 365
 		days_remove = 30
-		ai_will_do = { base = 50 }
+		ai_will_do = {
+			base = 50
+			modifier = {
+				factor = 0
+				has_completed_focus = MON_free_seas_of_dac
+			}
+		}
 		complete_effect = {
 			hidden_effect = { set_country_flag = MON_uprising_decision_flag }
 		}
@@ -93,7 +105,13 @@ inevitable_uprising = {
 		fire_only_once = no
 		days_re_enable = 365
 		days_remove = 30
-		ai_will_do = { base = 50 }
+		ai_will_do = {
+			base = 50
+			modifier = {
+				factor = 0
+				has_completed_focus = MON_free_seas_of_dac
+			}
+		}
 		complete_effect = {
 			hidden_effect = { set_country_flag = MON_uprising_decision_flag }
 		}

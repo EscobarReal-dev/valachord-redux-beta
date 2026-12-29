@@ -5,6 +5,16 @@ MON_delay_uprising_60 = {
 	ORA = { add_days_mission_timeout = { mission = MON_uprising days = 60 } }
 	ALD = { add_days_mission_timeout = { mission = MON_uprising days = 60 } }
 }
+MON_hasten_uprising_20 = {
+	add_days_mission_timeout = { mission = MON_uprising days = -20 }
+	ORA = { add_days_mission_timeout = { mission = MON_uprising days = -20 } }
+	ALD = { add_days_mission_timeout = { mission = MON_uprising days = -20 } }
+}
+MON_hasten_uprising_45 = {
+	add_days_mission_timeout = { mission = MON_uprising days = -45 }
+	ORA = { add_days_mission_timeout = { mission = MON_uprising days = -45 } }
+	ALD = { add_days_mission_timeout = { mission = MON_uprising days = -45 } }
+}
 MON_delay_uprising_45 = {
 	add_days_mission_timeout = { mission = MON_uprising days = 45 }
 	ORA = { add_days_mission_timeout = { mission = MON_uprising days = 45 } }
