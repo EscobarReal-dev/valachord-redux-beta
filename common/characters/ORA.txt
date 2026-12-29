@@ -148,6 +148,16 @@ characters = {
 			}
 		}
 	}
+	# recebe a patente de general no foco ORA_tarkins_officers
+	ORA_ivan_cronus = {
+		name = "Ivan Cronus"
+		portraits = {
+			army = {
+				large = "gfx/leaders/ORA/Ivan_Cronus.png"
+				small = "gfx/interface/ideas/ORA/Minister_Cronus.png"
+			}
+		}
+	}
 	ORA_jerec = {
 		name = "Jerec"
 		portraits = {

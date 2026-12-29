@@ -2078,6 +2078,18 @@ focus = {
 					logistics_skill = 2
 				}
 			}
+			custom_effect_tooltip = ORA_cronus_joins_tt
+			hidden_effect = {
+				add_corps_commander_role = {
+					character = ORA_ivan_cronus
+					traits = { armor_officer career_officer tarkinist_officer }
+					skill = 4
+					attack_skill = 3
+					defense_skill = 3
+					planning_skill = 4
+					logistics_skill = 3
+				}
+			}
 		}
 	}
 	focus = {

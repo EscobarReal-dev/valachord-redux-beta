@@ -146,6 +146,7 @@ recruit_character = ORA_jerec
 recruit_character = ORA_sariss
 recruit_character = ORA_boc_aseca
 recruit_character = ORA_kohl_seerdon
+recruit_character = ORA_ivan_cronus
 # caminho do Zsinj
 recruit_character = ORA_tyber_zann
 recruit_character = ORA_urai_fen
