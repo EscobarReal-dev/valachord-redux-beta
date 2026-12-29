@@ -136,6 +136,7 @@ puppet_war_return = {
 	}
 	clr_country_flag = puppet_war_active
 	clr_country_flag = puppet_war_prior_war
+	clr_country_flag = puppet_war_for_trandosha
 	clr_country_flag = puppet_war_was_oversector
 	clr_country_flag = puppet_war_was_authority
 	clr_country_flag = puppet_war_was_in_faction

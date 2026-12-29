@@ -15,10 +15,21 @@ country_event = {
 			puppet_war_empire_peace_KAR = yes
 			if = {
 				limit = { NOT = { has_war_with = KAR } }
-				KAR = {
-					declare_war_on = {
-						target = KAE
-						type = take_core_state
+				if = {
+					limit = { has_country_flag = puppet_war_for_trandosha }
+					KAR = {
+						declare_war_on = {
+							target = KAE
+							type = annex_everything
+						}
+					}
+				}
+				else = {
+					KAR = {
+						declare_war_on = {
+							target = KAE
+							type = take_core_state
+						}
 					}
 				}
 			}
