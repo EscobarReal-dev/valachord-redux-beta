@@ -2504,7 +2504,7 @@ focus_tree = {
 					}
 					create_equipment_variant = {
 						name = "BTL-A4 Y-Wing"
-						type = small_plane_naval_bomber_airframe_1
+						type = small_plane_naval_bomber_airframe_2
 						allow_without_tech = yes
 						icon = "GFX_tactical_bomber1_medium"
 						modules = {
@@ -2512,7 +2512,8 @@ focus_tree = {
 							fixed_auxiliary_weapon_slot_1 = small_bomb_bay
 							engine_type_slot = engine_2_2x
 							special_type_slot_1 = armor_plate_small
-							special_type_slot_2 = self_sealing_fuel_tanks_small
+							special_type_slot_2 = Medium_deflector_shields
+							special_type_slot_3 = self_sealing_fuel_tanks_small
 						}
 					}
 					add_equipment_to_stockpile = {
@@ -2522,7 +2523,7 @@ focus_tree = {
 						producer = KAR
 					}
 					add_equipment_to_stockpile = {
-						type = small_plane_naval_bomber_airframe_1
+						type = small_plane_naval_bomber_airframe_2
 						variant_name = "BTL-A4 Y-Wing"
 						amount = 500
 						producer = KAR
