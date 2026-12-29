@@ -2486,6 +2486,62 @@ focus_tree = {
 				}
 			}
 			custom_effect_tooltip = kar_fleet_ships_tt
+			hidden_effect = {
+				# avioes para os porta-naves: metade A-Wing, metade Y-Wing
+				if = {
+					limit = { has_dlc = "By Blood Alone" }
+					create_equipment_variant = {
+						name = "RZ-1 A-Wing"
+						type = small_plane_airframe_1
+						allow_without_tech = yes
+						icon = "GFX_advanced_small_airframe_medium"
+						modules = {
+							fixed_main_weapon_slot = light_mg_4x
+							engine_type_slot = engine_2_1x
+							special_type_slot_1 = armor_plate_small
+							special_type_slot_2 = self_sealing_fuel_tanks_small
+						}
+					}
+					create_equipment_variant = {
+						name = "BTL-A4 Y-Wing"
+						type = small_plane_naval_bomber_airframe_1
+						allow_without_tech = yes
+						icon = "GFX_tactical_bomber1_medium"
+						modules = {
+							fixed_main_weapon_slot = torpedo_mounting
+							fixed_auxiliary_weapon_slot_1 = bomb_locks
+							engine_type_slot = engine_2_1x
+							special_type_slot_1 = armor_plate_small
+							special_type_slot_2 = self_sealing_fuel_tanks_small
+						}
+					}
+					add_equipment_to_stockpile = {
+						type = small_plane_airframe_1
+						variant_name = "RZ-1 A-Wing"
+						amount = 500
+						producer = KAR
+					}
+					add_equipment_to_stockpile = {
+						type = small_plane_naval_bomber_airframe_1
+						variant_name = "BTL-A4 Y-Wing"
+						amount = 500
+						producer = KAR
+					}
+				}
+				else = {
+					add_equipment_to_stockpile = {
+						type = cv_fighter_equipment_1
+						amount = 500
+						producer = KAR
+					}
+					add_equipment_to_stockpile = {
+						type = cv_nav_bomber_equipment_1
+						amount = 500
+						producer = KAR
+					}
+				}
+			}
+			custom_effect_tooltip = kar_fleet_planes_tt
 		}
 	}
 }
