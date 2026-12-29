@@ -85,7 +85,7 @@ equipments = {
 			front_1_custom_slot = empty
 			rear_1_custom_slot = empty
 		}
-		naval_range = 6000
+		naval_range = 15000
 		naval_speed = 25
 		max_strength = 1100
 		armor_value = 40

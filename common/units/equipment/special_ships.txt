@@ -110,7 +110,7 @@ equipments = {
 		surface_visibility = 20
 		naval_speed = 20
 
-		naval_range = 2000
+		naval_range = 5000
 		
 		max_strength = 325
 		reliability = 0.70

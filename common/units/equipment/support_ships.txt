@@ -48,7 +48,7 @@ equipments = {
 		naval_speed = 32
 		reliability = 0.80
 		
-		naval_range = 3500
+		naval_range = 8750
 		
 		max_strength = 30
 		
@@ -95,7 +95,7 @@ equipments = {
 			type = naval_support
 		}
 		max_strength = 40
-		naval_range = 5000
+		naval_range = 12500
 		build_cost_ic = 650
 		manpower = 350
 		module_slots = inherit

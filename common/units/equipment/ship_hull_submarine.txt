@@ -72,7 +72,7 @@ equipments = {
 		naval_speed = 13
 		reliability = 0.60
 		
-		naval_range = 2000
+		naval_range = 5000
 		
 		max_strength = 15
 		
@@ -132,7 +132,7 @@ equipments = {
 		naval_speed = 17
 		reliability = 0.70
 		naval_dominance_factor = 11
-		naval_range = 2500
+		naval_range = 6250
 		reliability = 0.70
 		max_strength = 22.5
 		
@@ -183,7 +183,7 @@ equipments = {
 		naval_speed = 18
 		reliability = 0.75
 		
-		naval_range = 3000
+		naval_range = 7500
 		naval_dominance_factor = 13
 		max_strength = 30
 
@@ -232,7 +232,7 @@ equipments = {
 		naval_speed = 18
 		reliability = 0.80
 
-		naval_range = 3500
+		naval_range = 8750
 		naval_dominance_factor = 15
 		max_strength = 37.5
 		
@@ -293,7 +293,7 @@ equipments = {
 		naval_speed = 16
 		reliability = 0.75
 		naval_dominance_factor = 10
-		naval_range = 5000
+		naval_range = 12500
 		
 		max_strength = 30
 
@@ -353,7 +353,7 @@ equipments = {
 		naval_speed = 18
 		reliability = 0.75
 		
-		naval_range = 6500
+		naval_range = 16250
 		naval_dominance_factor = 12
 		max_strength = 40
 
@@ -392,7 +392,7 @@ equipments = {
 		naval_speed = 8.3
 		reliability = 0.60
 		
-		naval_range = 500
+		naval_range = 1250
 		
 		max_strength = 5
 
@@ -438,7 +438,7 @@ equipments = {
 		naval_speed = 13
 		reliability = 0.60
 		
-		naval_range = 2000
+		naval_range = 5000
 		
 		max_strength = 10
 		
@@ -484,7 +484,7 @@ equipments = {
 		naval_speed = 17
 		reliability = 0.70
 
-		naval_range = 2500
+		naval_range = 6250
 		
 		max_strength = 20
 		
@@ -526,7 +526,7 @@ equipments = {
 		naval_speed = 18
 		reliability = 0.75
 		
-		naval_range = 3000
+		naval_range = 7500
 		
 		max_strength = 30
 
@@ -568,7 +568,7 @@ equipments = {
 		naval_speed = 18
 		reliability = 0.80
 
-		naval_range = 3500
+		naval_range = 8750
 		
 		max_strength = 35
 		
@@ -669,7 +669,7 @@ equipments = {
 		naval_speed = 16
 		reliability = 0.75
 		
-		naval_range = 5000
+		naval_range = 12500
 		
 		max_strength = 30
 
@@ -766,7 +766,7 @@ equipments = {
 		sub_visibility = 13
 		naval_speed = 19
 		
-		naval_range = 6500
+		naval_range = 16250
 		
 		max_strength = 40
 
@@ -822,7 +822,7 @@ equipments = {
 		naval_speed = 8.3
 		reliability = 0.60
 		fuel_consumption = 1
-		naval_range = 500
+		naval_range = 1250
 		
 		max_strength = 5
 
@@ -926,7 +926,7 @@ equipments = {
 		naval_speed = 20
 	
 		
-		naval_range = 6500
+		naval_range = 16250
 		
 		max_strength = 40
 

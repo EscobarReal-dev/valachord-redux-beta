@@ -113,7 +113,7 @@ equipments = {
 		naval_speed = 26
 		reliability = 0.70
 
-		naval_range = 3500
+		naval_range = 8750
 
 		max_strength = 250
 
@@ -204,7 +204,7 @@ equipments = {
 			mid_1_custom_slot = empty
 			fixed_ship_engine_slot = carrier_ship_engine_3
 		}
-		naval_range = 4250
+		naval_range = 10625
 		reliability = 0.75
 		max_strength = 325
 
@@ -276,7 +276,7 @@ equipments = {
 			mid_2_custom_slot = empty
 		}
 
-		naval_range = 5000
+		naval_range = 12500
 		reliability = 0.8
 		max_strength = 350
 		naval_dominance_factor = 350
@@ -355,7 +355,7 @@ equipments = {
 			mid_2_custom_slot = empty
 		}
 
-		naval_range = 7500
+		naval_range = 18750
 		reliability = 0.85
 		max_strength = 400
 		naval_speed = 30
@@ -435,7 +435,7 @@ equipments = {
 			mid_2_custom_slot = empty
 		}
 
-		naval_range = 7000
+		naval_range = 17500
 		reliability = 0.8
 		max_strength = 350
 
@@ -484,7 +484,7 @@ equipments = {
 			fixed_ship_engine_slot = heavy_ship_engine_1
 			mid_1_custom_slot = empty
 		}
-		naval_range = 3000
+		naval_range = 7500
 		reliability = 0.65
 		max_strength = 325
 		naval_speed = 25
@@ -526,7 +526,7 @@ equipments = {
 			fixed_ship_engine_slot = cruiser_ship_engine_1
 			fixed_ship_secondaries_slot = empty
 		}
-		naval_range = 3000
+		naval_range = 7500
 		fuel_consumption = 60
 		max_strength = 125
 		naval_dominance_factor = 200
@@ -592,7 +592,7 @@ equipments = {
 		naval_speed = 22
 		reliability = 0.70
 
-		naval_range = 3000
+		naval_range = 7500
 
 		max_strength = 175
 
@@ -691,7 +691,7 @@ equipments = {
 		naval_speed = 25.5
 		reliability = 0.70
 
-		naval_range = 3000
+		naval_range = 7500
 
 		max_strength = 250§
 
@@ -785,7 +785,7 @@ equipments = {
 		naval_speed = 26
 		reliability = 0.80
 
-		naval_range = 4000
+		naval_range = 10000
 
 		max_strength = 325
 
@@ -832,7 +832,7 @@ equipments = {
 		naval_speed = 27
 		reliability = 0.85
 
-		naval_range = 5000
+		naval_range = 12500
 
 		max_strength = 350
 
@@ -879,7 +879,7 @@ equipments = {
 		naval_speed = 28.5
 		reliability = 0.90
 
-		naval_range = 6000
+		naval_range = 15000
 
 		max_strength = 400
 
@@ -1002,7 +1002,7 @@ equipments = {
 		naval_speed = 32
 		reliability = 0.90
 
-		naval_range = 8000
+		naval_range = 20000
 
 		max_strength = 475
 		fuel_consumption = 94
@@ -1111,7 +1111,7 @@ equipments = {
 			rear_1_custom_slot = ship_armor_ice_carrier_deck_1
 		}
 
-		naval_range = 7000
+		naval_range = 17500
 		reliability = 0.8
 		max_strength = 350
 
@@ -1197,7 +1197,7 @@ equipments = {
 		naval_speed = 22
 		reliability = 0.70
 
-		naval_range = 3000
+		naval_range = 7500
 		carrier_size = 3
 		max_strength = 175
 

@@ -66,7 +66,7 @@ equipments = {
 			mid_2_custom_slot = ship_airplane_launcher_1
 			rear_1_custom_slot = ship_heavy_battery_2
 		}
-		naval_range = 3500
+		naval_range = 8750
 		naval_dominance_factor = 350
 		max_strength = 370
 		carrier_size = 10 # hangar embutido: 100 aeronaves

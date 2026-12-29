@@ -110,7 +110,7 @@ equipments = {
 		naval_speed = 20
 		reliability = 0.80
 		
-		naval_range = 3000
+		naval_range = 7500
 		
 		max_strength = 350
 
@@ -207,7 +207,7 @@ equipments = {
 			rear_1_custom_slot = empty
 		}
 		armor_value = 100
-		naval_range = 9500
+		naval_range = 23750
 		naval_speed = 18
 		max_strength = 1500
 		fuel_consumption = 150

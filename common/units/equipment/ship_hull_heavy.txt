@@ -113,7 +113,7 @@ equipments = {
 		naval_speed = 20
 		reliability = 0.80
 		
-		naval_range = 3000
+		naval_range = 7500
 		
 		max_strength = 350
 
@@ -200,7 +200,7 @@ equipments = {
 			mid_2_custom_slot = empty
 			rear_1_custom_slot = empty
 		}
-		naval_range = 3000
+		naval_range = 7500
 		naval_dominance_factor = 200
 		naval_speed = 22
 		max_strength = 200
@@ -259,7 +259,7 @@ equipments = {
 			mid_1_custom_slot = empty
 			rear_1_custom_slot = empty
 		}
-		naval_range = 2500
+		naval_range = 6250
 		naval_dominance_factor = 240
 		max_strength = 300
 		carrier_size = 10 # hangar embutido: 100 aeronaves
@@ -359,7 +359,7 @@ equipments = {
 			rear_1_custom_slot = empty
 		}
 
-		naval_range = 3000
+		naval_range = 7500
 		naval_dominance_factor = 325
 		max_strength = 350
 		carrier_size = 10 # hangar embutido: 100 aeronaves
@@ -421,7 +421,7 @@ equipments = {
 			rear_1_custom_slot = empty
 			fixed_ship_engine_slot = heavy_ship_engine_2
 		}
-		naval_range = 3500
+		naval_range = 8750
 		naval_dominance_factor = 350
 		max_strength = 370
 		carrier_size = 10 # hangar embutido: 100 aeronaves
@@ -489,7 +489,7 @@ equipments = {
 			rear_1_custom_slot = empty
 			
 		}
-		naval_range = 4000
+		naval_range = 10000
 		naval_speed = 24
 		max_strength = 400
 		carrier_size = 10 # hangar embutido: 100 aeronaves
@@ -559,7 +559,7 @@ equipments = {
 			rear_1_custom_slot = empty
 			
 		}
-		naval_range = 4000
+		naval_range = 10000
 		naval_speed = 24
 		max_strength = 400
 		carrier_size = 10 # hangar embutido: 100 aeronaves
@@ -627,7 +627,7 @@ equipments = {
 			front_1_custom_slot = empty
 			rear_1_custom_slot = empty
 		}
-		naval_range = 4500
+		naval_range = 11250
 		naval_dominance_factor = 400
 		max_strength = 450
 		carrier_size = 10 # hangar embutido: 100 aeronaves
@@ -701,7 +701,7 @@ equipments = {
 			front_1_custom_slot = empty
 			rear_1_custom_slot = empty
 		}
-		naval_range = 5000
+		naval_range = 12500
 		naval_dominance_factor = 450
 		max_strength = 500
 		carrier_size = 10 # hangar embutido: 100 aeronaves
@@ -803,7 +803,7 @@ equipments = {
 			front_1_custom_slot = empty
 			rear_1_custom_slot = empty
 		}
-		naval_range = 4500
+		naval_range = 11250
 		naval_speed = 22
 		max_strength = 700
 		carrier_size = 10 # hangar embutido: 100 aeronaves
@@ -903,7 +903,7 @@ equipments = {
 			front_1_custom_slot = empty
 			rear_1_custom_slot = empty
 		}
-		naval_range = 4500
+		naval_range = 11250
 		naval_speed = 22
 		max_strength = 700
 		carrier_size = 10 # hangar embutido: 100 aeronaves
@@ -1010,7 +1010,7 @@ equipments = {
 		naval_speed = 15
 		reliability = 0.80
 
-		naval_range = 3000
+		naval_range = 7500
 		
 		max_strength = 350
 		carrier_size = 10 # hangar embutido: 100 aeronaves
@@ -1066,7 +1066,7 @@ equipments = {
 		naval_speed = 25
 		reliability = 0.85
 
-		naval_range = 4000
+		naval_range = 10000
 
 		max_strength = 450		
 		carrier_size = 10 # hangar embutido: 100 aeronaves
@@ -1121,7 +1121,7 @@ equipments = {
 		naval_speed = 28
 		reliability = 0.90
 
-		naval_range = 5000
+		naval_range = 12500
 		
 		max_strength = 500
 		carrier_size = 10 # hangar embutido: 100 aeronaves
@@ -1177,7 +1177,7 @@ equipments = {
 		naval_speed = 30
 		reliability = 0.92
 
-		naval_range = 6000
+		naval_range = 15000
 		
 		max_strength = 550
 		carrier_size = 10 # hangar embutido: 100 aeronaves
@@ -1300,7 +1300,7 @@ equipments = {
 		naval_speed = 20
 		reliability = 0.85
 		
-		naval_range = 4000
+		naval_range = 10000
 		
 		max_strength = 600
 		carrier_size = 10 # hangar embutido: 100 aeronaves
@@ -1424,7 +1424,7 @@ equipments = {
 		naval_speed = 23
 		reliability = 0.90
 		
-		naval_range = 4500
+		naval_range = 11250
 
 		max_strength = 800
 		carrier_size = 10 # hangar embutido: 100 aeronaves
@@ -1479,7 +1479,7 @@ equipments = {
 		naval_speed = 28
 		reliability = 0.80
 
-		naval_range = 3000
+		naval_range = 7500
 		
 		max_strength = 350
 		carrier_size = 10 # hangar embutido: 100 aeronaves
@@ -1536,7 +1536,7 @@ equipments = {
 		naval_speed = 32
 		reliability = 0.90
 
-		naval_range = 5000
+		naval_range = 12500
 		
 		max_strength = 400
 		carrier_size = 10 # hangar embutido: 100 aeronaves
@@ -1657,7 +1657,7 @@ equipments = {
 		naval_speed = 31
 		reliability = 0.92
 
-		naval_range = 7500
+		naval_range = 18750
 		fuel_consumption = 80
 		max_strength = 550
 		carrier_size = 10 # hangar embutido: 100 aeronaves

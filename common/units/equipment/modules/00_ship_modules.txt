@@ -2755,7 +2755,7 @@ equipment_modules = {
 		
 		
 		add_stats = {
-			naval_range = 1000
+			naval_range = 2500
 		}
 		multiply_stats = {
 			build_cost_ic = 0.05
