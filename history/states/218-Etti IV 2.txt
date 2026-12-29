@@ -10,7 +10,7 @@ state={
 		buildings = {
 			infrastructure = 3
 			industrial_complex = 3
-			arms_factory = 1
+			arms_factory = 4
 			dockyard = 2
 			12854 = {
 				naval_base = 4
@@ -25,6 +25,6 @@ state={
 		steel = 26
 	}
 	manpower=3865353
-	state_category=Large_city
+	state_category=metropolis
 	buildings_max_level_factor=1.000
 }

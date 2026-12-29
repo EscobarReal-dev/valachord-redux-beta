@@ -3562,6 +3562,7 @@ mandalore_align_neutral_systems_cat = {
 		cost = 125
 		visible = {
 			CSA = {
+				NOT = { has_idea = CSA_undisturbed_isolation }
 				is_ai = yes
 				exists = yes
 				is_in_faction = no

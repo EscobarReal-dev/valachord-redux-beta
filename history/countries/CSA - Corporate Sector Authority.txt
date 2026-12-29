@@ -53,6 +53,7 @@ add_ideas = {
 	volunteer_only
 	free_trade
 	unclaimed_territories
+	CSA_undisturbed_isolation
 }
 
 recruit_character = CSA_direx_board
