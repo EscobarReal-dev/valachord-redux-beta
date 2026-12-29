@@ -12,6 +12,7 @@ ORA_morale_planet_is_safe = {
 				OR = {
 					tag = KAE
 					tag = MON
+					tag = KAM
 				}
 				has_country_flag = puppet_war_active
 			}

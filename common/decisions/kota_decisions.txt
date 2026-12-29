@@ -245,6 +245,7 @@ kam_communications_blackout = {
 
 		activation = {
 			KOT = {
+				NOT = { has_country_flag = KOT_clones_freed_kamino }
 				has_completed_focus = kot_second_battle_of_kamino
 			}
 		}

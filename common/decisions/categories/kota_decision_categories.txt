@@ -11,6 +11,7 @@ the_kamino_strategy = {
 	}
 	visible = {
 		has_completed_focus = kot_kamino_strategy
+		NOT = { has_country_flag = KOT_clones_freed_kamino }
 	}
 }
 rothana_vote = {

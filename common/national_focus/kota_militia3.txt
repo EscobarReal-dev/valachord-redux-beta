@@ -878,6 +878,13 @@ focus_tree = {
 
 	focus = {
 		id = kot_kamino_strategy
+		bypass = {
+			custom_trigger_tooltip = {
+				tooltip = KOT_clones_freed_kamino_tt
+				has_country_flag = KOT_clones_freed_kamino
+			}
+		}
+		bypass_if_unavailable = yes
 		icon = GFX_goal_kamino_strategy
 		relative_position_id = station_keeping
 		prerequisite = { focus = kot_audience_prince_isolder }
@@ -1077,6 +1084,13 @@ focus_tree = {
 	
 	focus = {
 		id = kot_deploy_ocean_probes
+		bypass = {
+			custom_trigger_tooltip = {
+				tooltip = KOT_clones_freed_kamino_tt
+				has_country_flag = KOT_clones_freed_kamino
+			}
+		}
+		bypass_if_unavailable = yes
 		icon = GFX_goal_probin
 		relative_position_id = station_keeping
 		prerequisite = { focus = kot_kamino_strategy }
@@ -1630,6 +1644,13 @@ focus_tree = {
 	
 	focus = {
 		id = kot_sabotage_shield_generator
+		bypass = {
+			custom_trigger_tooltip = {
+				tooltip = KOT_clones_freed_kamino_tt
+				has_country_flag = KOT_clones_freed_kamino
+			}
+		}
+		bypass_if_unavailable = yes
 		icon = GFX_goal_sabotage_shield_gen
 		relative_position_id = station_keeping
 		prerequisite = { focus = kot_kamino_strategy }
@@ -1661,6 +1682,13 @@ focus_tree = {
 
 	focus = {
 		id = kot_pinpoint_landing_zones
+		bypass = {
+			custom_trigger_tooltip = {
+				tooltip = KOT_clones_freed_kamino_tt
+				has_country_flag = KOT_clones_freed_kamino
+			}
+		}
+		bypass_if_unavailable = yes
 		icon = GFX_goal_pinpoint_landing_zones
 		relative_position_id = station_keeping
 		prerequisite = { focus = kot_kamino_strategy }
@@ -1759,6 +1787,13 @@ focus_tree = {
 	
 	focus = {
 		id = kot_second_battle_of_kamino
+		bypass = {
+			custom_trigger_tooltip = {
+				tooltip = KOT_clones_freed_kamino_tt
+				has_country_flag = KOT_clones_freed_kamino
+			}
+		}
+		bypass_if_unavailable = yes
 		icon = GFX_goal_second_battle_of_kamino
 		relative_position_id = station_keeping
 		prerequisite = { focus = kot_pinpoint_landing_zones }
@@ -1770,6 +1805,10 @@ focus_tree = {
 		search_filters = { FOCUS_FILTER_ANNEXATION }
 		
 		available = {
+			custom_trigger_tooltip = {
+				tooltip = KAM_clone_war_not_active_tt
+				NOT = { has_global_flag = KAM_clone_war_active }
+			}
 			if = {
 				limit = {
 					is_ai = no
@@ -1785,6 +1824,25 @@ focus_tree = {
 
 		completion_reward = {
 			hidden_effect = {
+				# Kamino costuma ser puppet da ORA: ela tambem solta, para nao entrar na guerra
+				if = {
+					limit = {
+						country_exists = ORA
+						KAM = { is_subject_of = ORA }
+					}
+					ORA = {
+						set_autonomy = {
+							target = KAM
+							autonomy_state = autonomy_free
+							end_wars = yes
+							end_civil_wars = no
+						}
+					}
+				}
+				if = {
+					limit = { KAM = { is_in_faction = yes } }
+					KAM = { leave_faction = yes }
+				}
 				EMP = {
 					remove_from_faction = KAM
 					set_autonomy = {

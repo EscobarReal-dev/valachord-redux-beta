@@ -140,6 +140,10 @@ KAE = {
 	color = rgb { 11 61 34 }
 	color_ui = rgb { 11 61 34 }
 }
+CLN = {
+	color = rgb { 214 122 38 }
+	color_ui = rgb { 214 122 38 }
+}
 KAM = {
 	color = rgb { 46 71 80 }
 	color_ui = rgb { 46 71 80 }

@@ -93,6 +93,24 @@ KAE = {
 		"Alpha Two" "Alpha Five" "Bravo Two" "Bravo Five" "Beta Six" "Beta Two" "Dark Three" "Dark Five" "Epsilon Leader" "Epsilon Five" "Shadow Two" "Shadow Seven" "Obsidian Leader" "Obsidian Two" "Saber Leader" "Saber Four" "Saber Six" "Theta Three" "Theta Thirteen" "Titan Leader" "Titan Four"
 	}
 }
+CLN = {
+	male = {
+		names = {
+			Agral Ahr Almudin Alozen Annance Armen Ardan Atali Barcel Baz Bolvan Brawk Caln Casido Cecius Danos Denner Dezon Dicken Dillwit Drolan Eistern Endicott Endo Esture Kern Flankar Freylon Gar Geffen Geroni Gherant Gorr Gorrister Gradd Gregg Grolt Gulin Gunham Habadon Habbel Hal Harsis Hast Heirorius Hend Hotise Idel Jams Jaratt Harlov Jelon Jendon Jonus Ganem Tian Dav Kenkirk Titus Klito Kroger Landau Lomar Lorrir Garl Nymos Malka Mianda Leonis Nemet Bane Barrow Nile Gilad Perrin Prat Pyparr Udrai Uland Yorr Ellian Zenoc Zhanks
+		}
+	}
+	female = {
+		names = {
+			Nath Arvira Jeela Karyn Anya Jyala Lin Elia Llona Margoet Nanda Lila Ro Berisse Bolla Desanne
+		}
+	}
+	surnames = {
+		Aabe Alico Alvak Arandis Armenauth Arranda Bachenkall Barlin Baylo Bircher Bjalin Boship Bragheer Brebtin Brenn Broog Broosh Brytok Cauley Cheno Childsen Colclazure Colzet Dezon Dobbatek Doruggan Dox Durasha Frant Eron Fallon Fentaugh Foravis Gatharard Goss Graw Greef Grey Grove Halloor Hask Haydenn Hercho Hrakness Jarnek Kahi Kane Kee Keize Kepzen Kraas Lopaki Lykan Lyle Makken Marinith Millavec Mithel Nasz Nervi Nyklas Oberhaur Ollender Osgoode Paret Petothel Preartes Rendrake Renence Riten Sai Sconn Seah Seedia Sinkko Skylow Sorn Talberenina Valent Vanto Vekkian Veit Woldar Zahra Zaletta Zataire Zarfane
+	}
+	callsigns = {
+		"Alpha Two" "Alpha Five" "Bravo Two" "Bravo Five" "Beta Six" "Beta Two" "Dark Three" "Dark Five" "Epsilon Leader" "Epsilon Five" "Shadow Two" "Shadow Seven" "Obsidian Leader" "Obsidian Two" "Saber Leader" "Saber Four" "Saber Six" "Theta Three" "Theta Thirteen" "Titan Leader" "Titan Four"
+	}
+}
 KAM = {
 	male = {
 		names = {

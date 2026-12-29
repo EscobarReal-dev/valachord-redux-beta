@@ -1,0 +1,406 @@
+# Rebeliao Clone em Kamino (997): os clones do Cody contra a guarnicao imperial (KAM)
+# KAM usa o mesmo sistema da KAE e da MON (zz_puppet_war_effects.txt): luta sozinha e volta a ser puppet se vencer
+clone_rebellion_start = {
+	set_global_flag = KAM_clone_war_fired
+	set_global_flag = KAM_clone_war_active
+	KAM = {
+		puppet_war_leave = yes
+		every_country = {
+			limit = { has_war_with = KAM }
+			white_peace = KAM
+		}
+		recruit_character = KAM_corvin_halst
+		recruit_character = KAM_edda_morvane
+		add_war_support = 0.25
+	}
+	CLN = {
+		inherit_technology = KAM
+		transfer_state = 150
+		transfer_state = 151
+		transfer_state = 222
+		set_capital = { state = 150 }
+		add_manpower = 300000
+		add_fuel = 15000
+		add_ideas = war_economy
+		add_equipment_to_stockpile = {
+			type = infantry_equipment
+			amount = 6000
+			producer = KAM
+		}
+		add_equipment_to_stockpile = {
+			type = support_equipment
+			amount = 500
+			producer = KAM
+		}
+		if = {
+			limit = { has_dlc = "No Step Back" }
+			set_technology = { ora_atat_chassis = 1 popup = no }
+			create_equipment_variant = {
+				name = "TX-130 Saber Tank"
+				type = heavy_tank_chassis_1
+				allow_without_tech = yes
+				modules = {
+					main_armament_slot = tank_heavy_cannon
+					turret_type_slot = tank_heavy_three_man_tank_turret
+					suspension_type_slot = tank_christie_suspension
+					armor_type_slot = tank_riveted_armor
+					engine_type_slot = tank_gasoline_engine
+				}
+			}
+			add_equipment_to_stockpile = {
+				type = heavy_tank_chassis_1
+				amount = 120
+				producer = CLN
+				variant_name = "TX-130 Saber Tank"
+			}
+		}
+		else = {
+			set_technology = { ora_heavy_tank_base = 1 popup = no }
+			add_equipment_to_stockpile = {
+				type = heavy_tank_equipment_1
+				amount = 120
+			}
+		}
+		division_template = {
+			name = "Clone Legion"
+			regiments = {
+				infantry = { x = 0 y = 0 }
+				infantry = { x = 0 y = 1 }
+				infantry = { x = 0 y = 2 }
+				infantry = { x = 1 y = 0 }
+				infantry = { x = 1 y = 1 }
+				infantry = { x = 1 y = 2 }
+				infantry = { x = 2 y = 0 }
+				infantry = { x = 2 y = 1 }
+				infantry = { x = 2 y = 2 }
+			}
+			support = {
+				engineer = { x = 0 y = 0 }
+			}
+		}
+		division_template = {
+			name = "Clone Armored Legion"
+			regiments = {
+				heavy_armor = { x = 0 y = 0 }
+				heavy_armor = { x = 0 y = 1 }
+				heavy_armor = { x = 0 y = 2 }
+				infantry = { x = 1 y = 0 }
+				infantry = { x = 1 y = 1 }
+				infantry = { x = 1 y = 2 }
+			}
+		}
+	}
+	KAM = {
+		if = {
+			limit = { has_character = KAM_arlan }
+			KAM_arlan = { set_nationality = CLN }
+		}
+		if = {
+			limit = { has_character = KAM_cody }
+			retire_character = KAM_cody
+		}
+		set_technology = { stormtrooper_tech = 1 popup = no }
+		add_manpower = 30000
+		add_fuel = 15000
+		add_equipment_to_stockpile = {
+			type = infantry_equipment
+			amount = 3000
+			producer = KAM
+		}
+		if = {
+			limit = { has_dlc = "No Step Back" }
+			set_technology = { ora_atat_chassis = 1 popup = no }
+			create_equipment_variant = {
+				name = "Occupier Heavy Tank"
+				type = heavy_tank_chassis_1
+				allow_without_tech = yes
+				modules = {
+					main_armament_slot = tank_heavy_cannon
+					turret_type_slot = tank_heavy_three_man_tank_turret
+					suspension_type_slot = tank_christie_suspension
+					armor_type_slot = tank_riveted_armor
+					engine_type_slot = tank_gasoline_engine
+				}
+			}
+			add_equipment_to_stockpile = {
+				type = heavy_tank_chassis_1
+				amount = 120
+				producer = KAM
+				variant_name = "Occupier Heavy Tank"
+			}
+		}
+		else = {
+			set_technology = { ora_heavy_tank_base = 1 popup = no }
+			add_equipment_to_stockpile = {
+				type = heavy_tank_equipment_1
+				amount = 120
+			}
+		}
+		division_template = {
+			name = "Kamino Stormtrooper Garrison"
+			regiments = {
+				stormtrooper = { x = 0 y = 0 }
+				stormtrooper = { x = 0 y = 1 }
+				stormtrooper = { x = 0 y = 2 }
+				stormtrooper = { x = 1 y = 0 }
+				stormtrooper = { x = 1 y = 1 }
+				stormtrooper = { x = 1 y = 2 }
+				stormtrooper = { x = 2 y = 0 }
+			}
+			support = {
+				engineer = { x = 0 y = 0 }
+			}
+		}
+		division_template = {
+			name = "Kamino Armored Garrison"
+			regiments = {
+				heavy_armor = { x = 0 y = 0 }
+				heavy_armor = { x = 0 y = 1 }
+				heavy_armor = { x = 0 y = 2 }
+				stormtrooper = { x = 1 y = 0 }
+				stormtrooper = { x = 1 y = 1 }
+				stormtrooper = { x = 1 y = 2 }
+			}
+		}
+	}
+	149 = { add_core_of = CLN }
+	150 = { add_core_of = CLN }
+	151 = { add_core_of = CLN }
+	152 = { add_core_of = CLN }
+	220 = { add_core_of = CLN }
+	221 = { add_core_of = CLN }
+	222 = { add_core_of = CLN }
+	# clones: 17 de infantaria e 3 de tanque pesado
+	150 = {
+		create_unit = {
+			division = "division_template = \"Clone Legion\" start_experience_factor = 0.5 start_equipment_factor = 1.0"
+			owner = CLN
+			prioritize_location = 874
+			count = 4
+		}
+		create_unit = {
+			division = "division_template = \"Clone Legion\" start_experience_factor = 0.5 start_equipment_factor = 1.0"
+			owner = CLN
+			prioritize_location = 523
+			count = 2
+		}
+		create_unit = {
+			division = "division_template = \"Clone Legion\" start_experience_factor = 0.5 start_equipment_factor = 1.0"
+			owner = CLN
+			prioritize_location = 911
+			count = 2
+		}
+		create_unit = {
+			division = "division_template = \"Clone Legion\" start_experience_factor = 0.5 start_equipment_factor = 1.0"
+			owner = CLN
+			prioritize_location = 12264
+			count = 1
+		}
+		create_unit = {
+			division = "division_template = \"Clone Legion\" start_experience_factor = 0.5 start_equipment_factor = 1.0"
+			owner = CLN
+			prioritize_location = 1467
+			count = 1
+		}
+		create_unit = {
+			division = "division_template = \"Clone Legion\" start_experience_factor = 0.5 start_equipment_factor = 1.0"
+			owner = CLN
+			prioritize_location = 12266
+			count = 1
+		}
+	}
+	150 = {
+		create_unit = {
+			division = "division_template = \"Clone Armored Legion\" start_experience_factor = 0.5 start_equipment_factor = 1.0"
+			owner = CLN
+			prioritize_location = 874
+			count = 3
+		}
+	}
+	151 = {
+		create_unit = {
+			division = "division_template = \"Clone Legion\" start_experience_factor = 0.5 start_equipment_factor = 1.0"
+			owner = CLN
+			prioritize_location = 541
+			count = 3
+		}
+		create_unit = {
+			division = "division_template = \"Clone Legion\" start_experience_factor = 0.5 start_equipment_factor = 1.0"
+			owner = CLN
+			prioritize_location = 1460
+			count = 2
+		}
+		create_unit = {
+			division = "division_template = \"Clone Legion\" start_experience_factor = 0.5 start_equipment_factor = 1.0"
+			owner = CLN
+			prioritize_location = 6590
+			count = 1
+		}
+	}
+	# guarnicao imperial: 25 de stormtroopers e 5 de tanque pesado
+	149 = {
+		create_unit = {
+			division = "division_template = \"Kamino Stormtrooper Garrison\" start_experience_factor = 0.2 start_equipment_factor = 1.0"
+			owner = KAM
+			prioritize_location = 1474
+			count = 5
+		}
+		create_unit = {
+			division = "division_template = \"Kamino Stormtrooper Garrison\" start_experience_factor = 0.2 start_equipment_factor = 1.0"
+			owner = KAM
+			prioritize_location = 4253
+			count = 4
+		}
+		create_unit = {
+			division = "division_template = \"Kamino Stormtrooper Garrison\" start_experience_factor = 0.2 start_equipment_factor = 1.0"
+			owner = KAM
+			prioritize_location = 12284
+			count = 3
+		}
+		create_unit = {
+			division = "division_template = \"Kamino Stormtrooper Garrison\" start_experience_factor = 0.2 start_equipment_factor = 1.0"
+			owner = KAM
+			prioritize_location = 3955
+			count = 3
+		}
+		create_unit = {
+			division = "division_template = \"Kamino Stormtrooper Garrison\" start_experience_factor = 0.2 start_equipment_factor = 1.0"
+			owner = KAM
+			prioritize_location = 10434
+			count = 3
+		}
+		create_unit = {
+			division = "division_template = \"Kamino Stormtrooper Garrison\" start_experience_factor = 0.2 start_equipment_factor = 1.0"
+			owner = KAM
+			prioritize_location = 11706
+			count = 2
+		}
+	}
+	149 = {
+		create_unit = {
+			division = "division_template = \"Kamino Armored Garrison\" start_experience_factor = 0.2 start_equipment_factor = 1.0"
+			owner = KAM
+			prioritize_location = 1474
+			count = 5
+		}
+	}
+	220 = {
+		create_unit = {
+			division = "division_template = \"Kamino Stormtrooper Garrison\" start_experience_factor = 0.2 start_equipment_factor = 1.0"
+			owner = KAM
+			prioritize_location = 12413
+			count = 2
+		}
+		create_unit = {
+			division = "division_template = \"Kamino Stormtrooper Garrison\" start_experience_factor = 0.2 start_equipment_factor = 1.0"
+			owner = KAM
+			prioritize_location = 1033
+			count = 2
+		}
+		create_unit = {
+			division = "division_template = \"Kamino Stormtrooper Garrison\" start_experience_factor = 0.2 start_equipment_factor = 1.0"
+			owner = KAM
+			prioritize_location = 134
+			count = 1
+		}
+	}
+	CLN = {
+		declare_war_on = {
+			target = KAM
+			type = civil_war
+		}
+	}
+	if = {
+		limit = { country_exists = ORA }
+		ORA = { country_event = { id = puppet_war.5 } }
+	}
+	KAM = { news_event = { id = clone_rebellion.1 hours = 1 } }
+}
+
+# os clones venceram: Kamino inteira vai para o Kota, com cores; sem o Kota, fica com os clones
+clone_rebellion_clones_win = {
+	if = {
+		limit = { has_global_flag = KAM_clone_war_active }
+		clr_global_flag = KAM_clone_war_active
+		set_global_flag = KAM_clones_won
+		CLN = {
+			if = {
+				limit = { country_exists = KAM }
+				white_peace = KAM
+				annex_country = {
+					target = KAM
+					transfer_troops = no
+				}
+			}
+		}
+		if = {
+			limit = {
+				country_exists = KOT
+				KOT = {
+					NOT = { has_war_with = CLN }
+					NOT = { is_subject_of = EMP }
+				}
+			}
+			KOT = { set_country_flag = KOT_clones_freed_kamino }
+			CLN = {
+				CLN_cody = {
+					remove_country_leader_role = { ideology = republican_subtype }
+					set_nationality = KOT
+				}
+				if = {
+					limit = { has_character = KAM_arlan }
+					KAM_arlan = { set_nationality = KOT }
+				}
+			}
+			KOT = {
+				annex_country = {
+					target = CLN
+					transfer_troops = yes
+				}
+			}
+			149 = { add_core_of = KOT }
+			150 = { add_core_of = KOT }
+			151 = { add_core_of = KOT }
+			152 = { add_core_of = KOT }
+			220 = { add_core_of = KOT }
+			221 = { add_core_of = KOT }
+			222 = { add_core_of = KOT }
+			KOT = { country_event = { id = clone_rebellion.4 } }
+			KOT = { news_event = { id = clone_rebellion.2 hours = 1 } }
+		}
+		else = {
+			CLN = { news_event = { id = clone_rebellion.5 hours = 1 } }
+		}
+	}
+}
+
+# a guarnicao venceu: Kamino volta inteira para a KAM, que volta a ser puppet da ORA
+clone_rebellion_empire_wins = {
+	if = {
+		limit = { has_global_flag = KAM_clone_war_active }
+		clr_global_flag = KAM_clone_war_active
+		KAM = {
+			if = {
+				limit = { country_exists = CLN }
+				white_peace = CLN
+				annex_country = {
+					target = CLN
+					transfer_troops = no
+				}
+			}
+			every_owned_state = {
+				limit = {
+					is_core_of = KAM
+					NOT = { is_controlled_by = KAM }
+				}
+				set_state_controller_to = KAM
+			}
+			every_state = {
+				limit = { is_core_of = CLN }
+				remove_core_of = CLN
+			}
+			puppet_war_return = yes
+		}
+		KAM = { news_event = { id = clone_rebellion.3 hours = 1 } }
+	}
+}

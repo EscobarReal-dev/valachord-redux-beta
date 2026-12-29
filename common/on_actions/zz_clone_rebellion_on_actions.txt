@@ -1,0 +1,76 @@
+on_actions = {
+	on_daily_KAM = {
+		effect = {
+			# a rebeliao estoura no comeco de 997, se Kamino ainda for da KAM e o Kota nao estiver atacando
+			if = {
+				limit = {
+					NOT = { has_global_flag = KAM_clone_war_fired }
+					date > 997.2.1
+					date < 998.1.1
+					NOT = { country_exists = CLN }
+					NOT = { has_war_with = KOT }
+					owns_state = 149
+					owns_state = 150
+					owns_state = 151
+					owns_state = 220
+					controls_state = 149
+				}
+				clone_rebellion_start = yes
+			}
+			else_if = {
+				limit = { has_global_flag = { flag = KAM_clone_war_active days > 3 } }
+				if = {
+					limit = { NOT = { country_exists = CLN } }
+					clone_rebellion_empire_wins = yes
+				}
+				# os clones seguram as cidades principais por 14 dias seguidos
+				else_if = {
+					limit = {
+						CLN = {
+							controls_state = 149
+							controls_state = 150
+							controls_state = 151
+						}
+					}
+					add_to_variable = { clone_war_days = 1 }
+					if = {
+						limit = { check_variable = { clone_war_days > 13 } }
+						clone_rebellion_clones_win = yes
+					}
+				}
+				else = {
+					set_variable = { clone_war_days = 0 }
+				}
+			}
+		}
+	}
+	on_daily_CLN = {
+		effect = {
+			if = {
+				limit = {
+					has_global_flag = { flag = KAM_clone_war_active days > 3 }
+					NOT = { country_exists = KAM }
+				}
+				clone_rebellion_clones_win = yes
+			}
+		}
+	}
+	on_capitulation_immediate = {
+		effect = {
+			if = {
+				limit = {
+					has_global_flag = KAM_clone_war_active
+					ROOT = { tag = KAM }
+				}
+				clone_rebellion_clones_win = yes
+			}
+			else_if = {
+				limit = {
+					has_global_flag = KAM_clone_war_active
+					ROOT = { tag = CLN }
+				}
+				clone_rebellion_empire_wins = yes
+			}
+		}
+	}
+}

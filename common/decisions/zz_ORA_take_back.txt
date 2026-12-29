@@ -4,6 +4,7 @@ ORA_take_back_category = {
 		icon = generic_prepare_civil_war
 		allowed = { original_tag = ORA }
 		visible = {
+			NOT = { has_global_flag = KAM_clone_war_active }
 			has_completed_focus = ORA_retake_kamino
 			149 = {
 				owner = {

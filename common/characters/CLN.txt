@@ -1,0 +1,64 @@
+characters = {
+	CLN_cody = {
+		name = "Commander Cody"
+		portraits = {
+			army = {
+				large = "gfx/leaders/KAM/Commander_Cody.png"
+				small = "gfx/interface/ideas/KAM/Minister_Cody.png"
+			}
+			civilian = {
+				large = "gfx/leaders/KAM/Commander_Cody.png"
+				small = "gfx/interface/ideas/KAM/Minister_Cody.png"
+			}
+		}
+		country_leader = {
+			ideology = republican_subtype
+			traits = { }
+			desc = CLN_cody_desc
+		}
+		field_marshal = {
+			traits = { infantry_leader organizer career_officer land_clonewars_veteran }
+			skill = 5
+			attack_skill = 4
+			defense_skill = 4
+			planning_skill = 4
+			logistics_skill = 3
+		}
+	}
+	# generais da guarnicao imperial de Kamino, chegam quando a rebeliao comeca
+	KAM_corvin_halst = {
+		name = "Corvin Halst"
+		portraits = {
+			army = {
+				large = "gfx/leaders/EMP/Generic_Imperial_2.png"
+				small = "gfx/interface/ideas/KAM/Minister_Arlan.png"
+			}
+		}
+		field_marshal = {
+			traits = { harsh_leader organizer }
+			skill = 3
+			attack_skill = 3
+			defense_skill = 3
+			planning_skill = 2
+			logistics_skill = 2
+		}
+	}
+	KAM_edda_morvane = {
+		name = "Edda Morvane"
+		gender = female
+		portraits = {
+			army = {
+				large = "gfx/leaders/EMP/Generic_Imperial_Female_1.png"
+				small = "gfx/interface/ideas/KAM/Minister_Clairo.png"
+			}
+		}
+		corps_commander = {
+			traits = { career_officer }
+			skill = 3
+			attack_skill = 3
+			defense_skill = 2
+			planning_skill = 3
+			logistics_skill = 2
+		}
+	}
+}
