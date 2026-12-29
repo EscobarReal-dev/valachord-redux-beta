@@ -1255,7 +1255,7 @@ focus_tree = {
 				skill = 5
 				attack_skill = 3
 				defense_skill = 5
-				planning_skill = 2
+				planning_skill = 4
 				logistics_skill = 4
 			}
 			add_advisor_role = {
@@ -3260,7 +3260,7 @@ focus_tree = {
 				skill = 4
 				attack_skill = 4
 				defense_skill = 2
-				planning_skill = 2
+				planning_skill = 4
 				logistics_skill = 3
 				traits = { jedi_trait trickster organizer infantry_officer }
 			}
