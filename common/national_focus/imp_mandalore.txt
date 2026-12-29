@@ -274,7 +274,7 @@ focus_tree = {
 		available = {
 			OR = {
 				has_global_flag = mandalore_provoked
-				date > 999.6.1
+				date > 998.6.1
 			}
 		}
 		
