@@ -566,10 +566,11 @@ if = {
 		modules = {
 			fixed_main_weapon_slot = torpedo_mounting_2
 			fixed_auxiliary_weapon_slot_1 = small_bomb_bay
+			fixed_auxiliary_weapon_slot_2 = rocket_rails
 			engine_type_slot = engine_3_2x
 			special_type_slot_1 = armor_plate_small
 			special_type_slot_2 = Medium_deflector_shields
-			special_type_slot_3 = self_sealing_fuel_tanks_small
+			special_type_slot_3 = drop_tanks
 		}
 		icon = "GFX_SLR_strategic_bomber1_medium"
 	}
