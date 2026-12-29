@@ -2301,26 +2301,12 @@ focus_tree = {
 		cancel_if_invalid = no
 		continue_if_invalid = no
 		available_if_capitulated = no
-		ai_will_do = { factor = 1 }
+		ai_will_do = { factor = 1 modifier = { factor = 0 KAE = { is_subject = yes } NOT = { has_war_with = EMP } } }
 		completion_reward = {
 			army_experience = 30
 			create_wargoal = {
 				type = annex_everything
 				target = KAE
-			}
-			# a IA declara guerra na hora; a KAE sai de puppet e luta sozinha (zz_puppet_war_on_actions.txt)
-			hidden_effect = {
-				if = {
-					limit = {
-						is_ai = yes
-						country_exists = KAE
-						NOT = { has_war_with = KAE }
-					}
-					declare_war_on = {
-						target = KAE
-						type = annex_everything
-					}
-				}
 			}
 		}
 	}

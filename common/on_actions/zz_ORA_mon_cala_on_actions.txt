@@ -31,9 +31,15 @@ on_actions = {
 					ROOT = {
 						tag = MNR
 						has_war_with = MON
-						has_war_with = ORA
 					}
-					ORA = { has_country_flag = ORA_intervened_in_mon_cala }
+					OR = {
+						AND = {
+							ROOT = { has_war_with = ORA }
+							ORA = { has_country_flag = ORA_intervened_in_mon_cala }
+						}
+						# segunda guerra civil: o dono da MON esta sempre dentro
+						MON = { has_country_flag = MON_second_war }
+					}
 				}
 				MON = {
 					annex_country = {

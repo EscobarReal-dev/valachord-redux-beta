@@ -4,6 +4,8 @@
 # escopo: o puppet
 puppet_war_leave = {
 	set_country_flag = puppet_war_active
+	# nunca e apagada: as guerras seguintes nao tiram mais o puppet
+	set_country_flag = puppet_war_first_done
 	set_variable = { puppet_war_rebel_days = 0 }
 	if = {
 		limit = { has_autonomy_state = autonomy_oversector }
@@ -136,7 +138,6 @@ puppet_war_return = {
 	}
 	clr_country_flag = puppet_war_active
 	clr_country_flag = puppet_war_prior_war
-	clr_country_flag = puppet_war_for_trandosha
 	clr_country_flag = puppet_war_was_oversector
 	clr_country_flag = puppet_war_was_authority
 	clr_country_flag = puppet_war_was_in_faction
@@ -329,5 +330,63 @@ puppet_war_treaty_mon_cala = {
 	if = {
 		limit = { country_exists = EMP }
 		EMP = { country_event = { id = puppet_war.3 } }
+	}
+}
+
+# escopo: o puppet, da segunda guerra em diante. O dono entra na guerra ao lado dele
+puppet_war_overlord_joins_KAR = {
+	if = {
+		limit = {
+			is_subject_of = ORA
+			NOT = { ORA = { has_war_with = KAR } }
+		}
+		ORA = {
+			add_to_war = {
+				targeted_alliance = PREV
+				enemy = KAR
+				hostility_reason = asked_to_join
+			}
+		}
+	}
+	else_if = {
+		limit = {
+			is_subject_of = EMP
+			NOT = { EMP = { has_war_with = KAR } }
+		}
+		EMP = {
+			add_to_war = {
+				targeted_alliance = PREV
+				enemy = KAR
+				hostility_reason = asked_to_join
+			}
+		}
+	}
+}
+puppet_war_overlord_joins_MNR = {
+	if = {
+		limit = {
+			is_subject_of = ORA
+			NOT = { ORA = { has_war_with = MNR } }
+		}
+		ORA = {
+			add_to_war = {
+				targeted_alliance = PREV
+				enemy = MNR
+				hostility_reason = asked_to_join
+			}
+		}
+	}
+	else_if = {
+		limit = {
+			is_subject_of = EMP
+			NOT = { EMP = { has_war_with = MNR } }
+		}
+		EMP = {
+			add_to_war = {
+				targeted_alliance = PREV
+				enemy = MNR
+				hostility_reason = asked_to_join
+			}
+		}
 	}
 }

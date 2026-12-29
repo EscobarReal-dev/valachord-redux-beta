@@ -15,21 +15,10 @@ country_event = {
 			puppet_war_empire_peace_KAR = yes
 			if = {
 				limit = { NOT = { has_war_with = KAR } }
-				if = {
-					limit = { has_country_flag = puppet_war_for_trandosha }
-					KAR = {
-						declare_war_on = {
-							target = KAE
-							type = annex_everything
-						}
-					}
-				}
-				else = {
-					KAR = {
-						declare_war_on = {
-							target = KAE
-							type = take_core_state
-						}
+				KAR = {
+					declare_war_on = {
+						target = KAE
+						type = take_core_state
 					}
 				}
 			}
@@ -103,5 +92,31 @@ country_event = {
 
 	option = {
 		name = puppet_war.5.a
+	}
+}
+
+# escondido: da segunda guerra em diante o dono do puppet entra junto
+country_event = {
+	id = puppet_war.6
+	hidden = yes
+	is_triggered_only = yes
+
+	immediate = {
+		if = {
+			limit = {
+				tag = KAE
+				country_exists = KAR
+				has_war_with = KAR
+			}
+			puppet_war_overlord_joins_KAR = yes
+		}
+		if = {
+			limit = {
+				tag = MON
+				country_exists = MNR
+				has_war_with = MNR
+			}
+			puppet_war_overlord_joins_MNR = yes
+		}
 	}
 }

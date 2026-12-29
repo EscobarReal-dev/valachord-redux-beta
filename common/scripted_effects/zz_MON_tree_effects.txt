@@ -64,7 +64,7 @@ MON_uprising_victory = {
 	country_event = { id = moncal.20 }
 }
 
-# balanca A em 100%: os rebeldes voltam. O sistema de zz_puppet_war cuida da saida e da volta para o Imperio
+# balanca A em 100%: os rebeldes voltam. A MON continua puppet e o dono entra na guerra (puppet_war.6)
 MON_second_uprising = {
 	if = {
 		limit = { has_power_balance = { id = MON_unrest_balance } }
@@ -92,25 +92,13 @@ MON_second_uprising = {
 		}
 		add_manpower = 30000
 	}
-	if = {
-		limit = { NOT = { has_country_flag = puppet_war_active } }
-		puppet_war_leave = yes
-	}
-	every_country = {
-		limit = { has_war_with = MON }
-		white_peace = MON
-	}
 	declare_war_on = {
 		target = MNR
 		type = civil_war
 	}
 	add_civil_war_target = MNR
-	country_event = { id = puppet_war.1 days = 1 }
+	country_event = { id = puppet_war.6 days = 1 }
 	country_event = { id = moncal.23 }
-	if = {
-		limit = { country_exists = ORA }
-		ORA = { country_event = { id = puppet_war.5 } }
-	}
 }
 
 # venceu a segunda guerra civil: a balanca recomeca, se o caminho ainda nao terminou
