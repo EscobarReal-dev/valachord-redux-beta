@@ -178,8 +178,7 @@ characters = {
 		name = "Tyber Zann"
 		portraits = {
 			army = {
-				large = "gfx/leaders/BLS/Tyber_ZAMN.png"
-				small = "gfx/interface/ideas/BLS/Minister_Tyber.png"
+				large = "gfx/leaders/ORA/Tyber_Zann.png"
 			}
 		}
 	}
@@ -192,13 +191,12 @@ characters = {
 			}
 		}
 	}
-	# retrato provisorio (o da Sariss)
 	ORA_silri = {
 		name = "Silri"
 		gender = female
 		portraits = {
 			army = {
-				large = "gfx/leaders/ORA/Sariss.png"
+				large = "gfx/leaders/ORA/Silri.png"
 			}
 		}
 	}

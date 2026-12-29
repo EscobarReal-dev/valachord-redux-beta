@@ -3426,6 +3426,32 @@ focus = {
 		prerequisite = { focus = ORA_black_market }
 		completion_reward = {
 			custom_effect_tooltip = ORA_work_with_black_sun_tt
+			# Tyber Zann e Urai Fen trocam o Black Sun pela ORA
+			if = {
+				limit = { country_exists = BLS }
+				BLS = {
+					if = {
+						limit = { has_character = BLS_tyber_zann }
+						hidden_effect = {
+							if = {
+								limit = { has_idea = BLS_tyber_zann_advisor }
+								deactivate_advisor = BLS_tyber_zann_advisor
+							}
+						}
+						retire_character = BLS_tyber_zann
+					}
+					if = {
+						limit = { has_character = BLS_urai_fen }
+						hidden_effect = {
+							if = {
+								limit = { has_idea = BLS_urai_fen_advisor }
+								deactivate_advisor = BLS_urai_fen_advisor
+							}
+						}
+						retire_character = BLS_urai_fen
+					}
+				}
+			}
 			custom_effect_tooltip = ORA_tyber_joins_tt
 			hidden_effect = {
 				add_corps_commander_role = {
