@@ -1,6 +1,6 @@
 capital = 141
 
-oob = "Imperial_Puppet"
+oob = "KAE_Trandoshans"
 
 set_politics = {
 	ruling_party = imperial
@@ -20,6 +20,7 @@ set_war_support = 0.56
 
 set_technology = {
 	trandoshan_hunters = 1
+	blaster_cannons = 1 # Heavy Weapons da divisao inicial de Heavy Trandoshan
 	infantry_weapons = 1
 	gw_artillery = 1
 	interwar_antiair = 1
@@ -183,26 +184,6 @@ if = {
 	}
 }
 
-# modelo pronto para treinar trandoshanos
-division_template = {
-	name = "Trandoshan Hunters"
-	regiments = {
-		trandoshan_hunter = { x = 0 y = 0 }
-		trandoshan_hunter = { x = 0 y = 1 }
-		trandoshan_hunter = { x = 0 y = 2 }
-		trandoshan_hunter = { x = 0 y = 3 }
-		trandoshan_hunter = { x = 0 y = 4 }
-		trandoshan_hunter = { x = 1 y = 0 }
-		trandoshan_hunter = { x = 1 y = 1 }
-		trandoshan_hunter = { x = 1 y = 2 }
-		trandoshan_hunter = { x = 1 y = 3 }
-		trandoshan_hunter = { x = 1 y = 4 }
-	}
-	support = {
-		engineer = { x = 0 y = 0 }
-		recon = { x = 0 y = 1 }
-	}
-}
 
 # Early Speeder
 set_technology = { tech_trucks = 1 }
