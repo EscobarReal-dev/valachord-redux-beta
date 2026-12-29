@@ -7,8 +7,7 @@ ideas = {
 			removal_cost = -1
 			picture = generic_army_war_college
 			modifier = {
-				army_attack_factor = 0.1
-				army_org_factor = 0.1
+				army_defence_factor = 0.1
 			}
 		}
 		MNR_outer_rim_blockade = {
@@ -17,20 +16,17 @@ ideas = {
 			removal_cost = -1
 			picture = generic_army_problems
 			modifier = {
-				industrial_capacity_factory = -0.2
-				industrial_capacity_dockyard = -0.25
-				army_morale_factor = -0.1
+				consumer_goods_factor = 0.2
 			}
 		}
-		MNR_poisoned_seas = {
+		MNR_sabotaged_shipyards = {
 			allowed = { always = no }
 			allowed_civil_war = { always = no }
 			removal_cost = -1
-			picture = RAJ_partition_chaos_bad
+			picture = shipyard_crushed
 			modifier = {
-				conscription_factor = -0.3
-				stability_factor = -0.15
-				army_org_factor = -0.1
+				industrial_capacity_dockyard = -0.3
+				repair_speed_factor = -0.25
 			}
 		}
 	}

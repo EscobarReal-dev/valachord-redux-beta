@@ -483,13 +483,3 @@ country_event = {
 
 	option = { name = moncal.34.a }
 }
-news_event = {
-	id = moncal.35
-	title = moncal.35.t
-	desc = moncal.35.d
-	picture = GFX_event_valachord_007
-	is_triggered_only = yes
-	major = yes
-
-	option = { name = moncal.35.a }
-}

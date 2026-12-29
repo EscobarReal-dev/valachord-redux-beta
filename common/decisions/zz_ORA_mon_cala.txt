@@ -46,11 +46,6 @@ ORA_mon_cala_category = {
 		}
 		remove_effect = {
 			MON = {
-				if = {
-					limit = { has_idea = MON_garrison_in_disarray }
-					remove_ideas = MON_garrison_in_disarray
-				}
-				army_experience = 25
 				add_timed_idea = {
 					idea = MON_outer_rim_advisors
 					days = 180
@@ -64,7 +59,7 @@ ORA_mon_cala_category = {
 		allowed = { original_tag = ORA }
 		visible = { check_variable = { ORA_dac_stage = 2 } }
 		cost = 50
-		days_remove = 21
+		days_remove = 60
 		cancel_trigger = {
 			NOT = {
 				MNR = {
@@ -77,12 +72,8 @@ ORA_mon_cala_category = {
 			base = 30
 		}
 		remove_effect = {
-			MNR = {
-				add_timed_idea = {
-					idea = MNR_outer_rim_blockade
-					days = 240
-				}
-			}
+			custom_effect_tooltip = ORA_dac_blockade_tt
+			MNR = { add_ideas = MNR_outer_rim_blockade }
 			hidden_effect = { set_variable = { ORA_dac_stage = 3 } }
 		}
 	}
@@ -92,7 +83,7 @@ ORA_mon_cala_category = {
 		visible = { check_variable = { ORA_dac_stage = 3 } }
 		available = { has_manpower > 39999 }
 		cost = 50
-		days_remove = 30
+		days_remove = 60
 		cancel_trigger = {
 			NOT = {
 				MNR = {
@@ -149,7 +140,7 @@ ORA_mon_cala_category = {
 		allowed = { original_tag = ORA }
 		visible = { check_variable = { ORA_dac_stage = 4 } }
 		cost = 60
-		days_remove = 30
+		days_remove = 90
 		cancel_trigger = {
 			NOT = {
 				MNR = {
@@ -162,82 +153,34 @@ ORA_mon_cala_category = {
 			base = 20
 		}
 		remove_effect = {
-			custom_effect_tooltip = ORA_dac_units_20_tt
+			custom_effect_tooltip = ORA_dac_bombing_runs_tt
 			hidden_effect = {
-				damage_units = {
-					state = 7
-					limit = { tag = MNR }
-					org_damage = 0.3
-					str_damage = 0.2
-					ratio = yes
-					army = yes
+				every_state = {
+					limit = { OR = { state = 7 state = 8 state = 9 state = 10 state = 11 state = 238 state = 239 } }
+					if = {
+						limit = { infrastructure > 0 }
+						remove_building = {
+							type = infrastructure
+							level = 1
+						}
+					}
+					# 15% da populacao, em duas partes para o numero nao passar do limite das variaveis
+					set_temp_variable = { dac_loss = state_population_k }
+					multiply_temp_variable = { dac_loss = -75 }
+					add_manpower = dac_loss
+					add_manpower = dac_loss
 				}
-				damage_units = {
-					state = 8
-					limit = { tag = MNR }
-					org_damage = 0.3
-					str_damage = 0.2
-					ratio = yes
-					army = yes
-				}
-				damage_units = {
-					state = 9
-					limit = { tag = MNR }
-					org_damage = 0.3
-					str_damage = 0.2
-					ratio = yes
-					army = yes
-				}
-				damage_units = {
-					state = 10
-					limit = { tag = MNR }
-					org_damage = 0.3
-					str_damage = 0.2
-					ratio = yes
-					army = yes
-				}
-				damage_units = {
-					state = 11
-					limit = { tag = MNR }
-					org_damage = 0.3
-					str_damage = 0.2
-					ratio = yes
-					army = yes
-				}
-				damage_units = {
-					state = 238
-					limit = { tag = MNR }
-					org_damage = 0.3
-					str_damage = 0.2
-					ratio = yes
-					army = yes
-				}
-				damage_units = {
-					state = 239
-					limit = { tag = MNR }
-					org_damage = 0.3
-					str_damage = 0.2
-					ratio = yes
-					army = yes
-				}
-			}
-			every_state = {
-				limit = {
-					OR = { state = 7 state = 8 state = 9 state = 10 state = 11 state = 238 state = 239 }
-					is_controlled_by = MNR
-				}
-				damage_building = { type = arms_factory damage = 1.0 }
-				damage_building = { type = air_base damage = 2.0 }
+				MNR = { country_event = { id = moncal.33 } }
 			}
 			hidden_effect = { set_variable = { ORA_dac_stage = 5 } }
 		}
 	}
-	ORA_dac_orbital_bombardment = {
-		icon = generic_turbolazer
+	ORA_dac_sabotage_the_shipyards = {
+		icon = generic_naval_mine
 		allowed = { original_tag = ORA }
 		visible = { check_variable = { ORA_dac_stage = 5 } }
 		cost = 75
-		days_remove = 30
+		days_remove = 120
 		cancel_trigger = {
 			NOT = {
 				MNR = {
@@ -250,211 +193,13 @@ ORA_mon_cala_category = {
 			base = 15
 		}
 		remove_effect = {
-			custom_effect_tooltip = ORA_dac_units_35_tt
-			hidden_effect = {
-				damage_units = {
-					state = 7
-					limit = { tag = MNR }
-					org_damage = 0.5
-					str_damage = 0.35
-					ratio = yes
-					army = yes
-				}
-				damage_units = {
-					state = 8
-					limit = { tag = MNR }
-					org_damage = 0.5
-					str_damage = 0.35
-					ratio = yes
-					army = yes
-				}
-				damage_units = {
-					state = 9
-					limit = { tag = MNR }
-					org_damage = 0.5
-					str_damage = 0.35
-					ratio = yes
-					army = yes
-				}
-				damage_units = {
-					state = 10
-					limit = { tag = MNR }
-					org_damage = 0.5
-					str_damage = 0.35
-					ratio = yes
-					army = yes
-				}
-				damage_units = {
-					state = 11
-					limit = { tag = MNR }
-					org_damage = 0.5
-					str_damage = 0.35
-					ratio = yes
-					army = yes
-				}
-				damage_units = {
-					state = 238
-					limit = { tag = MNR }
-					org_damage = 0.5
-					str_damage = 0.35
-					ratio = yes
-					army = yes
-				}
-				damage_units = {
-					state = 239
-					limit = { tag = MNR }
-					org_damage = 0.5
-					str_damage = 0.35
-					ratio = yes
-					army = yes
-				}
-			}
-			every_state = {
-				limit = {
-					OR = { state = 7 state = 8 state = 9 state = 10 state = 11 state = 238 state = 239 }
-					is_controlled_by = MNR
-				}
-				damage_building = { type = infrastructure damage = 2.0 }
-				damage_building = { type = arms_factory damage = 2.0 }
-				damage_building = { type = industrial_complex damage = 2.0 }
-				damage_building = { type = dockyard damage = 2.0 }
-			}
+			custom_effect_tooltip = ORA_dac_sabotage_tt
 			MNR = {
-				add_stability = -0.1
-				add_manpower = -50000
-				country_event = { id = moncal.33 }
-			}
-			hidden_effect = { set_variable = { ORA_dac_stage = 6 } }
-		}
-	}
-	ORA_dac_poison_the_seas = {
-		icon = generic_naval_mine
-		allowed = { original_tag = ORA }
-		visible = { check_variable = { ORA_dac_stage = 6 } }
-		cost = 100
-		days_remove = 45
-		cancel_trigger = {
-			NOT = {
-				MNR = {
-					exists = yes
-					has_war_with = MON
-				}
-			}
-		}
-		ai_will_do = {
-			base = 0
-			modifier = {
-				add = 15
-				MNR = { controls_state = 9 }
-			}
-		}
-		remove_effect = {
-			MNR = {
-				add_ideas = MNR_poisoned_seas
+				add_ideas = MNR_sabotaged_shipyards
 				country_event = { id = moncal.34 }
 			}
-			hidden_effect = { set_variable = { ORA_dac_stage = 7 } }
-		}
-	}
-	ORA_dac_destroy_mon_calamari = {
-		icon = generic_scorched_earth
-		allowed = { original_tag = ORA }
-		visible = { check_variable = { ORA_dac_stage = 7 } }
-		cost = 150
-		days_remove = 60
-		cancel_trigger = {
-			NOT = {
-				MNR = {
-					exists = yes
-					has_war_with = MON
-				}
-			}
-		}
-		ai_will_do = {
-			base = 0
-			modifier = {
-				add = 15
-				MNR = { controls_state = 9 }
-			}
-		}
-		remove_effect = {
-			custom_effect_tooltip = ORA_dac_units_70_tt
-			hidden_effect = {
-				damage_units = {
-					state = 7
-					limit = { tag = MNR }
-					org_damage = 0.9
-					str_damage = 0.7
-					ratio = yes
-					army = yes
-				}
-				damage_units = {
-					state = 8
-					limit = { tag = MNR }
-					org_damage = 0.9
-					str_damage = 0.7
-					ratio = yes
-					army = yes
-				}
-				damage_units = {
-					state = 9
-					limit = { tag = MNR }
-					org_damage = 0.9
-					str_damage = 0.7
-					ratio = yes
-					army = yes
-				}
-				damage_units = {
-					state = 10
-					limit = { tag = MNR }
-					org_damage = 0.9
-					str_damage = 0.7
-					ratio = yes
-					army = yes
-				}
-				damage_units = {
-					state = 11
-					limit = { tag = MNR }
-					org_damage = 0.9
-					str_damage = 0.7
-					ratio = yes
-					army = yes
-				}
-				damage_units = {
-					state = 238
-					limit = { tag = MNR }
-					org_damage = 0.9
-					str_damage = 0.7
-					ratio = yes
-					army = yes
-				}
-				damage_units = {
-					state = 239
-					limit = { tag = MNR }
-					org_damage = 0.9
-					str_damage = 0.7
-					ratio = yes
-					army = yes
-				}
-			}
-			every_state = {
-				limit = {
-					OR = { state = 7 state = 8 state = 9 state = 10 state = 11 state = 238 state = 239 }
-					is_controlled_by = MNR
-				}
-				damage_building = { type = infrastructure damage = 5.0 }
-				damage_building = { type = arms_factory damage = 10.0 }
-				damage_building = { type = industrial_complex damage = 10.0 }
-				damage_building = { type = dockyard damage = 10.0 }
-				damage_building = { type = air_base damage = 10.0 }
-				add_dynamic_modifier = { modifier = ORA_dac_devastated }
-			}
-			MNR = {
-				add_stability = -0.25
-				add_war_support = -0.25
-			}
-			hidden_effect = { news_event = { id = moncal.35 hours = 6 } }
-			hidden_effect = { set_variable = { ORA_dac_stage = 8 } }
+			hidden_effect = { MON = { set_country_flag = MON_shipyards_sabotaged } }
+			hidden_effect = { set_variable = { ORA_dac_stage = 6 } }
 		}
 	}
 }

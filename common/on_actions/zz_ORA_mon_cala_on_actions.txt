@@ -16,4 +16,16 @@ on_actions = {
 			}
 		}
 	}
+	# o bloqueio so dura enquanto a guerra acontece
+	on_daily_MNR = {
+		effect = {
+			if = {
+				limit = {
+					has_idea = MNR_outer_rim_blockade
+					NOT = { has_war_with = MON }
+				}
+				remove_ideas = MNR_outer_rim_blockade
+			}
+		}
+	}
 }

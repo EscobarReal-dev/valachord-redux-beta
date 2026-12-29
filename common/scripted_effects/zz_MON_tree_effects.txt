@@ -18,7 +18,14 @@ MON_uprising_victory = {
 		limit = { has_idea = MON_mon_calamari_shipbuilding }
 		remove_ideas = MON_mon_calamari_shipbuilding
 	}
-	add_ideas = MON_destroyed_shipyards
+	if = {
+		limit = { has_country_flag = MON_shipyards_sabotaged }
+		clr_country_flag = MON_shipyards_sabotaged
+		add_ideas = MON_sabotaged_shipyards
+	}
+	else = {
+		add_ideas = MON_destroyed_shipyards
+	}
 	add_ideas = MON_flooded_cities
 	if = {
 		limit = { has_idea = MON_world_in_discord }
@@ -55,6 +62,14 @@ MON_second_uprising = {
 	}
 	set_country_flag = MON_second_war
 	MNR = {
+		if = {
+			limit = { has_idea = MNR_outer_rim_blockade }
+			remove_ideas = MNR_outer_rim_blockade
+		}
+		if = {
+			limit = { has_idea = MNR_sabotaged_shipyards }
+			remove_ideas = MNR_sabotaged_shipyards
+		}
 		transfer_state = 10
 		transfer_state = 11
 		transfer_state = 238
@@ -91,6 +106,15 @@ MON_second_uprising = {
 # venceu a segunda guerra civil: a balanca recomeca, se o caminho ainda nao terminou
 MON_second_uprising_victory = {
 	clr_country_flag = MON_second_war
+	# sabotagem na segunda guerra: dura um ano
+	if = {
+		limit = { has_country_flag = MON_shipyards_sabotaged }
+		clr_country_flag = MON_shipyards_sabotaged
+		add_timed_idea = {
+			idea = MON_sabotaged_shipyards
+			days = 365
+		}
+	}
 	clr_country_flag = MON_unrest_warned_70
 	clr_country_flag = MON_unrest_warned_85
 	if = {

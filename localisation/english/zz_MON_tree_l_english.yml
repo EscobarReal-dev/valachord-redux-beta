@@ -100,6 +100,8 @@
  MON_final_offensive_desc:0 "One last push will end the uprising."
  MON_destroyed_shipyards:0 "Destroyed Shipyards"
  MON_destroyed_shipyards_desc:0 "The finest shipyards of the Outer Rim are now burning wreckage in orbit."
+ MON_sabotaged_shipyards:0 "Sabotaged Shipyards"
+ MON_sabotaged_shipyards_desc:0 "The Outer Rim blew up the docks to keep them from the rebels. Now they are ours, and there is almost nothing left."
  MON_damaged_shipyards:0 "Damaged Shipyards"
  MON_damaged_shipyards_desc:0 "Some docks work again. Most are still scaffolding."
  MON_second_only_to_kuat_spirit:0 "Second Only to Kuat"

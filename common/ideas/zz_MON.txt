@@ -148,6 +148,17 @@ ideas = {
 				repair_speed_factor = -0.25
 			}
 		}
+		MON_sabotaged_shipyards = {
+			allowed = { always = no }
+			allowed_civil_war = { always = no }
+			removal_cost = -1
+			picture = shipyard_crushed
+			modifier = {
+				consumer_goods_factor = 0.15
+				industrial_capacity_dockyard = -0.55
+				repair_speed_factor = -0.4
+			}
+		}
 		MON_damaged_shipyards = {
 			allowed = { always = no }
 			allowed_civil_war = { always = no }

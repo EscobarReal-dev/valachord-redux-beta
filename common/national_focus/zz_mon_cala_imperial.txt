@@ -613,6 +613,13 @@ focus_tree = {
 					add_idea = MON_damaged_shipyards
 				}
 			}
+			if = {
+				limit = { has_idea = MON_sabotaged_shipyards }
+				swap_ideas = {
+					remove_idea = MON_sabotaged_shipyards
+					add_idea = MON_damaged_shipyards
+				}
+			}
 			random_owned_controlled_state = {
 				limit = {
 					is_core_of = MON
