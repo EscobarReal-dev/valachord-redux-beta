@@ -1480,7 +1480,7 @@ focus_tree = {
 		bypass = {
 		}
 		mutually_exclusive = {focus = kar_radical_tactics }
-		cost = 8
+		cost = 5
 		# caminho mais curto ate o foco de guerra (kar_slaves_no_longer)
 		ai_will_do = { factor = 1000 }
 		#prerequisite = { }
@@ -1552,7 +1552,7 @@ focus_tree = {
 		bypass = {
 		}
 		
-		cost = 8
+		cost = 5
 		# caminho mais curto ate o foco de guerra (kar_slaves_no_longer)
 		ai_will_do = { factor = 1000 }
 		prerequisite = { focus = kar_introduce_scavenging_methods }
@@ -1585,7 +1585,7 @@ focus_tree = {
 		bypass = {
 		}
 		
-		cost = 8
+		cost = 5
 		# caminho mais curto ate o foco de guerra (kar_slaves_no_longer)
 		ai_will_do = { factor = 1000 }
 		prerequisite = { focus = kar_expand_smuggling_capacities }
@@ -1617,7 +1617,7 @@ focus_tree = {
 		bypass = {
 		}
 		
-		cost = 8
+		cost = 5
 		# caminho mais curto ate o foco de guerra (kar_slaves_no_longer)
 		ai_will_do = { factor = 1000 }
 		prerequisite = { focus = kar_terrain_expertise }
@@ -1957,7 +1957,7 @@ focus_tree = {
 		bypass = {
 		}
 		
-		cost = 8
+		cost = 5
 		# caminho mais curto ate o foco de guerra (kar_slaves_no_longer)
 		ai_will_do = { factor = 1000 }
 		prerequisite = { focus = kar_radical_tactics focus = kar_rebel_tactics }
@@ -1995,7 +1995,7 @@ focus_tree = {
 		bypass = {
 		}
 		
-		cost = 8
+		cost = 5
 		# caminho mais curto ate o foco de guerra (kar_slaves_no_longer)
 		ai_will_do = { factor = 1000 }
 		prerequisite = { focus = kar_increase_camoflauge}
@@ -2035,7 +2035,7 @@ focus_tree = {
 		bypass = {
 		}
 		
-		cost = 8
+		cost = 5
 		# caminho mais curto ate o foco de guerra (kar_slaves_no_longer)
 		ai_will_do = { factor = 1000 }
 		prerequisite = { focus = kar_bolster_slave_resistance }

@@ -1,7 +1,14 @@
-# os Wookiees estao em guerra com o Imperio ou com um dos governos dele
+# os Wookiees precisam de ajuda: ainda nao controlam Kashyyyk inteira (vale antes da guerra) ou estao em guerra com o Imperio
 KAR_fights_the_empire = {
 	KAR = {
 		exists = yes
-		any_enemy_country = { has_government = imperial }
+		NOT = { has_government = imperial }
+		OR = {
+			any_enemy_country = { has_government = imperial }
+			NOT = { controls_state = 141 }
+			NOT = { controls_state = 142 }
+			NOT = { controls_state = 143 }
+			NOT = { controls_state = 144 }
+		}
 	}
 }

@@ -1,6 +1,6 @@
 ﻿l_english:
  REB_kashyyyk_aid_category:0 "Aid to Kashyyyk"
- REB_kashyyyk_aid_category_desc:0 "The §YWookiees§! are fighting the Empire on their own soil. We can send weapons, engineers and fighters."
+ REB_kashyyyk_aid_category_desc:0 "The §YWookiees§! want their world back from the Empire. We can send weapons, engineers and fighters."
  REB_send_weapons_to_kashyyyk:0 "Send Weapons to Kashyyyk"
  REB_send_weapons_to_kashyyyk_desc:0 "The blockade has gaps, and our pilots know most of them."
  REB_help_rebel_workshops:0 "Help Rebel Workshops"
@@ -9,6 +9,6 @@
  REB_send_manpower_to_kashyyyk_desc:0 "Recruits who want to fight the Empire now, and do not mind the heights."
  REB_volunteers_to_kashyyyk:0 "Volunteers for Kashyyyk"
  REB_volunteers_to_kashyyyk_desc:0 "Some of our fighters owe their lives to a Wookiee. They asked for transport before we finished the question."
- REB_kashyyyk_while_war_tt:0 "While the §YWookiees§! are at war with the Empire:"
+ REB_kashyyyk_while_war_tt:0 "Until the §YWookiees§! control all of Kashyyyk and are at peace with the Empire:"
  REB_volunteers_for_kashyyyk:0 "Volunteers for Kashyyyk"
  REB_volunteers_for_kashyyyk_desc:0 "Our fighters are free to join the Wookiees."
