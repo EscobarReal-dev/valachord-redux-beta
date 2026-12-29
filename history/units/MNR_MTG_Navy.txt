@@ -144,7 +144,7 @@ units = {
 					ship_hull_light_2 = {
 						amount = 1
 						owner = MNR
-						version_name = "Hammerhead Class"
+						version_name = "Hammerhead Corvette"
 					}
 				}
 			}
@@ -155,7 +155,7 @@ units = {
 					ship_hull_light_2 = {
 						amount = 1
 						owner = MNR
-						version_name = "Hammerhead Class"
+						version_name = "Hammerhead Corvette"
 					}
 				}
 			}
@@ -166,7 +166,7 @@ units = {
 					ship_hull_light_2 = {
 						amount = 1
 						owner = MNR
-						version_name = "Hammerhead Class"
+						version_name = "Hammerhead Corvette"
 					}
 				}
 			}
@@ -177,7 +177,7 @@ units = {
 					ship_hull_light_2 = {
 						amount = 1
 						owner = MNR
-						version_name = "Hammerhead Class"
+						version_name = "Hammerhead Corvette"
 					}
 				}
 			}
