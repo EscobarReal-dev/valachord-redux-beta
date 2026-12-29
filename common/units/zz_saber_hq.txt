@@ -29,7 +29,7 @@ sub_units = {
 
 		#Size Definitions
 		max_strength = 500
-		max_organisation = 270
+		max_organisation = 90 # media com a companhia de comando (30): 60 na divisao
 		default_morale = 1.0
 		manpower = 2000
 		deployment_cost = 10
