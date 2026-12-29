@@ -1941,15 +1941,15 @@ focus_tree = {
 			}
 		}
 	}
-	### KASHYYYK UNIDA: depois de anexar os 5 estados do planeta
+	### KASHYYYK UNIDA: arvore a parte, exige o fim da arvore politica e a guerra ganha (os 5 estados do planeta)
 	focus = {
 		id = kar_kashyyyk_united
 		icon = GFX_goal_clan_unification
-		x = 3
-		y = 7
+		x = 18
+		y = 12
 		cost = 5
 		search_filters = { FOCUS_FILTER_STABILITY FOCUS_FILTER_WAR_SUPPORT }
-		prerequisite = { focus = kar_slaves_no_longer }
+		prerequisite = { focus = kar_kashyyyks_place_in_the_galaxy }
 		available = {
 			custom_trigger_tooltip = {
 				tooltip = kar_needs_all_kashyyyk_tt
@@ -1972,8 +1972,8 @@ focus_tree = {
 	focus = {
 		id = kar_council_of_the_warchiefs
 		icon = GFX_goal_tarfful
-		x = 0
-		y = 8
+		x = 15
+		y = 13
 		cost = 8
 		search_filters = { FOCUS_FILTER_ARMY_XP }
 		prerequisite = { focus = kar_kashyyyk_united }
@@ -2034,8 +2034,8 @@ focus_tree = {
 	focus = {
 		id = kar_rebuild_the_tree_cities
 		icon = GFX_goal_wroshyr_extraction
-		x = 3
-		y = 8
+		x = 18
+		y = 13
 		cost = 8
 		search_filters = { FOCUS_FILTER_INDUSTRY }
 		prerequisite = { focus = kar_kashyyyk_united }
@@ -2098,8 +2098,8 @@ focus_tree = {
 	focus = {
 		id = kar_bowcaster_foundries
 		icon = GFX_kar_bowcaster
-		x = 6
-		y = 8
+		x = 21
+		y = 13
 		cost = 8
 		search_filters = { FOCUS_FILTER_INDUSTRY }
 		prerequisite = { focus = kar_kashyyyk_united }
@@ -2147,8 +2147,8 @@ focus_tree = {
 	focus = {
 		id = kar_oath_of_the_warchiefs
 		icon = GFX_kar_rite_of_passage
-		x = 0
-		y = 9
+		x = 15
+		y = 14
 		cost = 8
 		search_filters = { FOCUS_FILTER_ARMY_XP }
 		prerequisite = { focus = kar_council_of_the_warchiefs }
@@ -2176,8 +2176,8 @@ focus_tree = {
 	focus = {
 		id = kar_every_clan_answers
 		icon = GFX_kar_army_focus
-		x = 3
-		y = 9
+		x = 18
+		y = 14
 		cost = 8
 		search_filters = { FOCUS_FILTER_MANPOWER }
 		prerequisite = { focus = kar_rebuild_the_tree_cities }
@@ -2241,8 +2241,8 @@ focus_tree = {
 	focus = {
 		id = kar_weapons_for_every_warrior
 		icon = GFX_arm_liberators
-		x = 6
-		y = 9
+		x = 21
+		y = 14
 		cost = 8
 		search_filters = { FOCUS_FILTER_RESEARCH }
 		prerequisite = { focus = kar_bowcaster_foundries }
@@ -2278,8 +2278,8 @@ focus_tree = {
 	focus = {
 		id = kar_the_hunters_become_the_prey
 		icon = GFX_kar_terrain_expertise
-		x = 1
-		y = 10
+		x = 16
+		y = 15
 		cost = 5
 		search_filters = { FOCUS_FILTER_ANNEXATION }
 		prerequisite = { focus = kar_oath_of_the_warchiefs }
@@ -2313,8 +2313,8 @@ focus_tree = {
 	focus = {
 		id = kar_break_the_slave_empire
 		icon = GFX_goal_counter_imperials
-		x = 5
-		y = 10
+		x = 20
+		y = 15
 		cost = 5
 		search_filters = { FOCUS_FILTER_ANNEXATION }
 		prerequisite = { focus = kar_every_clan_answers }
@@ -2351,8 +2351,8 @@ focus_tree = {
 	focus = {
 		id = kar_fury_of_kashyyyk
 		icon = GFX_kar_victory_or_death
-		x = 3
-		y = 11
+		x = 18
+		y = 16
 		cost = 8
 		search_filters = { FOCUS_FILTER_ARMY_XP }
 		prerequisite = { focus = kar_the_hunters_become_the_prey focus = kar_break_the_slave_empire }
