@@ -3438,6 +3438,18 @@ focus = {
 					logistics_skill = 3
 				}
 			}
+			custom_effect_tooltip = ORA_urai_joins_tt
+			hidden_effect = {
+				add_corps_commander_role = {
+					character = ORA_urai_fen
+					traits = { bounty_hunter ranger trickster trait_reckless }
+					skill = 3
+					attack_skill = 4
+					defense_skill = 2
+					planning_skill = 3
+					logistics_skill = 2
+				}
+			}
 			hidden_effect = {
 				add_to_variable = { ORA_zs_C_operative_slot = 1 }
 				add_to_variable = { ORA_zs_C_stability_factor = -0.02 }

@@ -183,6 +183,15 @@ characters = {
 			}
 		}
 	}
+	ORA_urai_fen = {
+		name = "Urai Fen"
+		portraits = {
+			army = {
+				large = "gfx/leaders/BLS/Urai_Fen.png"
+				small = "gfx/interface/ideas/BLS/Minister_Urai.png"
+			}
+		}
+	}
 	# retrato provisorio (o da Sariss)
 	ORA_silri = {
 		name = "Silri"
