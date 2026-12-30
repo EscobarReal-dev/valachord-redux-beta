@@ -31,7 +31,7 @@ guiTypes = {
 		instantTextBoxType = {
 			name = "date"
 			position = { x = 22 y = 147 }
-			font = "hoi_21b"
+			font = "hoi_20b"
 			borderSize = {x = 0 y = 0}
 			text = "FE_BOOKMARK_DATE"
 			maxWidth = 185

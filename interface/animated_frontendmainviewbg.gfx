@@ -1,7 +1,7 @@
 spriteTypes = {
 	frameAnimatedSpriteType = {
 		name = "GFX_frontend_bg_tile_01"
-		texturefile = "gfx/animatedtextures/01.png"
+		texturefile = "gfx/animatedtextures/01.dds"
 		noOfFrames = 314
 		animation_rate_fps = 24
 		looping = yes
@@ -12,7 +12,7 @@ spriteTypes = {
 	}
 	frameAnimatedSpriteType = {
 		name = "GFX_frontend_bg_tile_02"
-		texturefile = "gfx/animatedtextures/02.png"
+		texturefile = "gfx/animatedtextures/02.dds"
 		noOfFrames = 314
 		animation_rate_fps = 24
 		looping = yes
@@ -23,7 +23,7 @@ spriteTypes = {
 	}
 	frameAnimatedSpriteType = {
 		name = "GFX_frontend_bg_tile_03"
-		texturefile = "gfx/animatedtextures/03.png"
+		texturefile = "gfx/animatedtextures/03.dds"
 		noOfFrames = 314
 		animation_rate_fps = 24
 		looping = yes
@@ -34,7 +34,7 @@ spriteTypes = {
 	}
 	frameAnimatedSpriteType = {
 		name = "GFX_frontend_bg_tile_04"
-		texturefile = "gfx/animatedtextures/04.png"
+		texturefile = "gfx/animatedtextures/04.dds"
 		noOfFrames = 314
 		animation_rate_fps = 24
 		looping = yes
@@ -45,7 +45,7 @@ spriteTypes = {
 	}
 	frameAnimatedSpriteType = {
 		name = "GFX_frontend_bg_tile_05"
-		texturefile = "gfx/animatedtextures/05.png"
+		texturefile = "gfx/animatedtextures/05.dds"
 		noOfFrames = 314
 		animation_rate_fps = 24
 		looping = yes
@@ -56,7 +56,7 @@ spriteTypes = {
 	}
 	frameAnimatedSpriteType = {
 		name = "GFX_frontend_bg_tile_06"
-		texturefile = "gfx/animatedtextures/06.png"
+		texturefile = "gfx/animatedtextures/06.dds"
 		noOfFrames = 314
 		animation_rate_fps = 24
 		looping = yes
@@ -67,7 +67,7 @@ spriteTypes = {
 	}
 	frameAnimatedSpriteType = {
 		name = "GFX_frontend_bg_tile_07"
-		texturefile = "gfx/animatedtextures/07.png"
+		texturefile = "gfx/animatedtextures/07.dds"
 		noOfFrames = 314
 		animation_rate_fps = 24
 		looping = yes
@@ -78,7 +78,7 @@ spriteTypes = {
 	}
 	frameAnimatedSpriteType = {
 		name = "GFX_frontend_bg_tile_08"
-		texturefile = "gfx/animatedtextures/08.png"
+		texturefile = "gfx/animatedtextures/08.dds"
 		noOfFrames = 314
 		animation_rate_fps = 24
 		looping = yes
@@ -89,7 +89,7 @@ spriteTypes = {
 	}
 	frameAnimatedSpriteType = {
 		name = "GFX_frontend_bg_tile_09"
-		texturefile = "gfx/animatedtextures/09.png"
+		texturefile = "gfx/animatedtextures/09.dds"
 		noOfFrames = 314
 		animation_rate_fps = 24
 		looping = yes
@@ -100,7 +100,7 @@ spriteTypes = {
 	}
 	frameAnimatedSpriteType = {
 		name = "GFX_frontend_bg_tile_10"
-		texturefile = "gfx/animatedtextures/10.png"
+		texturefile = "gfx/animatedtextures/10.dds"
 		noOfFrames = 314
 		animation_rate_fps = 24
 		looping = yes
@@ -111,7 +111,7 @@ spriteTypes = {
 	}
 	frameAnimatedSpriteType = {
 		name = "GFX_frontend_bg_tile_11"
-		texturefile = "gfx/animatedtextures/11.png"
+		texturefile = "gfx/animatedtextures/11.dds"
 		noOfFrames = 314
 		animation_rate_fps = 24
 		looping = yes
@@ -122,7 +122,7 @@ spriteTypes = {
 	}
 	frameAnimatedSpriteType = {
 		name = "GFX_frontend_bg_tile_12"
-		texturefile = "gfx/animatedtextures/12.png"
+		texturefile = "gfx/animatedtextures/12.dds"
 		noOfFrames = 314
 		animation_rate_fps = 24
 		looping = yes
@@ -133,7 +133,7 @@ spriteTypes = {
 	}
 	frameAnimatedSpriteType = {
 		name = "GFX_frontend_bg_tile_13"
-		texturefile = "gfx/animatedtextures/13.png"
+		texturefile = "gfx/animatedtextures/13.dds"
 		noOfFrames = 314
 		animation_rate_fps = 24
 		looping = yes
@@ -144,7 +144,7 @@ spriteTypes = {
 	}
 	frameAnimatedSpriteType = {
 		name = "GFX_frontend_bg_tile_14"
-		texturefile = "gfx/animatedtextures/14.png"
+		texturefile = "gfx/animatedtextures/14.dds"
 		noOfFrames = 314
 		animation_rate_fps = 24
 		looping = yes
@@ -155,7 +155,7 @@ spriteTypes = {
 	}
 	frameAnimatedSpriteType = {
 		name = "GFX_frontend_bg_tile_15"
-		texturefile = "gfx/animatedtextures/15.png"
+		texturefile = "gfx/animatedtextures/15.dds"
 		noOfFrames = 314
 		animation_rate_fps = 24
 		looping = yes
@@ -166,7 +166,7 @@ spriteTypes = {
 	}
 	frameAnimatedSpriteType = {
 		name = "GFX_frontend_bg_tile_16"
-		texturefile = "gfx/animatedtextures/16.png"
+		texturefile = "gfx/animatedtextures/16.dds"
 		noOfFrames = 314
 		animation_rate_fps = 24
 		looping = yes
@@ -177,7 +177,7 @@ spriteTypes = {
 	}
 	frameAnimatedSpriteType = {
 		name = "GFX_frontend_bg_tile_17"
-		texturefile = "gfx/animatedtextures/17.png"
+		texturefile = "gfx/animatedtextures/17.dds"
 		noOfFrames = 314
 		animation_rate_fps = 24
 		looping = yes
@@ -188,7 +188,7 @@ spriteTypes = {
 	}
 	frameAnimatedSpriteType = {
 		name = "GFX_frontend_bg_tile_18"
-		texturefile = "gfx/animatedtextures/18.png"
+		texturefile = "gfx/animatedtextures/18.dds"
 		noOfFrames = 314
 		animation_rate_fps = 24
 		looping = yes
@@ -199,7 +199,7 @@ spriteTypes = {
 	}
 	frameAnimatedSpriteType = {
 		name = "GFX_frontend_bg_tile_19"
-		texturefile = "gfx/animatedtextures/19.png"
+		texturefile = "gfx/animatedtextures/19.dds"
 		noOfFrames = 314
 		animation_rate_fps = 24
 		looping = yes
@@ -210,7 +210,7 @@ spriteTypes = {
 	}
 	frameAnimatedSpriteType = {
 		name = "GFX_frontend_bg_tile_20"
-		texturefile = "gfx/animatedtextures/20.png"
+		texturefile = "gfx/animatedtextures/20.dds"
 		noOfFrames = 314
 		animation_rate_fps = 24
 		looping = yes
@@ -221,7 +221,7 @@ spriteTypes = {
 	}
 	frameAnimatedSpriteType = {
 		name = "GFX_frontend_bg_tile_21"
-		texturefile = "gfx/animatedtextures/21.png"
+		texturefile = "gfx/animatedtextures/21.dds"
 		noOfFrames = 314
 		animation_rate_fps = 24
 		looping = yes
@@ -232,7 +232,7 @@ spriteTypes = {
 	}
 	frameAnimatedSpriteType = {
 		name = "GFX_frontend_bg_tile_22"
-		texturefile = "gfx/animatedtextures/22.png"
+		texturefile = "gfx/animatedtextures/22.dds"
 		noOfFrames = 314
 		animation_rate_fps = 24
 		looping = yes
@@ -243,7 +243,7 @@ spriteTypes = {
 	}
 	frameAnimatedSpriteType = {
 		name = "GFX_frontend_bg_tile_23"
-		texturefile = "gfx/animatedtextures/23.png"
+		texturefile = "gfx/animatedtextures/23.dds"
 		noOfFrames = 314
 		animation_rate_fps = 24
 		looping = yes
@@ -254,7 +254,7 @@ spriteTypes = {
 	}
 	frameAnimatedSpriteType = {
 		name = "GFX_frontend_bg_tile_24"
-		texturefile = "gfx/animatedtextures/24.png"
+		texturefile = "gfx/animatedtextures/24.dds"
 		noOfFrames = 314
 		animation_rate_fps = 24
 		looping = yes
@@ -265,7 +265,7 @@ spriteTypes = {
 	}
 	frameAnimatedSpriteType = {
 		name = "GFX_frontend_bg_tile_25"
-		texturefile = "gfx/animatedtextures/25.png"
+		texturefile = "gfx/animatedtextures/25.dds"
 		noOfFrames = 314
 		animation_rate_fps = 24
 		looping = yes
@@ -276,7 +276,7 @@ spriteTypes = {
 	}
 	frameAnimatedSpriteType = {
 		name = "GFX_frontend_bg_tile_26"
-		texturefile = "gfx/animatedtextures/26.png"
+		texturefile = "gfx/animatedtextures/26.dds"
 		noOfFrames = 314
 		animation_rate_fps = 24
 		looping = yes
@@ -287,7 +287,7 @@ spriteTypes = {
 	}
 	frameAnimatedSpriteType = {
 		name = "GFX_frontend_bg_tile_27"
-		texturefile = "gfx/animatedtextures/27.png"
+		texturefile = "gfx/animatedtextures/27.dds"
 		noOfFrames = 314
 		animation_rate_fps = 24
 		looping = yes
@@ -298,7 +298,7 @@ spriteTypes = {
 	}
 	frameAnimatedSpriteType = {
 		name = "GFX_frontend_bg_tile_28"
-		texturefile = "gfx/animatedtextures/28.png"
+		texturefile = "gfx/animatedtextures/28.dds"
 		noOfFrames = 314
 		animation_rate_fps = 24
 		looping = yes
@@ -309,7 +309,7 @@ spriteTypes = {
 	}
 	frameAnimatedSpriteType = {
 		name = "GFX_frontend_bg_tile_29"
-		texturefile = "gfx/animatedtextures/29.png"
+		texturefile = "gfx/animatedtextures/29.dds"
 		noOfFrames = 314
 		animation_rate_fps = 24
 		looping = yes
@@ -320,7 +320,7 @@ spriteTypes = {
 	}
 	frameAnimatedSpriteType = {
 		name = "GFX_frontend_bg_tile_30"
-		texturefile = "gfx/animatedtextures/30.png"
+		texturefile = "gfx/animatedtextures/30.dds"
 		noOfFrames = 314
 		animation_rate_fps = 24
 		looping = yes
@@ -331,7 +331,7 @@ spriteTypes = {
 	}
 	frameAnimatedSpriteType = {
 		name = "GFX_frontend_bg_tile_31"
-		texturefile = "gfx/animatedtextures/31.png"
+		texturefile = "gfx/animatedtextures/31.dds"
 		noOfFrames = 314
 		animation_rate_fps = 24
 		looping = yes
@@ -342,7 +342,7 @@ spriteTypes = {
 	}
 	frameAnimatedSpriteType = {
 		name = "GFX_frontend_bg_tile_32"
-		texturefile = "gfx/animatedtextures/32.png"
+		texturefile = "gfx/animatedtextures/32.dds"
 		noOfFrames = 314
 		animation_rate_fps = 24
 		looping = yes
@@ -353,7 +353,7 @@ spriteTypes = {
 	}
 	frameAnimatedSpriteType = {
 		name = "GFX_frontend_bg_tile_33"
-		texturefile = "gfx/animatedtextures/33.png"
+		texturefile = "gfx/animatedtextures/33.dds"
 		noOfFrames = 314
 		animation_rate_fps = 24
 		looping = yes
@@ -364,7 +364,7 @@ spriteTypes = {
 	}
 	frameAnimatedSpriteType = {
 		name = "GFX_frontend_bg_tile_34"
-		texturefile = "gfx/animatedtextures/34.png"
+		texturefile = "gfx/animatedtextures/34.dds"
 		noOfFrames = 314
 		animation_rate_fps = 24
 		looping = yes
@@ -375,7 +375,7 @@ spriteTypes = {
 	}
 	frameAnimatedSpriteType = {
 		name = "GFX_frontend_bg_tile_35"
-		texturefile = "gfx/animatedtextures/35.png"
+		texturefile = "gfx/animatedtextures/35.dds"
 		noOfFrames = 314
 		animation_rate_fps = 24
 		looping = yes
@@ -386,7 +386,7 @@ spriteTypes = {
 	}
 	frameAnimatedSpriteType = {
 		name = "GFX_frontend_bg_tile_36"
-		texturefile = "gfx/animatedtextures/36.png"
+		texturefile = "gfx/animatedtextures/36.dds"
 		noOfFrames = 314
 		animation_rate_fps = 24
 		looping = yes
@@ -397,7 +397,7 @@ spriteTypes = {
 	}
 	frameAnimatedSpriteType = {
 		name = "GFX_frontend_bg_tile_37"
-		texturefile = "gfx/animatedtextures/37.png"
+		texturefile = "gfx/animatedtextures/37.dds"
 		noOfFrames = 314
 		animation_rate_fps = 24
 		looping = yes

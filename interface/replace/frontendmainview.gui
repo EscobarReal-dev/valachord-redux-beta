@@ -848,7 +848,7 @@ guiTypes = {
 			name ="skyforge_label"
 			position = { x =-160 y =945 }
 			textureFile = ""
-			font = "hoi_16typewriter"
+			font = "hoi4_typewriter16"
 			borderSize = {x = 0 y = 0}
 			text = "Background courtesy of @SkyForgeFilms on Youtube"
 			format = right
