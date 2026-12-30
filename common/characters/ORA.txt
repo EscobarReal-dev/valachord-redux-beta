@@ -1167,12 +1167,12 @@ characters = {
 	}
 	ORA_melvar = {
 		name = "Melvar"
-		corps_commander = {
-			traits = { career_officer harsh_leader skilled_staffer }
-			skill = 3
-			attack_skill = 2
+		field_marshal = {
+			traits = { career_officer harsh_leader organizer }
+			skill = 4
+			attack_skill = 3
 			defense_skill = 2
-			planning_skill = 3
+			planning_skill = 4
 			logistics_skill = 3
 		}
 		advisor = {
