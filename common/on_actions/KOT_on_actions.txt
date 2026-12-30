@@ -11,4 +11,32 @@ on_actions = {
 		}
 	}
 
+	# Kamino (149) vira a capital do Kota assim que ele a captura. Se ainda estiver em guerra com o dono, fica com o estado na hora
+	on_daily_KOT = {
+		effect = {
+			if = {
+				limit = {
+					NOT = { has_country_flag = KOT_kamino_is_capital }
+					NOT = { has_country_flag = kota_ryloth_commonwealth_flag }
+					has_full_control_of_state = 149
+					OR = {
+						owns_state = 149
+						149 = { owner = { has_war_with = KOT } }
+					}
+				}
+				set_country_flag = KOT_kamino_is_capital
+				if = {
+					limit = { NOT = { owns_state = 149 } }
+					transfer_state = 149
+				}
+				149 = { add_core_of = KOT }
+				set_capital = {
+					state = 149
+					remember_old_capital = no
+				}
+				country_event = { id = kotas_militia.30 }
+			}
+		}
+	}
+
 }

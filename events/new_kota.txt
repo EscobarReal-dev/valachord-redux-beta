@@ -539,4 +539,17 @@ country_event = {
 	}
 }
 
+#Kamino vira capital (disparado por KOT_on_actions.txt)
+country_event = {
+	id = kotas_militia.30
+	title = kotas_militia.2.t
+	desc = kotas_militia.2.d
+	picture = GFX_report_event_generic_industry
 
+	fire_only_once = yes
+	is_triggered_only = yes
+
+	option = {
+		name = kotas_militia.2.a
+	}
+}
