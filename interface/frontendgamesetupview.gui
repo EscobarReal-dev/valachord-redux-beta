@@ -869,11 +869,11 @@ guiTypes = {
 				alwaystransparent = yes
 			}
 			
-			# selo New: ORA (4o major), MON, KAR e KAE (3o a 5o minor). A ordem vem de common/bookmarks
+			# selo New: ORA (7o major), MON, KAR e KAE (3o a 5o minor). Posicoes vistas no jogo: a ordem dos majors nao e a do arquivo
 			iconType = {
 				name = "new_frame_1"
 				spriteType = "GFX_new_tree_frame"
-				position = { x = 430 y = -446 }
+				position = { x = 880 y = -446 }
 				Orientation = "UPPER_LEFT"
 				alwaystransparent = yes
 			}
@@ -913,7 +913,7 @@ guiTypes = {
 			iconType = {
 				name = "new_focus_tree_1"
 				spriteType = "GFX_new_focus_tree"
-				position = { x = 549 y = -446 }
+				position = { x = 999 y = -446 }
 				Orientation = "UPPER_LEFT"
 				pdx_tooltip = "FE_NEW_FOCUS_TREE_TT"
 			}
