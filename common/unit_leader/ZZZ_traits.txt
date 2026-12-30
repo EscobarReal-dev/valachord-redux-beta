@@ -247,9 +247,12 @@ leader_traits = {
 			
 		}
 		
+		allowed = {
+			NOT = { has_id = 4 } # Blitzer Harrsk nao vira Grande Almirante
+		}
+		
 		gain_xp = {
 			has_trait = emp_admiral
-			NOT = { has_id = 4 } # Blitzer Harrsk nao vira Grande Almirante
 		}
 		cost = 4000
 		

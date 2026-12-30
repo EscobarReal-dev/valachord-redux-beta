@@ -500,6 +500,7 @@ country_event = {
 			ORA_wilhuff_tarkin = {
 				retire = yes
 			}
+			hidden_effect = { ORA_retire_tarkin_marshal = yes }
 		}
 		hidden_effect = {
 			country_event = {

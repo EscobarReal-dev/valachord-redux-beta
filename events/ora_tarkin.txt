@@ -20,6 +20,7 @@ country_event = {
 		}
 		hidden_effect = {
 			retire_character = ORA_wilhuff_tarkin
+			ORA_retire_tarkin_marshal = yes
 			if = {
 				limit = { NOT = { has_country_flag = ORA_mimban_disaster } }
 				promote_character = ORA_ardus_kaine

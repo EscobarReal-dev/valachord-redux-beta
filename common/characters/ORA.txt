@@ -7,14 +7,6 @@ characters = {
 			
 			desc = POLITICS_TARKIN_DESC
 		}
-		field_marshal = {
-			traits = { old_guard harsh_leader politically_connected land_clonewars_veteran tarkinist_officer }
-			skill = 4
-			attack_skill = 3
-			defense_skill = 4
-			planning_skill = 4
-			logistics_skill = 2
-		}
 		navy_leader = {
 			traits = { navy_cocky emp_admiral navy_clonewars_veteran }
 			skill = 4
@@ -112,14 +104,6 @@ characters = {
 	}
 	ORA_sander_delvardus = {
 		name = "Sander Delvardus"
-		field_marshal = {
-			traits = { politically_connected harsh_leader trait_reckless career_officer tarkinist_officer }
-			skill = 4
-			attack_skill = 3
-			defense_skill = 2
-			planning_skill = 3
-			logistics_skill = 2
-		}
 		navy_leader = {
 			traits = { emp_admiral battleship_adherent ironside tarkinist_officer }
 			skill = 3
@@ -314,14 +298,6 @@ characters = {
 			expire = "3000.01.01.01"
 			desc = POLITICS_ZSINJ_DESC
 		}
-		field_marshal = {
-			traits = { media_personality brilliant_strategist politically_connected land_clonewars_veteran }
-			skill = 4
-			attack_skill = 3
-			defense_skill = 3
-			planning_skill = 4
-			logistics_skill = 3
-		}
 		navy_leader = {
 			traits = { naval_lineage navy_media_personality bold superior_tactician navy_clonewars_veteran emp_commodore }
 			skill = 5
@@ -464,14 +440,6 @@ characters = {
 	ORA_natasi_daala = {
 		name = "Natasi Daala"
 		gender = female
-		corps_commander = {
-			traits = { trait_reckless harsh_leader tarkinist_officer }
-			skill = 2
-			attack_skill = 3
-			defense_skill = 1
-			planning_skill = 2
-			logistics_skill = 1
-		}
 		navy_leader = {
 			traits = { bold politically_connected seawolf tarkinist_officer emp_admiral }
 			skill = 3
@@ -1167,12 +1135,12 @@ characters = {
 	}
 	ORA_melvar = {
 		name = "Melvar"
-		corps_commander = {
-			traits = { career_officer harsh_leader skilled_staffer }
-			skill = 3
-			attack_skill = 2
+		field_marshal = {
+			traits = { career_officer harsh_leader organizer }
+			skill = 4
+			attack_skill = 3
 			defense_skill = 2
-			planning_skill = 3
+			planning_skill = 4
 			logistics_skill = 3
 		}
 		advisor = {
@@ -1254,6 +1222,78 @@ characters = {
 			army = {
 				large = "gfx/leaders/ORA/Lanu_Pasiq.png"
 				small = "gfx/interface/ideas/ORA/Minister_Lanu_Pasiq.png"
+			}
+		}
+	}
+
+	# O jogo so aceita um cargo militar por personagem: quem ja e almirante perde o cargo em terra.
+	# Por isso Tarkin, Zsinj, Delvardus e Daala tem uma segunda ficha, so para comandar em terra.
+	ORA_wilhuff_tarkin_marshal = {
+		name = "Wilhuff Tarkin"
+		field_marshal = {
+			traits = { old_guard harsh_leader politically_connected land_clonewars_veteran tarkinist_officer }
+			skill = 4
+			attack_skill = 3
+			defense_skill = 4
+			planning_skill = 4
+			logistics_skill = 2
+		}
+		portraits = {
+			army = {
+				large = "gfx/leaders/EMP/Wilhuff_Tarkin.png"
+				small = "gfx/interface/ideas/EMP/Minister_Tarkin.png"
+			}
+		}
+	}
+	ORA_zsinj_marshal = {
+		name = "Zsinj"
+		field_marshal = {
+			traits = { media_personality brilliant_strategist politically_connected land_clonewars_veteran }
+			skill = 4
+			attack_skill = 3
+			defense_skill = 3
+			planning_skill = 4
+			logistics_skill = 3
+		}
+		portraits = {
+			army = {
+				large = "gfx/leaders/ORA/Zsinj.png"
+				small = "gfx/interface/ideas/ORA/Minister_Zsinj.png"
+			}
+		}
+	}
+	ORA_sander_delvardus_marshal = {
+		name = "Sander Delvardus"
+		field_marshal = {
+			traits = { politically_connected harsh_leader trait_reckless career_officer tarkinist_officer }
+			skill = 4
+			attack_skill = 3
+			defense_skill = 2
+			planning_skill = 3
+			logistics_skill = 2
+		}
+		portraits = {
+			army = {
+				large = "gfx/leaders/ORA/Sander_Delvardus.png"
+				small = "gfx/interface/ideas/ORA/Minister_Delvardus.png"
+			}
+		}
+	}
+	ORA_natasi_daala_general = {
+		name = "Natasi Daala"
+		gender = female
+		corps_commander = {
+			traits = { trait_reckless harsh_leader tarkinist_officer }
+			skill = 2
+			attack_skill = 3
+			defense_skill = 1
+			planning_skill = 2
+			logistics_skill = 1
+		}
+		portraits = {
+			army = {
+				large = "gfx/leaders/ORA/Natasi_Daala.png"
+				small = "gfx/interface/ideas/ORA/Minister_Daala.png"
 			}
 		}
 	}
