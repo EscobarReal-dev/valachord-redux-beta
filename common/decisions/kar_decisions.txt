@@ -276,6 +276,32 @@ KAR_slave_revolts = {
 
 }
 KAR_industrial_expansion = {
+	# para partidas em que o foco da frota ja tinha terminado e so criou uma nave de cada
+	kar_missing_ships = {
+		icon = GFX_decision_generic_naval
+		fire_only_once = yes
+		visible = {
+			has_completed_focus = kar_fleet_of_free_kashyyyk
+			NOT = { has_country_flag = KAR_full_fleet_received }
+		}
+		available = {
+			custom_trigger_tooltip = {
+				tooltip = kar_needs_coast_tt
+				OR = {
+					controls_state = 141
+					controls_state = 142
+					controls_state = 143
+					controls_state = 144
+				}
+			}
+		}
+		cost = 0
+		ai_will_do = { factor = 100 }
+		complete_effect = {
+			custom_effect_tooltip = kar_missing_ships_tt
+			hidden_effect = { KAR_rest_of_the_fleet = yes }
+		}
+	}
 	kar_power_expansion = {
 		allowed = { tag = KAR}
 		available = {

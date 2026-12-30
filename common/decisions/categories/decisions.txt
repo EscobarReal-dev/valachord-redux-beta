@@ -26,7 +26,7 @@ KAR_industrial_expansion = {
 	}
 	visible_when_empty = no
 	visible = {
-		OR = { has_completed_focus = kar_begin_industrial_rebuilding has_completed_focus = kar_local_workshops }
+		OR = { has_completed_focus = kar_begin_industrial_rebuilding has_completed_focus = kar_local_workshops has_completed_focus = kar_fleet_of_free_kashyyyk }
 	}
 	priority = 30
 }

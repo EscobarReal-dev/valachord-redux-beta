@@ -9,3 +9,36 @@ KAR_enable_wookiee_fleet = {
 		}
 	}
 }
+
+# o jogo ignora 'amount' no create_ship: uma linha por nave. 19 Hammerhead e 9 Quasar (o foco cria a primeira de cada)
+KAR_rest_of_the_fleet = {
+	create_ship = { type = ship_hull_light_2 equipment_variant = "Hammerhead Class" creator = KAR }
+	create_ship = { type = ship_hull_light_2 equipment_variant = "Hammerhead Class" creator = KAR }
+	create_ship = { type = ship_hull_light_2 equipment_variant = "Hammerhead Class" creator = KAR }
+	create_ship = { type = ship_hull_light_2 equipment_variant = "Hammerhead Class" creator = KAR }
+	create_ship = { type = ship_hull_light_2 equipment_variant = "Hammerhead Class" creator = KAR }
+	create_ship = { type = ship_hull_light_2 equipment_variant = "Hammerhead Class" creator = KAR }
+	create_ship = { type = ship_hull_light_2 equipment_variant = "Hammerhead Class" creator = KAR }
+	create_ship = { type = ship_hull_light_2 equipment_variant = "Hammerhead Class" creator = KAR }
+	create_ship = { type = ship_hull_light_2 equipment_variant = "Hammerhead Class" creator = KAR }
+	create_ship = { type = ship_hull_light_2 equipment_variant = "Hammerhead Class" creator = KAR }
+	create_ship = { type = ship_hull_light_2 equipment_variant = "Hammerhead Class" creator = KAR }
+	create_ship = { type = ship_hull_light_2 equipment_variant = "Hammerhead Class" creator = KAR }
+	create_ship = { type = ship_hull_light_2 equipment_variant = "Hammerhead Class" creator = KAR }
+	create_ship = { type = ship_hull_light_2 equipment_variant = "Hammerhead Class" creator = KAR }
+	create_ship = { type = ship_hull_light_2 equipment_variant = "Hammerhead Class" creator = KAR }
+	create_ship = { type = ship_hull_light_2 equipment_variant = "Hammerhead Class" creator = KAR }
+	create_ship = { type = ship_hull_light_2 equipment_variant = "Hammerhead Class" creator = KAR }
+	create_ship = { type = ship_hull_light_2 equipment_variant = "Hammerhead Class" creator = KAR }
+	create_ship = { type = ship_hull_light_2 equipment_variant = "Hammerhead Class" creator = KAR }
+	create_ship = { type = ship_hull_light_carrier equipment_variant = "Quasar Fire-Class" creator = KAR }
+	create_ship = { type = ship_hull_light_carrier equipment_variant = "Quasar Fire-Class" creator = KAR }
+	create_ship = { type = ship_hull_light_carrier equipment_variant = "Quasar Fire-Class" creator = KAR }
+	create_ship = { type = ship_hull_light_carrier equipment_variant = "Quasar Fire-Class" creator = KAR }
+	create_ship = { type = ship_hull_light_carrier equipment_variant = "Quasar Fire-Class" creator = KAR }
+	create_ship = { type = ship_hull_light_carrier equipment_variant = "Quasar Fire-Class" creator = KAR }
+	create_ship = { type = ship_hull_light_carrier equipment_variant = "Quasar Fire-Class" creator = KAR }
+	create_ship = { type = ship_hull_light_carrier equipment_variant = "Quasar Fire-Class" creator = KAR }
+	create_ship = { type = ship_hull_light_carrier equipment_variant = "Quasar Fire-Class" creator = KAR }
+	set_country_flag = KAR_full_fleet_received
+}

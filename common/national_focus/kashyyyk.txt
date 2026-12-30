@@ -1405,8 +1405,8 @@ focus_tree = {
 		available = {
 			OR = {
 				has_country_flag = republican_kashyyyk 
-				has_country_flag = kar_compromise 
-				has_country_flag = kar_tarffuls_radicalism
+				has_country_flag = compromise_kashyyyk 
+				has_country_flag = radical_kashyyyk
 			}
 		}
 		
@@ -2935,13 +2935,11 @@ focus_tree = {
 						type = ship_hull_light_2
 						equipment_variant = "Hammerhead Class"
 						creator = KAR
-						amount = 20
 					}
 					create_ship = {
 						type = ship_hull_light_carrier
 						equipment_variant = "Quasar Fire-Class"
 						creator = KAR
-						amount = 10
 					}
 					create_ship = {
 						type = ship_hull_heavy_2
@@ -2949,6 +2947,7 @@ focus_tree = {
 						creator = KAR
 						name = "Spirit of Kashyyyk"
 					}
+					KAR_rest_of_the_fleet = yes
 				}
 			}
 			custom_effect_tooltip = kar_fleet_ships_tt

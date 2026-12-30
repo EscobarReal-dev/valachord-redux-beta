@@ -26,3 +26,6 @@
  kar_fleet_planes_tt:0 "The carriers come with §Y500§! A-Wings and §Y500§! Y-Wings, sent to our stockpile."
  KAR_wookiee_fleet_dynamic_modifier:0 "The Wookiee Fleet"
  KAR_wookiee_fleet_dynamic_modifier_desc:0 "What began as a handful of shipwrights in the Shadowlands is slowly becoming a navy."
+ kar_missing_ships:0 "The Rest of the Fleet"
+ kar_missing_ships_desc:0 "Most of the hulls promised to us never left the docks. It is time to bring them home."
+ kar_missing_ships_tt:0 "We receive the missing §Y19§! Hammerhead destroyers and §Y9§! Quasar Fire light carriers."
