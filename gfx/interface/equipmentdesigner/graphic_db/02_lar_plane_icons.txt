@@ -1,0 +1,13 @@
+# Substitui a lista da DLC: os paises da Terra nao existem no mod e os modelos deles nao carregam. So fica a parte generica.
+default = {
+	small_plane_airframe = {
+		pool = {
+			icons = { 
+				
+			 }
+			 models= {
+
+			 }
+		}
+	}
+}

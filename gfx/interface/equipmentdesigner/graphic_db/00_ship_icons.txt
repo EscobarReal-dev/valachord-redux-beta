@@ -472,7 +472,7 @@ default = {
 			}
 			models = {
 				carrier_entity #Generic
-				carrier_0_entity #Generic
+				# modelo inexistente no mod: carrier_0_entity #Generic
 			}
 		}
 	}
@@ -486,7 +486,7 @@ default = {
 				GFX_basic_ship_hull_carrier_medium #Generic
 			}
 			models = {
-				carrier_0_entity #Generic
+				# modelo inexistente no mod: carrier_0_entity #Generic
 				carrier_entity #Generic
 			}
 		}
@@ -502,7 +502,7 @@ default = {
 				GFX_improved_ship_hull_carrier_medium #Generic
 			}
 			models = {
-				carrier_0_entity #Generic
+				# modelo inexistente no mod: carrier_0_entity #Generic
 				carrier_entity #Generic
 			}
 		}
@@ -519,7 +519,7 @@ default = {
 				GFX_advanced_ship_hull_carrier_medium #Generic
 			}
 			models = {
-				carrier_0_entity #Generic
+				# modelo inexistente no mod: carrier_0_entity #Generic
 				carrier_entity #Generic
 			}
 		}
@@ -625,7 +625,7 @@ default = {
 				GFX_ship_hull_cruiser_submarine_medium
 			}
 			models = {
-				ship_hull_cruiser_submarine_entity
+				# modelo inexistente no mod: ship_hull_cruiser_submarine_entity
 			}
 		}
 	}
@@ -638,7 +638,7 @@ default = {
 				GFX_ship_hull_carrier_submarine_medium
 			}
 			models = {
-				ship_hull_carrier_submarine_entity
+				# modelo inexistente no mod: ship_hull_carrier_submarine_entity
 			}
 		}
 	}
@@ -651,7 +651,7 @@ default = {
 				GFX_ship_hull_fleet_submarine_medium
 			}
 			models = {
-				ship_hull_fleet_submarine_entity
+				# modelo inexistente no mod: ship_hull_fleet_submarine_entity
 			}
 		}
 	}
@@ -664,7 +664,7 @@ default = {
 				GFX_ship_hull_nuclear_submarine_medium
 			}
 			models = {
-				ship_hull_nuclear_powered_submarine_entity
+				# modelo inexistente no mod: ship_hull_nuclear_powered_submarine_entity
 			}
 		}
 	}
@@ -689,7 +689,7 @@ default = {
 				GFX_ship_hull_mega_carrier_medium
 			}
 			models = {
-				ship_hull_ice_carrier_entity
+				# modelo inexistente no mod: ship_hull_ice_carrier_entity
 			}
 		}
 	}
@@ -702,7 +702,7 @@ default = {
 				GFX_ship_hull_carrier_modern_medium
 			}
 			models = {
-				ship_hull_super_carrier_entity
+				# modelo inexistente no mod: ship_hull_super_carrier_entity
 			}
 		}
 	}
@@ -730,7 +730,7 @@ default = {
 				GFX_ship_hull_heavy_modern_medium
 			}
 			models = {
-				ship_hull_modern_super_battleship_entity
+				# modelo inexistente no mod: ship_hull_modern_super_battleship_entity
 			}
 		}
 	}
@@ -765,7 +765,7 @@ ENG = {
 			icons = {
 			}
 			models = {
-				ENG_destroyer_entity #Tribal Class (1938)
+				# modelo inexistente no mod: ENG_destroyer_entity #Tribal Class (1938)
 			}
 		}
 	}
@@ -829,7 +829,7 @@ ENG = {
 			icons = {
 			}
 			models = {
-				ENG_light_cruiser_entity #HMS Leander (1933)
+				# modelo inexistente no mod: ENG_light_cruiser_entity #HMS Leander (1933)
 			}
 		}
 	}
@@ -854,7 +854,7 @@ ENG = {
 				GFX_ENG_basic_ship_hull_cruiser_medium #Genric from Heavy Cruisers pack
 			}
 			models = {
-				ENG_light_cruiser_entity #HMS Leander (1933)
+				# modelo inexistente no mod: ENG_light_cruiser_entity #HMS Leander (1933)
 			}
 		}
 	}
@@ -869,7 +869,7 @@ ENG = {
 				GFX_ENG_improved_ship_hull_cruiser_medium #Genric from Heavy Cruisers pack
 			}
 			models = {
-				ENG_light_cruiser_entity #HMS Leander (1933)
+				# modelo inexistente no mod: ENG_light_cruiser_entity #HMS Leander (1933)
 			}
 		}
 	}
@@ -885,7 +885,7 @@ ENG = {
 				GFX_ENG_advanced_ship_hull_cruiser_medium #Genric from Heavy Cruisers pack
 			}
 			models = {
-				ENG_light_cruiser_entity #HMS Leander (1933)
+				# modelo inexistente no mod: ENG_light_cruiser_entity #HMS Leander (1933)
 			}
 		}
 	}
@@ -899,7 +899,7 @@ ENG = {
 			}
 			models = {
 				ENG_heavy_cruiser_entity #HMS EXETER (1931) 
-				ENG_heavy_cruiser_0_entity #HMS London Country class (1929)
+				# modelo inexistente no mod: ENG_heavy_cruiser_0_entity #HMS London Country class (1929)
 			}
 		}
 	}
@@ -911,7 +911,7 @@ ENG = {
 			icons = {
 			}
 			models = {
-				ENG_heavy_cruiser_0_entity #HMS London Country class (1929)
+				# modelo inexistente no mod: ENG_heavy_cruiser_0_entity #HMS London Country class (1929)
 			}
 		}
 	}
@@ -966,8 +966,8 @@ ENG = {
 			icons = {
 			}
 			models = {
-				ENG_battleship_entity #HMS KING GEORGE V (1940)
-				ENG_battleship_0_entity #HMS Nelson (1927)
+				# modelo inexistente no mod: ENG_battleship_entity #HMS KING GEORGE V (1940)
+				# modelo inexistente no mod: ENG_battleship_0_entity #HMS Nelson (1927)
 			}
 		}
 	}
@@ -979,7 +979,7 @@ ENG = {
 			icons = {
 			}
 			models = {
-				ENG_battleship_0_entity #Nelson
+				# modelo inexistente no mod: ENG_battleship_0_entity #Nelson
 			}
 		}
 	}
@@ -993,7 +993,7 @@ ENG = {
 				GFX_ENG_basic_ship_hull_heavy_medium #Generic icon from famous battleships pack icon
 			}
 			models = {
-				ENG_battleship_0_entity #Nelson
+				# modelo inexistente no mod: ENG_battleship_0_entity #Nelson
 			}
 		}
 	}
@@ -1008,7 +1008,7 @@ ENG = {
 				GFX_ENG_improved_ship_hull_heavy_medium
 			}
 			models = {
-				ENG_battleship_entity #HMS KING GEORGE V (1940)
+				# modelo inexistente no mod: ENG_battleship_entity #HMS KING GEORGE V (1940)
 			}
 		}
 	}
@@ -1024,7 +1024,7 @@ ENG = {
 				GFX_ENG_advanced_ship_hull_heavy_medium
 			}
 			models = {
-				ENG_battleship_entity #HMS KING GEORGE V (1940)
+				# modelo inexistente no mod: ENG_battleship_entity #HMS KING GEORGE V (1940)
 			}
 		}
 	}
@@ -1046,7 +1046,7 @@ USA = {
 			icons = {
 			}
 			models = {
-				USA_destroyer_0_entity #USS Fletcher (Fletcher Class) (1942)
+				# modelo inexistente no mod: USA_destroyer_0_entity #USS Fletcher (Fletcher Class) (1942)
 			}
 		}
 	}
@@ -1091,7 +1091,7 @@ USA = {
 			icons = {
 			}
 			models = {
-				USA_destroyer_0_entity #USS Fletcher (Fletcher Class) (1942)
+				# modelo inexistente no mod: USA_destroyer_0_entity #USS Fletcher (Fletcher Class) (1942)
 			}
 		}
 	}
@@ -1109,7 +1109,7 @@ USA = {
 			icons = {
 			}
 			models = {
-				USA_light_cruiser_entity #USS Brooklyn (Brooklyn Class) (1937)
+				# modelo inexistente no mod: USA_light_cruiser_entity #USS Brooklyn (Brooklyn Class) (1937)
 			}
 		}
 	}
@@ -1134,7 +1134,7 @@ USA = {
 				GFX_USA_basic_ship_hull_cruiser_medium #Generic from Heavy Cruisers pack
 			}
 			models = {
-				USA_light_cruiser_entity #USS Brooklyn (Brooklyn Class) (1937)
+				# modelo inexistente no mod: USA_light_cruiser_entity #USS Brooklyn (Brooklyn Class) (1937)
 			}
 		}
 	}
@@ -1177,7 +1177,7 @@ USA = {
 			}
 			models = {
 				USA_heavy_cruiser_entity #USS Baltimore (1943)
-				USA_heavy_cruiser_0_entity #USS Fletcher (Fletcher Class) (1942)
+				# modelo inexistente no mod: USA_heavy_cruiser_0_entity #USS Fletcher (Fletcher Class) (1942)
 			}
 		}
 	}
@@ -1211,7 +1211,7 @@ USA = {
 			icons = {
 			}
 			models = {
-				USA_heavy_cruiser_0_entity #USS Fletcher (Fletcher Class) (1942)
+				# modelo inexistente no mod: USA_heavy_cruiser_0_entity #USS Fletcher (Fletcher Class) (1942)
 			}
 		}
 	}
@@ -1223,7 +1223,7 @@ USA = {
 			icons = {
 			}
 			models = {
-				USA_heavy_cruiser_0_entity #USS Fletcher (Fletcher Class) (1942)
+				# modelo inexistente no mod: USA_heavy_cruiser_0_entity #USS Fletcher (Fletcher Class) (1942)
 				USA_heavy_cruiser_entity #USS Baltimore (1943)
 			}
 		}
@@ -1243,8 +1243,8 @@ USA = {
 			icons = {
 			}
 			models = {
-				USA_battleship_entity #USS MISSOURI (1944)
-				USA_battleship_0_entity #USS New Mexico (1931)
+				# modelo inexistente no mod: USA_battleship_entity #USS MISSOURI (1944)
+				# modelo inexistente no mod: USA_battleship_0_entity #USS New Mexico (1931)
 			}
 		}
 	}
@@ -1256,7 +1256,7 @@ USA = {
 			icons = {
 			}
 			models = {
-				USA_battleship_0_entity #USS New Mexico (1931)
+				# modelo inexistente no mod: USA_battleship_0_entity #USS New Mexico (1931)
 			}
 		}
 	}
@@ -1268,7 +1268,7 @@ USA = {
 			icons = {
 			}
 			models = {
-				USA_battleship_0_entity #USS New Mexico (1931)
+				# modelo inexistente no mod: USA_battleship_0_entity #USS New Mexico (1931)
 			}
 		}
 	}
@@ -1296,7 +1296,7 @@ USA = {
 				GFX_USA_advanced_ship_hull_heavy_medium #Generic icon from famous battleships pack
 			}
 			models = {
-				USA_battleship_entity #USS MISSOURI (1944)
+				# modelo inexistente no mod: USA_battleship_entity #USS MISSOURI (1944)
 			}
 		}
 	}
@@ -1451,7 +1451,7 @@ FRA = {
 			icons = {
 			}
 			models = {
-				FRA_battleship_entity #RICHELIEU (1940)
+				# modelo inexistente no mod: FRA_battleship_entity #RICHELIEU (1940)
 			}
 		}
 	}
@@ -1490,7 +1490,7 @@ FRA = {
 				GFX_FRA_improved_ship_hull_heavy_medium #Generic icon from famous battleships pack
 			}
 			models = {
-				FRA_battleship_entity #RICHELIEU (1940)
+				# modelo inexistente no mod: FRA_battleship_entity #RICHELIEU (1940)
 			}
 		}
 	}
@@ -1506,7 +1506,7 @@ FRA = {
 				GFX_FRA_advanced_ship_hull_heavy_medium #Generic icon from famous battleships pack
 			}
 			models = {
-				FRA_battleship_entity #RICHELIEU (1940)
+				# modelo inexistente no mod: FRA_battleship_entity #RICHELIEU (1940)
 			}
 		}
 	}
@@ -1658,7 +1658,7 @@ GER = {
 			icons = {
 			}
 			models = {
-				GER_battleship_entity #Bismarck (1940)
+				# modelo inexistente no mod: GER_battleship_entity #Bismarck (1940)
 			}
 		}
 	}
@@ -1694,7 +1694,7 @@ GER = {
 				GFX_GER_improved_ship_hull_heavy_medium #Generic icon from famous battleships pack
 			}
 			models = {
-				GER_battleship_entity #Bismarck (1940)
+				# modelo inexistente no mod: GER_battleship_entity #Bismarck (1940)
 			}
 		}
 	}
@@ -1709,7 +1709,7 @@ GER = {
 				GFX_GER_advanced_ship_hull_heavy_medium #Generic icon from famous battleships pack
 			}
 			models = {
-				GER_battleship_entity #Bismarck (1940)
+				# modelo inexistente no mod: GER_battleship_entity #Bismarck (1940)
 			}
 		}
 	}
@@ -1865,7 +1865,7 @@ ITA = {
 			icons = {
 			}
 			models = {
-				ITA_battleship_entity #LITTORIO (1940)
+				# modelo inexistente no mod: ITA_battleship_entity #LITTORIO (1940)
 			}
 		}
 	}
@@ -1901,7 +1901,7 @@ ITA = {
 				GFX_ITA_improved_ship_hull_heavy_medium #Generic icon from famous battleships pack
 			}
 			models = {
-				ITA_battleship_entity #LITTORIO (1940)
+				# modelo inexistente no mod: ITA_battleship_entity #LITTORIO (1940)
 			}
 		}
 	}
@@ -1916,7 +1916,7 @@ ITA = {
 				GFX_ITA_advanced_ship_hull_heavy_medium #Generic icon from famous battleships pack
 			}
 			models = {
-				ITA_battleship_entity #LITTORIO (1940)
+				# modelo inexistente no mod: ITA_battleship_entity #LITTORIO (1940)
 			}
 		}
 	}
@@ -2068,7 +2068,7 @@ JAP = {
 			icons = {
 			}
 			models = {
-				JAP_battleship_entity #IJN YAMATO (1941)
+				# modelo inexistente no mod: JAP_battleship_entity #IJN YAMATO (1941)
 			}
 		}
 	}
@@ -2102,7 +2102,7 @@ JAP = {
 			icons = {
 			}
 			models = {
-				JAP_battleship_entity #IJN YAMATO (1941)
+				# modelo inexistente no mod: JAP_battleship_entity #IJN YAMATO (1941)
 			}
 		}
 	}
@@ -2114,7 +2114,7 @@ JAP = {
 			icons = {
 			}
 			models = {
-				JAP_battleship_entity #IJN YAMATO (1941)
+				# modelo inexistente no mod: JAP_battleship_entity #IJN YAMATO (1941)
 			}
 		}
 	}
@@ -2278,7 +2278,7 @@ SOV = {
 			icons = {
 			}
 			models = {
-				SOV_battleship_entity #Sovetsky Soyuz (1938)
+				# modelo inexistente no mod: SOV_battleship_entity #Sovetsky Soyuz (1938)
 			}
 		}
 	}
@@ -2312,7 +2312,7 @@ SOV = {
 			icons = {
 			}
 			models = {
-				SOV_battleship_entity #Sovetsky Soyuz (1938)
+				# modelo inexistente no mod: SOV_battleship_entity #Sovetsky Soyuz (1938)
 			}
 		}
 	}

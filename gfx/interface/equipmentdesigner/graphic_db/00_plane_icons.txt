@@ -2,28 +2,28 @@ default = {
 	small_plane_airframe = {
 		pool = {
 			icons = { 
-				GFX_SW_FIGHTER
+				# imagem inexistente no mod: GFX_SW_FIGHTER
 			 }
 		}
 	}
 	cv_small_plane_airframe = {
 		pool = {
 			icons = { 
-				GFX_SW_FIGHTER
+				# imagem inexistente no mod: GFX_SW_FIGHTER
 			 }
 		}
 	}
 	medium_plane_airframe = {
 		pool = {
 			icons = { 
-				GFX_SW_FIGHTER
+				# imagem inexistente no mod: GFX_SW_FIGHTER
 			 }
 		}
 	}
 	large_plane_airframe = {
 		pool = {
 			icons = { 
-				GFX_SW_FIGHTER
+				# imagem inexistente no mod: GFX_SW_FIGHTER
 			 }
 		}
 	}
