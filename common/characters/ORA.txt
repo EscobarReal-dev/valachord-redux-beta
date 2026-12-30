@@ -112,6 +112,14 @@ characters = {
 	}
 	ORA_sander_delvardus = {
 		name = "Sander Delvardus"
+		field_marshal = {
+			traits = { politically_connected harsh_leader trait_reckless career_officer tarkinist_officer }
+			skill = 4
+			attack_skill = 3
+			defense_skill = 2
+			planning_skill = 3
+			logistics_skill = 2
+		}
 		navy_leader = {
 			traits = { emp_admiral battleship_adherent ironside tarkinist_officer }
 			skill = 3
@@ -143,6 +151,10 @@ characters = {
 		}
 		portraits = {
 			civilian = {
+				large = "gfx/leaders/ORA/Sander_Delvardus.png"
+			}
+			army = {
+				small = "gfx/interface/ideas/ORA/Minister_Delvardus.png"
 				large = "gfx/leaders/ORA/Sander_Delvardus.png"
 			}
 			navy = {
