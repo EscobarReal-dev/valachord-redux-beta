@@ -52,9 +52,9 @@ bookmarks = {
 		"ORA" = {
 			history = "ORA_SPARK_OF_REBELLION_DESC"
 			focuses = {
-				support_imperialization
-				isolation_from_empire
-				civil_construction_commission
+				ORA_eriadu_authority
+				ORA_pentastar_alignment
+				ORA_zsinj_empire
 			}
 			ideas = {
 				alien_population
