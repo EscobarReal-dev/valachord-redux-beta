@@ -358,7 +358,7 @@ spriteTypes = {
 	}
 	spriteType = {
 		name = "GFX_portrait_Generic_Ishi_3"
-		texturefile = "gfx/leaders/TIB/Minister_Generic_Ishi_5.png"
+		texturefile = "gfx/leaders/TIB/TIB_IshTibSenator3.png"
 	}	
 	spriteType = {
 		name = "GFX_portrait_Generic_Generic_Ishi_3_small"
@@ -1498,7 +1498,7 @@ spriteTypes = {
 	
 	spriteType = {
 		name = "GFX_portrait_Generic_Rebel_Officer_1"
-		texturefile = "gfx/leaders/REB/Rebel_Officer_Generic_1.png"
+		texturefile = "gfx/leaders/REB/Rebel_Generic_Officer1.png"
 	}	
 	spriteType = {
 		name = "GFX_portrait_Generic_Rebel_Officer_1_small"
@@ -1592,7 +1592,7 @@ spriteTypes = {
 	#Therm Scissorpunch
 	spriteType = {
 		name = "GFX_portrait_Generic_Therm_Scissorpunch"
-		texturefile = "gfx/leaders/Generics/Generic_Therm_Scissorpunch.png"
+		texturefile = "gfx/leaders/Generics/Generic_Gran_Scum_1.png"
 	}	
 	spriteType = {
 		name = "GFX_portrait_Generic_Therm_Scissorpunch_small"
@@ -1780,7 +1780,7 @@ spriteTypes = {
 	}
 	spriteType = {
 		name = "GFX_portrait_Generic_Gran_Scum_3_Operative"
-		texturefile = "gfx/leaders/Generics/Generic_Gran_Scum_3_Operative.png"
+		texturefile = "gfx/leaders/Generics/Generic_Gran_Scum_2_Operative.png"
 	}	
 	spriteType = {
 		name = "GFX_portrait_Generic_Gran_Scum_3_small"
@@ -2115,7 +2115,7 @@ spriteTypes = {
 	}
 	spriteType = {
 		name = "GFX_portrait_Generic_Human_Scumette_small"
-		texturefile = "gfx/interface/ideas/Minister_Generic18.png"
+		texturefile = "gfx/leaders/Generics/Minister_Generic18.png"
 	}
 	
 	spriteType = {
@@ -2158,7 +2158,7 @@ spriteTypes = {
 	}
 	spriteType = {
 		name = "GFX_portrait_Generic_Human_Senator4"
-		texturefile = "gfx/leaders/EMP/HumanSenator4.png"
+		texturefile = "gfx/leaders/Generics/HumanSenator4.png"
 	}
 	spriteType = {
 		name = "GFX_portrait_Generic_Human_Senator4_small"
@@ -2166,7 +2166,7 @@ spriteTypes = {
 	}
 	spriteType = {
 		name = "GFX_portrait_Generic_Human_Senator5"
-		texturefile = "gfx/leaders/EMP/HumanSenator5.png"
+		texturefile = "gfx/leaders/Generics/HumanSenator5.png"
 	}
 	spriteType = {
 		name = "GFX_portrait_Generic_Human_Senator5_small"
@@ -2174,7 +2174,7 @@ spriteTypes = {
 	}
 	spriteType = {
 		name = "GFX_portrait_Generic_Human_Senator6"
-		texturefile = "gfx/leaders/EMP/HumanSenator6.png"
+		texturefile = "gfx/leaders/Generics/HumanSenator6.png"
 	}
 	spriteType = {
 		name = "GFX_portrait_Generic_Human_Senator6_small"

@@ -399,6 +399,30 @@ guiTypes = {
 				name = "possible_facility_constructions"
 				position = { x = 0 y = 150 }
 				size = { width = 267 height = 100% }
+
+				background = {
+					name = "facility_buildings_background"
+					position = { x = 5 y = 9 }
+					quadTextureSprite = "GFX_diplo_details_header"
+					pdx_tooltip = "FACILITY_BUILDINGS_BACKGROUND_TOOLTIP"
+				}
+
+				iconType = {
+					name = "facility_constructions"
+					position = { x = 5 y = 9 }
+					quadTextureSprite = "GFX_facility_constructions"
+				}
+				
+				instantTextboxType = {
+					name = "facility_constructions_text"
+					position = { x = 60 y = 20 }
+					font = "hoi_16mbs"
+					text = "FACILITY_BUILDINGS"
+					maxWidth = 160
+					maxHeight = 10
+					format = left
+					alwaystransparent = yes
+				}
 				
 				gridBoxType = {
 					name = "facility_item_grid"

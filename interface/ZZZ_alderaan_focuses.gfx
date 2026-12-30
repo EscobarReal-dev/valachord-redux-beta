@@ -145,7 +145,7 @@ spriteTypes = {
 	}
 	SpriteType = {
 		name = "GFX_deal_with_the_queen"
-		texturefile = "gfx/interface/goals/A_Deal_with_the_Queen.png"
+		texturefile = "gfx/interface/goals/Queen_of_Naboo.png"
 	}
 
 	### spirits ###

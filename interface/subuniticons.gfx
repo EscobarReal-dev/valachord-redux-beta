@@ -205,7 +205,7 @@ spriteTypes = {
 	spriteType = { name = "GFX_unit_stormtrooper_icon_medium_white"	                 		textureFile = "gfx/interface/counters/divisions_small/onmap_unit_stormtrooper_icon.png" noOfFrames = 2 }
 	spriteType = { name = "GFX_unit_swamptrooper_icon_medium_white"	                 		textureFile = "gfx/interface/counters/divisions_small/onmap_unit_swamptrooper_icon.png" noOfFrames = 2 }
 	spriteType = { name = "GFX_unit_infiltrator_icon_medium_white"	                 		textureFile = "gfx/interface/counters/divisions_small/onmap_unit_infiltrator_icon.png" noOfFrames = 2 }
-	spriteType = { name = "GFX_unit_plextrooper_icon_medium_white"	                 		textureFile = "gfx/interface/counters/divisions_small/onmap_unit_plextrooper_icon.png" noOfFrames = 2 }
+	spriteType = { name = "GFX_unit_plextrooper_icon_medium_white"	                 		textureFile = "gfx/interface/counters/divisions_small/onmap_unit_plextrooper_icon.dds" noOfFrames = 2 }
 	spriteType = { name = "GFX_unit_beskar_commando_icon_medium_white"	                 		textureFile = "gfx/interface/counters/divisions_small/onmap_beskar_commando_icon.dds" noOfFrames = 2 }
 	spriteType = { name = "GFX_unit_super_commando_icon_medium_white"	                 		textureFile = "gfx/interface/counters/divisions_small/onmap_supercommando_icon.dds" noOfFrames = 2 }
 	spriteType = { name = "GFX_unit_vanguard_infantry_icon_medium_white"	                 		textureFile = "gfx/interface/counters/divisions_small/onmap_unit_vanguard_infantry_icon.dds" noOfFrames = 2 }

@@ -2,7 +2,7 @@ spriteTypes = {
 	
 	spriteType = {
 		name = "GFX_idea_bail_organa"
-		textureFile = "gfx/interface/ideas/Minister_Bail_Organa.png"
+		textureFile = "gfx/interface/ideas/ALD/Minister_Bail_Organa.png"
 	}
 	spriteType = {
 		name = "GFX_idea_jan_dodonna"
@@ -14,23 +14,23 @@ spriteTypes = {
 	}
 	spriteType = {
 		name = "GFX_idea_rahm_kota"
-		textureFile = "gfx/interface/ideas/Minister_Rahm_Kota.png"
+		textureFile = "gfx/interface/ideas/KOT/Minister_Rahm_Kota.png"
 	}
 	spriteType = {
 		name = "GFX_idea_saw_gerrara"
-		textureFile = "gfx/interface/ideas/Minister_Saw_Gerrara.png"
+		textureFile = "gfx/interface/ideas/PAR/Minister_Saw_Gerrara.png"
 	}
 	spriteType = {
 		name = "GFX_idea_captain_shack"
-		textureFile = "gfx/interface/ideas/Minister_shack.png"
+		textureFile = "gfx/interface/ideas/KOT/Minister_shack.png"
 	}
 	spriteType = {
 		name = "GFX_idea_wullf_yularen"
-		textureFile = "gfx/interface/ideas/Minister_Wulff_Yularen.png"
+		textureFile = "gfx/interface/ideas/EMP/Minister_Yularen.png"
 	}
 	spriteType = {
 		name = "GFX_idea_ackbar"
-		textureFile = "gfx/interface/ideas/Minister_Ackbar.png"
+		textureFile = "gfx/interface/ideas/ALD/Minister_Ackbar.png"
 	}
 	spriteType = {
 		name = "GFX_idea_hurst_romodi"

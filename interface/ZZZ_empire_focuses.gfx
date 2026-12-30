@@ -529,7 +529,7 @@ spriteTypes = {
 	}
 	SpriteType = {
 		name = "GFX_idea_yularen_doctrine"
-		texturefile = "gfx/interface/ideas/EMP/Yularen_Doctrine.png"
+		texturefile = "gfx/interface/ideas/Yularen_Doctrine.png"
 	}
 	SpriteType = {
 		name = "GFX_idea_imperial_subject_icon"
@@ -557,7 +557,7 @@ spriteTypes = {
 	}
 	SpriteType = {
 		name = "GFX_idea_remnants_of_republic"
-		texturefile = "gfx/interface/ideas/Remnants_of_the_Republic.png"
+		texturefile = "gfx/interface/ideas/KOT/Remnants_of_the_Republic.png"
 	}
 	SpriteType = {
 		name = "GFX_idea_stormtrooper_legions"

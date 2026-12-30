@@ -463,6 +463,6 @@ spriteTypes = {
 
 	SpriteType = {
 		name = "GFX_tech_sharing_rebel_research"
-		texturefile = "gfx/interface/goals/rebel_research.png"
+		texturefile = "gfx/interface/ideas/rebel_research.png"
 	}
 }
