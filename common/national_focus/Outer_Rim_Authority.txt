@@ -418,7 +418,7 @@ focus = {
 		icon = GFX_goal_underground_weapon_fabricators
 		x = 11
 		y = 4
-		cost = 8
+		cost = 5
 		search_filters = { FOCUS_FILTER_INDUSTRY }
 		prerequisite = { focus = Outer_Rim_modernization_Program }
 		prerequisite = { focus = Work_with_ISB }
@@ -501,7 +501,7 @@ focus = {
 		icon = GFX_goal_warriors_for_hire_grg
 		x = 11
 		y = 5
-		cost = 8
+		cost = 5
 		search_filters = { FOCUS_FILTER_MANPOWER }
 		prerequisite = { focus = ORA_expeditionary_corps }
 		mutually_exclusive = { focus = ORA_recruit_core_officers }
@@ -540,7 +540,7 @@ focus = {
 		icon = GFX_goal_kuat_deal
 		x = 15
 		y = 5
-		cost = 8
+		cost = 5
 		search_filters = { FOCUS_FILTER_NAVY_XP }
 		prerequisite = { focus = ORA_raid_rebel_workshops }
 		prerequisite = { focus = ORA_expand_naval_facilities }
@@ -899,7 +899,7 @@ focus = {
 		icon = GFX_goal_rule_by_fear
 		x = 8
 		y = 6
-		cost = 8
+		cost = 5
 		search_filters = { FOCUS_FILTER_POLITICAL FOCUS_FILTER_WAR_SUPPORT }
 		prerequisite = { focus = ORA_recruit_core_officers focus = ORA_enlist_alien_mercenaries }
 		completion_reward = {
@@ -964,7 +964,7 @@ focus = {
 		icon = GFX_goal_luthen_spy_network
 		x = 8
 		y = 9
-		cost = 8
+		cost = 5
 		search_filters = { FOCUS_FILTER_POLITICAL }
 		prerequisite = { focus = ORA_eriadu_research_bureau }
 		completion_reward = {
@@ -1010,7 +1010,7 @@ focus = {
 		icon = GFX_goal_develop_listening_posts
 		x = 11
 		y = 10
-		cost = 8
+		cost = 5
 		search_filters = { FOCUS_FILTER_RESEARCH }
 		prerequisite = { focus = ORA_informants_in_every_port }
 		completion_reward = {
@@ -1062,7 +1062,7 @@ focus = {
 		icon = GFX_goal_generic_joint_chiefs_table
 		x = 8
 		y = 11
-		cost = 8
+		cost = 5
 		search_filters = { FOCUS_FILTER_POLITICAL FOCUS_FILTER_STABILITY }
 		prerequisite = { focus = ORA_standardized_production }
 		prerequisite = { focus = ORA_frontier_construction_corps }
@@ -1171,7 +1171,7 @@ focus = {
 		icon = GFX_goal_tarkin_doctrine_generic
 		x = 8
 		y = 13
-		cost = 8
+		cost = 5
 		search_filters = { FOCUS_FILTER_POLITICAL }
 		prerequisite = { focus = ORA_rolling_bombardment }
 		prerequisite = { focus = ORA_rapid_reaction_columns }
@@ -1287,7 +1287,7 @@ focus = {
 		icon = GFX_goal_house_arrest
 		x = 3
 		y = 17
-		cost = 8
+		cost = 5
 		search_filters = { FOCUS_FILTER_POLITICAL FOCUS_FILTER_WAR_SUPPORT }
 		prerequisite = { focus = ORA_successor_of_tarkin }
 		completion_reward = {
@@ -1301,7 +1301,7 @@ focus = {
 		icon = GFX_goal_press_the_imperial_garrison
 		x = 6
 		y = 17
-		cost = 8
+		cost = 5
 		search_filters = { FOCUS_FILTER_MANPOWER }
 		prerequisite = { focus = ORA_successor_of_tarkin }
 		completion_reward = {
@@ -1406,7 +1406,7 @@ focus = {
 		icon = GFX_goal_rule_by_fear
 		x = 3
 		y = 18
-		cost = 8
+		cost = 5
 		search_filters = { FOCUS_FILTER_POLITICAL }
 		prerequisite = { focus = ORA_purge_the_hesitant }
 		completion_reward = {
@@ -1559,7 +1559,7 @@ focus = {
 		icon = GFX_goal_kashyyyk_galaxy
 		x = 3
 		y = 22
-		cost = 8
+		cost = 5
 		search_filters = { FOCUS_FILTER_INDUSTRY }
 		prerequisite = { focus = ORA_reinforce_kamino }
 		completion_reward = {
@@ -1627,7 +1627,7 @@ focus = {
 		icon = GFX_goal_revive_defender_program
 		x = 6
 		y = 22
-		cost = 8
+		cost = 5
 		search_filters = { FOCUS_FILTER_INDUSTRY }
 		prerequisite = { focus = ORA_reinforce_mon_cala }
 		completion_reward = {
@@ -1862,7 +1862,7 @@ focus = {
 		icon = GFX_goal_kar_local_workshops
 		x = 0
 		y = 18
-		cost = 8
+		cost = 5
 		search_filters = { FOCUS_FILTER_INDUSTRY }
 		prerequisite = { focus = ORA_seswenna_sector }
 		completion_reward = {
@@ -1926,7 +1926,7 @@ focus = {
 		icon = GFX_goal_generic_shipyard
 		x = 0
 		y = 20
-		cost = 8
+		cost = 5
 		search_filters = { FOCUS_FILTER_INDUSTRY }
 		prerequisite = { focus = ORA_total_mobilization }
 		completion_reward = {
@@ -1996,7 +1996,7 @@ focus = {
 		icon = GFX_goal_expand_tarkin_doctrine
 		x = 3
 		y = 20
-		cost = 8
+		cost = 5
 		search_filters = { FOCUS_FILTER_WAR_SUPPORT }
 		prerequisite = { focus = ORA_tarkin_initiative }
 		completion_reward = {
@@ -2219,7 +2219,7 @@ focus = {
 		icon = GFX_goal_establish_trade_networks
 		x = 11
 		y = 17
-		cost = 8
+		cost = 5
 		search_filters = { FOCUS_FILTER_INDUSTRY }
 		prerequisite = { focus = ORA_reform_the_system }
 		completion_reward = {
@@ -2264,7 +2264,7 @@ focus = {
 		icon = GFX_goal_generic_patroltrooper
 		x = 17
 		y = 17
-		cost = 8
+		cost = 5
 		search_filters = { FOCUS_FILTER_MANPOWER }
 		prerequisite = { focus = ORA_reform_the_system }
 		completion_reward = {
@@ -2367,7 +2367,7 @@ focus = {
 		icon = GFX_goal_imperial_credits_handshake
 		x = 11
 		y = 18
-		cost = 8
+		cost = 5
 		search_filters = { FOCUS_FILTER_INDUSTRY }
 		prerequisite = { focus = ORA_velcar_commerce_zone }
 		completion_reward = {
@@ -2410,7 +2410,7 @@ focus = {
 		icon = GFX_goal_restore_order
 		x = 17
 		y = 18
-		cost = 8
+		cost = 5
 		search_filters = { FOCUS_FILTER_STABILITY }
 		prerequisite = { focus = ORA_pentastar_patrol }
 		completion_reward = {
@@ -2614,7 +2614,7 @@ focus = {
 		icon = GFX_goal_ease_border_inspections
 		x = 9
 		y = 21
-		cost = 8
+		cost = 5
 		search_filters = { FOCUS_FILTER_INDUSTRY }
 		prerequisite = { focus = ORA_self_sufficient_worlds }
 		completion_reward = {
@@ -2905,7 +2905,7 @@ focus = {
 		icon = GFX_goal_sienar_deal
 		x = 3
 		y = 7
-		cost = 8
+		cost = 5
 		search_filters = { FOCUS_FILTER_INDUSTRY }
 		prerequisite = { focus = ORA_recruit_core_officers }
 		completion_reward = {
@@ -3145,7 +3145,7 @@ focus = {
 		icon = GFX_goal_mnd_labor_camp_liberations
 		x = 18
 		y = 7
-		cost = 8
+		cost = 5
 		search_filters = { FOCUS_FILTER_INDUSTRY FOCUS_FILTER_STABILITY }
 		prerequisite = { focus = ORA_enlist_alien_mercenaries }
 		completion_reward = {
@@ -3188,7 +3188,7 @@ focus = {
 		icon = GFX_goal_reshape_planetary_culture
 		x = 20
 		y = 8
-		cost = 8
+		cost = 5
 		search_filters = { FOCUS_FILTER_STABILITY FOCUS_FILTER_MANPOWER }
 		prerequisite = { focus = ORA_xeno_work_unions }
 		completion_reward = {
@@ -3204,7 +3204,7 @@ focus = {
 		icon = GFX_goal_establish_trade_networks
 		x = 23
 		y = 8
-		cost = 8
+		cost = 5
 		search_filters = { FOCUS_FILTER_INDUSTRY }
 		prerequisite = { focus = ORA_xeno_work_unions }
 		completion_reward = {
@@ -3397,7 +3397,7 @@ focus = {
 		icon = GFX_goal_imperial_officer
 		x = 27
 		y = 3
-		cost = 8
+		cost = 5
 		search_filters = { FOCUS_FILTER_ARMY_XP }
 		prerequisite = { focus = ORA_reorganize_army }
 		completion_reward = {
@@ -3441,7 +3441,7 @@ focus = {
 		icon = GFX_goal_reward_competance
 		x = 31
 		y = 3
-		cost = 8
+		cost = 5
 		search_filters = { FOCUS_FILTER_POLITICAL }
 		prerequisite = { focus = ORA_reorganize_army }
 		completion_reward = {
@@ -3557,7 +3557,7 @@ focus = {
 		icon = GFX_goal_anti_insurgents_stormtrooper
 		x = 29
 		y = 5
-		cost = 8
+		cost = 5
 		search_filters = { FOCUS_FILTER_RESEARCH }
 		prerequisite = { focus = ORA_new_trooper_corps }
 		completion_reward = {
@@ -3818,7 +3818,7 @@ focus = {
 		icon = GFX_goal_imperial_credits_handshake
 		x = 35
 		y = 3
-		cost = 8
+		cost = 5
 		search_filters = { FOCUS_FILTER_INDUSTRY }
 		prerequisite = { focus = ORA_black_market }
 		completion_reward = {
@@ -3858,7 +3858,7 @@ focus = {
 		icon = GFX_goal_kessel_miner
 		x = 37
 		y = 3
-		cost = 8
+		cost = 5
 		search_filters = { FOCUS_FILTER_POLITICAL }
 		prerequisite = { focus = ORA_black_market }
 		completion_reward = {
@@ -3923,7 +3923,7 @@ focus = {
 		icon = GFX_goal_gobi_smuggling
 		x = 34
 		y = 4
-		cost = 8
+		cost = 5
 		search_filters = { FOCUS_FILTER_INDUSTRY }
 		prerequisite = { focus = ORA_black_market }
 		completion_reward = {
@@ -4073,7 +4073,7 @@ focus = {
 		icon = GFX_goal_information_warfare
 		x = 36
 		y = 5
-		cost = 8
+		cost = 5
 		search_filters = { FOCUS_FILTER_RESEARCH }
 		prerequisite = { focus = ORA_enforce_the_law }
 		completion_reward = {
@@ -4118,7 +4118,7 @@ focus = {
 		icon = GFX_goal_supply_empire
 		x = 37
 		y = 6
-		cost = 8
+		cost = 5
 		search_filters = { FOCUS_FILTER_INDUSTRY }
 		prerequisite = { focus = ORA_cooperate_pykes }
 		prerequisite = { focus = ORA_enforce_the_law }
@@ -4245,7 +4245,7 @@ focus = {
 		icon = GFX_goal_combat_analysis_division
 		x = 39
 		y = 2
-		cost = 8
+		cost = 5
 		search_filters = { FOCUS_FILTER_NAVY_XP }
 		prerequisite = { focus = ORA_appoint_zsinj }
 		completion_reward = {
@@ -4284,7 +4284,7 @@ focus = {
 		icon = GFX_goal_deal_with_segregation
 		x = 39
 		y = 3
-		cost = 8
+		cost = 5
 		search_filters = { FOCUS_FILTER_MANPOWER }
 		prerequisite = { focus = ORA_reorganize_navy }
 		prerequisite = { focus = ORA_battlefield_reactions }
@@ -4421,7 +4421,7 @@ focus = {
 		icon = GFX_goal_mass_recruitment_drive
 		x = 38
 		y = 4
-		cost = 8
+		cost = 5
 		search_filters = { FOCUS_FILTER_MANPOWER }
 		prerequisite = { focus = ORA_train_non_humans }
 		mutually_exclusive = { focus = ORA_prison_volunteers }
@@ -4439,7 +4439,7 @@ focus = {
 		icon = GFX_goal_imprision_mandalorians
 		x = 40
 		y = 4
-		cost = 8
+		cost = 5
 		search_filters = { FOCUS_FILTER_MANPOWER }
 		prerequisite = { focus = ORA_train_non_humans }
 		mutually_exclusive = { focus = ORA_auxiliary_crews }
@@ -4474,7 +4474,7 @@ focus = {
 		icon = GFX_goal_tie_advanced_x1
 		x = 39
 		y = 6
-		cost = 8
+		cost = 5
 		search_filters = { FOCUS_FILTER_NAVY_XP }
 		prerequisite = { focus = ORA_professional_crewmen }
 		completion_reward = {
@@ -4609,7 +4609,7 @@ focus = {
 		icon = GFX_goal_oath_to_emperor
 		x = 41
 		y = 6
-		cost = 8
+		cost = 5
 		search_filters = { FOCUS_FILTER_STABILITY }
 		prerequisite = { focus = ORA_cult_of_personality }
 		completion_reward = {
@@ -4627,7 +4627,7 @@ focus = {
 		icon = GFX_goal_promote_isb_officers
 		x = 43
 		y = 6
-		cost = 8
+		cost = 5
 		search_filters = { FOCUS_FILTER_NAVY_XP }
 		prerequisite = { focus = ORA_cult_of_personality }
 		completion_reward = {
@@ -4724,7 +4724,7 @@ focus = {
 		icon = GFX_goal_promote_isb_officers
 		x = 33
 		y = 11
-		cost = 8
+		cost = 5
 		search_filters = { FOCUS_FILTER_STABILITY }
 		prerequisite = { focus = ORA_zsinj_empire }
 		completion_reward = {
@@ -4737,7 +4737,7 @@ focus = {
 		icon = GFX_goal_bribe_rival_officers
 		x = 32
 		y = 12
-		cost = 8
+		cost = 5
 		search_filters = { FOCUS_FILTER_STABILITY }
 		prerequisite = { focus = ORA_inspect_higher_ranks }
 		mutually_exclusive = { focus = ORA_purge_disloyal }
@@ -4757,7 +4757,7 @@ focus = {
 		icon = GFX_goal_seek_warriors_death
 		x = 34
 		y = 12
-		cost = 8
+		cost = 5
 		search_filters = { FOCUS_FILTER_STABILITY }
 		prerequisite = { focus = ORA_inspect_higher_ranks }
 		mutually_exclusive = { focus = ORA_retain_disloyal }
@@ -4960,7 +4960,7 @@ focus = {
 		icon = GFX_goal_war_black_sun
 		x = 36
 		y = 12
-		cost = 8
+		cost = 5
 		search_filters = { FOCUS_FILTER_ANNEXATION }
 		prerequisite = { focus = ORA_ultimatum_csa }
 		available = {
@@ -4993,7 +4993,7 @@ focus = {
 		icon = GFX_goal_kessel_miner
 		x = 36
 		y = 13
-		cost = 8
+		cost = 5
 		search_filters = { FOCUS_FILTER_ANNEXATION }
 		prerequisite = { focus = ORA_eliminate_black_sun }
 		available = {
@@ -5026,7 +5026,7 @@ focus = {
 		icon = GFX_goal_march_legions_onwards
 		x = 36
 		y = 14
-		cost = 8
+		cost = 5
 		search_filters = { FOCUS_FILTER_ANNEXATION }
 		prerequisite = { focus = ORA_occupy_pykes }
 		available = {
@@ -5127,7 +5127,7 @@ focus = {
 		icon = GFX_goal_jeosyn_recruiting
 		x = 40
 		y = 12
-		cost = 8
+		cost = 5
 		search_filters = { FOCUS_FILTER_MANPOWER }
 		prerequisite = { focus = ORA_mass_mobilization }
 		completion_reward = {
