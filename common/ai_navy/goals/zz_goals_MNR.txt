@@ -1,0 +1,11 @@
+# Mon Calamari rebelde: disputar o espaco com a frota imperial vale mais que treinar ou defender a costa
+MNR_naval_dominance = {
+    objective_type = naval_dominance
+
+    available_for = {
+        MNR
+    }
+
+    min_priority = 22
+    max_priority = 32
+}
