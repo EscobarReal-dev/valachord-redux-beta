@@ -2,6 +2,21 @@ air_wings = {
 	"Liberation" = {
 		small_plane_airframe_1 = { owner = "KOT" version_name = "A-wing" amount = 100 }
 	}
+	"Clone Veteran" = {
+		small_plane_naval_bomber_airframe_1 = { owner = "KOT" version_name = "BTL-B Y-Wing" amount = 100 }
+	}
+	"Old Republic" = {
+		small_plane_naval_bomber_airframe_1 = { owner = "KOT" version_name = "BTL-B Y-Wing" amount = 100 }
+	}
+	"Gold Memory" = {
+		small_plane_naval_bomber_airframe_1 = { owner = "KOT" version_name = "BTL-B Y-Wing" amount = 100 }
+	}
+	"Swift Justice" = {
+		small_plane_airframe_1 = { owner = "KOT" version_name = "A-wing" amount = 100 }
+	}
+	"Rishi Dawn" = {
+		small_plane_airframe_1 = { owner = "KOT" version_name = "A-wing" amount = 100 }
+	}
 	148 = {
 		small_plane_airframe_1 =  {
 			owner = "KOT" version_name = "A-wing" 

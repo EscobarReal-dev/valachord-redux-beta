@@ -151,3 +151,11 @@ commonwealth_senate_decisions = {
 		has_completed_focus = kot_political_manuevering
 	}
 }
+
+KOT_fleet_reinforcements = {
+	icon = GFX_Decision_Category_Icon_Dockyard
+	priority = 10
+	allowed = {
+		tag = KOT
+	}
+}

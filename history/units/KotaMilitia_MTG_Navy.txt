@@ -54,6 +54,66 @@ units = {
 					}
 				}
 			}
+			
+			ship = {
+				name = "Clone Veteran"
+				definition = battle_cruiser
+				equipment = {
+					ship_hull_light_carrier = {
+						amount = 1
+						owner = KOT
+						version_name = "Quasar Fire-Class"
+					}
+				}
+			}
+			
+			ship = {
+				name = "Old Republic"
+				definition = battle_cruiser
+				equipment = {
+					ship_hull_light_carrier = {
+						amount = 1
+						owner = KOT
+						version_name = "Quasar Fire-Class"
+					}
+				}
+			}
+			
+			ship = {
+				name = "Gold Memory"
+				definition = battle_cruiser
+				equipment = {
+					ship_hull_light_carrier = {
+						amount = 1
+						owner = KOT
+						version_name = "Quasar Fire-Class"
+					}
+				}
+			}
+			
+			ship = {
+				name = "Swift Justice"
+				definition = battle_cruiser
+				equipment = {
+					ship_hull_light_carrier = {
+						amount = 1
+						owner = KOT
+						version_name = "Quasar Fire-Class"
+					}
+				}
+			}
+			
+			ship = {
+				name = "Rishi Dawn"
+				definition = battle_cruiser
+				equipment = {
+					ship_hull_light_carrier = {
+						amount = 1
+						owner = KOT
+						version_name = "Quasar Fire-Class"
+					}
+				}
+			}
 		}
 	}
 	fleet = {

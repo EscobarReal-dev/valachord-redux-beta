@@ -26,6 +26,7 @@ if = {
 		basic_torpedo = 1
 		basic_depth_charges = 1
 		mtg_transport = 1
+		light_carrier_conversion_tech = 1
 	}
 	else = {
 		set_naval_oob = "KotaMilitia_Navy_Legacy"
@@ -233,6 +234,28 @@ if = {
 	#	obsolete = yes
 	#}
 	
+	set_country_flag = KOT_has_quasar_design
+	create_equipment_variant = {
+		name = "Quasar Fire-Class"
+		type = ship_hull_light_carrier
+		name_group = KOT_CV_HISTORICAL
+		model = "REB_carrier_1_entity"
+		allow_without_tech = yes
+		parent_version = 0
+		modules = {
+			fixed_ship_battery_slot = ship_light_medium_battery_1
+			fixed_ship_anti_air_slot = ship_anti_air_2
+			fixed_ship_fire_control_system_slot = empty
+			fixed_ship_radar_slot = empty
+			fixed_ship_engine_slot = cruiser_ship_engine_1
+			fixed_ship_secondaries_slot = ship_secondaries_1
+			fixed_ship_armor_slot = ship_armor_cruiser_2
+			front_1_custom_slot = empty
+			mid_1_custom_slot = capital_ship_hangar
+			mid_2_custom_slot = capital_ship_hangar
+			rear_1_custom_slot = empty
+		}
+	}
 	create_equipment_variant = {
 		name = "Dornean Class"
 		type = ship_hull_light_1
@@ -332,6 +355,19 @@ if = {
 			special_type_slot_2 = self_sealing_fuel_tanks_small
 		}
 		icon = "GFX_jet_fighter_equipment_1_medium"
+	}
+	create_equipment_variant = {
+		name = "BTL-B Y-Wing"
+		type = small_plane_naval_bomber_airframe_1
+		allow_without_tech = yes
+		modules = {
+			fixed_main_weapon_slot = torpedo_mounting
+			fixed_auxiliary_weapon_slot_1 = small_bomb_bay
+			engine_type_slot = engine_2_2x
+			special_type_slot_1 = armor_plate_small
+			special_type_slot_2 = Medium_deflector_shields
+		}
+		icon = "GFX_early_bomber_medium"
 	}
 	create_equipment_variant = {
 		name = "R-55 Ordinance Halfwing"

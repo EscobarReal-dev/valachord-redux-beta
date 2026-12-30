@@ -1730,3 +1730,105 @@ KOT_cloning_decisions = {
 		}
 	}
 }
+
+# naves a mais para partidas em que os focos da frota ja tinham terminado. Some depois de receber
+KOT_fleet_reinforcements = {
+	KOT_reinforce_peltas = {
+		icon = GFX_decision_generic_naval
+		fire_only_once = yes
+		cost = 0
+		visible = {
+			has_completed_focus = kot_purchase_peltas
+			NOT = { has_country_flag = KOT_extra_peltas_received }
+		}
+		ai_will_do = { factor = 100 }
+		complete_effect = {
+			custom_effect_tooltip = KOT_reinforce_peltas_tt
+			hidden_effect = { KOT_extra_peltas = yes }
+		}
+	}
+	KOT_reinforce_freighters = {
+		icon = GFX_decision_generic_naval
+		fire_only_once = yes
+		cost = 0
+		visible = {
+			has_completed_focus = kot_fleet_outriders
+			NOT = { has_country_flag = KOT_extra_freighters_received }
+		}
+		ai_will_do = { factor = 100 }
+		complete_effect = {
+			custom_effect_tooltip = KOT_reinforce_freighters_tt
+			hidden_effect = { KOT_extra_freighters = yes }
+		}
+	}
+	KOT_reinforce_hammerheads = {
+		icon = GFX_decision_generic_naval
+		fire_only_once = yes
+		cost = 0
+		visible = {
+			has_completed_focus = kot_purchase_hammerheads
+			NOT = { has_country_flag = KOT_extra_hammerheads_received }
+		}
+		ai_will_do = { factor = 100 }
+		complete_effect = {
+			custom_effect_tooltip = KOT_reinforce_hammerheads_tt
+			hidden_effect = { KOT_extra_hammerheads = yes }
+		}
+	}
+	KOT_reinforce_dreadnaughts = {
+		icon = GFX_decision_generic_naval
+		fire_only_once = yes
+		cost = 0
+		visible = {
+			has_completed_focus = kot_provisional_capital
+			NOT = { has_country_flag = KOT_extra_dreadnaughts_received }
+		}
+		ai_will_do = { factor = 100 }
+		complete_effect = {
+			custom_effect_tooltip = KOT_reinforce_dreadnaughts_tt
+			hidden_effect = { KOT_extra_dreadnaughts = yes }
+		}
+	}
+	KOT_reinforce_first_fleet = {
+		icon = GFX_decision_generic_naval
+		fire_only_once = yes
+		cost = 0
+		visible = {
+			has_completed_focus = kot_first_rebel_fleet
+			NOT = { has_country_flag = KOT_first_fleet_received }
+		}
+		ai_will_do = { factor = 100 }
+		complete_effect = {
+			custom_effect_tooltip = KOT_reinforce_first_fleet_tt
+			hidden_effect = { KOT_first_fleet_ships = yes }
+		}
+	}
+	KOT_reinforce_support = {
+		icon = GFX_decision_generic_naval
+		fire_only_once = yes
+		cost = 0
+		visible = {
+			has_completed_focus = kot_bolster_support_fleet
+			NOT = { has_country_flag = KOT_extra_support_received }
+		}
+		ai_will_do = { factor = 100 }
+		complete_effect = {
+			custom_effect_tooltip = KOT_reinforce_support_tt
+			hidden_effect = { KOT_extra_support = yes }
+		}
+	}
+	KOT_reinforce_xwings = {
+		icon = GFX_decision_generic_naval
+		fire_only_once = yes
+		cost = 0
+		visible = {
+			has_completed_focus = kot_snubfighters_and_interceptors
+			NOT = { has_country_flag = KOT_xwings_received }
+		}
+		ai_will_do = { factor = 100 }
+		complete_effect = {
+			custom_effect_tooltip = KOT_reinforce_xwings_tt
+			hidden_effect = { KOT_xwing_delivery = yes }
+		}
+	}
+}

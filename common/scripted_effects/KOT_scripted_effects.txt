@@ -263,3 +263,231 @@ KOT_order_mon_cala_ship = {
 		}
 	}
 }
+
+# Naves a mais dos focos da frota (uma linha por nave: o jogo ignora 'amount'). As marcas evitam receber duas vezes
+KOT_extra_peltas = {
+	set_country_flag = KOT_extra_peltas_received
+	if = {
+		limit = { has_dlc = "Man the Guns" }
+		create_ship = { type = ship_hull_cruiser_1 equipment_variant = "Enforcer-class Pelta" creator = KOT }
+		create_ship = { type = ship_hull_cruiser_1 equipment_variant = "Enforcer-class Pelta" creator = KOT }
+	}
+}
+KOT_extra_freighters = {
+	set_country_flag = KOT_extra_freighters_received
+	if = {
+		limit = { has_dlc = "Man the Guns" }
+		create_equipment_variant = {
+			name = "YT-1300 Outrider"
+			type = ship_hull_submarine_1
+			name_group = KOT_SS_HISTORICAL
+			allow_without_tech = yes
+			parent_version = 0
+			modules = {
+				fixed_ship_torpedo_slot = ship_torpedo_sub_1
+				fixed_ship_engine_slot = sub_ship_engine_1
+			}
+			obsolete = yes
+		}
+		create_ship = { type = ship_hull_submarine_1 equipment_variant = "YT-1300 Outrider" creator = KOT }
+		create_ship = { type = ship_hull_submarine_1 equipment_variant = "YT-1300 Outrider" creator = KOT }
+	}
+}
+KOT_extra_hammerheads = {
+	set_country_flag = KOT_extra_hammerheads_received
+	if = {
+		limit = { has_dlc = "Man the Guns" }
+		create_ship = { type = ship_hull_light_2 equipment_variant = "Hammerhead Class" creator = ALD }
+		create_ship = { type = ship_hull_light_2 equipment_variant = "Hammerhead Class" creator = ALD }
+		create_ship = { type = ship_hull_light_2 equipment_variant = "Hammerhead Class" creator = ALD }
+		create_ship = { type = ship_hull_light_2 equipment_variant = "Hammerhead Class" creator = ALD }
+	}
+}
+KOT_extra_dreadnaughts = {
+	set_country_flag = KOT_extra_dreadnaughts_received
+	if = {
+		limit = { has_dlc = "Man the Guns" }
+		create_ship = { type = ship_hull_cruiser_2 equipment_variant = "Dreadnought Class" creator = ALD }
+		create_ship = { type = ship_hull_cruiser_2 equipment_variant = "Dreadnought Class" creator = ALD }
+		create_ship = { type = ship_hull_cruiser_2 equipment_variant = "Dreadnought Class" creator = ALD }
+	}
+}
+KOT_first_fleet_ships = {
+	set_country_flag = KOT_first_fleet_received
+	if = {
+		limit = { has_dlc = "Man the Guns" }
+		if = {
+			limit = { NOT = { has_country_flag = KOT_has_quasar_design } }
+			set_country_flag = KOT_has_quasar_design
+			if = {
+				limit = { NOT = { has_tech = light_carrier_conversion_tech } }
+				set_technology = { light_carrier_conversion_tech = 1 popup = no }
+			}
+			create_equipment_variant = {
+				name = "Quasar Fire-Class"
+				type = ship_hull_light_carrier
+				name_group = KOT_CV_HISTORICAL
+				model = "REB_carrier_1_entity"
+				allow_without_tech = yes
+				parent_version = 0
+				modules = {
+					fixed_ship_battery_slot = ship_light_medium_battery_1
+					fixed_ship_anti_air_slot = ship_anti_air_2
+					fixed_ship_fire_control_system_slot = empty
+					fixed_ship_radar_slot = empty
+					fixed_ship_engine_slot = cruiser_ship_engine_1
+					fixed_ship_secondaries_slot = ship_secondaries_1
+					fixed_ship_armor_slot = ship_armor_cruiser_2
+					front_1_custom_slot = empty
+					mid_1_custom_slot = capital_ship_hangar
+					mid_2_custom_slot = capital_ship_hangar
+					rear_1_custom_slot = empty
+				}
+			}
+		}
+		create_equipment_variant = {
+			name = "MC75 Class"
+			type = ship_hull_heavy_2
+			name_group = KOT_BB_HISTORICAL
+			allow_without_tech = yes
+			parent_version = 0
+			modules = {
+				fixed_ship_battery_slot = ship_heavy_battery_2
+				fixed_ship_anti_air_slot = ship_anti_air_2
+				fixed_ship_fire_control_system_slot = ship_fire_control_system_2
+				fixed_ship_radar_slot = ship_radar_2
+				fixed_ship_engine_slot = heavy_ship_engine_2
+				fixed_ship_secondaries_slot = dp_ship_secondaries_1
+				fixed_ship_armor_slot = ship_armor_bb_2
+				front_1_custom_slot = ship_anti_air_2
+				mid_1_custom_slot = ship_airplane_launcher_1
+				mid_2_custom_slot = ship_airplane_launcher_1
+				rear_1_custom_slot = ship_heavy_battery_2
+			}
+		}
+		create_ship = { type = ship_hull_heavy_2 equipment_variant = "MC75 Class" creator = KOT name = "Spirit of the Militia" }
+		create_ship = { type = ship_hull_heavy_2 equipment_variant = "MC75 Class" creator = KOT }
+		create_ship = { type = ship_hull_heavy_2 equipment_variant = "MC75 Class" creator = KOT }
+		create_ship = { type = ship_hull_heavy_2 equipment_variant = "MC75 Class" creator = KOT }
+		create_ship = { type = ship_hull_heavy_2 equipment_variant = "MC75 Class" creator = KOT }
+		create_equipment_variant = {
+			name = "Hammerhead Class"
+			type = ship_hull_light_2
+			name_group = KOT_DD_HISTORICAL
+			model = "REB_destroyer_0_entity"
+			allow_without_tech = yes
+			parent_version = 0
+			modules = {
+				fixed_ship_battery_slot = ship_light_battery_2
+				fixed_ship_anti_air_slot = ship_anti_air_1
+				fixed_ship_fire_control_system_slot = ship_fire_control_system_0
+				fixed_ship_radar_slot = ship_sonar_1
+				fixed_ship_engine_slot = light_ship_engine_2
+				fixed_ship_torpedo_slot = ship_torpedo_1
+				mid_1_custom_slot = ship_torpedo_1
+				rear_1_custom_slot = ship_depth_charge_1
+			}
+		}
+		create_ship = { type = ship_hull_light_2 equipment_variant = "Hammerhead Class" creator = KOT }
+		create_ship = { type = ship_hull_light_2 equipment_variant = "Hammerhead Class" creator = KOT }
+		create_ship = { type = ship_hull_light_2 equipment_variant = "Hammerhead Class" creator = KOT }
+		create_ship = { type = ship_hull_light_2 equipment_variant = "Hammerhead Class" creator = KOT }
+		create_ship = { type = ship_hull_light_2 equipment_variant = "Hammerhead Class" creator = KOT }
+		create_ship = { type = ship_hull_light_2 equipment_variant = "Hammerhead Class" creator = KOT }
+		create_ship = { type = ship_hull_light_2 equipment_variant = "Hammerhead Class" creator = KOT }
+		create_ship = { type = ship_hull_light_2 equipment_variant = "Hammerhead Class" creator = KOT }
+		create_ship = { type = ship_hull_light_2 equipment_variant = "Hammerhead Class" creator = KOT }
+		create_ship = { type = ship_hull_light_2 equipment_variant = "Hammerhead Class" creator = KOT }
+		create_ship = { type = ship_hull_light_2 equipment_variant = "Hammerhead Class" creator = KOT }
+		create_ship = { type = ship_hull_light_2 equipment_variant = "Hammerhead Class" creator = KOT }
+		create_ship = { type = ship_hull_light_2 equipment_variant = "Hammerhead Class" creator = KOT }
+		create_ship = { type = ship_hull_light_2 equipment_variant = "Hammerhead Class" creator = KOT }
+		create_ship = { type = ship_hull_light_2 equipment_variant = "Hammerhead Class" creator = KOT }
+		create_ship = { type = ship_hull_light_2 equipment_variant = "Hammerhead Class" creator = KOT }
+		create_ship = { type = ship_hull_light_2 equipment_variant = "Hammerhead Class" creator = KOT }
+		create_ship = { type = ship_hull_light_2 equipment_variant = "Hammerhead Class" creator = KOT }
+		create_ship = { type = ship_hull_light_2 equipment_variant = "Hammerhead Class" creator = KOT }
+		create_ship = { type = ship_hull_light_2 equipment_variant = "Hammerhead Class" creator = KOT }
+		create_ship = { type = ship_hull_light_2 equipment_variant = "Hammerhead Class" creator = KOT }
+		create_ship = { type = ship_hull_light_2 equipment_variant = "Hammerhead Class" creator = KOT }
+		create_ship = { type = ship_hull_light_2 equipment_variant = "Hammerhead Class" creator = KOT }
+		create_ship = { type = ship_hull_light_2 equipment_variant = "Hammerhead Class" creator = KOT }
+		create_ship = { type = ship_hull_light_2 equipment_variant = "Hammerhead Class" creator = KOT }
+		create_ship = { type = ship_hull_light_2 equipment_variant = "Hammerhead Class" creator = KOT }
+		create_ship = { type = ship_hull_light_2 equipment_variant = "Hammerhead Class" creator = KOT }
+		create_ship = { type = ship_hull_light_2 equipment_variant = "Hammerhead Class" creator = KOT }
+		create_ship = { type = ship_hull_light_2 equipment_variant = "Hammerhead Class" creator = KOT }
+		create_ship = { type = ship_hull_light_2 equipment_variant = "Hammerhead Class" creator = KOT }
+		create_ship = { type = ship_hull_light_2 equipment_variant = "Hammerhead Class" creator = KOT }
+		create_ship = { type = ship_hull_light_2 equipment_variant = "Hammerhead Class" creator = KOT }
+		create_ship = { type = ship_hull_light_2 equipment_variant = "Hammerhead Class" creator = KOT }
+		create_ship = { type = ship_hull_light_2 equipment_variant = "Hammerhead Class" creator = KOT }
+		create_ship = { type = ship_hull_light_2 equipment_variant = "Hammerhead Class" creator = KOT }
+		create_ship = { type = ship_hull_light_2 equipment_variant = "Hammerhead Class" creator = KOT }
+		create_ship = { type = ship_hull_light_2 equipment_variant = "Hammerhead Class" creator = KOT }
+		create_ship = { type = ship_hull_light_2 equipment_variant = "Hammerhead Class" creator = KOT }
+		create_ship = { type = ship_hull_light_2 equipment_variant = "Hammerhead Class" creator = KOT }
+		create_ship = { type = ship_hull_light_2 equipment_variant = "Hammerhead Class" creator = KOT }
+		create_ship = { type = ship_hull_light_carrier equipment_variant = "Quasar Fire-Class" creator = KOT }
+		create_ship = { type = ship_hull_light_carrier equipment_variant = "Quasar Fire-Class" creator = KOT }
+		create_ship = { type = ship_hull_light_carrier equipment_variant = "Quasar Fire-Class" creator = KOT }
+		create_ship = { type = ship_hull_light_carrier equipment_variant = "Quasar Fire-Class" creator = KOT }
+		create_ship = { type = ship_hull_light_carrier equipment_variant = "Quasar Fire-Class" creator = KOT }
+		create_ship = { type = ship_hull_light_carrier equipment_variant = "Quasar Fire-Class" creator = KOT }
+		create_ship = { type = ship_hull_light_carrier equipment_variant = "Quasar Fire-Class" creator = KOT }
+		create_ship = { type = ship_hull_light_carrier equipment_variant = "Quasar Fire-Class" creator = KOT }
+		create_ship = { type = ship_hull_light_carrier equipment_variant = "Quasar Fire-Class" creator = KOT }
+		create_ship = { type = ship_hull_light_carrier equipment_variant = "Quasar Fire-Class" creator = KOT }
+	}
+}
+KOT_extra_support = {
+	set_country_flag = KOT_extra_support_received
+	if = {
+		limit = { has_dlc = "Man the Guns" }
+		create_ship = { type = ship_hull_cruiser_3 equipment_variant = "Samaritan" creator = KOT }
+		create_ship = { type = ship_hull_light_2 equipment_variant = "Quacta/Stifling" creator = KOT }
+		create_ship = { type = ship_hull_light_2 equipment_variant = "Quacta/Stifling" creator = KOT }
+	}
+}
+# 600 X-Wings e o casco liberado para produzir mais
+KOT_xwing_delivery = {
+	set_country_flag = KOT_xwings_received
+	if = {
+		limit = { has_dlc = "By Blood Alone" }
+		if = {
+			limit = { NOT = { has_tech = improved_small_airframe } }
+			set_technology = { improved_small_airframe = 1 popup = no }
+		}
+		create_equipment_variant = {
+			name = "T-65B X-WING"
+			type = small_plane_airframe_2
+			allow_without_tech = yes
+			modules = {
+				fixed_main_weapon_slot = light_mg_2x
+				fixed_auxiliary_weapon_slot_1 = aircraft_cannon_1_2x
+				engine_type_slot = engine_3_1x
+				special_type_slot_1 = drop_tanks
+				special_type_slot_2 = Medium_deflector_shields
+				special_type_slot_3 = armor_plate_small
+			}
+			icon = "GFX_rebel_2d_fighter3_medium"
+		}
+		add_equipment_to_stockpile = {
+			type = small_plane_airframe_2
+			variant_name = "T-65B X-WING"
+			amount = 600
+			producer = KOT
+		}
+	}
+	else = {
+		if = {
+			limit = { NOT = { has_tech = fighter2 } }
+			set_technology = { fighter2 = 1 popup = no }
+		}
+		add_equipment_to_stockpile = {
+			type = fighter_equipment_2
+			amount = 600
+			producer = KOT
+		}
+	}
+}

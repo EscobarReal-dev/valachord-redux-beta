@@ -582,7 +582,9 @@ focus_tree = {
 			}
 			hidden_effect = {
 				load_oob = KOT_bolster_support
+				KOT_extra_support = yes
 			}
+			custom_effect_tooltip = kot_bolster_support_fleet_tt
 		}
 	}
 	
@@ -1433,6 +1435,7 @@ focus_tree = {
 		completion_reward = {
 			navy_experience = 30
 			custom_effect_tooltip = unite_sector_fleets_tt
+			hidden_effect = { KOT_extra_dreadnaughts = yes }
 			hidden_effect = {
 				create_ship = {
 					type = ship_hull_cruiser_2
@@ -2421,7 +2424,6 @@ focus_tree = {
 						fixed_ship_radar_slot = empty
 						fixed_ship_engine_slot = cruiser_ship_engine_2
 						fixed_ship_armor_slot = ship_armor_cruiser_1
-						front_1_custom_slot = empty
 						mid_1_custom_slot = ship_torpedo_1
 						mid_2_custom_slot = ship_airplane_launcher_1
 						rear_1_custom_slot = ship_light_medium_battery_2
@@ -2442,6 +2444,7 @@ focus_tree = {
 					creator = ROOT
 					name = "Democracy"
 				}
+				KOT_extra_peltas = yes
 			}
 		}
 	}
@@ -2505,41 +2508,14 @@ focus_tree = {
 		y = 2
 		cost = 6
 		search_filters = { FOCUS_FILTER_NAVY_XP }
-	
-		bypass = {
-		
-			RYL = {
-				exists = no
-			}
-		
-		}
-		
-		available = {
-			RYL = { has_completed_focus = ryl_purchase_old_ships }
-		}
 
 		completion_reward = {
 			navy_experience = 10
+			custom_effect_tooltip = kot_fleet_outriders_tt
 			hidden_effect = {
-				create_equipment_variant = {
-					name = "YT-1300"
-					type = ship_hull_submarine_1
-					obsolete = yes
-					modules = {
-						fixed_ship_torpedo_slot = ship_torpedo_sub_1
-						fixed_ship_engine_slot = sub_ship_engine_1
-					}
-				}
-			}
-			create_ship = {
-				type = ship_hull_submarine_1
-				equipment_variant = "YT-1300"
-				creator = RYL
-			}
-			create_ship = {
-				type = ship_hull_submarine_1
-				equipment_variant = "YT-1300"
-				creator = RYL
+				KOT_extra_freighters = yes
+				create_ship = { type = ship_hull_submarine_1 equipment_variant = "YT-1300 Outrider" creator = KOT }
+				create_ship = { type = ship_hull_submarine_1 equipment_variant = "YT-1300 Outrider" creator = KOT }
 			}
 		}
 	}
@@ -2556,6 +2532,7 @@ focus_tree = {
 
 		completion_reward = {
 			custom_effect_tooltip = kot_hammerhead_purchase
+			hidden_effect = { KOT_extra_hammerheads = yes }
 			if = {
 				limit = { has_dlc = "Man the Guns" }
 				hidden_effect = {
@@ -2658,14 +2635,11 @@ focus_tree = {
 		x = 3
 		y = 2
 		cost = 8
-		search_filters = { FOCUS_FILTER_RESEARCH }
+		search_filters = { FOCUS_FILTER_INDUSTRY }
 
 		completion_reward = {
-			add_tech_bonus = {
-				bonus = 0.50
-				uses = 2
-				category = light_fighter
-			}
+			custom_effect_tooltip = kot_xwing_delivery_tt
+			hidden_effect = { KOT_xwing_delivery = yes }
 		}
 	}
 
@@ -2678,10 +2652,16 @@ focus_tree = {
 		x = 2
 		y = 3
 		cost = 8
-		search_filters = {  }
+		search_filters = { FOCUS_FILTER_RESEARCH }
 
 		completion_reward = {
 			air_experience = 50
+			add_tech_bonus = {
+				name = kot_second_steergard_raid
+				bonus = 1.0
+				uses = 2
+				category = light_fighter
+			}
 			if = {
 				limit = { has_dlc = "By Blood Alone" }
 				add_equipment_to_stockpile = {
@@ -2714,6 +2694,8 @@ focus_tree = {
 		completion_reward = {
 			#add_ideas = kot_first_rebel_fleet_idea
 			navy_experience = 25
+			custom_effect_tooltip = kot_first_rebel_fleet_tt
+			hidden_effect = { KOT_first_fleet_ships = yes }
 		}
 	}
 	
