@@ -16,10 +16,19 @@ EMP_tarkin_becomes_field_marshal = {
 	}
 }
 
+# Segunda ficha do Tarkin (marechal): sai sempre junto com ele
+ORA_retire_tarkin_marshal = {
+	if = {
+		limit = { has_character = ORA_wilhuff_tarkin_marshal }
+		retire_character = ORA_wilhuff_tarkin_marshal
+	}
+}
+
 # Tarkin vai para o Imperio e o Kaine assume a Outer Rim (eventos ora_tarkin.4 e .5)
 ORA_send_tarkin_to_empire = {
 	set_country_flag = ORA_tarkin_summoned
 	retire_character = ORA_wilhuff_tarkin
+	ORA_retire_tarkin_marshal = yes
 	promote_character = ORA_ardus_kaine
 	if = {
 		limit = { country_exists = EMP }
@@ -33,6 +42,10 @@ ORA_send_tarkin_to_empire = {
 
 # Comandantes de cada lado: saem quando a ORA escolhe outro. Jerec, Sariss e Boc ficam de fora de proposito.
 ORA_retire_zsinj_officers = {
+	if = {
+		limit = { has_character = ORA_zsinj_marshal }
+		retire_character = ORA_zsinj_marshal
+	}
 	if = {
 		limit = { has_character = ORA_tyber_zann }
 		retire_character = ORA_tyber_zann
@@ -79,6 +92,14 @@ ORA_retire_zsinj_officers = {
 	}
 }
 ORA_retire_eriadu_officers = {
+	if = {
+		limit = { has_character = ORA_sander_delvardus_marshal }
+		retire_character = ORA_sander_delvardus_marshal
+	}
+	if = {
+		limit = { has_character = ORA_natasi_daala_general }
+		retire_character = ORA_natasi_daala_general
+	}
 	if = {
 		limit = { has_character = ORA_sander_delvardus }
 		if = {

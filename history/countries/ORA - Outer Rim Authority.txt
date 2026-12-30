@@ -172,6 +172,11 @@ recruit_character = ORA_adrick
 recruit_character = ORA_octavion_sorin
 # neutro
 recruit_character = ORA_blitzer_harrsk
+# segunda ficha de quem comanda no mar e em terra
+recruit_character = ORA_wilhuff_tarkin_marshal
+recruit_character = ORA_zsinj_marshal
+recruit_character = ORA_sander_delvardus_marshal
+recruit_character = ORA_natasi_daala_general
 
 #advisors
 recruit_character = ORA_imp22

@@ -363,6 +363,7 @@ news_event = {
 					ORA = { has_character = ORA_wilhuff_tarkin }
 				}
 				ORA = {
+					ORA_retire_tarkin_marshal = yes
 					if = {
 						limit = { has_country_leader = { character = ORA_wilhuff_tarkin ruling_only = yes } }
 						retire_character = ORA_wilhuff_tarkin
