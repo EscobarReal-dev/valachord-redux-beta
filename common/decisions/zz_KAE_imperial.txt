@@ -1,0 +1,39 @@
+KAE_hunting_reserves_category = {
+	# soldados e poder politico por experiencia; os Wookiees podem reagir
+	KAE_the_great_hunt_decision = {
+		icon = generic_army_support
+		allowed = { original_tag = KAE }
+		visible = { has_country_flag = KAE_hunting_reserves_open }
+		available = { has_manpower > 4999 }
+		cost = 50
+		fire_only_once = no
+		days_remove = 30
+		days_re_enable = 90
+		ai_will_do = { base = 50 }
+		complete_effect = {
+			add_manpower = -5000
+		}
+		remove_effect = {
+			army_experience = 40
+			custom_effect_tooltip = KAE_great_hunt_reaction_tt
+			hidden_effect = {
+				random_list = {
+					35 = { country_event = { id = KAE_hunt.1 } }
+					65 = { }
+				}
+			}
+		}
+	}
+	KAE_sell_hunting_licences = {
+		icon = generic_civil_support
+		allowed = { original_tag = KAE }
+		visible = { has_country_flag = KAE_hunting_licences_open }
+		cost = 0
+		fire_only_once = no
+		days_re_enable = 180
+		ai_will_do = { base = 100 }
+		complete_effect = {
+			add_political_power = 100
+		}
+	}
+}

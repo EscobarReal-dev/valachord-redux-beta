@@ -1,0 +1,11 @@
+on_actions = {
+	# garantia: os limites seguem a balanca mesmo se a faixa mudar sem avisar
+	on_weekly_KAE = {
+		effect = {
+			if = {
+				limit = { has_power_balance = { id = KAE_power_balance } }
+				KAE_update_division_limits = yes
+			}
+		}
+	}
+}

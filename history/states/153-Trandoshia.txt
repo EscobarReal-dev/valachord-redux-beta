@@ -26,7 +26,7 @@ state={
 	resources = {
 		rubber = 10
 	}
-	manpower=2000000
+	manpower=5020000
 	state_category=large_town
 	buildings_max_level_factor=1.000
 }

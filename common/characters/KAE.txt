@@ -165,6 +165,10 @@ characters = {
 				}
 		}
 		portraits = {
+			civilian = {
+				large = "gfx/leaders/KAE/Kahdah.png"
+				small = "gfx/interface/ideas/KAE/Minister_Kahdah.png"
+			}
 			army = {
 				small = "gfx/interface/ideas/KAE/Minister_Kahdah.png"
 				large = "gfx/leaders/KAE/Kahdah.png"
@@ -215,6 +219,45 @@ characters = {
 		}
 	}
 
+	# retrato provisorio (Bossk) ate chegar o dele
+	KAE_ronko_bist = {
+		name = "Ronko Bist"
+		corps_commander = {
+			traits = { exotic_hunter ranger infantry_officer }
+			skill = 4
+			attack_skill = 5
+			defense_skill = 3
+			planning_skill = 3
+			logistics_skill = 2
+		}
+		portraits = {
+			civilian = {
+				large = "gfx/leaders/Bounty_Hunters/Bossk.png"
+				small = "gfx/interface/ideas/Bounty_Hunters/Minister_Bossk.png"
+			}
+			army = {
+				large = "gfx/leaders/Bounty_Hunters/Bossk.png"
+				small = "gfx/interface/ideas/Bounty_Hunters/Minister_Bossk.png"
+			}
+		}
+	}
+	KAE_harl_veskin = {
+		name = "Harl Veskin"
+		corps_commander = {
+			traits = { career_officer infantry_officer }
+			skill = 3
+			attack_skill = 3
+			defense_skill = 3
+			planning_skill = 3
+			logistics_skill = 2
+		}
+		portraits = {
+			army = {
+				large = "gfx/leaders/KAE/Generic_Imperial_Kashyyyk_1.png"
+				small = "gfx/interface/ideas/KAE/Minister_Harl_Veskin.png"
+			}
+		}
+	}
 	################
 	### WOOKIEES ###
 	################

@@ -1,0 +1,21 @@
+KAE_balance_of_power_cat = {
+	icon = GFX_Decision_Category_Icon_Senate
+	allowed = {
+		original_tag = KAE
+	}
+	visible = {
+		has_power_balance = {
+			id = KAE_power_balance
+		}
+	}
+}
+KAE_hunting_reserves_category = {
+	icon = GFX_Decision_Category_Icon_Stormtrooper
+	priority = 80
+	allowed = {
+		original_tag = KAE
+	}
+	visible = {
+		has_country_flag = KAE_hunting_reserves_open
+	}
+}

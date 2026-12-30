@@ -58,6 +58,9 @@ division_template = {
 }
 division_template = {
 	name = "Stormtrooper Legion"
+	is_locked = yes
+	force_allow_recruiting = yes
+	division_cap = 4
 	division_names_group = EMP_ARM_01
 
 	regiments = {
@@ -107,6 +110,9 @@ division_template = {
 }
 division_template = {
 	name = "Stormtrooper Garrison"
+	is_locked = yes
+	force_allow_recruiting = yes
+	division_cap = 4
 	division_names_group = EMP_ARM_04
 
 	regiments = {
@@ -121,6 +127,9 @@ division_template = {
 }
 division_template = {
 	name = "Trandoshan Hunters"
+	is_locked = yes
+	force_allow_recruiting = yes
+	division_cap = 8
 	regiments = {
 		trandoshan_hunter = { x = 0 y = 0 }
 		trandoshan_hunter = { x = 0 y = 1 }
@@ -142,6 +151,7 @@ division_template = {
 division_template = {
 	name = "Heavy Trandoshan Pack"
 	is_locked = yes
+	division_cap = 1
 	regiments = {
 		heavy_trandoshan = { x = 0 y = 0 }
 		heavy_trandoshan = { x = 0 y = 1 }

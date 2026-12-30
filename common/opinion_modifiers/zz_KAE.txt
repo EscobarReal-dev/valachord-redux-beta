@@ -1,0 +1,5 @@
+opinion_modifiers = {
+	KAE_trophies_for_the_core = {
+		value = 50
+	}
+}
