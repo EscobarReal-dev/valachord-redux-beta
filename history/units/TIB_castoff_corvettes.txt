@@ -1,10 +1,10 @@
 units = {
 	fleet = {
 		name = "Tibrin Corvette Group"
-		naval_base = 12950 # Tibrina
+		naval_base = 13169 # Tibrina
 		task_force = {
 			name = "Raider One"
-			location = 12950
+			location = 13169
 		
 			ship = {
 				name = "Seasmoke"

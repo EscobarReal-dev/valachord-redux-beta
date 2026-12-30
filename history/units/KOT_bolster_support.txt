@@ -1,8 +1,8 @@
-﻿units = {
+units = {
 	##### NAVAL UNITS #####
 	fleet = {
 		name = "Axe Squadron"			
-		naval_base = 6395 # Clydebank
+		naval_base = 1447 # Clydebank
 		task_force = {
 			name = "Samaritan"
 			location = 1447 # Clydebank

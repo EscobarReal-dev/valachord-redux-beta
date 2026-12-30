@@ -1869,7 +1869,7 @@ focus_tree = {
 					transfer_state = 121
 				}
 				damage_units = {
-					region = 181
+					region = 30
 					damage = 1
 					army = yes
 					navy = no
