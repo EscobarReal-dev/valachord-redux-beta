@@ -354,6 +354,10 @@ news_event = {
 		hidden_effect = {
 			EMP = {
 				retire_character = EMP_wilhuff_tarkin
+				if = {
+					limit = { has_character = EMP_wilhuff_tarkin_marshal }
+					retire_character = EMP_wilhuff_tarkin_marshal
+				}
 				promote_character = EMP_sheev_palpatine
 			}
 			# se o Tarkin ainda estava na Outer Rim, sai de la tambem

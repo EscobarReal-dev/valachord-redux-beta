@@ -1,17 +1,42 @@
-# Tarkin tambem comanda em terra pelo Imperio, mas so depois que chega la (antes ele e marechal da Outer Rim).
-# Mesmos valores do ORA_wilhuff_tarkin. Usar no escopo do Imperio.
+# Tarkin tambem comanda no mar e em terra pelo Imperio, mas so depois que chega la.
+# Um cargo militar por ficha: EMP_wilhuff_tarkin e almirante, EMP_wilhuff_tarkin_marshal e marechal.
+# Mesmos valores das fichas da Outer Rim. Usar no escopo do Imperio.
 EMP_tarkin_becomes_field_marshal = {
 	if = {
 		limit = { NOT = { has_country_flag = EMP_tarkin_field_marshal } }
 		set_country_flag = EMP_tarkin_field_marshal
-		add_field_marshal_role = {
-			character = EMP_wilhuff_tarkin
-			traits = { old_guard harsh_leader politically_connected land_clonewars_veteran tarkinist_officer }
-			skill = 4
-			attack_skill = 3
-			defense_skill = 4
-			planning_skill = 4
-			logistics_skill = 2
+		if = {
+			limit = { has_character = EMP_wilhuff_tarkin_marshal }
+			add_naval_commander_role = {
+				character = EMP_wilhuff_tarkin
+				traits = { navy_cocky emp_admiral navy_clonewars_veteran }
+				skill = 4
+				attack_skill = 5
+				defense_skill = 3
+				maneuvering_skill = 1
+				coordination_skill = 4
+			}
+			add_field_marshal_role = {
+				character = EMP_wilhuff_tarkin_marshal
+				traits = { old_guard harsh_leader politically_connected land_clonewars_veteran tarkinist_officer }
+				skill = 4
+				attack_skill = 3
+				defense_skill = 4
+				planning_skill = 4
+				logistics_skill = 2
+			}
+		}
+		# partidas comecadas antes de existir a segunda ficha: so marechal
+		else = {
+			add_field_marshal_role = {
+				character = EMP_wilhuff_tarkin
+				traits = { old_guard harsh_leader politically_connected land_clonewars_veteran tarkinist_officer }
+				skill = 4
+				attack_skill = 3
+				defense_skill = 4
+				planning_skill = 4
+				logistics_skill = 2
+			}
 		}
 	}
 }

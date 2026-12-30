@@ -105,6 +105,7 @@ set_popularities = {
 #leaders
 recruit_character = EMP_sheev_palpatine
 recruit_character = EMP_wilhuff_tarkin
+recruit_character = EMP_wilhuff_tarkin_marshal
 recruit_character = EMP_wullf_yularen
 recruit_character = EMP_director_krennic
 recruit_character = EMP_ysanne_isard

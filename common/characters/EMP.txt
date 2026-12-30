@@ -89,10 +89,21 @@ characters = {
 				small = "gfx/interface/ideas/EMP/Minister_Tarkin.png"
 			}
 			navy = {
+				large = "gfx/leaders/EMP/Wilhuff_Tarkin.png"
 				small="gfx/interface/ideas/EMP/Minister_Tarkin.png"
 			}
 			civilian = {
 				large = "gfx/leaders/EMP/Wilhuff_Tarkin.png"
+			}
+		}
+	}
+	# segunda ficha do Tarkin: so vira marechal quando ele chega ao Imperio (EMP_tarkin_becomes_field_marshal)
+	EMP_wilhuff_tarkin_marshal = {
+		name = "Wilhuff Tarkin"
+		portraits = {
+			army = {
+				large = "gfx/leaders/EMP/Wilhuff_Tarkin.png"
+				small = "gfx/interface/ideas/EMP/Minister_Tarkin.png"
 			}
 		}
 	}
