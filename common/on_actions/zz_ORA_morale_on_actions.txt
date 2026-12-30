@@ -34,6 +34,20 @@ on_actions = {
 	on_daily_EMP = {
 		effect = {
 			EMP_update_exploitation = yes
+			# partidas ja comecadas: Tarkin no Imperio recebe as mesmas traits que tem na ORA
+			if = {
+				limit = {
+					has_country_leader = { character = EMP_wilhuff_tarkin ruling_only = yes }
+					NOT = { has_country_flag = EMP_tarkin_ora_traits }
+				}
+				set_country_flag = EMP_tarkin_ora_traits
+				if = {
+					limit = { NOT = { has_country_leader_with_trait = ORA_tarkin_grand_moff } }
+					remove_country_leader_trait = autocratic_imperialist
+					add_country_leader_trait = ORA_tarkin_grand_moff
+					add_country_leader_trait = ORA_sadistic_bastard
+				}
+			}
 		}
 	}
 }

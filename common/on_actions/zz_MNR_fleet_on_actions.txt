@@ -32,6 +32,90 @@ on_actions = {
 				set_country_flag = MNR_path_research_slot
 				add_research_slot = 1
 			}
+			# IA: Ackbar e escolhido primeiro. Os outros almirantes sem frota esperam ate ele comandar uma (no maximo 60 dias)
+			if = {
+				limit = {
+					is_ai = yes
+					NOT = { has_country_flag = MNR_ackbar_first_done }
+					has_character = MNR_gial_ackbar
+					MNR_gial_ackbar = { is_navy_leader = yes is_assigned = no }
+				}
+				set_country_flag = MNR_ackbar_first_done
+				set_country_flag = { flag = MNR_ackbar_first_wait value = 1 days = 60 }
+				if = {
+					limit = { MNR_verrack = { is_navy_leader = yes is_assigned = no } }
+					MNR_verrack = { remove_unit_leader_role = yes }
+					set_country_flag = MNR_held_verrack
+				}
+				if = {
+					limit = { MNR_perit = { is_navy_leader = yes is_assigned = no } }
+					MNR_perit = { remove_unit_leader_role = yes }
+					set_country_flag = MNR_held_perit
+				}
+				if = {
+					limit = { MNR_onoma = { is_navy_leader = yes is_assigned = no } }
+					MNR_onoma = { remove_unit_leader_role = yes }
+					set_country_flag = MNR_held_onoma
+				}
+			}
+			if = {
+				limit = {
+					OR = {
+						has_country_flag = MNR_held_verrack
+						has_country_flag = MNR_held_perit
+						has_country_flag = MNR_held_onoma
+					}
+					OR = {
+						is_ai = no
+						NOT = { has_country_flag = MNR_ackbar_first_wait }
+						NOT = { has_character = MNR_gial_ackbar }
+						MNR_gial_ackbar = { is_navy_leader = no }
+						MNR_gial_ackbar = { is_assigned = yes }
+					}
+				}
+				if = {
+					limit = { has_country_flag = MNR_held_verrack }
+					clr_country_flag = MNR_held_verrack
+					MNR_verrack = {
+						add_naval_commander_role = {
+							traits = { navy_clonewars_veteran superior_tactician }
+							skill = 4
+							attack_skill = 3
+							defense_skill = 4
+							maneuvering_skill = 3
+							coordination_skill = 3
+						}
+					}
+				}
+				if = {
+					limit = { has_country_flag = MNR_held_perit }
+					clr_country_flag = MNR_held_perit
+					MNR_perit = {
+						add_naval_commander_role = {
+							traits = { ironside fleet_protector }
+							skill = 3
+							attack_skill = 2
+							defense_skill = 4
+							maneuvering_skill = 2
+							coordination_skill = 3
+						}
+					}
+				}
+				if = {
+					limit = { has_country_flag = MNR_held_onoma }
+					clr_country_flag = MNR_held_onoma
+					MNR_onoma = {
+						add_naval_commander_role = {
+							traits = { air_controller blockade_runner }
+							skill = 2
+							attack_skill = 3
+							defense_skill = 1
+							maneuvering_skill = 3
+							coordination_skill = 2
+						}
+					}
+				}
+			}
 			# partidas ja comecadas: Ackbar recebe a trait de Grand Admiral
 			if = {
 				limit = {

@@ -27,7 +27,7 @@ characters = {
 			cost = 200
 			allowed = { original_tag = MNR }
 			traits = { MNR_ackbar_capital_ships }
-			ai_will_do = { factor = 1 }
+			ai_will_do = { factor = 100 }
 		}
 	}
 	MNR_nossor_ri = {
