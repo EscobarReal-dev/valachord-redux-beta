@@ -223,6 +223,33 @@ characters = {
 			}
 		}
 	}
+	# generais do caminho do Zsinj: recebem a patente em Work with Black Sun e Crime Connections
+	ORA_tyber_zann = {
+		name = "Tyber Zann"
+		portraits = {
+			army = {
+				large = "gfx/leaders/ORA/Tyber_Zann.png"
+			}
+		}
+	}
+	ORA_urai_fen = {
+		name = "Urai Fen"
+		portraits = {
+			army = {
+				large = "gfx/leaders/BLS/Urai_Fen.png"
+				small = "gfx/interface/ideas/BLS/Minister_Urai.png"
+			}
+		}
+	}
+	ORA_silri = {
+		name = "Silri"
+		gender = female
+		portraits = {
+			army = {
+				large = "gfx/leaders/ORA/Silri.png"
+			}
+		}
+	}
 	ORA_ardus_kaine = {
 		name = "Ardus Kaine"
 		country_leader = {

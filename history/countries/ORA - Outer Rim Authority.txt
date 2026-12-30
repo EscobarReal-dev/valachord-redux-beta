@@ -159,6 +159,10 @@ recruit_character = ORA_melvar
 recruit_character = ORA_radaf_netbers
 recruit_character = ORA_ulric_tagge
 recruit_character = ORA_lanu_pasiq
+# viram generais em Work with Black Sun (Zann e Urai Fen) e Zsinj's Connections (Silri)
+recruit_character = ORA_tyber_zann
+recruit_character = ORA_urai_fen
+recruit_character = ORA_silri
 # Eriadu
 recruit_character = ORA_kohl_seerdon
 recruit_character = ORA_ivan_cronus

@@ -16,5 +16,6 @@ is_saber_wielder = {
 		has_trait = inquisitor
 		has_trait = inquisitor_brother
 		has_trait = former_sith
+		has_trait = nightsister
 	}
 }

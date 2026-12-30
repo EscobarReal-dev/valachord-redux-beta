@@ -344,6 +344,24 @@ leader_traits = {
 		}
 	}
 
+	# Silri: usa o HQ de sabre, mas bem abaixo dos outros (o mais fraco deles tem 4.0 / 2.0)
+	nightsister = {
+		type = land
+		trait_type = personality_trait
+
+		modifier = {
+			modifier_army_sub_unit_hq_saber_attack_factor = 0.5
+			modifier_army_sub_unit_hq_saber_defence_factor = 0.25
+			wounded_chance_factor = -0.1
+		}
+		ai_will_do = {
+			factor = 1
+		}
+		new_commander_weight = {
+			factor = 0
+		}
+	}
+
 	padawan = { 
 		type = land
 		trait_type = personality_trait

@@ -34,6 +34,18 @@ ORA_send_tarkin_to_empire = {
 # Comandantes de cada lado: saem quando a ORA escolhe outro. Jerec, Sariss e Boc ficam de fora de proposito.
 ORA_retire_zsinj_officers = {
 	if = {
+		limit = { has_character = ORA_tyber_zann }
+		retire_character = ORA_tyber_zann
+	}
+	if = {
+		limit = { has_character = ORA_urai_fen }
+		retire_character = ORA_urai_fen
+	}
+	if = {
+		limit = { has_character = ORA_silri }
+		retire_character = ORA_silri
+	}
+	if = {
 		limit = { has_character = ORA_apwar_trigit }
 		if = {
 			limit = { has_idea = ORA_apwar_trigit_advisor }

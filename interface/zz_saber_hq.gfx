@@ -5,5 +5,6 @@ spriteTypes = {
 	spriteType = { name = "GFX_trait_inquisitor" texturefile = "gfx/interface/traits/trait_sith.png" }
 	spriteType = { name = "GFX_trait_inquisitor_brother" texturefile = "gfx/interface/traits/trait_sith.png" }
 	spriteType = { name = "GFX_trait_former_sith" texturefile = "gfx/interface/traits/trait_sith.png" }
+	spriteType = { name = "GFX_trait_nightsister" texturefile = "gfx/interface/traits/personal/trait_force_sensitive.dds" }
 	spriteType = { name = "GFX_trait_jedi_legend" texturefile = "gfx/interface/traits/personal/trait_grand_master.dds" }
 }

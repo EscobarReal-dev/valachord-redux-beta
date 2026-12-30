@@ -3761,6 +3761,56 @@ focus = {
 		prerequisite = { focus = ORA_black_market }
 		completion_reward = {
 			custom_effect_tooltip = ORA_work_with_black_sun_tt
+			# Tyber Zann e Urai Fen trocam o Black Sun pela ORA
+			if = {
+				limit = { country_exists = BLS }
+				BLS = {
+					if = {
+						limit = { has_character = BLS_tyber_zann }
+						hidden_effect = {
+							if = {
+								limit = { has_idea = BLS_tyber_zann_advisor }
+								deactivate_advisor = BLS_tyber_zann_advisor
+							}
+						}
+						retire_character = BLS_tyber_zann
+					}
+					if = {
+						limit = { has_character = BLS_urai_fen }
+						hidden_effect = {
+							if = {
+								limit = { has_idea = BLS_urai_fen_advisor }
+								deactivate_advisor = BLS_urai_fen_advisor
+							}
+						}
+						retire_character = BLS_urai_fen
+					}
+				}
+			}
+			custom_effect_tooltip = ORA_tyber_joins_tt
+			hidden_effect = {
+				add_corps_commander_role = {
+					character = ORA_tyber_zann
+					traits = { politically_connected trickster urban_assault_specialist }
+					skill = 4
+					attack_skill = 3
+					defense_skill = 2
+					planning_skill = 5
+					logistics_skill = 3
+				}
+			}
+			custom_effect_tooltip = ORA_urai_joins_tt
+			hidden_effect = {
+				add_corps_commander_role = {
+					character = ORA_urai_fen
+					traits = { bounty_hunter ranger trickster trait_reckless }
+					skill = 3
+					attack_skill = 4
+					defense_skill = 2
+					planning_skill = 3
+					logistics_skill = 2
+				}
+			}
 			hidden_effect = {
 				add_to_variable = { ORA_zs_C_operative_slot = 1 }
 				add_to_variable = { ORA_zs_C_stability_factor = -0.02 }
@@ -4127,6 +4177,18 @@ focus = {
 		prerequisite = { focus = ORA_slicer_crews }
 		completion_reward = {
 			custom_effect_tooltip = ORA_crime_connections_tt
+			custom_effect_tooltip = ORA_silri_joins_tt
+			hidden_effect = {
+				add_corps_commander_role = {
+					character = ORA_silri
+					traits = { force_sensitive nightsister ambusher trait_reckless }
+					skill = 3
+					attack_skill = 4
+					defense_skill = 2
+					planning_skill = 2
+					logistics_skill = 2
+				}
+			}
 			hidden_effect = {
 				add_to_variable = { ORA_zs_C_political_power_factor = 0.1 }
 				add_to_variable = { ORA_zs_C_operative_slot = 1 }
