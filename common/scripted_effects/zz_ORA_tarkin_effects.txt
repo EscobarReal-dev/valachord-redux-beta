@@ -1,3 +1,21 @@
+# Tarkin tambem comanda em terra pelo Imperio, mas so depois que chega la (antes ele e marechal da Outer Rim).
+# Mesmos valores do ORA_wilhuff_tarkin. Usar no escopo do Imperio.
+EMP_tarkin_becomes_field_marshal = {
+	if = {
+		limit = { NOT = { has_country_flag = EMP_tarkin_field_marshal } }
+		set_country_flag = EMP_tarkin_field_marshal
+		add_field_marshal_role = {
+			character = EMP_wilhuff_tarkin
+			traits = { old_guard harsh_leader politically_connected land_clonewars_veteran tarkinist_officer }
+			skill = 4
+			attack_skill = 3
+			defense_skill = 4
+			planning_skill = 4
+			logistics_skill = 2
+		}
+	}
+}
+
 # Tarkin vai para o Imperio e o Kaine assume a Outer Rim (eventos ora_tarkin.4 e .5)
 ORA_send_tarkin_to_empire = {
 	set_country_flag = ORA_tarkin_summoned
@@ -7,6 +25,7 @@ ORA_send_tarkin_to_empire = {
 		limit = { country_exists = EMP }
 		EMP = {
 			promote_character = EMP_wilhuff_tarkin
+			EMP_tarkin_becomes_field_marshal = yes
 			country_event = { id = ora_tarkin.2 }
 		}
 	}

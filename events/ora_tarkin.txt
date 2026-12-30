@@ -26,6 +26,7 @@ country_event = {
 			}
 			EMP = {
 				promote_character = EMP_wilhuff_tarkin
+				EMP_tarkin_becomes_field_marshal = yes
 				country_event = { id = ora_tarkin.2 }
 			}
 		}
@@ -79,6 +80,7 @@ country_event = {
 
 	option = {
 		name = ora_tarkin.2.a
+		custom_effect_tooltip = EMP_tarkin_field_marshal_tt
 	}
 }
 

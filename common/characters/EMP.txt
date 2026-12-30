@@ -84,6 +84,10 @@ characters = {
 			desc = "POLITICS_TARKIN_DESC"
 		}
 		portraits = {
+			army = {
+				large = "gfx/leaders/EMP/Wilhuff_Tarkin.png"
+				small = "gfx/interface/ideas/EMP/Minister_Tarkin.png"
+			}
 			navy = {
 				small="gfx/interface/ideas/EMP/Minister_Tarkin.png"
 			}

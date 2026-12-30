@@ -63,6 +63,11 @@ focus_tree = {
 			}
 			else = {
 				promote_character = EMP_wilhuff_tarkin
+				if = {
+					limit = { NOT = { has_country_flag = EMP_tarkin_field_marshal } }
+					custom_effect_tooltip = EMP_tarkin_field_marshal_tt
+					hidden_effect = { EMP_tarkin_becomes_field_marshal = yes }
+				}
 			}
 		}
 	}
