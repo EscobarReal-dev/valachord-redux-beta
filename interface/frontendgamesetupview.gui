@@ -869,61 +869,38 @@ guiTypes = {
 				alwaystransparent = yes
 			}
 			
+			# selo New: ORA (4o major), MON, KAR e KAE (3o a 5o minor). A ordem vem de common/bookmarks
 			iconType = {
 				name = "new_frame_1"
-				spriteType = "GFX_new_tree_frame"
-				position = { x = 280 y = -446 }
-				Orientation = "UPPER_LEFT"
-				alwaystransparent = yes
-			}
-			
-			iconType = {
-				name = "new_frame_2"
 				spriteType = "GFX_new_tree_frame"
 				position = { x = 430 y = -446 }
 				Orientation = "UPPER_LEFT"
 				alwaystransparent = yes
 			}
 			
-			#iconType = {
-			#	name = "new_frame_3"
-			#	spriteType = "GFX_new_tree_frame"
-			#	position = { x = 880 y = -446 }
-			#	Orientation = "UPPER_LEFT"
-			#	alwaystransparent = yes
-			#}
+			iconType = {
+				name = "new_frame_minor_1"
+				spriteType = "GFX_minor_new_tree_frame"
+				position = { x = 212 y = -158 }
+				Orientation = "UPPER_LEFT"
+				alwaystransparent = yes
+			}
 			
-			#iconType = {
-			#	name = "new_frame_minor_1"
-			#	spriteType = "GFX_minor_new_tree_frame"
-			#	position = { x = 580 y = -155 }
-			#	Orientation = "UPPER_LEFT"
-			#	alwaystransparent = yes
-			#}
+			iconType = {
+				name = "new_frame_minor_2"
+				spriteType = "GFX_minor_new_tree_frame"
+				position = { x = 331 y = -158 }
+				Orientation = "UPPER_LEFT"
+				alwaystransparent = yes
+			}
 			
-			#iconType = {
-			#	name = "new_frame_minor_2"
-			#	spriteType = "GFX_minor_new_tree_frame"
-			#	position = { x = 730 y = -155 }
-			#	Orientation = "UPPER_LEFT"
-			#	alwaystransparent = yes
-			#}
-			
-			#iconType = {
-			#	name = "new_frame_minor_3"
-			#	spriteType = "GFX_minor_new_tree_frame"
-			#	position = { x = 430 y = -155 }
-			#	Orientation = "UPPER_LEFT"
-			#	alwaystransparent = yes
-			#}
-			
-			#iconType = {
-			#	name = "new_frame_minor_4"
-			#	spriteType = "GFX_minor_new_tree_frame"
-			#	position = { x = 880 y = -155 }
-			#	Orientation = "UPPER_LEFT"
-			#	alwaystransparent = yes
-			#}
+			iconType = {
+				name = "new_frame_minor_3"
+				spriteType = "GFX_minor_new_tree_frame"
+				position = { x = 450 y = -158 }
+				Orientation = "UPPER_LEFT"
+				alwaystransparent = yes
+			}
 			
 			iconType = {
 				name = "can_form_rebels"
@@ -936,62 +913,38 @@ guiTypes = {
 			iconType = {
 				name = "new_focus_tree_1"
 				spriteType = "GFX_new_focus_tree"
-				position = { x = 399 y = -446 }
-				Orientation = "UPPER_LEFT"
-				pdx_tooltip = "FE_UPDATED_FOCUS_TREE_TT"
-			}
-			
-			iconType = {
-				name = "new_focus_tree_2"
-				spriteType = "GFX_new_focus_tree"
 				position = { x = 549 y = -446 }
 				Orientation = "UPPER_LEFT"
 				pdx_tooltip = "FE_NEW_FOCUS_TREE_TT"
 			}
 			
-			#iconType = {
-			#	name = "new_focus_tree_3"
-			#	spriteType = "GFX_new_focus_tree"
-			#	position = { x = 699 y = -446 }
-			#	Orientation = "UPPER_LEFT"
-			#	pdx_tooltip = "FE_NEW_FOCUS_TREE_TT"
-			#}
+			iconType = {
+				name = "minor_new_focus_tree_1"
+				spriteType = "GFX_new_focus_tree"
+				position = { x = 304 y = -158 }
+				Orientation = "UPPER_LEFT"
+				pdx_tooltip = "FE_NEW_FOCUS_TREE_TT"
+				scale = 0.75
+			}
 			
-			#iconType = {
-			#	name = "minor_new_focus_tree_1"
-			#	spriteType = "GFX_new_focus_tree"
-			#	position = { x = 692 y = -155 }
-			#	Orientation = "UPPER_LEFT"
-			#	pdx_tooltip = "FE_NEW_FOCUS_TREE_TT"
-			#	scale = 0.75
-			#}
+			iconType = {
+				name = "minor_new_focus_tree_2"
+				spriteType = "GFX_new_focus_tree"
+				position = { x = 423 y = -158 }
+				Orientation = "UPPER_LEFT"
+				pdx_tooltip = "FE_NEW_FOCUS_TREE_TT"
+				scale = 0.75
+			}
 			
-			#iconType = {
-			#	name = "minor_new_focus_tree_2"
-			#	spriteType = "GFX_new_focus_tree"
-			#	position = { x = 842 y = -155 }
-			#	Orientation = "UPPER_LEFT"
-			#	pdx_tooltip = "FE_NEW_FOCUS_TREE_TT"
-			#	scale = 0.75
-			#}
+			iconType = {
+				name = "minor_new_focus_tree_3"
+				spriteType = "GFX_new_focus_tree"
+				position = { x = 542 y = -158 }
+				Orientation = "UPPER_LEFT"
+				pdx_tooltip = "FE_NEW_FOCUS_TREE_TT"
+				scale = 0.75
+			}
 			
-			#iconType = {
-			#	name = "minor_new_focus_tree_3"
-			#	spriteType = "GFX_new_focus_tree"
-			#	position = { x = 992 y = -155 }
-			#	Orientation = "UPPER_LEFT"
-			#	pdx_tooltip = "FE_NEW_FOCUS_TREE_TT"
-			#	scale = 0.75
-			#}
-			
-			#iconType = {
-			#	name = "minor_new_focus_tree_4"
-			#	spriteType = "GFX_new_focus_tree"
-			#	position = { x = 542 y = -155 }
-			#	Orientation = "UPPER_LEFT"
-			#	pdx_tooltip = "FE_NEW_FOCUS_TREE_TT"
-			#	scale = 0.75
-			#}
 			
 		}
 		

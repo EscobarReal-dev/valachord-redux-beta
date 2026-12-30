@@ -49,20 +49,19 @@ bookmarks = {
 				kot_second_battle_of_kamino
 			}
 		}
-		"PAR"={
-			history = "PAR_SPARK_OF_REBELLION_DESC"
-			ideology = radical
-			ideas = {
-				PAR_first_guerillas
-				PAR_cavern_angels
-				PAR_onderonian_roots
-			}
+		"ORA" = {
+			history = "ORA_SPARK_OF_REBELLION_DESC"
 			focuses = {
-				PAR_friction_in_the_air
-				PAR_the_fanatical_cause
-				PAR_seize_holy_city
+				support_imperialization
+				isolation_from_empire
+				civil_construction_commission
 			}
-		}		
+			ideas = {
+				alien_population
+				#oath_reaffirmed	# this idea doesnt exist - sprinkles
+				imperial_insignia_removed
+			}
+		}
 		"MDP" = {
 			history = "MDP_SPARK_OF_REBELLION_DESC"
 			focuses = {
@@ -125,20 +124,21 @@ bookmarks = {
 				ryl_chams_pecker
 			}
 		}
-		"ORA" = {
+		"PAR"={
 			minor = yes
-			history = "ORA_SPARK_OF_REBELLION_DESC"
-			focuses = {
-				support_imperialization
-				isolation_from_empire
-				civil_construction_commission
-			}
+			history = "PAR_SPARK_OF_REBELLION_DESC"
+			ideology = radical
 			ideas = {
-				alien_population
-				#oath_reaffirmed	# this idea doesnt exist - sprinkles
-				imperial_insignia_removed
+				PAR_first_guerillas
+				PAR_cavern_angels
+				PAR_onderonian_roots
 			}
-		}
+			focuses = {
+				PAR_friction_in_the_air
+				PAR_the_fanatical_cause
+				PAR_seize_holy_city
+			}
+		}		
 		"MON" = {
 			minor = yes
 			history = "MON_SPARK_OF_REBELLION_DESC"
