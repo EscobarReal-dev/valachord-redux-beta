@@ -491,3 +491,55 @@ KOT_xwing_delivery = {
 		}
 	}
 }
+
+# nucleo do Kota em todo Manaan; toma a posse do que ele controla e ainda nao e dele
+KOT_integrate_manaan_states = {
+	if = {
+		limit = { controls_state = 223 NOT = { owns_state = 223 } }
+		transfer_state = 223
+	}
+	if = {
+		limit = { owns_state = 223 }
+		223 = { add_core_of = KOT }
+	}
+	if = {
+		limit = { controls_state = 224 NOT = { owns_state = 224 } }
+		transfer_state = 224
+	}
+	if = {
+		limit = { owns_state = 224 }
+		224 = { add_core_of = KOT }
+	}
+	if = {
+		limit = { controls_state = 225 NOT = { owns_state = 225 } }
+		transfer_state = 225
+	}
+	if = {
+		limit = { owns_state = 225 }
+		225 = { add_core_of = KOT }
+	}
+	if = {
+		limit = { controls_state = 226 NOT = { owns_state = 226 } }
+		transfer_state = 226
+	}
+	if = {
+		limit = { owns_state = 226 }
+		226 = { add_core_of = KOT }
+	}
+	if = {
+		limit = { controls_state = 227 NOT = { owns_state = 227 } }
+		transfer_state = 227
+	}
+	if = {
+		limit = { owns_state = 227 }
+		227 = { add_core_of = KOT }
+	}
+	if = {
+		limit = { NOT = { owns_state = 188 } }
+		transfer_state = 188
+	}
+	if = {
+		limit = { owns_state = 188 }
+		188 = { add_core_of = KOT }
+	}
+}

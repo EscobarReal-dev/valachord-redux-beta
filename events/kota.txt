@@ -852,7 +852,7 @@ country_event = {
 				}
 			}
 			KOT = {
-				add_state_core = 188
+				KOT_integrate_manaan_states = yes
 			}
 		}
 	}

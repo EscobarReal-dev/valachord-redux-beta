@@ -159,3 +159,17 @@ KOT_fleet_reinforcements = {
 		tag = KOT
 	}
 }
+
+KOT_manaan_integration = {
+	icon = GFX_Decision_Category_Icon_Dockyard
+	priority = 10
+	allowed = {
+		tag = KOT
+	}
+	visible = {
+		OR = {
+			has_completed_focus = kot_local_strategy
+			controls_state = 223
+		}
+	}
+}

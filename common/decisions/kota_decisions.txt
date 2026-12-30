@@ -1866,3 +1866,66 @@ KOT_fleet_reinforcements = {
 		}
 	}
 }
+
+# Manaan entra na Commonwealth: anexa se for vassalo ou aliado livre; se o Kota ja tomou o planeta, so integra
+KOT_manaan_integration = {
+	KOT_annex_manaan = {
+		icon = generic_rebel
+		cost = 100
+		days_re_enable = 60
+		visible = {
+			NOT = { AND = { 223 = { is_core_of = KOT } 224 = { is_core_of = KOT } 225 = { is_core_of = KOT } 226 = { is_core_of = KOT } 227 = { is_core_of = KOT } } }
+		}
+		available = {
+			OR = {
+				AND = { controls_state = 223 controls_state = 224 controls_state = 225 controls_state = 226 controls_state = 227 }
+				AND = {
+					country_exists = MAA
+					MAA = {
+						has_civil_war = no
+						is_subject_of = KOT
+					}
+				}
+				AND = {
+					country_exists = MAA
+					has_completed_focus = kot_selkath_popular_uprising
+					NOT = { has_war_with = MAA }
+					MAA = {
+						has_civil_war = no
+						is_subject = no
+					}
+				}
+			}
+		}
+		highlight_states = {
+			highlight_state_targets = {
+				state = 223
+				state = 224
+				state = 225
+				state = 226
+				state = 227
+			}
+		}
+		ai_will_do = { factor = 100 }
+		complete_effect = {
+			set_country_flag = recruit_selkath_mf
+			custom_effect_tooltip = recruit_selkath_mf_tt
+			custom_effect_tooltip = KOT_annex_manaan_tt
+			hidden_effect = {
+				if = {
+					limit = { controls_state = 223 controls_state = 224 controls_state = 225 controls_state = 226 controls_state = 227 }
+					KOT_integrate_manaan_states = yes
+				}
+				else_if = {
+					limit = { MAA = { is_ai = no } }
+					set_variable = { var = eated_country value = MAA }
+					MAA = { country_event = { id = kota.21 } }
+				}
+				else = {
+					annex_country = { target = MAA transfer_troops = yes }
+					KOT_integrate_manaan_states = yes
+				}
+			}
+		}
+	}
+}

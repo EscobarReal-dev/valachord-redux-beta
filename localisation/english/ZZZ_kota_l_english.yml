@@ -765,7 +765,7 @@
  KOT_kamino_clone_labs_online:0 "$KOT_clone_facilities$ are currently §Gonline§!.\n    £GFX_valatext_icon_clonetrooper §4Clone Legion§! Creation Weekly Progress: §G+[?KOT.KOT_cloning_effects_display_variable]%§!\n     Civilian Factory Use: §R+[?KOT.KOT_cloning_effects_display_variable]§!"
  KOT_kamino_clone_labs_offline:0 "$KOT_clone_facilities$ are currently §Roffline§!."
  
- recruit_selkath_mf:0 "Has completed decision §Y$KOT_offer_seat_to_manaan$§!"
+ recruit_selkath_mf:0 "Has completed decision §Y$KOT_annex_manaan$§!"
  KOT_archaelogist_hiding_flag:0 "§YRachi Sitra§! has been found"
  kot_fleet_outriders_tt:0 "Four §YYT-1300 freighters§! will join our fleet."
  kot_first_rebel_fleet_tt:0 "§Y40§! Hammerhead destroyers, §Y10§! Quasar Fire light carriers and §Y5§! MC75 battleships will join our fleet."
@@ -789,3 +789,8 @@
  KOT_reinforce_xwings_tt:0 "We receive §Y600§! T-65B X-Wings and can now produce the §YX-Wing§! ourselves."
  KOT_reinforce_raid_research:0 "Lessons from Steergard"
  KOT_reinforce_bastion_research:0 "Scholars of the Bastion"
+ KOT_manaan_integration:0 "The Future of Manaan"
+ KOT_manaan_integration_desc:0 "The Selkath have earned their freedom. A seat in the Commonwealth awaits them."
+ KOT_annex_manaan:0 "Bring Manaan into the Commonwealth"
+ KOT_annex_manaan_desc:0 "Manaan can join us as an Aligned Sector, as a free world after the Selkath Uprising, or once we control the whole planet."
+ KOT_annex_manaan_tt:0 "§YManaan§! joins us and all of its states become §Ycore§! territory of [KOT.GetFlag]§Y[KOT.GetName]§!. If a player leads Manaan, they may refuse."
