@@ -1,0 +1,10 @@
+spriteTypes = {
+	SpriteType = {
+		name = "GFX_bop_valaronko"
+		texturefile = "gfx/interface/bop/valabop_Ronko.png"
+	}
+	SpriteType = {
+		name = "GFX_bop_valakahdah"
+		texturefile = "gfx/interface/bop/valabop_Kahdah.png"
+	}
+}

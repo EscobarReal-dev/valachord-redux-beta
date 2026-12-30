@@ -1,0 +1,495 @@
+# limites das divisoes pela balanca de poder. Escopo: KAE
+KAE_update_division_limits = {
+	KAE_ensure_hunter_template = yes
+	KAE_ensure_heavy_template = yes
+	KAE_ensure_stormtrooper_template = yes
+	# dominio trandoshano ou Ronko Bist no poder: sem limite
+	if = {
+		limit = {
+			OR = {
+				has_country_flag = KAE_no_trandoshan_limit
+				AND = {
+					has_power_balance = { id = KAE_power_balance }
+					power_balance_value = { id = KAE_power_balance value < -0.6 }
+				}
+			}
+		}
+		clear_division_template_cap = { division_template = "Trandoshan Hunters" }
+		clear_division_template_cap = { division_template = "Heavy Trandoshan Pack" }
+	}
+	else = {
+		set_variable = { KAE_cap_hunters = 8 }
+		set_variable = { KAE_cap_heavy = 1 }
+		if = {
+			limit = {
+				has_power_balance = { id = KAE_power_balance }
+				power_balance_value = { id = KAE_power_balance value < -0.2 }
+			}
+			set_variable = { KAE_cap_hunters = 14 }
+			set_variable = { KAE_cap_heavy = 2 }
+		}
+		else_if = {
+			limit = {
+				has_power_balance = { id = KAE_power_balance }
+				power_balance_value = { id = KAE_power_balance value > 0.6 }
+			}
+			set_variable = { KAE_cap_hunters = 3 }
+		}
+		else_if = {
+			limit = {
+				has_power_balance = { id = KAE_power_balance }
+				power_balance_value = { id = KAE_power_balance value > 0.2 }
+			}
+			set_variable = { KAE_cap_hunters = 5 }
+		}
+		set_division_template_cap = { division_template = "Trandoshan Hunters" division_cap = KAE_cap_hunters }
+		set_division_template_cap = { division_template = "Heavy Trandoshan Pack" division_cap = KAE_cap_heavy }
+	}
+	# stormtroopers: so os focos humanos aumentam
+	set_variable = { KAE_cap_storm = 4 }
+	add_to_variable = { KAE_cap_storm = KAE_storm_bonus }
+	set_division_template_cap = { division_template = "Stormtrooper Legion" division_cap = KAE_cap_storm }
+	# Wookiees: vantagem humana para os auxiliares, dominio humano para os chefes
+	if = {
+		limit = {
+			has_country_flag = KAE_auxiliaries_unlocked
+			has_template = "Wookiee Auxiliaries"
+		}
+		set_variable = { KAE_cap_auxiliaries = 0 }
+		if = {
+			limit = {
+				has_power_balance = { id = KAE_power_balance }
+				power_balance_value = { id = KAE_power_balance value > 0.2 }
+			}
+			set_variable = { KAE_cap_auxiliaries = 3 }
+			add_to_variable = { KAE_cap_auxiliaries = KAE_auxiliary_bonus }
+		}
+		set_division_template_cap = { division_template = "Wookiee Auxiliaries" division_cap = KAE_cap_auxiliaries }
+	}
+	if = {
+		limit = {
+			has_country_flag = KAE_warchiefs_unlocked
+			has_template = "Wookiee Warchiefs"
+		}
+		set_variable = { KAE_cap_warchiefs = 0 }
+		if = {
+			limit = {
+				has_power_balance = { id = KAE_power_balance }
+				power_balance_value = { id = KAE_power_balance value > 0.6 }
+			}
+			set_variable = { KAE_cap_warchiefs = 1 }
+			add_to_variable = { KAE_cap_warchiefs = KAE_warchief_bonus }
+		}
+		set_division_template_cap = { division_template = "Wookiee Warchiefs" division_cap = KAE_cap_warchiefs }
+	}
+}
+
+KAE_refresh_great_hunt = {
+	if = {
+		limit = { NOT = { has_dynamic_modifier = { modifier = KAE_great_hunt_modifier } } }
+		add_dynamic_modifier = { modifier = KAE_great_hunt_modifier }
+	}
+	force_update_dynamic_modifier = yes
+}
+KAE_refresh_administration = {
+	if = {
+		limit = { NOT = { has_dynamic_modifier = { modifier = KAE_imperial_administration_modifier } } }
+		add_dynamic_modifier = { modifier = KAE_imperial_administration_modifier }
+	}
+	force_update_dynamic_modifier = yes
+}
+
+# ataque contra os Wookiees: soma dos focos ja feitos
+KAE_update_wookiee_hunt = {
+	if = {
+		limit = { has_idea = KAE_wookiee_hunt_10 }
+		remove_ideas = KAE_wookiee_hunt_10
+	}
+	if = {
+		limit = { has_idea = KAE_wookiee_hunt_20 }
+		remove_ideas = KAE_wookiee_hunt_20
+	}
+	if = {
+		limit = { has_idea = KAE_wookiee_hunt_25 }
+		remove_ideas = KAE_wookiee_hunt_25
+	}
+	if = {
+		limit = {
+			has_country_flag = KAE_hunt_c11
+			has_country_flag = KAE_hunt_zT9
+			has_country_flag = KAE_hunt_zT6
+		}
+		add_ideas = KAE_wookiee_hunt_35
+	}
+	else_if = {
+		limit = {
+			has_country_flag = KAE_hunt_zT9
+			has_country_flag = KAE_hunt_zT6
+		}
+		add_ideas = KAE_wookiee_hunt_25
+	}
+	else_if = {
+		limit = {
+			has_country_flag = KAE_hunt_c11
+			has_country_flag = KAE_hunt_zT9
+		}
+		add_ideas = KAE_wookiee_hunt_20
+	}
+	else = {
+		add_ideas = KAE_wookiee_hunt_10
+	}
+}
+
+# finais: Kashyyyk inteira vira nucleo
+KAE_unite_kashyyyk = {
+	if = {
+		limit = { controls_state = 141 NOT = { owns_state = 141 } }
+		transfer_state = 141
+	}
+	if = {
+		limit = { controls_state = 142 NOT = { owns_state = 142 } }
+		transfer_state = 142
+	}
+	if = {
+		limit = { controls_state = 143 NOT = { owns_state = 143 } }
+		transfer_state = 143
+	}
+	if = {
+		limit = { controls_state = 144 NOT = { owns_state = 144 } }
+		transfer_state = 144
+	}
+	if = {
+		limit = { controls_state = 145 NOT = { owns_state = 145 } }
+		transfer_state = 145
+	}
+	add_state_core = 141
+	add_state_core = 142
+	add_state_core = 143
+	add_state_core = 144
+	add_state_core = 145
+}
+
+# recriam a divisao se ela foi apagada
+KAE_ensure_hunter_template = {
+	if = {
+		limit = { NOT = { has_template = "Trandoshan Hunters" } }
+		division_template = {
+			name = "Trandoshan Hunters"
+			is_locked = yes
+			force_allow_recruiting = yes
+			regiments = {
+				trandoshan_hunter = { x = 0 y = 0 }
+				trandoshan_hunter = { x = 0 y = 1 }
+				trandoshan_hunter = { x = 0 y = 2 }
+				trandoshan_hunter = { x = 0 y = 3 }
+				trandoshan_hunter = { x = 0 y = 4 }
+				trandoshan_hunter = { x = 1 y = 0 }
+				trandoshan_hunter = { x = 1 y = 1 }
+				trandoshan_hunter = { x = 1 y = 2 }
+				trandoshan_hunter = { x = 1 y = 3 }
+				trandoshan_hunter = { x = 1 y = 4 }
+			}
+			support = {
+				engineer = { x = 0 y = 0 }
+				recon = { x = 0 y = 1 }
+			}
+		}
+		if = {
+			limit = { has_country_flag = KAE_packs_without_handlers }
+			set_division_template_lock = { division_template = "Trandoshan Hunters" is_locked = no }
+		}
+	}
+}
+KAE_ensure_heavy_template = {
+	if = {
+		limit = { NOT = { has_template = "Heavy Trandoshan Pack" } }
+		division_template = {
+			name = "Heavy Trandoshan Pack"
+			is_locked = yes
+			regiments = {
+				heavy_trandoshan = { x = 0 y = 0 }
+				heavy_trandoshan = { x = 0 y = 1 }
+				heavy_trandoshan = { x = 0 y = 2 }
+				heavy_trandoshan = { x = 1 y = 0 }
+				heavy_trandoshan = { x = 1 y = 1 }
+				heavy_trandoshan = { x = 1 y = 2 }
+				heavy_trandoshan = { x = 2 y = 0 }
+				heavy_trandoshan = { x = 2 y = 1 }
+				heavy_trandoshan = { x = 2 y = 2 }
+			}
+			support = {
+				engineer = { x = 0 y = 0 }
+				recon = { x = 0 y = 1 }
+			}
+		}
+		if = {
+			limit = { has_country_flag = KAE_heavy_packs_unlocked }
+			set_division_template_lock = { division_template = "Heavy Trandoshan Pack" is_locked = no }
+		}
+	}
+}
+KAE_ensure_stormtrooper_template = {
+	if = {
+		limit = { NOT = { has_template = "Stormtrooper Legion" } }
+		division_template = {
+			name = "Stormtrooper Legion"
+			division_names_group = EMP_ARM_01
+			is_locked = yes
+			force_allow_recruiting = yes
+			regiments = {
+				stormtrooper = { x = 0 y = 0 }
+				stormtrooper = { x = 0 y = 1 }
+				stormtrooper = { x = 0 y = 2 }
+				stormtrooper = { x = 1 y = 0 }
+				stormtrooper = { x = 1 y = 1 }
+				stormtrooper = { x = 1 y = 2 }
+				stormtrooper = { x = 2 y = 0 }
+				stormtrooper = { x = 2 y = 1 }
+				stormtrooper = { x = 2 y = 2 }
+			}
+			support = {
+				engineer = { x = 0 y = 0 }
+			}
+		}
+	}
+}
+KAE_ensure_wet_weather_template = {
+	if = {
+		limit = { NOT = { has_template = "Wet-Weather Legion" } }
+		division_template = {
+			name = "Wet-Weather Legion"
+			division_names_group = EMP_SPE_02
+			regiments = {
+				swamptrooper = { x = 0 y = 0 }
+				infantry = { x = 0 y = 1 }
+				swamptrooper = { x = 0 y = 2 }
+				infantry = { x = 1 y = 0 }
+				swamptrooper = { x = 1 y = 1 }
+				infantry = { x = 1 y = 2 }
+				swamptrooper = { x = 2 y = 0 }
+				infantry = { x = 2 y = 1 }
+				swamptrooper = { x = 2 y = 2 }
+			}
+		}
+	}
+}
+KAE_ensure_palace_guard_template = {
+	if = {
+		limit = { NOT = { has_template = "Palace Guard" } }
+		division_template = {
+			name = "Palace Guard"
+			division_names_group = EMP_ROY_01
+			regiments = {
+				infantry = { x = 0 y = 0 }
+				infantry = { x = 0 y = 1 }
+				infantry = { x = 0 y = 2 }
+				infantry = { x = 1 y = 0 }
+				infantry = { x = 1 y = 1 }
+				infantry = { x = 1 y = 2 }
+			}
+		}
+	}
+}
+KAE_ensure_walker_template = {
+	if = {
+		limit = { NOT = { has_template = "Scout Walker Regiment" } }
+		division_template = {
+			name = "Scout Walker Regiment"
+			regiments = {
+				light_armor = { x = 0 y = 0 }
+				light_armor = { x = 0 y = 1 }
+				light_armor = { x = 0 y = 2 }
+				infantry = { x = 1 y = 0 }
+				infantry = { x = 1 y = 1 }
+				infantry = { x = 1 y = 2 }
+			}
+			support = {
+				engineer = { x = 0 y = 0 }
+				recon = { x = 0 y = 1 }
+			}
+		}
+	}
+}
+KAE_ensure_wookiee_templates = {
+	if = {
+		limit = {
+			has_country_flag = KAE_auxiliaries_unlocked
+			NOT = { has_template = "Wookiee Auxiliaries" }
+		}
+		division_template = {
+			name = "Wookiee Auxiliaries"
+			is_locked = yes
+			force_allow_recruiting = yes
+			division_cap = 3
+			regiments = {
+				wookiee_infantry = { x = 0 y = 0 }
+				wookiee_infantry = { x = 0 y = 1 }
+				wookiee_infantry = { x = 0 y = 2 }
+				wookiee_infantry = { x = 1 y = 0 }
+				wookiee_infantry = { x = 1 y = 1 }
+				wookiee_infantry = { x = 1 y = 2 }
+				wookiee_infantry = { x = 2 y = 0 }
+				wookiee_infantry = { x = 2 y = 1 }
+				wookiee_infantry = { x = 2 y = 2 }
+			}
+			support = {
+				engineer = { x = 0 y = 0 }
+			}
+		}
+	}
+	if = {
+		limit = {
+			has_country_flag = KAE_warchiefs_unlocked
+			NOT = { has_template = "Wookiee Warchiefs" }
+		}
+		division_template = {
+			name = "Wookiee Warchiefs"
+			is_locked = yes
+			force_allow_recruiting = yes
+			division_cap = 1
+			regiments = {
+				wookiee_warchiefs = { x = 0 y = 0 }
+				wookiee_warchiefs = { x = 0 y = 1 }
+				wookiee_warchiefs = { x = 0 y = 2 }
+				wookiee_warchiefs = { x = 1 y = 0 }
+				wookiee_warchiefs = { x = 1 y = 1 }
+				wookiee_warchiefs = { x = 1 y = 2 }
+				wookiee_warchiefs = { x = 2 y = 0 }
+				wookiee_warchiefs = { x = 2 y = 1 }
+				wookiee_warchiefs = { x = 2 y = 2 }
+			}
+			support = {
+				engineer = { x = 0 y = 0 }
+				recon = { x = 0 y = 1 }
+			}
+		}
+	}
+}
+
+# projetos usados pelos focos. "Victory I Class" ja vem da historia do pais
+KAE_prepare_ship_designs = {
+	if = {
+		limit = { NOT = { has_country_flag = KAE_ship_designs_ready } }
+		set_country_flag = KAE_ship_designs_ready
+		create_equipment_variant = {
+			name = "Raider Class"
+			type = ship_hull_light_1
+			name_group = EMP_DD_HISTORICAL
+			parent_version = 0
+			allow_without_tech = yes
+			modules = {
+				fixed_ship_battery_slot = ship_light_battery_1
+				fixed_ship_anti_air_slot = ship_anti_air_1
+				fixed_ship_fire_control_system_slot = ship_fire_control_system_0
+				fixed_ship_radar_slot = ship_sonar_1
+				fixed_ship_engine_slot = light_ship_engine_1
+				fixed_ship_torpedo_slot = ship_torpedo_1
+				mid_1_custom_slot = ship_torpedo_1
+				rear_1_custom_slot = empty
+			}
+		}
+		create_equipment_variant = {
+			name = "Broadside Class"
+			type = ship_hull_light_2
+			name_group = EMP_DD_HISTORICAL
+			parent_version = 0
+			allow_without_tech = yes
+			modules = {
+				fixed_ship_battery_slot = ship_light_battery_2
+				fixed_ship_anti_air_slot = ship_anti_air_1
+				fixed_ship_fire_control_system_slot = ship_fire_control_system_0
+				fixed_ship_radar_slot = ship_sonar_1
+				fixed_ship_engine_slot = light_ship_engine_2
+				fixed_ship_torpedo_slot = ship_torpedo_1
+				mid_1_custom_slot = ship_torpedo_1
+				rear_1_custom_slot = ship_depth_charge_1
+			}
+		}
+		create_equipment_variant = {
+			name = "Gozanti-Class"
+			type = ship_hull_submarine_1
+			name_group = EMP_SS_HISTORICAL
+			parent_version = 0
+			allow_without_tech = yes
+			modules = {
+				fixed_ship_torpedo_slot = ship_torpedo_sub_1
+				fixed_ship_engine_slot = sub_ship_engine_1
+				rear_1_custom_slot = empty
+			}
+		}
+		create_equipment_variant = {
+			name = "Arquitens Class"
+			type = ship_hull_cruiser_2
+			name_group = EMP_C_HISTORICAL
+			model = "EMP_light_cruiser_1_entity"
+			allow_without_tech = yes
+			modules = {
+				fixed_ship_battery_slot = ship_light_medium_battery_2
+				fixed_ship_anti_air_slot = ship_anti_air_1
+				fixed_ship_fire_control_system_slot = ship_fire_control_system_0
+				fixed_ship_radar_slot = empty
+				fixed_ship_engine_slot = cruiser_ship_engine_1
+				fixed_ship_armor_slot = ship_armor_cruiser_1
+				mid_1_custom_slot = ship_torpedo_1
+				mid_2_custom_slot = empty
+				rear_1_custom_slot = ship_light_medium_battery_2
+			}
+		}
+		create_equipment_variant = {
+			name = "Dreadnought Class"
+			type = ship_hull_cruiser_2
+			name_group = EMP_C_HISTORICAL
+			parent_version = 0
+			allow_without_tech = yes
+			modules = {
+				fixed_ship_battery_slot = ship_medium_battery_1
+				fixed_ship_fire_control_system_slot = ship_fire_control_system_0
+				fixed_ship_radar_slot = empty
+				fixed_ship_engine_slot = cruiser_ship_engine_1
+				fixed_ship_armor_slot = ship_armor_cruiser_1
+				fixed_ship_secondaries_slot = dp_ship_secondaries_1
+				mid_1_custom_slot = ship_torpedo_1
+				mid_2_custom_slot = empty
+				rear_1_custom_slot = ship_medium_battery_1
+			}
+		}
+	}
+}
+KAE_prepare_air_designs = {
+	if = {
+		limit = { NOT = { has_country_flag = KAE_air_designs_ready } }
+		set_country_flag = KAE_air_designs_ready
+		create_equipment_variant = {
+			name = "TIE x1/Advanced"
+			type = small_plane_airframe_3
+			allow_without_tech = yes
+			icon = "GFX_EMP_fighter_equipment_3_medium"
+			modules = {
+				fixed_main_weapon_slot = aircraft_cannon_1_1x
+				fixed_auxiliary_weapon_slot_1 = aircraft_cannon_1_1x
+				fixed_auxiliary_weapon_slot_2 = empty
+				fixed_auxiliary_weapon_slot_3 = empty
+				engine_type_slot = engine_3_1x
+				special_type_slot_1 = Medium_deflector_shields
+				special_type_slot_2 = armor_plate_small
+				special_type_slot_3 = empty
+			}
+		}
+		create_equipment_variant = {
+			name = "TIE/sa Bomber"
+			type = small_plane_cas_airframe_3
+			allow_without_tech = yes
+			icon = "GFX_EMP_nav_bomber_equipment_3_medium"
+			modules = {
+				fixed_main_weapon_slot = bomb_locks
+				fixed_auxiliary_weapon_slot_1 = bomb_locks
+				fixed_auxiliary_weapon_slot_2 = empty
+				fixed_auxiliary_weapon_slot_3 = empty
+				engine_type_slot = engine_3_1x
+				special_type_slot_1 = armor_plate_small
+				special_type_slot_2 = empty
+				special_type_slot_3 = empty
+			}
+		}
+	}
+}

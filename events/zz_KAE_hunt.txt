@@ -1,0 +1,30 @@
+add_namespace = KAE_hunt
+
+# os Wookiees reagem a Grande Cacada
+country_event = {
+	id = KAE_hunt.1
+	title = KAE_hunt.1.t
+	desc = KAE_hunt.1.d
+	picture = GFX_report_event_generic_two_imperials
+	is_triggered_only = yes
+
+	option = {
+		name = KAE_hunt.1.a
+		ai_chance = { factor = 50 }
+		add_war_support = 0.02
+		every_owned_state = {
+			limit = {
+				is_controlled_by = ROOT
+				is_core_of = KAR
+				NOT = { is_core_of = ROOT }
+			}
+			add_resistance = 10
+		}
+	}
+	option = {
+		name = KAE_hunt.1.b
+		ai_chance = { factor = 50 }
+		add_political_power = -40
+		add_equipment_to_stockpile = { type = infantry_equipment amount = -500 }
+	}
+}

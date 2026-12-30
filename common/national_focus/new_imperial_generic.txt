@@ -12,7 +12,6 @@ focus_tree = {
 				tag = FED
 				tag = SUL
 				tag = MDP
-				tag = KAE
 				tag = LOT
 				tag = SCA
 				tag = MON

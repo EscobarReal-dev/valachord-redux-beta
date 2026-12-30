@@ -1,0 +1,19 @@
+# escopo: estado
+KAE_is_protectorate_state = {
+	OR = {
+		state = 141
+		state = 142
+		state = 143
+		state = 144
+		state = 145
+		state = 153
+	}
+}
+KAE_is_kashyyyk_city = {
+	OR = {
+		state = 141
+		state = 142
+		state = 143
+		state = 144
+	}
+}

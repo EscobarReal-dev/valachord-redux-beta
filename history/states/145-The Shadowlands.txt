@@ -35,7 +35,7 @@ state={
 		victory_points = { 1251 5 }
 		victory_points = { 1034 1 }
 	}
-	manpower=784000
+	manpower=1580000
 	state_category=city
 	buildings_max_level_factor=1.000
 }

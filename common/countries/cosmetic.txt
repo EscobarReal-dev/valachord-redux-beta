@@ -117,6 +117,10 @@ PAR_onderon = {
 	color = rgb { 173 123 111 }
 	color_ui = rgb { 173 123 11 }
 }
+KAE_mytaranor_sector = {
+	color = rgb { 58 92 70 }
+	color_ui = rgb { 58 92 70 }
+}
 KAE_greater_trandosha = {
 	color = rgb { 120 84 40 }
 	color_ui = rgb { 120 84 40 }

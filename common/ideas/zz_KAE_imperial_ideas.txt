@@ -1,0 +1,103 @@
+ideas = {
+	country = {
+		KAE_chieftains_call = {
+			allowed = { always = no }
+			allowed_civil_war = { always = yes }
+			removal_cost = -1
+			picture = kashyyyk_above_ideology
+			modifier = {
+				war_support_factor = 0.1
+				special_forces_cap_flat = 9
+			}
+		}
+		KAE_governors_mandate = {
+			allowed = { always = no }
+			allowed_civil_war = { always = yes }
+			removal_cost = -1
+			picture = mandate_of_suribrana
+			modifier = {
+				stability_factor = 0.1
+			}
+		}
+		KAE_eternal_hunt = {
+			allowed = { always = no }
+			allowed_civil_war = { always = yes }
+			removal_cost = -1
+			picture = kashyyyk_above_ideology
+			modifier = {
+				army_attack_factor = 0.1
+				army_speed_factor = 0.1
+				conscription = 0.02
+				special_forces_attack_factor = 0.1
+				special_forces_defence_factor = 0.1
+				special_forces_cap_flat = 18
+			}
+		}
+		KAE_bastion_of_the_new_order = {
+			allowed = { always = no }
+			allowed_civil_war = { always = yes }
+			removal_cost = -1
+			picture = imperial_officer_salute
+			modifier = {
+				army_defence_factor = 0.1
+				industrial_capacity_factory = 0.1
+				stability_factor = 0.05
+			}
+		}
+		KAE_slavery_profits_reformed = {
+			allowed = { always = no }
+			allowed_civil_war = { always = no }
+			removal_cost = -1
+			picture = slavery_profits
+			modifier = {
+				local_resources_factor = 0.3
+				consumer_goods_factor = -0.25
+				weekly_manpower = -50
+			}
+		}
+		KAE_wookiee_hunt_10 = {
+			name = KAE_wookiee_hunt
+			allowed = { always = no }
+			allowed_civil_war = { always = yes }
+			removal_cost = -1
+			picture = kashyyyk_in_chains
+			targeted_modifier = {
+				tag = KAR
+				attack_bonus_against = 0.1
+			}
+		}
+		KAE_wookiee_hunt_20 = {
+			name = KAE_wookiee_hunt
+			allowed = { always = no }
+			allowed_civil_war = { always = yes }
+			removal_cost = -1
+			picture = kashyyyk_in_chains
+			targeted_modifier = {
+				tag = KAR
+				attack_bonus_against = 0.2
+			}
+		}
+		KAE_wookiee_hunt_25 = {
+			name = KAE_wookiee_hunt
+			allowed = { always = no }
+			allowed_civil_war = { always = yes }
+			removal_cost = -1
+			picture = kashyyyk_in_chains
+			targeted_modifier = {
+				tag = KAR
+				attack_bonus_against = 0.25
+			}
+		}
+		KAE_wookiee_hunt_35 = {
+			name = KAE_wookiee_hunt
+			allowed = { always = no }
+			allowed_civil_war = { always = yes }
+			removal_cost = -1
+			picture = kashyyyk_in_chains
+			targeted_modifier = {
+				tag = KAR
+				attack_bonus_against = 0.35
+			}
+		}
+	}
+}

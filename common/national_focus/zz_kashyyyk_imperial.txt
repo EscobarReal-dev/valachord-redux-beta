@@ -1,0 +1,3419 @@
+# Protetorado de Kashyyyk (KAE): tronco comum, caminho trandoshano e caminho humano
+focus_tree = {
+	id = kashyyyk_imperial
+
+	country = {
+		factor = 0
+		modifier = {
+			add = 30
+			tag = KAE
+		}
+	}
+
+	continuous_focus_position = { x = 50 y = 100 }
+
+	focus = {
+		id = KAE_the_kashyyyk_protectorate
+		icon = GFX_goal_kashyyyk_galaxy
+		x = 21
+		y = 0
+		cost = 5
+		search_filters = { FOCUS_FILTER_POLITICAL }
+		ai_will_do = { factor = 12 }
+		completion_reward = {
+			set_power_balance = {
+				id = KAE_power_balance
+				left_side = KAE_trandoshan_side
+				right_side = KAE_human_side
+				set_default = yes
+			}
+			hidden_effect = {
+				set_variable = { KAE_storm_bonus = 0 }
+				set_variable = { KAE_auxiliary_bonus = 0 }
+				set_variable = { KAE_warchief_bonus = 0 }
+				# a IA escolhe um lado e fica nele
+				if = {
+					limit = { is_ai = yes }
+					random_list = {
+						50 = { set_country_flag = KAE_ai_trandoshan }
+						50 = { set_country_flag = KAE_ai_human }
+					}
+				}
+			}
+			add_research_slot = 1
+		}
+	}
+
+	focus = {
+		id = KAE_the_hunters_due
+		icon = GFX_goal_bounty_hunters
+		x = 9
+		y = 1
+		cost = 5
+		search_filters = { FOCUS_FILTER_MANPOWER }
+		prerequisite = { focus = KAE_the_kashyyyk_protectorate }
+		ai_will_do = {
+			factor = 10
+			modifier = {
+				factor = 0
+				has_country_flag = KAE_ai_human
+			}
+		}
+		completion_reward = {
+			add_power_balance_value = {
+				id = KAE_power_balance
+				value = -0.15
+				tooltip_side = KAE_trandoshan_side
+			}
+			hidden_effect = { KAE_update_division_limits = yes }
+			hidden_effect = { KAE_ensure_hunter_template = yes }
+			capital_scope = {
+				create_unit = {
+					division = "name = \"Trandoshan Hunters\" division_template = \"Trandoshan Hunters\" start_experience_factor = 0.3 start_equipment_factor = 1.0"
+					owner = KAE
+					count = 2
+				}
+			}
+		}
+	}
+
+	focus = {
+		id = KAE_riches_of_the_forest
+		icon = GFX_goal_industry_empire_logo
+		x = 21
+		y = 1
+		cost = 8
+		search_filters = { FOCUS_FILTER_INDUSTRY }
+		prerequisite = { focus = KAE_the_kashyyyk_protectorate }
+		ai_will_do = { factor = 12 }
+		completion_reward = {
+			random_owned_controlled_state = {
+				prioritize = { 153 }
+				limit = {
+					KAE_is_protectorate_state = yes
+				}
+				add_extra_state_shared_building_slots = 2
+				add_building_construction = { type = industrial_complex level = 2 instant_build = yes }
+			}
+			every_owned_state = {
+				limit = {
+					is_controlled_by = ROOT
+					OR = {
+						state = 144
+						state = 153
+					}
+				}
+				add_building_construction = { type = infrastructure level = 1 instant_build = yes }
+			}
+		}
+	}
+
+	focus = {
+		id = KAE_imperial_order
+		icon = GFX_goal_oath_to_emperor
+		x = 33
+		y = 1
+		cost = 5
+		search_filters = { FOCUS_FILTER_POLITICAL }
+		prerequisite = { focus = KAE_the_kashyyyk_protectorate }
+		ai_will_do = {
+			factor = 10
+			modifier = {
+				factor = 0
+				has_country_flag = KAE_ai_trandoshan
+			}
+		}
+		completion_reward = {
+			add_power_balance_value = {
+				id = KAE_power_balance
+				value = 0.15
+				tooltip_side = KAE_human_side
+			}
+			hidden_effect = { KAE_update_division_limits = yes }
+			custom_effect_tooltip = KAE_imperial_order_mod_tt
+			hidden_effect = {
+				add_to_variable = { KAE_H_stability_factor = 0.05 }
+				KAE_refresh_administration = yes
+			}
+		}
+	}
+
+	focus = {
+		id = KAE_clans_of_trandosha
+		icon = GFX_goal_mando_mercs
+		x = 7
+		y = 2
+		cost = 8
+		search_filters = { FOCUS_FILTER_MANPOWER }
+		prerequisite = { focus = KAE_the_hunters_due }
+		ai_will_do = {
+			factor = 10
+			modifier = {
+				factor = 0
+				has_country_flag = KAE_ai_human
+			}
+		}
+		completion_reward = {
+			add_power_balance_value = {
+				id = KAE_power_balance
+				value = -0.15
+				tooltip_side = KAE_trandoshan_side
+			}
+			hidden_effect = { KAE_update_division_limits = yes }
+			custom_effect_tooltip = KAE_clans_of_trandosha_mod_tt
+			hidden_effect = {
+				add_to_variable = { KAE_T_conscription = 0.02 }
+				KAE_refresh_great_hunt = yes
+			}
+		}
+	}
+
+	focus = {
+		id = KAE_bounty_on_wookiee_pelts
+		icon = GFX_goal_wookiee_rage
+		x = 11
+		y = 2
+		cost = 8
+		search_filters = { FOCUS_FILTER_ARMY_XP }
+		prerequisite = { focus = KAE_the_hunters_due }
+		ai_will_do = {
+			factor = 10
+			modifier = {
+				factor = 0
+				has_country_flag = KAE_ai_human
+			}
+		}
+		completion_reward = {
+			add_power_balance_value = {
+				id = KAE_power_balance
+				value = -0.15
+				tooltip_side = KAE_trandoshan_side
+			}
+			hidden_effect = { KAE_update_division_limits = yes }
+			army_experience = 30
+		}
+	}
+
+	focus = {
+		id = KAE_wroshyr_logging_camps
+		icon = GFX_goal_slave_labor
+		x = 18
+		y = 2
+		cost = 8
+		search_filters = { FOCUS_FILTER_INDUSTRY }
+		prerequisite = { focus = KAE_riches_of_the_forest }
+		ai_will_do = { factor = 12 }
+		completion_reward = {
+			random_owned_controlled_state = {
+				prioritize = { 141 }
+				limit = { KAE_is_protectorate_state = yes }
+				add_resource = { type = rubber amount = 12 }
+			}
+			random_owned_controlled_state = {
+				prioritize = { 144 }
+				limit = {
+					KAE_is_protectorate_state = yes
+				}
+				add_extra_state_shared_building_slots = 1
+				add_building_construction = { type = industrial_complex level = 1 instant_build = yes }
+			}
+		}
+	}
+
+	focus = {
+		id = KAE_quotas_for_the_camps
+		icon = GFX_goal_kessel_miner
+		x = 24
+		y = 2
+		cost = 8
+		search_filters = { FOCUS_FILTER_INDUSTRY }
+		prerequisite = { focus = KAE_riches_of_the_forest }
+		ai_will_do = { factor = 12 }
+		completion_reward = {
+			random_owned_controlled_state = {
+				prioritize = { 144 }
+				limit = { KAE_is_protectorate_state = yes }
+				add_resource = { type = aluminium amount = 12 }
+			}
+			random_owned_controlled_state = {
+				prioritize = { 153 }
+				limit = {
+					KAE_is_protectorate_state = yes
+				}
+				add_extra_state_shared_building_slots = 1
+				add_building_construction = { type = arms_factory level = 1 instant_build = yes }
+			}
+		}
+	}
+
+	focus = {
+		id = KAE_reform_the_garrison
+		icon = GFX_goal_generic_stormtroopers1
+		x = 30
+		y = 2
+		cost = 8
+		search_filters = { FOCUS_FILTER_ARMY_XP }
+		prerequisite = { focus = KAE_imperial_order }
+		ai_will_do = {
+			factor = 10
+			modifier = {
+				factor = 0
+				has_country_flag = KAE_ai_trandoshan
+			}
+		}
+		completion_reward = {
+			add_power_balance_value = {
+				id = KAE_power_balance
+				value = 0.15
+				tooltip_side = KAE_human_side
+			}
+			hidden_effect = { KAE_update_division_limits = yes }
+			add_tech_bonus = { name = KAE_reform_the_garrison bonus = 1.0 uses = 2 category = infantry_weapons }
+		}
+	}
+
+	focus = {
+		id = KAE_oversight_from_coruscant
+		icon = GFX_goal_imperial_officer_datapad
+		x = 36
+		y = 2
+		cost = 8
+		search_filters = { FOCUS_FILTER_POLITICAL }
+		prerequisite = { focus = KAE_imperial_order }
+		ai_will_do = {
+			factor = 10
+			modifier = {
+				factor = 0
+				has_country_flag = KAE_ai_trandoshan
+			}
+		}
+		completion_reward = {
+			add_power_balance_value = {
+				id = KAE_power_balance
+				value = 0.15
+				tooltip_side = KAE_human_side
+			}
+			hidden_effect = { KAE_update_division_limits = yes }
+			random_owned_controlled_state = {
+				prioritize = { 144 }
+				limit = {
+					KAE_is_protectorate_state = yes
+				}
+				add_extra_state_shared_building_slots = 2
+				add_building_construction = { type = arms_factory level = 2 instant_build = yes }
+			}
+			custom_effect_tooltip = KAE_oversight_from_coruscant_mod_tt
+			hidden_effect = {
+				add_to_variable = { KAE_H_political_power_factor = 0.10 }
+				KAE_refresh_administration = yes
+			}
+		}
+	}
+
+	focus = {
+		id = KAE_foundries_of_trandosha
+		icon = GFX_goal_industry_factory1
+		x = 5
+		y = 3
+		cost = 8
+		search_filters = { FOCUS_FILTER_INDUSTRY }
+		prerequisite = { focus = KAE_clans_of_trandosha }
+		ai_will_do = {
+			factor = 10
+			modifier = {
+				factor = 0
+				has_country_flag = KAE_ai_human
+			}
+		}
+		completion_reward = {
+			random_owned_controlled_state = {
+				prioritize = { 153 }
+				limit = {
+					KAE_is_protectorate_state = yes
+				}
+				add_extra_state_shared_building_slots = 3
+				add_building_construction = { type = arms_factory level = 3 instant_build = yes }
+			}
+		}
+	}
+
+	focus = {
+		id = KAE_jagannath_points
+		icon = GFX_goal_fear_and_strength
+		x = 9
+		y = 3
+		cost = 8
+		search_filters = { FOCUS_FILTER_ARMY_XP }
+		prerequisite = { focus = KAE_clans_of_trandosha }
+		prerequisite = { focus = KAE_bounty_on_wookiee_pelts }
+		available = {
+			custom_trigger_tooltip = {
+				tooltip = KAE_needs_trandoshan_advantage_tt
+				power_balance_value = {
+					id = KAE_power_balance
+					value < -0.2
+				}
+			}
+		}
+		ai_will_do = {
+			factor = 10
+			modifier = {
+				factor = 0
+				has_country_flag = KAE_ai_human
+			}
+		}
+		completion_reward = {
+			custom_effect_tooltip = KAE_jagannath_tt
+			hidden_effect = { set_technology = { KAE_jagannath_tech = 1 popup = no } }
+			custom_effect_tooltip = KAE_jagannath_points_mod_tt
+			hidden_effect = {
+				add_to_variable = { KAE_T_war_support_factor = 0.05 }
+				KAE_refresh_great_hunt = yes
+			}
+		}
+	}
+
+	focus = {
+		id = KAE_trandoshan_slavers
+		icon = GFX_goal_mnd_labor_camp_liberations
+		x = 13
+		y = 3
+		cost = 8
+		search_filters = { FOCUS_FILTER_INDUSTRY }
+		prerequisite = { focus = KAE_bounty_on_wookiee_pelts }
+		ai_will_do = {
+			factor = 10
+			modifier = {
+				factor = 0
+				has_country_flag = KAE_ai_human
+			}
+		}
+		completion_reward = {
+			custom_effect_tooltip = KAE_trandoshan_slavers_mod_tt
+			hidden_effect = {
+				add_to_variable = { KAE_T_local_resources_factor = 0.15 }
+				add_to_variable = { KAE_T_resistance_target_on_our_occupied_states = 0.10 }
+				KAE_refresh_great_hunt = yes
+			}
+		}
+	}
+
+	focus = {
+		id = KAE_prefabricated_factories
+		icon = GFX_goal_generic_military_factory1
+		x = 21
+		y = 3
+		cost = 8
+		search_filters = { FOCUS_FILTER_INDUSTRY }
+		prerequisite = { focus = KAE_wroshyr_logging_camps }
+		prerequisite = { focus = KAE_quotas_for_the_camps }
+		ai_will_do = { factor = 12 }
+		completion_reward = {
+			random_owned_controlled_state = {
+				prioritize = { 141 }
+				limit = {
+					KAE_is_protectorate_state = yes
+				}
+				add_extra_state_shared_building_slots = 3
+				add_building_construction = { type = arms_factory level = 3 instant_build = yes }
+			}
+			add_tech_bonus = { name = KAE_prefabricated_factories bonus = 1.0 uses = 2 category = industry }
+		}
+	}
+
+	focus = {
+		id = KAE_fortify_the_coast
+		icon = GFX_goal_generic_bunkers
+		x = 28
+		y = 3
+		cost = 8
+		search_filters = { FOCUS_FILTER_INDUSTRY }
+		prerequisite = { focus = KAE_reform_the_garrison }
+		ai_will_do = {
+			factor = 10
+			modifier = {
+				factor = 0
+				has_country_flag = KAE_ai_trandoshan
+			}
+		}
+		completion_reward = {
+			if = {
+				limit = { owns_state = 141 controls_state = 141 }
+				141 = {
+					add_building_construction = { type = coastal_bunker level = 2 province = 1235 instant_build = yes }
+					add_building_construction = { type = anti_air_building level = 2 instant_build = yes }
+				}
+			}
+			if = {
+				limit = { owns_state = 142 controls_state = 142 }
+				142 = {
+					add_building_construction = { type = coastal_bunker level = 2 province = 1295 instant_build = yes }
+					add_building_construction = { type = anti_air_building level = 2 instant_build = yes }
+				}
+			}
+			if = {
+				limit = { owns_state = 144 controls_state = 144 }
+				144 = {
+					add_building_construction = { type = coastal_bunker level = 2 province = 1252 instant_build = yes }
+					add_building_construction = { type = anti_air_building level = 2 instant_build = yes }
+				}
+			}
+			custom_effect_tooltip = KAE_fortify_the_coast_mod_tt
+			hidden_effect = {
+				add_to_variable = { KAE_H_max_dig_in_factor = 0.10 }
+				KAE_refresh_administration = yes
+			}
+		}
+	}
+
+	focus = {
+		id = KAE_wet_weather_legions
+		icon = GFX_goal_generic_patroltrooper
+		x = 32
+		y = 3
+		cost = 8
+		search_filters = { FOCUS_FILTER_MANPOWER }
+		prerequisite = { focus = KAE_reform_the_garrison }
+		available = {
+			custom_trigger_tooltip = {
+				tooltip = KAE_needs_human_advantage_tt
+				power_balance_value = {
+					id = KAE_power_balance
+					value > 0.2
+				}
+			}
+		}
+		ai_will_do = {
+			factor = 10
+			modifier = {
+				factor = 0
+				has_country_flag = KAE_ai_trandoshan
+			}
+		}
+		completion_reward = {
+			custom_effect_tooltip = KAE_swamp_tt
+			hidden_effect = { set_technology = { swamptrooper_tech = 1 popup = no } }
+			hidden_effect = { KAE_ensure_wet_weather_template = yes }
+			capital_scope = {
+				create_unit = {
+					division = "name = \"Wet-Weather Legion\" division_template = \"Wet-Weather Legion\" start_experience_factor = 0.3 start_equipment_factor = 1.0"
+					owner = KAE
+					count = 2
+				}
+			}
+		}
+	}
+
+	focus = {
+		id = KAE_isb_office_in_kachirho
+		icon = GFX_goal_isb_symbol
+		x = 34
+		y = 3
+		cost = 8
+		search_filters = { FOCUS_FILTER_POLITICAL }
+		prerequisite = { focus = KAE_oversight_from_coruscant }
+		available = {
+			custom_trigger_tooltip = {
+				tooltip = KAE_needs_human_advantage_tt
+				power_balance_value = {
+					id = KAE_power_balance
+					value > 0.2
+				}
+			}
+		}
+		ai_will_do = {
+			factor = 10
+			modifier = {
+				factor = 0
+				has_country_flag = KAE_ai_trandoshan
+			}
+		}
+		completion_reward = {
+			custom_effect_tooltip = KAE_isb_office_in_kachirho_mod_tt
+			hidden_effect = {
+				add_to_variable = { KAE_H_resistance_growth_on_our_occupied_states = -0.20 }
+				add_to_variable = { KAE_H_compliance_growth_on_our_occupied_states = 0.10 }
+				KAE_refresh_administration = yes
+			}
+		}
+	}
+
+	focus = {
+		id = KAE_colonial_settlements
+		icon = GFX_goal_governors_mandate
+		x = 38
+		y = 3
+		cost = 8
+		search_filters = { FOCUS_FILTER_MANPOWER }
+		prerequisite = { focus = KAE_oversight_from_coruscant }
+		ai_will_do = {
+			factor = 10
+			modifier = {
+				factor = 0
+				has_country_flag = KAE_ai_trandoshan
+			}
+		}
+		completion_reward = {
+			random_owned_controlled_state = {
+				prioritize = { 153 }
+				limit = {
+					KAE_is_protectorate_state = yes
+				}
+				add_extra_state_shared_building_slots = 2
+				add_building_construction = { type = industrial_complex level = 2 instant_build = yes }
+			}
+			random_owned_controlled_state = {
+				prioritize = { 141 }
+				limit = {
+					KAE_is_protectorate_state = yes
+				}
+				add_extra_state_shared_building_slots = 2
+				add_building_construction = { type = industrial_complex level = 2 instant_build = yes }
+			}
+			custom_effect_tooltip = KAE_colonial_settlements_mod_tt
+			hidden_effect = {
+				add_to_variable = { KAE_H_conscription = 0.01 }
+				KAE_refresh_administration = yes
+			}
+		}
+	}
+
+	focus = {
+		id = KAE_packs_without_handlers
+		icon = GFX_goal_generic_crate_blaster
+		x = 7
+		y = 4
+		cost = 8
+		search_filters = { FOCUS_FILTER_ARMY_XP }
+		prerequisite = { focus = KAE_foundries_of_trandosha }
+		prerequisite = { focus = KAE_jagannath_points }
+		available = {
+			custom_trigger_tooltip = {
+				tooltip = KAE_needs_trandoshan_advantage_tt
+				power_balance_value = {
+					id = KAE_power_balance
+					value < -0.2
+				}
+			}
+		}
+		ai_will_do = {
+			factor = 10
+			modifier = {
+				factor = 0
+				has_country_flag = KAE_ai_human
+			}
+		}
+		completion_reward = {
+			set_country_flag = KAE_packs_without_handlers
+			custom_effect_tooltip = KAE_packs_tt
+			hidden_effect = {
+				set_technology = { trandoshan_hunters = 1 popup = no }
+				if = {
+					limit = { has_template = "Trandoshan Hunters" }
+					set_division_template_lock = { division_template = "Trandoshan Hunters" is_locked = no }
+				}
+			}
+		}
+	}
+
+	focus = {
+		id = KAE_stalkers_of_the_shadowlands
+		icon = GFX_goal_kashyyyk_midnight_raids
+		x = 11
+		y = 4
+		cost = 8
+		search_filters = { FOCUS_FILTER_ARMY_XP }
+		prerequisite = { focus = KAE_jagannath_points }
+		prerequisite = { focus = KAE_trandoshan_slavers }
+		available = {
+			custom_trigger_tooltip = {
+				tooltip = KAE_needs_trandoshan_advantage_tt
+				power_balance_value = {
+					id = KAE_power_balance
+					value < -0.2
+				}
+			}
+		}
+		ai_will_do = {
+			factor = 10
+			modifier = {
+				factor = 0
+				has_country_flag = KAE_ai_human
+			}
+		}
+		completion_reward = {
+			custom_effect_tooltip = KAE_stalkers_tt
+			hidden_effect = { set_technology = { KAE_stalkers_tech = 1 popup = no } }
+		}
+	}
+
+	focus = {
+		id = KAE_shadowlands_refineries
+		icon = GFX_goal_imperial_refinery
+		x = 19
+		y = 4
+		cost = 8
+		search_filters = { FOCUS_FILTER_INDUSTRY }
+		prerequisite = { focus = KAE_prefabricated_factories }
+		ai_will_do = { factor = 12 }
+		completion_reward = {
+			random_owned_controlled_state = {
+				prioritize = { 142 }
+				limit = {
+					KAE_is_protectorate_state = yes
+				}
+				add_extra_state_shared_building_slots = 1
+				add_building_construction = { type = synthetic_refinery level = 1 instant_build = yes }
+			}
+			random_owned_controlled_state = {
+				prioritize = { 143 }
+				limit = {
+					KAE_is_protectorate_state = yes
+				}
+				add_extra_state_shared_building_slots = 1
+				add_building_construction = { type = synthetic_refinery level = 1 instant_build = yes }
+			}
+			add_tech_bonus = { name = KAE_shadowlands_refineries bonus = 1.0 uses = 2 category = synth_resources }
+		}
+	}
+
+	focus = {
+		id = KAE_docks_of_kachirho
+		icon = GFX_goal_generic_dockyard
+		x = 23
+		y = 4
+		cost = 8
+		search_filters = { FOCUS_FILTER_INDUSTRY }
+		prerequisite = { focus = KAE_prefabricated_factories }
+		ai_will_do = { factor = 12 }
+		completion_reward = {
+			random_owned_controlled_state = {
+				prioritize = { 144 }
+				limit = {
+					KAE_is_protectorate_state = yes
+					is_coastal = yes
+				}
+				add_extra_state_shared_building_slots = 2
+				add_building_construction = { type = dockyard level = 2 instant_build = yes }
+			}
+			random_owned_controlled_state = {
+				prioritize = { 153 }
+				limit = {
+					KAE_is_protectorate_state = yes
+					is_coastal = yes
+				}
+				add_extra_state_shared_building_slots = 2
+				add_building_construction = { type = dockyard level = 2 instant_build = yes }
+			}
+		}
+	}
+
+	focus = {
+		id = KAE_leash_the_hunters
+		icon = GFX_goal_dismantle_stormtroopers
+		x = 30
+		y = 4
+		cost = 8
+		search_filters = { FOCUS_FILTER_MANPOWER }
+		prerequisite = { focus = KAE_fortify_the_coast }
+		prerequisite = { focus = KAE_wet_weather_legions }
+		available = {
+			custom_trigger_tooltip = {
+				tooltip = KAE_needs_human_advantage_tt
+				power_balance_value = {
+					id = KAE_power_balance
+					value > 0.2
+				}
+			}
+		}
+		ai_will_do = {
+			factor = 10
+			modifier = {
+				factor = 0
+				has_country_flag = KAE_ai_trandoshan
+			}
+		}
+		completion_reward = {
+			custom_effect_tooltip = KAE_leash_the_hunters_mod_tt
+			hidden_effect = {
+				add_to_variable = { KAE_H_required_garrison_factor = -0.25 }
+				KAE_refresh_administration = yes
+			}
+		}
+	}
+
+	focus = {
+		id = KAE_order_without_waste
+		icon = GFX_goal_classify_aliens
+		x = 36
+		y = 4
+		cost = 8
+		search_filters = { FOCUS_FILTER_POLITICAL }
+		prerequisite = { focus = KAE_isb_office_in_kachirho }
+		prerequisite = { focus = KAE_colonial_settlements }
+		available = {
+			custom_trigger_tooltip = {
+				tooltip = KAE_needs_human_advantage_tt
+				power_balance_value = {
+					id = KAE_power_balance
+					value > 0.2
+				}
+			}
+		}
+		ai_will_do = {
+			factor = 10
+			modifier = {
+				factor = 0
+				has_country_flag = KAE_ai_trandoshan
+			}
+		}
+		completion_reward = {
+			if = {
+				limit = { has_idea = slavery_profits }
+				swap_ideas = {
+					remove_idea = slavery_profits
+					add_idea = KAE_slavery_profits_reformed
+				}
+			}
+			custom_effect_tooltip = KAE_auxiliaries_tt
+			hidden_effect = {
+				set_country_flag = KAE_auxiliaries_unlocked
+				KAE_ensure_wookiee_templates = yes
+				KAE_update_division_limits = yes
+			}
+			custom_effect_tooltip = KAE_order_without_waste_mod_tt
+			hidden_effect = {
+				add_to_variable = { KAE_H_compliance_growth_on_our_occupied_states = 0.15 }
+				KAE_refresh_administration = yes
+			}
+		}
+	}
+
+	focus = {
+		id = KAE_blessing_of_the_scorekeeper
+		icon = GFX_goal_kerritharr_kashyyyk
+		x = 9
+		y = 5
+		cost = 8
+		search_filters = { FOCUS_FILTER_POLITICAL }
+		prerequisite = { focus = KAE_packs_without_handlers }
+		prerequisite = { focus = KAE_stalkers_of_the_shadowlands }
+		available = {
+			custom_trigger_tooltip = {
+				tooltip = KAE_needs_trandoshan_advantage_tt
+				power_balance_value = {
+					id = KAE_power_balance
+					value < -0.2
+				}
+			}
+		}
+		ai_will_do = {
+			factor = 10
+			modifier = {
+				factor = 0
+				has_country_flag = KAE_ai_human
+			}
+		}
+		completion_reward = {
+			add_power_balance_value = {
+				id = KAE_power_balance
+				value = -0.20
+				tooltip_side = KAE_trandoshan_side
+			}
+			hidden_effect = { KAE_update_division_limits = yes }
+			custom_effect_tooltip = KAE_scorekeeper_tt
+			hidden_effect = { set_technology = { KAE_scorekeeper_tech = 1 popup = no } }
+		}
+	}
+
+	focus = {
+		id = KAE_scouts_of_the_hunt
+		icon = GFX_goal_luthen_scout
+		x = 13
+		y = 5
+		cost = 8
+		search_filters = { FOCUS_FILTER_ARMY_XP }
+		prerequisite = { focus = KAE_stalkers_of_the_shadowlands }
+		available = {
+			custom_trigger_tooltip = {
+				tooltip = KAE_needs_trandoshan_advantage_tt
+				power_balance_value = {
+					id = KAE_power_balance
+					value < -0.2
+				}
+			}
+		}
+		ai_will_do = {
+			factor = 10
+			modifier = {
+				factor = 0
+				has_country_flag = KAE_ai_human
+			}
+		}
+		completion_reward = {
+			custom_effect_tooltip = KAE_scouts_tt
+			hidden_effect = { set_technology = { KAE_scouts_tech = 1 popup = no } }
+			add_tech_bonus = { name = KAE_scouts_of_the_hunt bonus = 1.0 uses = 2 category = infantry_tech }
+		}
+	}
+
+	focus = {
+		id = KAE_protectorate_laboratory
+		icon = GFX_goal_idm_research_logo
+		x = 21
+		y = 5
+		cost = 8
+		search_filters = { FOCUS_FILTER_RESEARCH }
+		prerequisite = { focus = KAE_shadowlands_refineries }
+		prerequisite = { focus = KAE_docks_of_kachirho }
+		ai_will_do = { factor = 12 }
+		completion_reward = {
+			add_research_slot = 1
+			add_tech_bonus = { name = KAE_protectorate_laboratory bonus = 1.0 uses = 2 category = electronics }
+		}
+	}
+
+	focus = {
+		id = KAE_stormtrooper_barracks
+		icon = GFX_goal_stormtrooper_training_programs
+		x = 33
+		y = 5
+		cost = 8
+		search_filters = { FOCUS_FILTER_MANPOWER }
+		prerequisite = { focus = KAE_leash_the_hunters }
+		prerequisite = { focus = KAE_order_without_waste }
+		available = {
+			custom_trigger_tooltip = {
+				tooltip = KAE_needs_human_advantage_tt
+				power_balance_value = {
+					id = KAE_power_balance
+					value > 0.2
+				}
+			}
+		}
+		ai_will_do = {
+			factor = 10
+			modifier = {
+				factor = 0
+				has_country_flag = KAE_ai_trandoshan
+			}
+		}
+		completion_reward = {
+			add_power_balance_value = {
+				id = KAE_power_balance
+				value = 0.20
+				tooltip_side = KAE_human_side
+			}
+			hidden_effect = { KAE_update_division_limits = yes }
+			custom_effect_tooltip = KAE_storm4_tt
+			hidden_effect = {
+				add_to_variable = { KAE_storm_bonus = 4 }
+				KAE_update_division_limits = yes
+			}
+			hidden_effect = { KAE_ensure_stormtrooper_template = yes }
+			capital_scope = {
+				create_unit = {
+					division = "name = \"Stormtrooper Legion\" division_template = \"Stormtrooper Legion\" start_experience_factor = 0.3 start_equipment_factor = 1.0"
+					owner = KAE
+					count = 2
+				}
+			}
+		}
+	}
+
+	focus = {
+		id = KAE_heavy_packs
+		icon = GFX_goal_storming_trupas
+		x = 7
+		y = 6
+		cost = 8
+		search_filters = { FOCUS_FILTER_ARMY_XP }
+		prerequisite = { focus = KAE_blessing_of_the_scorekeeper }
+		available = {
+			custom_trigger_tooltip = {
+				tooltip = KAE_needs_trandoshan_dominance_tt
+				power_balance_value = {
+					id = KAE_power_balance
+					value < -0.6
+				}
+			}
+		}
+		ai_will_do = {
+			factor = 10
+			modifier = {
+				factor = 0
+				has_country_flag = KAE_ai_human
+			}
+		}
+		completion_reward = {
+			custom_effect_tooltip = KAE_heavy_tt
+			hidden_effect = {
+				set_country_flag = KAE_heavy_packs_unlocked
+				set_technology = { KAE_heavy_packs_tech = 1 blaster_cannons = 1 popup = no }
+				KAE_ensure_heavy_template = yes
+				set_division_template_lock = { division_template = "Heavy Trandoshan Pack" is_locked = no }
+				KAE_update_division_limits = yes
+			}
+			custom_effect_tooltip = KAE_heavy_packs_mod_tt
+			hidden_effect = {
+				add_to_variable = { KAE_T_special_forces_attack_factor = 0.05 }
+				add_to_variable = { KAE_T_special_forces_cap_flat = 4 }
+				KAE_refresh_great_hunt = yes
+			}
+		}
+	}
+
+	focus = {
+		id = KAE_raiders_of_the_rim
+		icon = GFX_goal_hunt_for_ships
+		x = 11
+		y = 6
+		cost = 8
+		search_filters = { FOCUS_FILTER_NAVY_XP }
+		prerequisite = { focus = KAE_blessing_of_the_scorekeeper }
+		prerequisite = { focus = KAE_scouts_of_the_hunt }
+		available = {
+			custom_trigger_tooltip = {
+				tooltip = KAE_needs_trandoshan_dominance_tt
+				power_balance_value = {
+					id = KAE_power_balance
+					value < -0.6
+				}
+			}
+		}
+		ai_will_do = {
+			factor = 10
+			modifier = {
+				factor = 0
+				has_country_flag = KAE_ai_human
+			}
+		}
+		completion_reward = {
+			custom_effect_tooltip = KAE_ships_raider_class_12_tt
+			hidden_effect = {
+				if = {
+					limit = { has_dlc = "Man the Guns" }
+					KAE_prepare_ship_designs = yes
+					create_ship = {
+						type = ship_hull_light_1
+						equipment_variant = "Raider Class"
+						creator = KAE
+						amount = 12
+					}
+				}
+			}
+			custom_effect_tooltip = KAE_ships_gozanti_class_6_tt
+			hidden_effect = {
+				if = {
+					limit = { has_dlc = "Man the Guns" }
+					KAE_prepare_ship_designs = yes
+					create_ship = {
+						type = ship_hull_submarine_1
+						equipment_variant = "Gozanti-Class"
+						creator = KAE
+						amount = 6
+					}
+				}
+			}
+			custom_effect_tooltip = KAE_raiders_of_the_rim_mod_tt
+			hidden_effect = {
+				add_to_variable = { KAE_T_convoy_raiding_efficiency_factor = 0.15 }
+				KAE_refresh_great_hunt = yes
+			}
+		}
+	}
+
+	focus = {
+		id = KAE_tie_platforms
+		icon = GFX_goal_generic_tie_defence_platform
+		x = 18
+		y = 6
+		cost = 8
+		search_filters = { FOCUS_FILTER_AIR_XP }
+		prerequisite = { focus = KAE_protectorate_laboratory }
+		ai_will_do = { factor = 12 }
+		completion_reward = {
+			random_owned_controlled_state = {
+				prioritize = { 141 }
+				limit = { KAE_is_protectorate_state = yes }
+				add_building_construction = { type = air_base level = 4 instant_build = yes }
+			}
+			if = {
+				limit = { has_dlc = "By Blood Alone" }
+				add_equipment_to_stockpile = { type = small_plane_airframe_1 amount = 300 producer = KAE variant_name = "TIE Fighter" }
+			}
+			else = {
+				add_equipment_to_stockpile = { type = fighter_equipment_1 amount = 300 producer = KAE }
+			}
+			add_tech_bonus = { name = KAE_tie_platforms bonus = 1.0 uses = 2 category = light_fighter }
+		}
+	}
+
+	focus = {
+		id = KAE_mytaranor_sector_patrol
+		icon = GFX_goal_patrol_craft_effort
+		x = 24
+		y = 6
+		cost = 8
+		search_filters = { FOCUS_FILTER_NAVY_XP }
+		prerequisite = { focus = KAE_protectorate_laboratory }
+		ai_will_do = { factor = 12 }
+		completion_reward = {
+			custom_effect_tooltip = KAE_ships_raider_class_10_tt
+			hidden_effect = {
+				if = {
+					limit = { has_dlc = "Man the Guns" }
+					KAE_prepare_ship_designs = yes
+					create_ship = {
+						type = ship_hull_light_1
+						equipment_variant = "Raider Class"
+						creator = KAE
+						amount = 10
+					}
+				}
+			}
+			custom_effect_tooltip = KAE_ships_broadside_class_4_tt
+			hidden_effect = {
+				if = {
+					limit = { has_dlc = "Man the Guns" }
+					KAE_prepare_ship_designs = yes
+					create_ship = {
+						type = ship_hull_light_2
+						equipment_variant = "Broadside Class"
+						creator = KAE
+						amount = 4
+					}
+				}
+			}
+			add_tech_bonus = { name = KAE_mytaranor_sector_patrol bonus = 1.0 uses = 2 category = dd_tech }
+		}
+	}
+
+	focus = {
+		id = KAE_walkers_beneath_the_trees
+		icon = GFX_goal_generic_at_st
+		x = 31
+		y = 6
+		cost = 8
+		search_filters = { FOCUS_FILTER_ARMY_XP }
+		prerequisite = { focus = KAE_stormtrooper_barracks }
+		available = {
+			custom_trigger_tooltip = {
+				tooltip = KAE_needs_human_dominance_tt
+				power_balance_value = {
+					id = KAE_power_balance
+					value > 0.6
+				}
+			}
+		}
+		ai_will_do = {
+			factor = 10
+			modifier = {
+				factor = 0
+				has_country_flag = KAE_ai_trandoshan
+			}
+		}
+		completion_reward = {
+			if = {
+				limit = { has_dlc = "No Step Back" }
+				set_technology = { gwtank_chassis = 1 basic_light_tank_chassis = 1 popup = no }
+				hidden_effect = {
+					create_equipment_variant = {
+						name = "All-Terrain Scout Transport"
+						type = light_tank_chassis_1
+						allow_without_tech = yes
+						modules = {
+							turret_type_slot = tank_light_two_man_tank_turret
+							main_armament_slot = tank_small_cannon
+							suspension_type_slot = tank_christie_suspension
+							armor_type_slot = tank_riveted_armor
+							engine_type_slot = tank_gasoline_engine
+						}
+					}
+				}
+				add_equipment_to_stockpile = {
+					type = light_tank_chassis_1
+					amount = 100
+					producer = KAE
+					variant_name = "All-Terrain Scout Transport"
+				}
+			}
+			else = {
+				set_technology = { gwtank = 1 basic_light_tank = 1 popup = no }
+				add_equipment_to_stockpile = {
+					type = light_tank_equipment_1
+					amount = 100
+					producer = KAE
+				}
+			}
+			hidden_effect = { KAE_ensure_walker_template = yes }
+			capital_scope = {
+				create_unit = {
+					division = "name = \"Scout Walker Regiment\" division_template = \"Scout Walker Regiment\" start_experience_factor = 0.3 start_equipment_factor = 1.0"
+					owner = KAE
+					count = 2
+				}
+			}
+			add_tech_bonus = { name = KAE_walkers_beneath_the_trees bonus = 1.0 uses = 2 category = armor }
+		}
+	}
+
+	focus = {
+		id = KAE_officers_of_the_protectorate
+		icon = GFX_goal_new_generation_officers
+		x = 35
+		y = 6
+		cost = 8
+		search_filters = { FOCUS_FILTER_ARMY_XP }
+		prerequisite = { focus = KAE_stormtrooper_barracks }
+		available = {
+			custom_trigger_tooltip = {
+				tooltip = KAE_needs_human_dominance_tt
+				power_balance_value = {
+					id = KAE_power_balance
+					value > 0.6
+				}
+			}
+		}
+		ai_will_do = {
+			factor = 10
+			modifier = {
+				factor = 0
+				has_country_flag = KAE_ai_trandoshan
+			}
+		}
+		completion_reward = {
+			recruit_character = KAE_harl_veskin
+			custom_effect_tooltip = KAE_warchiefs_tt
+			hidden_effect = {
+				set_country_flag = KAE_warchiefs_unlocked
+				KAE_ensure_wookiee_templates = yes
+				KAE_update_division_limits = yes
+			}
+			army_experience = 50
+			custom_effect_tooltip = KAE_officers_of_the_protectorate_mod_tt
+			hidden_effect = {
+				add_to_variable = { KAE_H_planning_speed = 0.10 }
+				KAE_refresh_administration = yes
+			}
+		}
+	}
+
+	focus = {
+		id = KAE_a_chieftain_in_kachirho
+		icon = GFX_goal_storm_governor_palace
+		x = 9
+		y = 7
+		cost = 8
+		search_filters = { FOCUS_FILTER_POLITICAL }
+		prerequisite = { focus = KAE_heavy_packs }
+		prerequisite = { focus = KAE_raiders_of_the_rim }
+		available = {
+			custom_trigger_tooltip = {
+				tooltip = KAE_needs_trandoshan_dominance_tt
+				power_balance_value = {
+					id = KAE_power_balance
+					value < -0.6
+				}
+			}
+		}
+		ai_will_do = {
+			factor = 10
+			modifier = {
+				factor = 0
+				has_country_flag = KAE_ai_human
+			}
+		}
+		completion_reward = {
+			custom_effect_tooltip = KAE_chieftain_tt
+			hidden_effect = {
+				set_country_flag = KAE_no_trandoshan_limit
+				recruit_character = KAE_ronko_bist
+				KAE_update_division_limits = yes
+			}
+			add_country_leader_role = {
+				character = KAE_ronko_bist
+				promote_leader = yes
+				country_leader = {
+					ideology = tarkin_doctrine
+					traits = { traditional_chieftain }
+				}
+			}
+			add_ideas = KAE_chieftains_call
+		}
+	}
+
+	focus = {
+		id = KAE_arsenal_of_the_protectorate
+		icon = GFX_goal_generic_factory3
+		x = 21
+		y = 7
+		cost = 8
+		search_filters = { FOCUS_FILTER_INDUSTRY }
+		prerequisite = { focus = KAE_tie_platforms }
+		prerequisite = { focus = KAE_mytaranor_sector_patrol }
+		ai_will_do = { factor = 12 }
+		completion_reward = {
+			random_owned_controlled_state = {
+				prioritize = { 142 }
+				limit = {
+					KAE_is_protectorate_state = yes
+				}
+				add_extra_state_shared_building_slots = 2
+				add_building_construction = { type = arms_factory level = 2 instant_build = yes }
+			}
+			random_owned_controlled_state = {
+				prioritize = { 143 }
+				limit = {
+					KAE_is_protectorate_state = yes
+				}
+				add_extra_state_shared_building_slots = 2
+				add_building_construction = { type = arms_factory level = 2 instant_build = yes }
+			}
+		}
+	}
+
+	focus = {
+		id = KAE_a_proper_governor
+		icon = GFX_goal_imperial_officer
+		x = 33
+		y = 7
+		cost = 8
+		search_filters = { FOCUS_FILTER_POLITICAL }
+		prerequisite = { focus = KAE_walkers_beneath_the_trees }
+		prerequisite = { focus = KAE_officers_of_the_protectorate }
+		available = {
+			custom_trigger_tooltip = {
+				tooltip = KAE_needs_human_dominance_tt
+				power_balance_value = {
+					id = KAE_power_balance
+					value > 0.6
+				}
+			}
+		}
+		ai_will_do = {
+			factor = 10
+			modifier = {
+				factor = 0
+				has_country_flag = KAE_ai_trandoshan
+			}
+		}
+		completion_reward = {
+			add_country_leader_role = {
+				character = KAE_kahdah
+				promote_leader = yes
+				country_leader = {
+					ideology = tarkin_doctrine
+					traits = { appointee_governor }
+				}
+			}
+			add_ideas = KAE_governors_mandate
+		}
+	}
+
+	focus = {
+		id = KAE_crush_the_wookiee_clans
+		icon = GFX_goal_press_the_imperial_garrison
+		x = 21
+		y = 8
+		cost = 8
+		search_filters = { FOCUS_FILTER_ARMY_XP }
+		prerequisite = { focus = KAE_arsenal_of_the_protectorate }
+		ai_will_do = { factor = 12 }
+		completion_reward = {
+			custom_effect_tooltip = KAE_hunt_10_tt
+			hidden_effect = {
+				set_country_flag = KAE_hunt_c11
+				KAE_update_wookiee_hunt = yes
+			}
+			add_tech_bonus = { name = KAE_crush_the_wookiee_clans bonus = 1.0 uses = 2 category = artillery }
+		}
+	}
+
+	focus = {
+		id = KAE_greater_trandosha
+		icon = GFX_goal_kashyyyk_above_ideology
+		x = 9
+		y = 9
+		cost = 8
+		search_filters = { FOCUS_FILTER_POLITICAL }
+		mutually_exclusive = { focus = KAE_pacified_kashyyyk }
+		available = {
+			has_idea = KAE_chieftains_call
+			controls_state = 141
+			controls_state = 142
+			controls_state = 143
+			controls_state = 144
+			controls_state = 145
+			custom_trigger_tooltip = {
+				tooltip = KAE_wookiees_defeated_tt
+				OR = {
+					NOT = { country_exists = KAR }
+					KAR = { has_capitulated = yes }
+				}
+			}
+		}
+		ai_will_do = {
+			factor = 10
+			modifier = {
+				factor = 0
+				has_country_flag = KAE_ai_human
+			}
+		}
+		completion_reward = {
+			KAE_unite_kashyyyk = yes
+			set_cosmetic_tag = KAE_greater_trandosha
+		}
+	}
+
+	focus = {
+		id = KAE_pacified_kashyyyk
+		icon = GFX_goal_reconcile_with_humanity
+		x = 33
+		y = 9
+		cost = 8
+		search_filters = { FOCUS_FILTER_POLITICAL }
+		mutually_exclusive = { focus = KAE_greater_trandosha }
+		available = {
+			has_idea = KAE_governors_mandate
+			controls_state = 141
+			controls_state = 142
+			controls_state = 143
+			controls_state = 144
+			controls_state = 145
+			custom_trigger_tooltip = {
+				tooltip = KAE_wookiees_defeated_tt
+				OR = {
+					NOT = { country_exists = KAR }
+					KAR = { has_capitulated = yes }
+				}
+			}
+		}
+		ai_will_do = {
+			factor = 10
+			modifier = {
+				factor = 0
+				has_country_flag = KAE_ai_trandoshan
+			}
+		}
+		completion_reward = {
+			KAE_unite_kashyyyk = yes
+			set_cosmetic_tag = KAE_mytaranor_sector
+		}
+	}
+
+	focus = {
+		id = KAE_warpacks_of_dosha
+		icon = GFX_goal_bounty_hunters
+		x = 2
+		y = 10
+		cost = 8
+		search_filters = { FOCUS_FILTER_ARMY_XP }
+		prerequisite = { focus = KAE_greater_trandosha }
+		ai_will_do = {
+			factor = 10
+			modifier = {
+				factor = 0
+				has_country_flag = KAE_ai_human
+			}
+		}
+		completion_reward = {
+			custom_effect_tooltip = KAE_warpacks_of_dosha_mod_tt
+			hidden_effect = {
+				add_to_variable = { KAE_T_special_forces_attack_factor = 0.10 }
+				add_to_variable = { KAE_T_special_forces_training_time_factor = -0.20 }
+				add_to_variable = { KAE_T_special_forces_cap_flat = 9 }
+				KAE_refresh_great_hunt = yes
+			}
+		}
+	}
+
+	focus = {
+		id = KAE_rebuild_under_new_masters
+		icon = GFX_goal_generic_infrastructure_effort
+		x = 9
+		y = 10
+		cost = 8
+		search_filters = { FOCUS_FILTER_INDUSTRY }
+		prerequisite = { focus = KAE_greater_trandosha }
+		ai_will_do = {
+			factor = 10
+			modifier = {
+				factor = 0
+				has_country_flag = KAE_ai_human
+			}
+		}
+		completion_reward = {
+			every_owned_state = {
+				limit = {
+					is_controlled_by = ROOT
+					OR = {
+						state = 141
+						state = 142
+						state = 143
+						state = 144
+						state = 145
+					}
+				}
+				add_building_construction = { type = infrastructure level = 1 instant_build = yes }
+			}
+			random_owned_controlled_state = {
+				prioritize = { 144 }
+				limit = {
+					KAE_is_protectorate_state = yes
+				}
+				add_extra_state_shared_building_slots = 3
+				add_building_construction = { type = industrial_complex level = 3 instant_build = yes }
+			}
+		}
+	}
+
+	focus = {
+		id = KAE_shipwrights_of_trandosha
+		icon = GFX_goal_generic_dockyard
+		x = 18
+		y = 10
+		cost = 8
+		search_filters = { FOCUS_FILTER_INDUSTRY }
+		prerequisite = { focus = KAE_greater_trandosha }
+		ai_will_do = {
+			factor = 10
+			modifier = {
+				factor = 0
+				has_country_flag = KAE_ai_human
+			}
+		}
+		completion_reward = {
+			random_owned_controlled_state = {
+				prioritize = { 153 }
+				limit = {
+					KAE_is_protectorate_state = yes
+					is_coastal = yes
+				}
+				add_extra_state_shared_building_slots = 4
+				add_building_construction = { type = dockyard level = 4 instant_build = yes }
+			}
+		}
+	}
+
+	focus = {
+		id = KAE_mytaranor_patrol_fleet
+		icon = GFX_goal_patrol_craft_effort
+		x = 26
+		y = 10
+		cost = 8
+		search_filters = { FOCUS_FILTER_NAVY_XP }
+		prerequisite = { focus = KAE_pacified_kashyyyk }
+		ai_will_do = {
+			factor = 10
+			modifier = {
+				factor = 0
+				has_country_flag = KAE_ai_trandoshan
+			}
+		}
+		completion_reward = {
+			custom_effect_tooltip = KAE_ships_broadside_class_12_tt
+			hidden_effect = {
+				if = {
+					limit = { has_dlc = "Man the Guns" }
+					KAE_prepare_ship_designs = yes
+					create_ship = {
+						type = ship_hull_light_2
+						equipment_variant = "Broadside Class"
+						creator = KAE
+						amount = 12
+					}
+				}
+			}
+			custom_effect_tooltip = KAE_ships_arquitens_class_4_tt
+			hidden_effect = {
+				if = {
+					limit = { has_dlc = "Man the Guns" }
+					KAE_prepare_ship_designs = yes
+					create_ship = {
+						type = ship_hull_cruiser_2
+						equipment_variant = "Arquitens Class"
+						creator = KAE
+						amount = 4
+					}
+				}
+			}
+			add_tech_bonus = { name = KAE_mytaranor_patrol_fleet bonus = 1.0 uses = 2 category = dd_tech }
+		}
+	}
+
+	focus = {
+		id = KAE_the_sector_army
+		icon = GFX_goal_generic_stormtroopers1
+		x = 33
+		y = 10
+		cost = 8
+		search_filters = { FOCUS_FILTER_MANPOWER }
+		prerequisite = { focus = KAE_pacified_kashyyyk }
+		ai_will_do = {
+			factor = 10
+			modifier = {
+				factor = 0
+				has_country_flag = KAE_ai_trandoshan
+			}
+		}
+		completion_reward = {
+			custom_effect_tooltip = KAE_storm6_tt
+			hidden_effect = {
+				add_to_variable = { KAE_storm_bonus = 6 }
+				KAE_update_division_limits = yes
+			}
+			hidden_effect = { KAE_ensure_stormtrooper_template = yes }
+			capital_scope = {
+				create_unit = {
+					division = "name = \"Stormtrooper Legion\" division_template = \"Stormtrooper Legion\" start_experience_factor = 0.3 start_equipment_factor = 1.0"
+					owner = KAE
+					count = 4
+				}
+			}
+			army_experience = 50
+		}
+	}
+
+	focus = {
+		id = KAE_reconstruction_authority
+		icon = GFX_goal_generic_infrastructure_effort
+		x = 41
+		y = 10
+		cost = 8
+		search_filters = { FOCUS_FILTER_INDUSTRY }
+		prerequisite = { focus = KAE_pacified_kashyyyk }
+		ai_will_do = {
+			factor = 10
+			modifier = {
+				factor = 0
+				has_country_flag = KAE_ai_trandoshan
+			}
+		}
+		completion_reward = {
+			every_owned_state = {
+				limit = {
+					is_controlled_by = ROOT
+					OR = {
+						state = 141
+						state = 142
+						state = 143
+						state = 144
+						state = 145
+					}
+				}
+				add_building_construction = { type = infrastructure level = 1 instant_build = yes }
+			}
+			random_owned_controlled_state = {
+				prioritize = { 145 }
+				limit = {
+					KAE_is_protectorate_state = yes
+				}
+				add_extra_state_shared_building_slots = 3
+				add_building_construction = { type = industrial_complex level = 3 instant_build = yes }
+			}
+			random_owned_controlled_state = {
+				prioritize = { 142 }
+				limit = {
+					KAE_is_protectorate_state = yes
+				}
+				add_extra_state_shared_building_slots = 2
+				add_building_construction = { type = industrial_complex level = 2 instant_build = yes }
+			}
+		}
+	}
+
+	focus = {
+		id = KAE_blades_and_slugthrowers
+		icon = GFX_goal_generic_crate_blaster
+		x = 0
+		y = 11
+		cost = 8
+		search_filters = { FOCUS_FILTER_ARMY_XP }
+		prerequisite = { focus = KAE_warpacks_of_dosha }
+		ai_will_do = {
+			factor = 10
+			modifier = {
+				factor = 0
+				has_country_flag = KAE_ai_human
+			}
+		}
+		completion_reward = {
+			add_tech_bonus = { name = KAE_blades_and_slugthrowers bonus = 1.0 uses = 2 category = infantry_weapons }
+			custom_effect_tooltip = KAE_blades_tt
+			hidden_effect = { set_technology = { KAE_blades_tech = 1 popup = no } }
+		}
+	}
+
+	focus = {
+		id = KAE_breakers_of_the_line
+		icon = GFX_goal_storming_trupas
+		x = 4
+		y = 11
+		cost = 8
+		search_filters = { FOCUS_FILTER_ARMY_XP }
+		prerequisite = { focus = KAE_warpacks_of_dosha }
+		ai_will_do = {
+			factor = 10
+			modifier = {
+				factor = 0
+				has_country_flag = KAE_ai_human
+			}
+		}
+		completion_reward = {
+			custom_effect_tooltip = KAE_breakers_tt
+			hidden_effect = { set_technology = { KAE_breakers_tech = 1 popup = no } }
+			custom_effect_tooltip = KAE_breakers_of_the_line_mod_tt
+			hidden_effect = {
+				add_to_variable = { KAE_T_special_forces_attack_factor = 0.10 }
+				add_to_variable = { KAE_T_special_forces_defence_factor = 0.10 }
+				add_to_variable = { KAE_T_special_forces_cap_flat = 9 }
+				KAE_refresh_great_hunt = yes
+			}
+		}
+	}
+
+	focus = {
+		id = KAE_the_shadowlands_pits
+		icon = GFX_goal_crystal_mining_worlds
+		x = 7
+		y = 11
+		cost = 8
+		search_filters = { FOCUS_FILTER_INDUSTRY }
+		prerequisite = { focus = KAE_rebuild_under_new_masters }
+		ai_will_do = {
+			factor = 10
+			modifier = {
+				factor = 0
+				has_country_flag = KAE_ai_human
+			}
+		}
+		completion_reward = {
+			random_owned_controlled_state = {
+				prioritize = { 145 }
+				limit = { KAE_is_protectorate_state = yes }
+				add_resource = { type = rubber amount = 20 }
+			}
+			random_owned_controlled_state = {
+				prioritize = { 145 }
+				limit = { KAE_is_protectorate_state = yes }
+				add_resource = { type = tungsten amount = 10 }
+			}
+		}
+	}
+
+	focus = {
+		id = KAE_chains_of_kashyyyk
+		icon = GFX_goal_mnd_labor_camp_liberations
+		x = 11
+		y = 11
+		cost = 8
+		search_filters = { FOCUS_FILTER_INDUSTRY }
+		prerequisite = { focus = KAE_rebuild_under_new_masters }
+		ai_will_do = {
+			factor = 10
+			modifier = {
+				factor = 0
+				has_country_flag = KAE_ai_human
+			}
+		}
+		completion_reward = {
+			custom_effect_tooltip = KAE_chains_of_kashyyyk_mod_tt
+			hidden_effect = {
+				add_to_variable = { KAE_T_local_resources_factor = 0.15 }
+				add_to_variable = { KAE_T_production_speed_buildings_factor = 0.10 }
+				add_to_variable = { KAE_T_resistance_target_on_our_occupied_states = 0.10 }
+				KAE_refresh_great_hunt = yes
+			}
+		}
+	}
+
+	focus = {
+		id = KAE_stolen_imperial_hulls
+		icon = GFX_goal_crush_imperial_shipyards
+		x = 16
+		y = 11
+		cost = 8
+		search_filters = { FOCUS_FILTER_NAVY_XP }
+		prerequisite = { focus = KAE_shipwrights_of_trandosha }
+		ai_will_do = {
+			factor = 10
+			modifier = {
+				factor = 0
+				has_country_flag = KAE_ai_human
+			}
+		}
+		completion_reward = {
+			custom_effect_tooltip = KAE_ships_broadside_class_10_tt
+			hidden_effect = {
+				if = {
+					limit = { has_dlc = "Man the Guns" }
+					KAE_prepare_ship_designs = yes
+					create_ship = {
+						type = ship_hull_light_2
+						equipment_variant = "Broadside Class"
+						creator = KAE
+						amount = 10
+					}
+				}
+			}
+			custom_effect_tooltip = KAE_ships_arquitens_class_4_tt
+			hidden_effect = {
+				if = {
+					limit = { has_dlc = "Man the Guns" }
+					KAE_prepare_ship_designs = yes
+					create_ship = {
+						type = ship_hull_cruiser_2
+						equipment_variant = "Arquitens Class"
+						creator = KAE
+						amount = 4
+					}
+				}
+			}
+			add_tech_bonus = { name = KAE_stolen_imperial_hulls bonus = 1.0 uses = 2 category = dd_tech }
+		}
+	}
+
+	focus = {
+		id = KAE_slave_lanes_of_the_rim
+		icon = GFX_goal_hunt_for_ships
+		x = 20
+		y = 11
+		cost = 8
+		search_filters = { FOCUS_FILTER_NAVY_XP }
+		prerequisite = { focus = KAE_shipwrights_of_trandosha }
+		ai_will_do = {
+			factor = 10
+			modifier = {
+				factor = 0
+				has_country_flag = KAE_ai_human
+			}
+		}
+		completion_reward = {
+			add_equipment_to_stockpile = { type = convoy amount = 50 producer = KAE }
+			custom_effect_tooltip = KAE_slave_lanes_of_the_rim_mod_tt
+			hidden_effect = {
+				add_to_variable = { KAE_T_convoy_raiding_efficiency_factor = 0.25 }
+				KAE_refresh_great_hunt = yes
+			}
+		}
+	}
+
+	focus = {
+		id = KAE_orbital_drydocks
+		icon = GFX_goal_shipyard_rothana
+		x = 24
+		y = 11
+		cost = 8
+		search_filters = { FOCUS_FILTER_INDUSTRY }
+		prerequisite = { focus = KAE_mytaranor_patrol_fleet }
+		ai_will_do = {
+			factor = 10
+			modifier = {
+				factor = 0
+				has_country_flag = KAE_ai_trandoshan
+			}
+		}
+		completion_reward = {
+			random_owned_controlled_state = {
+				prioritize = { 144 }
+				limit = {
+					KAE_is_protectorate_state = yes
+					is_coastal = yes
+				}
+				add_extra_state_shared_building_slots = 2
+				add_building_construction = { type = dockyard level = 2 instant_build = yes }
+			}
+			random_owned_controlled_state = {
+				prioritize = { 153 }
+				limit = {
+					KAE_is_protectorate_state = yes
+					is_coastal = yes
+				}
+				add_extra_state_shared_building_slots = 2
+				add_building_construction = { type = dockyard level = 2 instant_build = yes }
+			}
+			add_tech_bonus = { name = KAE_orbital_drydocks bonus = 1.0 uses = 2 category = ca_tech }
+			custom_effect_tooltip = KAE_orbital_drydocks_mod_tt
+			hidden_effect = {
+				add_to_variable = { KAE_H_industrial_capacity_dockyard = 0.10 }
+				KAE_refresh_administration = yes
+			}
+		}
+	}
+
+	focus = {
+		id = KAE_tie_wings_of_the_sector
+		icon = GFX_goal_generic_tie_wing_rack
+		x = 28
+		y = 11
+		cost = 8
+		search_filters = { FOCUS_FILTER_AIR_XP }
+		prerequisite = { focus = KAE_mytaranor_patrol_fleet }
+		ai_will_do = {
+			factor = 10
+			modifier = {
+				factor = 0
+				has_country_flag = KAE_ai_trandoshan
+			}
+		}
+		completion_reward = {
+			if = {
+				limit = { has_dlc = "By Blood Alone" }
+				hidden_effect = { KAE_prepare_air_designs = yes }
+				add_equipment_to_stockpile = { type = small_plane_airframe_3 amount = 800 producer = KAE variant_name = "TIE x1/Advanced" }
+				add_equipment_to_stockpile = { type = small_plane_cas_airframe_3 amount = 400 producer = KAE variant_name = "TIE/sa Bomber" }
+			}
+			else = {
+				add_equipment_to_stockpile = { type = fighter_equipment_3 amount = 800 producer = KAE }
+				add_equipment_to_stockpile = { type = air_support_equipment_3 amount = 400 producer = KAE }
+			}
+			random_owned_controlled_state = {
+				prioritize = { 142 }
+				limit = { KAE_is_protectorate_state = yes }
+				add_building_construction = { type = air_base level = 6 instant_build = yes }
+			}
+			add_tech_bonus = { name = KAE_tie_wings_of_the_sector bonus = 1.0 uses = 2 category = cas_bomber }
+		}
+	}
+
+	focus = {
+		id = KAE_jungle_assault_training
+		icon = GFX_goal_stormtrooper_training_programs
+		x = 31
+		y = 11
+		cost = 8
+		search_filters = { FOCUS_FILTER_ARMY_XP }
+		prerequisite = { focus = KAE_the_sector_army }
+		ai_will_do = {
+			factor = 10
+			modifier = {
+				factor = 0
+				has_country_flag = KAE_ai_trandoshan
+			}
+		}
+		completion_reward = {
+			custom_effect_tooltip = KAE_jungle_assault_tt
+			hidden_effect = { set_technology = { KAE_jungle_assault_tech = 1 popup = no } }
+			add_tech_bonus = { name = KAE_jungle_assault_training bonus = 1.0 uses = 2 category = infantry_tech }
+			custom_effect_tooltip = KAE_aux2_tt
+			hidden_effect = {
+				add_to_variable = { KAE_auxiliary_bonus = 2 }
+				KAE_update_division_limits = yes
+			}
+		}
+	}
+
+	focus = {
+		id = KAE_scout_walker_regiments
+		icon = GFX_goal_generic_at_st
+		x = 35
+		y = 11
+		cost = 8
+		search_filters = { FOCUS_FILTER_ARMY_XP }
+		prerequisite = { focus = KAE_the_sector_army }
+		ai_will_do = {
+			factor = 10
+			modifier = {
+				factor = 0
+				has_country_flag = KAE_ai_trandoshan
+			}
+		}
+		completion_reward = {
+			if = {
+				limit = { has_dlc = "No Step Back" }
+				set_technology = { gwtank_chassis = 1 basic_light_tank_chassis = 1 popup = no }
+				hidden_effect = {
+					create_equipment_variant = {
+						name = "All-Terrain Scout Transport"
+						type = light_tank_chassis_1
+						allow_without_tech = yes
+						modules = {
+							turret_type_slot = tank_light_two_man_tank_turret
+							main_armament_slot = tank_small_cannon
+							suspension_type_slot = tank_christie_suspension
+							armor_type_slot = tank_riveted_armor
+							engine_type_slot = tank_gasoline_engine
+						}
+					}
+				}
+				add_equipment_to_stockpile = {
+					type = light_tank_chassis_1
+					amount = 100
+					producer = KAE
+					variant_name = "All-Terrain Scout Transport"
+				}
+			}
+			else = {
+				set_technology = { gwtank = 1 basic_light_tank = 1 popup = no }
+				add_equipment_to_stockpile = {
+					type = light_tank_equipment_1
+					amount = 100
+					producer = KAE
+				}
+			}
+			hidden_effect = { KAE_ensure_walker_template = yes }
+			capital_scope = {
+				create_unit = {
+					division = "name = \"Scout Walker Regiment\" division_template = \"Scout Walker Regiment\" start_experience_factor = 0.3 start_equipment_factor = 1.0"
+					owner = KAE
+					count = 2
+				}
+			}
+			add_tech_bonus = { name = KAE_scout_walker_regiments bonus = 1.0 uses = 2 category = armor }
+			custom_effect_tooltip = KAE_scout_walker_regiments_mod_tt
+			hidden_effect = {
+				add_to_variable = { KAE_H_army_armor_speed_factor = 0.10 }
+				KAE_refresh_administration = yes
+			}
+		}
+	}
+
+	focus = {
+		id = KAE_mytaranor_mining_combine
+		icon = GFX_goal_kessel_miner
+		x = 39
+		y = 11
+		cost = 8
+		search_filters = { FOCUS_FILTER_INDUSTRY }
+		prerequisite = { focus = KAE_reconstruction_authority }
+		ai_will_do = {
+			factor = 10
+			modifier = {
+				factor = 0
+				has_country_flag = KAE_ai_trandoshan
+			}
+		}
+		completion_reward = {
+			random_owned_controlled_state = {
+				prioritize = { 144 }
+				limit = { KAE_is_protectorate_state = yes }
+				add_resource = { type = aluminium amount = 20 }
+			}
+			random_owned_controlled_state = {
+				prioritize = { 145 }
+				limit = { KAE_is_protectorate_state = yes }
+				add_resource = { type = tungsten amount = 10 }
+			}
+			random_owned_controlled_state = {
+				prioritize = { 143 }
+				limit = {
+					KAE_is_protectorate_state = yes
+				}
+				add_extra_state_shared_building_slots = 2
+				add_building_construction = { type = industrial_complex level = 2 instant_build = yes }
+			}
+		}
+	}
+
+	focus = {
+		id = KAE_the_sienar_contract
+		icon = GFX_goal_sienar_advanced_research_division
+		x = 43
+		y = 11
+		cost = 8
+		search_filters = { FOCUS_FILTER_INDUSTRY }
+		prerequisite = { focus = KAE_reconstruction_authority }
+		ai_will_do = {
+			factor = 10
+			modifier = {
+				factor = 0
+				has_country_flag = KAE_ai_trandoshan
+			}
+		}
+		completion_reward = {
+			random_owned_controlled_state = {
+				prioritize = { 141 }
+				limit = {
+					KAE_is_protectorate_state = yes
+				}
+				add_extra_state_shared_building_slots = 3
+				add_building_construction = { type = arms_factory level = 3 instant_build = yes }
+			}
+			random_owned_controlled_state = {
+				prioritize = { 142 }
+				limit = {
+					KAE_is_protectorate_state = yes
+				}
+				add_extra_state_shared_building_slots = 2
+				add_building_construction = { type = arms_factory level = 2 instant_build = yes }
+			}
+			random_owned_controlled_state = {
+				prioritize = { 143 }
+				limit = {
+					KAE_is_protectorate_state = yes
+				}
+				add_extra_state_shared_building_slots = 2
+				add_building_construction = { type = arms_factory level = 2 instant_build = yes }
+			}
+			add_tech_bonus = { name = KAE_the_sienar_contract bonus = 0.5 uses = 3 category = air_equipment }
+		}
+	}
+
+	focus = {
+		id = KAE_apex_predators
+		icon = GFX_goal_fear_and_strength
+		x = 2
+		y = 12
+		cost = 8
+		search_filters = { FOCUS_FILTER_ARMY_XP }
+		prerequisite = { focus = KAE_blades_and_slugthrowers }
+		prerequisite = { focus = KAE_breakers_of_the_line }
+		ai_will_do = {
+			factor = 10
+			modifier = {
+				factor = 0
+				has_country_flag = KAE_ai_human
+			}
+		}
+		completion_reward = {
+			custom_effect_tooltip = KAE_apex_tt
+			hidden_effect = { set_technology = { KAE_apex_tech = 1 popup = no } }
+			custom_effect_tooltip = KAE_hunt_10_tt
+			hidden_effect = {
+				set_country_flag = KAE_hunt_zT9
+				KAE_update_wookiee_hunt = yes
+			}
+		}
+	}
+
+	focus = {
+		id = KAE_smelters_of_hsskor
+		icon = GFX_goal_industry_factory1
+		x = 6
+		y = 12
+		cost = 8
+		search_filters = { FOCUS_FILTER_INDUSTRY }
+		prerequisite = { focus = KAE_the_shadowlands_pits }
+		ai_will_do = {
+			factor = 10
+			modifier = {
+				factor = 0
+				has_country_flag = KAE_ai_human
+			}
+		}
+		completion_reward = {
+			random_owned_controlled_state = {
+				prioritize = { 153 }
+				limit = {
+					KAE_is_protectorate_state = yes
+				}
+				add_extra_state_shared_building_slots = 4
+				add_building_construction = { type = arms_factory level = 4 instant_build = yes }
+			}
+		}
+	}
+
+	focus = {
+		id = KAE_the_pelt_trade
+		icon = GFX_goal_befriend_merchant_guild
+		x = 9
+		y = 12
+		cost = 8
+		search_filters = { FOCUS_FILTER_INDUSTRY }
+		prerequisite = { focus = KAE_the_shadowlands_pits }
+		prerequisite = { focus = KAE_chains_of_kashyyyk }
+		ai_will_do = {
+			factor = 10
+			modifier = {
+				factor = 0
+				has_country_flag = KAE_ai_human
+			}
+		}
+		completion_reward = {
+			random_owned_controlled_state = {
+				prioritize = { 145 }
+				limit = {
+					KAE_is_protectorate_state = yes
+				}
+				add_extra_state_shared_building_slots = 2
+				add_building_construction = { type = industrial_complex level = 2 instant_build = yes }
+			}
+			custom_effect_tooltip = KAE_the_pelt_trade_mod_tt
+			hidden_effect = {
+				add_to_variable = { KAE_T_consumer_goods_factor = -0.10 }
+				KAE_refresh_great_hunt = yes
+			}
+		}
+	}
+
+	focus = {
+		id = KAE_slave_auctions_of_hsskor
+		icon = GFX_goal_establish_mercenary_network_grg
+		x = 12
+		y = 12
+		cost = 8
+		search_filters = { FOCUS_FILTER_INDUSTRY }
+		prerequisite = { focus = KAE_chains_of_kashyyyk }
+		ai_will_do = {
+			factor = 10
+			modifier = {
+				factor = 0
+				has_country_flag = KAE_ai_human
+			}
+		}
+		completion_reward = {
+			random_owned_controlled_state = {
+				prioritize = { 141 }
+				limit = {
+					KAE_is_protectorate_state = yes
+				}
+				add_extra_state_shared_building_slots = 2
+				add_building_construction = { type = industrial_complex level = 2 instant_build = yes }
+			}
+			random_owned_controlled_state = {
+				prioritize = { 142 }
+				limit = {
+					KAE_is_protectorate_state = yes
+				}
+				add_extra_state_shared_building_slots = 2
+				add_building_construction = { type = industrial_complex level = 2 instant_build = yes }
+			}
+			add_political_power = 100
+		}
+	}
+
+	focus = {
+		id = KAE_fighters_of_the_hunt
+		icon = GFX_goal_generic_fighter_focus
+		x = 18
+		y = 12
+		cost = 8
+		search_filters = { FOCUS_FILTER_AIR_XP }
+		prerequisite = { focus = KAE_stolen_imperial_hulls }
+		prerequisite = { focus = KAE_slave_lanes_of_the_rim }
+		ai_will_do = {
+			factor = 10
+			modifier = {
+				factor = 0
+				has_country_flag = KAE_ai_human
+			}
+		}
+		completion_reward = {
+			if = {
+				limit = { has_dlc = "By Blood Alone" }
+				hidden_effect = { KAE_prepare_air_designs = yes }
+				add_equipment_to_stockpile = { type = small_plane_airframe_3 amount = 800 producer = KAE variant_name = "TIE x1/Advanced" }
+				add_equipment_to_stockpile = { type = small_plane_cas_airframe_3 amount = 300 producer = KAE variant_name = "TIE/sa Bomber" }
+			}
+			else = {
+				add_equipment_to_stockpile = { type = fighter_equipment_3 amount = 800 producer = KAE }
+				add_equipment_to_stockpile = { type = air_support_equipment_3 amount = 300 producer = KAE }
+			}
+			add_tech_bonus = { name = KAE_fighters_of_the_hunt bonus = 1.0 uses = 2 category = light_fighter }
+		}
+	}
+
+	focus = {
+		id = KAE_interdiction_cordon
+		icon = GFX_goal_limited_interdiction_patrols
+		x = 28
+		y = 12
+		cost = 8
+		search_filters = { FOCUS_FILTER_NAVY_XP }
+		prerequisite = { focus = KAE_tie_wings_of_the_sector }
+		ai_will_do = {
+			factor = 10
+			modifier = {
+				factor = 0
+				has_country_flag = KAE_ai_trandoshan
+			}
+		}
+		completion_reward = {
+			custom_effect_tooltip = KAE_ships_dreadnought_class_4_tt
+			hidden_effect = {
+				if = {
+					limit = { has_dlc = "Man the Guns" }
+					KAE_prepare_ship_designs = yes
+					create_ship = {
+						type = ship_hull_cruiser_2
+						equipment_variant = "Dreadnought Class"
+						creator = KAE
+						amount = 4
+					}
+				}
+			}
+			custom_effect_tooltip = KAE_naval_attack_tt
+			hidden_effect = {
+				add_to_variable = { KAE_H_navy_capital_ship_attack_factor = 0.10 }
+				add_to_variable = { KAE_H_navy_screen_attack_factor = 0.10 }
+				KAE_refresh_administration = yes
+			}
+			custom_effect_tooltip = KAE_interdiction_cordon_mod_tt
+			hidden_effect = {
+				add_to_variable = { KAE_H_naval_detection = 0.15 }
+				KAE_refresh_administration = yes
+			}
+		}
+	}
+
+	focus = {
+		id = KAE_kahdahs_staff_college
+		icon = GFX_goal_officers_talking
+		x = 33
+		y = 12
+		cost = 8
+		search_filters = { FOCUS_FILTER_ARMY_XP }
+		prerequisite = { focus = KAE_jungle_assault_training }
+		prerequisite = { focus = KAE_scout_walker_regiments }
+		ai_will_do = {
+			factor = 10
+			modifier = {
+				factor = 0
+				has_country_flag = KAE_ai_trandoshan
+			}
+		}
+		completion_reward = {
+			custom_effect_tooltip = KAE_kahdah_tt
+			hidden_effect = {
+				if = {
+					limit = { has_character = KAE_kahdah }
+					KAE_kahdah = { add_skill_level = 1 }
+				}
+			}
+			add_doctrine_cost_reduction = { name = KAE_kahdahs_staff_college cost_reduction = 0.5 uses = 2 category = land_doctrine }
+		}
+	}
+
+	focus = {
+		id = KAE_kuat_licensing_bureau
+		icon = GFX_goal_generic_shipyard
+		x = 37
+		y = 12
+		cost = 8
+		search_filters = { FOCUS_FILTER_INDUSTRY }
+		prerequisite = { focus = KAE_mytaranor_mining_combine }
+		ai_will_do = {
+			factor = 10
+			modifier = {
+				factor = 0
+				has_country_flag = KAE_ai_trandoshan
+			}
+		}
+		completion_reward = {
+			random_owned_controlled_state = {
+				prioritize = { 144 }
+				limit = {
+					KAE_is_protectorate_state = yes
+					is_coastal = yes
+				}
+				add_extra_state_shared_building_slots = 3
+				add_building_construction = { type = dockyard level = 3 instant_build = yes }
+			}
+			random_owned_controlled_state = {
+				prioritize = { 153 }
+				limit = {
+					KAE_is_protectorate_state = yes
+					is_coastal = yes
+				}
+				add_extra_state_shared_building_slots = 2
+				add_building_construction = { type = dockyard level = 2 instant_build = yes }
+			}
+		}
+	}
+
+	focus = {
+		id = KAE_war_economy_of_the_sector
+		icon = GFX_goal_generic_factory3
+		x = 41
+		y = 12
+		cost = 8
+		search_filters = { FOCUS_FILTER_INDUSTRY }
+		prerequisite = { focus = KAE_mytaranor_mining_combine }
+		prerequisite = { focus = KAE_the_sienar_contract }
+		ai_will_do = {
+			factor = 10
+			modifier = {
+				factor = 0
+				has_country_flag = KAE_ai_trandoshan
+			}
+		}
+		completion_reward = {
+			random_owned_controlled_state = {
+				prioritize = { 145 }
+				limit = {
+					KAE_is_protectorate_state = yes
+				}
+				add_extra_state_shared_building_slots = 3
+				add_building_construction = { type = arms_factory level = 3 instant_build = yes }
+			}
+			random_owned_controlled_state = {
+				prioritize = { 142 }
+				limit = {
+					KAE_is_protectorate_state = yes
+				}
+				add_extra_state_shared_building_slots = 3
+				add_building_construction = { type = arms_factory level = 3 instant_build = yes }
+			}
+			random_owned_controlled_state = {
+				prioritize = { 143 }
+				limit = {
+					KAE_is_protectorate_state = yes
+				}
+				add_extra_state_shared_building_slots = 3
+				add_building_construction = { type = arms_factory level = 3 instant_build = yes }
+			}
+			add_tech_bonus = { name = KAE_war_economy_of_the_sector bonus = 0.5 uses = 3 category = industry }
+		}
+	}
+
+	focus = {
+		id = KAE_doctrine_of_the_ambush
+		icon = GFX_goal_kashyyyk_midnight_raids
+		x = 0
+		y = 13
+		cost = 8
+		search_filters = { FOCUS_FILTER_ARMY_XP }
+		prerequisite = { focus = KAE_apex_predators }
+		ai_will_do = {
+			factor = 10
+			modifier = {
+				factor = 0
+				has_country_flag = KAE_ai_human
+			}
+		}
+		completion_reward = {
+			add_doctrine_cost_reduction = { name = KAE_doctrine_of_the_ambush cost_reduction = 0.5 uses = 2 category = special_forces_doctrine }
+			army_experience = 50
+		}
+	}
+
+	focus = {
+		id = KAE_ronko_bists_trophy_hall
+		icon = GFX_goal_hunt_the_dark_lord
+		x = 4
+		y = 13
+		cost = 8
+		search_filters = { FOCUS_FILTER_ARMY_XP }
+		prerequisite = { focus = KAE_apex_predators }
+		ai_will_do = {
+			factor = 10
+			modifier = {
+				factor = 0
+				has_country_flag = KAE_ai_human
+			}
+		}
+		completion_reward = {
+			custom_effect_tooltip = KAE_ronko_tt
+			hidden_effect = {
+				if = {
+					limit = { has_character = KAE_ronko_bist }
+					KAE_ronko_bist = { add_skill_level = 2 }
+				}
+			}
+			custom_effect_tooltip = KAE_ronko_bists_trophy_hall_mod_tt
+			hidden_effect = {
+				add_to_variable = { KAE_T_army_attack_factor = 0.05 }
+				KAE_refresh_great_hunt = yes
+			}
+		}
+	}
+
+	focus = {
+		id = KAE_wookiee_logging_gangs
+		icon = GFX_goal_slave_labor
+		x = 7
+		y = 13
+		cost = 8
+		search_filters = { FOCUS_FILTER_INDUSTRY }
+		prerequisite = { focus = KAE_smelters_of_hsskor }
+		prerequisite = { focus = KAE_the_pelt_trade }
+		ai_will_do = {
+			factor = 10
+			modifier = {
+				factor = 0
+				has_country_flag = KAE_ai_human
+			}
+		}
+		completion_reward = {
+			random_owned_controlled_state = {
+				prioritize = { 141 }
+				limit = { KAE_is_protectorate_state = yes }
+				add_resource = { type = rubber amount = 24 }
+			}
+			add_tech_bonus = { name = KAE_wookiee_logging_gangs bonus = 1.0 uses = 2 category = construction_tech }
+		}
+	}
+
+	focus = {
+		id = KAE_put_the_wookiees_to_work
+		icon = GFX_goal_wookiee_rage
+		x = 11
+		y = 13
+		cost = 8
+		search_filters = { FOCUS_FILTER_INDUSTRY }
+		prerequisite = { focus = KAE_the_pelt_trade }
+		prerequisite = { focus = KAE_slave_auctions_of_hsskor }
+		ai_will_do = {
+			factor = 10
+			modifier = {
+				factor = 0
+				has_country_flag = KAE_ai_human
+			}
+		}
+		completion_reward = {
+			random_owned_controlled_state = {
+				prioritize = { 143 }
+				limit = {
+					KAE_is_protectorate_state = yes
+				}
+				add_extra_state_shared_building_slots = 3
+				add_building_construction = { type = industrial_complex level = 3 instant_build = yes }
+			}
+			custom_effect_tooltip = KAE_put_the_wookiees_to_work_mod_tt
+			hidden_effect = {
+				add_to_variable = { KAE_T_conscription_factor = -0.15 }
+				KAE_refresh_great_hunt = yes
+			}
+		}
+	}
+
+	focus = {
+		id = KAE_terror_of_the_hyperlanes
+		icon = GFX_goal_capital_ship_effort
+		x = 18
+		y = 13
+		cost = 8
+		search_filters = { FOCUS_FILTER_NAVY_XP }
+		prerequisite = { focus = KAE_fighters_of_the_hunt }
+		ai_will_do = {
+			factor = 10
+			modifier = {
+				factor = 0
+				has_country_flag = KAE_ai_human
+			}
+		}
+		completion_reward = {
+			custom_effect_tooltip = KAE_ships_dreadnought_class_4_tt
+			hidden_effect = {
+				if = {
+					limit = { has_dlc = "Man the Guns" }
+					KAE_prepare_ship_designs = yes
+					create_ship = {
+						type = ship_hull_cruiser_2
+						equipment_variant = "Dreadnought Class"
+						creator = KAE
+						amount = 4
+					}
+				}
+			}
+			custom_effect_tooltip = KAE_ships_gozanti_class_12_tt
+			hidden_effect = {
+				if = {
+					limit = { has_dlc = "Man the Guns" }
+					KAE_prepare_ship_designs = yes
+					create_ship = {
+						type = ship_hull_submarine_1
+						equipment_variant = "Gozanti-Class"
+						creator = KAE
+						amount = 12
+					}
+				}
+			}
+			add_tech_bonus = { name = KAE_terror_of_the_hyperlanes bonus = 1.0 uses = 2 category = ss_tech }
+			custom_effect_tooltip = KAE_terror_of_the_hyperlanes_mod_tt
+			hidden_effect = {
+				add_to_variable = { KAE_T_navy_submarine_attack_factor = 0.10 }
+				KAE_refresh_great_hunt = yes
+			}
+		}
+	}
+
+	focus = {
+		id = KAE_star_destroyer_assignment
+		icon = GFX_goal_generic_dreadnought_fleet
+		x = 26
+		y = 13
+		cost = 8
+		search_filters = { FOCUS_FILTER_NAVY_XP }
+		prerequisite = { focus = KAE_orbital_drydocks }
+		prerequisite = { focus = KAE_interdiction_cordon }
+		ai_will_do = {
+			factor = 10
+			modifier = {
+				factor = 0
+				has_country_flag = KAE_ai_trandoshan
+			}
+		}
+		completion_reward = {
+			custom_effect_tooltip = KAE_ships_victory_i_class_4_tt
+			hidden_effect = {
+				if = {
+					limit = { has_dlc = "Man the Guns" }
+					KAE_prepare_ship_designs = yes
+					create_ship = {
+						type = ship_hull_heavy_1
+						equipment_variant = "Victory I Class"
+						creator = KAE
+						amount = 4
+					}
+				}
+			}
+			add_tech_bonus = { name = KAE_star_destroyer_assignment bonus = 1.0 uses = 2 category = bb_tech }
+			custom_effect_tooltip = KAE_star_destroyer_assignment_mod_tt
+			hidden_effect = {
+				add_to_variable = { KAE_H_navy_org_factor = 0.10 }
+				KAE_refresh_administration = yes
+			}
+		}
+	}
+
+	focus = {
+		id = KAE_elite_of_the_mytaranor
+		icon = GFX_goal_stormtrooper_armor
+		x = 33
+		y = 13
+		cost = 8
+		search_filters = { FOCUS_FILTER_ARMY_XP }
+		prerequisite = { focus = KAE_kahdahs_staff_college }
+		ai_will_do = {
+			factor = 10
+			modifier = {
+				factor = 0
+				has_country_flag = KAE_ai_trandoshan
+			}
+		}
+		completion_reward = {
+			custom_effect_tooltip = KAE_elite_tt
+			hidden_effect = { set_technology = { KAE_elite_tech = 1 popup = no } }
+			custom_effect_tooltip = KAE_elite_limits_tt
+			hidden_effect = {
+				add_to_variable = { KAE_storm_bonus = 10 }
+				add_to_variable = { KAE_warchief_bonus = 1 }
+				KAE_update_division_limits = yes
+			}
+		}
+	}
+
+	focus = {
+		id = KAE_jewel_of_the_mid_rim
+		icon = GFX_goal_supply_empire
+		x = 37
+		y = 13
+		cost = 8
+		search_filters = { FOCUS_FILTER_INDUSTRY }
+		prerequisite = { focus = KAE_war_economy_of_the_sector }
+		mutually_exclusive = { focus = KAE_fortress_kashyyyk }
+		ai_will_do = {
+			factor = 10
+			modifier = {
+				factor = 0
+				has_country_flag = KAE_ai_trandoshan
+			}
+		}
+		completion_reward = {
+			random_owned_controlled_state = {
+				prioritize = { 141 }
+				limit = {
+					KAE_is_protectorate_state = yes
+				}
+				add_extra_state_shared_building_slots = 3
+				add_building_construction = { type = industrial_complex level = 3 instant_build = yes }
+			}
+			random_owned_controlled_state = {
+				prioritize = { 145 }
+				limit = {
+					KAE_is_protectorate_state = yes
+				}
+				add_extra_state_shared_building_slots = 3
+				add_building_construction = { type = industrial_complex level = 3 instant_build = yes }
+			}
+			random_owned_controlled_state = {
+				prioritize = { 153 }
+				limit = {
+					KAE_is_protectorate_state = yes
+				}
+				add_extra_state_shared_building_slots = 3
+				add_building_construction = { type = arms_factory level = 3 instant_build = yes }
+			}
+			random_owned_controlled_state = {
+				prioritize = { 144 }
+				limit = {
+					KAE_is_protectorate_state = yes
+				}
+				add_extra_state_shared_building_slots = 3
+				add_building_construction = { type = arms_factory level = 3 instant_build = yes }
+			}
+		}
+	}
+
+	focus = {
+		id = KAE_fortress_kashyyyk
+		icon = GFX_goal_fortress_gut
+		x = 45
+		y = 13
+		cost = 8
+		search_filters = { FOCUS_FILTER_MANPOWER }
+		prerequisite = { focus = KAE_war_economy_of_the_sector }
+		mutually_exclusive = { focus = KAE_jewel_of_the_mid_rim }
+		ai_will_do = {
+			factor = 10
+			modifier = {
+				factor = 0
+				has_country_flag = KAE_ai_trandoshan
+			}
+		}
+		completion_reward = {
+			hidden_effect = { KAE_ensure_stormtrooper_template = yes }
+			capital_scope = {
+				create_unit = {
+					division = "name = \"Stormtrooper Legion\" division_template = \"Stormtrooper Legion\" start_experience_factor = 0.3 start_equipment_factor = 1.0"
+					owner = KAE
+					count = 4
+				}
+			}
+			random_owned_controlled_state = {
+				prioritize = { 141 }
+				limit = { KAE_is_protectorate_state = yes }
+				add_building_construction = { type = anti_air_building level = 5 instant_build = yes }
+			}
+			every_owned_state = {
+				limit = {
+					KAE_is_protectorate_state = yes
+					is_controlled_by = ROOT
+					naval_base > 0
+				}
+				add_building_construction = {
+					type = coastal_bunker
+					level = 3
+					instant_build = yes
+					province = { all_provinces = yes limit_to_naval_base = yes }
+				}
+			}
+			random_owned_controlled_state = {
+				prioritize = { 142 }
+				limit = {
+					KAE_is_protectorate_state = yes
+				}
+				add_extra_state_shared_building_slots = 2
+				add_building_construction = { type = arms_factory level = 2 instant_build = yes }
+			}
+			random_owned_controlled_state = {
+				prioritize = { 143 }
+				limit = {
+					KAE_is_protectorate_state = yes
+				}
+				add_extra_state_shared_building_slots = 2
+				add_building_construction = { type = arms_factory level = 2 instant_build = yes }
+			}
+		}
+	}
+
+	focus = {
+		id = KAE_the_emperors_hunters
+		icon = GFX_goal_emperors_elite
+		x = 2
+		y = 14
+		cost = 5
+		search_filters = { FOCUS_FILTER_POLITICAL }
+		prerequisite = { focus = KAE_doctrine_of_the_ambush }
+		prerequisite = { focus = KAE_ronko_bists_trophy_hall }
+		ai_will_do = {
+			factor = 10
+			modifier = {
+				factor = 0
+				has_country_flag = KAE_ai_human
+			}
+		}
+		completion_reward = {
+			custom_effect_tooltip = KAE_the_emperors_hunters_mod_tt
+			hidden_effect = {
+				add_to_variable = { KAE_T_war_support_factor = 0.05 }
+				add_to_variable = { KAE_T_special_forces_defence_factor = 0.05 }
+				KAE_refresh_great_hunt = yes
+			}
+		}
+	}
+
+	focus = {
+		id = KAE_arsenal_of_the_great_hunt
+		icon = GFX_goal_generic_military_factory1
+		x = 9
+		y = 14
+		cost = 8
+		search_filters = { FOCUS_FILTER_INDUSTRY }
+		prerequisite = { focus = KAE_wookiee_logging_gangs }
+		prerequisite = { focus = KAE_put_the_wookiees_to_work }
+		ai_will_do = {
+			factor = 10
+			modifier = {
+				factor = 0
+				has_country_flag = KAE_ai_human
+			}
+		}
+		completion_reward = {
+			random_owned_controlled_state = {
+				prioritize = { 145 }
+				limit = {
+					KAE_is_protectorate_state = yes
+				}
+				add_extra_state_shared_building_slots = 3
+				add_building_construction = { type = arms_factory level = 3 instant_build = yes }
+			}
+			random_owned_controlled_state = {
+				prioritize = { 141 }
+				limit = {
+					KAE_is_protectorate_state = yes
+				}
+				add_extra_state_shared_building_slots = 2
+				add_building_construction = { type = arms_factory level = 2 instant_build = yes }
+			}
+			add_tech_bonus = { name = KAE_arsenal_of_the_great_hunt bonus = 0.5 uses = 3 category = industry }
+		}
+	}
+
+	focus = {
+		id = KAE_reserves_of_the_shadowlands
+		icon = GFX_goal_crystal_mining_worlds
+		x = 18
+		y = 14
+		cost = 8
+		search_filters = { FOCUS_FILTER_POLITICAL }
+		prerequisite = { focus = KAE_put_the_wookiees_to_work }
+		ai_will_do = {
+			factor = 10
+			modifier = {
+				factor = 0
+				has_country_flag = KAE_ai_human
+			}
+		}
+		completion_reward = {
+			custom_effect_tooltip = KAE_reserves_tt
+			hidden_effect = { set_country_flag = KAE_hunting_reserves_open }
+			random_owned_controlled_state = {
+				prioritize = { 142 }
+				limit = {
+					KAE_is_protectorate_state = yes
+				}
+				add_extra_state_shared_building_slots = 2
+				add_building_construction = { type = industrial_complex level = 2 instant_build = yes }
+			}
+			custom_effect_tooltip = KAE_reserves_of_the_shadowlands_mod_tt
+			hidden_effect = {
+				add_to_variable = { KAE_T_resistance_target_on_our_occupied_states = 0.10 }
+				KAE_refresh_great_hunt = yes
+			}
+		}
+	}
+
+	focus = {
+		id = KAE_the_wroshyr_market
+		icon = GFX_goal_befriend_empire
+		x = 35
+		y = 14
+		cost = 8
+		search_filters = { FOCUS_FILTER_INDUSTRY }
+		prerequisite = { focus = KAE_jewel_of_the_mid_rim }
+		ai_will_do = {
+			factor = 10
+			modifier = {
+				factor = 0
+				has_country_flag = KAE_ai_trandoshan
+			}
+		}
+		completion_reward = {
+			random_owned_controlled_state = {
+				prioritize = { 141 }
+				limit = {
+					KAE_is_protectorate_state = yes
+				}
+				add_extra_state_shared_building_slots = 3
+				add_building_construction = { type = industrial_complex level = 3 instant_build = yes }
+			}
+			random_owned_controlled_state = {
+				prioritize = { 145 }
+				limit = {
+					KAE_is_protectorate_state = yes
+				}
+				add_extra_state_shared_building_slots = 2
+				add_building_construction = { type = industrial_complex level = 2 instant_build = yes }
+			}
+			custom_effect_tooltip = KAE_the_wroshyr_market_mod_tt
+			hidden_effect = {
+				add_to_variable = { KAE_H_consumer_goods_factor = -0.10 }
+				KAE_refresh_administration = yes
+			}
+		}
+	}
+
+	focus = {
+		id = KAE_settlers_of_the_mid_rim
+		icon = GFX_goal_reconcile_with_humanity
+		x = 39
+		y = 14
+		cost = 5
+		search_filters = { FOCUS_FILTER_MANPOWER }
+		prerequisite = { focus = KAE_jewel_of_the_mid_rim }
+		ai_will_do = {
+			factor = 10
+			modifier = {
+				factor = 0
+				has_country_flag = KAE_ai_trandoshan
+			}
+		}
+		completion_reward = {
+			custom_effect_tooltip = KAE_settlers_of_the_mid_rim_mod_tt
+			hidden_effect = {
+				add_to_variable = { KAE_H_conscription = 0.02 }
+				add_to_variable = { KAE_H_stability_factor = 0.05 }
+				KAE_refresh_administration = yes
+			}
+		}
+	}
+
+	focus = {
+		id = KAE_guns_above_the_canopy
+		icon = GFX_goal_generic_bunker_giant_ass_gun
+		x = 43
+		y = 14
+		cost = 8
+		search_filters = { FOCUS_FILTER_AIR_XP }
+		prerequisite = { focus = KAE_fortress_kashyyyk }
+		ai_will_do = {
+			factor = 10
+			modifier = {
+				factor = 0
+				has_country_flag = KAE_ai_trandoshan
+			}
+		}
+		completion_reward = {
+			every_owned_state = {
+				limit = {
+					KAE_is_kashyyyk_city = yes
+					is_controlled_by = ROOT
+				}
+				add_building_construction = { type = anti_air_building level = 3 instant_build = yes }
+				add_building_construction = { type = radar_station level = 3 instant_build = yes }
+			}
+			add_tech_bonus = { name = KAE_guns_above_the_canopy bonus = 1.0 uses = 2 category = cat_anti_air }
+		}
+	}
+
+	focus = {
+		id = KAE_garrison_world
+		icon = GFX_goal_generic_stormtrooper_finest
+		x = 47
+		y = 14
+		cost = 5
+		search_filters = { FOCUS_FILTER_MANPOWER }
+		prerequisite = { focus = KAE_fortress_kashyyyk }
+		ai_will_do = {
+			factor = 10
+			modifier = {
+				factor = 0
+				has_country_flag = KAE_ai_trandoshan
+			}
+		}
+		completion_reward = {
+			hidden_effect = { KAE_ensure_palace_guard_template = yes }
+			capital_scope = {
+				create_unit = {
+					division = "name = \"Palace Guard\" division_template = \"Palace Guard\" start_experience_factor = 0.3 start_equipment_factor = 1.0"
+					owner = KAE
+					count = 4
+				}
+			}
+			custom_effect_tooltip = KAE_garrison_world_mod_tt
+			hidden_effect = {
+				add_to_variable = { KAE_H_army_core_defence_factor = 0.10 }
+				KAE_refresh_administration = yes
+			}
+		}
+	}
+
+	focus = {
+		id = KAE_hunt_for_the_fugitives
+		icon = GFX_goal_seek_out_cala_cruisers
+		x = 0
+		y = 15
+		cost = 8
+		search_filters = { FOCUS_FILTER_ARMY_XP }
+		prerequisite = { focus = KAE_the_emperors_hunters }
+		ai_will_do = {
+			factor = 10
+			modifier = {
+				factor = 0
+				has_country_flag = KAE_ai_human
+			}
+		}
+		completion_reward = {
+			custom_effect_tooltip = KAE_hunt_15_tt
+			hidden_effect = {
+				set_country_flag = KAE_hunt_zT6
+				KAE_update_wookiee_hunt = yes
+			}
+			army_experience = 50
+			custom_effect_tooltip = KAE_hunt_for_the_fugitives_mod_tt
+			hidden_effect = {
+				add_to_variable = { KAE_T_resistance_growth_on_our_occupied_states = -0.20 }
+				KAE_refresh_great_hunt = yes
+			}
+		}
+	}
+
+	focus = {
+		id = KAE_contracts_from_coruscant
+		icon = GFX_goal_emperors_appointee
+		x = 4
+		y = 15
+		cost = 5
+		search_filters = { FOCUS_FILTER_POLITICAL }
+		prerequisite = { focus = KAE_the_emperors_hunters }
+		ai_will_do = {
+			factor = 10
+			modifier = {
+				factor = 0
+				has_country_flag = KAE_ai_human
+			}
+		}
+		completion_reward = {
+			add_political_power = 150
+			custom_effect_tooltip = KAE_contracts_from_coruscant_mod_tt
+			hidden_effect = {
+				add_to_variable = { KAE_T_stability_factor = 0.05 }
+				KAE_refresh_great_hunt = yes
+			}
+		}
+	}
+
+	focus = {
+		id = KAE_mines_without_rest
+		icon = GFX_goal_kessel_miner
+		x = 6
+		y = 15
+		cost = 8
+		search_filters = { FOCUS_FILTER_INDUSTRY }
+		prerequisite = { focus = KAE_arsenal_of_the_great_hunt }
+		ai_will_do = {
+			factor = 10
+			modifier = {
+				factor = 0
+				has_country_flag = KAE_ai_human
+			}
+		}
+		completion_reward = {
+			random_owned_controlled_state = {
+				prioritize = { 143 }
+				limit = { KAE_is_protectorate_state = yes }
+				add_resource = { type = tungsten amount = 30 }
+			}
+			random_owned_controlled_state = {
+				prioritize = { 144 }
+				limit = { KAE_is_protectorate_state = yes }
+				add_resource = { type = aluminium amount = 20 }
+			}
+			custom_effect_tooltip = KAE_mines_without_rest_mod_tt
+			hidden_effect = {
+				add_to_variable = { KAE_T_resistance_target_on_our_occupied_states = 0.10 }
+				KAE_refresh_great_hunt = yes
+			}
+		}
+	}
+
+	focus = {
+		id = KAE_forced_labor_foundries
+		icon = GFX_goal_generic_factory3
+		x = 9
+		y = 15
+		cost = 8
+		search_filters = { FOCUS_FILTER_INDUSTRY }
+		prerequisite = { focus = KAE_arsenal_of_the_great_hunt }
+		ai_will_do = {
+			factor = 10
+			modifier = {
+				factor = 0
+				has_country_flag = KAE_ai_human
+			}
+		}
+		completion_reward = {
+			custom_effect_tooltip = KAE_forced_labor_foundries_mod_tt
+			hidden_effect = {
+				add_to_variable = { KAE_T_industrial_capacity_factory = 0.15 }
+				add_to_variable = { KAE_T_production_factory_max_efficiency_factor = 0.10 }
+				add_to_variable = { KAE_T_conscription_factor = -0.15 }
+				KAE_refresh_great_hunt = yes
+			}
+		}
+	}
+
+	focus = {
+		id = KAE_trophies_for_the_core_worlds
+		icon = GFX_goal_supply_empire
+		x = 12
+		y = 15
+		cost = 8
+		search_filters = { FOCUS_FILTER_POLITICAL }
+		prerequisite = { focus = KAE_arsenal_of_the_great_hunt }
+		ai_will_do = {
+			factor = 10
+			modifier = {
+				factor = 0
+				has_country_flag = KAE_ai_human
+			}
+		}
+		completion_reward = {
+			add_political_power = 150
+			if = {
+				limit = { country_exists = EMP }
+				reverse_add_opinion_modifier = {
+					target = EMP
+					modifier = KAE_trophies_for_the_core
+				}
+			}
+			custom_effect_tooltip = KAE_trophies_for_the_core_worlds_mod_tt
+			hidden_effect = {
+				add_to_variable = { KAE_T_army_org_factor = 0.05 }
+				KAE_refresh_great_hunt = yes
+			}
+		}
+	}
+
+	focus = {
+		id = KAE_licensed_hunters
+		icon = GFX_goal_bounty_hunters
+		x = 16
+		y = 15
+		cost = 8
+		search_filters = { FOCUS_FILTER_POLITICAL }
+		prerequisite = { focus = KAE_reserves_of_the_shadowlands }
+		ai_will_do = {
+			factor = 10
+			modifier = {
+				factor = 0
+				has_country_flag = KAE_ai_human
+			}
+		}
+		completion_reward = {
+			custom_effect_tooltip = KAE_licences_tt
+			hidden_effect = { set_country_flag = KAE_hunting_licences_open }
+			custom_effect_tooltip = KAE_licensed_hunters_mod_tt
+			hidden_effect = {
+				add_to_variable = { KAE_T_political_power_factor = 0.10 }
+				KAE_refresh_great_hunt = yes
+			}
+		}
+	}
+
+	focus = {
+		id = KAE_lodges_among_the_wroshyr
+		icon = GFX_goal_generic_infrastructure_effort
+		x = 20
+		y = 15
+		cost = 8
+		search_filters = { FOCUS_FILTER_INDUSTRY }
+		prerequisite = { focus = KAE_reserves_of_the_shadowlands }
+		ai_will_do = {
+			factor = 10
+			modifier = {
+				factor = 0
+				has_country_flag = KAE_ai_human
+			}
+		}
+		completion_reward = {
+			random_owned_controlled_state = {
+				prioritize = { 144 }
+				limit = {
+					KAE_is_protectorate_state = yes
+				}
+				add_extra_state_shared_building_slots = 3
+				add_building_construction = { type = industrial_complex level = 3 instant_build = yes }
+			}
+			every_owned_state = {
+				limit = {
+					is_controlled_by = ROOT
+					state = 1
+				}
+				add_building_construction = { type = infrastructure level = 1 instant_build = yes }
+			}
+		}
+	}
+
+	focus = {
+		id = KAE_capital_of_the_sector
+		icon = GFX_goal_establish_research_division
+		x = 37
+		y = 15
+		cost = 8
+		search_filters = { FOCUS_FILTER_RESEARCH }
+		prerequisite = { focus = KAE_the_wroshyr_market }
+		prerequisite = { focus = KAE_settlers_of_the_mid_rim }
+		ai_will_do = {
+			factor = 10
+			modifier = {
+				factor = 0
+				has_country_flag = KAE_ai_trandoshan
+			}
+		}
+		completion_reward = {
+			add_research_slot = 1
+			custom_effect_tooltip = KAE_capital_of_the_sector_mod_tt
+			hidden_effect = {
+				add_to_variable = { KAE_H_political_power_factor = 0.10 }
+				KAE_refresh_administration = yes
+			}
+		}
+	}
+
+	focus = {
+		id = KAE_citadel_of_the_mytaranor
+		icon = GFX_goal_generic_big_forts
+		x = 45
+		y = 15
+		cost = 8
+		search_filters = { FOCUS_FILTER_INDUSTRY }
+		prerequisite = { focus = KAE_guns_above_the_canopy }
+		prerequisite = { focus = KAE_garrison_world }
+		ai_will_do = {
+			factor = 10
+			modifier = {
+				factor = 0
+				has_country_flag = KAE_ai_trandoshan
+			}
+		}
+		completion_reward = {
+			if = {
+				limit = { owns_state = 141 controls_state = 141 }
+				141 = { add_building_construction = { type = bunker level = 5 province = 1235 instant_build = yes } }
+			}
+			if = {
+				limit = { owns_state = 142 controls_state = 142 }
+				142 = { add_building_construction = { type = bunker level = 5 province = 1295 instant_build = yes } }
+			}
+			if = {
+				limit = { owns_state = 143 controls_state = 143 }
+				143 = { add_building_construction = { type = bunker level = 5 province = 300 instant_build = yes } }
+			}
+			if = {
+				limit = { owns_state = 144 controls_state = 144 }
+				144 = { add_building_construction = { type = bunker level = 5 province = 1252 instant_build = yes } }
+			}
+			if = {
+				limit = { owns_state = 145 controls_state = 145 }
+				145 = { add_building_construction = { type = bunker level = 5 province = 1251 instant_build = yes } }
+			}
+			custom_effect_tooltip = KAE_citadel_of_the_mytaranor_mod_tt
+			hidden_effect = {
+				add_to_variable = { KAE_H_max_dig_in_factor = 0.10 }
+				KAE_refresh_administration = yes
+			}
+		}
+	}
+
+	focus = {
+		id = KAE_masters_of_the_sector
+		icon = GFX_goal_tib_army_of_governors
+		x = 2
+		y = 16
+		cost = 8
+		search_filters = { FOCUS_FILTER_POLITICAL }
+		prerequisite = { focus = KAE_hunt_for_the_fugitives }
+		prerequisite = { focus = KAE_contracts_from_coruscant }
+		ai_will_do = {
+			factor = 10
+			modifier = {
+				factor = 0
+				has_country_flag = KAE_ai_human
+			}
+		}
+		completion_reward = {
+			if = {
+				limit = { is_subject = yes }
+				add_autonomy_ratio = {
+					value = 0.3
+					localization = KAE_masters_of_the_sector
+				}
+			}
+			random_owned_controlled_state = {
+				prioritize = { 143 }
+				limit = {
+					KAE_is_protectorate_state = yes
+				}
+				add_extra_state_shared_building_slots = 2
+				add_building_construction = { type = industrial_complex level = 2 instant_build = yes }
+			}
+			random_owned_controlled_state = {
+				prioritize = { 141 }
+				limit = {
+					KAE_is_protectorate_state = yes
+				}
+				add_extra_state_shared_building_slots = 2
+				add_building_construction = { type = arms_factory level = 2 instant_build = yes }
+			}
+		}
+	}
+
+	focus = {
+		id = KAE_yards_built_in_chains
+		icon = GFX_goal_shipyard_rothana
+		x = 7
+		y = 16
+		cost = 8
+		search_filters = { FOCUS_FILTER_INDUSTRY }
+		prerequisite = { focus = KAE_mines_without_rest }
+		prerequisite = { focus = KAE_forced_labor_foundries }
+		ai_will_do = {
+			factor = 10
+			modifier = {
+				factor = 0
+				has_country_flag = KAE_ai_human
+			}
+		}
+		completion_reward = {
+			random_owned_controlled_state = {
+				prioritize = { 142 }
+				limit = {
+					KAE_is_protectorate_state = yes
+					is_coastal = yes
+				}
+				add_extra_state_shared_building_slots = 3
+				add_building_construction = { type = dockyard level = 3 instant_build = yes }
+			}
+			custom_effect_tooltip = KAE_yards_built_in_chains_mod_tt
+			hidden_effect = {
+				add_to_variable = { KAE_T_industrial_capacity_dockyard = 0.10 }
+				KAE_refresh_great_hunt = yes
+			}
+		}
+	}
+
+	focus = {
+		id = KAE_ledger_of_life_debts
+		icon = GFX_goal_imperial_officer_datapad
+		x = 11
+		y = 16
+		cost = 8
+		search_filters = { FOCUS_FILTER_RESEARCH }
+		prerequisite = { focus = KAE_forced_labor_foundries }
+		prerequisite = { focus = KAE_trophies_for_the_core_worlds }
+		ai_will_do = {
+			factor = 10
+			modifier = {
+				factor = 0
+				has_country_flag = KAE_ai_human
+			}
+		}
+		completion_reward = {
+			add_tech_bonus = { name = KAE_ledger_of_life_debts bonus = 0.5 uses = 3 category = industry }
+			custom_effect_tooltip = KAE_ledger_of_life_debts_mod_tt
+			hidden_effect = {
+				add_to_variable = { KAE_T_research_speed_factor = 0.05 }
+				KAE_refresh_great_hunt = yes
+			}
+		}
+	}
+
+	focus = {
+		id = KAE_worthy_prey
+		icon = GFX_goal_kashyyyk_midnight_raids
+		x = 18
+		y = 16
+		cost = 8
+		search_filters = { FOCUS_FILTER_ARMY_XP }
+		prerequisite = { focus = KAE_licensed_hunters }
+		prerequisite = { focus = KAE_lodges_among_the_wroshyr }
+		ai_will_do = {
+			factor = 10
+			modifier = {
+				factor = 0
+				has_country_flag = KAE_ai_human
+			}
+		}
+		completion_reward = {
+			custom_effect_tooltip = KAE_worthy_prey_tt
+			hidden_effect = { set_technology = { KAE_worthy_prey_tech = 1 popup = no } }
+			add_doctrine_cost_reduction = { name = KAE_worthy_prey cost_reduction = 0.5 uses = 2 category = land_doctrine }
+			army_experience = 50
+		}
+	}
+
+	focus = {
+		id = KAE_the_model_sector
+		icon = GFX_goal_industry_empire_logo
+		x = 41
+		y = 16
+		cost = 8
+		search_filters = { FOCUS_FILTER_POLITICAL }
+		prerequisite = { focus = KAE_capital_of_the_sector focus = KAE_citadel_of_the_mytaranor }
+		ai_will_do = {
+			factor = 10
+			modifier = {
+				factor = 0
+				has_country_flag = KAE_ai_trandoshan
+			}
+		}
+		completion_reward = {
+			custom_effect_tooltip = KAE_the_model_sector_mod_tt
+			hidden_effect = {
+				add_to_variable = { KAE_H_stability_factor = 0.10 }
+				KAE_refresh_administration = yes
+			}
+		}
+	}
+
+	focus = {
+		id = KAE_the_eternal_hunt
+		icon = GFX_goal_kerritharr_kashyyyk
+		x = 9
+		y = 17
+		cost = 8
+		search_filters = { FOCUS_FILTER_POLITICAL }
+		prerequisite = { focus = KAE_masters_of_the_sector }
+		prerequisite = { focus = KAE_yards_built_in_chains }
+		prerequisite = { focus = KAE_ledger_of_life_debts }
+		ai_will_do = {
+			factor = 10
+			modifier = {
+				factor = 0
+				has_country_flag = KAE_ai_human
+			}
+		}
+		completion_reward = {
+			add_ideas = KAE_eternal_hunt
+		}
+	}
+
+	focus = {
+		id = KAE_the_grand_safari
+		icon = GFX_goal_kashyyyk_galaxy
+		x = 18
+		y = 17
+		cost = 8
+		search_filters = { FOCUS_FILTER_POLITICAL }
+		prerequisite = { focus = KAE_worthy_prey }
+		ai_will_do = {
+			factor = 10
+			modifier = {
+				factor = 0
+				has_country_flag = KAE_ai_human
+			}
+		}
+		completion_reward = {
+			custom_effect_tooltip = KAE_the_grand_safari_mod_tt
+			hidden_effect = {
+				add_to_variable = { KAE_T_consumer_goods_factor = -0.10 }
+				add_to_variable = { KAE_T_war_support_factor = 0.10 }
+				KAE_refresh_great_hunt = yes
+			}
+		}
+	}
+
+	focus = {
+		id = KAE_bastion_of_the_new_order
+		icon = GFX_goal_new_sith_empire
+		x = 41
+		y = 17
+		cost = 8
+		search_filters = { FOCUS_FILTER_POLITICAL }
+		prerequisite = { focus = KAE_the_model_sector }
+		ai_will_do = {
+			factor = 10
+			modifier = {
+				factor = 0
+				has_country_flag = KAE_ai_trandoshan
+			}
+		}
+		completion_reward = {
+			add_ideas = KAE_bastion_of_the_new_order
+		}
+	}
+}
