@@ -249,6 +249,7 @@ leader_traits = {
 		
 		gain_xp = {
 			has_trait = emp_admiral
+			NOT = { has_id = 4 } # Blitzer Harrsk nao vira Grande Almirante
 		}
 		cost = 4000
 		
@@ -313,19 +314,6 @@ leader_traits = {
 							navy = { 
 								large = "gfx/leaders/ORA/Natasi_Daala_grandadmiral.png"
 								small = "gfx/interface/ideas/ORA/Minister_Daala_grandadmiral.png"
-							}	
-						}
-					}
-				}
-				if = {
-					limit = {
-						has_id = 4
-					}
-					EMP_blitzer_hassk = {
-						set_portraits = {
-							navy = { 
-								large = "gfx/leaders/EMP/Blitzer_Harssk_Grand.png"
-								small = "gfx/interface/ideas/EMP/Minister_Harssk2.png"
 							}	
 						}
 					}

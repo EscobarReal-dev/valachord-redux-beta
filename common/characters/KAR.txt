@@ -60,7 +60,7 @@ characters = {
 		portraits = {
 			civilian = {
 				large = "gfx/leaders/KAR/Kerrithrarr.png"
-				small = "gfx/interface/ideas/KAR/Minister_Kerrithrarr.png"
+				small = "gfx/interface/ideas/KAR/Minister_kerrithrarr_novo.png"
 			}
 		}
 	}

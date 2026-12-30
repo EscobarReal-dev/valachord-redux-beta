@@ -2925,7 +2925,7 @@ country_event = {
 			character = KOT_rahm_kota
 			civilian = {
 				large = "gfx/leaders/KOT/kota_blind.png"
-				small = "gfx/interface/ideas/KOT/Minister_Rahm_Kota.png"
+				small = "gfx/interface/ideas/KOT/Minister_Kota_blind_novo.png"
 			}
 		}
 		custom_effect_tooltip = KOT_operation_lightfall_total_failures_tt

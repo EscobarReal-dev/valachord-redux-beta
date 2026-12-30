@@ -11,3 +11,131 @@ ORA_send_tarkin_to_empire = {
 		}
 	}
 }
+
+# Comandantes de cada lado: saem quando a ORA escolhe outro. Jerec, Sariss e Boc ficam de fora de proposito.
+ORA_retire_zsinj_officers = {
+	if = {
+		limit = { has_character = ORA_apwar_trigit }
+		if = {
+			limit = { has_idea = ORA_apwar_trigit_advisor }
+			deactivate_advisor = ORA_apwar_trigit_advisor
+		}
+		retire_character = ORA_apwar_trigit
+	}
+	if = {
+		limit = { has_character = ORA_zurel_darillian }
+		retire_character = ORA_zurel_darillian
+	}
+	if = {
+		limit = { has_character = ORA_melvar }
+		if = {
+			limit = { has_idea = ORA_melvar_advisor }
+			deactivate_advisor = ORA_melvar_advisor
+		}
+		retire_character = ORA_melvar
+	}
+	if = {
+		limit = { has_character = ORA_radaf_netbers }
+		if = {
+			limit = { has_idea = ORA_radaf_netbers_advisor }
+			deactivate_advisor = ORA_radaf_netbers_advisor
+		}
+		retire_character = ORA_radaf_netbers
+	}
+	if = {
+		limit = { has_character = ORA_ulric_tagge }
+		retire_character = ORA_ulric_tagge
+	}
+}
+ORA_retire_eriadu_officers = {
+	if = {
+		limit = { has_character = ORA_sander_delvardus }
+		if = {
+			limit = { has_idea = ORA_sander_delvardus_advisor }
+			deactivate_advisor = ORA_sander_delvardus_advisor
+		}
+		retire_character = ORA_sander_delvardus
+	}
+	if = {
+		limit = { has_character = ORA_ivan_cronus }
+		retire_character = ORA_ivan_cronus
+	}
+	if = {
+		limit = { has_character = ORA_natasi_daala }
+		if = {
+			limit = { has_idea = ORA_natasi_daala_advisor }
+			deactivate_advisor = ORA_natasi_daala_advisor
+		}
+		retire_character = ORA_natasi_daala
+	}
+	if = {
+		limit = { has_character = ORA_kohl_seerdon }
+		retire_character = ORA_kohl_seerdon
+	}
+	if = {
+		limit = { has_character = ORA_lobax_resuun }
+		retire_character = ORA_lobax_resuun
+	}
+	if = {
+		limit = { has_character = ORA_shea_hublin }
+		if = {
+			limit = { has_idea = ORA_shea_hublin_advisor }
+			deactivate_advisor = ORA_shea_hublin_advisor
+		}
+		retire_character = ORA_shea_hublin
+	}
+	if = {
+		limit = { has_character = ORA_adrick }
+		retire_character = ORA_adrick
+	}
+	if = {
+		limit = { has_character = ORA_octavion_sorin }
+		if = {
+			limit = { has_idea = ORA_octavion_sorin_advisor }
+			deactivate_advisor = ORA_octavion_sorin_advisor
+		}
+		retire_character = ORA_octavion_sorin
+	}
+}
+ORA_retire_pentastar_officers = {
+	if = {
+		limit = { has_character = ORA_ardus_kaine }
+		if = {
+			limit = { has_idea = ORA_ardus_kaine_advisor }
+			deactivate_advisor = ORA_ardus_kaine_advisor
+		}
+		retire_character = ORA_ardus_kaine
+	}
+	if = {
+		limit = { has_character = ORA_octavian_grant }
+		if = {
+			limit = { has_idea = ORA_octavian_grant_advisor }
+			deactivate_advisor = ORA_octavian_grant_advisor
+		}
+		retire_character = ORA_octavian_grant
+	}
+	if = {
+		limit = { has_character = ORA_ib_dekeet }
+		if = {
+			limit = { has_idea = ORA_ib_dekeet_advisor }
+			deactivate_advisor = ORA_ib_dekeet_advisor
+		}
+		retire_character = ORA_ib_dekeet
+	}
+	if = {
+		limit = { has_character = ORA_noda }
+		retire_character = ORA_noda
+	}
+	if = {
+		limit = { has_character = ORA_brazack }
+		retire_character = ORA_brazack
+	}
+	if = {
+		limit = { has_character = ORA_brendol_hux }
+		if = {
+			limit = { has_idea = ORA_brendol_hux_advisor }
+			deactivate_advisor = ORA_brendol_hux_advisor
+		}
+		retire_character = ORA_brendol_hux
+	}
+}

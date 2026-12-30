@@ -31,7 +31,7 @@ characters = {
 		portraits = {
 			army = {
 				large = "gfx/leaders/EMP/Generic_Imperial_2.png"
-				small = "gfx/interface/ideas/KAM/Minister_Arlan.png"
+				small = "gfx/interface/ideas/KAM/Minister_corvin_halst_novo.png"
 			}
 		}
 		field_marshal = {
@@ -49,7 +49,7 @@ characters = {
 		portraits = {
 			army = {
 				large = "gfx/leaders/EMP/Generic_Imperial_Female_1.png"
-				small = "gfx/interface/ideas/KAM/Minister_Clairo.png"
+				small = "gfx/interface/ideas/KAM/Minister_edda_morvane_novo.png"
 			}
 		}
 		corps_commander = {

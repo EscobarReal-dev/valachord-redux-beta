@@ -456,38 +456,6 @@ characters = {
 		}
 	}
 	
-	EMP_blitzer_hassk = {
-		name = "Blitzer Harrsk"
-		navy_leader = {
-			traits = { superior_tactician battleship_adherent ironside navy_career_officer emp_captain }
-			skill = 3
-			attack_skill = 3
-			defense_skill = 2
-			maneuvering_skill = 2
-			coordination_skill = 3
-		}
-		advisor = {
-			slot = navy_chief
-			idea_token = EMP_blitzer_hassk_advisor
-			ledger = navy
-			cost = 150
-				allowed = {
-					original_tag = EMP
-				}
-				traits = {
-					navy_amphibious_assault_2
-				}
-				ai_will_do = {
-					factor = 1.000
-				}
-		}
-		portraits = {
-			navy = {
-				small = "gfx/interface/ideas/EMP/Minister_Harssk1.png"
-				large = "gfx/leaders/EMP/Blitzer_Harssk.png"
-			}
-		}
-	}
 
 	EMP_treuten_teradoc = {
 		name = "Treuten Teradoc"
@@ -522,38 +490,6 @@ characters = {
 		}
 	}
 
-	EMP_octavian_grant = {
-		name = "Octavian Grant"
-		navy_leader = {
-			traits = { fleet_protector ironside safety_first craven emp_grand_admiral }
-			skill = 4
-			attack_skill = 3
-			defense_skill = 2
-			maneuvering_skill = 2
-			coordination_skill = 3
-		}
-		advisor = {
-			slot = navy_chief
-			idea_token = EMP_octavian_grant_advisor
-			ledger = navy
-			cost = 150
-				allowed = {
-					original_tag = EMP
-				}
-				traits = {
-					navy_chief_decisive_battle_3
-				}
-				ai_will_do = {
-					factor = 1.000
-				}
-		}
-		portraits = {
-			navy = {
-				small = "gfx/interface/ideas/EMP/Minister_Octavian.png"
-				large = "gfx/leaders/EMP/Octavian_Grant.png"
-			}
-		}
-	}
 	
 	EMP_rae_sloane = {
 		name = "Rae Sloane"
@@ -1102,23 +1038,6 @@ characters = {
 		}
 	}
 	
-	EMP_brendol_hux = {
-		name = "Brendol Hux"
-		corps_commander = {
-			traits = { tarkinist_officer }
-			skill = 1
-			attack_skill = 1
-			defense_skill = 1
-			planning_skill = 1
-			logistics_skill = 1
-		}
-		portraits = {
-			navy = {
-				large = "gfx/leaders/EMP/Brendol_Hux.png"
-				small = "gfx/interface/ideas/EMP/Minister_Hux.png"
-			}
-		}
-	}
 	
 	EMP_grand_inquisitor = {
 		name = "Grand Inquisitor"

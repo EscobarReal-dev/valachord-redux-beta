@@ -27,7 +27,7 @@ characters={
 		portraits = {
 			navy = {
 				large = "gfx/leaders/HAP/Astarta.png"
-				small = "gfx/interface/ideas/HAP/Minister_Astarta.png"
+				small = "gfx/interface/ideas/HAP/Minister_astarta_novo.png"
 			}
 		}
 	}
@@ -45,7 +45,7 @@ characters={
 		portraits = {
 			army = {
 				large = "gfx/leaders/HAP/yliri_requud.png"
-				small = "gfx/interface/ideas/HAP/Minister_Astarta.png"
+				small = "gfx/interface/ideas/HAP/Minister_yliri_requud_novo.png"
 			}
 		}
 	}
@@ -81,7 +81,7 @@ characters={
 		portraits = {
 			navy = {
 				large = "gfx/leaders/HAP/Mirana_Galney.png"
-				small = "gfx/interface/ideas/HAP/Minister_Mirana.png"
+				small = "gfx/interface/ideas/HAP/Minister_mirana_galney_novo.png"
 			}
 		}
 	}

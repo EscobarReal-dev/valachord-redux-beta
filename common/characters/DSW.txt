@@ -12,7 +12,7 @@ characters = {
 		portraits = {
 			navy = {
 				large = "gfx/leaders/DSW/BooseLuck5.png"
-				small = "gfx/interface/ideas/Bounty_Hunters/Minister_Boba.png"
+				small = "gfx/interface/ideas/DSW/Minister_boose_luck_novo.png"
 			}
 		}
 	}

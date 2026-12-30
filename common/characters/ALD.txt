@@ -726,7 +726,7 @@ characters = {
 		portraits = {
 			army = {
 				large = "gfx/leaders/REB/Gial_Ackbar.png"
-				small = "gfx/interface/ideas/ALD/Minister_Ackbar.png"
+				small = "gfx/interface/ideas/ALD/Minister_gial_ackbar_novo.png"
 			}
 		}
 	}

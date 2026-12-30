@@ -95,7 +95,7 @@ characters = {
 		portraits = {
 			navy = {
 				large = "gfx/leaders/MON/Generic_Mon_Calamari_1.png"
-				small = "gfx/interface/ideas/Minister_Generic_Calamari_1.png"
+				small = "gfx/interface/ideas/MNR/Minister_verrack_novo.png"
 			}
 		}
 		navy_leader = {
@@ -112,7 +112,7 @@ characters = {
 		portraits = {
 			navy = {
 				large = "gfx/leaders/MON/Generic_Mon_Calamari_2.png"
-				small = "gfx/interface/ideas/Minister_Generic_Calamari_2.png"
+				small = "gfx/interface/ideas/MNR/Minister_perit_novo.png"
 			}
 		}
 		navy_leader = {
@@ -129,7 +129,7 @@ characters = {
 		portraits = {
 			navy = {
 				large = "gfx/leaders/MON/Generic_Mon_Calamari_3.png"
-				small = "gfx/interface/ideas/Minister_Generic_Calamari_3.png"
+				small = "gfx/interface/ideas/MNR/Minister_onoma_novo.png"
 			}
 		}
 		navy_leader = {

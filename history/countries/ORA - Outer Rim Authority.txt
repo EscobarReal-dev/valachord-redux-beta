@@ -141,16 +141,33 @@ recruit_character = ORA_josef_grunger
 recruit_character = ORA_tarnyll_arodeen
 recruit_character = ORA_zel_johans
 recruit_character = ORA_hurst_romodi
-# recebem a patente de general nos focos High Inquisitor e Tarkin's Officers
+# recebem a patente de general no foco High Inquisitor
 recruit_character = ORA_jerec
 recruit_character = ORA_sariss
 recruit_character = ORA_boc_aseca
+# saem quando a ORA escolhe outro lado (zz_ORA_tarkin_effects.txt)
+# Pentastar
+recruit_character = ORA_octavian_grant
+recruit_character = ORA_ib_dekeet
+recruit_character = ORA_noda
+recruit_character = ORA_brazack
+recruit_character = ORA_brendol_hux
+# Zsinj (a Lanu Pasiq vira general no foco An Inquisitor Without a Master)
+recruit_character = ORA_apwar_trigit
+recruit_character = ORA_zurel_darillian
+recruit_character = ORA_melvar
+recruit_character = ORA_radaf_netbers
+recruit_character = ORA_ulric_tagge
+recruit_character = ORA_lanu_pasiq
+# Eriadu
 recruit_character = ORA_kohl_seerdon
 recruit_character = ORA_ivan_cronus
-# caminho do Zsinj
-recruit_character = ORA_tyber_zann
-recruit_character = ORA_urai_fen
-recruit_character = ORA_silri
+recruit_character = ORA_lobax_resuun
+recruit_character = ORA_shea_hublin
+recruit_character = ORA_adrick
+recruit_character = ORA_octavion_sorin
+# neutro
+recruit_character = ORA_blitzer_harrsk
 
 #advisors
 recruit_character = ORA_imp22

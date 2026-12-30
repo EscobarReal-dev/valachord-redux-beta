@@ -192,6 +192,7 @@ country_event = {
 		name = ora_tarkin.7.a
 		custom_effect_tooltip = ORA_delvardus_leads_tt
 		custom_effect_tooltip = ORA_eriadu_capital_tt
+		custom_effect_tooltip = ORA_pentastar_all_leave_tt
 		hidden_effect = {
 			if = {
 				limit = { has_idea = ORA_sander_delvardus_advisor }
@@ -207,6 +208,8 @@ country_event = {
 					traits = { ORA_delvardus_successor }
 				}
 			}
+			# so depois que o Delvardus assume: o Kaine pode ser o lider ate aqui
+			ORA_retire_pentastar_officers = yes
 			# Eriadu comeca com o Imperio: ele entrega o planeta e a capital muda
 			if = {
 				limit = {
