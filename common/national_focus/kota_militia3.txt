@@ -2076,9 +2076,11 @@ focus_tree = {
 		x = 0
 		y = 14
 		cost = 10
-		search_filters = { FOCUS_FILTER_STABILITY }
+		search_filters = { FOCUS_FILTER_STABILITY FOCUS_FILTER_RESEARCH }
 
 		completion_reward = {
+			set_country_flag = KOT_bastion_research_received
+			add_research_slot = 1
 			if = {
 				limit = {
 					has_completed_focus = kot_remnants_of_republic
@@ -2656,6 +2658,8 @@ focus_tree = {
 
 		completion_reward = {
 			air_experience = 50
+			set_country_flag = KOT_raid_research_received
+			add_research_slot = 1
 			add_tech_bonus = {
 				name = kot_second_steergard_raid
 				bonus = 1.0

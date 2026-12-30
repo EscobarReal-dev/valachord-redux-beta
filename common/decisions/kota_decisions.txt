@@ -1831,4 +1831,38 @@ KOT_fleet_reinforcements = {
 			hidden_effect = { KOT_xwing_delivery = yes }
 		}
 	}
+	KOT_reinforce_raid_research = {
+		icon = generic_research
+		fire_only_once = yes
+		cost = 0
+		visible = {
+			has_completed_focus = kot_second_steergard_raid
+			NOT = { has_country_flag = KOT_raid_research_received }
+		}
+		ai_will_do = { factor = 100 }
+		complete_effect = {
+			set_country_flag = KOT_raid_research_received
+			add_research_slot = 1
+			add_tech_bonus = {
+				name = kot_second_steergard_raid
+				bonus = 1.0
+				uses = 2
+				category = light_fighter
+			}
+		}
+	}
+	KOT_reinforce_bastion_research = {
+		icon = generic_research
+		fire_only_once = yes
+		cost = 0
+		visible = {
+			has_completed_focus = kot_final_bastion_of_republic
+			NOT = { has_country_flag = KOT_bastion_research_received }
+		}
+		ai_will_do = { factor = 100 }
+		complete_effect = {
+			set_country_flag = KOT_bastion_research_received
+			add_research_slot = 1
+		}
+	}
 }
