@@ -1,6 +1,4 @@
 kar_military_shattered = {
-    icon = GFX_idea_unknown
-    enable = { always = yes }
     #remove_trigger = {}
     defense = -0.2
     weekly_manpower = 100
