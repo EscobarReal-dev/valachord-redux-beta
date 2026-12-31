@@ -1159,7 +1159,7 @@ characters = {
 				}
 		}
 		portraits = {
-			navy = {
+			army = {
 				large = "gfx/leaders/EMP/Kan_named_Char.png"
 				small = "gfx/interface/ideas/EMP/Minister_Finguh.png"
 			}
