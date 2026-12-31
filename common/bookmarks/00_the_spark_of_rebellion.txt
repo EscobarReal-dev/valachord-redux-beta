@@ -49,19 +49,6 @@ bookmarks = {
 				kot_second_battle_of_kamino
 			}
 		}
-		"ORA" = {
-			history = "ORA_SPARK_OF_REBELLION_DESC"
-			focuses = {
-				ORA_eriadu_authority
-				ORA_pentastar_alignment
-				ORA_zsinj_empire
-			}
-			ideas = {
-				alien_population
-				#oath_reaffirmed	# this idea doesnt exist - sprinkles
-				imperial_insignia_removed
-			}
-		}
 		"MDP" = {
 			history = "MDP_SPARK_OF_REBELLION_DESC"
 			focuses = {
@@ -102,6 +89,19 @@ bookmarks = {
 				CRD_mend_broken_spirits
 			}
 		}		
+		"ORA" = {
+			history = "ORA_SPARK_OF_REBELLION_DESC"
+			focuses = {
+				ORA_eriadu_authority
+				ORA_pentastar_alignment
+				ORA_zsinj_empire
+			}
+			ideas = {
+				alien_population
+				#oath_reaffirmed	# this idea doesnt exist - sprinkles
+				imperial_insignia_removed
+			}
+		}
 		
 		"---"={
 			history = "OTHER_SPARK_OF_REBELLION_DESC"
@@ -139,46 +139,6 @@ bookmarks = {
 				PAR_seize_holy_city
 			}
 		}		
-		"MON" = {
-			minor = yes
-			history = "MON_SPARK_OF_REBELLION_DESC"
-			focuses = {
-				MON_jewel_in_chains
-				MON_shipyard_quotas
-				MON_hunt_the_knights
-			}
-			ideas = {
-				MON_mon_calamari_shipbuilding
-				alien_population
-			}
-		}
-		"KAR" = {
-			minor = yes
-			history = "KAR_SPARK_OF_REBELLION_DESC"
-			focuses = {
-				kar_life_day
-				kar_unite_the_clans
-				kar_future_of_the_resistance
-			}
-			ideas = {
-				kar_kashyyyk_in_chains
-				kar_question_of_leadership
-				kar_wookiee_toughness
-			}
-		}
-		"KAE" = {
-			minor = yes
-			history = "KAE_SPARK_OF_REBELLION_DESC"
-			focuses = {
-				KAE_the_hunters_due
-				KAE_imperial_order
-				KAE_clans_of_trandosha
-			}
-			ideas = {
-				slavery_profits
-				alien_population
-			}
-		}
 		"RYE" = {
 			minor = yes
 			history = "RYE_SPARK_OF_REBELLION_DESC"
@@ -246,6 +206,46 @@ bookmarks = {
 			ideas = {
 				mandalore_civil_war_scars
 				KWN_hostaged_count
+			}
+		}
+		"KAR" = {
+			minor = yes
+			history = "KAR_SPARK_OF_REBELLION_DESC"
+			focuses = {
+				kar_life_day
+				kar_unite_the_clans
+				kar_future_of_the_resistance
+			}
+			ideas = {
+				kar_kashyyyk_in_chains
+				kar_question_of_leadership
+				kar_wookiee_toughness
+			}
+		}
+		"KAE" = {
+			minor = yes
+			history = "KAE_SPARK_OF_REBELLION_DESC"
+			focuses = {
+				KAE_the_hunters_due
+				KAE_imperial_order
+				KAE_clans_of_trandosha
+			}
+			ideas = {
+				slavery_profits
+				alien_population
+			}
+		}
+		"MON" = {
+			minor = yes
+			history = "MON_SPARK_OF_REBELLION_DESC"
+			focuses = {
+				MON_jewel_in_chains
+				MON_shipyard_quotas
+				MON_hunt_the_knights
+			}
+			ideas = {
+				MON_mon_calamari_shipbuilding
+				alien_population
 			}
 		}
 		

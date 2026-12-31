@@ -869,7 +869,7 @@ guiTypes = {
 				alwaystransparent = yes
 			}
 			
-			# selo New: ORA (7o major), MON, KAR e KAE (3o a 5o minor). Posicoes vistas no jogo: a ordem dos majors nao e a do arquivo
+			# selo New: ORA (7o major), KAR, KAE e MON (8o a 10o minor). O jogo joga para o fim os paises ja jogados, por isso eles ficam por ultimo em common/bookmarks
 			iconType = {
 				name = "new_frame_1"
 				spriteType = "GFX_new_tree_frame"
@@ -881,7 +881,7 @@ guiTypes = {
 			iconType = {
 				name = "new_frame_minor_1"
 				spriteType = "GFX_minor_new_tree_frame"
-				position = { x = 212 y = -158 }
+				position = { x = 807 y = -158 }
 				Orientation = "UPPER_LEFT"
 				alwaystransparent = yes
 			}
@@ -889,7 +889,7 @@ guiTypes = {
 			iconType = {
 				name = "new_frame_minor_2"
 				spriteType = "GFX_minor_new_tree_frame"
-				position = { x = 331 y = -158 }
+				position = { x = 926 y = -158 }
 				Orientation = "UPPER_LEFT"
 				alwaystransparent = yes
 			}
@@ -897,7 +897,7 @@ guiTypes = {
 			iconType = {
 				name = "new_frame_minor_3"
 				spriteType = "GFX_minor_new_tree_frame"
-				position = { x = 450 y = -158 }
+				position = { x = 1045 y = -158 }
 				Orientation = "UPPER_LEFT"
 				alwaystransparent = yes
 			}
@@ -921,7 +921,7 @@ guiTypes = {
 			iconType = {
 				name = "minor_new_focus_tree_1"
 				spriteType = "GFX_new_focus_tree"
-				position = { x = 304 y = -158 }
+				position = { x = 899 y = -158 }
 				Orientation = "UPPER_LEFT"
 				pdx_tooltip = "FE_NEW_FOCUS_TREE_TT"
 				scale = 0.75
@@ -930,7 +930,7 @@ guiTypes = {
 			iconType = {
 				name = "minor_new_focus_tree_2"
 				spriteType = "GFX_new_focus_tree"
-				position = { x = 423 y = -158 }
+				position = { x = 1018 y = -158 }
 				Orientation = "UPPER_LEFT"
 				pdx_tooltip = "FE_NEW_FOCUS_TREE_TT"
 				scale = 0.75
@@ -939,7 +939,7 @@ guiTypes = {
 			iconType = {
 				name = "minor_new_focus_tree_3"
 				spriteType = "GFX_new_focus_tree"
-				position = { x = 542 y = -158 }
+				position = { x = 1137 y = -158 }
 				Orientation = "UPPER_LEFT"
 				pdx_tooltip = "FE_NEW_FOCUS_TREE_TT"
 				scale = 0.75
