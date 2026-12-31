@@ -41,8 +41,6 @@ mon_cala_start_civil_war = {
 					promote_character = MON_regency_council
 					inherit_technology = MON
 				}
-				retire_character = MON_mon_cala_moff_1
-				promote_character = MON_kleklack
 				#set_popularities = {
 				#	republican = 0
 				#	neutrality = 7

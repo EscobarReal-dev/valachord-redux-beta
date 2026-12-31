@@ -38,7 +38,10 @@ country_event = {
 					is_ai = no
 				}
 			}
-			hidden_effect = { country_event = { id = moncal.7 hours = 1 } }
+			hidden_effect = {
+				country_event = { id = moncal.7 hours = 1 }
+				MNR = { change_tag_from = ROOT }
+			}
 		}
 		
 		trigger = {
@@ -225,11 +228,13 @@ country_event = {
 		hidden_effect = {
 			mon_cala_start_civil_war = yes
 			country_event = { id = moncal.7 hours = 1 }
+			# troca na hora do clique; o moncal.7 e so garantia
+			MNR = { change_tag_from = ROOT }
 		}
 	}
 }
 
-# passa o jogador para os rebeldes uma hora depois de eles existirem
+# garantia: uma hora depois, se a troca do clique nao funcionou, passa o jogador para os rebeldes
 country_event = {
 	id = moncal.7
 	hidden = yes
@@ -237,7 +242,10 @@ country_event = {
 
 	immediate = {
 		if = {
-			limit = { country_exists = MNR }
+			limit = {
+				is_ai = no
+				country_exists = MNR
+			}
 			MNR = { change_tag_from = ROOT }
 		}
 	}
