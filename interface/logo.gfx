@@ -2,5 +2,6 @@ spriteTypes = {
 	frameAnimatedSpriteType = {
 		name = "GFX_valachord_logo"
 		texturefile = "gfx/logo/valachord_logo.png"
+		noOfFrames = 1
 	}
 }

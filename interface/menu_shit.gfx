@@ -47,6 +47,7 @@ spriteTypes = {
 	frameAnimatedSpriteType = {
 		name = "GFX_BlackBackground_01"
 		texturefile = "gfx//menu//BlackBackground.png"
+		noOfFrames = 1
 	}
 	frameAnimatedSpriteType = {
 		name = "GFX_can_form_alliance"
