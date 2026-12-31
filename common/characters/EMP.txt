@@ -825,13 +825,14 @@ characters = {
 	
 	EMP_Malcor_Brashin = {
 		name = "Malcor Brashin"
-		corps_commander = {
-			traits = { tarkinist_officer land_clonewars_veteran engineer_officer old_guard }
-			skill = 2
-			attack_skill = 2
-			defense_skill = 3
-			planning_skill = 2
-			logistics_skill = 2
+		# Grand General: o posto mais alto do Exercito Imperial
+		field_marshal = {
+			traits = { tarkinist_officer land_clonewars_veteran career_officer harsh_leader engineer_officer thorough_planner }
+			skill = 4
+			attack_skill = 3
+			defense_skill = 4
+			planning_skill = 4
+			logistics_skill = 3
 		}
 		advisor = {
 			slot = army_chief
@@ -1266,13 +1267,14 @@ characters = {
 	
 	EMP_rom_mohc = {
 		name = "Rom Mohc"
-		corps_commander = {
-			traits = { old_guard land_clonewars_veteran politically_connected }
-			skill = 3
-			attack_skill = 3
+		# heroi das Guerras Clonicas, ex-stormtrooper de assalto e criador dos dark troopers
+		field_marshal = {
+			traits = { land_clonewars_veteran war_hero stormtrooper_officer trait_reckless politically_connected aggressive_assaulter }
+			skill = 4
+			attack_skill = 4
 			defense_skill = 3
-			planning_skill = 2
-			logistics_skill = 1
+			planning_skill = 3
+			logistics_skill = 2
 		}
 		advisor = {
 			slot = high_command
