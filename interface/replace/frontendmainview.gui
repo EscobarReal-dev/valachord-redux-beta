@@ -116,9 +116,10 @@ guiTypes = {
 	### MAIN MENU PANEL (DLC Ownership) 
 	containerWindowType = {
 		name  ="mainmenu_dlc_ownership"
-		position = { x=50 y =360 }
+		# lista de DLCs no lado direito: o menu ocupa o esquerdo
+		position = { x=-65 y =260 }
 		size = { width = 370 height = 528}
-		Orientation = lower_left
+		Orientation = lower_right
 		origo = lower_left
 		scale = 0.6
 
@@ -237,10 +238,10 @@ guiTypes = {
 	### SINGLE PLAYER MENU
 	containerWindowType = {
 		name = "mainmenu_single_player"
-		position = { x=-400 y =30}
+		position = { x=-5 y =30}
 		size = { width = 320 height = 395}
-		Orientation = CENTER
-		Origo = center	
+		Orientation = center_left
+		Origo = center_left	
 				
 		background = {
 			name = "Background"		
@@ -334,11 +335,11 @@ guiTypes = {
 	### MAIN MENU PANEL (bottom)
 	containerWindowType = {
 		name ="mainmenu_panel_bottom"
-		# menu a esquerda, para a figura no trono aparecer (centro: x=0)
-		position = { x=-400 y =95}
+		# menu colado na borda esquerda, para nao cobrir o logo nem a figura no trono
+		position = { x=-5 y =95}
 		size = { width = 320 height = 450 }
-		Orientation = CENTER
-		Origo = center		
+		Orientation = center_left
+		Origo = center_left		
 
 		positionType = {
 			name = "subscription_size"
@@ -504,24 +505,24 @@ guiTypes = {
 	
 	containerWindowType = {
 		name = "mainmenu_social_buttons"
-		position = { x=-450 y=55 }	
+		position = { x=-15 y=55 }	
 		size = { width = 240 height = 90 }
-		Orientation = center	
-		origo = center
+		Orientation = center_left	
+		origo = center_left
 		
 		positionType = {
 			name = "position_without_social_gui"
-			position = { x = -400 y = 205 }
+			position = { x = 35 y = 205 }
 		}
 
 		positionType = {
 			name = "subscription_position"
-			position = { x = -450 y = 139 }
+			position = { x = -15 y = 139 }
 		}
 
 		positionType = {
 			name = "subscription_position_without_social_gui"
-			position = { x = -400 y = 269 }
+			position = { x = 35 y = 269 }
 		}
 		
 		containerWindowType = {
