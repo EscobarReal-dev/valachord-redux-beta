@@ -1,4 +1,518 @@
-# Sem grupos de cidades: o mod nao desenha as cidades do jogo original
+# Cidades do Valachord: um estilo por tipo de planeta, a cor vem de map/cities.bmp
 types_source = "map/cities.bmp"
 pixel_step_x = 2
 pixel_step_y = 2
+
+# Coruscant (ecumenopole)
+city_group = {
+	color_index = 0
+	density = 0.85
+	building = {
+		distance = 1
+		mesh = {
+			"vsw_cor_1a_entity"
+			"vsw_cor_1b_entity"
+			"vsw_cor_1c_entity"
+		}
+	}
+	building = {
+		distance = 3
+		mesh = {
+			"vsw_cor_2a_entity"
+			"vsw_cor_2b_entity"
+			"vsw_cor_2c_entity"
+		}
+	}
+	building = {
+		distance = 5
+		mesh = {
+			"vsw_cor_3a_entity"
+			"vsw_cor_3b_entity"
+			"vsw_cor_3c_entity"
+		}
+	}
+	building = {
+		distance = 7
+		mesh = {
+			"vsw_cor_4a_entity"
+			"vsw_cor_4b_entity"
+			"vsw_cor_4c_entity"
+		}
+	}
+}
+
+# mundos industriais e imperiais (Kuat, Fondor, Corellia, Eriadu...)
+city_group = {
+	color_index = 1
+	density = 0.42
+	building = {
+		distance = 1
+		mesh = {
+			"vsw_ind_1a_entity"
+			"vsw_ind_1b_entity"
+		}
+	}
+	building = {
+		distance = 2
+		mesh = {
+			"vsw_ind_2a_entity"
+			"vsw_ind_2b_entity"
+		}
+	}
+	building = {
+		distance = 3
+		mesh = {
+			"vsw_ind_3a_entity"
+			"vsw_ind_3b_entity"
+		}
+	}
+	building = {
+		distance = 5
+		mesh = {
+			"vsw_ind_4a_entity"
+			"vsw_ind_4b_entity"
+		}
+	}
+}
+
+# Naboo, Chandrila, Hapes
+city_group = {
+	color_index = 2
+	density = 0.75
+	building = {
+		distance = 1
+		mesh = {
+			"vsw_nab_1a_entity"
+			"vsw_nab_1b_entity"
+		}
+	}
+	building = {
+		distance = 2
+		mesh = {
+			"vsw_nab_2a_entity"
+			"vsw_nab_2b_entity"
+		}
+	}
+	building = {
+		distance = 3
+		mesh = {
+			"vsw_nab_3a_entity"
+			"vsw_nab_3b_entity"
+		}
+	}
+	building = {
+		distance = 5
+		mesh = {
+			"vsw_nab_4a_entity"
+			"vsw_nab_4b_entity"
+		}
+	}
+}
+
+# Alderaan e Bothawui
+city_group = {
+	color_index = 3
+	density = 0.7
+	building = {
+		distance = 1
+		mesh = {
+			"vsw_ald_1a_entity"
+			"vsw_ald_1b_entity"
+		}
+	}
+	building = {
+		distance = 2
+		mesh = {
+			"vsw_ald_2a_entity"
+			"vsw_ald_2b_entity"
+		}
+	}
+	building = {
+		distance = 3
+		mesh = {
+			"vsw_ald_3a_entity"
+			"vsw_ald_3b_entity"
+		}
+	}
+	building = {
+		distance = 5
+		mesh = {
+			"vsw_ald_4a_entity"
+			"vsw_ald_4b_entity"
+		}
+	}
+}
+
+# mundos deserticos (Tatooine, Jedha, Ryloth, Geonosis...)
+city_group = {
+	color_index = 4
+	density = 0.45
+	building = {
+		distance = 1
+		mesh = {
+			"vsw_des_1a_entity"
+			"vsw_des_1b_entity"
+		}
+	}
+	building = {
+		distance = 2
+		mesh = {
+			"vsw_des_2a_entity"
+			"vsw_des_2b_entity"
+		}
+	}
+	building = {
+		distance = 3
+		mesh = {
+			"vsw_des_3a_entity"
+			"vsw_des_3b_entity"
+		}
+	}
+	building = {
+		distance = 5
+		mesh = {
+			"vsw_des_4a_entity"
+			"vsw_des_4b_entity"
+		}
+	}
+}
+
+# mundos oceanicos (Mon Cala, Kamino, Manaan)
+city_group = {
+	color_index = 5
+	density = 0.4
+	building = {
+		distance = 1
+		mesh = {
+			"vsw_oce_1a_entity"
+			"vsw_oce_1b_entity"
+		}
+	}
+	building = {
+		distance = 2
+		mesh = {
+			"vsw_oce_2a_entity"
+			"vsw_oce_2b_entity"
+		}
+	}
+	building = {
+		distance = 3
+		mesh = {
+			"vsw_oce_3a_entity"
+			"vsw_oce_3b_entity"
+		}
+	}
+	building = {
+		distance = 5
+		mesh = {
+			"vsw_oce_4a_entity"
+			"vsw_oce_4b_entity"
+		}
+	}
+}
+
+# Mandalore
+city_group = {
+	color_index = 6
+	density = 0.8
+	building = {
+		distance = 1
+		mesh = {
+			"vsw_man_1a_entity"
+			"vsw_man_1b_entity"
+		}
+	}
+	building = {
+		distance = 2
+		mesh = {
+			"vsw_man_2a_entity"
+			"vsw_man_2b_entity"
+		}
+	}
+	building = {
+		distance = 3
+		mesh = {
+			"vsw_man_3a_entity"
+			"vsw_man_3b_entity"
+		}
+	}
+	building = {
+		distance = 5
+		mesh = {
+			"vsw_man_4a_entity"
+			"vsw_man_4b_entity"
+		}
+	}
+}
+
+# mundos de selva (Kashyyyk, Yavin, Endor)
+city_group = {
+	color_index = 7
+	density = 0.8
+	building = {
+		distance = 1
+		mesh = {
+			"vsw_kas_1a_entity"
+			"vsw_kas_1b_entity"
+		}
+	}
+	building = {
+		distance = 2
+		mesh = {
+			"vsw_kas_2a_entity"
+			"vsw_kas_2b_entity"
+		}
+	}
+	building = {
+		distance = 3
+		mesh = {
+			"vsw_kas_3a_entity"
+			"vsw_kas_3b_entity"
+		}
+	}
+	building = {
+		distance = 5
+		mesh = {
+			"vsw_kas_4a_entity"
+			"vsw_kas_4b_entity"
+		}
+	}
+}
+
+# mundos vulcanicos e sombrios (Mustafar, Umbara, Vjun)
+city_group = {
+	color_index = 8
+	density = 0.45
+	building = {
+		distance = 1
+		mesh = {
+			"vsw_vol_1a_entity"
+			"vsw_vol_1b_entity"
+		}
+	}
+	building = {
+		distance = 2
+		mesh = {
+			"vsw_vol_2a_entity"
+			"vsw_vol_2b_entity"
+		}
+	}
+	building = {
+		distance = 3
+		mesh = {
+			"vsw_vol_3a_entity"
+			"vsw_vol_3b_entity"
+		}
+	}
+	building = {
+		distance = 5
+		mesh = {
+			"vsw_vol_4a_entity"
+			"vsw_vol_4b_entity"
+		}
+	}
+}
+
+# mundos gelados e de cristal (Hoth, Csilla, Ilum)
+city_group = {
+	color_index = 9
+	density = 0.45
+	building = {
+		distance = 1
+		mesh = {
+			"vsw_ice_1a_entity"
+			"vsw_ice_1b_entity"
+		}
+	}
+	building = {
+		distance = 2
+		mesh = {
+			"vsw_ice_2a_entity"
+			"vsw_ice_2b_entity"
+		}
+	}
+	building = {
+		distance = 3
+		mesh = {
+			"vsw_ice_3a_entity"
+			"vsw_ice_3b_entity"
+		}
+	}
+	building = {
+		distance = 5
+		mesh = {
+			"vsw_ice_4a_entity"
+			"vsw_ice_4b_entity"
+		}
+	}
+}
+
+# mundos Hutt (Nar Shaddaa, Nal Hutta, Ord Mantell)
+city_group = {
+	color_index = 10
+	density = 0.6
+	building = {
+		distance = 1
+		mesh = {
+			"vsw_hut_1a_entity"
+			"vsw_hut_1b_entity"
+		}
+	}
+	building = {
+		distance = 2
+		mesh = {
+			"vsw_hut_2a_entity"
+			"vsw_hut_2b_entity"
+		}
+	}
+	building = {
+		distance = 3
+		mesh = {
+			"vsw_hut_3a_entity"
+			"vsw_hut_3b_entity"
+		}
+	}
+	building = {
+		distance = 5
+		mesh = {
+			"vsw_hut_4a_entity"
+			"vsw_hut_4b_entity"
+		}
+	}
+}
+
+# estacoes espaciais e Cidade das Nuvens
+city_group = {
+	color_index = 11
+	density = 0.45
+	building = {
+		distance = 1
+		mesh = {
+			"vsw_sta_1a_entity"
+			"vsw_sta_1b_entity"
+		}
+	}
+	building = {
+		distance = 2
+		mesh = {
+			"vsw_sta_2a_entity"
+			"vsw_sta_2b_entity"
+		}
+	}
+	building = {
+		distance = 3
+		mesh = {
+			"vsw_sta_3a_entity"
+			"vsw_sta_3b_entity"
+		}
+	}
+	building = {
+		distance = 5
+		mesh = {
+			"vsw_sta_4a_entity"
+			"vsw_sta_4b_entity"
+		}
+	}
+}
+
+# mundos rurais
+city_group = {
+	color_index = 12
+	density = 0.4
+	building = {
+		distance = 1
+		mesh = {
+			"vsw_rur_1a_entity"
+			"vsw_rur_1b_entity"
+		}
+	}
+	building = {
+		distance = 2
+		mesh = {
+			"vsw_rur_2a_entity"
+			"vsw_rur_2b_entity"
+		}
+	}
+	building = {
+		distance = 3
+		mesh = {
+			"vsw_rur_3a_entity"
+			"vsw_rur_3b_entity"
+		}
+	}
+	building = {
+		distance = 5
+		mesh = {
+			"vsw_rur_4a_entity"
+			"vsw_rur_4b_entity"
+		}
+	}
+}
+
+# Underworld de Coruscant (Nivel 1313)
+city_group = {
+	color_index = 13
+	density = 0.85
+	building = {
+		distance = 1
+		mesh = {
+			"vsw_und_1a_entity"
+			"vsw_und_1b_entity"
+		}
+	}
+	building = {
+		distance = 2
+		mesh = {
+			"vsw_und_2a_entity"
+			"vsw_und_2b_entity"
+		}
+	}
+	building = {
+		distance = 3
+		mesh = {
+			"vsw_und_3a_entity"
+			"vsw_und_3b_entity"
+		}
+	}
+	building = {
+		distance = 5
+		mesh = {
+			"vsw_und_4a_entity"
+			"vsw_und_4b_entity"
+		}
+	}
+}
+
+# cidade gungan (Otoh Gunga)
+city_group = {
+	color_index = 14
+	density = 0.7
+	building = {
+		distance = 1
+		mesh = {
+			"vsw_gun_1a_entity"
+			"vsw_gun_1b_entity"
+		}
+	}
+	building = {
+		distance = 2
+		mesh = {
+			"vsw_gun_2a_entity"
+			"vsw_gun_2b_entity"
+		}
+	}
+	building = {
+		distance = 3
+		mesh = {
+			"vsw_gun_3a_entity"
+			"vsw_gun_3b_entity"
+		}
+	}
+	building = {
+		distance = 5
+		mesh = {
+			"vsw_gun_4a_entity"
+			"vsw_gun_4b_entity"
+		}
+	}
+}

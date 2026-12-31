@@ -1,0 +1,570 @@
+objectTypes = {
+	pdxmesh = {
+		name = "vsw_cor_1a_mesh"
+		file = "gfx/models/buildings/valachord_cidades/vsw_cor_1a.mesh"
+	}
+	pdxmesh = {
+		name = "vsw_cor_1b_mesh"
+		file = "gfx/models/buildings/valachord_cidades/vsw_cor_1b.mesh"
+	}
+	pdxmesh = {
+		name = "vsw_cor_1c_mesh"
+		file = "gfx/models/buildings/valachord_cidades/vsw_cor_1c.mesh"
+	}
+	pdxmesh = {
+		name = "vsw_cor_2a_mesh"
+		file = "gfx/models/buildings/valachord_cidades/vsw_cor_2a.mesh"
+	}
+	pdxmesh = {
+		name = "vsw_cor_2b_mesh"
+		file = "gfx/models/buildings/valachord_cidades/vsw_cor_2b.mesh"
+	}
+	pdxmesh = {
+		name = "vsw_cor_2c_mesh"
+		file = "gfx/models/buildings/valachord_cidades/vsw_cor_2c.mesh"
+	}
+	pdxmesh = {
+		name = "vsw_cor_3a_mesh"
+		file = "gfx/models/buildings/valachord_cidades/vsw_cor_3a.mesh"
+	}
+	pdxmesh = {
+		name = "vsw_cor_3b_mesh"
+		file = "gfx/models/buildings/valachord_cidades/vsw_cor_3b.mesh"
+	}
+	pdxmesh = {
+		name = "vsw_cor_3c_mesh"
+		file = "gfx/models/buildings/valachord_cidades/vsw_cor_3c.mesh"
+	}
+	pdxmesh = {
+		name = "vsw_cor_4a_mesh"
+		file = "gfx/models/buildings/valachord_cidades/vsw_cor_4a.mesh"
+	}
+	pdxmesh = {
+		name = "vsw_cor_4b_mesh"
+		file = "gfx/models/buildings/valachord_cidades/vsw_cor_4b.mesh"
+	}
+	pdxmesh = {
+		name = "vsw_cor_4c_mesh"
+		file = "gfx/models/buildings/valachord_cidades/vsw_cor_4c.mesh"
+	}
+	pdxmesh = {
+		name = "vsw_ind_1a_mesh"
+		file = "gfx/models/buildings/valachord_cidades/vsw_ind_1a.mesh"
+	}
+	pdxmesh = {
+		name = "vsw_ind_1b_mesh"
+		file = "gfx/models/buildings/valachord_cidades/vsw_ind_1b.mesh"
+	}
+	pdxmesh = {
+		name = "vsw_ind_2a_mesh"
+		file = "gfx/models/buildings/valachord_cidades/vsw_ind_2a.mesh"
+	}
+	pdxmesh = {
+		name = "vsw_ind_2b_mesh"
+		file = "gfx/models/buildings/valachord_cidades/vsw_ind_2b.mesh"
+	}
+	pdxmesh = {
+		name = "vsw_ind_3a_mesh"
+		file = "gfx/models/buildings/valachord_cidades/vsw_ind_3a.mesh"
+	}
+	pdxmesh = {
+		name = "vsw_ind_3b_mesh"
+		file = "gfx/models/buildings/valachord_cidades/vsw_ind_3b.mesh"
+	}
+	pdxmesh = {
+		name = "vsw_ind_4a_mesh"
+		file = "gfx/models/buildings/valachord_cidades/vsw_ind_4a.mesh"
+	}
+	pdxmesh = {
+		name = "vsw_ind_4b_mesh"
+		file = "gfx/models/buildings/valachord_cidades/vsw_ind_4b.mesh"
+	}
+	pdxmesh = {
+		name = "vsw_nab_1a_mesh"
+		file = "gfx/models/buildings/valachord_cidades/vsw_nab_1a.mesh"
+	}
+	pdxmesh = {
+		name = "vsw_nab_1b_mesh"
+		file = "gfx/models/buildings/valachord_cidades/vsw_nab_1b.mesh"
+	}
+	pdxmesh = {
+		name = "vsw_nab_2a_mesh"
+		file = "gfx/models/buildings/valachord_cidades/vsw_nab_2a.mesh"
+	}
+	pdxmesh = {
+		name = "vsw_nab_2b_mesh"
+		file = "gfx/models/buildings/valachord_cidades/vsw_nab_2b.mesh"
+	}
+	pdxmesh = {
+		name = "vsw_nab_3a_mesh"
+		file = "gfx/models/buildings/valachord_cidades/vsw_nab_3a.mesh"
+	}
+	pdxmesh = {
+		name = "vsw_nab_3b_mesh"
+		file = "gfx/models/buildings/valachord_cidades/vsw_nab_3b.mesh"
+	}
+	pdxmesh = {
+		name = "vsw_nab_4a_mesh"
+		file = "gfx/models/buildings/valachord_cidades/vsw_nab_4a.mesh"
+	}
+	pdxmesh = {
+		name = "vsw_nab_4b_mesh"
+		file = "gfx/models/buildings/valachord_cidades/vsw_nab_4b.mesh"
+	}
+	pdxmesh = {
+		name = "vsw_ald_1a_mesh"
+		file = "gfx/models/buildings/valachord_cidades/vsw_ald_1a.mesh"
+	}
+	pdxmesh = {
+		name = "vsw_ald_1b_mesh"
+		file = "gfx/models/buildings/valachord_cidades/vsw_ald_1b.mesh"
+	}
+	pdxmesh = {
+		name = "vsw_ald_2a_mesh"
+		file = "gfx/models/buildings/valachord_cidades/vsw_ald_2a.mesh"
+	}
+	pdxmesh = {
+		name = "vsw_ald_2b_mesh"
+		file = "gfx/models/buildings/valachord_cidades/vsw_ald_2b.mesh"
+	}
+	pdxmesh = {
+		name = "vsw_ald_3a_mesh"
+		file = "gfx/models/buildings/valachord_cidades/vsw_ald_3a.mesh"
+	}
+	pdxmesh = {
+		name = "vsw_ald_3b_mesh"
+		file = "gfx/models/buildings/valachord_cidades/vsw_ald_3b.mesh"
+	}
+	pdxmesh = {
+		name = "vsw_ald_4a_mesh"
+		file = "gfx/models/buildings/valachord_cidades/vsw_ald_4a.mesh"
+	}
+	pdxmesh = {
+		name = "vsw_ald_4b_mesh"
+		file = "gfx/models/buildings/valachord_cidades/vsw_ald_4b.mesh"
+	}
+	pdxmesh = {
+		name = "vsw_des_1a_mesh"
+		file = "gfx/models/buildings/valachord_cidades/vsw_des_1a.mesh"
+	}
+	pdxmesh = {
+		name = "vsw_des_1b_mesh"
+		file = "gfx/models/buildings/valachord_cidades/vsw_des_1b.mesh"
+	}
+	pdxmesh = {
+		name = "vsw_des_2a_mesh"
+		file = "gfx/models/buildings/valachord_cidades/vsw_des_2a.mesh"
+	}
+	pdxmesh = {
+		name = "vsw_des_2b_mesh"
+		file = "gfx/models/buildings/valachord_cidades/vsw_des_2b.mesh"
+	}
+	pdxmesh = {
+		name = "vsw_des_3a_mesh"
+		file = "gfx/models/buildings/valachord_cidades/vsw_des_3a.mesh"
+	}
+	pdxmesh = {
+		name = "vsw_des_3b_mesh"
+		file = "gfx/models/buildings/valachord_cidades/vsw_des_3b.mesh"
+	}
+	pdxmesh = {
+		name = "vsw_des_4a_mesh"
+		file = "gfx/models/buildings/valachord_cidades/vsw_des_4a.mesh"
+	}
+	pdxmesh = {
+		name = "vsw_des_4b_mesh"
+		file = "gfx/models/buildings/valachord_cidades/vsw_des_4b.mesh"
+	}
+	pdxmesh = {
+		name = "vsw_oce_1a_mesh"
+		file = "gfx/models/buildings/valachord_cidades/vsw_oce_1a.mesh"
+	}
+	pdxmesh = {
+		name = "vsw_oce_1b_mesh"
+		file = "gfx/models/buildings/valachord_cidades/vsw_oce_1b.mesh"
+	}
+	pdxmesh = {
+		name = "vsw_oce_2a_mesh"
+		file = "gfx/models/buildings/valachord_cidades/vsw_oce_2a.mesh"
+	}
+	pdxmesh = {
+		name = "vsw_oce_2b_mesh"
+		file = "gfx/models/buildings/valachord_cidades/vsw_oce_2b.mesh"
+	}
+	pdxmesh = {
+		name = "vsw_oce_3a_mesh"
+		file = "gfx/models/buildings/valachord_cidades/vsw_oce_3a.mesh"
+	}
+	pdxmesh = {
+		name = "vsw_oce_3b_mesh"
+		file = "gfx/models/buildings/valachord_cidades/vsw_oce_3b.mesh"
+	}
+	pdxmesh = {
+		name = "vsw_oce_4a_mesh"
+		file = "gfx/models/buildings/valachord_cidades/vsw_oce_4a.mesh"
+	}
+	pdxmesh = {
+		name = "vsw_oce_4b_mesh"
+		file = "gfx/models/buildings/valachord_cidades/vsw_oce_4b.mesh"
+	}
+	pdxmesh = {
+		name = "vsw_man_1a_mesh"
+		file = "gfx/models/buildings/valachord_cidades/vsw_man_1a.mesh"
+	}
+	pdxmesh = {
+		name = "vsw_man_1b_mesh"
+		file = "gfx/models/buildings/valachord_cidades/vsw_man_1b.mesh"
+	}
+	pdxmesh = {
+		name = "vsw_man_2a_mesh"
+		file = "gfx/models/buildings/valachord_cidades/vsw_man_2a.mesh"
+	}
+	pdxmesh = {
+		name = "vsw_man_2b_mesh"
+		file = "gfx/models/buildings/valachord_cidades/vsw_man_2b.mesh"
+	}
+	pdxmesh = {
+		name = "vsw_man_3a_mesh"
+		file = "gfx/models/buildings/valachord_cidades/vsw_man_3a.mesh"
+	}
+	pdxmesh = {
+		name = "vsw_man_3b_mesh"
+		file = "gfx/models/buildings/valachord_cidades/vsw_man_3b.mesh"
+	}
+	pdxmesh = {
+		name = "vsw_man_4a_mesh"
+		file = "gfx/models/buildings/valachord_cidades/vsw_man_4a.mesh"
+	}
+	pdxmesh = {
+		name = "vsw_man_4b_mesh"
+		file = "gfx/models/buildings/valachord_cidades/vsw_man_4b.mesh"
+	}
+	pdxmesh = {
+		name = "vsw_kas_1a_mesh"
+		file = "gfx/models/buildings/valachord_cidades/vsw_kas_1a.mesh"
+	}
+	pdxmesh = {
+		name = "vsw_kas_1b_mesh"
+		file = "gfx/models/buildings/valachord_cidades/vsw_kas_1b.mesh"
+	}
+	pdxmesh = {
+		name = "vsw_kas_2a_mesh"
+		file = "gfx/models/buildings/valachord_cidades/vsw_kas_2a.mesh"
+	}
+	pdxmesh = {
+		name = "vsw_kas_2b_mesh"
+		file = "gfx/models/buildings/valachord_cidades/vsw_kas_2b.mesh"
+	}
+	pdxmesh = {
+		name = "vsw_kas_3a_mesh"
+		file = "gfx/models/buildings/valachord_cidades/vsw_kas_3a.mesh"
+	}
+	pdxmesh = {
+		name = "vsw_kas_3b_mesh"
+		file = "gfx/models/buildings/valachord_cidades/vsw_kas_3b.mesh"
+	}
+	pdxmesh = {
+		name = "vsw_kas_4a_mesh"
+		file = "gfx/models/buildings/valachord_cidades/vsw_kas_4a.mesh"
+	}
+	pdxmesh = {
+		name = "vsw_kas_4b_mesh"
+		file = "gfx/models/buildings/valachord_cidades/vsw_kas_4b.mesh"
+	}
+	pdxmesh = {
+		name = "vsw_vol_1a_mesh"
+		file = "gfx/models/buildings/valachord_cidades/vsw_vol_1a.mesh"
+	}
+	pdxmesh = {
+		name = "vsw_vol_1b_mesh"
+		file = "gfx/models/buildings/valachord_cidades/vsw_vol_1b.mesh"
+	}
+	pdxmesh = {
+		name = "vsw_vol_2a_mesh"
+		file = "gfx/models/buildings/valachord_cidades/vsw_vol_2a.mesh"
+	}
+	pdxmesh = {
+		name = "vsw_vol_2b_mesh"
+		file = "gfx/models/buildings/valachord_cidades/vsw_vol_2b.mesh"
+	}
+	pdxmesh = {
+		name = "vsw_vol_3a_mesh"
+		file = "gfx/models/buildings/valachord_cidades/vsw_vol_3a.mesh"
+	}
+	pdxmesh = {
+		name = "vsw_vol_3b_mesh"
+		file = "gfx/models/buildings/valachord_cidades/vsw_vol_3b.mesh"
+	}
+	pdxmesh = {
+		name = "vsw_vol_4a_mesh"
+		file = "gfx/models/buildings/valachord_cidades/vsw_vol_4a.mesh"
+	}
+	pdxmesh = {
+		name = "vsw_vol_4b_mesh"
+		file = "gfx/models/buildings/valachord_cidades/vsw_vol_4b.mesh"
+	}
+	pdxmesh = {
+		name = "vsw_ice_1a_mesh"
+		file = "gfx/models/buildings/valachord_cidades/vsw_ice_1a.mesh"
+	}
+	pdxmesh = {
+		name = "vsw_ice_1b_mesh"
+		file = "gfx/models/buildings/valachord_cidades/vsw_ice_1b.mesh"
+	}
+	pdxmesh = {
+		name = "vsw_ice_2a_mesh"
+		file = "gfx/models/buildings/valachord_cidades/vsw_ice_2a.mesh"
+	}
+	pdxmesh = {
+		name = "vsw_ice_2b_mesh"
+		file = "gfx/models/buildings/valachord_cidades/vsw_ice_2b.mesh"
+	}
+	pdxmesh = {
+		name = "vsw_ice_3a_mesh"
+		file = "gfx/models/buildings/valachord_cidades/vsw_ice_3a.mesh"
+	}
+	pdxmesh = {
+		name = "vsw_ice_3b_mesh"
+		file = "gfx/models/buildings/valachord_cidades/vsw_ice_3b.mesh"
+	}
+	pdxmesh = {
+		name = "vsw_ice_4a_mesh"
+		file = "gfx/models/buildings/valachord_cidades/vsw_ice_4a.mesh"
+	}
+	pdxmesh = {
+		name = "vsw_ice_4b_mesh"
+		file = "gfx/models/buildings/valachord_cidades/vsw_ice_4b.mesh"
+	}
+	pdxmesh = {
+		name = "vsw_hut_1a_mesh"
+		file = "gfx/models/buildings/valachord_cidades/vsw_hut_1a.mesh"
+	}
+	pdxmesh = {
+		name = "vsw_hut_1b_mesh"
+		file = "gfx/models/buildings/valachord_cidades/vsw_hut_1b.mesh"
+	}
+	pdxmesh = {
+		name = "vsw_hut_2a_mesh"
+		file = "gfx/models/buildings/valachord_cidades/vsw_hut_2a.mesh"
+	}
+	pdxmesh = {
+		name = "vsw_hut_2b_mesh"
+		file = "gfx/models/buildings/valachord_cidades/vsw_hut_2b.mesh"
+	}
+	pdxmesh = {
+		name = "vsw_hut_3a_mesh"
+		file = "gfx/models/buildings/valachord_cidades/vsw_hut_3a.mesh"
+	}
+	pdxmesh = {
+		name = "vsw_hut_3b_mesh"
+		file = "gfx/models/buildings/valachord_cidades/vsw_hut_3b.mesh"
+	}
+	pdxmesh = {
+		name = "vsw_hut_4a_mesh"
+		file = "gfx/models/buildings/valachord_cidades/vsw_hut_4a.mesh"
+	}
+	pdxmesh = {
+		name = "vsw_hut_4b_mesh"
+		file = "gfx/models/buildings/valachord_cidades/vsw_hut_4b.mesh"
+	}
+	pdxmesh = {
+		name = "vsw_sta_1a_mesh"
+		file = "gfx/models/buildings/valachord_cidades/vsw_sta_1a.mesh"
+	}
+	pdxmesh = {
+		name = "vsw_sta_1b_mesh"
+		file = "gfx/models/buildings/valachord_cidades/vsw_sta_1b.mesh"
+	}
+	pdxmesh = {
+		name = "vsw_sta_2a_mesh"
+		file = "gfx/models/buildings/valachord_cidades/vsw_sta_2a.mesh"
+	}
+	pdxmesh = {
+		name = "vsw_sta_2b_mesh"
+		file = "gfx/models/buildings/valachord_cidades/vsw_sta_2b.mesh"
+	}
+	pdxmesh = {
+		name = "vsw_sta_3a_mesh"
+		file = "gfx/models/buildings/valachord_cidades/vsw_sta_3a.mesh"
+	}
+	pdxmesh = {
+		name = "vsw_sta_3b_mesh"
+		file = "gfx/models/buildings/valachord_cidades/vsw_sta_3b.mesh"
+	}
+	pdxmesh = {
+		name = "vsw_sta_4a_mesh"
+		file = "gfx/models/buildings/valachord_cidades/vsw_sta_4a.mesh"
+	}
+	pdxmesh = {
+		name = "vsw_sta_4b_mesh"
+		file = "gfx/models/buildings/valachord_cidades/vsw_sta_4b.mesh"
+	}
+	pdxmesh = {
+		name = "vsw_rur_1a_mesh"
+		file = "gfx/models/buildings/valachord_cidades/vsw_rur_1a.mesh"
+	}
+	pdxmesh = {
+		name = "vsw_rur_1b_mesh"
+		file = "gfx/models/buildings/valachord_cidades/vsw_rur_1b.mesh"
+	}
+	pdxmesh = {
+		name = "vsw_rur_2a_mesh"
+		file = "gfx/models/buildings/valachord_cidades/vsw_rur_2a.mesh"
+	}
+	pdxmesh = {
+		name = "vsw_rur_2b_mesh"
+		file = "gfx/models/buildings/valachord_cidades/vsw_rur_2b.mesh"
+	}
+	pdxmesh = {
+		name = "vsw_rur_3a_mesh"
+		file = "gfx/models/buildings/valachord_cidades/vsw_rur_3a.mesh"
+	}
+	pdxmesh = {
+		name = "vsw_rur_3b_mesh"
+		file = "gfx/models/buildings/valachord_cidades/vsw_rur_3b.mesh"
+	}
+	pdxmesh = {
+		name = "vsw_rur_4a_mesh"
+		file = "gfx/models/buildings/valachord_cidades/vsw_rur_4a.mesh"
+	}
+	pdxmesh = {
+		name = "vsw_rur_4b_mesh"
+		file = "gfx/models/buildings/valachord_cidades/vsw_rur_4b.mesh"
+	}
+	pdxmesh = {
+		name = "vsw_und_1a_mesh"
+		file = "gfx/models/buildings/valachord_cidades/vsw_und_1a.mesh"
+	}
+	pdxmesh = {
+		name = "vsw_und_1b_mesh"
+		file = "gfx/models/buildings/valachord_cidades/vsw_und_1b.mesh"
+	}
+	pdxmesh = {
+		name = "vsw_und_2a_mesh"
+		file = "gfx/models/buildings/valachord_cidades/vsw_und_2a.mesh"
+	}
+	pdxmesh = {
+		name = "vsw_und_2b_mesh"
+		file = "gfx/models/buildings/valachord_cidades/vsw_und_2b.mesh"
+	}
+	pdxmesh = {
+		name = "vsw_und_3a_mesh"
+		file = "gfx/models/buildings/valachord_cidades/vsw_und_3a.mesh"
+	}
+	pdxmesh = {
+		name = "vsw_und_3b_mesh"
+		file = "gfx/models/buildings/valachord_cidades/vsw_und_3b.mesh"
+	}
+	pdxmesh = {
+		name = "vsw_und_4a_mesh"
+		file = "gfx/models/buildings/valachord_cidades/vsw_und_4a.mesh"
+	}
+	pdxmesh = {
+		name = "vsw_und_4b_mesh"
+		file = "gfx/models/buildings/valachord_cidades/vsw_und_4b.mesh"
+	}
+	pdxmesh = {
+		name = "vsw_gun_1a_mesh"
+		file = "gfx/models/buildings/valachord_cidades/vsw_gun_1a.mesh"
+	}
+	pdxmesh = {
+		name = "vsw_gun_1b_mesh"
+		file = "gfx/models/buildings/valachord_cidades/vsw_gun_1b.mesh"
+	}
+	pdxmesh = {
+		name = "vsw_gun_2a_mesh"
+		file = "gfx/models/buildings/valachord_cidades/vsw_gun_2a.mesh"
+	}
+	pdxmesh = {
+		name = "vsw_gun_2b_mesh"
+		file = "gfx/models/buildings/valachord_cidades/vsw_gun_2b.mesh"
+	}
+	pdxmesh = {
+		name = "vsw_gun_3a_mesh"
+		file = "gfx/models/buildings/valachord_cidades/vsw_gun_3a.mesh"
+	}
+	pdxmesh = {
+		name = "vsw_gun_3b_mesh"
+		file = "gfx/models/buildings/valachord_cidades/vsw_gun_3b.mesh"
+	}
+	pdxmesh = {
+		name = "vsw_gun_4a_mesh"
+		file = "gfx/models/buildings/valachord_cidades/vsw_gun_4a.mesh"
+	}
+	pdxmesh = {
+		name = "vsw_gun_4b_mesh"
+		file = "gfx/models/buildings/valachord_cidades/vsw_gun_4b.mesh"
+	}
+	pdxmesh = {
+		name = "vsw_marco_senado_mesh"
+		file = "gfx/models/buildings/valachord_cidades/vsw_marco_senado.mesh"
+	}
+	pdxmesh = {
+		name = "vsw_marco_palacio_imperial_mesh"
+		file = "gfx/models/buildings/valachord_cidades/vsw_marco_palacio_imperial.mesh"
+	}
+	pdxmesh = {
+		name = "vsw_marco_portal_1313_mesh"
+		file = "gfx/models/buildings/valachord_cidades/vsw_marco_portal_1313.mesh"
+	}
+	pdxmesh = {
+		name = "vsw_marco_500_republica_mesh"
+		file = "gfx/models/buildings/valachord_cidades/vsw_marco_500_republica.mesh"
+	}
+	pdxmesh = {
+		name = "vsw_marco_palacio_theed_mesh"
+		file = "gfx/models/buildings/valachord_cidades/vsw_marco_palacio_theed.mesh"
+	}
+	pdxmesh = {
+		name = "vsw_marco_otoh_gunga_mesh"
+		file = "gfx/models/buildings/valachord_cidades/vsw_marco_otoh_gunga.mesh"
+	}
+	pdxmesh = {
+		name = "vsw_marco_palacio_jabba_mesh"
+		file = "gfx/models/buildings/valachord_cidades/vsw_marco_palacio_jabba.mesh"
+	}
+	pdxmesh = {
+		name = "vsw_marco_templo_massassi_mesh"
+		file = "gfx/models/buildings/valachord_cidades/vsw_marco_templo_massassi.mesh"
+	}
+	pdxmesh = {
+		name = "vsw_marco_cidade_nuvens_mesh"
+		file = "gfx/models/buildings/valachord_cidades/vsw_marco_cidade_nuvens.mesh"
+	}
+	pdxmesh = {
+		name = "vsw_marco_kachirho_mesh"
+		file = "gfx/models/buildings/valachord_cidades/vsw_marco_kachirho.mesh"
+	}
+	pdxmesh = {
+		name = "vsw_marco_tipoca_mesh"
+		file = "gfx/models/buildings/valachord_cidades/vsw_marco_tipoca.mesh"
+	}
+	pdxmesh = {
+		name = "vsw_marco_fortaleza_vader_mesh"
+		file = "gfx/models/buildings/valachord_cidades/vsw_marco_fortaleza_vader.mesh"
+	}
+	pdxmesh = {
+		name = "vsw_marco_sundari_mesh"
+		file = "gfx/models/buildings/valachord_cidades/vsw_marco_sundari.mesh"
+	}
+	pdxmesh = {
+		name = "vsw_marco_complexo_lothal_mesh"
+		file = "gfx/models/buildings/valachord_cidades/vsw_marco_complexo_lothal.mesh"
+	}
+	pdxmesh = {
+		name = "vsw_marco_palacio_aldera_mesh"
+		file = "gfx/models/buildings/valachord_cidades/vsw_marco_palacio_aldera.mesh"
+	}
+	pdxmesh = {
+		name = "vsw_marco_citadela_scarif_mesh"
+		file = "gfx/models/buildings/valachord_cidades/vsw_marco_citadela_scarif.mesh"
+	}
+	pdxmesh = {
+		name = "vsw_marco_cidade_jedha_mesh"
+		file = "gfx/models/buildings/valachord_cidades/vsw_marco_cidade_jedha.mesh"
+	}
+	pdxmesh = {
+		name = "vsw_marco_torre_nar_shaddaa_mesh"
+		file = "gfx/models/buildings/valachord_cidades/vsw_marco_torre_nar_shaddaa.mesh"
+	}
+}

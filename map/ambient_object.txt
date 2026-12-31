@@ -43,3 +43,255 @@ type={
 		}
 	}
 }
+type={
+	type="vsw_marco_senado_entity"
+	use_animation=no
+	scale=1.150000
+	object={
+		name="vsw_marco_senado"
+		position={
+			2652.500 0.035 1093.500 
+		}
+		rotation={
+			0.000 0.000 0.000 
+		}
+	}
+}
+type={
+	type="vsw_marco_palacio_imperial_entity"
+	use_animation=no
+	scale=1.150000
+	object={
+		name="vsw_marco_palacio_imperial"
+		position={
+			2659.500 0.035 1080.500 
+		}
+		rotation={
+			0.000 0.000 0.000 
+		}
+	}
+}
+type={
+	type="vsw_marco_portal_1313_entity"
+	use_animation=no
+	scale=1.150000
+	object={
+		name="vsw_marco_portal_1313"
+		position={
+			2676.500 0.105 1113.500 
+		}
+		rotation={
+			0.000 0.000 0.000 
+		}
+	}
+}
+type={
+	type="vsw_marco_500_republica_entity"
+	use_animation=no
+	scale=1.150000
+	object={
+		name="vsw_marco_500_republica"
+		position={
+			2667.500 0.035 1164.500 
+		}
+		rotation={
+			0.000 0.000 0.000 
+		}
+	}
+}
+type={
+	type="vsw_marco_palacio_theed_entity"
+	use_animation=no
+	scale=1.000000
+	object={
+		name="vsw_marco_palacio_theed"
+		position={
+			3417.500 0.000 486.500 
+		}
+		rotation={
+			0.000 0.000 0.000 
+		}
+	}
+}
+type={
+	type="vsw_marco_otoh_gunga_entity"
+	use_animation=no
+	scale=1.000000
+	object={
+		name="vsw_marco_otoh_gunga"
+		position={
+			3377.500 0.000 461.500 
+		}
+		rotation={
+			0.000 0.000 0.000 
+		}
+	}
+}
+type={
+	type="vsw_marco_palacio_jabba_entity"
+	use_animation=no
+	scale=1.000000
+	object={
+		name="vsw_marco_palacio_jabba"
+		position={
+			4118.500 0.490 568.500 
+		}
+		rotation={
+			0.000 0.000 0.000 
+		}
+	}
+}
+type={
+	type="vsw_marco_templo_massassi_entity"
+	use_animation=no
+	scale=1.000000
+	object={
+		name="vsw_marco_templo_massassi"
+		position={
+			4262.500 0.070 1719.500 
+		}
+		rotation={
+			0.000 0.000 0.000 
+		}
+	}
+}
+type={
+	type="vsw_marco_cidade_nuvens_entity"
+	use_animation=no
+	scale=1.450000
+	object={
+		name="vsw_marco_cidade_nuvens"
+		position={
+			2143.500 0.000 537.500 
+		}
+		rotation={
+			0.000 0.000 0.000 
+		}
+	}
+}
+type={
+	type="vsw_marco_kachirho_entity"
+	use_animation=no
+	scale=1.000000
+	object={
+		name="vsw_marco_kachirho"
+		position={
+			4500.500 0.035 1269.500 
+		}
+		rotation={
+			0.000 0.000 0.000 
+		}
+	}
+}
+type={
+	type="vsw_marco_tipoca_entity"
+	use_animation=no
+	scale=1.000000
+	object={
+		name="vsw_marco_tipoca"
+		position={
+			4448.500 0.000 716.500 
+		}
+		rotation={
+			0.000 0.000 0.000 
+		}
+	}
+}
+type={
+	type="vsw_marco_fortaleza_vader_entity"
+	use_animation=no
+	scale=1.000000
+	object={
+		name="vsw_marco_fortaleza_vader"
+		position={
+			2401.500 0.000 111.500 
+		}
+		rotation={
+			0.000 0.000 0.000 
+		}
+	}
+}
+type={
+	type="vsw_marco_sundari_entity"
+	use_animation=no
+	scale=1.000000
+	object={
+		name="vsw_marco_sundari"
+		position={
+			3652.500 0.070 1577.500 
+		}
+		rotation={
+			0.000 0.000 0.000 
+		}
+	}
+}
+type={
+	type="vsw_marco_complexo_lothal_entity"
+	use_animation=no
+	scale=1.000000
+	object={
+		name="vsw_marco_complexo_lothal"
+		position={
+			5415.500 0.070 1500.500 
+		}
+		rotation={
+			0.000 0.000 0.000 
+		}
+	}
+}
+type={
+	type="vsw_marco_palacio_aldera_entity"
+	use_animation=no
+	scale=1.000000
+	object={
+		name="vsw_marco_palacio_aldera"
+		position={
+			3278.500 0.000 1000.500 
+		}
+		rotation={
+			0.000 0.000 0.000 
+		}
+	}
+}
+type={
+	type="vsw_marco_citadela_scarif_entity"
+	use_animation=no
+	scale=1.000000
+	object={
+		name="vsw_marco_citadela_scarif"
+		position={
+			4554.500 0.035 547.500 
+		}
+		rotation={
+			0.000 0.000 0.000 
+		}
+	}
+}
+type={
+	type="vsw_marco_cidade_jedha_entity"
+	use_animation=no
+	scale=1.200000
+	object={
+		name="vsw_marco_cidade_jedha"
+		position={
+			862.500 0.210 1006.500 
+		}
+		rotation={
+			0.000 0.000 0.000 
+		}
+	}
+}
+type={
+	type="vsw_marco_torre_nar_shaddaa_entity"
+	use_animation=no
+	scale=1.000000
+	object={
+		name="vsw_marco_torre_nar_shaddaa"
+		position={
+			4825.500 0.035 807.500 
+		}
+		rotation={
+			0.000 0.000 0.000 
+		}
+	}
+}
