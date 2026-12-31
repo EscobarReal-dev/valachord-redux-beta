@@ -94,7 +94,7 @@ ORA_zsinj_seize_power = {
 				desc = POLITICS_ZSINJ_DESC
 				ideology = despotism
 				expire = "3000.01.01.01"
-				traits = { autocratic_imperialist }
+				traits = { ORA_zsinj_showman }
 			}
 		}
 	}

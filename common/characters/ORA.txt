@@ -294,7 +294,7 @@ characters = {
 		# lidera o partido neutro (Corrupt Officials) desde o comeco
 		country_leader = {
 			ideology = despotism
-			traits = { autocratic_imperialist }
+			traits = { ORA_zsinj_showman }
 			expire = "3000.01.01.01"
 			desc = POLITICS_ZSINJ_DESC
 		}
