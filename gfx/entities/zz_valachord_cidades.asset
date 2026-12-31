@@ -1,0 +1,853 @@
+# Cidades do Valachord
+
+entity = {
+	name = "vsw_cor_1a_entity"
+	pdxmesh = "vsw_cor_1a_mesh"
+	scale = 0.8
+}
+
+entity = {
+	name = "vsw_cor_1b_entity"
+	pdxmesh = "vsw_cor_1b_mesh"
+	scale = 0.8
+}
+
+entity = {
+	name = "vsw_cor_1c_entity"
+	pdxmesh = "vsw_cor_1c_mesh"
+	scale = 0.8
+}
+
+entity = {
+	name = "vsw_cor_2a_entity"
+	pdxmesh = "vsw_cor_2a_mesh"
+	scale = 0.8
+}
+
+entity = {
+	name = "vsw_cor_2b_entity"
+	pdxmesh = "vsw_cor_2b_mesh"
+	scale = 0.8
+}
+
+entity = {
+	name = "vsw_cor_2c_entity"
+	pdxmesh = "vsw_cor_2c_mesh"
+	scale = 0.8
+}
+
+entity = {
+	name = "vsw_cor_3a_entity"
+	pdxmesh = "vsw_cor_3a_mesh"
+	scale = 0.8
+}
+
+entity = {
+	name = "vsw_cor_3b_entity"
+	pdxmesh = "vsw_cor_3b_mesh"
+	scale = 0.8
+}
+
+entity = {
+	name = "vsw_cor_3c_entity"
+	pdxmesh = "vsw_cor_3c_mesh"
+	scale = 0.8
+}
+
+entity = {
+	name = "vsw_cor_4a_entity"
+	pdxmesh = "vsw_cor_4a_mesh"
+	scale = 0.8
+}
+
+entity = {
+	name = "vsw_cor_4b_entity"
+	pdxmesh = "vsw_cor_4b_mesh"
+	scale = 0.8
+}
+
+entity = {
+	name = "vsw_cor_4c_entity"
+	pdxmesh = "vsw_cor_4c_mesh"
+	scale = 0.8
+}
+
+entity = {
+	name = "vsw_ind_1a_entity"
+	pdxmesh = "vsw_ind_1a_mesh"
+	scale = 0.72
+}
+
+entity = {
+	name = "vsw_ind_1b_entity"
+	pdxmesh = "vsw_ind_1b_mesh"
+	scale = 0.72
+}
+
+entity = {
+	name = "vsw_ind_2a_entity"
+	pdxmesh = "vsw_ind_2a_mesh"
+	scale = 0.72
+}
+
+entity = {
+	name = "vsw_ind_2b_entity"
+	pdxmesh = "vsw_ind_2b_mesh"
+	scale = 0.72
+}
+
+entity = {
+	name = "vsw_ind_3a_entity"
+	pdxmesh = "vsw_ind_3a_mesh"
+	scale = 0.72
+}
+
+entity = {
+	name = "vsw_ind_3b_entity"
+	pdxmesh = "vsw_ind_3b_mesh"
+	scale = 0.72
+}
+
+entity = {
+	name = "vsw_ind_4a_entity"
+	pdxmesh = "vsw_ind_4a_mesh"
+	scale = 0.72
+}
+
+entity = {
+	name = "vsw_ind_4b_entity"
+	pdxmesh = "vsw_ind_4b_mesh"
+	scale = 0.72
+}
+
+entity = {
+	name = "vsw_nab_1a_entity"
+	pdxmesh = "vsw_nab_1a_mesh"
+	scale = 0.8
+}
+
+entity = {
+	name = "vsw_nab_1b_entity"
+	pdxmesh = "vsw_nab_1b_mesh"
+	scale = 0.8
+}
+
+entity = {
+	name = "vsw_nab_2a_entity"
+	pdxmesh = "vsw_nab_2a_mesh"
+	scale = 0.8
+}
+
+entity = {
+	name = "vsw_nab_2b_entity"
+	pdxmesh = "vsw_nab_2b_mesh"
+	scale = 0.8
+}
+
+entity = {
+	name = "vsw_nab_3a_entity"
+	pdxmesh = "vsw_nab_3a_mesh"
+	scale = 0.8
+}
+
+entity = {
+	name = "vsw_nab_3b_entity"
+	pdxmesh = "vsw_nab_3b_mesh"
+	scale = 0.8
+}
+
+entity = {
+	name = "vsw_nab_4a_entity"
+	pdxmesh = "vsw_nab_4a_mesh"
+	scale = 0.8
+}
+
+entity = {
+	name = "vsw_nab_4b_entity"
+	pdxmesh = "vsw_nab_4b_mesh"
+	scale = 0.8
+}
+
+entity = {
+	name = "vsw_ald_1a_entity"
+	pdxmesh = "vsw_ald_1a_mesh"
+	scale = 0.8
+}
+
+entity = {
+	name = "vsw_ald_1b_entity"
+	pdxmesh = "vsw_ald_1b_mesh"
+	scale = 0.8
+}
+
+entity = {
+	name = "vsw_ald_2a_entity"
+	pdxmesh = "vsw_ald_2a_mesh"
+	scale = 0.8
+}
+
+entity = {
+	name = "vsw_ald_2b_entity"
+	pdxmesh = "vsw_ald_2b_mesh"
+	scale = 0.8
+}
+
+entity = {
+	name = "vsw_ald_3a_entity"
+	pdxmesh = "vsw_ald_3a_mesh"
+	scale = 0.8
+}
+
+entity = {
+	name = "vsw_ald_3b_entity"
+	pdxmesh = "vsw_ald_3b_mesh"
+	scale = 0.8
+}
+
+entity = {
+	name = "vsw_ald_4a_entity"
+	pdxmesh = "vsw_ald_4a_mesh"
+	scale = 0.8
+}
+
+entity = {
+	name = "vsw_ald_4b_entity"
+	pdxmesh = "vsw_ald_4b_mesh"
+	scale = 0.8
+}
+
+entity = {
+	name = "vsw_des_1a_entity"
+	pdxmesh = "vsw_des_1a_mesh"
+	scale = 0.95
+}
+
+entity = {
+	name = "vsw_des_1b_entity"
+	pdxmesh = "vsw_des_1b_mesh"
+	scale = 0.95
+}
+
+entity = {
+	name = "vsw_des_2a_entity"
+	pdxmesh = "vsw_des_2a_mesh"
+	scale = 0.95
+}
+
+entity = {
+	name = "vsw_des_2b_entity"
+	pdxmesh = "vsw_des_2b_mesh"
+	scale = 0.95
+}
+
+entity = {
+	name = "vsw_des_3a_entity"
+	pdxmesh = "vsw_des_3a_mesh"
+	scale = 0.95
+}
+
+entity = {
+	name = "vsw_des_3b_entity"
+	pdxmesh = "vsw_des_3b_mesh"
+	scale = 0.95
+}
+
+entity = {
+	name = "vsw_des_4a_entity"
+	pdxmesh = "vsw_des_4a_mesh"
+	scale = 0.95
+}
+
+entity = {
+	name = "vsw_des_4b_entity"
+	pdxmesh = "vsw_des_4b_mesh"
+	scale = 0.95
+}
+
+entity = {
+	name = "vsw_oce_1a_entity"
+	pdxmesh = "vsw_oce_1a_mesh"
+	scale = 0.95
+}
+
+entity = {
+	name = "vsw_oce_1b_entity"
+	pdxmesh = "vsw_oce_1b_mesh"
+	scale = 0.95
+}
+
+entity = {
+	name = "vsw_oce_2a_entity"
+	pdxmesh = "vsw_oce_2a_mesh"
+	scale = 0.95
+}
+
+entity = {
+	name = "vsw_oce_2b_entity"
+	pdxmesh = "vsw_oce_2b_mesh"
+	scale = 0.95
+}
+
+entity = {
+	name = "vsw_oce_3a_entity"
+	pdxmesh = "vsw_oce_3a_mesh"
+	scale = 0.95
+}
+
+entity = {
+	name = "vsw_oce_3b_entity"
+	pdxmesh = "vsw_oce_3b_mesh"
+	scale = 0.95
+}
+
+entity = {
+	name = "vsw_oce_4a_entity"
+	pdxmesh = "vsw_oce_4a_mesh"
+	scale = 0.95
+}
+
+entity = {
+	name = "vsw_oce_4b_entity"
+	pdxmesh = "vsw_oce_4b_mesh"
+	scale = 0.95
+}
+
+entity = {
+	name = "vsw_man_1a_entity"
+	pdxmesh = "vsw_man_1a_mesh"
+	scale = 0.8
+}
+
+entity = {
+	name = "vsw_man_1b_entity"
+	pdxmesh = "vsw_man_1b_mesh"
+	scale = 0.8
+}
+
+entity = {
+	name = "vsw_man_2a_entity"
+	pdxmesh = "vsw_man_2a_mesh"
+	scale = 0.8
+}
+
+entity = {
+	name = "vsw_man_2b_entity"
+	pdxmesh = "vsw_man_2b_mesh"
+	scale = 0.8
+}
+
+entity = {
+	name = "vsw_man_3a_entity"
+	pdxmesh = "vsw_man_3a_mesh"
+	scale = 0.8
+}
+
+entity = {
+	name = "vsw_man_3b_entity"
+	pdxmesh = "vsw_man_3b_mesh"
+	scale = 0.8
+}
+
+entity = {
+	name = "vsw_man_4a_entity"
+	pdxmesh = "vsw_man_4a_mesh"
+	scale = 0.8
+}
+
+entity = {
+	name = "vsw_man_4b_entity"
+	pdxmesh = "vsw_man_4b_mesh"
+	scale = 0.8
+}
+
+entity = {
+	name = "vsw_kas_1a_entity"
+	pdxmesh = "vsw_kas_1a_mesh"
+	scale = 1.3
+}
+
+entity = {
+	name = "vsw_kas_1b_entity"
+	pdxmesh = "vsw_kas_1b_mesh"
+	scale = 1.3
+}
+
+entity = {
+	name = "vsw_kas_2a_entity"
+	pdxmesh = "vsw_kas_2a_mesh"
+	scale = 1.3
+}
+
+entity = {
+	name = "vsw_kas_2b_entity"
+	pdxmesh = "vsw_kas_2b_mesh"
+	scale = 1.3
+}
+
+entity = {
+	name = "vsw_kas_3a_entity"
+	pdxmesh = "vsw_kas_3a_mesh"
+	scale = 1.3
+}
+
+entity = {
+	name = "vsw_kas_3b_entity"
+	pdxmesh = "vsw_kas_3b_mesh"
+	scale = 1.3
+}
+
+entity = {
+	name = "vsw_kas_4a_entity"
+	pdxmesh = "vsw_kas_4a_mesh"
+	scale = 1.3
+}
+
+entity = {
+	name = "vsw_kas_4b_entity"
+	pdxmesh = "vsw_kas_4b_mesh"
+	scale = 1.3
+}
+
+entity = {
+	name = "vsw_vol_1a_entity"
+	pdxmesh = "vsw_vol_1a_mesh"
+	scale = 0.85
+}
+
+entity = {
+	name = "vsw_vol_1b_entity"
+	pdxmesh = "vsw_vol_1b_mesh"
+	scale = 0.85
+}
+
+entity = {
+	name = "vsw_vol_2a_entity"
+	pdxmesh = "vsw_vol_2a_mesh"
+	scale = 0.85
+}
+
+entity = {
+	name = "vsw_vol_2b_entity"
+	pdxmesh = "vsw_vol_2b_mesh"
+	scale = 0.85
+}
+
+entity = {
+	name = "vsw_vol_3a_entity"
+	pdxmesh = "vsw_vol_3a_mesh"
+	scale = 0.85
+}
+
+entity = {
+	name = "vsw_vol_3b_entity"
+	pdxmesh = "vsw_vol_3b_mesh"
+	scale = 0.85
+}
+
+entity = {
+	name = "vsw_vol_4a_entity"
+	pdxmesh = "vsw_vol_4a_mesh"
+	scale = 0.85
+}
+
+entity = {
+	name = "vsw_vol_4b_entity"
+	pdxmesh = "vsw_vol_4b_mesh"
+	scale = 0.85
+}
+
+entity = {
+	name = "vsw_ice_1a_entity"
+	pdxmesh = "vsw_ice_1a_mesh"
+	scale = 0.85
+}
+
+entity = {
+	name = "vsw_ice_1b_entity"
+	pdxmesh = "vsw_ice_1b_mesh"
+	scale = 0.85
+}
+
+entity = {
+	name = "vsw_ice_2a_entity"
+	pdxmesh = "vsw_ice_2a_mesh"
+	scale = 0.85
+}
+
+entity = {
+	name = "vsw_ice_2b_entity"
+	pdxmesh = "vsw_ice_2b_mesh"
+	scale = 0.85
+}
+
+entity = {
+	name = "vsw_ice_3a_entity"
+	pdxmesh = "vsw_ice_3a_mesh"
+	scale = 0.85
+}
+
+entity = {
+	name = "vsw_ice_3b_entity"
+	pdxmesh = "vsw_ice_3b_mesh"
+	scale = 0.85
+}
+
+entity = {
+	name = "vsw_ice_4a_entity"
+	pdxmesh = "vsw_ice_4a_mesh"
+	scale = 0.85
+}
+
+entity = {
+	name = "vsw_ice_4b_entity"
+	pdxmesh = "vsw_ice_4b_mesh"
+	scale = 0.85
+}
+
+entity = {
+	name = "vsw_hut_1a_entity"
+	pdxmesh = "vsw_hut_1a_mesh"
+	scale = 0.78
+}
+
+entity = {
+	name = "vsw_hut_1b_entity"
+	pdxmesh = "vsw_hut_1b_mesh"
+	scale = 0.78
+}
+
+entity = {
+	name = "vsw_hut_2a_entity"
+	pdxmesh = "vsw_hut_2a_mesh"
+	scale = 0.78
+}
+
+entity = {
+	name = "vsw_hut_2b_entity"
+	pdxmesh = "vsw_hut_2b_mesh"
+	scale = 0.78
+}
+
+entity = {
+	name = "vsw_hut_3a_entity"
+	pdxmesh = "vsw_hut_3a_mesh"
+	scale = 0.78
+}
+
+entity = {
+	name = "vsw_hut_3b_entity"
+	pdxmesh = "vsw_hut_3b_mesh"
+	scale = 0.78
+}
+
+entity = {
+	name = "vsw_hut_4a_entity"
+	pdxmesh = "vsw_hut_4a_mesh"
+	scale = 0.78
+}
+
+entity = {
+	name = "vsw_hut_4b_entity"
+	pdxmesh = "vsw_hut_4b_mesh"
+	scale = 0.78
+}
+
+entity = {
+	name = "vsw_sta_1a_entity"
+	pdxmesh = "vsw_sta_1a_mesh"
+	scale = 0.8
+}
+
+entity = {
+	name = "vsw_sta_1b_entity"
+	pdxmesh = "vsw_sta_1b_mesh"
+	scale = 0.8
+}
+
+entity = {
+	name = "vsw_sta_2a_entity"
+	pdxmesh = "vsw_sta_2a_mesh"
+	scale = 0.8
+}
+
+entity = {
+	name = "vsw_sta_2b_entity"
+	pdxmesh = "vsw_sta_2b_mesh"
+	scale = 0.8
+}
+
+entity = {
+	name = "vsw_sta_3a_entity"
+	pdxmesh = "vsw_sta_3a_mesh"
+	scale = 0.8
+}
+
+entity = {
+	name = "vsw_sta_3b_entity"
+	pdxmesh = "vsw_sta_3b_mesh"
+	scale = 0.8
+}
+
+entity = {
+	name = "vsw_sta_4a_entity"
+	pdxmesh = "vsw_sta_4a_mesh"
+	scale = 0.8
+}
+
+entity = {
+	name = "vsw_sta_4b_entity"
+	pdxmesh = "vsw_sta_4b_mesh"
+	scale = 0.8
+}
+
+entity = {
+	name = "vsw_rur_1a_entity"
+	pdxmesh = "vsw_rur_1a_mesh"
+	scale = 0.95
+}
+
+entity = {
+	name = "vsw_rur_1b_entity"
+	pdxmesh = "vsw_rur_1b_mesh"
+	scale = 0.95
+}
+
+entity = {
+	name = "vsw_rur_2a_entity"
+	pdxmesh = "vsw_rur_2a_mesh"
+	scale = 0.95
+}
+
+entity = {
+	name = "vsw_rur_2b_entity"
+	pdxmesh = "vsw_rur_2b_mesh"
+	scale = 0.95
+}
+
+entity = {
+	name = "vsw_rur_3a_entity"
+	pdxmesh = "vsw_rur_3a_mesh"
+	scale = 0.95
+}
+
+entity = {
+	name = "vsw_rur_3b_entity"
+	pdxmesh = "vsw_rur_3b_mesh"
+	scale = 0.95
+}
+
+entity = {
+	name = "vsw_rur_4a_entity"
+	pdxmesh = "vsw_rur_4a_mesh"
+	scale = 0.95
+}
+
+entity = {
+	name = "vsw_rur_4b_entity"
+	pdxmesh = "vsw_rur_4b_mesh"
+	scale = 0.95
+}
+
+entity = {
+	name = "vsw_und_1a_entity"
+	pdxmesh = "vsw_und_1a_mesh"
+	scale = 0.8
+}
+
+entity = {
+	name = "vsw_und_1b_entity"
+	pdxmesh = "vsw_und_1b_mesh"
+	scale = 0.8
+}
+
+entity = {
+	name = "vsw_und_2a_entity"
+	pdxmesh = "vsw_und_2a_mesh"
+	scale = 0.8
+}
+
+entity = {
+	name = "vsw_und_2b_entity"
+	pdxmesh = "vsw_und_2b_mesh"
+	scale = 0.8
+}
+
+entity = {
+	name = "vsw_und_3a_entity"
+	pdxmesh = "vsw_und_3a_mesh"
+	scale = 0.8
+}
+
+entity = {
+	name = "vsw_und_3b_entity"
+	pdxmesh = "vsw_und_3b_mesh"
+	scale = 0.8
+}
+
+entity = {
+	name = "vsw_und_4a_entity"
+	pdxmesh = "vsw_und_4a_mesh"
+	scale = 0.8
+}
+
+entity = {
+	name = "vsw_und_4b_entity"
+	pdxmesh = "vsw_und_4b_mesh"
+	scale = 0.8
+}
+
+entity = {
+	name = "vsw_gun_1a_entity"
+	pdxmesh = "vsw_gun_1a_mesh"
+	scale = 0.95
+}
+
+entity = {
+	name = "vsw_gun_1b_entity"
+	pdxmesh = "vsw_gun_1b_mesh"
+	scale = 0.95
+}
+
+entity = {
+	name = "vsw_gun_2a_entity"
+	pdxmesh = "vsw_gun_2a_mesh"
+	scale = 0.95
+}
+
+entity = {
+	name = "vsw_gun_2b_entity"
+	pdxmesh = "vsw_gun_2b_mesh"
+	scale = 0.95
+}
+
+entity = {
+	name = "vsw_gun_3a_entity"
+	pdxmesh = "vsw_gun_3a_mesh"
+	scale = 0.95
+}
+
+entity = {
+	name = "vsw_gun_3b_entity"
+	pdxmesh = "vsw_gun_3b_mesh"
+	scale = 0.95
+}
+
+entity = {
+	name = "vsw_gun_4a_entity"
+	pdxmesh = "vsw_gun_4a_mesh"
+	scale = 0.95
+}
+
+entity = {
+	name = "vsw_gun_4b_entity"
+	pdxmesh = "vsw_gun_4b_mesh"
+	scale = 0.95
+}
+
+entity = {
+	name = "vsw_marco_senado_entity"
+	pdxmesh = "vsw_marco_senado_mesh"
+	scale = 1.0
+}
+
+entity = {
+	name = "vsw_marco_palacio_imperial_entity"
+	pdxmesh = "vsw_marco_palacio_imperial_mesh"
+	scale = 1.0
+}
+
+entity = {
+	name = "vsw_marco_portal_1313_entity"
+	pdxmesh = "vsw_marco_portal_1313_mesh"
+	scale = 1.0
+}
+
+entity = {
+	name = "vsw_marco_500_republica_entity"
+	pdxmesh = "vsw_marco_500_republica_mesh"
+	scale = 1.0
+}
+
+entity = {
+	name = "vsw_marco_palacio_theed_entity"
+	pdxmesh = "vsw_marco_palacio_theed_mesh"
+	scale = 1.0
+}
+
+entity = {
+	name = "vsw_marco_otoh_gunga_entity"
+	pdxmesh = "vsw_marco_otoh_gunga_mesh"
+	scale = 1.0
+}
+
+entity = {
+	name = "vsw_marco_palacio_jabba_entity"
+	pdxmesh = "vsw_marco_palacio_jabba_mesh"
+	scale = 1.0
+}
+
+entity = {
+	name = "vsw_marco_templo_massassi_entity"
+	pdxmesh = "vsw_marco_templo_massassi_mesh"
+	scale = 1.0
+}
+
+entity = {
+	name = "vsw_marco_cidade_nuvens_entity"
+	pdxmesh = "vsw_marco_cidade_nuvens_mesh"
+	scale = 1.0
+}
+
+entity = {
+	name = "vsw_marco_kachirho_entity"
+	pdxmesh = "vsw_marco_kachirho_mesh"
+	scale = 1.0
+}
+
+entity = {
+	name = "vsw_marco_tipoca_entity"
+	pdxmesh = "vsw_marco_tipoca_mesh"
+	scale = 1.0
+}
+
+entity = {
+	name = "vsw_marco_fortaleza_vader_entity"
+	pdxmesh = "vsw_marco_fortaleza_vader_mesh"
+	scale = 1.0
+}
+
+entity = {
+	name = "vsw_marco_sundari_entity"
+	pdxmesh = "vsw_marco_sundari_mesh"
+	scale = 1.0
+}
+
+entity = {
+	name = "vsw_marco_complexo_lothal_entity"
+	pdxmesh = "vsw_marco_complexo_lothal_mesh"
+	scale = 1.0
+}
+
+entity = {
+	name = "vsw_marco_palacio_aldera_entity"
+	pdxmesh = "vsw_marco_palacio_aldera_mesh"
+	scale = 1.0
+}
+
+entity = {
+	name = "vsw_marco_citadela_scarif_entity"
+	pdxmesh = "vsw_marco_citadela_scarif_mesh"
+	scale = 1.0
+}
+
+entity = {
+	name = "vsw_marco_cidade_jedha_entity"
+	pdxmesh = "vsw_marco_cidade_jedha_mesh"
+	scale = 1.0
+}
+
+entity = {
+	name = "vsw_marco_torre_nar_shaddaa_entity"
+	pdxmesh = "vsw_marco_torre_nar_shaddaa_mesh"
+	scale = 1.0
+}

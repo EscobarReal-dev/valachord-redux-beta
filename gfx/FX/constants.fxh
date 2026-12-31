@@ -14,16 +14,16 @@ Code
 static const float NIGHT_AMBIENT_BOOST = 3.0f; // can just be baked into the below later ye?
 
 
-static const float3 DayAmbientMapPosX = float3(0.1, 0.1, 0.05);  // right
-static const float3 DayAmbientMapNegX = float3(0.15, 0.15, 0.15);  // left
-static const float3 DayAmbientMapPosY = float3(0.03, 0.03, 0.06);  // kills everything
+static const float3 DayAmbientMapPosX = float3(0.18, 0.18, 0.15);  // right
+static const float3 DayAmbientMapNegX = float3(0.22, 0.22, 0.22);  // left
+static const float3 DayAmbientMapPosY = float3(0.14, 0.14, 0.15);  // kills everything
 static const float3 DayAmbientMapNegY = float3(0.0, 0.0, 0.0);  // from under
-static const float3 DayAmbientMapPosZ = float3(0.0502, 0.05023, 0.1023);  // top
-static const float3 DayAmbientMapNegZ = float3(0.03, 0.033, 0.033);  // bottom
+static const float3 DayAmbientMapPosZ = float3(0.14, 0.14, 0.17);  // top
+static const float3 DayAmbientMapNegZ = float3(0.12, 0.12, 0.12);  // bottom
 
 static const float3 NightAmbientMapPosX = float3(0.2, 0.2, 0.2);  // right
-static const float3 NightAmbientMapNegX = float3(0.0, 0.0, 0.0);  // left
-static const float3 NightAmbientMapPosY = float3(0.01, 0.01, 0.01);  // kills everything
+static const float3 NightAmbientMapNegX = float3(0.08, 0.08, 0.08);  // left
+static const float3 NightAmbientMapPosY = float3(0.06, 0.06, 0.07);  // kills everything
 static const float3 NightAmbientMapNegY = float3(0.0, 0.0, 0.1);  // from under
 static const float3 NightAmbientMapPosZ = float3(0.06, 0.1, 0.15);  // top
 static const float3 NightAmbientMapNegZ = float3(0.14, 0.14, 0.2);  // bottom
