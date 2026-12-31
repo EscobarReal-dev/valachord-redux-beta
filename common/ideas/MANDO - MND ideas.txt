@@ -88,7 +88,7 @@ ideas = {
 			modifier = {
 				naval_invasion_prep_speed = 0.5
 				amphibious_invasion = 0.25
-				naval_invasion_capacity = 10
+				naval_invasion_division_cap = 2
 				screening_without_screens = 0.3
 			}
 		}

@@ -2956,7 +2956,7 @@ operations = {
 		
 		modifier = {
 			naval_invasion_penalty = -0.25
-			naval_invasion_capacity = 12
+			naval_invasion_division_cap = 3
 		}
 		
 		targeted_modifier = {
