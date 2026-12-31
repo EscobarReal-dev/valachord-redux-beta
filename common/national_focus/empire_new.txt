@@ -30,16 +30,20 @@ focus_tree = {
 		}
 		
 		available = {
-			OR = {
-				MIM = { OR = { is_subject_of = EMP is_subject_of = ORA } }
-				AND = {
-					OR = { owns_state = 146 ORA = { owns_state = 146 is_subject_of = EMP } }
-					OR = { owns_state = 147 ORA = { owns_state = 147 is_subject_of = EMP } }
-					NOT = {
-						country_exists = MIM
+			# a guerra de Mimban precisa ter acabado, com vitoria ou derrota
+			custom_trigger_tooltip = {
+				tooltip = EMP_mimban_war_over_tt
+				OR = {
+					ORA = { has_country_flag = ORA_mimban_resolved }
+					has_global_flag = mim_peace_out
+					NOT = { country_exists = MIM }
+					MIM = { OR = { is_subject_of = EMP is_subject_of = ORA } }
+					# a Outer Rim caiu antes do fim da campanha
+					AND = {
+						NOT = { country_exists = ORA }
+						NOT = { has_war_with = MIM }
 					}
 				}
-				
 			}
 			has_country_flag = empire_disband_senate
 			
