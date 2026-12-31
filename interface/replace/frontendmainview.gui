@@ -189,7 +189,7 @@ guiTypes = {
 		{
 			name ="frontend_dev_logo"
 			spriteType = "GFX_frontend_dev_logo"
-			position = { x= 15 y = 300 }
+			position = { x= 15 y = 15 }
 			scale = 0.67
 		}
 		
@@ -197,7 +197,7 @@ guiTypes = {
 		{
 			name ="pdx_int_logo"
 			spriteType = "GFX_pdx_int_logo"
-			position = { x= 135 y = 300 }
+			position = { x= 135 y = 15 }
 			scale = 0.93
 		}
 
@@ -237,7 +237,7 @@ guiTypes = {
 	### SINGLE PLAYER MENU
 	containerWindowType = {
 		name = "mainmenu_single_player"
-		position = { x=0 y =0}
+		position = { x=-400 y =30}
 		size = { width = 320 height = 395}
 		Orientation = CENTER
 		Origo = center	
@@ -334,7 +334,8 @@ guiTypes = {
 	### MAIN MENU PANEL (bottom)
 	containerWindowType = {
 		name ="mainmenu_panel_bottom"
-		position = { x=0 y =65}
+		# menu a esquerda, para a figura no trono aparecer (centro: x=0)
+		position = { x=-400 y =95}
 		size = { width = 320 height = 450 }
 		Orientation = CENTER
 		Origo = center		
@@ -503,24 +504,24 @@ guiTypes = {
 	
 	containerWindowType = {
 		name = "mainmenu_social_buttons"
-		position = { x=-50 y=25 }	
+		position = { x=-450 y=55 }	
 		size = { width = 240 height = 90 }
 		Orientation = center	
 		origo = center
 		
 		positionType = {
 			name = "position_without_social_gui"
-			position = { x = 0 y = 175 }
+			position = { x = -400 y = 205 }
 		}
 
 		positionType = {
 			name = "subscription_position"
-			position = { x = -50 y = 109 }
+			position = { x = -450 y = 139 }
 		}
 
 		positionType = {
 			name = "subscription_position_without_social_gui"
-			position = { x = 0 y = 239 }
+			position = { x = -400 y = 269 }
 		}
 		
 		containerWindowType = {
