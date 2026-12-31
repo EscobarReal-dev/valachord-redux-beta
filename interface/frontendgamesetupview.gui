@@ -861,14 +861,6 @@ guiTypes = {
 				format = left
 			}
 			
-			iconType = {
-				name = "rebel_frame_1"
-				spriteType = "GFX_rebel_tree_frame"
-				position = { x = 130 y = -446 }
-				Orientation = "UPPER_LEFT"
-				alwaystransparent = yes
-			}
-			
 			# selo New: ORA (7o major), KAR, KAE e MON (8o a 10o minor). O jogo joga para o fim os paises ja jogados, por isso eles ficam por ultimo em common/bookmarks
 			iconType = {
 				name = "new_frame_1"
@@ -900,14 +892,6 @@ guiTypes = {
 				position = { x = 1045 y = -158 }
 				Orientation = "UPPER_LEFT"
 				alwaystransparent = yes
-			}
-			
-			iconType = {
-				name = "can_form_rebels"
-				spriteType = "GFX_can_form_alliance"
-				position = { x = 247 y = -446 }
-				Orientation = "UPPER_LEFT"
-				pdx_tooltip = "FE_CAN_FORM_ALLIANCE"
 			}
 			
 			iconType = {
