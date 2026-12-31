@@ -29,6 +29,10 @@ focus_tree = {
 		}
 		completion_reward = {
 			add_political_power = 75
+			custom_effect_tooltip = MON_uprising_delay_decisions_tt
+			unlock_decision_tooltip = MON_patrol_the_depths
+			unlock_decision_tooltip = MON_talk_with_the_quarren
+			unlock_decision_tooltip = MON_disarm_the_militias
 		}
 	}
 
@@ -331,6 +335,10 @@ focus_tree = {
 		}
 		completion_reward = {
 			add_political_power = 75
+			custom_effect_tooltip = MON_uprising_hasten_decisions_tt
+			unlock_decision_tooltip = MON_ignore_the_smugglers
+			unlock_decision_tooltip = MON_raise_shipyard_quotas
+			unlock_decision_tooltip = MON_ban_the_royal_symbols
 		}
 	}
 	focus = {

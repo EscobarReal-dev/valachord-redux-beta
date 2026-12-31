@@ -1,0 +1,10 @@
+ORA_mandalore_category = {
+	icon = GFX_Decision_Category_Icon_MandolorianHelm
+	priority = 195
+	allowed = { original_tag = ORA }
+	visible = {
+		has_government = imperial
+		ORA_mandalore_war_is_on = yes
+		NOT = { has_war_with = MDP }
+	}
+}

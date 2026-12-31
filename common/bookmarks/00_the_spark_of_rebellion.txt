@@ -232,7 +232,6 @@ bookmarks = {
 			}
 			ideas = {
 				slavery_profits
-				alien_population
 			}
 		}
 		"MON" = {

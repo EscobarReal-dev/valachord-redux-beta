@@ -1,0 +1,55 @@
+on_actions = {
+	# conta ha quanto tempo dura a guerra civil de Mandalore
+	on_daily_ORA = {
+		effect = {
+			if = {
+				limit = {
+					ORA_mandalore_war_is_on = yes
+					NOT = { has_global_flag = ORA_mandalore_war_clock }
+				}
+				set_global_flag = ORA_mandalore_war_clock
+			}
+			else_if = {
+				limit = {
+					has_global_flag = ORA_mandalore_war_clock
+					NOT = { ORA_mandalore_war_is_on = yes }
+				}
+				clr_global_flag = ORA_mandalore_war_clock
+				clr_country_flag = ORA_intervened_in_mandalore
+			}
+		}
+	}
+	# a Outer Rim interveio e um cla caiu: as terras dele vao para a Mandalore imperial, sem conferencia de paz
+	# ROOT = quem capitulou, FROM = quem venceu. Se outro cla venceu, fica como antes
+	on_capitulation_immediate = {
+		effect = {
+			if = {
+				limit = {
+					ROOT = {
+						MANDO_is_mandalorian_splinter_tag = yes
+						has_war_with = MDP
+						has_war_with = ORA
+					}
+					ORA = { has_country_flag = ORA_intervened_in_mandalore }
+					ORA_mandalore_imperial_side_fights = yes
+					FROM = { NOT = { MANDO_is_mandalorian_splinter_tag = yes } }
+				}
+				MDP = {
+					annex_country = {
+						target = ROOT
+						transfer_troops = no
+					}
+					every_owned_state = {
+						limit = {
+							CONTROLLER = {
+								NOT = { tag = MDP }
+								NOT = { has_war_with = MDP }
+							}
+						}
+						set_state_controller_to = MDP
+					}
+				}
+			}
+		}
+	}
+}

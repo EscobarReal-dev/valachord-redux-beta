@@ -60,7 +60,7 @@ division_template = {
 	name = "Stormtrooper Legion"
 	is_locked = yes
 	force_allow_recruiting = yes
-	division_cap = 4
+	division_cap = 10
 	division_names_group = EMP_ARM_01
 
 	regiments = {
@@ -170,6 +170,62 @@ division_template = {
 }
 
 units = {
+	division= {
+		name = "1st Stormtrooper Legion"
+		location = 1235
+		division_template = "Stormtrooper Legion"
+		start_experience_factor = 0.3
+		start_equipment_factor = 1.0
+	}
+	division= {
+		name = "2nd Stormtrooper Legion"
+		location = 1235
+		division_template = "Stormtrooper Legion"
+		start_experience_factor = 0.3
+		start_equipment_factor = 1.0
+	}
+	division= {
+		name = "3rd Stormtrooper Legion"
+		location = 1235
+		division_template = "Stormtrooper Legion"
+		start_experience_factor = 0.3
+		start_equipment_factor = 1.0
+	}
+	division= {
+		name = "4th Stormtrooper Legion"
+		location = 1295
+		division_template = "Stormtrooper Legion"
+		start_experience_factor = 0.3
+		start_equipment_factor = 1.0
+	}
+	division= {
+		name = "5th Stormtrooper Legion"
+		location = 1295
+		division_template = "Stormtrooper Legion"
+		start_experience_factor = 0.3
+		start_equipment_factor = 1.0
+	}
+	division= {
+		name = "6th Stormtrooper Legion"
+		location = 300
+		division_template = "Stormtrooper Legion"
+		start_experience_factor = 0.3
+		start_equipment_factor = 1.0
+	}
+	division= {
+		name = "7th Stormtrooper Legion"
+		location = 1252
+		division_template = "Stormtrooper Legion"
+		start_experience_factor = 0.3
+		start_equipment_factor = 1.0
+	}
+	division= {
+		name = "8th Stormtrooper Legion"
+		location = 1256
+		division_template = "Stormtrooper Legion"
+		start_experience_factor = 0.3
+		start_equipment_factor = 1.0
+	}
 	division= {
 		name = "1st Trandoshan Hunters"
 		location = 1235

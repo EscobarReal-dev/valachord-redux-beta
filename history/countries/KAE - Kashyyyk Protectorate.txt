@@ -78,7 +78,6 @@ if = {
 
 add_ideas = {
 	volunteer_only
-	alien_population
 	slavery_profits
 }
 

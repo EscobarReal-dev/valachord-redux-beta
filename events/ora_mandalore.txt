@@ -1,0 +1,23 @@
+add_namespace = ora_mandalore
+
+# para os clas: a Outer Rim entrou na guerra
+country_event = {
+	id = ora_mandalore.1
+	title = ora_mandalore.1.t
+	desc = ora_mandalore.1.d
+	picture = GFX_report_event_mandalorian_warrior
+	is_triggered_only = yes
+
+	option = { name = ora_mandalore.1.a }
+}
+
+# para a Mandalore imperial
+country_event = {
+	id = ora_mandalore.2
+	title = ora_mandalore.2.t
+	desc = ora_mandalore.2.d
+	picture = GFX_report_event_mandalorian_helmet
+	is_triggered_only = yes
+
+	option = { name = ora_mandalore.2.a }
+}

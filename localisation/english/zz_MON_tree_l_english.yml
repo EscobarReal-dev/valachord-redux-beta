@@ -259,3 +259,5 @@
  MON_rebel_cruisers_tt:0 "The rebels will begin the uprising with §G3§! more light cruisers."
  MON_rebel_tide_tt:0 "The rebels gain §G+10%§! army attack for the first §Y180§! days of the uprising."
  MON_forged_quotas_tt:0 "This state joins the rebels when the uprising begins."
+ MON_uprising_delay_decisions_tt:0 "Unlocks decisions in §YThe Inevitable Uprising§! that §Gdelay§! the civil war:"
+ MON_uprising_hasten_decisions_tt:0 "Unlocks decisions in §YThe Inevitable Uprising§! that §Rbring forward§! the civil war:"

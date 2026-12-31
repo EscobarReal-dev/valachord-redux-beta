@@ -1,0 +1,17 @@
+# a guerra civil mandaloriana esta acontecendo: algum lado dela ainda luta contra um cla
+ORA_mandalore_war_is_on = {
+	any_country = {
+		MANDO_is_mandalorian_tag = yes
+		has_idea = mandalorian_civil_war
+		any_enemy_country = { MANDO_is_mandalorian_splinter_tag = yes }
+	}
+}
+
+# a Mandalore imperial ainda esta na luta
+ORA_mandalore_imperial_side_fights = {
+	MDP = {
+		exists = yes
+		has_government = imperial
+		any_enemy_country = { MANDO_is_mandalorian_splinter_tag = yes }
+	}
+}

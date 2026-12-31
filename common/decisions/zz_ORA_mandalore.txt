@@ -1,0 +1,63 @@
+# aparece quando a guerra civil de Mandalore passa de um ano (contagem em zz_ORA_mandalore_on_actions.txt)
+ORA_mandalore_category = {
+	ORA_mandalore_intervene = {
+		icon = generic_mandalorian_helm
+		allowed = { original_tag = ORA }
+		visible = {
+			has_global_flag = { flag = ORA_mandalore_war_clock days > 364 }
+			NOT = { has_country_flag = ORA_intervened_in_mandalore }
+		}
+		cost = 100
+		fire_only_once = no
+		ai_will_do = {
+			base = 50
+		}
+		complete_effect = {
+			set_country_flag = ORA_intervened_in_mandalore
+			# do lado da Mandalore imperial, contra todos os clas
+			if = {
+				limit = { ORA_mandalore_imperial_side_fights = yes }
+				custom_effect_tooltip = ORA_mandalore_intervene_tt
+				hidden_effect = {
+					every_other_country = {
+						limit = {
+							MANDO_is_mandalorian_splinter_tag = yes
+							has_war_with = MDP
+							NOT = { has_war_with = ORA }
+						}
+						ORA = {
+							add_to_war = {
+								targeted_alliance = MDP
+								enemy = PREV
+								hostility_reason = asked_to_join
+								single_target_only = yes
+							}
+						}
+						country_event = { id = ora_mandalore.1 }
+					}
+					MDP = { country_event = { id = ora_mandalore.2 } }
+				}
+			}
+			# a Mandalore imperial ja caiu: a Outer Rim entra sozinha contra quem sobrou
+			else = {
+				custom_effect_tooltip = ORA_mandalore_intervene_alone_tt
+				hidden_effect = {
+					every_other_country = {
+						limit = {
+							MANDO_is_mandalorian_tag = yes
+							any_enemy_country = { MANDO_is_mandalorian_tag = yes }
+							NOT = { has_war_with = ORA }
+						}
+						ORA = {
+							declare_war_on = {
+								target = PREV
+								type = annex_everything
+							}
+						}
+						country_event = { id = ora_mandalore.1 }
+					}
+				}
+			}
+		}
+	}
+}
