@@ -1,0 +1,127 @@
+# Menu console imperial. Pecas usadas so no menu principal (interface/replace/frontendmainview.gui).
+# Botoes: 3 quadros (normal, clicado, mouse em cima), como o GFX_main_lobby_button do jogo.
+spriteTypes = {
+	corneredTileSpriteType = {
+		name = "GFX_valachord_menu_panel"
+		size = { x=320 y=320 }
+		texturefile = "gfx/interface/menu_console/panel.dds"
+		borderSize = { x=48 y=48 }
+		tilingCenter = no
+		effectFile = "gfx/FX/buttonstate_nodowneffect.lua"
+	}
+	spriteType = {
+		name = "GFX_valachord_menu_button"
+		texturefile = "gfx/interface/menu_console/button.dds"
+		noOfFrames = 3
+		effectFile = "gfx/FX/buttonstate_onlydisable.lua"
+	}
+	spriteType = {
+		name = "GFX_valachord_menu_social_homepage"
+		texturefile = "gfx/interface/menu_console/social_homepage.dds"
+		noOfFrames = 3
+		effectFile = "gfx/FX/buttonstate_onlydisable.lua"
+	}
+	spriteType = {
+		name = "GFX_valachord_menu_social_forum"
+		texturefile = "gfx/interface/menu_console/social_forum.dds"
+		noOfFrames = 3
+		effectFile = "gfx/FX/buttonstate_onlydisable.lua"
+	}
+	spriteType = {
+		name = "GFX_valachord_menu_social_discord"
+		texturefile = "gfx/interface/menu_console/social_discord.dds"
+		noOfFrames = 3
+		effectFile = "gfx/FX/buttonstate_onlydisable.lua"
+	}
+	spriteType = {
+		name = "GFX_valachord_menu_social_privacy"
+		texturefile = "gfx/interface/menu_console/social_privacy.dds"
+		noOfFrames = 3
+		effectFile = "gfx/FX/buttonstate_onlydisable.lua"
+	}
+	spriteType = {
+		name = "GFX_valachord_menu_social_bluesky"
+		texturefile = "gfx/interface/menu_console/social_bluesky.dds"
+		noOfFrames = 3
+		effectFile = "gfx/FX/buttonstate_onlydisable.lua"
+	}
+	spriteType = {
+		name = "GFX_valachord_menu_social_x"
+		texturefile = "gfx/interface/menu_console/social_x.dds"
+		noOfFrames = 3
+		effectFile = "gfx/FX/buttonstate_onlydisable.lua"
+	}
+	spriteType = {
+		name = "GFX_valachord_menu_social_facebook"
+		texturefile = "gfx/interface/menu_console/social_facebook.dds"
+		noOfFrames = 3
+		effectFile = "gfx/FX/buttonstate_onlydisable.lua"
+	}
+	spriteType = {
+		name = "GFX_valachord_menu_social_instagram"
+		texturefile = "gfx/interface/menu_console/social_instagram.dds"
+		noOfFrames = 3
+		effectFile = "gfx/FX/buttonstate_onlydisable.lua"
+	}
+	spriteType = {
+		name = "GFX_valachord_menu_social_youtube"
+		texturefile = "gfx/interface/menu_console/social_youtube.dds"
+		noOfFrames = 3
+		effectFile = "gfx/FX/buttonstate_onlydisable.lua"
+	}
+	spriteType = {
+		name = "GFX_valachord_menu_divider"
+		texturefile = "gfx/interface/menu_console/divider.dds"
+	}
+	spriteType = {
+		name = "GFX_valachord_menu_lights"
+		texturefile = "gfx/interface/menu_console/lights.dds"
+	}
+	spriteType = {
+		name = "GFX_valachord_menu_screen"
+		texturefile = "gfx/interface/menu_console/screen.dds"
+	}
+}
+
+bitmapfonts = {
+	bitmapfont = {
+		name = "valachord_menu"
+		fontfiles = {
+			"gfx/fonts/valachord_menu"
+		}
+		color = 0xffffffff
+	}
+	# idiomas com letras que esta fonte nao tem: mesma fonte do jogo
+	bitmapfont_override = {
+		name = "valachord_menu"
+		fontfiles = {
+			"gfx/fonts/hoi_20bs"
+			"gfx/fonts/hoi_20bs_cryllic"
+		}
+		languages = { "l_russian" "l_polish" }
+	}
+	bitmapfont_override = {
+		name = "valachord_menu"
+		fontfiles = {
+			"gfx/fonts/japanese/hoi_24header"
+		}
+		languages = { "l_japanese" }
+	}
+	bitmapfont_override = {
+		name = "valachord_menu"
+		fontfiles = {
+			"gfx/fonts/chinese/hoi_24header_1of4"
+			"gfx/fonts/chinese/hoi_24header_2of4"
+			"gfx/fonts/chinese/hoi_24header_3of4"
+			"gfx/fonts/chinese/hoi_24header_4of4"
+		}
+		languages = { "l_simp_chinese" }
+	}
+	bitmapfont_override = {
+		name = "valachord_menu"
+		fontfiles = {
+			"gfx/fonts/korean/hoi_24header"
+		}
+		languages = { "l_korean" }
+	}
+}
