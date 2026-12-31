@@ -20,6 +20,7 @@ NDefines.NCountry.FEMALE_UNIT_LEADER_BASE_CHANCE = {
 };
 -- removido na 1.20: NDefines.NNavy.NAVAL_INVASION_PREPARE_HOURS = 72;
 -- removido na 1.20: NDefines.NNavy.NAVAL_SUPREMACY_CAN_INVADE = 0.3;								-- required naval supremacy to perform invasions on an area
+NDefines.NNavy.FUEL_COST_MULT = 0.05;	-- 0.10: naves gastam metade do combustivel em todas as missoes
 NDefines.NNavy.AMPHIBIOUS_LANDING_PENALTY = -0.25;								-- amphibious landing penalty
 NDefines.NCountry.PARADROP_PENALTY = -0.1; 						-- Combat penalty when recently paradropped
 NDefines.NMilitary.PARADROP_HOURS = 24;							-- time paratroopers suffer penalties in combat
