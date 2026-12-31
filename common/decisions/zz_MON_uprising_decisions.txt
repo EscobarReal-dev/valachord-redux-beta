@@ -1,4 +1,5 @@
 # decisoes de Mon Cala sobre a contagem da guerra civil (uma de cada vez, as de adiar voltam depois de 365 dias, as de adiantar depois de 120)
+# as de adiar so aparecem depois do foco MON_jewel_in_chains (imperial) e as de adiantar depois do MON_free_seas_of_dac (rebelde)
 inevitable_uprising = {
 	MON_patrol_the_depths = {
 		icon = generic_arrest
@@ -7,6 +8,7 @@ inevitable_uprising = {
 			NOT = { has_country_flag = MON_uprising_decision_flag }
 		}
 		visible = {
+			has_completed_focus = MON_jewel_in_chains
 			NOT = { has_global_flag = mon_cala_uprising }
 		}
 		cost = 40
@@ -53,6 +55,7 @@ inevitable_uprising = {
 			NOT = { has_country_flag = MON_uprising_decision_flag }
 		}
 		visible = {
+			has_completed_focus = MON_jewel_in_chains
 			NOT = { has_global_flag = mon_cala_uprising }
 		}
 		cost = 60
@@ -99,6 +102,7 @@ inevitable_uprising = {
 			NOT = { has_country_flag = MON_uprising_decision_flag }
 		}
 		visible = {
+			has_completed_focus = MON_jewel_in_chains
 			NOT = { has_global_flag = mon_cala_uprising }
 		}
 		cost = 90
@@ -149,6 +153,7 @@ inevitable_uprising = {
 			NOT = { has_country_flag = MON_uprising_decision_flag }
 		}
 		visible = {
+			has_completed_focus = MON_free_seas_of_dac
 			NOT = { has_global_flag = mon_cala_uprising }
 		}
 		cost = 30
@@ -191,6 +196,7 @@ inevitable_uprising = {
 			NOT = { has_country_flag = MON_uprising_decision_flag }
 		}
 		visible = {
+			has_completed_focus = MON_free_seas_of_dac
 			NOT = { has_global_flag = mon_cala_uprising }
 		}
 		cost = 50
@@ -235,6 +241,7 @@ inevitable_uprising = {
 			NOT = { has_country_flag = MON_uprising_decision_flag }
 		}
 		visible = {
+			has_completed_focus = MON_free_seas_of_dac
 			NOT = { has_global_flag = mon_cala_uprising }
 		}
 		cost = 75
