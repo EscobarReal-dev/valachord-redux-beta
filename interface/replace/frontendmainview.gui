@@ -14,30 +14,674 @@ guiTypes = {
 		Origo = center
 		clipping = no 
 		
-		# O jogo (1.20) troca sozinho a imagem deste "Background" pela escolhida no seletor de fundos.
-		# Por isso a imagem do mod fica na janela de baixo, por cima dele.
 		background = {
 			name = "Background"
 			quadTextureSprite ="GFX_BlackBackground_01"
 			alwaystransparent = yes
 		}
 		containerWindowType = {
-			name ="valachord_menu_background"
-			position = { x=0 y =0 }
-			size = {
-				width = 1920
-				height = 1440
-				min = { width = 100% height = 100% }
-				max = { width = 100% height = 10000 }
+			name ="frontend_background_tile_01"
+			position = { x=-934 y =0 }	
+			size = { 
+				width = 52 
+				height = 800 
 				preserve_aspect_ratio = yes
 			}
 			Orientation = center
 			Origo = center
-			clipping = no
-
+			clipping = no 
+			
 			background = {
-				name = "Background"
-				quadTextureSprite ="GFX_valachord_menu_bg"
+				name = "Background"		
+				quadTextureSprite ="GFX_frontend_bg_tile_01"
+				alwaystransparent = yes
+			}
+		}
+		containerWindowType = {
+			name ="frontend_background_tile_02"
+			position = { x=-882 y =0 }	
+			size = { 
+				width = 52 
+				height = 800 
+				preserve_aspect_ratio = yes
+			}
+			Orientation = center
+			Origo = center
+			clipping = no 
+			
+			background = {
+				name = "Background"		
+				quadTextureSprite ="GFX_frontend_bg_tile_02"
+				alwaystransparent = yes
+			}
+		}
+		containerWindowType = {
+			name ="frontend_background_tile_03"
+			position = { x=-830 y =0 }	
+			size = { 
+				width = 52 
+				height = 800 
+				preserve_aspect_ratio = yes
+			}
+			Orientation = center
+			Origo = center
+			clipping = no 
+			
+			background = {
+				name = "Background"		
+				quadTextureSprite ="GFX_frontend_bg_tile_03"
+				alwaystransparent = yes
+			}
+		}
+		containerWindowType = {
+			name ="frontend_background_tile_04"
+			position = { x=-778 y =0 }	
+			size = { 
+				width = 52 
+				height = 800 
+				preserve_aspect_ratio = yes
+			}
+			Orientation = center
+			Origo = center
+			clipping = no 
+			
+			background = {
+				name = "Background"		
+				quadTextureSprite ="GFX_frontend_bg_tile_04"
+				alwaystransparent = yes
+			}
+		}
+		containerWindowType = {
+			name ="frontend_background_tile_05"
+			position = { x=-726 y =0 }	
+			size = { 
+				width = 52 
+				height = 800 
+				preserve_aspect_ratio = yes
+			}
+			Orientation = center
+			Origo = center
+			clipping = no 
+			
+			background = {
+				name = "Background"		
+				quadTextureSprite ="GFX_frontend_bg_tile_05"
+				alwaystransparent = yes
+			}
+		}
+		containerWindowType = {
+			name ="frontend_background_tile_06"
+			position = { x=-674 y =0 }	
+			size = { 
+				width = 52 
+				height = 800 
+				preserve_aspect_ratio = yes
+			}
+			Orientation = center
+			Origo = center
+			clipping = no 
+			
+			background = {
+				name = "Background"		
+				quadTextureSprite ="GFX_frontend_bg_tile_06"
+				alwaystransparent = yes
+			}
+		}
+		containerWindowType = {
+			name ="frontend_background_tile_07"
+			position = { x=-622 y =0 }	
+			size = { 
+				width = 52 
+				height = 800 
+				preserve_aspect_ratio = yes
+			}
+			Orientation = center
+			Origo = center
+			clipping = no 
+			
+			background = {
+				name = "Background"		
+				quadTextureSprite ="GFX_frontend_bg_tile_07"
+				alwaystransparent = yes
+			}
+		}
+		containerWindowType = {
+			name ="frontend_background_tile_08"
+			position = { x=-570 y =0 }	
+			size = { 
+				width = 52 
+				height = 800 
+				preserve_aspect_ratio = yes
+			}
+			Orientation = center
+			Origo = center
+			clipping = no 
+			
+			background = {
+				name = "Background"		
+				quadTextureSprite ="GFX_frontend_bg_tile_08"
+				alwaystransparent = yes
+			}
+		}
+		containerWindowType = {
+			name ="frontend_background_tile_09"
+			position = { x=-518 y =0 }	
+			size = { 
+				width = 52 
+				height = 800 
+				preserve_aspect_ratio = yes
+			}
+			Orientation = center
+			Origo = center
+			clipping = no 
+			
+			background = {
+				name = "Background"		
+				quadTextureSprite ="GFX_frontend_bg_tile_09"
+				alwaystransparent = yes
+			}
+		}
+		containerWindowType = {
+			name ="frontend_background_tile_10"
+			position = { x=-466 y =0 }	
+			size = { 
+				width = 52 
+				height = 800 
+				preserve_aspect_ratio = yes
+			}
+			Orientation = center
+			Origo = center
+			clipping = no 
+			
+			background = {
+				name = "Background"		
+				quadTextureSprite ="GFX_frontend_bg_tile_10"
+				alwaystransparent = yes
+			}
+		}
+		containerWindowType = {
+			name ="frontend_background_tile_11"
+			position = { x=-414 y =0 }	
+			size = { 
+				width = 52 
+				height = 800 
+				preserve_aspect_ratio = yes
+			}
+			Orientation = center
+			Origo = center
+			clipping = no 
+			
+			background = {
+				name = "Background"		
+				quadTextureSprite ="GFX_frontend_bg_tile_11"
+				alwaystransparent = yes
+			}
+		}
+		containerWindowType = {
+			name ="frontend_background_tile_12"
+			position = { x=-362 y =0 }	
+			size = { 
+				width = 52 
+				height = 800 
+				preserve_aspect_ratio = yes
+			}
+			Orientation = center
+			Origo = center
+			clipping = no 
+			
+			background = {
+				name = "Background"		
+				quadTextureSprite ="GFX_frontend_bg_tile_12"
+				alwaystransparent = yes
+			}
+		}
+		containerWindowType = {
+			name ="frontend_background_tile_13"
+			position = { x=-310 y =0 }	
+			size = { 
+				width = 52 
+				height = 800 
+				preserve_aspect_ratio = yes
+			}
+			Orientation = center
+			Origo = center
+			clipping = no 
+			
+			background = {
+				name = "Background"		
+				quadTextureSprite ="GFX_frontend_bg_tile_13"
+				alwaystransparent = yes
+			}
+		}
+		containerWindowType = {
+			name ="frontend_background_tile_14"
+			position = { x=-258 y =0 }	
+			size = { 
+				width = 52 
+				height = 800 
+				preserve_aspect_ratio = yes
+			}
+			Orientation = center
+			Origo = center
+			clipping = no 
+			
+			background = {
+				name = "Background"		
+				quadTextureSprite ="GFX_frontend_bg_tile_14"
+				alwaystransparent = yes
+			}
+		}
+		containerWindowType = {
+			name ="frontend_background_tile_15"
+			position = { x=-206 y =0 }	
+			size = { 
+				width = 52 
+				height = 800 
+				preserve_aspect_ratio = yes
+			}
+			Orientation = center
+			Origo = center
+			clipping = no 
+			
+			background = {
+				name = "Background"		
+				quadTextureSprite ="GFX_frontend_bg_tile_15"
+				alwaystransparent = yes
+			}
+		}
+		containerWindowType = {
+			name ="frontend_background_tile_16"
+			position = { x=-154 y =0 }	
+			size = { 
+				width = 52 
+				height = 800 
+				preserve_aspect_ratio = yes
+			}
+			Orientation = center
+			Origo = center
+			clipping = no 
+			
+			background = {
+				name = "Background"		
+				quadTextureSprite ="GFX_frontend_bg_tile_16"
+				alwaystransparent = yes
+			}
+		}
+		containerWindowType = {
+			name ="frontend_background_tile_17"
+			position = { x=-102 y =0 }	
+			size = { 
+				width = 52 
+				height = 800 
+				preserve_aspect_ratio = yes
+			}
+			Orientation = center
+			Origo = center
+			clipping = no 
+			
+			background = {
+				name = "Background"		
+				quadTextureSprite ="GFX_frontend_bg_tile_17"
+				alwaystransparent = yes
+			}
+		}
+		containerWindowType = {
+			name ="frontend_background_tile_18"
+			position = { x=-50 y =0 }	
+			size = { 
+				width = 52 
+				height = 800 
+				preserve_aspect_ratio = yes
+			}
+			Orientation = center
+			Origo = center
+			clipping = no 
+			
+			background = {
+				name = "Background"		
+				quadTextureSprite ="GFX_frontend_bg_tile_18"
+				alwaystransparent = yes
+			}
+		}
+		containerWindowType = {
+			name ="frontend_background_tile_19"
+			position = { x=2 y =0 }	
+			size = { 
+				width = 52 
+				height = 800 
+				preserve_aspect_ratio = yes
+			}
+			Orientation = center
+			Origo = center
+			clipping = no 
+			
+			background = {
+				name = "Background"		
+				quadTextureSprite ="GFX_frontend_bg_tile_19"
+				alwaystransparent = yes
+			}
+		}
+		containerWindowType = {
+			name ="frontend_background_tile_20"
+			position = { x=54 y =0 }	
+			size = { 
+				width = 52 
+				height = 800 
+				preserve_aspect_ratio = yes
+			}
+			Orientation = center
+			Origo = center
+			clipping = no 
+			
+			background = {
+				name = "Background"		
+				quadTextureSprite ="GFX_frontend_bg_tile_20"
+				alwaystransparent = yes
+			}
+		}
+		containerWindowType = {
+			name ="frontend_background_tile_21"
+			position = { x=106 y =0 }	
+			size = { 
+				width = 52 
+				height = 800 
+				preserve_aspect_ratio = yes
+			}
+			Orientation = center
+			Origo = center
+			clipping = no 
+			
+			background = {
+				name = "Background"		
+				quadTextureSprite ="GFX_frontend_bg_tile_21"
+				alwaystransparent = yes
+			}
+		}
+		containerWindowType = {
+			name ="frontend_background_tile_22"
+			position = { x=158 y =0 }	
+			size = { 
+				width = 52 
+				height = 800 
+				preserve_aspect_ratio = yes
+			}
+			Orientation = center
+			Origo = center
+			clipping = no 
+			
+			background = {
+				name = "Background"		
+				quadTextureSprite ="GFX_frontend_bg_tile_22"
+				alwaystransparent = yes
+			}
+		}
+		containerWindowType = {
+			name ="frontend_background_tile_23"
+			position = { x=210 y =0 }	
+			size = { 
+				width = 52 
+				height = 800 
+				preserve_aspect_ratio = yes
+			}
+			Orientation = center
+			Origo = center
+			clipping = no 
+			
+			background = {
+				name = "Background"		
+				quadTextureSprite ="GFX_frontend_bg_tile_23"
+				alwaystransparent = yes
+			}
+		}
+		containerWindowType = {
+			name ="frontend_background_tile_24"
+			position = { x=262 y =0 }	
+			size = { 
+				width = 52 
+				height = 800 
+				preserve_aspect_ratio = yes
+			}
+			Orientation = center
+			Origo = center
+			clipping = no 
+			
+			background = {
+				name = "Background"		
+				quadTextureSprite ="GFX_frontend_bg_tile_24"
+				alwaystransparent = yes
+			}
+		}
+		containerWindowType = {
+			name ="frontend_background_tile_25"
+			position = { x=314 y =0 }	
+			size = { 
+				width = 52 
+				height = 800 
+				preserve_aspect_ratio = yes
+			}
+			Orientation = center
+			Origo = center
+			clipping = no 
+			
+			background = {
+				name = "Background"		
+				quadTextureSprite ="GFX_frontend_bg_tile_25"
+				alwaystransparent = yes
+			}
+		}
+		containerWindowType = {
+			name ="frontend_background_tile_26"
+			position = { x=366 y =0 }	
+			size = { 
+				width = 52 
+				height = 800 
+				preserve_aspect_ratio = yes
+			}
+			Orientation = center
+			Origo = center
+			clipping = no 
+			
+			background = {
+				name = "Background"		
+				quadTextureSprite ="GFX_frontend_bg_tile_26"
+				alwaystransparent = yes
+			}
+		}
+		containerWindowType = {
+			name ="frontend_background_tile_27"
+			position = { x=418 y =0 }	
+			size = { 
+				width = 52 
+				height = 800 
+				preserve_aspect_ratio = yes
+			}
+			Orientation = center
+			Origo = center
+			clipping = no 
+			
+			background = {
+				name = "Background"		
+				quadTextureSprite ="GFX_frontend_bg_tile_27"
+				alwaystransparent = yes
+			}
+		}
+		containerWindowType = {
+			name ="frontend_background_tile_28"
+			position = { x=470 y =0 }	
+			size = { 
+				width = 52 
+				height = 800 
+				preserve_aspect_ratio = yes
+			}
+			Orientation = center
+			Origo = center
+			clipping = no 
+			
+			background = {
+				name = "Background"		
+				quadTextureSprite ="GFX_frontend_bg_tile_28"
+				alwaystransparent = yes
+			}
+		}
+		containerWindowType = {
+			name ="frontend_background_tile_29"
+			position = { x=522 y =0 }	
+			size = { 
+				width = 52 
+				height = 800 
+				preserve_aspect_ratio = yes
+			}
+			Orientation = center
+			Origo = center
+			clipping = no 
+			
+			background = {
+				name = "Background"		
+				quadTextureSprite ="GFX_frontend_bg_tile_29"
+				alwaystransparent = yes
+			}
+		}
+		containerWindowType = {
+			name ="frontend_background_tile_30"
+			position = { x=574 y =0 }	
+			size = { 
+				width = 52 
+				height = 800 
+				preserve_aspect_ratio = yes
+			}
+			Orientation = center
+			Origo = center
+			clipping = no 
+			
+			background = {
+				name = "Background"		
+				quadTextureSprite ="GFX_frontend_bg_tile_30"
+				alwaystransparent = yes
+			}
+		}
+		containerWindowType = {
+			name ="frontend_background_tile_31"
+			position = { x=626 y =0 }	
+			size = { 
+				width = 52 
+				height = 800 
+				preserve_aspect_ratio = yes
+			}
+			Orientation = center
+			Origo = center
+			clipping = no 
+			
+			background = {
+				name = "Background"		
+				quadTextureSprite ="GFX_frontend_bg_tile_31"
+				alwaystransparent = yes
+			}
+		}
+		containerWindowType = {
+			name ="frontend_background_tile_32"
+			position = { x=678 y =0 }	
+			size = { 
+				width = 52 
+				height = 800 
+				preserve_aspect_ratio = yes
+			}
+			Orientation = center
+			Origo = center
+			clipping = no 
+			
+			background = {
+				name = "Background"		
+				quadTextureSprite ="GFX_frontend_bg_tile_32"
+				alwaystransparent = yes
+			}
+		}
+		containerWindowType = {
+			name ="frontend_background_tile_33"
+			position = { x=730 y =0 }	
+			size = { 
+				width = 52 
+				height = 800 
+				preserve_aspect_ratio = yes
+			}
+			Orientation = center
+			Origo = center
+			clipping = no 
+			
+			background = {
+				name = "Background"		
+				quadTextureSprite ="GFX_frontend_bg_tile_33"
+				alwaystransparent = yes
+			}
+		}
+		containerWindowType = {
+			name ="frontend_background_tile_34"
+			position = { x=782 y =0 }	
+			size = { 
+				width = 52 
+				height = 800 
+				preserve_aspect_ratio = yes
+			}
+			Orientation = center
+			Origo = center
+			clipping = no 
+			
+			background = {
+				name = "Background"		
+				quadTextureSprite ="GFX_frontend_bg_tile_34"
+				alwaystransparent = yes
+			}
+		}
+		containerWindowType = {
+			name ="frontend_background_tile_35"
+			position = { x=834 y =0 }	
+			size = { 
+				width = 52 
+				height = 800 
+				preserve_aspect_ratio = yes
+			}
+			Orientation = center
+			Origo = center
+			clipping = no 
+			
+			background = {
+				name = "Background"		
+				quadTextureSprite ="GFX_frontend_bg_tile_35"
+				alwaystransparent = yes
+			}
+		}
+		containerWindowType = {
+			name ="frontend_background_tile_36"
+			position = { x=886 y =0 }	
+			size = { 
+				width = 52 
+				height = 800 
+				preserve_aspect_ratio = yes
+			}
+			Orientation = center
+			Origo = center
+			clipping = no 
+			
+			background = {
+				name = "Background"		
+				quadTextureSprite ="GFX_frontend_bg_tile_36"
+				alwaystransparent = yes
+			}
+		}
+		containerWindowType = {
+			name ="frontend_background_tile_37"
+			position = { x=938 y =0 }	
+			size = { 
+				width = 52 
+				height = 800 
+				preserve_aspect_ratio = yes
+			}
+			Orientation = center
+			Origo = center
+			clipping = no 
+			
+			background = {
+				name = "Background"		
+				quadTextureSprite ="GFX_frontend_bg_tile_37"
 				alwaystransparent = yes
 			}
 		}
@@ -116,10 +760,9 @@ guiTypes = {
 	### MAIN MENU PANEL (DLC Ownership) 
 	containerWindowType = {
 		name  ="mainmenu_dlc_ownership"
-		# lista de DLCs no lado direito: o menu ocupa o esquerdo
-		position = { x=-65 y =260 }
+		position = { x=50 y =360 }
 		size = { width = 370 height = 528}
-		Orientation = lower_right
+		Orientation = lower_left
 		origo = lower_left
 		scale = 0.6
 
@@ -148,8 +791,7 @@ guiTypes = {
 		{
 			name ="frontend_game_logo"
 			spriteType = "GFX_valachord_logo"
-			# logo antigo fora da tela: o logo novo ja vem na imagem de fundo (posicao antiga: x= 650 y = 175)
-			position = { x= 650 y = -3000 }
+			position = { x= 650 y = 175 }
 		}
 	}
 
@@ -238,22 +880,22 @@ guiTypes = {
 	### SINGLE PLAYER MENU
 	containerWindowType = {
 		name = "mainmenu_single_player"
-		position = { x=160 y =30}
+		position = { x=0 y =0}
 		size = { width = 320 height = 395}
-		Orientation = center_left
+		Orientation = CENTER
 		Origo = center	
 				
 		background = {
 			name = "Background"		
-			quadTextureSprite ="GFX_valachord_menu_panel"
+			quadTextureSprite ="GFX_tiled_window"
 		}
 		
 		ButtonType = {
 			name = "sp_continue_button"
 			position = { x = 16 y = 18 }
-			quadTextureSprite ="GFX_valachord_menu_button"	
+			quadTextureSprite ="GFX_main_lobby_button"	
 			buttonText = "FE_CONTINUE"
-			buttonFont = "valachord_menu"
+			buttonFont = "hoi_24header"
 			clicksound = click_default
 			oversound = ui_menu_over
 		}
@@ -293,9 +935,9 @@ guiTypes = {
 		ButtonType = {
 			name = "sp_new_button"
 			position = { x = 16 y = 58 }
-			quadTextureSprite ="GFX_valachord_menu_button"	
+			quadTextureSprite ="GFX_main_lobby_button"	
 			buttonText = "FE_NEW"
-			buttonFont = "valachord_menu"
+			buttonFont = "hoi_24header"
 			clicksound = click_default
 			oversound = ui_menu_over
 		}
@@ -303,9 +945,9 @@ guiTypes = {
 		ButtonType = {
 			name = "sp_load_button"
 			position = {  x = 16 y = 98 }
-			quadTextureSprite ="GFX_valachord_menu_button"	
+			quadTextureSprite ="GFX_main_lobby_button"	
 			buttonText = "MENU_BAR_LOAD"
-			buttonFont = "valachord_menu"
+			buttonFont = "hoi_24header"
 			clicksound = click_default
 			oversound = ui_menu_over
 		}
@@ -313,33 +955,19 @@ guiTypes = {
 		ButtonType = {
 			name = "sp_tutorial_button"
 			position = { x = 16 y = 138}
-			quadTextureSprite ="GFX_valachord_menu_button"	
+			quadTextureSprite ="GFX_main_lobby_button"	
 			buttonText = "FE_TUTORIAL"
-			buttonFont = "valachord_menu"
+			buttonFont = "hoi_24header"
 			clicksound = click_default
 			oversound = ui_menu_over
 		}
 		
-		iconType = {
-			name = "valachord_sp_lights"
-			spriteType = "GFX_valachord_menu_lights"
-			position = { x = 16 y = 182 }
-			alwaystransparent = yes
-		}
-
-		iconType = {
-			name = "valachord_sp_screen"
-			spriteType = "GFX_valachord_menu_screen"
-			position = { x = 16 y = 270 }
-			alwaystransparent = yes
-		}
-
 		ButtonType = {
 			name = "sp_back_button"
 			position = { x = 16 y = 218 }
-			quadTextureSprite ="GFX_valachord_menu_button"	
+			quadTextureSprite ="GFX_main_lobby_button"	
 			buttonText = "BACK"
-			buttonFont = "valachord_menu"
+			buttonFont = "hoi_24header"
 			clicksound = click_close
 			oversound = ui_menu_over
 			shortcut = "ESCAPE"
@@ -349,10 +977,9 @@ guiTypes = {
 	### MAIN MENU PANEL (bottom)
 	containerWindowType = {
 		name ="mainmenu_panel_bottom"
-		# menu colado na borda esquerda, para nao cobrir o logo nem a figura no trono
-		position = { x=160 y =95}
+		position = { x=0 y =65}
 		size = { width = 320 height = 450 }
-		Orientation = center_left
+		Orientation = CENTER
 		Origo = center		
 
 		positionType = {
@@ -362,14 +989,14 @@ guiTypes = {
 				
 		background = {
 			name = "Background"		
-			quadTextureSprite ="GFX_valachord_menu_panel"
+			quadTextureSprite ="GFX_tiled_window"
 		}
 			
 		ButtonType = {
 			name = "single_player_button"
 			position = { x = 16 y = 18 }
-			quadTextureSprite ="GFX_valachord_menu_button"
-			font = "valachord_menu"			
+			quadTextureSprite ="GFX_main_lobby_button"
+			font = "hoi_24header"			
 			text = "FE_SINGLE_PLAYER"				
 			clicksound = click_default			
 			oversound = ui_menu_over
@@ -378,8 +1005,8 @@ guiTypes = {
 		ButtonType = {
 			name = "multi_player_button"
 			position = { x = 16 y = 58}
-			quadTextureSprite ="GFX_valachord_menu_button"
-			font = "valachord_menu"			
+			quadTextureSprite ="GFX_main_lobby_button"
+			font = "hoi_24header"			
 			text = "FE_MULTI_PLAYER"			
 			clicksound = click_default
 			oversound = ui_menu_over
@@ -414,9 +1041,9 @@ guiTypes = {
 		ButtonType = {
 			name = "settings_button"
 			position = { x = 16 y = 98 }
-			quadTextureSprite ="GFX_valachord_menu_button"	
+			quadTextureSprite ="GFX_main_lobby_button"	
 			buttonText = "OPTIONS"
-			buttonFont = "valachord_menu"
+			buttonFont = "hoi_24header"
 			clicksound = click_default
 			oversound = ui_menu_over
 		}
@@ -424,9 +1051,9 @@ guiTypes = {
 		buttonType = {
 			name = "career_profile_button"
 			position = { x = 16 y = 138 }
-			quadTextureSprite ="GFX_valachord_menu_button"
+			quadTextureSprite ="GFX_main_lobby_button"
 			buttonText = "MENU_BAR_CAREER_PROFILE"
-			buttonFont = "valachord_menu"
+			buttonFont = "hoi_24header"
 			clicksound = click_default
 			oversound = ui_menu_over
 		}
@@ -443,9 +1070,9 @@ guiTypes = {
 		buttonType = {
 			name = "friends_button"
 			position = { x = 16 y = 178 }
-			quadTextureSprite ="GFX_valachord_menu_button"
+			quadTextureSprite ="GFX_main_lobby_button"
 			buttonText = "MENU_BAR_FRIENDS"
-			buttonFont = "valachord_menu"
+			buttonFont = "hoi_24header"
 			clicksound = click_default
 			oversound = ui_menu_over
 		}
@@ -453,33 +1080,26 @@ guiTypes = {
 		ButtonType = {
 			name = "credits_button"
 			position = {  x = 16 y = 218 }
-			quadTextureSprite ="GFX_valachord_menu_button"	
+			quadTextureSprite ="GFX_main_lobby_button"	
 			buttonText = "FE_CREDITS"
-			buttonFont = "valachord_menu"
+			buttonFont = "hoi_24header"
 			clicksound = click_default
 			oversound = ui_menu_over
 		}
 		
-		iconType = {
-			name = "valachord_menu_lights"
-			spriteType = "GFX_valachord_menu_lights"
-			position = { x = 16 y = 262 }
-			alwaystransparent = yes
-		}
-
 		ButtonType = {
 			name = "nudge_button"
 			position = { x = 16 y = 258 }
-			quadTextureSprite ="GFX_valachord_menu_button"	
+			quadTextureSprite ="GFX_main_lobby_button"	
 			buttonText = "Nudge!"
-			buttonFont = "valachord_menu"
+			buttonFont = "hoi_24header"
 		}
 
 		ButtonType = {
 			name = "exit_button"
 			position = { x = 16 y = 300 }
-			quadTextureSprite ="GFX_valachord_menu_button"
-			font = "valachord_menu"			
+			quadTextureSprite ="GFX_main_lobby_button"
+			font = "hoi_24header"			
 			text = "FE_EXIT"			
 			clicksound = click_default
 			oversound = ui_menu_over
@@ -489,7 +1109,7 @@ guiTypes = {
 		iconType = {
 			name = "subscription_divider"
 			position = { x = 4 y = 336 }
-			spriteType = "GFX_valachord_menu_divider"
+			spriteType = "GFX_main_lobby_divider"
 		}
 
 		containerWindowType = {
@@ -500,9 +1120,9 @@ guiTypes = {
 			ButtonType = {
 				name = "show_subscription"
 				position = { x = 0 y = 0 }
-				quadTextureSprite ="GFX_valachord_menu_screen"
+				quadTextureSprite ="GFX_subscription_widget"
 				buttonText = "SUBSCRIPTION_WIDGET"
-				buttonFont = "valachord_menu"
+				buttonFont = "hoi_24header"
 				multiline = yes
 			}
 		}
@@ -515,10 +1135,10 @@ guiTypes = {
 			ButtonType = {
 				name = "show_subscription"
 				position = { x = 0 y = 0 }
-				quadTextureSprite ="GFX_valachord_menu_screen"
+				quadTextureSprite ="GFX_subscription_widget_active"
 				frame = 1
 				buttonText = "SUBSCRIPTION_WIDGET_SUBSCRIBED"
-				buttonFont = "valachord_menu"
+				buttonFont = "hoi_24header"
 				multiline = yes
 			}
 		}
@@ -526,24 +1146,24 @@ guiTypes = {
 	
 	containerWindowType = {
 		name = "mainmenu_social_buttons"
-		position = { x=110 y=55 }	
+		position = { x=-50 y=25 }	
 		size = { width = 240 height = 90 }
-		Orientation = center_left	
+		Orientation = center	
 		origo = center
 		
 		positionType = {
 			name = "position_without_social_gui"
-			position = { x = 160 y = 205 }
+			position = { x = 0 y = 175 }
 		}
 
 		positionType = {
 			name = "subscription_position"
-			position = { x = 110 y = 139 }
+			position = { x = -50 y = 109 }
 		}
 
 		positionType = {
 			name = "subscription_position_without_social_gui"
-			position = { x = 160 y = 269 }
+			position = { x = 0 y = 239 }
 		}
 		
 		containerWindowType = {
@@ -596,7 +1216,7 @@ guiTypes = {
             ButtonType = {
                 name = "homepage_button"
                 position = { x=0 y=0 }
-                quadTextureSprite ="GFX_valachord_menu_social_homepage"
+                quadTextureSprite ="homepage"
                 clicksound = click_default
                 pdx_tooltip = "MENU_HOMEPAGE"
                 scale = 0.9
@@ -604,7 +1224,7 @@ guiTypes = {
             ButtonType = {
                 name = "forum_button"
                 position = { x=36 y=0 }
-                quadTextureSprite ="GFX_valachord_menu_social_forum"
+                quadTextureSprite ="forum"
                 clicksound = click_default
                 pdx_tooltip = "MENU_FORUM"
                 web_link = "http://forum.paradoxplaza.com/forum/forumdisplay.php?844-Hearts-of-Iron-IV"
@@ -613,7 +1233,7 @@ guiTypes = {
             ButtonType = {
                 name = "discord_button"
                 position = { x=72 y=0 }
-                quadTextureSprite ="GFX_valachord_menu_social_discord"
+                quadTextureSprite ="discord"
                 #clicksound = click_default
                 pdx_tooltip = "MENU_DISCORD"
                 web_link = "https://discord.gg/hoi4"
@@ -622,7 +1242,7 @@ guiTypes = {
             ButtonType = {
                 name = "privacy_policy_button"
                 position = { x=108 y=0 }
-                quadTextureSprite ="GFX_valachord_menu_social_privacy"
+                quadTextureSprite ="privacy"
                 #clicksound = click_default
                 pdx_tooltip = "MENU_PRIVACY_POLICY"
                 scale = 0.9
@@ -634,7 +1254,7 @@ guiTypes = {
             ButtonType = {
                 name = "bluesky_button"
                 position = { x=0 y=0 }
-                quadTextureSprite ="GFX_valachord_menu_social_bluesky"
+                quadTextureSprite ="bluesky"
                 #clicksound = click_default
                 pdx_tooltip = "MENU_BLUESKY"
                 web_link = "https://bsky.app/profile/hoi.paradoxinteractive.com"
@@ -643,7 +1263,7 @@ guiTypes = {
             ButtonType = {
                 name = "twitter_button"
                 position = { x=36 y=0 }
-                quadTextureSprite ="GFX_valachord_menu_social_x"
+                quadTextureSprite ="x"
                 #clicksound = click_default
                 pdx_tooltip = "MENU_X"
                 web_link = "https://x.com/hoi_game"
@@ -652,7 +1272,7 @@ guiTypes = {
             ButtonType = {
                 name = "facebook_button"
                 position = { x=72 y=0 }
-                quadTextureSprite ="GFX_valachord_menu_social_facebook"
+                quadTextureSprite ="facebook"
                 clicksound = click_default
                 pdx_tooltip = "MENU_FACEBOOK"
                 web_link = "https://www.facebook.com/Heartsofiron"
@@ -661,7 +1281,7 @@ guiTypes = {
             ButtonType = {
                 name = "instagram_button"
                 position = { x=108 y=0 }
-                quadTextureSprite ="GFX_valachord_menu_social_instagram"
+                quadTextureSprite ="instagram"
                 #clicksound = click_default
                 pdx_tooltip = "MENU_INSTAGRAM"
                 web_link = "https://www.instagram.com/hearts_of_iron_pdx"
@@ -671,7 +1291,7 @@ guiTypes = {
             ButtonType = {
                 name = "youtube_button"
                 position = { x=144 y=0 }
-                quadTextureSprite ="GFX_valachord_menu_social_youtube"
+                quadTextureSprite ="youtube"
                 #clicksound = click_default
                 pdx_tooltip = "MENU_YOUTUBE"
                 web_link = "https://www.youtube.com/@HeartsOfIronOfficial"
