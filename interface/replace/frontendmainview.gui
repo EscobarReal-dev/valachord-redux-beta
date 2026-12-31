@@ -125,7 +125,8 @@ guiTypes = {
 		{
 			name ="frontend_game_logo"
 			spriteType = "GFX_valachord_logo"
-			position = { x= 650 y = 175 }
+			# logo antigo fora da tela: o logo novo ja vem na imagem de fundo (posicao antiga: x= 650 y = 175)
+			position = { x= 650 y = -3000 }
 		}
 	}
 
