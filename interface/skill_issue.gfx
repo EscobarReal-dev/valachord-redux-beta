@@ -2,16 +2,16 @@ spriteTypes = {
 	frameAnimatedSpriteType = {
 		name = "GFX_SKILL_ISSUE"
 		texturefile = "gfx/leaders/FED/Skill_Issue.png"
-		noOfFrames = 36
-		animation_rate_fps = 12
+		noOfFrames = 18
+		animation_rate_fps = 6
 		looping = yes
 		play_on_show = yes
 	}
 	frameAnimatedSpriteType = {
 		name = "GFX_I_CAN_POST_ANYTHING"
 		texturefile = "gfx/event_pictures/i_can_post_anything.png"
-		noOfFrames = 73
-		animation_rate_fps = 18
+		noOfFrames = 19
+		animation_rate_fps = 5
 		looping = yes
 		play_on_show = yes
 	}
