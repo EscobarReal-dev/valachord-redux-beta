@@ -1,0 +1,11 @@
+# Fundo parado do menu. Para voltar a animacao: tirar o .desligado de animated_frontendmainviewbg.gfx e de replace/frontendmainview.gui
+spriteTypes = {
+	corneredTileSpriteType = {
+		name = "GFX_valachord_menu_bg"
+		texturefile = "gfx/interface/menu_sala_do_trono.dds"
+		borderSize = { x=0 y=0 }
+		size = { x=1920 y=1440 }
+		tilingCenter = no
+		effectFile = "gfx/FX/buttonstate.shader"
+	}
+}
