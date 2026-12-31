@@ -238,10 +238,10 @@ guiTypes = {
 	### SINGLE PLAYER MENU
 	containerWindowType = {
 		name = "mainmenu_single_player"
-		position = { x=-5 y =30}
+		position = { x=155 y =30}
 		size = { width = 320 height = 395}
 		Orientation = center_left
-		Origo = center_left	
+		Origo = center	
 				
 		background = {
 			name = "Background"		
@@ -336,10 +336,10 @@ guiTypes = {
 	containerWindowType = {
 		name ="mainmenu_panel_bottom"
 		# menu colado na borda esquerda, para nao cobrir o logo nem a figura no trono
-		position = { x=-5 y =95}
+		position = { x=155 y =95}
 		size = { width = 320 height = 450 }
 		Orientation = center_left
-		Origo = center_left		
+		Origo = center		
 
 		positionType = {
 			name = "subscription_size"
@@ -505,24 +505,24 @@ guiTypes = {
 	
 	containerWindowType = {
 		name = "mainmenu_social_buttons"
-		position = { x=-15 y=55 }	
+		position = { x=105 y=55 }	
 		size = { width = 240 height = 90 }
 		Orientation = center_left	
-		origo = center_left
+		origo = center
 		
 		positionType = {
 			name = "position_without_social_gui"
-			position = { x = 35 y = 205 }
+			position = { x = 155 y = 205 }
 		}
 
 		positionType = {
 			name = "subscription_position"
-			position = { x = -15 y = 139 }
+			position = { x = 105 y = 139 }
 		}
 
 		positionType = {
 			name = "subscription_position_without_social_gui"
-			position = { x = 35 y = 269 }
+			position = { x = 155 y = 269 }
 		}
 		
 		containerWindowType = {
