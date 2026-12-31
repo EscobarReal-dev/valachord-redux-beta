@@ -3,7 +3,7 @@ characters = {
 		name = "Orson Krennic"
 		country_leader = {
 			ideology = technocracy
-			traits = { imperial_architect }		
+			traits = { EMP_director_weapons_research imperial_architect }		
 			desc = POLITICS_KRENNIC_DESC
 		}
 		field_marshal = {
