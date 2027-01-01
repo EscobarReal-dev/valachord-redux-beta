@@ -1,0 +1,41 @@
+ideas = {
+	country = {
+		KAE_court_smuggled_arms = {
+			allowed = { always = no }
+			allowed_civil_war = { always = yes }
+			removal_cost = -1
+			picture = kashyyyk_above_ideology
+			modifier = {
+				army_attack_factor = 0.05
+			}
+		}
+		KAE_court_kahdah_command = {
+			allowed = { always = no }
+			allowed_civil_war = { always = yes }
+			removal_cost = -1
+			picture = imperial_officer_salute
+			modifier = {
+				army_defence_factor = 0.05
+				planning_speed = 0.15
+			}
+		}
+		KAE_court_cradossk_command = {
+			allowed = { always = no }
+			allowed_civil_war = { always = yes }
+			removal_cost = -1
+			picture = kashyyyk_above_ideology
+			modifier = {
+				breakthrough_factor = 0.10
+			}
+		}
+		KAE_court_sacred_ground = {
+			allowed = { always = no }
+			allowed_civil_war = { always = yes }
+			removal_cost = -1
+			picture = kashyyyk_above_ideology
+			modifier = {
+				special_forces_attack_factor = 0.10
+			}
+		}
+	}
+}

@@ -1,0 +1,930 @@
+add_namespace = kae_court
+
+# Kashyyyk imperial: humanos ou trandoshanos. Calendario em zz_KAE_court_effects.txt (todos em uns 2 anos)
+
+country_event = {
+	id = kae_court.1
+	title = kae_court.1.t
+	desc = kae_court.1.d
+	picture = GFX_report_event_generic_two_imperials
+	is_triggered_only = yes
+
+	option = {
+		name = kae_court.1.a
+		ai_chance = {
+			base = 50
+			modifier = {
+				factor = 0
+				has_country_flag = KAE_ai_trandoshan
+			}
+		}
+		if = {
+			limit = { has_power_balance = { id = KAE_power_balance } }
+			add_power_balance_value = {
+				id = KAE_power_balance
+				value = 0.05
+				tooltip_side = KAE_human_side
+			}
+			hidden_effect = { KAE_update_division_limits = yes }
+		}
+		add_stability = 0.05
+		custom_effect_tooltip = KAE_court_lose_hunter_1_tt
+		hidden_effect = {
+			random_country_division = {
+				limit = { division_has_majority_template = trandoshan_hunter }
+				destroy_unit = yes
+			}
+		}
+		hidden_effect = { country_event = { id = kae_court.11 days = 90 random_days = 30 } }
+	}
+	option = {
+		name = kae_court.1.b
+		ai_chance = {
+			base = 50
+			modifier = {
+				factor = 0
+				has_country_flag = KAE_ai_human
+			}
+		}
+		if = {
+			limit = { has_power_balance = { id = KAE_power_balance } }
+			add_power_balance_value = {
+				id = KAE_power_balance
+				value = -0.05
+				tooltip_side = KAE_trandoshan_side
+			}
+			hidden_effect = { KAE_update_division_limits = yes }
+		}
+		add_stability = -0.05
+		hidden_effect = { KAE_ensure_hunter_template = yes }
+		capital_scope = {
+			create_unit = {
+				division = "name = \"Trandoshan Hunters\" division_template = \"Trandoshan Hunters\" start_experience_factor = 0.3 start_equipment_factor = 1.0"
+				owner = KAE
+				count = 2
+			}
+		}
+		hidden_effect = { country_event = { id = kae_court.12 days = 90 random_days = 30 } }
+	}
+}
+
+country_event = {
+	id = kae_court.2
+	title = kae_court.2.t
+	desc = kae_court.2.d
+	picture = GFX_report_event_generic_blaster
+	is_triggered_only = yes
+
+	option = {
+		name = kae_court.2.a
+		ai_chance = {
+			base = 50
+			modifier = {
+				factor = 0
+				has_country_flag = KAE_ai_trandoshan
+			}
+		}
+		if = {
+			limit = { has_power_balance = { id = KAE_power_balance } }
+			add_power_balance_value = {
+				id = KAE_power_balance
+				value = 0.05
+				tooltip_side = KAE_human_side
+			}
+			hidden_effect = { KAE_update_division_limits = yes }
+		}
+		add_equipment_to_stockpile = {
+			type = infantry_equipment
+			amount = 2000
+		}
+	}
+	option = {
+		name = kae_court.2.b
+		ai_chance = {
+			base = 50
+			modifier = {
+				factor = 0
+				has_country_flag = KAE_ai_human
+			}
+		}
+		if = {
+			limit = { has_power_balance = { id = KAE_power_balance } }
+			add_power_balance_value = {
+				id = KAE_power_balance
+				value = -0.05
+				tooltip_side = KAE_trandoshan_side
+			}
+			hidden_effect = { KAE_update_division_limits = yes }
+		}
+		army_experience = 50
+		add_timed_idea = {
+			idea = KAE_court_smuggled_arms
+			days = 365
+		}
+	}
+}
+
+country_event = {
+	id = kae_court.3
+	title = kae_court.3.t
+	desc = kae_court.3.d
+	picture = GFX_report_event_generic_fighting
+	is_triggered_only = yes
+
+	option = {
+		name = kae_court.3.a
+		ai_chance = {
+			base = 50
+			modifier = {
+				factor = 0
+				has_country_flag = KAE_ai_trandoshan
+			}
+		}
+		if = {
+			limit = { has_power_balance = { id = KAE_power_balance } }
+			add_power_balance_value = {
+				id = KAE_power_balance
+				value = 0.1
+				tooltip_side = KAE_human_side
+			}
+			hidden_effect = { KAE_update_division_limits = yes }
+		}
+		add_manpower = 5000
+		every_owned_state = {
+			limit = {
+				is_controlled_by = ROOT
+				is_core_of = KAR
+				NOT = { is_core_of = ROOT }
+			}
+			add_resistance = -15
+		}
+	}
+	option = {
+		name = kae_court.3.b
+		ai_chance = {
+			base = 50
+			modifier = {
+				factor = 0
+				has_country_flag = KAE_ai_human
+			}
+		}
+		if = {
+			limit = { has_power_balance = { id = KAE_power_balance } }
+			add_power_balance_value = {
+				id = KAE_power_balance
+				value = -0.1
+				tooltip_side = KAE_trandoshan_side
+			}
+			hidden_effect = { KAE_update_division_limits = yes }
+		}
+		army_experience = 75
+		every_owned_state = {
+			limit = {
+				is_controlled_by = ROOT
+				is_core_of = KAR
+				NOT = { is_core_of = ROOT }
+			}
+			add_resistance = 15
+		}
+	}
+}
+
+country_event = {
+	id = kae_court.4
+	title = kae_court.4.t
+	desc = kae_court.4.d
+	picture = GFX_report_event_generic_coruscant
+	is_triggered_only = yes
+
+	option = {
+		name = kae_court.4.a
+		ai_chance = {
+			base = 50
+			modifier = {
+				factor = 0
+				has_country_flag = KAE_ai_trandoshan
+			}
+		}
+		if = {
+			limit = { has_power_balance = { id = KAE_power_balance } }
+			add_power_balance_value = {
+				id = KAE_power_balance
+				value = 0.1
+				tooltip_side = KAE_human_side
+			}
+			hidden_effect = { KAE_update_division_limits = yes }
+		}
+		add_political_power = 150
+		random_owned_controlled_state = {
+			prioritize = { 141 }
+			limit = { KAE_is_protectorate_state = yes }
+			add_extra_state_shared_building_slots = 1
+			add_building_construction = { type = industrial_complex level = 1 instant_build = yes }
+		}
+		hidden_effect = { country_event = { id = kae_court.41 days = 90 random_days = 30 } }
+	}
+	option = {
+		name = kae_court.4.b
+		ai_chance = {
+			base = 50
+			modifier = {
+				factor = 0
+				has_country_flag = KAE_ai_human
+			}
+		}
+		if = {
+			limit = { has_power_balance = { id = KAE_power_balance } }
+			add_power_balance_value = {
+				id = KAE_power_balance
+				value = -0.1
+				tooltip_side = KAE_trandoshan_side
+			}
+			hidden_effect = { KAE_update_division_limits = yes }
+		}
+		add_stability = -0.10
+		random_owned_controlled_state = {
+			prioritize = { 141 }
+			limit = { KAE_is_protectorate_state = yes }
+			add_extra_state_shared_building_slots = 2
+			add_building_construction = { type = arms_factory level = 2 instant_build = yes }
+		}
+		hidden_effect = { country_event = { id = kae_court.42 days = 90 random_days = 30 } }
+	}
+}
+
+country_event = {
+	id = kae_court.5
+	title = kae_court.5.t
+	desc = kae_court.5.d
+	picture = GFX_report_event_barkhi_tactical_screen
+	is_triggered_only = yes
+
+	option = {
+		name = kae_court.5.a
+		ai_chance = {
+			base = 50
+			modifier = {
+				factor = 0
+				has_country_flag = KAE_ai_trandoshan
+			}
+		}
+		if = {
+			limit = { has_power_balance = { id = KAE_power_balance } }
+			add_power_balance_value = {
+				id = KAE_power_balance
+				value = 0.15
+				tooltip_side = KAE_human_side
+			}
+			hidden_effect = { KAE_update_division_limits = yes }
+		}
+		add_ideas = KAE_court_kahdah_command
+	}
+	option = {
+		name = kae_court.5.b
+		ai_chance = {
+			base = 50
+			modifier = {
+				factor = 0
+				has_country_flag = KAE_ai_human
+			}
+		}
+		if = {
+			limit = { has_power_balance = { id = KAE_power_balance } }
+			add_power_balance_value = {
+				id = KAE_power_balance
+				value = -0.15
+				tooltip_side = KAE_trandoshan_side
+			}
+			hidden_effect = { KAE_update_division_limits = yes }
+		}
+		custom_effect_tooltip = KAE_court_cradossk_tt
+		hidden_effect = { KAE_court_promote_cradossk = yes }
+		add_ideas = KAE_court_cradossk_command
+	}
+}
+
+country_event = {
+	id = kae_court.6
+	title = kae_court.6.t
+	desc = kae_court.6.d
+	picture = GFX_report_event_generic_industry
+	is_triggered_only = yes
+
+	option = {
+		name = kae_court.6.a
+		ai_chance = {
+			base = 50
+			modifier = {
+				factor = 0
+				has_country_flag = KAE_ai_trandoshan
+			}
+		}
+		if = {
+			limit = { has_power_balance = { id = KAE_power_balance } }
+			add_power_balance_value = {
+				id = KAE_power_balance
+				value = 0.05
+				tooltip_side = KAE_human_side
+			}
+			hidden_effect = { KAE_update_division_limits = yes }
+		}
+		random_owned_controlled_state = {
+			prioritize = { 141 }
+			limit = { KAE_is_protectorate_state = yes }
+			add_resource = { type = rubber amount = 30 }
+		}
+	}
+	option = {
+		name = kae_court.6.b
+		ai_chance = {
+			base = 50
+			modifier = {
+				factor = 0
+				has_country_flag = KAE_ai_human
+			}
+		}
+		if = {
+			limit = { has_power_balance = { id = KAE_power_balance } }
+			add_power_balance_value = {
+				id = KAE_power_balance
+				value = -0.05
+				tooltip_side = KAE_trandoshan_side
+			}
+			hidden_effect = { KAE_update_division_limits = yes }
+		}
+		add_ideas = KAE_court_sacred_ground
+	}
+}
+
+country_event = {
+	id = kae_court.7
+	title = kae_court.7.t
+	desc = {
+		text = kae_court.7.d
+		trigger = { has_country_leader = { character = KAE_ozzik_sturn ruling_only = yes } }
+	}
+	desc = {
+		text = kae_court.7.d2
+		trigger = { NOT = { has_country_leader = { character = KAE_ozzik_sturn ruling_only = yes } } }
+	}
+	picture = GFX_report_event_generic_isb
+	is_triggered_only = yes
+
+	option = {
+		name = kae_court.7.a
+		ai_chance = {
+			base = 50
+			modifier = {
+				factor = 0
+				has_country_flag = KAE_ai_trandoshan
+			}
+		}
+		if = {
+			limit = { has_power_balance = { id = KAE_power_balance } }
+			add_power_balance_value = {
+				id = KAE_power_balance
+				value = 0.05
+				tooltip_side = KAE_human_side
+			}
+			hidden_effect = { KAE_update_division_limits = yes }
+		}
+		add_political_power = 100
+	}
+	option = {
+		name = kae_court.7.b
+		ai_chance = {
+			base = 50
+			modifier = {
+				factor = 0
+				has_country_flag = KAE_ai_human
+			}
+		}
+		if = {
+			limit = { has_power_balance = { id = KAE_power_balance } }
+			add_power_balance_value = {
+				id = KAE_power_balance
+				value = -0.05
+				tooltip_side = KAE_trandoshan_side
+			}
+			hidden_effect = { KAE_update_division_limits = yes }
+		}
+		add_war_support = 0.10
+	}
+}
+
+country_event = {
+	id = kae_court.8
+	title = kae_court.8.t
+	desc = kae_court.8.d
+	picture = GFX_report_event_generic_explosion
+	is_triggered_only = yes
+
+	option = {
+		name = kae_court.8.a
+		ai_chance = {
+			base = 50
+			modifier = {
+				factor = 0
+				has_country_flag = KAE_ai_trandoshan
+			}
+		}
+		if = {
+			limit = { has_power_balance = { id = KAE_power_balance } }
+			add_power_balance_value = {
+				id = KAE_power_balance
+				value = 0.1
+				tooltip_side = KAE_human_side
+			}
+			hidden_effect = { KAE_update_division_limits = yes }
+		}
+		add_stability = 0.10
+		hidden_effect = { country_event = { id = kae_court.81 days = 90 random_days = 30 } }
+	}
+	option = {
+		name = kae_court.8.b
+		ai_chance = {
+			base = 50
+			modifier = {
+				factor = 0
+				has_country_flag = KAE_ai_human
+			}
+		}
+		if = {
+			limit = { has_power_balance = { id = KAE_power_balance } }
+			add_power_balance_value = {
+				id = KAE_power_balance
+				value = -0.1
+				tooltip_side = KAE_trandoshan_side
+			}
+			hidden_effect = { KAE_update_division_limits = yes }
+		}
+		add_war_support = 0.10
+		hidden_effect = { KAE_ensure_hunter_template = yes }
+		capital_scope = {
+			create_unit = {
+				division = "name = \"Trandoshan Hunters\" division_template = \"Trandoshan Hunters\" start_experience_factor = 0.3 start_equipment_factor = 1.0"
+				owner = KAE
+				count = 1
+			}
+		}
+		hidden_effect = { country_event = { id = kae_court.82 days = 90 random_days = 30 } }
+	}
+}
+
+# continuacoes
+country_event = {
+	id = kae_court.11
+	title = kae_court.11.t
+	desc = kae_court.11.d
+	picture = GFX_report_event_generic_two_imperials
+	is_triggered_only = yes
+
+	option = {
+		name = kae_court.11.a
+		ai_chance = {
+			base = 50
+			modifier = {
+				factor = 0
+				has_country_flag = KAE_ai_trandoshan
+			}
+		}
+		if = {
+			limit = { has_power_balance = { id = KAE_power_balance } }
+			add_power_balance_value = {
+				id = KAE_power_balance
+				value = 0.05
+				tooltip_side = KAE_human_side
+			}
+			hidden_effect = { KAE_update_division_limits = yes }
+		}
+		add_stability = -0.03
+	}
+	option = {
+		name = kae_court.11.b
+		ai_chance = {
+			base = 50
+			modifier = {
+				factor = 0
+				has_country_flag = KAE_ai_human
+			}
+		}
+		if = {
+			limit = { has_power_balance = { id = KAE_power_balance } }
+			add_power_balance_value = {
+				id = KAE_power_balance
+				value = -0.05
+				tooltip_side = KAE_trandoshan_side
+			}
+			hidden_effect = { KAE_update_division_limits = yes }
+		}
+		add_political_power = -75
+		army_experience = 30
+	}
+}
+
+country_event = {
+	id = kae_court.12
+	title = kae_court.12.t
+	desc = kae_court.12.d
+	picture = GFX_report_event_generic_two_imperials
+	is_triggered_only = yes
+
+	option = {
+		name = kae_court.12.a
+		ai_chance = {
+			base = 50
+			modifier = {
+				factor = 0
+				has_country_flag = KAE_ai_trandoshan
+			}
+		}
+		if = {
+			limit = { has_power_balance = { id = KAE_power_balance } }
+			add_power_balance_value = {
+				id = KAE_power_balance
+				value = 0.05
+				tooltip_side = KAE_human_side
+			}
+			hidden_effect = { KAE_update_division_limits = yes }
+		}
+		add_political_power = -75
+		add_stability = 0.05
+	}
+	option = {
+		name = kae_court.12.b
+		ai_chance = {
+			base = 50
+			modifier = {
+				factor = 0
+				has_country_flag = KAE_ai_human
+			}
+		}
+		if = {
+			limit = { has_power_balance = { id = KAE_power_balance } }
+			add_power_balance_value = {
+				id = KAE_power_balance
+				value = -0.05
+				tooltip_side = KAE_trandoshan_side
+			}
+			hidden_effect = { KAE_update_division_limits = yes }
+		}
+		add_war_support = -0.05
+	}
+}
+
+country_event = {
+	id = kae_court.41
+	title = kae_court.41.t
+	desc = kae_court.41.d
+	picture = GFX_report_event_generic_coruscant
+	is_triggered_only = yes
+
+	option = {
+		name = kae_court.41.a
+		ai_chance = {
+			base = 50
+			modifier = {
+				factor = 0
+				has_country_flag = KAE_ai_trandoshan
+			}
+		}
+		if = {
+			limit = { has_power_balance = { id = KAE_power_balance } }
+			add_power_balance_value = {
+				id = KAE_power_balance
+				value = 0.05
+				tooltip_side = KAE_human_side
+			}
+			hidden_effect = { KAE_update_division_limits = yes }
+		}
+		random_owned_controlled_state = {
+			prioritize = { 141 }
+			limit = { KAE_is_protectorate_state = yes }
+			add_extra_state_shared_building_slots = 1
+			add_building_construction = { type = industrial_complex level = 1 instant_build = yes }
+		}
+	}
+	option = {
+		name = kae_court.41.b
+		ai_chance = {
+			base = 50
+			modifier = {
+				factor = 0
+				has_country_flag = KAE_ai_human
+			}
+		}
+		if = {
+			limit = { has_power_balance = { id = KAE_power_balance } }
+			add_power_balance_value = {
+				id = KAE_power_balance
+				value = -0.05
+				tooltip_side = KAE_trandoshan_side
+			}
+			hidden_effect = { KAE_update_division_limits = yes }
+		}
+		army_experience = 50
+		add_political_power = -50
+	}
+}
+
+country_event = {
+	id = kae_court.42
+	title = kae_court.42.t
+	desc = kae_court.42.d
+	picture = GFX_report_event_generic_isb
+	is_triggered_only = yes
+
+	option = {
+		name = kae_court.42.a
+		ai_chance = {
+			base = 50
+			modifier = {
+				factor = 0
+				has_country_flag = KAE_ai_trandoshan
+			}
+		}
+		if = {
+			limit = { has_power_balance = { id = KAE_power_balance } }
+			add_power_balance_value = {
+				id = KAE_power_balance
+				value = 0.05
+				tooltip_side = KAE_human_side
+			}
+			hidden_effect = { KAE_update_division_limits = yes }
+		}
+		add_political_power = -50
+		add_stability = 0.05
+	}
+	option = {
+		name = kae_court.42.b
+		ai_chance = {
+			base = 50
+			modifier = {
+				factor = 0
+				has_country_flag = KAE_ai_human
+			}
+		}
+		if = {
+			limit = { has_power_balance = { id = KAE_power_balance } }
+			add_power_balance_value = {
+				id = KAE_power_balance
+				value = -0.05
+				tooltip_side = KAE_trandoshan_side
+			}
+			hidden_effect = { KAE_update_division_limits = yes }
+		}
+		add_stability = -0.05
+		random_owned_controlled_state = {
+			prioritize = { 141 }
+			limit = { KAE_is_protectorate_state = yes }
+			add_extra_state_shared_building_slots = 1
+			add_building_construction = { type = arms_factory level = 1 instant_build = yes }
+		}
+	}
+}
+
+country_event = {
+	id = kae_court.81
+	title = kae_court.81.t
+	desc = kae_court.81.d
+	picture = GFX_report_event_generic_two_imperials
+	is_triggered_only = yes
+
+	option = {
+		name = kae_court.81.a
+		ai_chance = {
+			base = 50
+			modifier = {
+				factor = 0
+				has_country_flag = KAE_ai_trandoshan
+			}
+		}
+		if = {
+			limit = { has_power_balance = { id = KAE_power_balance } }
+			add_power_balance_value = {
+				id = KAE_power_balance
+				value = 0.05
+				tooltip_side = KAE_human_side
+			}
+			hidden_effect = { KAE_update_division_limits = yes }
+		}
+		add_stability = 0.05
+	}
+	option = {
+		name = kae_court.81.b
+		ai_chance = {
+			base = 50
+			modifier = {
+				factor = 0
+				has_country_flag = KAE_ai_human
+			}
+		}
+		if = {
+			limit = { has_power_balance = { id = KAE_power_balance } }
+			add_power_balance_value = {
+				id = KAE_power_balance
+				value = -0.05
+				tooltip_side = KAE_trandoshan_side
+			}
+			hidden_effect = { KAE_update_division_limits = yes }
+		}
+		add_war_support = 0.05
+	}
+}
+
+country_event = {
+	id = kae_court.82
+	title = kae_court.82.t
+	desc = kae_court.82.d
+	picture = GFX_report_event_generic_fighting
+	is_triggered_only = yes
+
+	option = {
+		name = kae_court.82.a
+		ai_chance = {
+			base = 50
+			modifier = {
+				factor = 0
+				has_country_flag = KAE_ai_trandoshan
+			}
+		}
+		if = {
+			limit = { has_power_balance = { id = KAE_power_balance } }
+			add_power_balance_value = {
+				id = KAE_power_balance
+				value = 0.05
+				tooltip_side = KAE_human_side
+			}
+			hidden_effect = { KAE_update_division_limits = yes }
+		}
+		add_equipment_to_stockpile = {
+			type = infantry_equipment
+			amount = -500
+		}
+		every_owned_state = {
+			limit = {
+				is_controlled_by = ROOT
+				is_core_of = KAR
+				NOT = { is_core_of = ROOT }
+			}
+			add_resistance = -5
+		}
+	}
+	option = {
+		name = kae_court.82.b
+		ai_chance = {
+			base = 50
+			modifier = {
+				factor = 0
+				has_country_flag = KAE_ai_human
+			}
+		}
+		if = {
+			limit = { has_power_balance = { id = KAE_power_balance } }
+			add_power_balance_value = {
+				id = KAE_power_balance
+				value = -0.05
+				tooltip_side = KAE_trandoshan_side
+			}
+			hidden_effect = { KAE_update_division_limits = yes }
+		}
+		army_experience = 40
+		every_owned_state = {
+			limit = {
+				is_controlled_by = ROOT
+				is_core_of = KAR
+				NOT = { is_core_of = ROOT }
+			}
+			add_resistance = 5
+		}
+	}
+}
+
+# crises: uma vez cada, quando um lado passa de 60%
+country_event = {
+	id = kae_court.20
+	title = kae_court.20.t
+	desc = kae_court.20.d
+	picture = GFX_report_event_generic_blaster
+	is_triggered_only = yes
+
+	option = {
+		name = kae_court.20.a
+		ai_chance = {
+			base = 50
+			modifier = {
+				factor = 0
+				has_country_flag = KAE_ai_trandoshan
+			}
+		}
+		if = {
+			limit = { has_power_balance = { id = KAE_power_balance } }
+			add_power_balance_value = {
+				id = KAE_power_balance
+				value = 0.2
+				tooltip_side = KAE_human_side
+			}
+			hidden_effect = { KAE_update_division_limits = yes }
+		}
+		custom_effect_tooltip = KAE_court_lose_hunter_3_tt
+		hidden_effect = {
+			random_country_division = {
+				limit = { division_has_majority_template = trandoshan_hunter }
+				destroy_unit = yes
+			}
+			random_country_division = {
+				limit = { division_has_majority_template = trandoshan_hunter }
+				destroy_unit = yes
+			}
+			random_country_division = {
+				limit = { division_has_majority_template = trandoshan_hunter }
+				destroy_unit = yes
+			}
+		}
+	}
+	option = {
+		name = kae_court.20.b
+		ai_chance = {
+			base = 50
+			modifier = {
+				factor = 0
+				has_country_flag = KAE_ai_human
+			}
+		}
+		if = {
+			limit = { has_power_balance = { id = KAE_power_balance } }
+			add_power_balance_value = {
+				id = KAE_power_balance
+				value = -0.2
+				tooltip_side = KAE_trandoshan_side
+			}
+			hidden_effect = { KAE_update_division_limits = yes }
+		}
+		add_political_power = -150
+		add_equipment_to_stockpile = {
+			type = infantry_equipment
+			amount = -1000
+		}
+	}
+}
+
+country_event = {
+	id = kae_court.21
+	title = kae_court.21.t
+	desc = kae_court.21.d
+	picture = GFX_report_event_hologram
+	is_triggered_only = yes
+
+	option = {
+		name = kae_court.21.a
+		ai_chance = {
+			base = 50
+			modifier = {
+				factor = 0
+				has_country_flag = KAE_ai_trandoshan
+			}
+		}
+		if = {
+			limit = { has_power_balance = { id = KAE_power_balance } }
+			add_power_balance_value = {
+				id = KAE_power_balance
+				value = 0.2
+				tooltip_side = KAE_human_side
+			}
+			hidden_effect = { KAE_update_division_limits = yes }
+		}
+		add_political_power = -150
+		add_stability = 0.05
+	}
+	option = {
+		name = kae_court.21.b
+		ai_chance = {
+			base = 50
+			modifier = {
+				factor = 0
+				has_country_flag = KAE_ai_human
+			}
+		}
+		if = {
+			limit = { has_power_balance = { id = KAE_power_balance } }
+			add_power_balance_value = {
+				id = KAE_power_balance
+				value = -0.2
+				tooltip_side = KAE_trandoshan_side
+			}
+			hidden_effect = { KAE_update_division_limits = yes }
+		}
+		custom_effect_tooltip = KAE_court_lose_storm_2_tt
+		hidden_effect = {
+			random_country_division = {
+				limit = { division_has_majority_template = stormtrooper }
+				destroy_unit = yes
+			}
+			random_country_division = {
+				limit = { division_has_majority_template = stormtrooper }
+				destroy_unit = yes
+			}
+		}
+	}
+}
+

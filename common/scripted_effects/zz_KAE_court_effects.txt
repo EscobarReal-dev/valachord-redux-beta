@@ -1,0 +1,141 @@
+# eventos de escolha da Kashyyyk imperial: o primeiro sai 30 dias depois de a balanca existir, os outros a cada 80
+KAE_court_tick = {
+	if = {
+		limit = { NOT = { has_country_flag = KAE_court_started } }
+		set_country_flag = KAE_court_started
+		set_variable = { KAE_court_count = 0 }
+		set_country_flag = { flag = KAE_court_wait days = 30 value = 1 }
+	}
+	else_if = {
+		limit = {
+			NOT = { has_country_flag = KAE_court_wait }
+			check_variable = { KAE_court_count < 8 }
+		}
+		set_country_flag = { flag = KAE_court_wait days = 80 value = 1 }
+		random_list = {
+			10 = {
+				modifier = {
+					factor = 0
+					has_country_flag = KAE_court_1_done
+				}
+				set_country_flag = KAE_court_1_done
+				add_to_variable = { KAE_court_count = 1 }
+				country_event = { id = kae_court.1 days = 1 random_days = 9 }
+			}
+			10 = {
+				modifier = {
+					factor = 0
+					has_country_flag = KAE_court_2_done
+				}
+				set_country_flag = KAE_court_2_done
+				add_to_variable = { KAE_court_count = 1 }
+				country_event = { id = kae_court.2 days = 1 random_days = 9 }
+			}
+			10 = {
+				modifier = {
+					factor = 0
+					has_country_flag = KAE_court_3_done
+				}
+				set_country_flag = KAE_court_3_done
+				add_to_variable = { KAE_court_count = 1 }
+				country_event = { id = kae_court.3 days = 1 random_days = 9 }
+			}
+			10 = {
+				modifier = {
+					factor = 0
+					has_country_flag = KAE_court_4_done
+				}
+				set_country_flag = KAE_court_4_done
+				add_to_variable = { KAE_court_count = 1 }
+				country_event = { id = kae_court.4 days = 1 random_days = 9 }
+			}
+			10 = {
+				modifier = {
+					factor = 0
+					has_country_flag = KAE_court_5_done
+				}
+				modifier = {
+					factor = 0
+					# sem o Cradossk, este fica por ultimo
+					NOT = { has_country_flag = KAE_cradossk_ok }
+					check_variable = { KAE_court_count < 7 }
+				}
+				set_country_flag = KAE_court_5_done
+				add_to_variable = { KAE_court_count = 1 }
+				country_event = { id = kae_court.5 days = 1 random_days = 9 }
+			}
+			10 = {
+				modifier = {
+					factor = 0
+					has_country_flag = KAE_court_6_done
+				}
+				set_country_flag = KAE_court_6_done
+				add_to_variable = { KAE_court_count = 1 }
+				country_event = { id = kae_court.6 days = 1 random_days = 9 }
+			}
+			10 = {
+				modifier = {
+					factor = 0
+					has_country_flag = KAE_court_7_done
+				}
+				set_country_flag = KAE_court_7_done
+				add_to_variable = { KAE_court_count = 1 }
+				country_event = { id = kae_court.7 days = 1 random_days = 9 }
+			}
+			10 = {
+				modifier = {
+					factor = 0
+					has_country_flag = KAE_court_8_done
+				}
+				set_country_flag = KAE_court_8_done
+				add_to_variable = { KAE_court_count = 1 }
+				country_event = { id = kae_court.8 days = 1 random_days = 9 }
+			}
+		}
+	}
+	if = {
+		limit = {
+			NOT = { has_country_flag = KAE_court_human_crisis }
+			power_balance_value = { id = KAE_power_balance value > 0.6 }
+		}
+		set_country_flag = KAE_court_human_crisis
+		country_event = { id = kae_court.20 days = 10 }
+	}
+	if = {
+		limit = {
+			NOT = { has_country_flag = KAE_court_trandoshan_crisis }
+			power_balance_value = { id = KAE_power_balance value < -0.6 }
+		}
+		set_country_flag = KAE_court_trandoshan_crisis
+		country_event = { id = kae_court.21 days = 10 }
+	}
+}
+# Cradossk sobe 1 nivel; se ainda nao existe, entra agora
+KAE_court_promote_cradossk = {
+	if = {
+		limit = {
+			NOT = { has_country_flag = KAE_cradossk_ok }
+			NOT = { has_character = KAE_cradossk }
+		}
+		create_field_marshal = {
+			name = "Cradossk"
+			gfx = "GFX_portrait_KAE_cradossk"
+			traits = { old_guard harsh_leader exotic_hunter offensive_doctrine }
+			skill = 4
+			attack_skill = 5
+			defense_skill = 3
+			planning_skill = 3
+			logistics_skill = 2
+		}
+	}
+	set_country_flag = KAE_cradossk_ok
+	random_unit_leader = {
+		limit = {
+			has_trait = old_guard
+			has_trait = harsh_leader
+			has_trait = exotic_hunter
+			has_trait = offensive_doctrine
+		}
+		add_skill_level = 1
+	}
+}

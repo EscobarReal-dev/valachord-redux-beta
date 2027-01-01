@@ -1,0 +1,14 @@
+on_actions = {
+	on_daily_KAE = {
+		effect = {
+			if = {
+				limit = {
+					has_power_balance = { id = KAE_power_balance }
+					has_government = imperial
+					has_capitulated = no
+				}
+				KAE_court_tick = yes
+			}
+		}
+	}
+}

@@ -60,7 +60,10 @@ focus_tree = {
 			}
 		}
 		completion_reward = {
-			recruit_character = KAE_cradossk
+			if = {
+				limit = { NOT = { has_country_flag = KAE_cradossk_ok } }
+				recruit_character = KAE_cradossk
+			}
 			hidden_effect = { set_country_flag = KAE_cradossk_recruited }
 			add_power_balance_value = {
 				id = KAE_power_balance
