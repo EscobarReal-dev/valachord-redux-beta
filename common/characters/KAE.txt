@@ -1,11 +1,33 @@
 characters = {	
-	KAE_ozzik_sturn = {
-		name = "Ozzik Sturn"
+	# Grand Moff de Kashyyyk: lider inicial e do caminho humano. Retrato generico
+	KAE_lozen_tolruck = {
+		name = "Lozen Tolruck"
 		country_leader = {
 			ideology = tarkin_doctrine
-			traits = { lunatic }			
-			desc = "POLITICS_OZZIK_STURN_DESC"
+			traits = { champion_of_slavery }
+			desc = "POLITICS_LOZEN_TOLRUCK_DESC"
 		}
+		corps_commander = {
+			traits = { harsh_leader panzer_leader trait_reckless exotic_hunter }
+			skill = 3
+			attack_skill = 4
+			defense_skill = 2
+			planning_skill = 3
+			logistics_skill = 2
+		}
+		portraits = {
+			civilian = {
+				large = "gfx/leaders/KAE/Lozen_Tolruck.png"
+				small = "gfx/interface/ideas/KAE/Minister_Lozen_Tolruck.png"
+			}
+			army = {
+				large = "gfx/leaders/KAE/Lozen_Tolruck.png"
+				small = "gfx/interface/ideas/KAE/Minister_Lozen_Tolruck.png"
+			}
+		}
+	}
+	KAE_ozzik_sturn = {
+		name = "Ozzik Sturn"
 		corps_commander = {
 			traits = { harsh_leader panzer_leader trait_reckless exotic_hunter }
 			skill = 3
@@ -31,6 +53,10 @@ characters = {
 		}
 		portraits = {
 			civilian = {
+				large = "gfx/leaders/KAE/ozzik_sturn.png"
+				small = "gfx/interface/ideas/KAE/Minister_Sturn.png"
+			}
+			army = {
 				large = "gfx/leaders/KAE/ozzik_sturn.png"
 				small = "gfx/interface/ideas/KAE/Minister_Sturn.png"
 			}

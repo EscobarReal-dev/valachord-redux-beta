@@ -1,0 +1,22 @@
+# Lozen Tolruck no poder: partida nova usa o personagem, save antigo cria um igual
+KAE_install_tolruck = {
+	if = {
+		limit = {
+			NOT = { has_country_leader = { name = "Lozen Tolruck" ruling_only = yes } }
+		}
+		if = {
+			limit = { has_character = KAE_lozen_tolruck }
+			promote_character = KAE_lozen_tolruck
+		}
+		else = {
+			create_country_leader = {
+				name = "Lozen Tolruck"
+				desc = "POLITICS_LOZEN_TOLRUCK_DESC"
+				picture = "GFX_portrait_KAE_lozen_tolruck"
+				expire = "1965.1.1"
+				ideology = tarkin_doctrine
+				traits = { champion_of_slavery }
+			}
+		}
+	}
+}

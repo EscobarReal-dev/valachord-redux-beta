@@ -82,6 +82,7 @@ add_ideas = {
 }
 
 #leaders
+recruit_character = KAE_lozen_tolruck
 recruit_character = KAE_ozzik_sturn
 
 #generals

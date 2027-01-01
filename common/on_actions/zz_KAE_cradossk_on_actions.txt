@@ -4,6 +4,18 @@ on_actions = {
 	on_daily_KAE = {
 		effect = {
 			KAE_ships_catch_up = yes
+			# save antigo, de quando o Ozzik Sturn governava
+			if = {
+				limit = { NOT = { has_country_flag = KAE_lozen_tolruck_ok } }
+				set_country_flag = KAE_lozen_tolruck_ok
+				if = {
+					limit = {
+						NOT = { has_completed_focus = KAE_a_chieftain_in_kachirho }
+						has_government = imperial
+					}
+					KAE_install_tolruck = yes
+				}
+			}
 			if = {
 				limit = {
 					has_completed_focus = KAE_the_hunters_due

@@ -1368,14 +1368,8 @@ focus_tree = {
 			}
 		}
 		completion_reward = {
-			add_country_leader_role = {
-				character = KAE_kahdah
-				promote_leader = yes
-				country_leader = {
-					ideology = tarkin_doctrine
-					traits = { appointee_governor }
-				}
-			}
+			hidden_effect = { KAE_install_tolruck = yes }
+			add_country_leader_trait = appointee_governor
 			add_ideas = KAE_governors_mandate
 		}
 	}

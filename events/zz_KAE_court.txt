@@ -361,11 +361,11 @@ country_event = {
 	title = kae_court.7.t
 	desc = {
 		text = kae_court.7.d
-		trigger = { has_country_leader = { character = KAE_ozzik_sturn ruling_only = yes } }
+		trigger = { has_country_leader = { name = "Lozen Tolruck" ruling_only = yes } }
 	}
 	desc = {
 		text = kae_court.7.d2
-		trigger = { NOT = { has_country_leader = { character = KAE_ozzik_sturn ruling_only = yes } } }
+		trigger = { NOT = { has_country_leader = { name = "Lozen Tolruck" ruling_only = yes } } }
 	}
 	picture = GFX_report_event_generic_isb
 	is_triggered_only = yes
