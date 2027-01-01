@@ -175,7 +175,7 @@ focus_tree = {
 		}
 
 		completion_reward = {
-			BUILD_FACTORIES_MILITARY_1_DECMOD = yes
+			BUILD_FACTORIES_MILITARY_2_DECMOD = yes
 			add_equipment_to_stockpile = {
 				type = infantry_equipment
 				amount = 2000

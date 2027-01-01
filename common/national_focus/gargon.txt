@@ -59,7 +59,7 @@ focus_tree = {
 			}
 			add_stability = 0.1
 			add_political_power = 100
-			BUILD_FACTORIES_CIVILIAN_1_DECMOD = yes
+			BUILD_FACTORIES_CIVILIAN_2_DECMOD = yes
 		}
 	}
 
@@ -645,6 +645,7 @@ focus_tree = {
 		}
 
 		completion_reward = {
+			add_political_power = 150
 			unlock_decision_category_tooltip = GRG_mandalorian_services_cat
 			set_country_flag = GRG_unlocked_mandalorian_services_cat
 		}

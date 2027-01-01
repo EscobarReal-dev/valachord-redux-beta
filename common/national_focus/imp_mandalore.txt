@@ -967,8 +967,8 @@ focus_tree = {
 				idea = takels_grand_offensive
 				years = 2
 			}
-			army_experience = 25
-			navy_experience = 25
+			army_experience = 50
+			navy_experience = 50
 		}
 	}
 
@@ -1968,7 +1968,7 @@ focus_tree = {
 				uses = 2
 				category = infantry_weapons
 			}
-			BUILD_FACTORIES_MILITARY_1_DECMOD = yes
+			BUILD_FACTORIES_MILITARY_2_DECMOD = yes
 		}
 	}
 
@@ -2037,7 +2037,7 @@ focus_tree = {
 				uses = 2
 				category = air_equipment
 			}
-			BUILD_FACTORIES_MILITARY_1_DECMOD = yes
+			BUILD_FACTORIES_MILITARY_2_DECMOD = yes
 		}
 	}
 
@@ -2126,7 +2126,7 @@ focus_tree = {
 				category = air_doctrine
 				name = air_doc_bonus
 			}
-			air_experience = 25
+			air_experience = 50
 		}
 	}
 
@@ -2171,7 +2171,7 @@ focus_tree = {
 					instant_build = yes
 				}
 			}
-			BUILD_FACTORIES_MILITARY_1_DECMOD = yes
+			BUILD_FACTORIES_MILITARY_2_DECMOD = yes
 		}
 	}
 
@@ -2279,7 +2279,7 @@ focus_tree = {
 				uses = 2
 				category = motorized_equipment
 			}
-			BUILD_FACTORIES_MILITARY_1_DECMOD = yes
+			BUILD_FACTORIES_MILITARY_2_DECMOD = yes
 		}
 	}
 
@@ -2467,7 +2467,7 @@ focus_tree = {
 				category = cat_medium_armor
 				category = cat_heavy_armor
 			}
-			BUILD_FACTORIES_MILITARY_1_DECMOD = yes
+			BUILD_FACTORIES_MILITARY_2_DECMOD = yes
 		}
 	}
 
@@ -2565,7 +2565,7 @@ focus_tree = {
 				category = ca_tech
 				category = cl_tech
 			}
-			BUILD_FACTORIES_DOCKYARD_1_DECMOD = yes
+			BUILD_FACTORIES_DOCKYARD_2_DECMOD = yes
 		}
 	}
 
@@ -2621,7 +2621,7 @@ focus_tree = {
 				uses = 2
 				category = dd_tech
 			}
-			BUILD_FACTORIES_DOCKYARD_1_DECMOD = yes
+			BUILD_FACTORIES_DOCKYARD_2_DECMOD = yes
 		}
 	}
 
@@ -2651,7 +2651,7 @@ focus_tree = {
 				uses = 2
 				category = ss_tech
 			}
-			BUILD_FACTORIES_DOCKYARD_1_DECMOD = yes
+			BUILD_FACTORIES_DOCKYARD_2_DECMOD = yes
 		}
 	}
 
@@ -2681,7 +2681,7 @@ focus_tree = {
 				uses = 2
 				category = bb_tech
 			}
-			BUILD_FACTORIES_DOCKYARD_1_DECMOD = yes
+			BUILD_FACTORIES_DOCKYARD_2_DECMOD = yes
 		}
 	}
 
@@ -2705,6 +2705,7 @@ focus_tree = {
 		}
 		
 		completion_reward = {
+			navy_experience = 50
 			add_doctrine_cost_reduction = {
 				cost_reduction = 1
 				uses = 2

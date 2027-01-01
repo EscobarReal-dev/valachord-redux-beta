@@ -1193,6 +1193,7 @@ focus_tree = {
 		}
 
 		completion_reward = {
+			add_manpower = 10000
 			unlock_decision_category_tooltip = MND_prisoner_liberation	
 		}
 	}
@@ -1663,7 +1664,7 @@ focus_tree = {
 				uses = 2
 				category = infantry_tech
 			}
-			BUILD_FACTORIES_MILITARY_1_DECMOD = yes
+			BUILD_FACTORIES_MILITARY_2_DECMOD = yes
 		}
 	}
 
@@ -1888,7 +1889,7 @@ focus_tree = {
 				uses = 2
 				category = ship_modules_tech
 			}
-			BUILD_FACTORIES_DOCKYARD_1_DECMOD = yes
+			BUILD_FACTORIES_DOCKYARD_2_DECMOD = yes
 		}
 	}
 
@@ -1914,7 +1915,7 @@ focus_tree = {
 				bonus = 1
 				category = bb_tech
 			}
-			BUILD_FACTORIES_DOCKYARD_1_DECMOD = yes
+			BUILD_FACTORIES_DOCKYARD_2_DECMOD = yes
 		}
 	}
 
@@ -1940,7 +1941,7 @@ focus_tree = {
 				bonus = 1
 				category = dd_tech
 			}
-			BUILD_FACTORIES_DOCKYARD_1_DECMOD = yes
+			BUILD_FACTORIES_DOCKYARD_2_DECMOD = yes
 		}
 	}
 
@@ -1960,6 +1961,7 @@ focus_tree = {
 		}
 		
 		completion_reward = {
+			navy_experience = 50
 			unlock_decision_category_tooltip = mandalore_ships_for_hire_cat
 			set_country_flag = privateer_hirer
 		}
@@ -1983,6 +1985,7 @@ focus_tree = {
 		}
 			
 		completion_reward = {
+			BUILD_FACTORIES_DOCKYARD_2_DECMOD = yes
 			add_tech_bonus = {
 				name = cr_bonus
 				uses = 2 # because it's split between both heavy and light cruisers
@@ -2017,7 +2020,7 @@ focus_tree = {
 				bonus = 1
 				category = ss_tech
 			}
-			BUILD_FACTORIES_DOCKYARD_1_DECMOD = yes
+			BUILD_FACTORIES_DOCKYARD_2_DECMOD = yes
 		}
 	}
 
@@ -2042,10 +2045,10 @@ focus_tree = {
 
 		completion_reward = {
 			add_manpower = -4000
-			navy_experience = 25
+			navy_experience = 50
 			set_country_flag = keldabe_restorer
 			unlock_decision_category_tooltip = mandalore_keldabe_cat
-			BUILD_FACTORIES_DOCKYARD_1_DECMOD = yes
+			BUILD_FACTORIES_DOCKYARD_2_DECMOD = yes
 			if = {
 				limit = { has_dlc = "Man the Guns" }
 				custom_effect_tooltip = MANDO_two_keldabe_tt

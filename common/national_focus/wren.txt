@@ -174,7 +174,7 @@ focus_tree = {
 				amount = 400
 			}
 			BUILD_FACTORIES_AA_2_DECMOD = yes
-			BUILD_FACTORIES_MILITARY_1_DECMOD = yes
+			BUILD_FACTORIES_MILITARY_2_DECMOD = yes
 		}
 	}
 
@@ -227,6 +227,7 @@ focus_tree = {
 		}
 		
 		completion_reward = {
+			add_political_power = 150
 			MANDO_remove_imperial_dependency = yes
 		}
 	}
@@ -767,7 +768,7 @@ shared_focus = {
 			amount = 150
 			producer = ROOT
 		}
-		BUILD_FACTORIES_MILITARY_1_DECMOD = yes
+		BUILD_FACTORIES_MILITARY_2_DECMOD = yes
 	}
 }
 
@@ -796,7 +797,7 @@ shared_focus = {
 			type = infantry_equipment_0
 			amount = 5000
 		}
-		BUILD_FACTORIES_MILITARY_1_DECMOD = yes
+		BUILD_FACTORIES_MILITARY_2_DECMOD = yes
 	}
 }
 
@@ -869,7 +870,7 @@ shared_focus = {
 			uses = 2
 			category = air_equipment
 		}
-		BUILD_FACTORIES_MILITARY_1_DECMOD = yes
+		BUILD_FACTORIES_MILITARY_2_DECMOD = yes
 	}
 }
 
@@ -896,7 +897,7 @@ shared_focus = {
 			uses = 2
 			category = armor
 		}
-		BUILD_FACTORIES_MILITARY_1_DECMOD = yes
+		BUILD_FACTORIES_MILITARY_2_DECMOD = yes
 	}
 }
 
@@ -917,7 +918,7 @@ shared_focus = {
 		navy_experience = 50
 		add_doctrine_cost_reduction = {
 			cost_reduction = 0.5
-			uses = 1
+			uses = 2
 			category = naval_doctrine
 		}
 		add_tech_bonus = {
@@ -925,7 +926,7 @@ shared_focus = {
 			uses = 2
 			category = ship_modules_tech
 		}
-		BUILD_FACTORIES_DOCKYARD_1_DECMOD = yes
+		BUILD_FACTORIES_DOCKYARD_2_DECMOD = yes
 	}
 }
 
@@ -950,7 +951,7 @@ shared_focus = {
 			uses = 2
 			category = bb_tech
 		}
-		BUILD_FACTORIES_DOCKYARD_1_DECMOD = yes
+		BUILD_FACTORIES_DOCKYARD_2_DECMOD = yes
 	}
 }
 
@@ -975,7 +976,7 @@ shared_focus = {
 			uses = 2
 			category = dd_tech
 		}
-		BUILD_FACTORIES_DOCKYARD_1_DECMOD = yes
+		BUILD_FACTORIES_DOCKYARD_2_DECMOD = yes
 	}
 }
 
@@ -995,6 +996,7 @@ shared_focus = {
 	}
 	
 	completion_reward = {
+		navy_experience = 50
 		unlock_decision_category_tooltip = mandalore_ships_for_hire_cat
 		set_country_flag = privateer_hirer
 	}
@@ -1025,7 +1027,7 @@ shared_focus = {
 			category = ca_tech
 			category = bc_tech
 		}
-		BUILD_FACTORIES_DOCKYARD_1_DECMOD = yes
+		BUILD_FACTORIES_DOCKYARD_2_DECMOD = yes
 	}
 }
 
@@ -1052,7 +1054,7 @@ shared_focus = {
 			uses = 2
 			category = ss_tech
 		}
-		BUILD_FACTORIES_DOCKYARD_1_DECMOD = yes
+		BUILD_FACTORIES_DOCKYARD_2_DECMOD = yes
 	}
 }
 
@@ -1077,10 +1079,10 @@ shared_focus = {
 	
 	completion_reward = {
 		add_manpower = -4000
-		navy_experience = 25
+		navy_experience = 50
 		set_country_flag = keldabe_restorer
 		unlock_decision_category_tooltip = mandalore_keldabe_cat
-		BUILD_FACTORIES_DOCKYARD_1_DECMOD = yes
+		BUILD_FACTORIES_DOCKYARD_2_DECMOD = yes
 		if = {
 			limit = { has_dlc = "Man the Guns" }
 			custom_effect_tooltip = MANDO_two_keldabe_tt

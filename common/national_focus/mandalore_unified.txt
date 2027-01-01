@@ -266,6 +266,7 @@ focus_tree = {
 		}
 		
 		completion_reward = {
+			add_political_power = 150
 			MANDO_unlock_outlaw_pacification = yes
 		}
 	}
@@ -312,6 +313,7 @@ focus_tree = {
 		}
 		
 		completion_reward = {
+			add_stability = 0.05
 			MANDO_remove_treacherous_politics = yes
 		}
 	}
@@ -887,6 +889,7 @@ focus_tree = {
 		}
 		
 		completion_reward = {
+			add_political_power = 150
 			MANDO_unlock_outlaw_pacification = yes
 		}
 	}
@@ -911,6 +914,7 @@ focus_tree = {
 		}
 		
 		completion_reward = {
+			add_stability = 0.05
 			MANDO_remove_treacherous_politics = yes
 		}
 	}
@@ -1356,6 +1360,7 @@ focus_tree = {
 		}
 		
 		completion_reward = {
+			add_political_power = 150
 			MANDO_unlock_outlaw_pacification = yes
 		}
 	}
@@ -1379,6 +1384,7 @@ focus_tree = {
 		}
 		
 		completion_reward = {
+			add_stability = 0.05
 			MANDO_remove_treacherous_politics = yes
 		}
 	}
@@ -2049,6 +2055,7 @@ focus_tree = {
 		}
 		
 		completion_reward = {
+			add_stability = 0.05
 			MANDO_remove_treacherous_politics = yes
 		}
 	}
@@ -2097,6 +2104,7 @@ focus_tree = {
 		}
 		
 		completion_reward = {
+			add_political_power = 150
 			MANDO_unlock_outlaw_pacification = yes
 		}
 	}
@@ -2540,6 +2548,7 @@ focus_tree = {
 		}
 		
 		completion_reward = {
+			add_political_power = 150
 			MANDO_unlock_outlaw_pacification = yes
 		}
 	}
@@ -2563,6 +2572,7 @@ focus_tree = {
 		}
 		
 		completion_reward = {
+			add_stability = 0.05
 			MANDO_remove_treacherous_politics = yes
 		}
 	}
