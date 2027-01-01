@@ -1410,6 +1410,7 @@ focus_tree = {
 			add_ideas = KAE_governors_mandate
 			custom_effect_tooltip = KAE_balance_ends_tt
 			KAE_end_balance_human = yes
+			hidden_effect = { country_event = { id = kae_court.15 days = 3 } }
 		}
 	}
 

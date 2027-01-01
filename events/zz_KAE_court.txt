@@ -705,6 +705,41 @@ country_event = {
 	}
 }
 
+# 3 dias depois do foco A Proper Governor
+country_event = {
+	id = kae_court.15
+	title = kae_court.15.t
+	desc = {
+		text = kae_court.15.d
+		trigger = { has_country_flag = KAE_cradossk_ok }
+	}
+	desc = {
+		text = kae_court.15.d2
+		trigger = { NOT = { has_country_flag = KAE_cradossk_ok } }
+	}
+	picture = GFX_report_event_generic_isb
+	is_triggered_only = yes
+
+	option = {
+		name = kae_court.15.a
+		if = {
+			limit = { has_country_flag = KAE_cradossk_ok }
+			custom_effect_tooltip = KAE_cradossk_removed_tt
+		}
+		hidden_effect = { KAE_remove_cradossk = yes }
+		add_stability = 0.05
+	}
+	option = {
+		name = kae_court.15.b
+		if = {
+			limit = { has_country_flag = KAE_cradossk_ok }
+			custom_effect_tooltip = KAE_cradossk_removed_tt
+		}
+		hidden_effect = { KAE_remove_cradossk = yes }
+		add_war_support = 0.05
+	}
+}
+
 country_event = {
 	id = kae_court.41
 	title = kae_court.41.t

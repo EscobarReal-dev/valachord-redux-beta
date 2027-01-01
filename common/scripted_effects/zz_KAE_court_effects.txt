@@ -184,3 +184,26 @@ KAE_court_ronko_marshal = {
 		}
 	}
 }
+
+# evento 15: o atentado falhou e o Cradossk sai do exercito para sempre
+KAE_remove_cradossk = {
+	if = {
+		limit = { has_character = KAE_cradossk }
+		retire_character = KAE_cradossk
+	}
+	else_if = {
+		limit = { has_country_flag = KAE_cradossk_ok }
+		random_unit_leader = {
+			limit = {
+				has_trait = old_guard
+				has_trait = harsh_leader
+				has_trait = exotic_hunter
+				has_trait = offensive_doctrine
+			}
+			retire = yes
+		}
+	}
+	set_country_flag = KAE_cradossk_gone
+	clr_country_flag = KAE_cradossk_ok
+	clr_country_flag = KAE_cradossk_commander
+}
