@@ -39,37 +39,34 @@ on_actions = {
 			if = {
 				limit = {
 					has_completed_focus = KAE_a_chieftain_in_kachirho
+					has_country_flag = KAE_ronko_bist_ok
+					NOT = { has_country_flag = KAE_ronko_bist_leads }
+				}
+				set_country_flag = KAE_ronko_bist_leads
+				# no dia seguinte: se outro ainda governa, ele toma posse
+				if = {
+					limit = {
+						NOT = { has_country_leader = { name = "Ronko Bist" ruling_only = yes } }
+						NOT = { has_completed_focus = KAE_a_proper_governor }
+					}
+					if = {
+						limit = { has_character = KAE_ronko_bist }
+						promote_character = KAE_ronko_bist
+					}
+					else = {
+						random_unit_leader = {
+							limit = { has_character_flag = KAE_is_ronko_bist }
+							promote_character = tarkin_doctrine
+						}
+					}
+				}
+			}
+			if = {
+				limit = {
+					has_completed_focus = KAE_a_chieftain_in_kachirho
 					NOT = { has_country_flag = KAE_ronko_bist_ok }
 				}
-				set_country_flag = KAE_ronko_bist_ok
-				if = {
-					limit = { NOT = { has_character = KAE_ronko_bist } }
-					create_corps_commander = {
-						name = "Ronko Bist"
-						gfx = "GFX_portrait_KAE_ronko_bist"
-						traits = { exotic_hunter ranger infantry_officer }
-						skill = 4
-						attack_skill = 5
-						defense_skill = 3
-						planning_skill = 3
-						logistics_skill = 2
-					}
-					random_unit_leader = {
-						limit = {
-							has_trait = exotic_hunter
-							has_trait = ranger
-							has_trait = infantry_officer
-						}
-						set_character_flag = KAE_is_ronko_bist
-					}
-					create_country_leader = {
-						name = "Ronko Bist"
-						picture = "GFX_portrait_KAE_ronko_bist"
-						expire = "1965.1.1"
-						ideology = tarkin_doctrine
-						traits = { traditional_chieftain }
-					}
-				}
+				KAE_install_ronko_bist = yes
 			}
 			if = {
 				limit = {

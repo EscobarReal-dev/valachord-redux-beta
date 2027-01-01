@@ -1297,16 +1297,8 @@ focus_tree = {
 			custom_effect_tooltip = KAE_chieftain_tt
 			hidden_effect = {
 				set_country_flag = KAE_no_trandoshan_limit
-				recruit_character = KAE_ronko_bist
+				KAE_install_ronko_bist = yes
 				KAE_update_division_limits = yes
-			}
-			add_country_leader_role = {
-				character = KAE_ronko_bist
-				promote_leader = yes
-				country_leader = {
-					ideology = tarkin_doctrine
-					traits = { traditional_chieftain }
-				}
 			}
 			add_ideas = KAE_chieftains_call
 		}
