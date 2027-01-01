@@ -1,0 +1,22 @@
+on_actions = {
+	on_daily_MNR = {
+		effect = {
+			# saves em que o caminho ja estava escolhido
+			if = {
+				limit = { NOT = { has_country_flag = MNR_balance_ended } }
+				if = {
+					limit = { has_completed_focus = MNR_united_mon_cala }
+					MNR_end_balance_united = yes
+				}
+				else_if = {
+					limit = { has_completed_focus = MNR_quarren_rule }
+					MNR_end_balance_quarren = yes
+				}
+				else_if = {
+					limit = { has_completed_focus = MNR_mon_calamari_rule }
+					MNR_end_balance_mon_calamari = yes
+				}
+			}
+		}
+	}
+}

@@ -47,10 +47,13 @@ focus_tree = {
 				amount = 3000
 			}
 			army_experience = 25
-			add_power_balance_value = {
-				id = MNR_power_balance
-				value = 0.1
-				tooltip_side = MNR_mon_calamari_side
+			if = {
+				limit = { has_power_balance = { id = MNR_power_balance } }
+				add_power_balance_value = {
+					id = MNR_power_balance
+					value = 0.1
+					tooltip_side = MNR_mon_calamari_side
+				}
 			}
 		}
 	}
@@ -67,10 +70,13 @@ focus_tree = {
 		completion_reward = {
 			add_stability = 0.1
 			add_political_power = 100
-			add_power_balance_value = {
-				id = MNR_power_balance
-				value = 0.1
-				tooltip_side = MNR_mon_calamari_side
+			if = {
+				limit = { has_power_balance = { id = MNR_power_balance } }
+				add_power_balance_value = {
+					id = MNR_power_balance
+					value = 0.1
+					tooltip_side = MNR_mon_calamari_side
+				}
 			}
 		}
 	}
@@ -89,10 +95,13 @@ focus_tree = {
 				type = dockyard
 				level = 2
 			}
-			add_power_balance_value = {
-				id = MNR_power_balance
-				value = 0.1
-				tooltip_side = MNR_mon_calamari_side
+			if = {
+				limit = { has_power_balance = { id = MNR_power_balance } }
+				add_power_balance_value = {
+					id = MNR_power_balance
+					value = 0.1
+					tooltip_side = MNR_mon_calamari_side
+				}
 			}
 		}
 	}
@@ -109,10 +118,13 @@ focus_tree = {
 		ai_will_do = { factor = 10 }
 		completion_reward = {
 			add_manpower = 50000
-			add_power_balance_value = {
-				id = MNR_power_balance
-				value = -0.15
-				tooltip_side = MNR_quarren_side
+			if = {
+				limit = { has_power_balance = { id = MNR_power_balance } }
+				add_power_balance_value = {
+					id = MNR_power_balance
+					value = -0.15
+					tooltip_side = MNR_quarren_side
+				}
 			}
 		}
 	}
@@ -152,10 +164,13 @@ focus_tree = {
 		ai_will_do = { factor = 10 }
 		completion_reward = {
 			add_ideas = MNR_fighting_beneath_the_waves
-			add_power_balance_value = {
-				id = MNR_power_balance
-				value = -0.15
-				tooltip_side = MNR_quarren_side
+			if = {
+				limit = { has_power_balance = { id = MNR_power_balance } }
+				add_power_balance_value = {
+					id = MNR_power_balance
+					value = -0.15
+					tooltip_side = MNR_quarren_side
+				}
 			}
 		}
 	}
@@ -181,10 +196,13 @@ focus_tree = {
 			add_ideas = MON_king_lee_char
 			add_war_support = 0.1
 			add_political_power = 100
-			add_power_balance_value = {
-				id = MNR_power_balance
-				value = 0.15
-				tooltip_side = MNR_mon_calamari_side
+			if = {
+				limit = { has_power_balance = { id = MNR_power_balance } }
+				add_power_balance_value = {
+					id = MNR_power_balance
+					value = 0.15
+					tooltip_side = MNR_mon_calamari_side
+				}
 			}
 		}
 	}
@@ -203,10 +221,13 @@ focus_tree = {
 		completion_reward = {
 			add_ideas = MNR_regency_council
 			add_political_power = 150
-			add_power_balance_value = {
-				id = MNR_power_balance
-				value = -0.15
-				tooltip_side = MNR_quarren_side
+			if = {
+				limit = { has_power_balance = { id = MNR_power_balance } }
+				add_power_balance_value = {
+					id = MNR_power_balance
+					value = -0.15
+					tooltip_side = MNR_quarren_side
+				}
 			}
 		}
 	}
@@ -376,6 +397,8 @@ focus_tree = {
 		completion_reward = {
 			set_country_flag = MNR_path_research_slot
 			add_research_slot = 1
+			custom_effect_tooltip = MNR_balance_ends_tt
+			MNR_end_balance_united = yes
 			add_country_leader_role = {
 				character = MNR_gial_ackbar
 				promote_leader = yes
@@ -418,6 +441,8 @@ focus_tree = {
 		completion_reward = {
 			set_country_flag = MNR_path_research_slot
 			add_research_slot = 1
+			custom_effect_tooltip = MNR_balance_ends_tt
+			MNR_end_balance_quarren = yes
 			# Ackbar so segue a Mon Cala unida
 			retire_character = MNR_gial_ackbar
 			add_ideas = MNR_quarren_host
@@ -463,6 +488,8 @@ focus_tree = {
 		completion_reward = {
 			set_country_flag = MNR_path_research_slot
 			add_research_slot = 1
+			custom_effect_tooltip = MNR_balance_ends_tt
+			MNR_end_balance_mon_calamari = yes
 			# Ackbar so segue a Mon Cala unida
 			retire_character = MNR_gial_ackbar
 			add_ideas = MNR_mon_calamari_armada

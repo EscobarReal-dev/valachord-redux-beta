@@ -1,0 +1,34 @@
+ideas = {
+	country = {
+		MNR_one_ocean_spirit = {
+			allowed = { always = no }
+			allowed_civil_war = { always = yes }
+			removal_cost = -1
+			picture = liberation_army
+			modifier = {
+				stability_factor = 0.1
+				war_support_factor = 0.1
+			}
+		}
+		MNR_quarren_rule_spirit = {
+			allowed = { always = no }
+			allowed_civil_war = { always = yes }
+			removal_cost = -1
+			picture = liberation_army
+			modifier = {
+				industrial_capacity_factory = 0.15
+				army_org_factor = 0.1
+			}
+		}
+		MNR_mon_calamari_rule_spirit = {
+			allowed = { always = no }
+			allowed_civil_war = { always = yes }
+			removal_cost = -1
+			picture = mon_cala_shipyards_spirit
+			modifier = {
+				industrial_capacity_dockyard = 0.2
+				navy_org_factor = 0.1
+			}
+		}
+	}
+}

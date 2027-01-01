@@ -1,0 +1,31 @@
+# caminho escolhido: a balanca dos povos acaba e o lado vencedor guarda os bonus num espirito fixo
+MNR_end_balance_united = {
+	add_ideas = MNR_one_ocean_spirit
+	hidden_effect = {
+		set_country_flag = MNR_balance_ended
+		if = {
+			limit = { has_power_balance = { id = MNR_power_balance } }
+			remove_power_balance = { id = MNR_power_balance }
+		}
+	}
+}
+MNR_end_balance_quarren = {
+	add_ideas = MNR_quarren_rule_spirit
+	hidden_effect = {
+		set_country_flag = MNR_balance_ended
+		if = {
+			limit = { has_power_balance = { id = MNR_power_balance } }
+			remove_power_balance = { id = MNR_power_balance }
+		}
+	}
+}
+MNR_end_balance_mon_calamari = {
+	add_ideas = MNR_mon_calamari_rule_spirit
+	hidden_effect = {
+		set_country_flag = MNR_balance_ended
+		if = {
+			limit = { has_power_balance = { id = MNR_power_balance } }
+			remove_power_balance = { id = MNR_power_balance }
+		}
+	}
+}
