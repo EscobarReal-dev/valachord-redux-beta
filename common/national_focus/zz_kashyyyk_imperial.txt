@@ -1050,12 +1050,19 @@ focus_tree = {
 				if = {
 					limit = { has_dlc = "Man the Guns" }
 					KAE_prepare_ship_designs = yes
-					create_ship = {
-						type = ship_hull_light_1
-						equipment_variant = "Raider Class"
-						creator = KAE
-						amount = 12
-					}
+					set_country_flag = KAE_raiders_of_the_rim_ships
+					KAE_new_raider_ship = yes
+					KAE_new_raider_ship = yes
+					KAE_new_raider_ship = yes
+					KAE_new_raider_ship = yes
+					KAE_new_raider_ship = yes
+					KAE_new_raider_ship = yes
+					KAE_new_raider_ship = yes
+					KAE_new_raider_ship = yes
+					KAE_new_raider_ship = yes
+					KAE_new_raider_ship = yes
+					KAE_new_raider_ship = yes
+					KAE_new_raider_ship = yes
 				}
 			}
 			custom_effect_tooltip = KAE_ships_gozanti_class_6_tt
@@ -1063,12 +1070,12 @@ focus_tree = {
 				if = {
 					limit = { has_dlc = "Man the Guns" }
 					KAE_prepare_ship_designs = yes
-					create_ship = {
-						type = ship_hull_submarine_1
-						equipment_variant = "Gozanti-Class"
-						creator = KAE
-						amount = 6
-					}
+					KAE_new_gozanti_ship = yes
+					KAE_new_gozanti_ship = yes
+					KAE_new_gozanti_ship = yes
+					KAE_new_gozanti_ship = yes
+					KAE_new_gozanti_ship = yes
+					KAE_new_gozanti_ship = yes
 				}
 			}
 			custom_effect_tooltip = KAE_raiders_of_the_rim_mod_tt
@@ -1120,12 +1127,17 @@ focus_tree = {
 				if = {
 					limit = { has_dlc = "Man the Guns" }
 					KAE_prepare_ship_designs = yes
-					create_ship = {
-						type = ship_hull_light_1
-						equipment_variant = "Raider Class"
-						creator = KAE
-						amount = 10
-					}
+					set_country_flag = KAE_mytaranor_sector_patrol_ships
+					KAE_new_raider_ship = yes
+					KAE_new_raider_ship = yes
+					KAE_new_raider_ship = yes
+					KAE_new_raider_ship = yes
+					KAE_new_raider_ship = yes
+					KAE_new_raider_ship = yes
+					KAE_new_raider_ship = yes
+					KAE_new_raider_ship = yes
+					KAE_new_raider_ship = yes
+					KAE_new_raider_ship = yes
 				}
 			}
 			custom_effect_tooltip = KAE_ships_broadside_class_4_tt
@@ -1133,12 +1145,10 @@ focus_tree = {
 				if = {
 					limit = { has_dlc = "Man the Guns" }
 					KAE_prepare_ship_designs = yes
-					create_ship = {
-						type = ship_hull_light_2
-						equipment_variant = "Broadside Class"
-						creator = KAE
-						amount = 4
-					}
+					KAE_new_broadside_ship = yes
+					KAE_new_broadside_ship = yes
+					KAE_new_broadside_ship = yes
+					KAE_new_broadside_ship = yes
 				}
 			}
 			add_tech_bonus = { name = KAE_mytaranor_sector_patrol bonus = 1.0 uses = 2 category = dd_tech }
@@ -1573,12 +1583,19 @@ focus_tree = {
 				if = {
 					limit = { has_dlc = "Man the Guns" }
 					KAE_prepare_ship_designs = yes
-					create_ship = {
-						type = ship_hull_light_2
-						equipment_variant = "Broadside Class"
-						creator = KAE
-						amount = 12
-					}
+					set_country_flag = KAE_mytaranor_patrol_fleet_ships
+					KAE_new_broadside_ship = yes
+					KAE_new_broadside_ship = yes
+					KAE_new_broadside_ship = yes
+					KAE_new_broadside_ship = yes
+					KAE_new_broadside_ship = yes
+					KAE_new_broadside_ship = yes
+					KAE_new_broadside_ship = yes
+					KAE_new_broadside_ship = yes
+					KAE_new_broadside_ship = yes
+					KAE_new_broadside_ship = yes
+					KAE_new_broadside_ship = yes
+					KAE_new_broadside_ship = yes
 				}
 			}
 			custom_effect_tooltip = KAE_ships_arquitens_class_4_tt
@@ -1586,12 +1603,10 @@ focus_tree = {
 				if = {
 					limit = { has_dlc = "Man the Guns" }
 					KAE_prepare_ship_designs = yes
-					create_ship = {
-						type = ship_hull_cruiser_2
-						equipment_variant = "Arquitens Class"
-						creator = KAE
-						amount = 4
-					}
+					KAE_new_arquitens_ship = yes
+					KAE_new_arquitens_ship = yes
+					KAE_new_arquitens_ship = yes
+					KAE_new_arquitens_ship = yes
 				}
 			}
 			add_tech_bonus = { name = KAE_mytaranor_patrol_fleet bonus = 1.0 uses = 2 category = dd_tech }
@@ -1805,12 +1820,17 @@ focus_tree = {
 				if = {
 					limit = { has_dlc = "Man the Guns" }
 					KAE_prepare_ship_designs = yes
-					create_ship = {
-						type = ship_hull_light_2
-						equipment_variant = "Broadside Class"
-						creator = KAE
-						amount = 10
-					}
+					set_country_flag = KAE_stolen_imperial_hulls_ships
+					KAE_new_broadside_ship = yes
+					KAE_new_broadside_ship = yes
+					KAE_new_broadside_ship = yes
+					KAE_new_broadside_ship = yes
+					KAE_new_broadside_ship = yes
+					KAE_new_broadside_ship = yes
+					KAE_new_broadside_ship = yes
+					KAE_new_broadside_ship = yes
+					KAE_new_broadside_ship = yes
+					KAE_new_broadside_ship = yes
 				}
 			}
 			custom_effect_tooltip = KAE_ships_arquitens_class_4_tt
@@ -1818,12 +1838,10 @@ focus_tree = {
 				if = {
 					limit = { has_dlc = "Man the Guns" }
 					KAE_prepare_ship_designs = yes
-					create_ship = {
-						type = ship_hull_cruiser_2
-						equipment_variant = "Arquitens Class"
-						creator = KAE
-						amount = 4
-					}
+					KAE_new_arquitens_ship = yes
+					KAE_new_arquitens_ship = yes
+					KAE_new_arquitens_ship = yes
+					KAE_new_arquitens_ship = yes
 				}
 			}
 			add_tech_bonus = { name = KAE_stolen_imperial_hulls bonus = 1.0 uses = 2 category = dd_tech }
@@ -2281,12 +2299,11 @@ focus_tree = {
 				if = {
 					limit = { has_dlc = "Man the Guns" }
 					KAE_prepare_ship_designs = yes
-					create_ship = {
-						type = ship_hull_cruiser_2
-						equipment_variant = "Dreadnought Class"
-						creator = KAE
-						amount = 4
-					}
+					set_country_flag = KAE_interdiction_cordon_ships
+					KAE_new_dreadnought_ship = yes
+					KAE_new_dreadnought_ship = yes
+					KAE_new_dreadnought_ship = yes
+					KAE_new_dreadnought_ship = yes
 				}
 			}
 			custom_effect_tooltip = KAE_naval_attack_tt
@@ -2551,12 +2568,11 @@ focus_tree = {
 				if = {
 					limit = { has_dlc = "Man the Guns" }
 					KAE_prepare_ship_designs = yes
-					create_ship = {
-						type = ship_hull_cruiser_2
-						equipment_variant = "Dreadnought Class"
-						creator = KAE
-						amount = 4
-					}
+					set_country_flag = KAE_terror_of_the_hyperlanes_ships
+					KAE_new_dreadnought_ship = yes
+					KAE_new_dreadnought_ship = yes
+					KAE_new_dreadnought_ship = yes
+					KAE_new_dreadnought_ship = yes
 				}
 			}
 			custom_effect_tooltip = KAE_ships_gozanti_class_12_tt
@@ -2564,12 +2580,18 @@ focus_tree = {
 				if = {
 					limit = { has_dlc = "Man the Guns" }
 					KAE_prepare_ship_designs = yes
-					create_ship = {
-						type = ship_hull_submarine_1
-						equipment_variant = "Gozanti-Class"
-						creator = KAE
-						amount = 12
-					}
+					KAE_new_gozanti_ship = yes
+					KAE_new_gozanti_ship = yes
+					KAE_new_gozanti_ship = yes
+					KAE_new_gozanti_ship = yes
+					KAE_new_gozanti_ship = yes
+					KAE_new_gozanti_ship = yes
+					KAE_new_gozanti_ship = yes
+					KAE_new_gozanti_ship = yes
+					KAE_new_gozanti_ship = yes
+					KAE_new_gozanti_ship = yes
+					KAE_new_gozanti_ship = yes
+					KAE_new_gozanti_ship = yes
 				}
 			}
 			add_tech_bonus = { name = KAE_terror_of_the_hyperlanes bonus = 1.0 uses = 2 category = ss_tech }
@@ -2603,12 +2625,11 @@ focus_tree = {
 				if = {
 					limit = { has_dlc = "Man the Guns" }
 					KAE_prepare_ship_designs = yes
-					create_ship = {
-						type = ship_hull_heavy_1
-						equipment_variant = "Victory I Class"
-						creator = KAE
-						amount = 4
-					}
+					set_country_flag = KAE_star_destroyer_assignment_ships
+					KAE_new_victory_ship = yes
+					KAE_new_victory_ship = yes
+					KAE_new_victory_ship = yes
+					KAE_new_victory_ship = yes
 				}
 			}
 			add_tech_bonus = { name = KAE_star_destroyer_assignment bonus = 1.0 uses = 2 category = bb_tech }

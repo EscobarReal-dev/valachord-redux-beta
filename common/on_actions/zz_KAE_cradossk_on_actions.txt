@@ -3,6 +3,7 @@
 on_actions = {
 	on_daily_KAE = {
 		effect = {
+			KAE_ships_catch_up = yes
 			if = {
 				limit = {
 					has_completed_focus = KAE_the_hunters_due

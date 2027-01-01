@@ -1,0 +1,179 @@
+# o jogo ignora "amount" no create_ship e entrega so 1 nave: aqui cada chamada cria uma
+KAE_new_arquitens_ship = {
+	create_ship = {
+		type = ship_hull_cruiser_2
+		equipment_variant = "Arquitens Class"
+		creator = KAE
+	}
+}
+KAE_new_raider_ship = {
+	create_ship = {
+		type = ship_hull_light_1
+		equipment_variant = "Raider Class"
+		creator = KAE
+	}
+}
+KAE_new_gozanti_ship = {
+	create_ship = {
+		type = ship_hull_submarine_1
+		equipment_variant = "Gozanti-Class"
+		creator = KAE
+	}
+}
+KAE_new_victory_ship = {
+	create_ship = {
+		type = ship_hull_heavy_1
+		equipment_variant = "Victory I Class"
+		creator = KAE
+	}
+}
+KAE_new_dreadnought_ship = {
+	create_ship = {
+		type = ship_hull_cruiser_2
+		equipment_variant = "Dreadnought Class"
+		creator = KAE
+	}
+}
+KAE_new_broadside_ship = {
+	create_ship = {
+		type = ship_hull_light_2
+		equipment_variant = "Broadside Class"
+		creator = KAE
+	}
+}
+# saves antigos: quem ja fez o foco e recebeu so 1 de cada ganha o resto, uma vez
+KAE_ships_catch_up = {
+	if = {
+		limit = { has_dlc = "Man the Guns" }
+		if = {
+			limit = {
+				has_completed_focus = KAE_raiders_of_the_rim
+				NOT = { has_country_flag = KAE_raiders_of_the_rim_ships }
+			}
+			set_country_flag = KAE_raiders_of_the_rim_ships
+			KAE_prepare_ship_designs = yes
+			KAE_new_raider_ship = yes
+			KAE_new_raider_ship = yes
+			KAE_new_raider_ship = yes
+			KAE_new_raider_ship = yes
+			KAE_new_raider_ship = yes
+			KAE_new_raider_ship = yes
+			KAE_new_raider_ship = yes
+			KAE_new_raider_ship = yes
+			KAE_new_raider_ship = yes
+			KAE_new_raider_ship = yes
+			KAE_new_raider_ship = yes
+			KAE_new_gozanti_ship = yes
+			KAE_new_gozanti_ship = yes
+			KAE_new_gozanti_ship = yes
+			KAE_new_gozanti_ship = yes
+			KAE_new_gozanti_ship = yes
+		}
+		if = {
+			limit = {
+				has_completed_focus = KAE_mytaranor_sector_patrol
+				NOT = { has_country_flag = KAE_mytaranor_sector_patrol_ships }
+			}
+			set_country_flag = KAE_mytaranor_sector_patrol_ships
+			KAE_prepare_ship_designs = yes
+			KAE_new_raider_ship = yes
+			KAE_new_raider_ship = yes
+			KAE_new_raider_ship = yes
+			KAE_new_raider_ship = yes
+			KAE_new_raider_ship = yes
+			KAE_new_raider_ship = yes
+			KAE_new_raider_ship = yes
+			KAE_new_raider_ship = yes
+			KAE_new_raider_ship = yes
+			KAE_new_broadside_ship = yes
+			KAE_new_broadside_ship = yes
+			KAE_new_broadside_ship = yes
+		}
+		if = {
+			limit = {
+				has_completed_focus = KAE_mytaranor_patrol_fleet
+				NOT = { has_country_flag = KAE_mytaranor_patrol_fleet_ships }
+			}
+			set_country_flag = KAE_mytaranor_patrol_fleet_ships
+			KAE_prepare_ship_designs = yes
+			KAE_new_broadside_ship = yes
+			KAE_new_broadside_ship = yes
+			KAE_new_broadside_ship = yes
+			KAE_new_broadside_ship = yes
+			KAE_new_broadside_ship = yes
+			KAE_new_broadside_ship = yes
+			KAE_new_broadside_ship = yes
+			KAE_new_broadside_ship = yes
+			KAE_new_broadside_ship = yes
+			KAE_new_broadside_ship = yes
+			KAE_new_broadside_ship = yes
+			KAE_new_arquitens_ship = yes
+			KAE_new_arquitens_ship = yes
+			KAE_new_arquitens_ship = yes
+		}
+		if = {
+			limit = {
+				has_completed_focus = KAE_stolen_imperial_hulls
+				NOT = { has_country_flag = KAE_stolen_imperial_hulls_ships }
+			}
+			set_country_flag = KAE_stolen_imperial_hulls_ships
+			KAE_prepare_ship_designs = yes
+			KAE_new_broadside_ship = yes
+			KAE_new_broadside_ship = yes
+			KAE_new_broadside_ship = yes
+			KAE_new_broadside_ship = yes
+			KAE_new_broadside_ship = yes
+			KAE_new_broadside_ship = yes
+			KAE_new_broadside_ship = yes
+			KAE_new_broadside_ship = yes
+			KAE_new_broadside_ship = yes
+			KAE_new_arquitens_ship = yes
+			KAE_new_arquitens_ship = yes
+			KAE_new_arquitens_ship = yes
+		}
+		if = {
+			limit = {
+				has_completed_focus = KAE_interdiction_cordon
+				NOT = { has_country_flag = KAE_interdiction_cordon_ships }
+			}
+			set_country_flag = KAE_interdiction_cordon_ships
+			KAE_prepare_ship_designs = yes
+			KAE_new_dreadnought_ship = yes
+			KAE_new_dreadnought_ship = yes
+			KAE_new_dreadnought_ship = yes
+		}
+		if = {
+			limit = {
+				has_completed_focus = KAE_terror_of_the_hyperlanes
+				NOT = { has_country_flag = KAE_terror_of_the_hyperlanes_ships }
+			}
+			set_country_flag = KAE_terror_of_the_hyperlanes_ships
+			KAE_prepare_ship_designs = yes
+			KAE_new_dreadnought_ship = yes
+			KAE_new_dreadnought_ship = yes
+			KAE_new_dreadnought_ship = yes
+			KAE_new_gozanti_ship = yes
+			KAE_new_gozanti_ship = yes
+			KAE_new_gozanti_ship = yes
+			KAE_new_gozanti_ship = yes
+			KAE_new_gozanti_ship = yes
+			KAE_new_gozanti_ship = yes
+			KAE_new_gozanti_ship = yes
+			KAE_new_gozanti_ship = yes
+			KAE_new_gozanti_ship = yes
+			KAE_new_gozanti_ship = yes
+			KAE_new_gozanti_ship = yes
+		}
+		if = {
+			limit = {
+				has_completed_focus = KAE_star_destroyer_assignment
+				NOT = { has_country_flag = KAE_star_destroyer_assignment_ships }
+			}
+			set_country_flag = KAE_star_destroyer_assignment_ships
+			KAE_prepare_ship_designs = yes
+			KAE_new_victory_ship = yes
+			KAE_new_victory_ship = yes
+			KAE_new_victory_ship = yes
+		}
+	}
+}
