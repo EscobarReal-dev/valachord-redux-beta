@@ -1,0 +1,204 @@
+# decisoes repetiveis para escolher um lado: quem misturou focos imperiais e trandoshanos
+# consegue sair do meio da balanca e destravar o caminho (0 a 60% em uns 4 meses)
+KAE_balance_of_power_cat = {
+	KAE_inspect_the_lodges = {
+		icon = generic_police_action
+		allowed = { original_tag = KAE }
+		cost = 50
+		fire_only_once = no
+		days_re_enable = 45
+		ai_will_do = {
+			base = 0
+			modifier = {
+				add = 40
+				has_country_flag = KAE_ai_human
+			}
+			modifier = {
+				factor = 0
+				power_balance_value = { id = KAE_power_balance value > 0.7 }
+			}
+		}
+		complete_effect = {
+			add_power_balance_value = {
+				id = KAE_power_balance
+				value = 0.10
+				tooltip_side = KAE_human_side
+			}
+			hidden_effect = { KAE_update_division_limits = yes }
+			add_stability = 0.02
+		}
+	}
+	KAE_parade_in_kachirho = {
+		icon = generic_empire_helm
+		allowed = { original_tag = KAE }
+		available = {
+			custom_trigger_tooltip = {
+				tooltip = KAE_needs_human_advantage_tt
+				power_balance_value = { id = KAE_power_balance value > 0.2 }
+			}
+		}
+		cost = 75
+		fire_only_once = no
+		days_re_enable = 120
+		ai_will_do = {
+			base = 0
+			modifier = {
+				add = 60
+				has_country_flag = KAE_ai_human
+			}
+			modifier = {
+				factor = 0
+				power_balance_value = { id = KAE_power_balance value > 0.7 }
+			}
+		}
+		complete_effect = {
+			add_power_balance_value = {
+				id = KAE_power_balance
+				value = 0.10
+				tooltip_side = KAE_human_side
+			}
+			hidden_effect = { KAE_update_division_limits = yes }
+			add_war_support = 0.05
+			hidden_effect = { KAE_ensure_stormtrooper_template = yes }
+			capital_scope = {
+				create_unit = {
+					division = "name = \"Stormtrooper Legion\" division_template = \"Stormtrooper Legion\" start_experience_factor = 0.3 start_equipment_factor = 1.0"
+					owner = KAE
+					count = 1
+				}
+			}
+		}
+	}
+	KAE_administrators_from_the_core = {
+		icon = generic_construction
+		allowed = { original_tag = KAE }
+		cost = 100
+		fire_only_once = no
+		days_re_enable = 365
+		ai_will_do = {
+			base = 0
+			modifier = {
+				add = 80
+				has_country_flag = KAE_ai_human
+			}
+			modifier = {
+				factor = 0
+				power_balance_value = { id = KAE_power_balance value > 0.7 }
+			}
+		}
+		complete_effect = {
+			add_power_balance_value = {
+				id = KAE_power_balance
+				value = 0.15
+				tooltip_side = KAE_human_side
+			}
+			hidden_effect = { KAE_update_division_limits = yes }
+			random_owned_controlled_state = {
+				prioritize = { 153 }
+				limit = { KAE_is_protectorate_state = yes }
+				add_extra_state_shared_building_slots = 1
+				add_building_construction = { type = industrial_complex level = 1 instant_build = yes }
+			}
+		}
+	}
+	KAE_feast_of_the_clans = {
+		icon = generic_planted_spear
+		allowed = { original_tag = KAE }
+		cost = 50
+		fire_only_once = no
+		days_re_enable = 45
+		ai_will_do = {
+			base = 0
+			modifier = {
+				add = 40
+				has_country_flag = KAE_ai_trandoshan
+			}
+			modifier = {
+				factor = 0
+				power_balance_value = { id = KAE_power_balance value < -0.7 }
+			}
+		}
+		complete_effect = {
+			add_power_balance_value = {
+				id = KAE_power_balance
+				value = -0.10
+				tooltip_side = KAE_trandoshan_side
+			}
+			hidden_effect = { KAE_update_division_limits = yes }
+			army_experience = 20
+		}
+	}
+	KAE_call_the_packs = {
+		icon = generic_people
+		allowed = { original_tag = KAE }
+		available = {
+			custom_trigger_tooltip = {
+				tooltip = KAE_needs_trandoshan_advantage_tt
+				power_balance_value = { id = KAE_power_balance value < -0.2 }
+			}
+		}
+		cost = 75
+		fire_only_once = no
+		days_re_enable = 120
+		ai_will_do = {
+			base = 0
+			modifier = {
+				add = 60
+				has_country_flag = KAE_ai_trandoshan
+			}
+			modifier = {
+				factor = 0
+				power_balance_value = { id = KAE_power_balance value < -0.7 }
+			}
+		}
+		complete_effect = {
+			add_power_balance_value = {
+				id = KAE_power_balance
+				value = -0.10
+				tooltip_side = KAE_trandoshan_side
+			}
+			hidden_effect = { KAE_update_division_limits = yes }
+			army_experience = 10
+			hidden_effect = { KAE_ensure_hunter_template = yes }
+			capital_scope = {
+				create_unit = {
+					division = "name = \"Trandoshan Hunters\" division_template = \"Trandoshan Hunters\" start_experience_factor = 0.3 start_equipment_factor = 1.0"
+					owner = KAE
+					count = 1
+				}
+			}
+		}
+	}
+	KAE_contracts_for_hsskor = {
+		icon = generic_factory
+		allowed = { original_tag = KAE }
+		cost = 100
+		fire_only_once = no
+		days_re_enable = 365
+		ai_will_do = {
+			base = 0
+			modifier = {
+				add = 80
+				has_country_flag = KAE_ai_trandoshan
+			}
+			modifier = {
+				factor = 0
+				power_balance_value = { id = KAE_power_balance value < -0.7 }
+			}
+		}
+		complete_effect = {
+			add_power_balance_value = {
+				id = KAE_power_balance
+				value = -0.15
+				tooltip_side = KAE_trandoshan_side
+			}
+			hidden_effect = { KAE_update_division_limits = yes }
+			random_owned_controlled_state = {
+				prioritize = { 153 }
+				limit = { KAE_is_protectorate_state = yes }
+				add_extra_state_shared_building_slots = 1
+				add_building_construction = { type = arms_factory level = 1 instant_build = yes }
+			}
+		}
+	}
+}

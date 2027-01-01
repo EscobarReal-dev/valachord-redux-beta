@@ -1,0 +1,64 @@
+# escopo: KAE. Ela fica com Kashyyyk inteira e a resistencia deixa de existir
+KAE_wookiee_surrender_treaty = {
+	# aliados dos Wookiees saem da guerra com a KAE
+	# se ela luta ao lado do Imperio, quem ja esta em guerra com o Imperio continua
+	every_other_country = {
+		limit = {
+			has_war_with = KAE
+			is_in_faction_with = KAR
+			NOT = { tag = KAR }
+		}
+		set_country_flag = KAE_surrender_ally
+	}
+	annex_country = {
+		target = KAR
+		transfer_troops = no
+	}
+	every_other_country = {
+		limit = {
+			has_country_flag = KAE_surrender_ally
+			has_war_with = KAE
+			OR = {
+				KAE = { has_country_flag = puppet_war_active }
+				NOT = {
+					OR = {
+						has_war_with = EMP
+						has_war_with = ORA
+					}
+				}
+			}
+		}
+		white_peace = KAE
+	}
+	every_other_country = {
+		limit = { has_country_flag = KAE_surrender_ally }
+		clr_country_flag = KAE_surrender_ally
+		country_event = { id = kae_surrender.2 }
+	}
+	if = {
+		limit = { NOT = { owns_state = 141 } }
+		transfer_state = 141
+	}
+	if = {
+		limit = { NOT = { owns_state = 142 } }
+		transfer_state = 142
+	}
+	if = {
+		limit = { NOT = { owns_state = 143 } }
+		transfer_state = 143
+	}
+	if = {
+		limit = { NOT = { owns_state = 144 } }
+		transfer_state = 144
+	}
+	if = {
+		limit = { NOT = { owns_state = 145 } }
+		transfer_state = 145
+	}
+	add_state_core = 141
+	add_state_core = 142
+	add_state_core = 143
+	add_state_core = 144
+	add_state_core = 145
+	clr_country_flag = KAE_wookiee_surrender_sent
+}

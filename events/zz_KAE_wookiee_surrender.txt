@@ -1,0 +1,38 @@
+add_namespace = kae_surrender
+
+# Kashyyyk imperial: a rendicao dos Wookiees
+country_event = {
+	id = kae_surrender.1
+	title = kae_surrender.1.t
+	desc = kae_surrender.1.d
+	picture = GFX_report_event_hologram
+	is_triggered_only = yes
+
+	trigger = {
+		country_exists = KAR
+		has_war_with = KAR
+		KAR = {
+			has_capitulated = yes
+			is_in_faction = yes
+		}
+	}
+
+	option = {
+		name = kae_surrender.1.a
+		custom_effect_tooltip = kae_surrender_treaty_tt
+		hidden_effect = { KAE_wookiee_surrender_treaty = yes }
+	}
+}
+
+# aviso para os aliados dos Wookiees
+country_event = {
+	id = kae_surrender.2
+	title = kae_surrender.2.t
+	desc = kae_surrender.2.d
+	picture = GFX_report_event_hologram
+	is_triggered_only = yes
+
+	option = {
+		name = kae_surrender.2.a
+	}
+}

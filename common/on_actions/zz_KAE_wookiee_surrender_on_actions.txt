@@ -1,0 +1,23 @@
+# os Wookiees capitularam, mas ainda estao numa faccao: nao sai conferencia de paz
+# e a guerra (e a volta da KAE ao Imperio) ficava presa. Sai um tratado no lugar
+on_actions = {
+	on_daily_KAE = {
+		effect = {
+			if = {
+				limit = {
+					country_exists = KAR
+					has_war_with = KAR
+					has_capitulated = no
+					has_government = imperial
+					KAR = {
+						has_capitulated = yes
+						is_in_faction = yes
+					}
+					NOT = { has_country_flag = KAE_wookiee_surrender_sent }
+				}
+				set_country_flag = { flag = KAE_wookiee_surrender_sent days = 15 value = 1 }
+				country_event = { id = kae_surrender.1 days = 1 }
+			}
+		}
+	}
+}
