@@ -807,6 +807,7 @@ country_event = {
 	desc = kae_court.20.d
 	picture = GFX_report_event_generic_blaster
 	is_triggered_only = yes
+	trigger = { has_power_balance = { id = KAE_power_balance } }
 
 	option = {
 		name = kae_court.20.a
@@ -874,6 +875,7 @@ country_event = {
 	desc = kae_court.21.d
 	picture = GFX_report_event_hologram
 	is_triggered_only = yes
+	trigger = { has_power_balance = { id = KAE_power_balance } }
 
 	option = {
 		name = kae_court.21.a

@@ -1,0 +1,23 @@
+# um lado venceu: a balanca acaba e os bonus do dominio viram espirito fixo
+KAE_end_balance_trandoshan = {
+	set_country_flag = KAE_trandoshan_rule
+	add_ideas = KAE_trandoshan_rule
+	hidden_effect = {
+		if = {
+			limit = { has_power_balance = { id = KAE_power_balance } }
+			remove_power_balance = { id = KAE_power_balance }
+		}
+		KAE_update_division_limits = yes
+	}
+}
+KAE_end_balance_human = {
+	set_country_flag = KAE_human_rule
+	add_ideas = KAE_human_rule
+	hidden_effect = {
+		if = {
+			limit = { has_power_balance = { id = KAE_power_balance } }
+			remove_power_balance = { id = KAE_power_balance }
+		}
+		KAE_update_division_limits = yes
+	}
+}

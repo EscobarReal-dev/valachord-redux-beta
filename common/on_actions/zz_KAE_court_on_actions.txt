@@ -1,9 +1,28 @@
 on_actions = {
 	on_daily_KAE = {
 		effect = {
+			# saves em que um dos dois focos ja estava feito: encerra a balanca
 			if = {
 				limit = {
-					has_power_balance = { id = KAE_power_balance }
+					NOT = { has_country_flag = KAE_trandoshan_rule }
+					NOT = { has_country_flag = KAE_human_rule }
+				}
+				if = {
+					limit = { has_completed_focus = KAE_a_chieftain_in_kachirho }
+					KAE_end_balance_trandoshan = yes
+				}
+				else_if = {
+					limit = { has_completed_focus = KAE_a_proper_governor }
+					KAE_end_balance_human = yes
+				}
+			}
+			if = {
+				limit = {
+					OR = {
+						has_power_balance = { id = KAE_power_balance }
+						has_country_flag = KAE_trandoshan_rule
+						has_country_flag = KAE_human_rule
+					}
 					has_government = imperial
 					has_capitulated = no
 				}

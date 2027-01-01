@@ -22,23 +22,38 @@ KAE_update_division_limits = {
 		set_variable = { KAE_cap_heavy = 1 }
 		if = {
 			limit = {
-				has_power_balance = { id = KAE_power_balance }
-				power_balance_value = { id = KAE_power_balance value < -0.2 }
+				OR = {
+					has_country_flag = KAE_trandoshan_rule
+					AND = {
+						has_power_balance = { id = KAE_power_balance }
+						power_balance_value = { id = KAE_power_balance value < -0.2 }
+					}
+				}
 			}
 			set_variable = { KAE_cap_hunters = 14 }
 			set_variable = { KAE_cap_heavy = 2 }
 		}
 		else_if = {
 			limit = {
-				has_power_balance = { id = KAE_power_balance }
-				power_balance_value = { id = KAE_power_balance value > 0.6 }
+				OR = {
+					has_country_flag = KAE_human_rule
+					AND = {
+						has_power_balance = { id = KAE_power_balance }
+						power_balance_value = { id = KAE_power_balance value > 0.6 }
+					}
+				}
 			}
 			set_variable = { KAE_cap_hunters = 3 }
 		}
 		else_if = {
 			limit = {
-				has_power_balance = { id = KAE_power_balance }
-				power_balance_value = { id = KAE_power_balance value > 0.2 }
+				OR = {
+					has_country_flag = KAE_human_rule
+					AND = {
+						has_power_balance = { id = KAE_power_balance }
+						power_balance_value = { id = KAE_power_balance value > 0.2 }
+					}
+				}
 			}
 			set_variable = { KAE_cap_hunters = 5 }
 		}
@@ -58,8 +73,13 @@ KAE_update_division_limits = {
 		set_variable = { KAE_cap_auxiliaries = 0 }
 		if = {
 			limit = {
-				has_power_balance = { id = KAE_power_balance }
-				power_balance_value = { id = KAE_power_balance value > 0.2 }
+				OR = {
+					has_country_flag = KAE_human_rule
+					AND = {
+						has_power_balance = { id = KAE_power_balance }
+						power_balance_value = { id = KAE_power_balance value > 0.2 }
+					}
+				}
 			}
 			set_variable = { KAE_cap_auxiliaries = 3 }
 			add_to_variable = { KAE_cap_auxiliaries = KAE_auxiliary_bonus }
@@ -74,8 +94,13 @@ KAE_update_division_limits = {
 		set_variable = { KAE_cap_warchiefs = 0 }
 		if = {
 			limit = {
-				has_power_balance = { id = KAE_power_balance }
-				power_balance_value = { id = KAE_power_balance value > 0.6 }
+				OR = {
+					has_country_flag = KAE_human_rule
+					AND = {
+						has_power_balance = { id = KAE_power_balance }
+						power_balance_value = { id = KAE_power_balance value > 0.6 }
+					}
+				}
 			}
 			set_variable = { KAE_cap_warchiefs = 1 }
 			add_to_variable = { KAE_cap_warchiefs = KAE_warchief_bonus }

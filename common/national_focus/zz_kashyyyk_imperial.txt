@@ -65,10 +65,13 @@ focus_tree = {
 				recruit_character = KAE_cradossk
 			}
 			hidden_effect = { set_country_flag = KAE_cradossk_recruited }
-			add_power_balance_value = {
-				id = KAE_power_balance
-				value = -0.15
-				tooltip_side = KAE_trandoshan_side
+			if = {
+				limit = { has_power_balance = { id = KAE_power_balance } }
+				add_power_balance_value = {
+					id = KAE_power_balance
+					value = -0.15
+					tooltip_side = KAE_trandoshan_side
+				}
 			}
 			hidden_effect = { KAE_update_division_limits = yes }
 			hidden_effect = { KAE_ensure_hunter_template = yes }
@@ -129,10 +132,13 @@ focus_tree = {
 			}
 		}
 		completion_reward = {
-			add_power_balance_value = {
-				id = KAE_power_balance
-				value = 0.15
-				tooltip_side = KAE_human_side
+			if = {
+				limit = { has_power_balance = { id = KAE_power_balance } }
+				add_power_balance_value = {
+					id = KAE_power_balance
+					value = 0.15
+					tooltip_side = KAE_human_side
+				}
 			}
 			hidden_effect = { KAE_update_division_limits = yes }
 			custom_effect_tooltip = KAE_imperial_order_mod_tt
@@ -159,10 +165,13 @@ focus_tree = {
 			}
 		}
 		completion_reward = {
-			add_power_balance_value = {
-				id = KAE_power_balance
-				value = -0.15
-				tooltip_side = KAE_trandoshan_side
+			if = {
+				limit = { has_power_balance = { id = KAE_power_balance } }
+				add_power_balance_value = {
+					id = KAE_power_balance
+					value = -0.15
+					tooltip_side = KAE_trandoshan_side
+				}
 			}
 			hidden_effect = { KAE_update_division_limits = yes }
 			custom_effect_tooltip = KAE_clans_of_trandosha_mod_tt
@@ -189,10 +198,13 @@ focus_tree = {
 			}
 		}
 		completion_reward = {
-			add_power_balance_value = {
-				id = KAE_power_balance
-				value = -0.15
-				tooltip_side = KAE_trandoshan_side
+			if = {
+				limit = { has_power_balance = { id = KAE_power_balance } }
+				add_power_balance_value = {
+					id = KAE_power_balance
+					value = -0.15
+					tooltip_side = KAE_trandoshan_side
+				}
 			}
 			hidden_effect = { KAE_update_division_limits = yes }
 			army_experience = 50
@@ -281,10 +293,13 @@ focus_tree = {
 			}
 		}
 		completion_reward = {
-			add_power_balance_value = {
-				id = KAE_power_balance
-				value = 0.15
-				tooltip_side = KAE_human_side
+			if = {
+				limit = { has_power_balance = { id = KAE_power_balance } }
+				add_power_balance_value = {
+					id = KAE_power_balance
+					value = 0.15
+					tooltip_side = KAE_human_side
+				}
 			}
 			hidden_effect = { KAE_update_division_limits = yes }
 			add_tech_bonus = { name = KAE_reform_the_garrison bonus = 1.0 uses = 2 category = infantry_weapons }
@@ -307,10 +322,13 @@ focus_tree = {
 			}
 		}
 		completion_reward = {
-			add_power_balance_value = {
-				id = KAE_power_balance
-				value = 0.15
-				tooltip_side = KAE_human_side
+			if = {
+				limit = { has_power_balance = { id = KAE_power_balance } }
+				add_power_balance_value = {
+					id = KAE_power_balance
+					value = 0.15
+					tooltip_side = KAE_human_side
+				}
 			}
 			hidden_effect = { KAE_update_division_limits = yes }
 			random_owned_controlled_state = {
@@ -368,9 +386,9 @@ focus_tree = {
 		available = {
 			custom_trigger_tooltip = {
 				tooltip = KAE_needs_trandoshan_advantage_tt
-				power_balance_value = {
-					id = KAE_power_balance
-					value < -0.2
+				OR = {
+					has_country_flag = KAE_trandoshan_rule
+					power_balance_value = { id = KAE_power_balance value < -0.2 }
 				}
 			}
 		}
@@ -536,9 +554,9 @@ focus_tree = {
 		available = {
 			custom_trigger_tooltip = {
 				tooltip = KAE_needs_human_advantage_tt
-				power_balance_value = {
-					id = KAE_power_balance
-					value > 0.2
+				OR = {
+					has_country_flag = KAE_human_rule
+					power_balance_value = { id = KAE_power_balance value > 0.2 }
 				}
 			}
 		}
@@ -574,9 +592,9 @@ focus_tree = {
 		available = {
 			custom_trigger_tooltip = {
 				tooltip = KAE_needs_human_advantage_tt
-				power_balance_value = {
-					id = KAE_power_balance
-					value > 0.2
+				OR = {
+					has_country_flag = KAE_human_rule
+					power_balance_value = { id = KAE_power_balance value > 0.2 }
 				}
 			}
 		}
@@ -649,9 +667,9 @@ focus_tree = {
 		available = {
 			custom_trigger_tooltip = {
 				tooltip = KAE_needs_trandoshan_advantage_tt
-				power_balance_value = {
-					id = KAE_power_balance
-					value < -0.2
+				OR = {
+					has_country_flag = KAE_trandoshan_rule
+					power_balance_value = { id = KAE_power_balance value < -0.2 }
 				}
 			}
 		}
@@ -687,9 +705,9 @@ focus_tree = {
 		available = {
 			custom_trigger_tooltip = {
 				tooltip = KAE_needs_trandoshan_advantage_tt
-				power_balance_value = {
-					id = KAE_power_balance
-					value < -0.2
+				OR = {
+					has_country_flag = KAE_trandoshan_rule
+					power_balance_value = { id = KAE_power_balance value < -0.2 }
 				}
 			}
 		}
@@ -779,9 +797,9 @@ focus_tree = {
 		available = {
 			custom_trigger_tooltip = {
 				tooltip = KAE_needs_human_advantage_tt
-				power_balance_value = {
-					id = KAE_power_balance
-					value > 0.2
+				OR = {
+					has_country_flag = KAE_human_rule
+					power_balance_value = { id = KAE_power_balance value > 0.2 }
 				}
 			}
 		}
@@ -813,9 +831,9 @@ focus_tree = {
 		available = {
 			custom_trigger_tooltip = {
 				tooltip = KAE_needs_human_advantage_tt
-				power_balance_value = {
-					id = KAE_power_balance
-					value > 0.2
+				OR = {
+					has_country_flag = KAE_human_rule
+					power_balance_value = { id = KAE_power_balance value > 0.2 }
 				}
 			}
 		}
@@ -860,9 +878,9 @@ focus_tree = {
 		available = {
 			custom_trigger_tooltip = {
 				tooltip = KAE_needs_trandoshan_advantage_tt
-				power_balance_value = {
-					id = KAE_power_balance
-					value < -0.2
+				OR = {
+					has_country_flag = KAE_trandoshan_rule
+					power_balance_value = { id = KAE_power_balance value < -0.2 }
 				}
 			}
 		}
@@ -874,10 +892,13 @@ focus_tree = {
 			}
 		}
 		completion_reward = {
-			add_power_balance_value = {
-				id = KAE_power_balance
-				value = -0.20
-				tooltip_side = KAE_trandoshan_side
+			if = {
+				limit = { has_power_balance = { id = KAE_power_balance } }
+				add_power_balance_value = {
+					id = KAE_power_balance
+					value = -0.20
+					tooltip_side = KAE_trandoshan_side
+				}
 			}
 			hidden_effect = { KAE_update_division_limits = yes }
 			custom_effect_tooltip = KAE_scorekeeper_tt
@@ -896,9 +917,9 @@ focus_tree = {
 		available = {
 			custom_trigger_tooltip = {
 				tooltip = KAE_needs_trandoshan_advantage_tt
-				power_balance_value = {
-					id = KAE_power_balance
-					value < -0.2
+				OR = {
+					has_country_flag = KAE_trandoshan_rule
+					power_balance_value = { id = KAE_power_balance value < -0.2 }
 				}
 			}
 		}
@@ -944,9 +965,9 @@ focus_tree = {
 		available = {
 			custom_trigger_tooltip = {
 				tooltip = KAE_needs_human_advantage_tt
-				power_balance_value = {
-					id = KAE_power_balance
-					value > 0.2
+				OR = {
+					has_country_flag = KAE_human_rule
+					power_balance_value = { id = KAE_power_balance value > 0.2 }
 				}
 			}
 		}
@@ -958,10 +979,13 @@ focus_tree = {
 			}
 		}
 		completion_reward = {
-			add_power_balance_value = {
-				id = KAE_power_balance
-				value = 0.20
-				tooltip_side = KAE_human_side
+			if = {
+				limit = { has_power_balance = { id = KAE_power_balance } }
+				add_power_balance_value = {
+					id = KAE_power_balance
+					value = 0.20
+					tooltip_side = KAE_human_side
+				}
 			}
 			hidden_effect = { KAE_update_division_limits = yes }
 			custom_effect_tooltip = KAE_storm4_tt
@@ -991,9 +1015,9 @@ focus_tree = {
 		available = {
 			custom_trigger_tooltip = {
 				tooltip = KAE_needs_trandoshan_dominance_tt
-				power_balance_value = {
-					id = KAE_power_balance
-					value < -0.6
+				OR = {
+					has_country_flag = KAE_trandoshan_rule
+					power_balance_value = { id = KAE_power_balance value < -0.6 }
 				}
 			}
 		}
@@ -1034,9 +1058,9 @@ focus_tree = {
 		available = {
 			custom_trigger_tooltip = {
 				tooltip = KAE_needs_trandoshan_dominance_tt
-				power_balance_value = {
-					id = KAE_power_balance
-					value < -0.6
+				OR = {
+					has_country_flag = KAE_trandoshan_rule
+					power_balance_value = { id = KAE_power_balance value < -0.6 }
 				}
 			}
 		}
@@ -1169,9 +1193,9 @@ focus_tree = {
 		available = {
 			custom_trigger_tooltip = {
 				tooltip = KAE_needs_human_dominance_tt
-				power_balance_value = {
-					id = KAE_power_balance
-					value > 0.6
+				OR = {
+					has_country_flag = KAE_human_rule
+					power_balance_value = { id = KAE_power_balance value > 0.6 }
 				}
 			}
 		}
@@ -1238,9 +1262,9 @@ focus_tree = {
 		available = {
 			custom_trigger_tooltip = {
 				tooltip = KAE_needs_human_dominance_tt
-				power_balance_value = {
-					id = KAE_power_balance
-					value > 0.6
+				OR = {
+					has_country_flag = KAE_human_rule
+					power_balance_value = { id = KAE_power_balance value > 0.6 }
 				}
 			}
 		}
@@ -1280,9 +1304,9 @@ focus_tree = {
 		available = {
 			custom_trigger_tooltip = {
 				tooltip = KAE_needs_trandoshan_dominance_tt
-				power_balance_value = {
-					id = KAE_power_balance
-					value < -0.6
+				OR = {
+					has_country_flag = KAE_trandoshan_rule
+					power_balance_value = { id = KAE_power_balance value < -0.6 }
 				}
 			}
 		}
@@ -1301,6 +1325,8 @@ focus_tree = {
 				KAE_update_division_limits = yes
 			}
 			add_ideas = KAE_chieftains_call
+			custom_effect_tooltip = KAE_balance_ends_tt
+			KAE_end_balance_trandoshan = yes
 		}
 	}
 
@@ -1346,9 +1372,9 @@ focus_tree = {
 		available = {
 			custom_trigger_tooltip = {
 				tooltip = KAE_needs_human_dominance_tt
-				power_balance_value = {
-					id = KAE_power_balance
-					value > 0.6
+				OR = {
+					has_country_flag = KAE_human_rule
+					power_balance_value = { id = KAE_power_balance value > 0.6 }
 				}
 			}
 		}
@@ -1363,6 +1389,8 @@ focus_tree = {
 			hidden_effect = { KAE_install_tolruck = yes }
 			add_country_leader_trait = appointee_governor
 			add_ideas = KAE_governors_mandate
+			custom_effect_tooltip = KAE_balance_ends_tt
+			KAE_end_balance_human = yes
 		}
 	}
 

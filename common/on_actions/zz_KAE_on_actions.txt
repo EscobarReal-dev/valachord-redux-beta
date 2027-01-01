@@ -3,7 +3,13 @@ on_actions = {
 	on_weekly_KAE = {
 		effect = {
 			if = {
-				limit = { has_power_balance = { id = KAE_power_balance } }
+				limit = {
+					OR = {
+						has_power_balance = { id = KAE_power_balance }
+						has_country_flag = KAE_trandoshan_rule
+						has_country_flag = KAE_human_rule
+					}
+				}
 				KAE_update_division_limits = yes
 			}
 		}
