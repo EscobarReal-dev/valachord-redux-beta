@@ -1,0 +1,467 @@
+# 995 = 5 BBY ... 999 = 1 BBY, 1000 = 0 BBY (Yavin), 1001 = 1 ABY. Vale o primeiro que servir.
+defined_text = {
+	name = GetValachordYear
+	text = {
+		trigger = { date < 996.1.1 }
+		localization_key = VALACHORD_YEAR_995
+	}
+	text = {
+		trigger = { date < 997.1.1 }
+		localization_key = VALACHORD_YEAR_996
+	}
+	text = {
+		trigger = { date < 998.1.1 }
+		localization_key = VALACHORD_YEAR_997
+	}
+	text = {
+		trigger = { date < 999.1.1 }
+		localization_key = VALACHORD_YEAR_998
+	}
+	text = {
+		trigger = { date < 1000.1.1 }
+		localization_key = VALACHORD_YEAR_999
+	}
+	text = {
+		trigger = { date < 1001.1.1 }
+		localization_key = VALACHORD_YEAR_1000
+	}
+	text = {
+		trigger = { date < 1002.1.1 }
+		localization_key = VALACHORD_YEAR_1001
+	}
+	text = {
+		trigger = { date < 1003.1.1 }
+		localization_key = VALACHORD_YEAR_1002
+	}
+	text = {
+		trigger = { date < 1004.1.1 }
+		localization_key = VALACHORD_YEAR_1003
+	}
+	text = {
+		trigger = { date < 1005.1.1 }
+		localization_key = VALACHORD_YEAR_1004
+	}
+	text = {
+		trigger = { date < 1006.1.1 }
+		localization_key = VALACHORD_YEAR_1005
+	}
+	text = {
+		trigger = { date < 1007.1.1 }
+		localization_key = VALACHORD_YEAR_1006
+	}
+	text = {
+		trigger = { date < 1008.1.1 }
+		localization_key = VALACHORD_YEAR_1007
+	}
+	text = {
+		trigger = { date < 1009.1.1 }
+		localization_key = VALACHORD_YEAR_1008
+	}
+	text = {
+		trigger = { date < 1010.1.1 }
+		localization_key = VALACHORD_YEAR_1009
+	}
+	text = {
+		trigger = { date < 1011.1.1 }
+		localization_key = VALACHORD_YEAR_1010
+	}
+	text = {
+		trigger = { date < 1012.1.1 }
+		localization_key = VALACHORD_YEAR_1011
+	}
+	text = {
+		trigger = { date < 1013.1.1 }
+		localization_key = VALACHORD_YEAR_1012
+	}
+	text = {
+		trigger = { date < 1014.1.1 }
+		localization_key = VALACHORD_YEAR_1013
+	}
+	text = {
+		trigger = { date < 1015.1.1 }
+		localization_key = VALACHORD_YEAR_1014
+	}
+	text = {
+		trigger = { date < 1016.1.1 }
+		localization_key = VALACHORD_YEAR_1015
+	}
+	text = {
+		trigger = { date < 1017.1.1 }
+		localization_key = VALACHORD_YEAR_1016
+	}
+	text = {
+		trigger = { date < 1018.1.1 }
+		localization_key = VALACHORD_YEAR_1017
+	}
+	text = {
+		trigger = { date < 1019.1.1 }
+		localization_key = VALACHORD_YEAR_1018
+	}
+	text = {
+		trigger = { date < 1020.1.1 }
+		localization_key = VALACHORD_YEAR_1019
+	}
+	text = {
+		trigger = { date < 1021.1.1 }
+		localization_key = VALACHORD_YEAR_1020
+	}
+	text = {
+		trigger = { date < 1022.1.1 }
+		localization_key = VALACHORD_YEAR_1021
+	}
+	text = {
+		trigger = { date < 1023.1.1 }
+		localization_key = VALACHORD_YEAR_1022
+	}
+	text = {
+		trigger = { date < 1024.1.1 }
+		localization_key = VALACHORD_YEAR_1023
+	}
+	text = {
+		trigger = { date < 1025.1.1 }
+		localization_key = VALACHORD_YEAR_1024
+	}
+	text = {
+		trigger = { date < 1026.1.1 }
+		localization_key = VALACHORD_YEAR_1025
+	}
+	text = {
+		trigger = { date < 1027.1.1 }
+		localization_key = VALACHORD_YEAR_1026
+	}
+	text = {
+		trigger = { date < 1028.1.1 }
+		localization_key = VALACHORD_YEAR_1027
+	}
+	text = {
+		trigger = { date < 1029.1.1 }
+		localization_key = VALACHORD_YEAR_1028
+	}
+	text = {
+		trigger = { date < 1030.1.1 }
+		localization_key = VALACHORD_YEAR_1029
+	}
+	text = {
+		trigger = { date < 1031.1.1 }
+		localization_key = VALACHORD_YEAR_1030
+	}
+	text = {
+		trigger = { date < 1032.1.1 }
+		localization_key = VALACHORD_YEAR_1031
+	}
+	text = {
+		trigger = { date < 1033.1.1 }
+		localization_key = VALACHORD_YEAR_1032
+	}
+	text = {
+		trigger = { date < 1034.1.1 }
+		localization_key = VALACHORD_YEAR_1033
+	}
+	text = {
+		trigger = { date < 1035.1.1 }
+		localization_key = VALACHORD_YEAR_1034
+	}
+	text = {
+		trigger = { date < 1036.1.1 }
+		localization_key = VALACHORD_YEAR_1035
+	}
+	text = {
+		trigger = { date < 1037.1.1 }
+		localization_key = VALACHORD_YEAR_1036
+	}
+	text = {
+		trigger = { date < 1038.1.1 }
+		localization_key = VALACHORD_YEAR_1037
+	}
+	text = {
+		trigger = { date < 1039.1.1 }
+		localization_key = VALACHORD_YEAR_1038
+	}
+	text = {
+		trigger = { date < 1040.1.1 }
+		localization_key = VALACHORD_YEAR_1039
+	}
+	text = {
+		trigger = { date < 1041.1.1 }
+		localization_key = VALACHORD_YEAR_1040
+	}
+	text = {
+		trigger = { date < 1042.1.1 }
+		localization_key = VALACHORD_YEAR_1041
+	}
+	text = {
+		trigger = { date < 1043.1.1 }
+		localization_key = VALACHORD_YEAR_1042
+	}
+	text = {
+		trigger = { date < 1044.1.1 }
+		localization_key = VALACHORD_YEAR_1043
+	}
+	text = {
+		trigger = { date < 1045.1.1 }
+		localization_key = VALACHORD_YEAR_1044
+	}
+	text = {
+		trigger = { date < 1046.1.1 }
+		localization_key = VALACHORD_YEAR_1045
+	}
+	text = {
+		trigger = { date < 1047.1.1 }
+		localization_key = VALACHORD_YEAR_1046
+	}
+	text = {
+		trigger = { date < 1048.1.1 }
+		localization_key = VALACHORD_YEAR_1047
+	}
+	text = {
+		trigger = { date < 1049.1.1 }
+		localization_key = VALACHORD_YEAR_1048
+	}
+	text = {
+		trigger = { date < 1050.1.1 }
+		localization_key = VALACHORD_YEAR_1049
+	}
+	text = {
+		trigger = { date < 1051.1.1 }
+		localization_key = VALACHORD_YEAR_1050
+	}
+	text = {
+		trigger = { date < 1052.1.1 }
+		localization_key = VALACHORD_YEAR_1051
+	}
+	text = {
+		trigger = { date < 1053.1.1 }
+		localization_key = VALACHORD_YEAR_1052
+	}
+	text = {
+		trigger = { date < 1054.1.1 }
+		localization_key = VALACHORD_YEAR_1053
+	}
+	text = {
+		trigger = { date < 1055.1.1 }
+		localization_key = VALACHORD_YEAR_1054
+	}
+	text = {
+		trigger = { date < 1056.1.1 }
+		localization_key = VALACHORD_YEAR_1055
+	}
+	text = {
+		trigger = { date < 1057.1.1 }
+		localization_key = VALACHORD_YEAR_1056
+	}
+	text = {
+		trigger = { date < 1058.1.1 }
+		localization_key = VALACHORD_YEAR_1057
+	}
+	text = {
+		trigger = { date < 1059.1.1 }
+		localization_key = VALACHORD_YEAR_1058
+	}
+	text = {
+		trigger = { date < 1060.1.1 }
+		localization_key = VALACHORD_YEAR_1059
+	}
+	text = {
+		trigger = { date < 1061.1.1 }
+		localization_key = VALACHORD_YEAR_1060
+	}
+	text = {
+		trigger = { date < 1062.1.1 }
+		localization_key = VALACHORD_YEAR_1061
+	}
+	text = {
+		trigger = { date < 1063.1.1 }
+		localization_key = VALACHORD_YEAR_1062
+	}
+	text = {
+		trigger = { date < 1064.1.1 }
+		localization_key = VALACHORD_YEAR_1063
+	}
+	text = {
+		trigger = { date < 1065.1.1 }
+		localization_key = VALACHORD_YEAR_1064
+	}
+	text = {
+		trigger = { date < 1066.1.1 }
+		localization_key = VALACHORD_YEAR_1065
+	}
+	text = {
+		trigger = { date < 1067.1.1 }
+		localization_key = VALACHORD_YEAR_1066
+	}
+	text = {
+		trigger = { date < 1068.1.1 }
+		localization_key = VALACHORD_YEAR_1067
+	}
+	text = {
+		trigger = { date < 1069.1.1 }
+		localization_key = VALACHORD_YEAR_1068
+	}
+	text = {
+		trigger = { date < 1070.1.1 }
+		localization_key = VALACHORD_YEAR_1069
+	}
+	text = {
+		trigger = { date < 1071.1.1 }
+		localization_key = VALACHORD_YEAR_1070
+	}
+	text = {
+		trigger = { date < 1072.1.1 }
+		localization_key = VALACHORD_YEAR_1071
+	}
+	text = {
+		trigger = { date < 1073.1.1 }
+		localization_key = VALACHORD_YEAR_1072
+	}
+	text = {
+		trigger = { date < 1074.1.1 }
+		localization_key = VALACHORD_YEAR_1073
+	}
+	text = {
+		trigger = { date < 1075.1.1 }
+		localization_key = VALACHORD_YEAR_1074
+	}
+	text = {
+		trigger = { date < 1076.1.1 }
+		localization_key = VALACHORD_YEAR_1075
+	}
+	text = {
+		trigger = { date < 1077.1.1 }
+		localization_key = VALACHORD_YEAR_1076
+	}
+	text = {
+		trigger = { date < 1078.1.1 }
+		localization_key = VALACHORD_YEAR_1077
+	}
+	text = {
+		trigger = { date < 1079.1.1 }
+		localization_key = VALACHORD_YEAR_1078
+	}
+	text = {
+		trigger = { date < 1080.1.1 }
+		localization_key = VALACHORD_YEAR_1079
+	}
+	text = {
+		trigger = { date < 1081.1.1 }
+		localization_key = VALACHORD_YEAR_1080
+	}
+	text = {
+		trigger = { date < 1082.1.1 }
+		localization_key = VALACHORD_YEAR_1081
+	}
+	text = {
+		trigger = { date < 1083.1.1 }
+		localization_key = VALACHORD_YEAR_1082
+	}
+	text = {
+		trigger = { date < 1084.1.1 }
+		localization_key = VALACHORD_YEAR_1083
+	}
+	text = {
+		trigger = { date < 1085.1.1 }
+		localization_key = VALACHORD_YEAR_1084
+	}
+	text = {
+		trigger = { date < 1086.1.1 }
+		localization_key = VALACHORD_YEAR_1085
+	}
+	text = {
+		trigger = { date < 1087.1.1 }
+		localization_key = VALACHORD_YEAR_1086
+	}
+	text = {
+		trigger = { date < 1088.1.1 }
+		localization_key = VALACHORD_YEAR_1087
+	}
+	text = {
+		trigger = { date < 1089.1.1 }
+		localization_key = VALACHORD_YEAR_1088
+	}
+	text = {
+		trigger = { date < 1090.1.1 }
+		localization_key = VALACHORD_YEAR_1089
+	}
+	text = {
+		trigger = { date < 1091.1.1 }
+		localization_key = VALACHORD_YEAR_1090
+	}
+	text = {
+		trigger = { date < 1092.1.1 }
+		localization_key = VALACHORD_YEAR_1091
+	}
+	text = {
+		trigger = { date < 1093.1.1 }
+		localization_key = VALACHORD_YEAR_1092
+	}
+	text = {
+		trigger = { date < 1094.1.1 }
+		localization_key = VALACHORD_YEAR_1093
+	}
+	text = {
+		trigger = { date < 1095.1.1 }
+		localization_key = VALACHORD_YEAR_1094
+	}
+	text = {
+		trigger = { date < 1096.1.1 }
+		localization_key = VALACHORD_YEAR_1095
+	}
+	text = {
+		trigger = { date < 1097.1.1 }
+		localization_key = VALACHORD_YEAR_1096
+	}
+	text = {
+		trigger = { date < 1098.1.1 }
+		localization_key = VALACHORD_YEAR_1097
+	}
+	text = {
+		trigger = { date < 1099.1.1 }
+		localization_key = VALACHORD_YEAR_1098
+	}
+	text = {
+		trigger = { date < 1100.1.1 }
+		localization_key = VALACHORD_YEAR_1099
+	}
+	text = {
+		trigger = { date < 1101.1.1 }
+		localization_key = VALACHORD_YEAR_1100
+	}
+	text = {
+		trigger = { date < 1102.1.1 }
+		localization_key = VALACHORD_YEAR_1101
+	}
+	text = {
+		trigger = { date < 1103.1.1 }
+		localization_key = VALACHORD_YEAR_1102
+	}
+	text = {
+		trigger = { date < 1104.1.1 }
+		localization_key = VALACHORD_YEAR_1103
+	}
+	text = {
+		trigger = { date < 1105.1.1 }
+		localization_key = VALACHORD_YEAR_1104
+	}
+	text = {
+		trigger = { date < 1106.1.1 }
+		localization_key = VALACHORD_YEAR_1105
+	}
+	text = {
+		trigger = { date < 1107.1.1 }
+		localization_key = VALACHORD_YEAR_1106
+	}
+	text = {
+		trigger = { date < 1108.1.1 }
+		localization_key = VALACHORD_YEAR_1107
+	}
+	text = {
+		trigger = { date < 1109.1.1 }
+		localization_key = VALACHORD_YEAR_1108
+	}
+	text = {
+		trigger = { date < 1110.1.1 }
+		localization_key = VALACHORD_YEAR_1109
+	}
+	text = {
+		localization_key = VALACHORD_YEAR_1110
+	}
+}

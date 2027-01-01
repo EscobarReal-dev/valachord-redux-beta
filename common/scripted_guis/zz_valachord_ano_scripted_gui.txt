@@ -1,0 +1,16 @@
+scripted_gui = {
+	valachord_ano_scripted_gui = {
+		context_type = player_context
+		window_name = "valachord_ano_window"
+		parent_window_token = top_bar
+
+		visible = { always = yes }
+
+		triggers = {
+			ano_fundo_40_visible = { date < 1000.1.1 }
+			ano_texto_40_visible = { date < 1000.1.1 }
+			ano_fundo_48_visible = { NOT = { date < 1000.1.1 } }
+			ano_texto_48_visible = { NOT = { date < 1000.1.1 } }
+		}
+	}
+}

@@ -1,6 +1,7 @@
 ﻿l_english:
  #focuses
  EMP_rule_by_fear:0 "Rule by Fear"
+ EMP_mimban_war_over_tt:0 "The war on §YMimban§! is over, whether it was won or lost"
  EMP_rule_by_fear_desc:0 "Fear leads to anger. Anger, in turn, leads to hate. Hate leads to suffering. Suffering leads to pain, and pain clamours for control and order for them to be stopped. Through fear, we shall make the galaxy understand that the Empire is their only salvation."
  EMP_expand_tarkin_doct:0 "Expand the Tarkin Initiative"
  EMP_expand_tarkin_doct_desc:0 "The Tarkin Initiative, a secretive think tank within our Division of Advanced Weapons Research, was created at the behest of then-governor Wilhuff Tarkin. Over the years, it has produced various important projects for the Empire."

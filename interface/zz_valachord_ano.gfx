@@ -1,0 +1,10 @@
+spriteTypes = {
+	spriteType = {
+		name = "GFX_valachord_ano_40"
+		textureFile = "gfx/interface/topbar/valachord_ano_40.png"
+	}
+	spriteType = {
+		name = "GFX_valachord_ano_48"
+		textureFile = "gfx/interface/topbar/valachord_ano_48.png"
+	}
+}
