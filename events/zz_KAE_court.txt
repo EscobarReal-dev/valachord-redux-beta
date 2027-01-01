@@ -572,6 +572,29 @@ country_event = {
 		}
 		add_war_support = -0.05
 	}
+	option = {
+		name = kae_court.12.c
+		# so com o Cradossk no comando (kae_court.13)
+		trigger = { has_country_flag = KAE_cradossk_commander }
+		ai_chance = {
+			base = 50
+			modifier = {
+				factor = 0
+				has_country_flag = KAE_ai_human
+			}
+		}
+		if = {
+			limit = { has_power_balance = { id = KAE_power_balance } }
+			add_power_balance_value = {
+				id = KAE_power_balance
+				value = -0.1
+				tooltip_side = KAE_trandoshan_side
+			}
+			hidden_effect = { KAE_update_division_limits = yes }
+		}
+		add_political_power = -50
+		army_experience = 50
+	}
 }
 
 # 10 dias depois do evento 1: quem comanda o exercito
@@ -653,6 +676,7 @@ country_event = {
 			hidden_effect = { KAE_update_division_limits = yes }
 		}
 		custom_effect_tooltip = KAE_court_cradossk_general_tt
+		hidden_effect = { set_country_flag = KAE_cradossk_commander }
 		hidden_effect = { KAE_court_promote_cradossk = yes }
 		add_war_support = 0.05
 	}
