@@ -4,7 +4,7 @@
 # Political advisors
 every_possible_country = {
 	limit = {
-		NOT = { original_tag = TIB original_tag = RYE original_tag = PAN original_tag = ORA original_tag = KAM original_tag = LOT original_tag = SCA original_tag = ALD original_tag = CRL original_tag = PAR original_tag = HUT original_tag = EMP original_tag = KOT original_tag = MAS original_tag = LOK original_tag = GRG original_tag = CRD original_tag = KWN original_tag = KLV original_tag = MND original_tag = MDP original_tag = ZZZ original_tag = YYY }
+		NOT = { original_tag = TIB original_tag = RYE original_tag = PAN original_tag = ORA original_tag = KAM original_tag = LOT original_tag = SCA original_tag = ALD original_tag = CRL original_tag = PAR original_tag = HUT original_tag = EMP original_tag = KOT original_tag = MAS original_tag = LOK original_tag = GRG original_tag = CRD original_tag = KWN original_tag = KLV original_tag = MND original_tag = MDP original_tag = ZZZ original_tag = YYY original_tag = SUL original_tag = FED original_tag = WIL original_tag = UTA original_tag = MUN original_tag = MON original_tag = JAB original_tag = KAE original_tag = GAR original_tag = THG original_tag = NAB original_tag = VIE original_tag = CHA original_tag = SPE original_tag = BOT original_tag = SLR original_tag = OND original_tag = BRO original_tag = CLN original_tag = MNR original_tag = KAR original_tag = RYL original_tag = MIM original_tag = REV }
 		# avoid generic advisors in temporary countries
 		is_dynamic_country = no
 		NOT = {
@@ -34,7 +34,7 @@ every_possible_country = {
 
 every_possible_country = {
 	limit = {
-		NOT = { original_tag = CRI original_tag = PAR original_tag = TIB original_tag = RYE original_tag = PAN original_tag = ORA original_tag = SCA original_tag = ALD original_tag = CRL original_tag = HUT original_tag = EMP original_tag = KOT original_tag = LOK original_tag = GRG original_tag = CRD original_tag = KWN original_tag = KLV original_tag = MND original_tag = MDP original_tag = ZZZ original_tag = YYY }
+		NOT = { original_tag = CRI original_tag = PAR original_tag = TIB original_tag = RYE original_tag = PAN original_tag = ORA original_tag = SCA original_tag = ALD original_tag = CRL original_tag = HUT original_tag = EMP original_tag = KOT original_tag = LOK original_tag = GRG original_tag = CRD original_tag = KWN original_tag = KLV original_tag = MND original_tag = MDP original_tag = ZZZ original_tag = YYY original_tag = SUL original_tag = FED original_tag = WIL original_tag = UTA original_tag = MUN original_tag = KAM original_tag = MON original_tag = JAB original_tag = KAE original_tag = LOT original_tag = GAR original_tag = THG original_tag = NAB original_tag = VIE original_tag = CHA original_tag = MAS original_tag = SPE original_tag = BOT original_tag = SLR original_tag = OND original_tag = BRO original_tag = CLN original_tag = MNR original_tag = KAR original_tag = RYL original_tag = MIM original_tag = REV }
 		is_dynamic_country = no
 		NOT = {
 			has_allowed_idea_with_traits = { idea = republican_reformer characters = yes }
@@ -63,7 +63,7 @@ every_possible_country = {
 
 every_possible_country = {
 	limit = {
-		NOT = { original_tag = CRI original_tag = TIB original_tag = RYE original_tag = PAN original_tag = ORA original_tag = LOT original_tag = RYL original_tag = PAR original_tag = CRL original_tag = HUT original_tag = EMP original_tag = KOT  original_tag = MAS original_tag = LOK original_tag = GRG original_tag = CRD original_tag = KWN original_tag = KLV original_tag = MND original_tag = MDP original_tag = ZZZ original_tag = YYY }
+		NOT = { original_tag = CRI original_tag = TIB original_tag = RYE original_tag = PAN original_tag = ORA original_tag = LOT original_tag = RYL original_tag = PAR original_tag = CRL original_tag = HUT original_tag = EMP original_tag = KOT original_tag = MAS original_tag = LOK original_tag = GRG original_tag = CRD original_tag = KWN original_tag = KLV original_tag = MND original_tag = MDP original_tag = ZZZ original_tag = YYY original_tag = SUL original_tag = FED original_tag = WIL original_tag = SCA original_tag = UTA original_tag = MUN original_tag = KAM original_tag = MON original_tag = JAB original_tag = KAE original_tag = GAR original_tag = THG original_tag = NAB original_tag = VIE original_tag = ALD original_tag = CHA original_tag = SPE original_tag = BOT original_tag = SLR original_tag = OND original_tag = BRO original_tag = CLN original_tag = MNR original_tag = KAR original_tag = MIM original_tag = REV }
 		is_dynamic_country = no
 		NOT = {
 			has_allowed_idea_with_traits = { idea = imperial_demagogue characters = yes }
