@@ -57,30 +57,12 @@ focus_tree = {
 			}
 		}
 		
+		# no bypass os efeitos tambem valem
+		bypass_effect = {
+			EMP_rule_by_fear_reward = yes
+		}
 		completion_reward = {
-			add_political_power = 100
-			add_ideas = {
-				EMP_emperor_palpatine
-			}
-			# a Outer Rim decide se entrega o Tarkin (events\ora_tarkin.txt)
-			if = {
-				limit = {
-					country_exists = ORA
-					ORA = { NOT = { has_country_flag = ORA_tarkin_summoned } }
-				}
-				custom_effect_tooltip = EMP_ask_for_tarkin_tt
-				hidden_effect = {
-					ORA = { country_event = { id = ora_tarkin.1 } }
-				}
-			}
-			else = {
-				promote_character = EMP_wilhuff_tarkin
-				if = {
-					limit = { NOT = { has_country_flag = EMP_tarkin_field_marshal } }
-					custom_effect_tooltip = EMP_tarkin_field_marshal_tt
-					hidden_effect = { EMP_tarkin_becomes_field_marshal = yes }
-				}
-			}
+			EMP_rule_by_fear_reward = yes
 		}
 	}
 	

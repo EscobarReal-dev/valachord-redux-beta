@@ -1,0 +1,20 @@
+# garantia e saves antigos: o foco recebeu bypass e os efeitos se perderam
+on_actions = {
+	on_daily_EMP = {
+		effect = {
+			if = {
+				limit = {
+					has_completed_focus = EMP_rule_by_fear
+					NOT = { has_country_flag = EMP_rule_by_fear_rewarded }
+				}
+				if = {
+					limit = { has_idea = EMP_emperor_palpatine }
+					set_country_flag = EMP_rule_by_fear_rewarded
+				}
+				else = {
+					EMP_rule_by_fear_reward = yes
+				}
+			}
+		}
+	}
+}
