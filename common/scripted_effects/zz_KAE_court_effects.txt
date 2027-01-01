@@ -9,12 +9,14 @@ KAE_court_tick = {
 	else_if = {
 		limit = {
 			NOT = { has_country_flag = KAE_court_wait }
-			check_variable = { KAE_court_count < 8 }
-			NOT = {
-				AND = {
-					has_country_flag = KAE_guild_refused
-					check_variable = { KAE_court_count > 6 }
-				}
+			OR = {
+				NOT = { has_country_flag = KAE_court_1_done }
+				NOT = { has_country_flag = KAE_court_2_done }
+				NOT = { has_country_flag = KAE_court_3_done }
+				NOT = { has_country_flag = KAE_court_4_done }
+				NOT = { has_country_flag = KAE_court_6_done }
+				NOT = { has_country_flag = KAE_court_7_done }
+				NOT = { has_country_flag = KAE_court_8_done }
 			}
 		}
 		set_country_flag = { flag = KAE_court_wait days = 80 value = 1 }
@@ -54,25 +56,6 @@ KAE_court_tick = {
 				set_country_flag = KAE_court_4_done
 				add_to_variable = { KAE_court_count = 1 }
 				country_event = { id = kae_court.4 days = 1 random_days = 9 }
-			}
-			10 = {
-				modifier = {
-					factor = 0
-					has_country_flag = KAE_court_5_done
-				}
-				modifier = {
-					factor = 0
-					has_country_flag = KAE_guild_refused
-				}
-				modifier = {
-					factor = 0
-					# sem o Cradossk, este fica por ultimo
-					NOT = { has_country_flag = KAE_cradossk_ok }
-					check_variable = { KAE_court_count < 7 }
-				}
-				set_country_flag = KAE_court_5_done
-				add_to_variable = { KAE_court_count = 1 }
-				country_event = { id = kae_court.5 days = 1 random_days = 9 }
 			}
 			10 = {
 				modifier = {
