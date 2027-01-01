@@ -1,0 +1,64 @@
+add_namespace = kar_rebel_aid
+
+# Kashyyyk: os voluntarios rebeldes chegam
+country_event = {
+	id = kar_rebel_aid.1
+	title = kar_rebel_aid.1.t
+	desc = kar_rebel_aid.1.d
+	picture = GFX_report_event_hologram
+	is_triggered_only = yes
+
+	trigger = {
+		any_enemy_country = { has_government = imperial }
+		any_other_country = { KAR_can_receive_volunteers_from_this = yes }
+	}
+
+	option = {
+		name = kar_rebel_aid.1.a
+		custom_effect_tooltip = kar_rebel_aid_arrive_tt
+		hidden_effect = {
+			KAR_rebel_volunteers_arrive = yes
+			if = {
+				limit = { country_exists = KAE }
+				KAE = { country_event = { id = kar_rebel_aid.2 days = 2 } }
+			}
+			if = {
+				limit = { country_exists = ORA }
+				ORA = { country_event = { id = kar_rebel_aid.2 days = 2 } }
+			}
+		}
+	}
+}
+
+# aviso para o lado imperial
+country_event = {
+	id = kar_rebel_aid.2
+	title = kar_rebel_aid.2.t
+	desc = kar_rebel_aid.2.d
+	picture = GFX_report_event_hologram
+	is_triggered_only = yes
+
+	option = {
+		name = kar_rebel_aid.2.a
+	}
+}
+
+# Kashyyyk: fim da guerra, os voluntarios voltam
+country_event = {
+	id = kar_rebel_aid.3
+	title = kar_rebel_aid.3.t
+	desc = kar_rebel_aid.3.d
+	picture = GFX_report_event_hologram
+	is_triggered_only = yes
+
+	option = {
+		name = kar_rebel_aid.3.a
+		custom_effect_tooltip = kar_rebel_aid_leave_tt
+		hidden_effect = {
+			delete_unit_template_and_units = {
+				division_template = "Rebel Volunteers"
+				disband = yes
+			}
+		}
+	}
+}

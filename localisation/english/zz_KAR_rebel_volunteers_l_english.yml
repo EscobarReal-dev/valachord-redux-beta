@@ -1,0 +1,12 @@
+﻿l_english:
+ kar_rebel_aid.1.t:0 "Rebel Volunteers on Kashyyyk"
+ kar_rebel_aid.1.d:0 "Old freighters have slipped past the Imperial patrols and landed among the wroshyr trees. The fighters aboard come from a dozen worlds, and few of them speak a word of Shyriiwook.\n\nThey have come to fight all the same."
+ kar_rebel_aid.1.a:0 "Show them the way through the trees."
+ kar_rebel_aid_arrive_tt:0 "§YKota's Militia§!, §YSaw's Partisans§! and §YAlderaan§! each send §G2§! divisions of §YRebel Volunteers§! and §G500§! infantry equipment, if they are able to help. The volunteers stay until the war with the Empire ends."
+ kar_rebel_aid.2.t:0 "Rebel Fighters Seen on Kashyyyk"
+ kar_rebel_aid.2.d:0 "Patrols on Kashyyyk report armed offworlders fighting beside the Wookiees. Their weapons and tactics match those of known rebel cells."
+ kar_rebel_aid.2.a:0 "Then we will bury them there."
+ kar_rebel_aid.3.t:0 "The Volunteers Leave Kashyyyk"
+ kar_rebel_aid.3.d:0 "The war against the Empire on Kashyyyk is over. The offworld volunteers are boarding their freighters again, each of them carrying something carved from wroshyr wood."
+ kar_rebel_aid.3.a:0 "They will always have a home here."
+ kar_rebel_aid_leave_tt:0 "The §YRebel Volunteers§! leave. Their equipment stays with us."

@@ -1,0 +1,12 @@
+# escopo: quem manda. So a IA; o jogador rebelde decide sozinho pelas decisoes de ajuda
+KAR_can_receive_volunteers_from_this = {
+	OR = {
+		original_tag = KOT
+		original_tag = PAR
+		original_tag = ALD
+	}
+	is_ai = yes
+	has_capitulated = no
+	NOT = { has_government = imperial }
+	NOT = { has_war_with = KAR }
+}

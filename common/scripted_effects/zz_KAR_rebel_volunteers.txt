@@ -1,0 +1,46 @@
+# escopo: KAR. 2 divisoes de cada celula rebelde que pode ajudar
+KAR_rebel_volunteers_arrive = {
+	if = {
+		limit = { NOT = { has_template = "Rebel Volunteers" } }
+		division_template = {
+			name = "Rebel Volunteers"
+			is_locked = yes
+			regiments = {
+				infantry = { x = 0 y = 0 }
+				infantry = { x = 0 y = 1 }
+				infantry = { x = 0 y = 2 }
+				infantry = { x = 1 y = 0 }
+				infantry = { x = 1 y = 1 }
+				infantry = { x = 1 y = 2 }
+				infantry = { x = 2 y = 0 }
+				infantry = { x = 2 y = 1 }
+				infantry = { x = 2 y = 2 }
+			}
+			support = {
+				engineer = { x = 0 y = 0 }
+				recon = { x = 0 y = 1 }
+			}
+		}
+	}
+	every_other_country = {
+		limit = { KAR_can_receive_volunteers_from_this = yes }
+		add_manpower = -2000
+		KAR = {
+			random_controlled_state = {
+				prioritize = { 141 142 143 144 145 }
+				create_unit = {
+					division = "name = \"Rebel Volunteers\" division_template = \"Rebel Volunteers\" start_experience_factor = 0.5 start_equipment_factor = 1.0"
+					owner = KAR
+					count = 2
+				}
+			}
+			add_equipment_to_stockpile = {
+				type = infantry_equipment
+				amount = 500
+			}
+		}
+	}
+	# Kashyyyk nao pode treinar mais deles
+	set_division_template_cap = { division_template = "Rebel Volunteers" division_cap = 1 }
+	set_country_flag = KAR_rebel_volunteers_here
+}

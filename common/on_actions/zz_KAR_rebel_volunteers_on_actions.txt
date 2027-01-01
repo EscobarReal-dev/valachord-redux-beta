@@ -1,0 +1,39 @@
+# o jogo nao deixa mandar voluntarios para aliado da mesma faccao nem estando em guerra:
+# os rebeldes da IA mandam direto. No maximo 2 levas por guerra, com 180 dias entre elas
+on_actions = {
+	on_daily_KAR = {
+		effect = {
+			if = {
+				limit = {
+					NOT = { has_government = imperial }
+					any_enemy_country = { has_government = imperial }
+					NOT = { has_country_flag = KAR_rebel_volunteers_asked }
+					NOT = { has_country_flag = KAR_rebel_volunteers_wave_2 }
+					any_other_country = { KAR_can_receive_volunteers_from_this = yes }
+				}
+				set_country_flag = { flag = KAR_rebel_volunteers_asked days = 180 value = 1 }
+				if = {
+					limit = { has_country_flag = KAR_rebel_volunteers_wave_1 }
+					set_country_flag = KAR_rebel_volunteers_wave_2
+				}
+				else = { set_country_flag = KAR_rebel_volunteers_wave_1 }
+				country_event = { id = kar_rebel_aid.1 days = 7 }
+			}
+			# acabou a guerra com o Imperio: os voluntarios voltam para casa
+			else_if = {
+				limit = {
+					has_country_flag = KAR_rebel_volunteers_wave_1
+					NOT = { any_enemy_country = { has_government = imperial } }
+				}
+				clr_country_flag = KAR_rebel_volunteers_asked
+				clr_country_flag = KAR_rebel_volunteers_wave_1
+				clr_country_flag = KAR_rebel_volunteers_wave_2
+				if = {
+					limit = { has_country_flag = KAR_rebel_volunteers_here }
+					clr_country_flag = KAR_rebel_volunteers_here
+					country_event = { id = kar_rebel_aid.3 }
+				}
+			}
+		}
+	}
+}
