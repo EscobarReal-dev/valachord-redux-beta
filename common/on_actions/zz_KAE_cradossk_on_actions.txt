@@ -44,6 +44,7 @@ on_actions = {
 					has_completed_focus = KAE_a_chieftain_in_kachirho
 					has_country_flag = KAE_ronko_bist_ok
 					NOT = { has_country_flag = KAE_ronko_bist_leads }
+					NOT = { has_country_flag = KAE_cradossk_rule }
 				}
 				set_country_flag = KAE_ronko_bist_leads
 				# no dia seguinte: se outro ainda governa, ele toma posse
@@ -69,6 +70,7 @@ on_actions = {
 					has_completed_focus = KAE_a_chieftain_in_kachirho
 					NOT = { has_country_flag = KAE_ronko_bist_ok }
 					NOT = { has_country_flag = KAE_hunting_accident_coming }
+					NOT = { has_country_flag = KAE_cradossk_rule }
 				}
 				KAE_install_ronko_bist = yes
 			}

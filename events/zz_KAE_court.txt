@@ -678,6 +678,7 @@ country_event = {
 		}
 		custom_effect_tooltip = KAE_court_cradossk_general_tt
 		hidden_effect = { set_country_flag = KAE_cradossk_commander }
+		hidden_effect = { set_country_flag = { flag = KAE_cradossk_plotting days = 150 value = 1 } }
 		hidden_effect = { KAE_court_promote_cradossk = yes }
 		add_war_support = 0.05
 	}
@@ -737,6 +738,117 @@ country_event = {
 		}
 		hidden_effect = { KAE_remove_cradossk = yes }
 		add_war_support = 0.05
+	}
+}
+
+# caminho secreto: Cradossk no comando ha 150 dias e os trandoshanos acima de 20%
+country_event = {
+	id = kae_court.16
+	title = kae_court.16.t
+	desc = kae_court.16.d
+	picture = GFX_report_event_generic_explosion
+	is_triggered_only = yes
+
+	option = {
+		name = kae_court.16.a
+		custom_effect_tooltip = KAE_cradossk_coup_tt
+		hidden_effect = { KAE_cradossk_coup = yes }
+		add_ideas = KAE_chieftains_call
+		custom_effect_tooltip = KAE_balance_ends_tt
+		KAE_end_balance_trandoshan = yes
+		add_stability = -0.05
+		add_political_power = 100
+		capital_scope = {
+			create_unit = {
+				division = "name = \"Trandoshan Hunters\" division_template = \"Trandoshan Hunters\" start_experience_factor = 0.3 start_equipment_factor = 1.0"
+				owner = KAE
+				count = 4
+			}
+		}
+	}
+	option = {
+		name = kae_court.16.b
+		custom_effect_tooltip = KAE_cradossk_coup_tt
+		hidden_effect = { KAE_cradossk_coup = yes }
+		add_ideas = KAE_chieftains_call
+		custom_effect_tooltip = KAE_balance_ends_tt
+		KAE_end_balance_trandoshan = yes
+		add_stability = -0.15
+		add_war_support = 0.10
+		army_experience = 50
+		capital_scope = {
+			create_unit = {
+				division = "name = \"Trandoshan Hunters\" division_template = \"Trandoshan Hunters\" start_experience_factor = 0.3 start_equipment_factor = 1.0"
+				owner = KAE
+				count = 4
+			}
+		}
+	}
+}
+
+# 5 dias depois do golpe do Cradossk
+country_event = {
+	id = kae_court.17
+	title = kae_court.17.t
+	desc = kae_court.17.d
+	picture = GFX_report_event_generic_fighting
+	is_triggered_only = yes
+
+	option = {
+		name = kae_court.17.a
+		custom_effect_tooltip = KAE_court_lose_storm_4_tt
+		hidden_effect = {
+			random_country_division = {
+				limit = { division_has_majority_template = stormtrooper }
+				destroy_unit = yes
+			}
+			random_country_division = {
+				limit = { division_has_majority_template = stormtrooper }
+				destroy_unit = yes
+			}
+			random_country_division = {
+				limit = { division_has_majority_template = stormtrooper }
+				destroy_unit = yes
+			}
+			random_country_division = {
+				limit = { division_has_majority_template = stormtrooper }
+				destroy_unit = yes
+			}
+		}
+		add_equipment_to_stockpile = {
+			type = infantry_equipment
+			amount = 3000
+		}
+		add_war_support = 0.10
+		army_experience = 75
+	}
+	option = {
+		name = kae_court.17.b
+		custom_effect_tooltip = KAE_court_lose_storm_4_tt
+		hidden_effect = {
+			random_country_division = {
+				limit = { division_has_majority_template = stormtrooper }
+				destroy_unit = yes
+			}
+			random_country_division = {
+				limit = { division_has_majority_template = stormtrooper }
+				destroy_unit = yes
+			}
+			random_country_division = {
+				limit = { division_has_majority_template = stormtrooper }
+				destroy_unit = yes
+			}
+			random_country_division = {
+				limit = { division_has_majority_template = stormtrooper }
+				destroy_unit = yes
+			}
+		}
+		add_equipment_to_stockpile = {
+			type = infantry_equipment
+			amount = 3000
+		}
+		add_political_power = -50
+		add_stability = 0.10
 	}
 }
 

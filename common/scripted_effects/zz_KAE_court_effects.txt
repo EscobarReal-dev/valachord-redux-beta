@@ -35,6 +35,10 @@ KAE_court_tick = {
 					factor = 0
 					has_country_flag = KAE_court_2_done
 				}
+				modifier = {
+					factor = 0
+					NOT = { has_country_flag = KAE_court_1_done }
+				}
 				set_country_flag = KAE_court_2_done
 				add_to_variable = { KAE_court_count = 1 }
 				country_event = { id = kae_court.2 days = 1 random_days = 9 }
@@ -43,6 +47,10 @@ KAE_court_tick = {
 				modifier = {
 					factor = 0
 					has_country_flag = KAE_court_3_done
+				}
+				modifier = {
+					factor = 0
+					NOT = { has_country_flag = KAE_court_1_done }
 				}
 				set_country_flag = KAE_court_3_done
 				add_to_variable = { KAE_court_count = 1 }
@@ -53,6 +61,10 @@ KAE_court_tick = {
 					factor = 0
 					has_country_flag = KAE_court_4_done
 				}
+				modifier = {
+					factor = 0
+					NOT = { has_country_flag = KAE_court_1_done }
+				}
 				set_country_flag = KAE_court_4_done
 				add_to_variable = { KAE_court_count = 1 }
 				country_event = { id = kae_court.4 days = 1 random_days = 9 }
@@ -61,6 +73,10 @@ KAE_court_tick = {
 				modifier = {
 					factor = 0
 					has_country_flag = KAE_court_6_done
+				}
+				modifier = {
+					factor = 0
+					NOT = { has_country_flag = KAE_court_1_done }
 				}
 				set_country_flag = KAE_court_6_done
 				add_to_variable = { KAE_court_count = 1 }
@@ -71,6 +87,10 @@ KAE_court_tick = {
 					factor = 0
 					has_country_flag = KAE_court_7_done
 				}
+				modifier = {
+					factor = 0
+					NOT = { has_country_flag = KAE_court_1_done }
+				}
 				set_country_flag = KAE_court_7_done
 				add_to_variable = { KAE_court_count = 1 }
 				country_event = { id = kae_court.7 days = 1 random_days = 9 }
@@ -79,6 +99,10 @@ KAE_court_tick = {
 				modifier = {
 					factor = 0
 					has_country_flag = KAE_court_8_done
+				}
+				modifier = {
+					factor = 0
+					NOT = { has_country_flag = KAE_court_1_done }
 				}
 				set_country_flag = KAE_court_8_done
 				add_to_variable = { KAE_court_count = 1 }

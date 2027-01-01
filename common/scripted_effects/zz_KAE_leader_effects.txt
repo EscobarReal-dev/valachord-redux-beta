@@ -84,3 +84,40 @@ KAE_hunting_accident = {
 		retire_character = KAE_lozen_tolruck
 	}
 }
+
+# caminho secreto: Cradossk derruba o Tolruck
+KAE_cradossk_coup = {
+	set_country_flag = KAE_cradossk_rule
+	set_country_flag = KAE_no_trandoshan_limit
+	if = {
+		limit = { has_character = KAE_cradossk }
+		add_country_leader_role = {
+			character = KAE_cradossk
+			promote_leader = yes
+			country_leader = {
+				ideology = tarkin_doctrine
+				traits = { KAE_master_of_the_guild }
+				desc = "POLITICS_CRADOSSK_DESC"
+			}
+		}
+	}
+	else = {
+		create_country_leader = {
+			name = "Cradossk"
+			desc = "POLITICS_CRADOSSK_DESC"
+			picture = "GFX_portrait_KAE_cradossk"
+			expire = "1965.1.1"
+			ideology = tarkin_doctrine
+			traits = { KAE_master_of_the_guild }
+		}
+	}
+	set_country_flag = KAE_tolruck_dead
+	set_country_flag = KAE_court_7_done
+	if = {
+		limit = { has_character = KAE_lozen_tolruck }
+		retire_character = KAE_lozen_tolruck
+	}
+	KAE_ensure_hunter_template = yes
+	# o massacre das guarnicoes, dias depois
+	country_event = { id = kae_court.17 days = 5 }
+}

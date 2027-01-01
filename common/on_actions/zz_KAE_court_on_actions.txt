@@ -14,6 +14,22 @@ on_actions = {
 				set_country_flag = KAE_guild_event_done
 				country_event = kae_court.9
 			}
+			# caminho secreto: o golpe do Cradossk
+			if = {
+				limit = {
+					has_country_flag = KAE_cradossk_commander
+					NOT = { has_country_flag = KAE_cradossk_plotting }
+					NOT = { has_country_flag = KAE_cradossk_coup_done }
+					NOT = { has_completed_focus = KAE_a_chieftain_in_kachirho }
+					NOT = { has_completed_focus = KAE_a_proper_governor }
+					has_power_balance = { id = KAE_power_balance }
+					power_balance_value = { id = KAE_power_balance value < -0.2 }
+					has_government = imperial
+					has_capitulated = no
+				}
+				set_country_flag = KAE_cradossk_coup_done
+				country_event = kae_court.16
+			}
 			# saves em que um dos dois focos ja estava feito: encerra a balanca
 			if = {
 				limit = {

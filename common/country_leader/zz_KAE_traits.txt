@@ -1,0 +1,10 @@
+leader_traits = {
+	KAE_master_of_the_guild = {
+		random = no
+		sprite = 5
+		army_attack_factor = 0.05
+		special_forces_attack_factor = 0.1
+		conscription = 0.02
+		stability_factor = -0.05
+	}
+}

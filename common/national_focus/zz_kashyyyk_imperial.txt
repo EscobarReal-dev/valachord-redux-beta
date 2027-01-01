@@ -1314,6 +1314,7 @@ focus_tree = {
 		search_filters = { FOCUS_FILTER_POLITICAL }
 		prerequisite = { focus = KAE_heavy_packs }
 		prerequisite = { focus = KAE_raiders_of_the_rim }
+		bypass = { has_country_flag = KAE_cradossk_rule }
 		available = {
 			custom_trigger_tooltip = {
 				tooltip = KAE_needs_trandoshan_dominance_tt
