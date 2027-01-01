@@ -886,7 +886,6 @@ focus_tree = {
 				has_country_flag = KOT_clones_freed_kamino
 			}
 		}
-		bypass_if_unavailable = yes
 		icon = GFX_goal_kamino_strategy
 		relative_position_id = station_keeping
 		prerequisite = { focus = kot_audience_prince_isolder }
@@ -1092,7 +1091,6 @@ focus_tree = {
 				has_country_flag = KOT_clones_freed_kamino
 			}
 		}
-		bypass_if_unavailable = yes
 		icon = GFX_goal_probin
 		relative_position_id = station_keeping
 		prerequisite = { focus = kot_kamino_strategy }
@@ -1653,7 +1651,6 @@ focus_tree = {
 				has_country_flag = KOT_clones_freed_kamino
 			}
 		}
-		bypass_if_unavailable = yes
 		icon = GFX_goal_sabotage_shield_gen
 		relative_position_id = station_keeping
 		prerequisite = { focus = kot_kamino_strategy }
@@ -1691,7 +1688,6 @@ focus_tree = {
 				has_country_flag = KOT_clones_freed_kamino
 			}
 		}
-		bypass_if_unavailable = yes
 		icon = GFX_goal_pinpoint_landing_zones
 		relative_position_id = station_keeping
 		prerequisite = { focus = kot_kamino_strategy }
@@ -1796,7 +1792,6 @@ focus_tree = {
 				has_country_flag = KOT_clones_freed_kamino
 			}
 		}
-		bypass_if_unavailable = yes
 		icon = GFX_goal_second_battle_of_kamino
 		relative_position_id = station_keeping
 		prerequisite = { focus = kot_pinpoint_landing_zones }
