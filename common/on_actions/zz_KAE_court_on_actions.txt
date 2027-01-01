@@ -1,6 +1,19 @@
 on_actions = {
 	on_daily_KAE = {
 		effect = {
+			# 20 de janeiro de 5 BBY: oficiais experientes (kae_court.9)
+			if = {
+				limit = {
+					NOT = { date < 995.1.20 }
+					NOT = { has_country_flag = KAE_guild_event_done }
+					NOT = { has_country_flag = KAE_cradossk_ok }
+					NOT = { has_completed_focus = KAE_the_hunters_due }
+					has_government = imperial
+					has_capitulated = no
+				}
+				set_country_flag = KAE_guild_event_done
+				country_event = kae_court.9
+			}
 			# saves em que um dos dois focos ja estava feito: encerra a balanca
 			if = {
 				limit = {

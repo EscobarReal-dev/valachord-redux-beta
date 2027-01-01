@@ -27,6 +27,22 @@ focus_tree = {
 				right_side = KAE_human_side
 				set_default = yes
 			}
+			if = {
+				limit = { has_country_flag = KAE_guild_called }
+				add_power_balance_value = {
+					id = KAE_power_balance
+					value = -0.05
+					tooltip_side = KAE_trandoshan_side
+				}
+			}
+			else_if = {
+				limit = { has_country_flag = KAE_guild_refused }
+				add_power_balance_value = {
+					id = KAE_power_balance
+					value = 0.05
+					tooltip_side = KAE_human_side
+				}
+			}
 			hidden_effect = {
 				set_variable = { KAE_storm_bonus = 0 }
 				set_variable = { KAE_auxiliary_bonus = 0 }
@@ -60,11 +76,8 @@ focus_tree = {
 			}
 		}
 		completion_reward = {
-			if = {
-				limit = { NOT = { has_country_flag = KAE_cradossk_ok } }
-				recruit_character = KAE_cradossk
-			}
-			hidden_effect = { set_country_flag = KAE_cradossk_recruited }
+			# o Cradossk agora vem pelo evento kae_court.9
+			army_experience = 25
 			if = {
 				limit = { has_power_balance = { id = KAE_power_balance } }
 				add_power_balance_value = {

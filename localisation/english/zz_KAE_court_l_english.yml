@@ -1,4 +1,12 @@
 ﻿l_english:
+ kae_court.9.t:0 "A Shortage of Veterans"
+ kae_court.9.d:0 "Our officers learned their trade on parade grounds and open plains. In the forests of Kashyyyk they lose patrols to an enemy they never see, and the Wookiees have begun to leave the helmets where we can find them.\n\nThe staff wants commanders who have fought Wookiees before and lived. The Bounty Hunters' Guild has several. The best of them is Cradossk, a Trandoshan who has hunted Wookiees all his life and is the father of the bounty hunter Bossk."
+ kae_court.9.a:0 "We do not need them. Our own officers will learn."
+ kae_court.9.b:0 "Contact the Bounty Hunters' Guild."
+ KAE_guild_cradossk_tt:0 "§YCradossk§! joins us as a field marshal"
+ KAE_guild_no_cradossk_tt:0 "§YCradossk§! §Rwill not join us§!"
+ KAE_guild_human_start_tt:0 "The balance of power will start §Y5%§! closer to the §YHumans§!"
+ KAE_guild_trandoshan_start_tt:0 "The balance of power will start §Y5%§! closer to the §YTrandoshans§!"
  kae_court.1.t:0 "Blood in the Barracks"
  kae_court.1.d:0 "An Imperial lieutenant is dead after a fight over a game of cards. Four Trandoshan hunters stand accused, and none of them denies it.\n\nThe officers want a firing squad. The clan elders say the matter has already been settled under their own law, and that the dead man drew first."
  kae_court.1.a:0 "Imperial law applies to everyone. Execute them."

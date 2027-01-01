@@ -84,7 +84,7 @@ add_ideas = {
 #leaders
 recruit_character = KAE_lozen_tolruck
 recruit_character = KAE_ozzik_sturn
-# espera o foco A Chieftain in Kachirho; quem governa no inicio e o Tolruck
+# general desde o inicio; so governa com o foco A Chieftain in Kachirho
 recruit_character = KAE_ronko_bist
 promote_character = KAE_lozen_tolruck
 

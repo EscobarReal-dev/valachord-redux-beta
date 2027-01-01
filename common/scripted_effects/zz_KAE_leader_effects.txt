@@ -21,41 +21,47 @@ KAE_install_tolruck = {
 	}
 }
 
-# Ronko Bist no poder, caminho trandoshano. Partida nova usa o personagem, save antigo cria um igual
+# save antigo, sem o Ronko Bist na historia: cria o general uma vez
+KAE_ensure_ronko_general = {
+	if = {
+		limit = { NOT = { has_country_flag = KAE_ronko_bist_general } }
+		set_country_flag = KAE_ronko_bist_general
+		if = {
+			limit = {
+				NOT = { has_character = KAE_ronko_bist }
+				NOT = { has_country_flag = KAE_ronko_bist_ok }
+			}
+			create_corps_commander = {
+				name = "Ronko Bist"
+				gfx = "GFX_portrait_KAE_ronko_bist"
+				traits = { exotic_hunter ranger infantry_officer }
+				skill = 4
+				attack_skill = 5
+				defense_skill = 3
+				planning_skill = 3
+				logistics_skill = 2
+			}
+			random_unit_leader = {
+				limit = {
+					has_trait = exotic_hunter
+					has_trait = ranger
+					has_trait = infantry_officer
+				}
+				set_character_flag = KAE_is_ronko_bist
+			}
+		}
+	}
+}
+
+# Ronko Bist no poder, caminho trandoshano
 KAE_install_ronko_bist = {
+	KAE_ensure_ronko_general = yes
 	set_country_flag = KAE_ronko_bist_ok
 	if = {
 		limit = { has_character = KAE_ronko_bist }
 		promote_character = KAE_ronko_bist
-		add_corps_commander_role = {
-			character = KAE_ronko_bist
-			traits = { exotic_hunter ranger infantry_officer }
-			skill = 4
-			attack_skill = 5
-			defense_skill = 3
-			planning_skill = 3
-			logistics_skill = 2
-		}
 	}
 	else = {
-		create_corps_commander = {
-			name = "Ronko Bist"
-			gfx = "GFX_portrait_KAE_ronko_bist"
-			traits = { exotic_hunter ranger infantry_officer }
-			skill = 4
-			attack_skill = 5
-			defense_skill = 3
-			planning_skill = 3
-			logistics_skill = 2
-		}
-		random_unit_leader = {
-			limit = {
-				has_trait = exotic_hunter
-				has_trait = ranger
-				has_trait = infantry_officer
-			}
-			set_character_flag = KAE_is_ronko_bist
-		}
 		create_country_leader = {
 			name = "Ronko Bist"
 			desc = "POLITICS_RONKO_BIST_DESC"

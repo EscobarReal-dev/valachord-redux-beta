@@ -10,6 +10,12 @@ KAE_court_tick = {
 		limit = {
 			NOT = { has_country_flag = KAE_court_wait }
 			check_variable = { KAE_court_count < 8 }
+			NOT = {
+				AND = {
+					has_country_flag = KAE_guild_refused
+					check_variable = { KAE_court_count > 6 }
+				}
+			}
 		}
 		set_country_flag = { flag = KAE_court_wait days = 80 value = 1 }
 		random_list = {
@@ -53,6 +59,10 @@ KAE_court_tick = {
 				modifier = {
 					factor = 0
 					has_country_flag = KAE_court_5_done
+				}
+				modifier = {
+					factor = 0
+					has_country_flag = KAE_guild_refused
 				}
 				modifier = {
 					factor = 0
@@ -139,5 +149,23 @@ KAE_court_promote_cradossk = {
 			has_trait = offensive_doctrine
 		}
 		add_skill_level = 1
+	}
+}
+
+# a guilda manda o Cradossk
+KAE_guild_sends_cradossk = {
+	set_country_flag = KAE_cradossk_ok
+	if = {
+		limit = { NOT = { has_character = KAE_cradossk } }
+		create_field_marshal = {
+			name = "Cradossk"
+			gfx = "GFX_portrait_KAE_cradossk"
+			traits = { old_guard harsh_leader exotic_hunter offensive_doctrine }
+			skill = 4
+			attack_skill = 5
+			defense_skill = 3
+			planning_skill = 3
+			logistics_skill = 2
+		}
 	}
 }

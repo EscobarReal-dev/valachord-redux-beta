@@ -2,6 +2,57 @@ add_namespace = kae_court
 
 # Kashyyyk imperial: humanos ou trandoshanos. Calendario em zz_KAE_court_effects.txt (todos em uns 2 anos)
 
+# 20 de janeiro de 5 BBY: chamado por zz_KAE_court_on_actions.txt
+country_event = {
+	id = kae_court.9
+	title = kae_court.9.t
+	desc = kae_court.9.d
+	picture = GFX_report_event_generic_fighting
+	is_triggered_only = yes
+
+	option = {
+		name = kae_court.9.a
+		ai_chance = {
+			base = 20
+			modifier = {
+				factor = 0
+				is_historical_focus_on = yes
+			}
+		}
+		set_country_flag = KAE_guild_refused
+		if = {
+			limit = { has_power_balance = { id = KAE_power_balance } }
+			add_power_balance_value = {
+				id = KAE_power_balance
+				value = 0.05
+				tooltip_side = KAE_human_side
+			}
+			hidden_effect = { KAE_update_division_limits = yes }
+		}
+		else = { custom_effect_tooltip = KAE_guild_human_start_tt }
+		custom_effect_tooltip = KAE_guild_no_cradossk_tt
+		add_political_power = 50
+		add_stability = 0.05
+	}
+	option = {
+		name = kae_court.9.b
+		ai_chance = { base = 80 }
+		set_country_flag = KAE_guild_called
+		if = {
+			limit = { has_power_balance = { id = KAE_power_balance } }
+			add_power_balance_value = {
+				id = KAE_power_balance
+				value = -0.05
+				tooltip_side = KAE_trandoshan_side
+			}
+			hidden_effect = { KAE_update_division_limits = yes }
+		}
+		else = { custom_effect_tooltip = KAE_guild_trandoshan_start_tt }
+		custom_effect_tooltip = KAE_guild_cradossk_tt
+		hidden_effect = { KAE_guild_sends_cradossk = yes }
+	}
+}
+
 country_event = {
 	id = kae_court.1
 	title = kae_court.1.t

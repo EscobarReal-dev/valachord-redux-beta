@@ -248,6 +248,14 @@ characters = {
 	# retrato provisorio (Bossk) ate chegar o dele
 	KAE_ronko_bist = {
 		name = "Ronko Bist"
+		corps_commander = {
+			traits = { exotic_hunter ranger infantry_officer }
+			skill = 4
+			attack_skill = 5
+			defense_skill = 3
+			planning_skill = 3
+			logistics_skill = 2
+		}
 		country_leader = {
 			ideology = tarkin_doctrine
 			traits = { traditional_chieftain }
