@@ -1,0 +1,43 @@
+# Ano em BBY/ABY por cima do ano do jogo, na barra de cima (o calendario interno nao muda)
+# ano_*_40: anos de 3 digitos (ate 999). ano_*_48: anos de 4 digitos (1000 em diante)
+guiTypes = {
+	containerWindowType = {
+		name = "valachord_ano_window"
+		position = { x = -193 y = 10 }
+		size = { width = 48 height = 20 }
+		Orientation = UPPER_RIGHT
+		
+		iconType = {
+			name = "ano_fundo_40"
+			spriteType = "GFX_valachord_ano_40"
+			position = { x = 8 y = 0 }
+			alwaystransparent = yes
+		}
+		instantTextBoxType = {
+			name = "ano_texto_40"
+			position = { x = 8 y = 1 }
+			font = "hoi_16mbs"
+			text = "[GetValachordYear]"
+			maxWidth = 60
+			maxHeight = 20
+			format = left
+			alwaystransparent = yes
+		}
+		iconType = {
+			name = "ano_fundo_48"
+			spriteType = "GFX_valachord_ano_48"
+			position = { x = 0 y = 0 }
+			alwaystransparent = yes
+		}
+		instantTextBoxType = {
+			name = "ano_texto_48"
+			position = { x = 0 y = 1 }
+			font = "hoi_16mbs"
+			text = "[GetValachordYear]"
+			maxWidth = 60
+			maxHeight = 20
+			format = left
+			alwaystransparent = yes
+		}
+	}
+}
