@@ -48,8 +48,7 @@ focus_tree = {
 			has_country_flag = empire_disband_senate
 			
 		}
-		# Tarkin perdeu em Mimban: o foco nunca mais ficaria disponivel
-		bypass_if_unavailable = yes
+		# so a derrota da Outer Rim em Mimban da bypass
 		bypass = {
 			custom_trigger_tooltip = {
 				tooltip = EMP_mimban_disaster_bypass_tt

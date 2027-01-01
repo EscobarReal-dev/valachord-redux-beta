@@ -11,7 +11,20 @@ on_actions = {
 					limit = { has_idea = EMP_emperor_palpatine }
 					set_country_flag = EMP_rule_by_fear_rewarded
 				}
-				else = {
+				# bypass antigo, com a guerra ainda em andamento: espera Mimban acabar
+				else_if = {
+					limit = {
+						OR = {
+							ORA = { has_country_flag = ORA_mimban_resolved }
+							has_global_flag = mim_peace_out
+							NOT = { country_exists = MIM }
+							MIM = { OR = { is_subject_of = EMP is_subject_of = ORA } }
+							AND = {
+								NOT = { country_exists = ORA }
+								NOT = { has_war_with = MIM }
+							}
+						}
+					}
 					EMP_rule_by_fear_reward = yes
 				}
 			}
