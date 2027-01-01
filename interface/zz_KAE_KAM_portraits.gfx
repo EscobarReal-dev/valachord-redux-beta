@@ -1,0 +1,22 @@
+spriteTypes = {
+	spriteType = {
+		name = "GFX_portrait_KAE_cradossk"
+		texturefile = "gfx/leaders/KAE/Cradossk.png"
+	}
+	spriteType = {
+		name = "GFX_portrait_KAE_ronko_bist"
+		texturefile = "gfx/leaders/Bounty_Hunters/Bossk.png"
+	}
+	spriteType = {
+		name = "GFX_portrait_KAE_harl_veskin"
+		texturefile = "gfx/leaders/KAE/Generic_Imperial_Kashyyyk_1.png"
+	}
+	spriteType = {
+		name = "GFX_portrait_KAM_corvin_halst"
+		texturefile = "gfx/leaders/EMP/Generic_Imperial_2.png"
+	}
+	spriteType = {
+		name = "GFX_portrait_KAM_edda_morvane"
+		texturefile = "gfx/leaders/EMP/Generic_Imperial_Female_1.png"
+	}
+}

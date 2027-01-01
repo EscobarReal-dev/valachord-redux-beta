@@ -1,14 +1,127 @@
-# partidas em que The Hunters' Due ja tinha sido feito antes de o Cradossk existir
+# depois de carregar um save, recruit_character nao acha quem ainda nao tinha sido recrutado
+# aqui o jogo confere no dia seguinte e cria quem faltou (vale tambem para saves antigos)
 on_actions = {
 	on_daily_KAE = {
 		effect = {
 			if = {
 				limit = {
 					has_completed_focus = KAE_the_hunters_due
-					NOT = { has_country_flag = KAE_cradossk_recruited }
+					NOT = { has_country_flag = KAE_cradossk_ok }
 				}
-				set_country_flag = KAE_cradossk_recruited
-				recruit_character = KAE_cradossk
+				set_country_flag = KAE_cradossk_ok
+				if = {
+					limit = { NOT = { has_character = KAE_cradossk } }
+					create_field_marshal = {
+						name = "Cradossk"
+						gfx = "GFX_portrait_KAE_cradossk"
+						traits = { old_guard harsh_leader exotic_hunter offensive_doctrine }
+						skill = 4
+						attack_skill = 5
+						defense_skill = 3
+						planning_skill = 3
+						logistics_skill = 2
+					}
+				}
+			}
+			if = {
+				limit = {
+					has_completed_focus = KAE_a_chieftain_in_kachirho
+					NOT = { has_country_flag = KAE_ronko_bist_ok }
+				}
+				set_country_flag = KAE_ronko_bist_ok
+				if = {
+					limit = { NOT = { has_character = KAE_ronko_bist } }
+					create_corps_commander = {
+						name = "Ronko Bist"
+						gfx = "GFX_portrait_KAE_ronko_bist"
+						traits = { exotic_hunter ranger infantry_officer }
+						skill = 4
+						attack_skill = 5
+						defense_skill = 3
+						planning_skill = 3
+						logistics_skill = 2
+					}
+					random_unit_leader = {
+						limit = {
+							has_trait = exotic_hunter
+							has_trait = ranger
+							has_trait = infantry_officer
+						}
+						set_character_flag = KAE_is_ronko_bist
+					}
+					create_country_leader = {
+						name = "Ronko Bist"
+						picture = "GFX_portrait_KAE_ronko_bist"
+						expire = "1965.1.1"
+						ideology = tarkin_doctrine
+						traits = { traditional_chieftain }
+					}
+				}
+			}
+			if = {
+				limit = {
+					has_country_flag = KAE_warchiefs_unlocked
+					NOT = { has_country_flag = KAE_harl_veskin_ok }
+				}
+				set_country_flag = KAE_harl_veskin_ok
+				if = {
+					limit = { NOT = { has_character = KAE_harl_veskin } }
+					create_corps_commander = {
+						name = "Harl Veskin"
+						gfx = "GFX_portrait_KAE_harl_veskin"
+						traits = { career_officer infantry_officer }
+						skill = 3
+						attack_skill = 3
+						defense_skill = 3
+						planning_skill = 3
+						logistics_skill = 2
+					}
+				}
+			}
+		}
+	}
+	on_daily_KAM = {
+		effect = {
+			if = {
+				limit = {
+					has_global_flag = KAM_clone_war_active
+					NOT = { has_country_flag = KAM_corvin_halst_ok }
+				}
+				set_country_flag = KAM_corvin_halst_ok
+				if = {
+					limit = { NOT = { has_character = KAM_corvin_halst } }
+					create_field_marshal = {
+						name = "Corvin Halst"
+						gfx = "GFX_portrait_KAM_corvin_halst"
+						traits = { harsh_leader organizer }
+						skill = 3
+						attack_skill = 3
+						defense_skill = 3
+						planning_skill = 2
+						logistics_skill = 2
+					}
+				}
+			}
+			if = {
+				limit = {
+					has_global_flag = KAM_clone_war_active
+					NOT = { has_country_flag = KAM_edda_morvane_ok }
+				}
+				set_country_flag = KAM_edda_morvane_ok
+				if = {
+					limit = { NOT = { has_character = KAM_edda_morvane } }
+					create_corps_commander = {
+						name = "Edda Morvane"
+						gfx = "GFX_portrait_KAM_edda_morvane"
+						female = yes
+						traits = { career_officer }
+						skill = 3
+						attack_skill = 3
+						defense_skill = 2
+						planning_skill = 3
+						logistics_skill = 2
+					}
+				}
 			}
 		}
 	}

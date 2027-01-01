@@ -15,6 +15,8 @@ country_event = {
 					tag = KAR
 					#tag = CRL
 					tag = RYL
+					# Mon Cala rebelde entra na alianca, nao e anexada
+					tag = MNR
 				}
 			}
 		}

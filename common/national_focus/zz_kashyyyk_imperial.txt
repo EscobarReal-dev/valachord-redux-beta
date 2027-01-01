@@ -2456,6 +2456,12 @@ focus_tree = {
 					limit = { has_character = KAE_ronko_bist }
 					KAE_ronko_bist = { add_skill_level = 2 }
 				}
+				else = {
+					random_unit_leader = {
+						limit = { has_character_flag = KAE_is_ronko_bist }
+						add_skill_level = 2
+					}
+				}
 			}
 			custom_effect_tooltip = KAE_ronko_bists_trophy_hall_mod_tt
 			hidden_effect = {
