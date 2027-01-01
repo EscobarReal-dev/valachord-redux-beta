@@ -69,7 +69,6 @@ if = {
 add_ideas = {
 	limited_conscription
 	MON_mon_calamari_shipbuilding
-	MON_king_lee_char
 }
 
 #recruit_character = MON_regency_council #recruited by imperial mon cala initially

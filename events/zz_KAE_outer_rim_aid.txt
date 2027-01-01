@@ -1,0 +1,116 @@
+add_namespace = kae_outer_rim
+
+# Outer Rim: pedido de ajuda de Kashyyyk
+country_event = {
+	id = kae_outer_rim.1
+	title = kae_outer_rim.1.t
+	desc = kae_outer_rim.1.d
+	picture = GFX_report_event_hologram
+	is_triggered_only = yes
+
+	trigger = {
+		country_exists = KAE
+		country_exists = KAR
+		KAE = { has_war_with = KAR }
+	}
+
+	option = {
+		name = kae_outer_rim.1.a
+		ai_chance = { base = 90 }
+		custom_effect_tooltip = kae_outer_rim_send_volunteers_tt
+		add_manpower = -5000
+		hidden_effect = {
+			KAE = { country_event = { id = kae_outer_rim.2 days = 4 } }
+		}
+	}
+	option = {
+		name = kae_outer_rim.1.b
+		ai_chance = { base = 10 }
+		custom_effect_tooltip = kae_outer_rim_send_weapons_tt
+		hidden_effect = {
+			KAE = { country_event = { id = kae_outer_rim.3 days = 4 } }
+		}
+	}
+	option = {
+		name = kae_outer_rim.1.c
+		ai_chance = { base = 0 }
+		hidden_effect = {
+			KAE = { country_event = { id = kae_outer_rim.4 days = 1 } }
+		}
+	}
+}
+
+# Kashyyyk: os voluntarios chegam
+country_event = {
+	id = kae_outer_rim.2
+	title = kae_outer_rim.2.t
+	desc = kae_outer_rim.2.d
+	picture = GFX_report_event_hologram
+	is_triggered_only = yes
+
+	trigger = { has_war_with = KAR }
+
+	option = {
+		name = kae_outer_rim.2.a
+		custom_effect_tooltip = kae_outer_rim_volunteers_arrive_tt
+		hidden_effect = { KAE_outer_rim_volunteers_arrive = yes }
+		add_equipment_to_stockpile = {
+			type = infantry_equipment
+			amount = 1500
+		}
+	}
+}
+
+# Kashyyyk: so armas
+country_event = {
+	id = kae_outer_rim.3
+	title = kae_outer_rim.3.t
+	desc = kae_outer_rim.3.d
+	picture = GFX_report_event_hologram
+	is_triggered_only = yes
+
+	option = {
+		name = kae_outer_rim.3.a
+		add_equipment_to_stockpile = {
+			type = infantry_equipment
+			amount = 3000
+		}
+		add_equipment_to_stockpile = {
+			type = support_equipment
+			amount = 200
+		}
+	}
+}
+
+# Kashyyyk: recusa
+country_event = {
+	id = kae_outer_rim.4
+	title = kae_outer_rim.4.t
+	desc = kae_outer_rim.4.d
+	picture = GFX_report_event_hologram
+	is_triggered_only = yes
+
+	option = {
+		name = kae_outer_rim.4.a
+	}
+}
+
+# Kashyyyk: fim da guerra, os voluntarios voltam
+country_event = {
+	id = kae_outer_rim.5
+	title = kae_outer_rim.5.t
+	desc = kae_outer_rim.5.d
+	picture = GFX_report_event_hologram
+	is_triggered_only = yes
+
+	option = {
+		name = kae_outer_rim.5.a
+		custom_effect_tooltip = kae_outer_rim_volunteers_leave_tt
+		hidden_effect = {
+			delete_unit_template_and_units = {
+				division_template = "Outer Rim Volunteers"
+				disband = yes
+			}
+		}
+	}
+}

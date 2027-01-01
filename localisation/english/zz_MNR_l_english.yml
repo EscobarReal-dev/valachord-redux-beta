@@ -114,6 +114,8 @@
  MON_raise_shipyard_quotas_desc:0 "The shipwrights are already exhausted. Demanding more of them will only bring their anger to the surface."
  MON_ban_the_royal_symbols:0 "Ban the Royal Symbols"
  MON_ban_the_royal_symbols_desc:0 "To forbid the crest of King Lee-Char is to remind every citizen of whom they lost."
+ MNR_regency_council:0 "The Regency Council"
+ MNR_regency_council_desc:0 "The crown stays in its case. Mon Calamari and Quarren elders govern together, and every order carries two signatures."
  MNR_king_on_the_throne:0 "The King on the Throne"
  MNR_king_on_the_throne_desc:0 "Lee-Char is no longer a memory or a prisoner. He rules once more over the oceans of Mon Cala."
  POLITICS_MNR_LEE_CHAR_DESC:0 "Crowned as a young prince in the middle of the Clone Wars, Lee-Char led his people against the Separatists and later refused to kneel to the Empire. The throne he lost is his again, and with it the duty to defend every reef and city of Mon Cala."

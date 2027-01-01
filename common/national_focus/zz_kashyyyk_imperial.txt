@@ -190,7 +190,21 @@ focus_tree = {
 				tooltip_side = KAE_trandoshan_side
 			}
 			hidden_effect = { KAE_update_division_limits = yes }
-			army_experience = 30
+			army_experience = 50
+			add_political_power = 100
+			hidden_effect = { KAE_ensure_hunter_template = yes }
+			capital_scope = {
+				create_unit = {
+					division = "name = \"Trandoshan Hunters\" division_template = \"Trandoshan Hunters\" start_experience_factor = 0.3 start_equipment_factor = 1.0"
+					owner = KAE
+					count = 1
+				}
+			}
+			custom_effect_tooltip = KAE_bounty_on_wookiee_pelts_mod_tt
+			hidden_effect = {
+				add_to_variable = { KAE_T_special_forces_attack_factor = 0.05 }
+				KAE_refresh_great_hunt = yes
+			}
 		}
 	}
 
@@ -456,6 +470,46 @@ focus_tree = {
 				144 = {
 					add_building_construction = { type = coastal_bunker level = 2 province = 1252 instant_build = yes }
 					add_building_construction = { type = anti_air_building level = 2 instant_build = yes }
+				}
+			}
+			custom_effect_tooltip = KAE_fortify_the_border_tt
+			hidden_effect = {
+				if = {
+					limit = { owns_state = 141 controls_state = 141 }
+					141 = {
+						add_building_construction = { type = bunker level = 3 province = 226 instant_build = yes }
+						add_building_construction = { type = bunker level = 3 province = 480 instant_build = yes }
+						add_building_construction = { type = bunker level = 3 province = 539 instant_build = yes }
+						add_building_construction = { type = bunker level = 3 province = 941 instant_build = yes }
+						add_building_construction = { type = bunker level = 3 province = 1248 instant_build = yes }
+					}
+				}
+				if = {
+					limit = { owns_state = 142 controls_state = 142 }
+					142 = {
+						add_building_construction = { type = bunker level = 3 province = 165 instant_build = yes }
+						add_building_construction = { type = bunker level = 3 province = 360 instant_build = yes }
+						add_building_construction = { type = bunker level = 3 province = 492 instant_build = yes }
+						add_building_construction = { type = bunker level = 3 province = 1285 instant_build = yes }
+					}
+				}
+				if = {
+					limit = { owns_state = 143 controls_state = 143 }
+					143 = {
+						add_building_construction = { type = bunker level = 3 province = 300 instant_build = yes }
+						add_building_construction = { type = bunker level = 3 province = 1261 instant_build = yes }
+						add_building_construction = { type = bunker level = 3 province = 1275 instant_build = yes }
+					}
+				}
+				if = {
+					limit = { owns_state = 144 controls_state = 144 }
+					144 = {
+						add_building_construction = { type = bunker level = 3 province = 269 instant_build = yes }
+						add_building_construction = { type = bunker level = 3 province = 447 instant_build = yes }
+						add_building_construction = { type = bunker level = 3 province = 844 instant_build = yes }
+						add_building_construction = { type = bunker level = 3 province = 1234 instant_build = yes }
+						add_building_construction = { type = bunker level = 3 province = 1249 instant_build = yes }
+					}
 				}
 			}
 			custom_effect_tooltip = KAE_fortify_the_coast_mod_tt

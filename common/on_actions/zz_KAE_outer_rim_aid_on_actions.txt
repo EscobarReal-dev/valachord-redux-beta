@@ -1,0 +1,49 @@
+# guerra de Kashyyyk: a KAE luta sozinha (zz_puppet_war), e a Outer Rim decide se manda voluntarios
+# nao depende da IA nem de a Outer Rim estar em paz; no maximo 2 levas por guerra, com 180 dias entre elas
+on_actions = {
+	on_daily_KAE = {
+		effect = {
+			if = {
+				limit = {
+					country_exists = KAR
+					has_war_with = KAR
+					has_government = imperial
+					is_subject = no
+					NOT = { has_country_flag = KAE_outer_rim_asked }
+					NOT = { has_country_flag = KAE_outer_rim_wave_2 }
+					country_exists = ORA
+					ORA = {
+						has_government = imperial
+						NOT = { has_war_with = KAE }
+						has_capitulated = no
+					}
+				}
+				set_country_flag = { flag = KAE_outer_rim_asked days = 180 value = 1 }
+				if = {
+					limit = { has_country_flag = KAE_outer_rim_wave_1 }
+					set_country_flag = KAE_outer_rim_wave_2
+				}
+				else = { set_country_flag = KAE_outer_rim_wave_1 }
+				ORA = { country_event = { id = kae_outer_rim.1 days = 3 } }
+			}
+			# acabou a guerra: os voluntarios voltam para casa
+			else_if = {
+				limit = {
+					has_country_flag = KAE_outer_rim_wave_1
+					OR = {
+						NOT = { country_exists = KAR }
+						NOT = { has_war_with = KAR }
+					}
+				}
+				clr_country_flag = KAE_outer_rim_asked
+				clr_country_flag = KAE_outer_rim_wave_1
+				clr_country_flag = KAE_outer_rim_wave_2
+				if = {
+					limit = { has_country_flag = KAE_outer_rim_volunteers_here }
+					clr_country_flag = KAE_outer_rim_volunteers_here
+					country_event = { id = kae_outer_rim.5 }
+				}
+			}
+		}
+	}
+}

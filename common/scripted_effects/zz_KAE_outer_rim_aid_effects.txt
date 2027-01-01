@@ -1,0 +1,35 @@
+# escopo: KAE. Chegam 5 divisoes da Outer Rim
+KAE_outer_rim_volunteers_arrive = {
+	if = {
+		limit = { NOT = { has_template = "Outer Rim Volunteers" } }
+		division_template = {
+			name = "Outer Rim Volunteers"
+			is_locked = yes
+			regiments = {
+				infantry = { x = 0 y = 0 }
+				infantry = { x = 0 y = 1 }
+				infantry = { x = 0 y = 2 }
+				infantry = { x = 1 y = 0 }
+				infantry = { x = 1 y = 1 }
+				infantry = { x = 1 y = 2 }
+				infantry = { x = 2 y = 0 }
+				infantry = { x = 2 y = 1 }
+				infantry = { x = 2 y = 2 }
+			}
+			support = {
+				engineer = { x = 0 y = 0 }
+				recon = { x = 0 y = 1 }
+			}
+		}
+	}
+	capital_scope = {
+		create_unit = {
+			division = "name = \"Outer Rim Volunteers\" division_template = \"Outer Rim Volunteers\" start_experience_factor = 0.5 start_equipment_factor = 1.0"
+			owner = KAE
+			count = 5
+		}
+	}
+	# a KAE nao pode treinar mais deles
+	set_division_template_cap = { division_template = "Outer Rim Volunteers" division_cap = 1 }
+	set_country_flag = KAE_outer_rim_volunteers_here
+}
