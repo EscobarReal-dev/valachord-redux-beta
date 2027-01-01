@@ -241,6 +241,23 @@ characters = {
 			}
 		}
 	}
+	KAE_cradossk = {
+		name = "Cradossk"
+		field_marshal = {
+			traits = { old_guard harsh_leader exotic_hunter offensive_doctrine }
+			skill = 4
+			attack_skill = 5
+			defense_skill = 3
+			planning_skill = 3
+			logistics_skill = 2
+		}
+		portraits = {
+			army = {
+				large = "gfx/leaders/KAE/Cradossk.png"
+				small = "gfx/interface/ideas/KAE/Minister_Cradossk.png"
+			}
+		}
+	}
 	KAE_harl_veskin = {
 		name = "Harl Veskin"
 		corps_commander = {

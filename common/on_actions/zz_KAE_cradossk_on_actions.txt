@@ -1,0 +1,15 @@
+# partidas em que The Hunters' Due ja tinha sido feito antes de o Cradossk existir
+on_actions = {
+	on_daily_KAE = {
+		effect = {
+			if = {
+				limit = {
+					has_completed_focus = KAE_the_hunters_due
+					NOT = { has_country_flag = KAE_cradossk_recruited }
+				}
+				set_country_flag = KAE_cradossk_recruited
+				recruit_character = KAE_cradossk
+			}
+		}
+	}
+}
