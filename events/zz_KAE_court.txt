@@ -87,6 +87,7 @@ country_event = {
 			}
 		}
 		hidden_effect = { country_event = { id = kae_court.11 days = 90 random_days = 30 } }
+		hidden_effect = { country_event = { id = kae_court.13 days = 10 } }
 	}
 	option = {
 		name = kae_court.1.b
@@ -116,6 +117,7 @@ country_event = {
 			}
 		}
 		hidden_effect = { country_event = { id = kae_court.12 days = 90 random_days = 30 } }
+		hidden_effect = { country_event = { id = kae_court.13 days = 10 } }
 	}
 }
 
@@ -620,6 +622,90 @@ country_event = {
 			hidden_effect = { KAE_update_division_limits = yes }
 		}
 		add_war_support = -0.05
+	}
+}
+
+# 10 dias depois do evento 1: quem comanda o exercito
+country_event = {
+	id = kae_court.13
+	title = kae_court.13.t
+	desc = {
+		text = kae_court.13.d
+		trigger = { NOT = { has_country_flag = KAE_cradossk_ok } }
+	}
+	desc = {
+		text = kae_court.13.d2
+		trigger = { has_country_flag = KAE_cradossk_ok }
+	}
+	picture = GFX_report_event_generic_two_imperials
+	is_triggered_only = yes
+
+	option = {
+		name = kae_court.13.a
+		ai_chance = {
+			base = 50
+			modifier = {
+				factor = 0
+				has_country_flag = KAE_ai_trandoshan
+			}
+		}
+		if = {
+			limit = { has_power_balance = { id = KAE_power_balance } }
+			add_power_balance_value = {
+				id = KAE_power_balance
+				value = 0.1
+				tooltip_side = KAE_human_side
+			}
+			hidden_effect = { KAE_update_division_limits = yes }
+		}
+		custom_effect_tooltip = KAE_court_sturn_marshal_tt
+		hidden_effect = { KAE_court_sturn_marshal = yes }
+		add_stability = 0.05
+	}
+	option = {
+		name = kae_court.13.b
+		ai_chance = {
+			base = 25
+			modifier = {
+				factor = 0
+				has_country_flag = KAE_ai_human
+			}
+		}
+		if = {
+			limit = { has_power_balance = { id = KAE_power_balance } }
+			add_power_balance_value = {
+				id = KAE_power_balance
+				value = -0.1
+				tooltip_side = KAE_trandoshan_side
+			}
+			hidden_effect = { KAE_update_division_limits = yes }
+		}
+		custom_effect_tooltip = KAE_court_ronko_marshal_tt
+		hidden_effect = { KAE_court_ronko_marshal = yes }
+		army_experience = 50
+	}
+	option = {
+		name = kae_court.13.c
+		trigger = { has_country_flag = KAE_cradossk_ok }
+		ai_chance = {
+			base = 25
+			modifier = {
+				factor = 0
+				has_country_flag = KAE_ai_human
+			}
+		}
+		if = {
+			limit = { has_power_balance = { id = KAE_power_balance } }
+			add_power_balance_value = {
+				id = KAE_power_balance
+				value = -0.15
+				tooltip_side = KAE_trandoshan_side
+			}
+			hidden_effect = { KAE_update_division_limits = yes }
+		}
+		custom_effect_tooltip = KAE_court_cradossk_general_tt
+		hidden_effect = { KAE_court_promote_cradossk = yes }
+		add_war_support = 0.05
 	}
 }
 

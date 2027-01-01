@@ -169,3 +169,35 @@ KAE_guild_sends_cradossk = {
 		}
 	}
 }
+
+# evento 13: general vira marechal
+KAE_court_sturn_marshal = {
+	KAE_ozzik_sturn = {
+		if = {
+			limit = { is_field_marshal = no }
+			promote_leader = yes
+		}
+	}
+}
+KAE_court_ronko_marshal = {
+	KAE_ensure_ronko_general = yes
+	if = {
+		limit = { has_character = KAE_ronko_bist }
+		KAE_ronko_bist = {
+			if = {
+				limit = { is_field_marshal = no }
+				promote_leader = yes
+			}
+		}
+	}
+	else = {
+		# save antigo, em que o Ronko foi criado por efeito
+		random_unit_leader = {
+			limit = {
+				has_character_flag = KAE_is_ronko_bist
+				is_field_marshal = no
+			}
+			promote_leader = yes
+		}
+	}
+}
