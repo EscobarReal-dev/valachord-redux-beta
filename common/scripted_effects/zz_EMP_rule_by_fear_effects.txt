@@ -5,8 +5,17 @@ EMP_rule_by_fear_reward = {
 	add_ideas = {
 		EMP_emperor_palpatine
 	}
-	# a Outer Rim decide se entrega o Tarkin (events\ora_tarkin.txt)
+	# a Outer Rim perdeu em Mimban: o Krennic assume direto, sem ela escolher
 	if = {
+		limit = { ORA = { has_country_flag = ORA_mimban_disaster } }
+		custom_effect_tooltip = EMP_krennic_leads_tt
+		hidden_effect = {
+			EMP_krennic_takes_over = yes
+			country_event = { id = ora_tarkin.10 }
+		}
+	}
+	# senao, a Outer Rim decide se entrega o Tarkin (events\ora_tarkin.txt)
+	else_if = {
 		limit = {
 			country_exists = ORA
 			ORA = { NOT = { has_country_flag = ORA_tarkin_summoned } }
@@ -24,4 +33,21 @@ EMP_rule_by_fear_reward = {
 			hidden_effect = { EMP_tarkin_becomes_field_marshal = yes }
 		}
 	}
+}
+
+# Krennic vira o lider do Imperio. Escopo: EMP
+EMP_krennic_takes_over = {
+	if = {
+		limit = { country_exists = SCA }
+		SCA = {
+			retire_character = SCA_orson_krennic
+			promote_character = SCA_bevel_lemelisk
+		}
+	}
+	set_country_flag = EMP_krennic_appointed
+	if = {
+		limit = { has_idea = EMP_director_krennic_advisor }
+		deactivate_advisor = EMP_director_krennic_advisor
+	}
+	promote_character = EMP_director_krennic
 }

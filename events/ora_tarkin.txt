@@ -41,20 +41,8 @@ country_event = {
 		name = ora_tarkin.1.b
 		custom_effect_tooltip = ORA_keep_tarkin_tt
 		hidden_effect = {
-			if = {
-				limit = { country_exists = SCA }
-				SCA = {
-					retire_character = SCA_orson_krennic
-					promote_character = SCA_bevel_lemelisk
-				}
-			}
 			EMP = {
-				set_country_flag = EMP_krennic_appointed
-				if = {
-					limit = { has_idea = EMP_director_krennic_advisor }
-					deactivate_advisor = EMP_director_krennic_advisor
-				}
-				promote_character = EMP_director_krennic
+				EMP_krennic_takes_over = yes
 				country_event = { id = ora_tarkin.3 }
 			}
 		}
@@ -268,5 +256,20 @@ country_event = {
 		name = ora_tarkin.9.a
 		set_country_flag = ORA_kampe_ready
 		complete_national_focus = ORA_hidden_fleet
+	}
+}
+
+# Aviso ao Imperio: a Outer Rim perdeu em Mimban e o Krennic assume direto
+country_event = {
+	id = ora_tarkin.10
+	title = ora_tarkin.10.t
+	desc = ora_tarkin.10.d
+	picture = GFX_report_event_generic_coruscant
+
+	is_triggered_only = yes
+	fire_only_once = yes
+
+	option = {
+		name = ora_tarkin.10.a
 	}
 }
