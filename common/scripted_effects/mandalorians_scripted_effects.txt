@@ -480,4 +480,45 @@ MANDO_grant_duchess = {
 	custom_effect_tooltip = generic_skip_one_line_tt
 }
 
-	
+# modelo da Keldabe, criado uma vez so
+MANDO_create_keldabe_design = {
+	if = {
+		limit = { NOT = { has_country_flag = MANDO_keldabe_design } }
+		set_country_flag = MANDO_keldabe_design
+		create_equipment_variant = {
+			name = "Keldabe Class"
+			type = ship_hull_pre_dreadnought
+			name_group = KELDABE_BB_HISTORICAL
+			allow_without_tech = yes
+			parent_version = 0
+			modules = {
+				fixed_ship_battery_slot = ship_heavy_battery_1
+				fixed_ship_anti_air_slot = ship_anti_air_1 
+				fixed_ship_fire_control_system_slot = ship_fire_control_system_0
+				fixed_ship_radar_slot = empty
+				fixed_ship_engine_slot = heavy_ship_engine_1 
+				fixed_ship_secondaries_slot = ship_secondaries_1
+				fixed_ship_armor_slot = ship_armor_bb_1
+				front_1_custom_slot = ship_anti_air_1
+				mid_1_custom_slot = ship_secondaries_1 
+				rear_1_custom_slot = empty
+			} 
+		}
+	}
+}
+# foco Keldabe Restoration: duas naves prontas
+MANDO_create_two_keldabe = {
+	MANDO_create_keldabe_design = yes
+	create_ship = {
+		type = ship_hull_pre_dreadnought
+		equipment_variant = "Keldabe Class"
+		creator = ROOT
+		name = "Mandalore"
+	}
+	create_ship = {
+		type = ship_hull_pre_dreadnought
+		equipment_variant = "Keldabe Class"
+		creator = ROOT
+		name = "Keldabe"
+	}
+}

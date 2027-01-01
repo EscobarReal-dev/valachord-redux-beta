@@ -28,7 +28,11 @@ focus_tree = {
 		}
 	
 		completion_reward = {
-			add_political_power = 150
+			add_political_power = 200
+			add_stability = 0.05
+			add_war_support = 0.05
+			BUILD_FACTORIES_CIVILIAN_1_DECMOD = yes
+			BUILD_FACTORIES_MILITARY_1_DECMOD = yes
 		}
 	}
 
@@ -51,12 +55,12 @@ focus_tree = {
 			250 = {
 				add_building_construction = {
 					type = anti_air_building
-					level = 1
+					level = 3
 					instant_build = yes
 				}
 				add_building_construction = {
 					type = bunker
-					level = 1
+					level = 3
 					instant_build = yes
 					province = {
 						all_provinces = yes
@@ -136,10 +140,16 @@ focus_tree = {
 		}
 
 		completion_reward = {
-			army_experience = 25
+			army_experience = 50
 			add_equipment_to_stockpile = {
 				type = artillery_equipment
-				amount = 150
+				amount = 400
+			}
+			add_tech_bonus = {
+				name = artillery_bonus
+				bonus = 1
+				uses = 2
+				category = artillery
 			}
 		}
 	}
@@ -188,8 +198,14 @@ focus_tree = {
 		}
 
 		completion_reward = {
-			air_experience = 25
+			air_experience = 50
 			BUILD_FACTORIES_AIRBASE_2_DECMOD = yes
+			add_tech_bonus = {
+				name = air_bonus
+				bonus = 1
+				uses = 2
+				category = air_equipment
+			}
 		}
 	}
 
@@ -297,6 +313,11 @@ focus_tree = {
 				value = 0.05
 			}
 			set_country_flag = MANDO_CRD_rook_path
+			# uniao com o outro cla (events\zz_crd_grg_union.txt)
+			hidden_effect = {
+				set_country_flag = CRD_union_kast
+				CRD_GRG_check_union = yes
+			}
 		}
 	}
 
@@ -473,7 +494,7 @@ focus_tree = {
 				id = CRD_LEGIT_power_balance
 				value = 0.05
 			}
-			add_manpower = 10000
+			add_manpower = 20000
 			add_equipment_to_stockpile = {
 				type = infantry_equipment
 				amount = 3000
@@ -601,6 +622,11 @@ focus_tree = {
 			country_event = { id = crd_focus_tree_events.4 hours = 12 }
 			set_cosmetic_tag = CRD_maul_watch
 			set_country_flag = MANDO_CRD_maul_path
+			# uniao com o outro cla (events\zz_crd_grg_union.txt)
+			hidden_effect = {
+				set_country_flag = CRD_union_maul
+				CRD_GRG_check_union = yes
+			}
 		}
 	}
 
@@ -686,8 +712,9 @@ focus_tree = {
 				id = CRD_LEGIT_power_balance
 				value = 0.05
 			}
-			add_manpower = 10000
+			add_manpower = 20000
 			MANDO_claim_all_mandalorian_worlds = yes
+			add_political_power = 100
 		}
 	}
 

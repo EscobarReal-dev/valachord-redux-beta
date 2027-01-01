@@ -15,9 +15,7 @@ sp_air_bouncing_bomb = {
 		sp_tag_bomb
 	}
 
-	allowed = {
-		has_dlc = "Gotterdammerung"		
-	}
+	allowed = { always = no } # nao combina com Star Wars
 
 	available = { 
 		# FROM is country 
@@ -257,9 +255,7 @@ sp_air_earthshaker_bomb = {
 		sp_tag_bomb
 	}
 
-	allowed = {
-		has_dlc = "Gotterdammerung"		
-	}
+	allowed = { always = no } # nao combina com Star Wars
 
 	available = { 
 		if = {
@@ -451,9 +447,7 @@ sp_air_intercontinental_bomber = {
 
 	project_tags = sp_tag_aircraft
 
-	allowed = {
-		has_dlc = "Gotterdammerung"	
-	}
+	allowed = { always = no } # nao combina com Star Wars
 
 	available = { 
 		FROM = {
@@ -652,9 +646,7 @@ sp_air_mothership_aircraft = {
 
 	complexity = sp_complexity.medium 
 
-	allowed = {
-		has_dlc = "Gotterdammerung"		
-	}
+	allowed = { always = no } # nao combina com Star Wars
 
 	generic_prototype_rewards = {
 		sp_air_political_interference_generic_reward
@@ -852,6 +844,7 @@ sp_air_mothership_aircraft = {
 
 
 sp_air_jet_engine = {
+	allowed = { always = no } # nao combina com Star Wars
 	specialization = specialization_air 	
 	icon = GFX_sp_air_jet_engine
 
@@ -1128,6 +1121,7 @@ sp_air_jet_engine = {
 }
 
 sp_air_axial_jet_engine = {
+	allowed = { always = no } # nao combina com Star Wars
 	specialization = specialization_air 	
 	icon = GFX_sp_air_axial_jet_engine
 
@@ -1424,8 +1418,14 @@ sp_air_supersonic_jet = {
 		sp_tag_jet
 	}
 
-	special_project_parent = {
-		sp_air_axial_jet_engine
+	available = {
+		FROM = {
+			if = {
+				limit = { has_dlc = "By Blood Alone" }
+				has_tech = modern_small_airframe
+			}
+			else = { has_tech = jet_fighter2 }
+		}
 	}
 
 	complexity = sp_complexity.large
@@ -1635,9 +1635,7 @@ sp_air_helicopter = {
 		sp_tag_helicopter
 	}
 
-	allowed = {
-		has_dlc = "Gotterdammerung"		
-	}
+	allowed = { always = no } # nao combina com Star Wars
 
 	breakthrough_cost = {
 		specialization_air = 2

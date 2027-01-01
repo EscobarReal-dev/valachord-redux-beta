@@ -17,6 +17,22 @@ on_actions = {
 				clr_global_flag = ORA_mandalore_war_clock
 				clr_country_flag = ORA_intervened_in_mandalore
 			}
+			# a Mandalore imperial saiu da guerra: as etapas recomecam e os efeitos nos clas acabam
+			if = {
+				limit = {
+					check_variable = { ORA_mando_stage > 0 }
+					NOT = { ORA_mandalore_imperial_side_fights = yes }
+				}
+				set_variable = { ORA_mando_stage = 0 }
+				every_other_country = {
+					limit = { has_idea = MANDO_outer_rim_blockade }
+					remove_ideas = MANDO_outer_rim_blockade
+				}
+				every_other_country = {
+					limit = { has_idea = MANDO_sabotaged_forges }
+					remove_ideas = MANDO_sabotaged_forges
+				}
+			}
 		}
 	}
 	# a Outer Rim interveio e um cla caiu: as terras dele vao para a Mandalore imperial, sem conferencia de paz

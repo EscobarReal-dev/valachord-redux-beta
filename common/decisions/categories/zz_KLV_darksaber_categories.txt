@@ -1,0 +1,14 @@
+KLV_darksaber_challenge_category = {
+	icon = GFX_Decision_Category_Icon_Darksaber
+	picture = GFX_decision_category_mythosaur
+	priority = 197
+	allowed = { original_tag = KLV }
+	visible = {
+		has_country_flag = darksaber_secured
+		NOT = { has_country_flag = mandalore_formed }
+		has_country_leader = {
+			character = KLV_bo_katan
+			ruling_only = yes
+		}
+	}
+}

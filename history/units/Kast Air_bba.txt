@@ -15,6 +15,26 @@ air_wings = {
 			amount = 10
 		}
 		name = "Watch Squadron"
+		medium_plane_fighter_airframe_2 =  {
+			owner = "CRD" version_name = "Kom'rk Class Fighter"
+			amount = 100
+		}
+		name = "Horned Wing"
+		medium_plane_fighter_airframe_2 =  {
+			owner = "CRD" version_name = "Kom'rk Class Fighter"
+			amount = 100
+		}
+		name = "Concordia Wing"
+		medium_plane_fighter_airframe_2 =  {
+			owner = "CRD" version_name = "Kom'rk Class Fighter"
+			amount = 100
+		}
+		name = "Death Watch Wing"
+		medium_plane_fighter_airframe_2 =  {
+			owner = "CRD" version_name = "Kom'rk Class Fighter"
+			amount = 100
+		}
+		name = "Crimson Wing"
 	}
 }
 instant_effect = {

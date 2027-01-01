@@ -1,0 +1,773 @@
+# unioes entre clas mandalorianos: eventos zz_crd_grg_union.txt e zz_klv_darksaber.txt
+# REGRA: quem une sempre recebe nucleo nas terras mandalorianas que passa a ter
+
+# chamado no fim dos 4 focos do par; o ultimo a terminar dispara o evento
+CRD_GRG_check_union = {
+	if = {
+		limit = {
+			NOT = { has_global_flag = crd_grg_union_started }
+			country_exists = CRD
+			country_exists = GRG
+			CRD = {
+				has_country_flag = CRD_union_kast
+				is_subject = no
+			}
+			GRG = {
+				has_country_flag = GRG_union_beroya
+				is_subject = no
+			}
+		}
+		set_global_flag = crd_grg_union_started
+		GRG = { country_event = { id = crd_grg_union.1 days = 3 } }
+	}
+	else_if = {
+		limit = {
+			NOT = { has_global_flag = crd_grg_union_started }
+			country_exists = CRD
+			country_exists = GRG
+			CRD = {
+				has_country_flag = CRD_union_maul
+				is_subject = no
+			}
+			GRG = {
+				has_country_flag = GRG_union_notimo
+				is_subject = no
+			}
+		}
+		set_global_flag = crd_grg_union_started
+		CRD = { country_event = { id = crd_grg_union.11 days = 3 } }
+	}
+}
+
+# o governante de CRD vira general de GRG
+MANDO_ruler_CRD_joins_GRG = {
+	if = {
+		limit = {
+			CRD = {
+				has_country_leader = {
+					character = CRD_rook_kast
+					ruling_only = yes
+				}
+			}
+		}
+		if = {
+			limit = { CRD = { has_government = republican } }
+			CRD_rook_kast = { remove_country_leader_role = { ideology = republican_subtype } }
+		}
+		else = {
+			CRD_rook_kast = { remove_country_leader_role = { ideology = neutrality_subtype } }
+		}
+		CRD_rook_kast = { set_nationality = GRG }
+	}
+}
+# GRG absorve CRD inteiro: mundos, divisoes, naves e oficiais
+MANDO_unite_GRG_CRD = {
+	custom_effect_tooltip = MANDO_unite_CRD_tt
+	hidden_effect = {
+		if = {
+			limit = { GRG = { has_war_with = CRD } }
+			GRG = { white_peace = CRD }
+		}
+		CRD = {
+			every_unit_leader = {
+				limit = { is_country_leader = no }
+				set_nationality = GRG
+			}
+			transfer_navy = { target = GRG }
+		}
+		GRG = {
+			annex_country = {
+				target = CRD
+				transfer_troops = yes
+			}
+			every_owned_state = {
+				limit = {
+					OR = {
+						state = 117
+						state = 118
+						state = 119
+						state = 120
+						state = 121
+						state = 122
+						state = 250
+						state = 251
+						state = 252
+						state = 253
+						state = 255
+					}
+				}
+				remove_claim_by = GRG
+				add_core_of = GRG
+			}
+			every_owned_state = {
+				limit = {
+					CONTROLLER = {
+						NOT = { tag = GRG }
+						NOT = { has_war_with = GRG }
+					}
+				}
+				set_state_controller_to = GRG
+			}
+			if = {
+				limit = { has_power_balance = { id = GRG_LEGIT_power_balance } }
+				add_power_balance_value = {
+					id = GRG_LEGIT_power_balance
+					value = 0.15
+				}
+			}
+		}
+		# o jogador de CRD continua a partida com GRG
+		if = {
+			limit = {
+				CRD = { is_ai = no }
+				GRG = { is_ai = yes }
+			}
+			GRG = { change_tag_from = CRD }
+		}
+	}
+}
+# o governante de GRG vira general de CRD
+MANDO_ruler_GRG_joins_CRD = {
+	if = {
+		limit = {
+			GRG = {
+				has_country_leader = {
+					character = GRG_chopaa_notimo
+					ruling_only = yes
+				}
+			}
+		}
+		if = {
+			limit = { GRG = { has_government = republican } }
+			GRG_chopaa_notimo = { remove_country_leader_role = { ideology = republican_subtype } }
+		}
+		else = {
+			GRG_chopaa_notimo = { remove_country_leader_role = { ideology = neutrality_subtype } }
+		}
+		GRG_chopaa_notimo = { set_nationality = CRD }
+	}
+	if = {
+		limit = {
+			GRG = {
+				has_country_leader = {
+					character = GRG_nam_beroya
+					ruling_only = yes
+				}
+			}
+		}
+		if = {
+			limit = { GRG = { has_government = republican } }
+			GRG_nam_beroya = { remove_country_leader_role = { ideology = republican_subtype } }
+		}
+		else = {
+			GRG_nam_beroya = { remove_country_leader_role = { ideology = neutrality_subtype } }
+		}
+		GRG_nam_beroya = { set_nationality = CRD }
+	}
+	if = {
+		limit = {
+			GRG = {
+				has_country_leader = {
+					character = GRG_vera_beroya
+					ruling_only = yes
+				}
+			}
+		}
+		if = {
+			limit = { GRG = { has_government = republican } }
+			GRG_vera_beroya = { remove_country_leader_role = { ideology = republican_subtype } }
+		}
+		else = {
+			GRG_vera_beroya = { remove_country_leader_role = { ideology = neutrality_subtype } }
+		}
+		GRG_vera_beroya = { set_nationality = CRD }
+	}
+}
+# CRD absorve GRG inteiro: mundos, divisoes, naves e oficiais
+MANDO_unite_CRD_GRG = {
+	custom_effect_tooltip = MANDO_unite_GRG_tt
+	hidden_effect = {
+		if = {
+			limit = { CRD = { has_war_with = GRG } }
+			CRD = { white_peace = GRG }
+		}
+		GRG = {
+			every_unit_leader = {
+				limit = { is_country_leader = no }
+				set_nationality = CRD
+			}
+			transfer_navy = { target = CRD }
+		}
+		CRD = {
+			annex_country = {
+				target = GRG
+				transfer_troops = yes
+			}
+			every_owned_state = {
+				limit = {
+					OR = {
+						state = 117
+						state = 118
+						state = 119
+						state = 120
+						state = 121
+						state = 122
+						state = 250
+						state = 251
+						state = 252
+						state = 253
+						state = 255
+					}
+				}
+				remove_claim_by = CRD
+				add_core_of = CRD
+			}
+			every_owned_state = {
+				limit = {
+					CONTROLLER = {
+						NOT = { tag = CRD }
+						NOT = { has_war_with = CRD }
+					}
+				}
+				set_state_controller_to = CRD
+			}
+			if = {
+				limit = { has_power_balance = { id = CRD_LEGIT_power_balance } }
+				add_power_balance_value = {
+					id = CRD_LEGIT_power_balance
+					value = 0.15
+				}
+			}
+		}
+		# o jogador de GRG continua a partida com CRD
+		if = {
+			limit = {
+				GRG = { is_ai = no }
+				CRD = { is_ai = yes }
+			}
+			CRD = { change_tag_from = GRG }
+		}
+	}
+}
+# o governante de CRD vira general de KLV
+MANDO_ruler_CRD_joins_KLV = {
+	if = {
+		limit = {
+			CRD = {
+				has_country_leader = {
+					character = CRD_rook_kast
+					ruling_only = yes
+				}
+			}
+		}
+		if = {
+			limit = { CRD = { has_government = republican } }
+			CRD_rook_kast = { remove_country_leader_role = { ideology = republican_subtype } }
+		}
+		else = {
+			CRD_rook_kast = { remove_country_leader_role = { ideology = neutrality_subtype } }
+		}
+		CRD_rook_kast = { set_nationality = KLV }
+	}
+}
+# KLV absorve CRD inteiro: mundos, divisoes, naves e oficiais
+MANDO_unite_KLV_CRD = {
+	custom_effect_tooltip = MANDO_unite_CRD_tt
+	hidden_effect = {
+		if = {
+			limit = { KLV = { has_war_with = CRD } }
+			KLV = { white_peace = CRD }
+		}
+		CRD = {
+			every_unit_leader = {
+				limit = { is_country_leader = no }
+				set_nationality = KLV
+			}
+			transfer_navy = { target = KLV }
+		}
+		KLV = {
+			annex_country = {
+				target = CRD
+				transfer_troops = yes
+			}
+			every_owned_state = {
+				limit = {
+					OR = {
+						state = 117
+						state = 118
+						state = 119
+						state = 120
+						state = 121
+						state = 122
+						state = 250
+						state = 251
+						state = 252
+						state = 253
+						state = 255
+					}
+				}
+				remove_claim_by = KLV
+				add_core_of = KLV
+			}
+			every_owned_state = {
+				limit = {
+					CONTROLLER = {
+						NOT = { tag = KLV }
+						NOT = { has_war_with = KLV }
+					}
+				}
+				set_state_controller_to = KLV
+			}
+			if = {
+				limit = { has_power_balance = { id = KLV_LEGIT_power_balance } }
+				add_power_balance_value = {
+					id = KLV_LEGIT_power_balance
+					value = 0.15
+				}
+			}
+		}
+		# o jogador de CRD continua a partida com KLV
+		if = {
+			limit = {
+				CRD = { is_ai = no }
+				KLV = { is_ai = yes }
+			}
+			KLV = { change_tag_from = CRD }
+		}
+	}
+}
+# o governante de GRG vira general de KLV
+MANDO_ruler_GRG_joins_KLV = {
+	if = {
+		limit = {
+			GRG = {
+				has_country_leader = {
+					character = GRG_chopaa_notimo
+					ruling_only = yes
+				}
+			}
+		}
+		if = {
+			limit = { GRG = { has_government = republican } }
+			GRG_chopaa_notimo = { remove_country_leader_role = { ideology = republican_subtype } }
+		}
+		else = {
+			GRG_chopaa_notimo = { remove_country_leader_role = { ideology = neutrality_subtype } }
+		}
+		GRG_chopaa_notimo = { set_nationality = KLV }
+	}
+	if = {
+		limit = {
+			GRG = {
+				has_country_leader = {
+					character = GRG_nam_beroya
+					ruling_only = yes
+				}
+			}
+		}
+		if = {
+			limit = { GRG = { has_government = republican } }
+			GRG_nam_beroya = { remove_country_leader_role = { ideology = republican_subtype } }
+		}
+		else = {
+			GRG_nam_beroya = { remove_country_leader_role = { ideology = neutrality_subtype } }
+		}
+		GRG_nam_beroya = { set_nationality = KLV }
+	}
+	if = {
+		limit = {
+			GRG = {
+				has_country_leader = {
+					character = GRG_vera_beroya
+					ruling_only = yes
+				}
+			}
+		}
+		if = {
+			limit = { GRG = { has_government = republican } }
+			GRG_vera_beroya = { remove_country_leader_role = { ideology = republican_subtype } }
+		}
+		else = {
+			GRG_vera_beroya = { remove_country_leader_role = { ideology = neutrality_subtype } }
+		}
+		GRG_vera_beroya = { set_nationality = KLV }
+	}
+}
+# KLV absorve GRG inteiro: mundos, divisoes, naves e oficiais
+MANDO_unite_KLV_GRG = {
+	custom_effect_tooltip = MANDO_unite_GRG_tt
+	hidden_effect = {
+		if = {
+			limit = { KLV = { has_war_with = GRG } }
+			KLV = { white_peace = GRG }
+		}
+		GRG = {
+			every_unit_leader = {
+				limit = { is_country_leader = no }
+				set_nationality = KLV
+			}
+			transfer_navy = { target = KLV }
+		}
+		KLV = {
+			annex_country = {
+				target = GRG
+				transfer_troops = yes
+			}
+			every_owned_state = {
+				limit = {
+					OR = {
+						state = 117
+						state = 118
+						state = 119
+						state = 120
+						state = 121
+						state = 122
+						state = 250
+						state = 251
+						state = 252
+						state = 253
+						state = 255
+					}
+				}
+				remove_claim_by = KLV
+				add_core_of = KLV
+			}
+			every_owned_state = {
+				limit = {
+					CONTROLLER = {
+						NOT = { tag = KLV }
+						NOT = { has_war_with = KLV }
+					}
+				}
+				set_state_controller_to = KLV
+			}
+			if = {
+				limit = { has_power_balance = { id = KLV_LEGIT_power_balance } }
+				add_power_balance_value = {
+					id = KLV_LEGIT_power_balance
+					value = 0.15
+				}
+			}
+		}
+		# o jogador de GRG continua a partida com KLV
+		if = {
+			limit = {
+				GRG = { is_ai = no }
+				KLV = { is_ai = yes }
+			}
+			KLV = { change_tag_from = GRG }
+		}
+	}
+}
+# o governante de KWN vira general de KLV
+MANDO_ruler_KWN_joins_KLV = {
+	if = {
+		limit = {
+			KWN = {
+				has_country_leader = {
+					character = KWN_ursa_wren
+					ruling_only = yes
+				}
+			}
+		}
+		if = {
+			limit = { KWN = { has_government = republican } }
+			KWN_ursa_wren = { remove_country_leader_role = { ideology = republican_subtype } }
+		}
+		else_if = {
+			limit = { KWN = { has_government = imperial } }
+			KWN_ursa_wren = { remove_country_leader_role = { ideology = imperial_subtype } }
+		}
+		else = {
+			KWN_ursa_wren = { remove_country_leader_role = { ideology = neutrality_subtype } }
+		}
+		KWN_ursa_wren = { set_nationality = KLV }
+	}
+}
+# KLV absorve KWN inteiro: mundos, divisoes, naves e oficiais
+MANDO_unite_KLV_KWN = {
+	custom_effect_tooltip = MANDO_unite_KWN_tt
+	hidden_effect = {
+		if = {
+			limit = { KLV = { has_war_with = KWN } }
+			KLV = { white_peace = KWN }
+		}
+		KWN = {
+			every_unit_leader = {
+				limit = { is_country_leader = no }
+				set_nationality = KLV
+			}
+			transfer_navy = { target = KLV }
+		}
+		KLV = {
+			annex_country = {
+				target = KWN
+				transfer_troops = yes
+			}
+			every_owned_state = {
+				limit = {
+					OR = {
+						state = 117
+						state = 118
+						state = 119
+						state = 120
+						state = 121
+						state = 122
+						state = 250
+						state = 251
+						state = 252
+						state = 253
+						state = 255
+					}
+				}
+				remove_claim_by = KLV
+				add_core_of = KLV
+			}
+			every_owned_state = {
+				limit = {
+					CONTROLLER = {
+						NOT = { tag = KLV }
+						NOT = { has_war_with = KLV }
+					}
+				}
+				set_state_controller_to = KLV
+			}
+			if = {
+				limit = { has_power_balance = { id = KLV_LEGIT_power_balance } }
+				add_power_balance_value = {
+					id = KLV_LEGIT_power_balance
+					value = 0.15
+				}
+			}
+		}
+		# o jogador de KWN continua a partida com KLV
+		if = {
+			limit = {
+				KWN = { is_ai = no }
+				KLV = { is_ai = yes }
+			}
+			KLV = { change_tag_from = KWN }
+		}
+	}
+}
+# o governante de MND vira general de KLV
+MANDO_ruler_MND_joins_KLV = {
+	if = {
+		limit = {
+			MND = {
+				has_country_leader = {
+					character = MND_fenn_rau
+					ruling_only = yes
+				}
+			}
+		}
+		if = {
+			limit = { MND = { has_government = republican } }
+			MND_fenn_rau = { remove_country_leader_role = { ideology = republican_subtype } }
+		}
+		else = {
+			MND_fenn_rau = { remove_country_leader_role = { ideology = neutrality_subtype } }
+		}
+		MND_fenn_rau = { set_nationality = KLV }
+	}
+	if = {
+		limit = {
+			MND = {
+				has_country_leader = {
+					character = MND_fenn_shysa
+					ruling_only = yes
+				}
+			}
+		}
+		if = {
+			limit = { MND = { has_government = republican } }
+			MND_fenn_shysa = { remove_country_leader_role = { ideology = republican_subtype } }
+		}
+		else = {
+			MND_fenn_shysa = { remove_country_leader_role = { ideology = neutrality_subtype } }
+		}
+		MND_fenn_shysa = { set_nationality = KLV }
+	}
+}
+# KLV absorve MND inteiro: mundos, divisoes, naves e oficiais
+MANDO_unite_KLV_MND = {
+	custom_effect_tooltip = MANDO_unite_MND_tt
+	hidden_effect = {
+		if = {
+			limit = { KLV = { has_war_with = MND } }
+			KLV = { white_peace = MND }
+		}
+		MND = {
+			every_unit_leader = {
+				limit = { is_country_leader = no }
+				set_nationality = KLV
+			}
+			transfer_navy = { target = KLV }
+		}
+		KLV = {
+			annex_country = {
+				target = MND
+				transfer_troops = yes
+			}
+			every_owned_state = {
+				limit = {
+					OR = {
+						state = 117
+						state = 118
+						state = 119
+						state = 120
+						state = 121
+						state = 122
+						state = 250
+						state = 251
+						state = 252
+						state = 253
+						state = 255
+					}
+				}
+				remove_claim_by = KLV
+				add_core_of = KLV
+			}
+			every_owned_state = {
+				limit = {
+					CONTROLLER = {
+						NOT = { tag = KLV }
+						NOT = { has_war_with = KLV }
+					}
+				}
+				set_state_controller_to = KLV
+			}
+			if = {
+				limit = { has_power_balance = { id = KLV_LEGIT_power_balance } }
+				add_power_balance_value = {
+					id = KLV_LEGIT_power_balance
+					value = 0.15
+				}
+			}
+		}
+		# o jogador de MND continua a partida com KLV
+		if = {
+			limit = {
+				MND = { is_ai = no }
+				KLV = { is_ai = yes }
+			}
+			KLV = { change_tag_from = MND }
+		}
+	}
+}
+# duelo pelo darksaber: escopo = quem foi desafiado
+MANDO_duel_won_by_bo_katan = {
+	if = {
+		limit = { original_tag = CRD }
+		KLV = { country_event = { id = klv_darksaber.21 hours = 12 } }
+	}
+	else_if = {
+		limit = { original_tag = GRG }
+		KLV = { country_event = { id = klv_darksaber.22 hours = 12 } }
+	}
+	else_if = {
+		limit = { original_tag = KWN }
+		KLV = { country_event = { id = klv_darksaber.23 hours = 12 } }
+	}
+	else_if = {
+		limit = { original_tag = MDP }
+		KLV = { country_event = { id = klv_darksaber.24 hours = 12 } }
+	}
+}
+MANDO_duel_lost_by_bo_katan = {
+	KLV = {
+		every_unit_leader = {
+			limit = { is_country_leader = yes }
+			remove_unit_leader_trait = darksaber
+		}
+		clr_country_flag = darksaber_secured
+		KLV_bo_katan = {
+			add_timed_unit_leader_trait = {
+				trait = wounded
+				days = 90
+			}
+		}
+		if = {
+			limit = { has_power_balance = { id = KLV_LEGIT_power_balance } }
+			add_power_balance_value = {
+				id = KLV_LEGIT_power_balance
+				value = -0.15
+			}
+		}
+		country_event = { id = klv_darksaber.30 hours = 12 }
+	}
+	every_unit_leader = {
+		limit = { is_country_leader = yes }
+		add_unit_leader_trait = darksaber
+	}
+	set_country_flag = darksaber_secured
+	country_event = { id = klv_darksaber.31 hours = 12 }
+}
+MANDO_duel_refused = {
+	if = {
+		limit = {
+			original_tag = CRD
+			has_power_balance = { id = CRD_LEGIT_power_balance }
+		}
+		add_power_balance_value = {
+			id = CRD_LEGIT_power_balance
+			value = -0.2
+		}
+	}
+	else_if = {
+		limit = {
+			original_tag = GRG
+			has_power_balance = { id = GRG_LEGIT_power_balance }
+		}
+		add_power_balance_value = {
+			id = GRG_LEGIT_power_balance
+			value = -0.2
+		}
+	}
+	else_if = {
+		limit = {
+			original_tag = KWN
+			has_power_balance = { id = KWN_LEGIT_power_balance }
+		}
+		add_power_balance_value = {
+			id = KWN_LEGIT_power_balance
+			value = -0.2
+		}
+	}
+}
+MANDO_fight_bo_katan = {
+	if = {
+		limit = { has_country_leader = { character = CRI_maul ruling_only = yes } }
+		random_list = {
+			30 = { MANDO_duel_won_by_bo_katan = yes }
+			70 = { MANDO_duel_lost_by_bo_katan = yes }
+		}
+	}
+	else_if = {
+		limit = { original_tag = KWN }
+		random_list = {
+			80 = { MANDO_duel_won_by_bo_katan = yes }
+			20 = { MANDO_duel_lost_by_bo_katan = yes }
+		}
+	}
+	else_if = {
+		limit = { has_country_leader = { character = GRG_chopaa_notimo ruling_only = yes } }
+		random_list = {
+			75 = { MANDO_duel_won_by_bo_katan = yes }
+			25 = { MANDO_duel_lost_by_bo_katan = yes }
+		}
+	}
+	else_if = {
+		limit = { original_tag = MDP }
+		random_list = {
+			70 = { MANDO_duel_won_by_bo_katan = yes }
+			30 = { MANDO_duel_lost_by_bo_katan = yes }
+		}
+	}
+	else = {
+		random_list = {
+			60 = { MANDO_duel_won_by_bo_katan = yes }
+			40 = { MANDO_duel_lost_by_bo_katan = yes }
+		}
+	}
+}

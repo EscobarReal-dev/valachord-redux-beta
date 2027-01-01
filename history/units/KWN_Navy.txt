@@ -1,0 +1,54 @@
+units = {
+	fleet = {
+		name = "Krownest Fleet"
+		naval_base = 13103
+		task_force = {
+			name = "Wren Squadron"
+			location = 13103
+			ship = {
+				name = "Winter's Howl"
+				definition = heavy_cruiser
+				equipment = {
+					ship_hull_cruiser_2 = {
+						amount = 1
+						owner = KWN
+						version_name = "Dreadnought Class"
+					}
+				}
+			}
+			ship = {
+				name = "Countess' Resolve"
+				definition = light_cruiser
+				equipment = {
+					ship_hull_cruiser_1 = {
+						amount = 1
+						owner = KWN
+						version_name = "Kiltirin Class"
+					}
+				}
+			}
+			ship = {
+				name = "Frostbite"
+				definition = destroyer
+				equipment = {
+					ship_hull_light_1 = {
+						amount = 1
+						owner = KWN
+						version_name = "Crusader Class"
+					}
+				}
+			}
+			ship = {
+				name = "Ice Fang"
+				definition = destroyer
+				equipment = {
+					ship_hull_light_1 = {
+						amount = 1
+						owner = KWN
+						version_name = "Crusader Class"
+					}
+				}
+			}
+		}
+	}
+}

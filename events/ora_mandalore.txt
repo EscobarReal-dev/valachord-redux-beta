@@ -21,3 +21,23 @@ country_event = {
 
 	option = { name = ora_mandalore.2.a }
 }
+
+# para os clas: bombardeio e sabotagem da Outer Rim
+country_event = {
+	id = ora_mandalore.3
+	title = ora_mandalore.3.t
+	desc = ora_mandalore.3.d
+	picture = GFX_report_event_mandalorian_warrior
+	is_triggered_only = yes
+
+	option = { name = ora_mandalore.3.a }
+}
+country_event = {
+	id = ora_mandalore.4
+	title = ora_mandalore.4.t
+	desc = ora_mandalore.4.d
+	picture = GFX_report_event_mandalorian_warrior
+	is_triggered_only = yes
+
+	option = { name = ora_mandalore.4.a }
+}

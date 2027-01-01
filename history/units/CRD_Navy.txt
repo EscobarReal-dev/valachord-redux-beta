@@ -1,0 +1,76 @@
+units = {
+	fleet = {
+		name = "Concordia Fleet"
+		naval_base = 10930
+		task_force = {
+			name = "Horned Squadron"
+			location = 10930
+			ship = {
+				name = "Horn of Kast"
+				definition = heavy_cruiser
+				equipment = {
+					ship_hull_cruiser_2 = {
+						amount = 1
+						owner = CRD
+						version_name = "Dreadnought Class"
+					}
+				}
+			}
+			ship = {
+				name = "Deathwatch"
+				definition = light_cruiser
+				equipment = {
+					ship_hull_cruiser_1 = {
+						amount = 1
+						owner = CRD
+						version_name = "Kiltirin Class"
+					}
+				}
+			}
+			ship = {
+				name = "Night Claw"
+				definition = light_cruiser
+				equipment = {
+					ship_hull_cruiser_1 = {
+						amount = 1
+						owner = CRD
+						version_name = "Kiltirin Class"
+					}
+				}
+			}
+			ship = {
+				name = "Red Horn"
+				definition = destroyer
+				equipment = {
+					ship_hull_light_1 = {
+						amount = 1
+						owner = CRD
+						version_name = "Crusader Class"
+					}
+				}
+			}
+			ship = {
+				name = "Iron Visor"
+				definition = destroyer
+				equipment = {
+					ship_hull_light_1 = {
+						amount = 1
+						owner = CRD
+						version_name = "Crusader Class"
+					}
+				}
+			}
+			ship = {
+				name = "Silent Moon"
+				definition = destroyer
+				equipment = {
+					ship_hull_light_1 = {
+						amount = 1
+						owner = CRD
+						version_name = "Crusader Class"
+					}
+				}
+			}
+		}
+	}
+}

@@ -129,6 +129,8 @@ REB_volunteers_to_MIM = {
 		}
 	}
 	enable = {
+		# no modo historico os rebeldes deixam Mimban sozinha
+		NOT = { is_historical_focus_on = yes }
 		country_exists = MIM
 		MIM = {
 			NOT = { has_government = imperial }

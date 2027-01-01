@@ -1,0 +1,131 @@
+# Bo-Katan com o darksaber desafia os outros lideres (events\zz_klv_darksaber.txt)
+KLV_darksaber_challenge_category = {
+	KLV_challenge_KWN = {
+		icon = generic_darksaber
+		allowed = { original_tag = KLV }
+		visible = { country_exists = KWN }
+		available = {
+			KWN = { is_subject = no }
+			KLV_bo_katan = { NOT = { has_trait = wounded } }
+			NOT = { has_country_flag = KLV_duel_running }
+		}
+		cost = 100
+		days_remove = 14
+		days_re_enable = 120
+		cancel_trigger = {
+			OR = {
+				NOT = { country_exists = KWN }
+				NOT = { has_country_flag = darksaber_secured }
+			}
+		}
+		ai_will_do = {
+			base = 30
+		}
+		complete_effect = {
+			custom_effect_tooltip = KLV_challenge_tt
+			custom_effect_tooltip = KLV_challenge_KWN_tt
+			hidden_effect = { set_country_flag = { flag = KLV_duel_running days = 20 value = 1 } }
+		}
+		remove_effect = {
+			hidden_effect = { KWN = { country_event = { id = klv_darksaber.10 } } }
+		}
+	}
+	KLV_challenge_GRG = {
+		icon = generic_darksaber
+		allowed = { original_tag = KLV }
+		visible = { country_exists = GRG }
+		available = {
+			GRG = { is_subject = no }
+			KLV_bo_katan = { NOT = { has_trait = wounded } }
+			NOT = { has_country_flag = KLV_duel_running }
+		}
+		cost = 100
+		days_remove = 14
+		days_re_enable = 120
+		cancel_trigger = {
+			OR = {
+				NOT = { country_exists = GRG }
+				NOT = { has_country_flag = darksaber_secured }
+			}
+		}
+		ai_will_do = {
+			base = 30
+		}
+		complete_effect = {
+			custom_effect_tooltip = KLV_challenge_tt
+			custom_effect_tooltip = KLV_challenge_GRG_tt
+			hidden_effect = { set_country_flag = { flag = KLV_duel_running days = 20 value = 1 } }
+		}
+		remove_effect = {
+			hidden_effect = { GRG = { country_event = { id = klv_darksaber.10 } } }
+		}
+	}
+	KLV_challenge_CRD = {
+		icon = generic_darksaber
+		allowed = { original_tag = KLV }
+		visible = { country_exists = CRD }
+		available = {
+			CRD = { is_subject = no }
+			KLV_bo_katan = { NOT = { has_trait = wounded } }
+			NOT = { has_country_flag = KLV_duel_running }
+		}
+		cost = 100
+		days_remove = 14
+		days_re_enable = 120
+		cancel_trigger = {
+			OR = {
+				NOT = { country_exists = CRD }
+				NOT = { has_country_flag = darksaber_secured }
+			}
+		}
+		ai_will_do = {
+			base = 30
+			modifier = {
+				factor = 0.15
+				CRD = {
+					has_country_leader = {
+						character = CRI_maul
+						ruling_only = yes
+					}
+				}
+			}
+		}
+		complete_effect = {
+			custom_effect_tooltip = KLV_challenge_tt
+			custom_effect_tooltip = KLV_challenge_CRD_tt
+			hidden_effect = { set_country_flag = { flag = KLV_duel_running days = 20 value = 1 } }
+		}
+		remove_effect = {
+			hidden_effect = { CRD = { country_event = { id = klv_darksaber.10 } } }
+		}
+	}
+	KLV_challenge_MDP = {
+		icon = generic_darksaber
+		allowed = { original_tag = KLV }
+		visible = { country_exists = MDP }
+		available = {
+			KLV_bo_katan = { NOT = { has_trait = wounded } }
+			NOT = { has_country_flag = KLV_duel_running }
+		}
+		cost = 100
+		days_remove = 14
+		days_re_enable = 120
+		cancel_trigger = {
+			OR = {
+				NOT = { country_exists = MDP }
+				NOT = { has_country_flag = darksaber_secured }
+			}
+		}
+		ai_will_do = {
+			base = 30
+		}
+		complete_effect = {
+			custom_effect_tooltip = KLV_challenge_tt
+			custom_effect_tooltip = KLV_challenge_MDP_tt
+			hidden_effect = { set_country_flag = { flag = KLV_duel_running days = 20 value = 1 } }
+		}
+		remove_effect = {
+			hidden_effect = { MDP = { country_event = { id = klv_darksaber.10 } } }
+		}
+	}
+}

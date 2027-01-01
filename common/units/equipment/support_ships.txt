@@ -1,7 +1,7 @@
 equipments = {
 
 	support_ship_hull = {
-		year = 1936
+		year = 995
 
 		can_be_produced = {
 			if = {
@@ -66,7 +66,7 @@ equipments = {
 
 	support_ship_1 = {
 		abbreviation = "ZZZ"
-		year = 1936
+		year = 995
 
 		archetype = support_ship_hull
 		priority = 2000
@@ -83,7 +83,7 @@ equipments = {
 	
 	support_ship_2 = {
 		abbreviation = "ZZZ"
-		year = 1936
+		year = 995
 
 		parent = support_ship_1
 		archetype = support_ship_hull

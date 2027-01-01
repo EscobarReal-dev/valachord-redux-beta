@@ -19,7 +19,7 @@ state={
 			arms_factory = 1
 			air_base = 1
 			13103 = {
-				naval_base = 1
+				naval_base = 2
 			}
 			13114 = {
 				supply_node = 1

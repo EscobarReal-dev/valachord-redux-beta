@@ -13,6 +13,9 @@ state={
 			air_base = 2
 			industrial_complex = 1
 			arms_factory = 1
+			156 = {
+				naval_facility = 1
+			}
 			1143 = {
 				naval_base = 4
 				coastal_bunker = 3

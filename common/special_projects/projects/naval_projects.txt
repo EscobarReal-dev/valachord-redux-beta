@@ -1417,9 +1417,7 @@ sp_naval_proximity_fuze = {
 		base = 1
 	}
 
-	allowed = {
-		has_dlc = "Gotterdammerung"
-	}
+	allowed = { always = no } # nao combina com Star Wars
 
 	available = {
 		FROM = {

@@ -8,6 +8,7 @@
 
 
 sp_rockets_flying_bomb = {
+	allowed = { always = no } # nao combina com Star Wars
 	specialization = specialization_air 
 	icon = GFX_sp_rockets_flying_bomb
 
@@ -333,6 +334,7 @@ sp_rockets_flying_bomb = {
 
 # Ballistic Missiles - The V2 programme
 sp_rockets_ballistic_missile = {
+	allowed = { always = no } # nao combina com Star Wars
 	specialization = specialization_air 
 	breakthrough_cost = {
 		specialization_air = 3
@@ -559,6 +561,7 @@ sp_rockets_ballistic_missile = {
 
 # Medium range Missiles
 sp_rockets_medium_range_ballistic_missile = {
+	allowed = { always = no } # nao combina com Star Wars
 	specialization = specialization_air 
 	
 	icon = GFX_sp_rockets_medium_range_ballistic_missiles
@@ -727,9 +730,7 @@ sp_rockets_long_range_ballistic_missile = {
 			chromium = 12
 		}
 	}
-	allowed = {
-		has_dlc = "Gotterdammerung"
-	}
+	allowed = { always = no } # nao combina com Star Wars
 
 	special_project_parent = {
 		sp_rockets_medium_range_ballistic_missile
@@ -900,9 +901,7 @@ sp_rockets_ground_to_air_missile = {
 	}	
 	complexity = sp_complexity.large 
 
-	allowed = {
-		has_dlc = "Gotterdammerung"
-	}
+	allowed = { always = no } # nao combina com Star Wars
 
 	special_project_parent = {
 		sp_rockets_ballistic_missile
@@ -1082,6 +1081,7 @@ sp_rockets_ground_to_air_missile = {
 
 
 sp_rocket_interceptor = {
+	allowed = { always = no } # nao combina com Star Wars
 	specialization = specialization_air 
 	
 	icon = GFX_sp_rockets_rocket_interceptor 

@@ -209,12 +209,6 @@ technologies = {
 			fighter_equipment_2
 			
 		}
-		on_research_complete = {
-			custom_effect_tooltip = {
-				localization_key = SP_UNLOCK_PROJECT
-				PROJECT = sp_air_jet_engine	
-			}
-		}			
 		path = {
 			leads_to_tech = fighter3
 			research_cost_coeff = 1
@@ -335,12 +329,6 @@ technologies = {
 				#is_special_project_completed = sp:sp_air_jet_engine
 			} 
 		}
-		on_research_complete = {
-			custom_effect_tooltip = {
-				localization_key = SP_UNLOCK_PROJECT
-				PROJECT = sp_air_axial_jet_engine	
-			}
-		}
 		enable_equipments = {
 			jet_fighter_equipment_1
 		}
@@ -350,10 +338,6 @@ technologies = {
 			research_cost_coeff = 1
 		}
 
-		path = {
-			leads_to_tech = sp_centrifugal_jet_tech
-			research_cost_coeff = 1
-		}
 
 		is_special_project_tech = yes
 		research_cost = 2
@@ -980,23 +964,6 @@ technologies = {
 			leads_to_tech = tactical_bomber3
 			research_cost_coeff = 1
 		}
-		on_research_complete = {
-			custom_effect_tooltip = {
-				localization_key = SP_UNLOCK_PROJECT
-				PROJECT = sp_air_jet_engine	
-			}
-		}		
-		on_research_complete = {
-			if = {
-				limit = {
-					has_dlc = "Gotterdammerung"
-				}
-				custom_effect_tooltip = {
-					localization_key = SP_UNLOCK_PROJECT
-					PROJECT = sp_air_bouncing_bomb	
-				}
-			}
-		}
 
 		research_cost = 2
 		start_year = 999
@@ -1097,12 +1064,6 @@ technologies = {
 			ROOT = {
 				#is_special_project_completed = sp:sp_air_jet_engine
 			} 
-		}
-		on_research_complete = {
-			custom_effect_tooltip = {
-				localization_key = SP_UNLOCK_PROJECT
-				PROJECT = sp_air_axial_jet_engine	
-			}
 		}
 		enable_equipments = {
 			jet_tac_bomber_equipment_1
@@ -1216,27 +1177,6 @@ technologies = {
 		enable_equipments = {
 			strat_bomber_equipment_2
 			
-		}
-		on_research_complete = {
-			if = {
-				limit = { has_dlc = "Gotterdammerung"}
-				custom_effect_tooltip = {
-					localization_key = SP_UNLOCK_PROJECT
-					PROJECT = sp_air_intercontinental_bomber	
-				}
-				custom_effect_tooltip = {
-					localization_key = SP_UNLOCK_PROJECT
-					PROJECT = sp_air_mothership_aircraft	
-				}
-				custom_effect_tooltip = {
-					localization_key = SP_UNLOCK_PROJECT
-					PROJECT = sp_air_bouncing_bomb	
-				}	
-				custom_effect_tooltip = {
-					localization_key = SP_UNLOCK_PROJECT
-					PROJECT = sp_air_earthshaker_bomb	
-				}														
-			}
 		}
 	
 		path = {

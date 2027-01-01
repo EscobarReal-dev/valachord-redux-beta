@@ -10,5 +10,25 @@ air_wings = {
 			amount = 100
 		}
 		name = "Kalevala Squadron"
+		medium_plane_fighter_airframe_2 =  {
+			owner = "KLV" version_name = "Kom'rk Class Fighter"
+			amount = 100
+		}
+		name = "Nite Owl Wing"
+		medium_plane_fighter_airframe_2 =  {
+			owner = "KLV" version_name = "Kom'rk Class Fighter"
+			amount = 100
+		}
+		name = "Kalevala Wing"
+		medium_plane_fighter_airframe_2 =  {
+			owner = "KLV" version_name = "Kom'rk Class Fighter"
+			amount = 100
+		}
+		name = "Duchess Wing"
+		medium_plane_fighter_airframe_2 =  {
+			owner = "KLV" version_name = "Kom'rk Class Fighter"
+			amount = 100
+		}
+		name = "Glass Sea Wing"
 	}
 }

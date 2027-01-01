@@ -1,0 +1,293 @@
+add_namespace = crd_grg_union
+
+# A) NEO-CRUSADERS: Kast sem Maul + Beroya. Gargon sempre lidera
+country_event = {
+	id = crd_grg_union.1
+	title = crd_grg_union.1.t
+	desc = crd_grg_union.1.d
+	picture = GFX_report_event_mandalorian_warrior
+	is_triggered_only = yes
+
+	trigger = {
+		country_exists = CRD
+		country_exists = GRG
+		CRD = { is_subject = no }
+		GRG = { is_subject = no }
+	}
+
+	option = {
+		name = crd_grg_union.1.a
+		CRD = { country_event = { id = crd_grg_union.2 hours = 12 } }
+		ai_chance = { base = 70 }
+	}
+
+	option = {
+		name = crd_grg_union.1.b
+		add_equipment_to_stockpile = {
+			type = infantry_equipment
+			amount = 2000
+		}
+		CRD = {
+			add_equipment_to_stockpile = {
+				type = infantry_equipment
+				amount = 2000
+			}
+		}
+		if = {
+			limit = { NOT = { has_war_with = CRD } }
+			diplomatic_relation = {
+				country = CRD
+				relation = non_aggression_pact
+				active = yes
+			}
+		}
+		ai_chance = { base = 20 }
+	}
+
+	option = {
+		name = crd_grg_union.1.c
+		ai_chance = { base = 10 }
+	}
+}
+country_event = {
+	id = crd_grg_union.2
+	title = crd_grg_union.2.t
+	desc = crd_grg_union.2.d
+	picture = GFX_report_event_mandalorian_helmet
+	is_triggered_only = yes
+
+	trigger = {
+		country_exists = CRD
+		country_exists = GRG
+		CRD = { is_subject = no }
+		GRG = { is_subject = no }
+	}
+
+	option = {
+		name = crd_grg_union.2.a
+		MANDO_unite_GRG_CRD = yes
+		GRG = { add_ideas = GRG_heirs_of_the_crusaders }
+		hidden_effect = {
+			GRG = {
+				set_cosmetic_tag = GRG_neo_crusaders
+				country_event = { id = crd_grg_union.4 hours = 6 }
+				news_event = { id = crd_grg_union.5 hours = 12 }
+			}
+		}
+		ai_chance = { base = 50 }
+	}
+
+	option = {
+		name = crd_grg_union.2.b
+		custom_effect_tooltip = crd_grg_union_kast_price_tt
+		hidden_effect = {
+			GRG = { add_political_power = -100 }
+			MANDO_ruler_CRD_joins_GRG = yes
+		}
+		MANDO_unite_GRG_CRD = yes
+		GRG = { add_ideas = GRG_heirs_of_the_crusaders }
+		hidden_effect = {
+			GRG = {
+				set_cosmetic_tag = GRG_neo_crusaders
+				country_event = { id = crd_grg_union.4 hours = 6 }
+				news_event = { id = crd_grg_union.5 hours = 12 }
+			}
+		}
+		ai_chance = { base = 30 }
+	}
+
+	option = {
+		name = crd_grg_union.2.c
+		add_war_support = 0.05
+		GRG = {
+			add_opinion_modifier = {
+				target = CRD
+				modifier = MANDO_rival_clan
+			}
+			country_event = { id = crd_grg_union.3 hours = 6 }
+		}
+		ai_chance = { base = 20 }
+	}
+}
+country_event = {
+	id = crd_grg_union.3
+	title = crd_grg_union.3.t
+	desc = crd_grg_union.3.d
+	picture = GFX_report_event_mandalorian_helmet
+	is_triggered_only = yes
+
+	option = {
+		name = crd_grg_union.3.a
+	}
+}
+country_event = {
+	id = crd_grg_union.4
+	title = crd_grg_union.4.t
+	desc = crd_grg_union.4.d
+	picture = GFX_report_event_mandalorian_warrior
+	is_triggered_only = yes
+
+	option = {
+		name = crd_grg_union.4.a
+		add_political_power = 100
+		add_war_support = 0.05
+	}
+}
+news_event = {
+	id = crd_grg_union.5
+	title = crd_grg_union.5.t
+	desc = crd_grg_union.5.d
+	picture = GFX_event_mando_unification
+	is_triggered_only = yes
+	major = yes
+
+	option = {
+		name = crd_grg_union.5.a
+	}
+}
+
+# B) SHADOW SYNDICATE: Maul + Notimo. Maul sempre lidera
+country_event = {
+	id = crd_grg_union.11
+	title = crd_grg_union.11.t
+	desc = crd_grg_union.11.d
+	picture = GFX_report_event_mandalorian_warrior
+	is_triggered_only = yes
+
+	trigger = {
+		country_exists = CRD
+		country_exists = GRG
+		CRD = { is_subject = no }
+		GRG = { is_subject = no }
+	}
+
+	option = {
+		name = crd_grg_union.11.a
+		GRG = { country_event = { id = crd_grg_union.12 hours = 12 } }
+		ai_chance = { base = 70 }
+	}
+
+	option = {
+		name = crd_grg_union.11.b
+		add_equipment_to_stockpile = {
+			type = infantry_equipment
+			amount = 2000
+		}
+		GRG = {
+			add_equipment_to_stockpile = {
+				type = infantry_equipment
+				amount = 2000
+			}
+		}
+		if = {
+			limit = { NOT = { has_war_with = GRG } }
+			diplomatic_relation = {
+				country = GRG
+				relation = non_aggression_pact
+				active = yes
+			}
+		}
+		ai_chance = { base = 20 }
+	}
+
+	option = {
+		name = crd_grg_union.11.c
+		ai_chance = { base = 10 }
+	}
+}
+country_event = {
+	id = crd_grg_union.12
+	title = crd_grg_union.12.t
+	desc = crd_grg_union.12.d
+	picture = GFX_report_event_mandalorian_helmet
+	is_triggered_only = yes
+
+	trigger = {
+		country_exists = CRD
+		country_exists = GRG
+		CRD = { is_subject = no }
+		GRG = { is_subject = no }
+	}
+
+	option = {
+		name = crd_grg_union.12.a
+		MANDO_unite_CRD_GRG = yes
+		CRD = { add_ideas = CRD_shadow_syndicate_spirit }
+		hidden_effect = {
+			CRD = {
+				set_cosmetic_tag = CRD_shadow_syndicate
+				country_event = { id = crd_grg_union.14 hours = 6 }
+				news_event = { id = crd_grg_union.15 hours = 12 }
+			}
+		}
+		ai_chance = { base = 50 }
+	}
+
+	option = {
+		name = crd_grg_union.12.b
+		custom_effect_tooltip = crd_grg_union_notimo_price_tt
+		hidden_effect = {
+			CRD = { add_political_power = -100 }
+			MANDO_ruler_GRG_joins_CRD = yes
+		}
+		MANDO_unite_CRD_GRG = yes
+		CRD = { add_ideas = CRD_shadow_syndicate_spirit }
+		hidden_effect = {
+			CRD = {
+				set_cosmetic_tag = CRD_shadow_syndicate
+				country_event = { id = crd_grg_union.14 hours = 6 }
+				news_event = { id = crd_grg_union.15 hours = 12 }
+			}
+		}
+		ai_chance = { base = 30 }
+	}
+
+	option = {
+		name = crd_grg_union.12.c
+		add_war_support = 0.05
+		CRD = {
+			add_opinion_modifier = {
+				target = GRG
+				modifier = MANDO_rival_clan
+			}
+			country_event = { id = crd_grg_union.13 hours = 6 }
+		}
+		ai_chance = { base = 20 }
+	}
+}
+country_event = {
+	id = crd_grg_union.13
+	title = crd_grg_union.13.t
+	desc = crd_grg_union.13.d
+	picture = GFX_report_event_mandalorian_helmet
+	is_triggered_only = yes
+
+	option = {
+		name = crd_grg_union.13.a
+	}
+}
+country_event = {
+	id = crd_grg_union.14
+	title = crd_grg_union.14.t
+	desc = crd_grg_union.14.d
+	picture = GFX_report_event_mandalorian_warrior
+	is_triggered_only = yes
+
+	option = {
+		name = crd_grg_union.14.a
+		add_political_power = 100
+		add_stability = 0.05
+	}
+}
+news_event = {
+	id = crd_grg_union.15
+	title = crd_grg_union.15.t
+	desc = crd_grg_union.15.d
+	picture = GFX_event_mando_unification
+	is_triggered_only = yes
+	major = yes
+
+	option = {
+		name = crd_grg_union.15.a
+	}
+}

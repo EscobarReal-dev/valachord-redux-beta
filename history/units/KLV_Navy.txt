@@ -1,0 +1,87 @@
+units = {
+	fleet = {
+		name = "Kalevala Fleet"
+		naval_base = 13116
+		task_force = {
+			name = "Nite Owl Squadron"
+			location = 13116
+			ship = {
+				name = "Duchess Satine"
+				definition = heavy_cruiser
+				equipment = {
+					ship_hull_cruiser_2 = {
+						amount = 1
+						owner = KLV
+						version_name = "Dreadnought Class"
+					}
+				}
+			}
+			ship = {
+				name = "Legacy of Adonai"
+				definition = light_cruiser
+				equipment = {
+					ship_hull_cruiser_1 = {
+						amount = 1
+						owner = KLV
+						version_name = "Kiltirin Class"
+					}
+				}
+			}
+			ship = {
+				name = "Clan Kryze"
+				definition = light_cruiser
+				equipment = {
+					ship_hull_cruiser_1 = {
+						amount = 1
+						owner = KLV
+						version_name = "Kiltirin Class"
+					}
+				}
+			}
+			ship = {
+				name = "Nite Owl"
+				definition = destroyer
+				equipment = {
+					ship_hull_light_1 = {
+						amount = 1
+						owner = KLV
+						version_name = "Crusader Class"
+					}
+				}
+			}
+			ship = {
+				name = "Owl's Talon"
+				definition = destroyer
+				equipment = {
+					ship_hull_light_1 = {
+						amount = 1
+						owner = KLV
+						version_name = "Crusader Class"
+					}
+				}
+			}
+			ship = {
+				name = "Glass Sea"
+				definition = destroyer
+				equipment = {
+					ship_hull_light_1 = {
+						amount = 1
+						owner = KLV
+						version_name = "Crusader Class"
+					}
+				}
+			}
+			ship = {
+				name = "Silver Feather"
+				definition = destroyer
+				equipment = {
+					ship_hull_light_1 = {
+						amount = 1
+						owner = KLV
+						version_name = "Crusader Class"
+					}
+				}
+			}
+		}
+	}
+}

@@ -1,0 +1,293 @@
+add_namespace = klv_darksaber
+
+# para o cla desafiado (ou a Mandalore imperial)
+country_event = {
+	id = klv_darksaber.10
+	title = klv_darksaber.10.t
+	desc = klv_darksaber.10.d
+	picture = GFX_report_event_generic_darksaber
+	is_triggered_only = yes
+
+	trigger = {
+		country_exists = KLV
+		KLV = { has_country_flag = darksaber_secured }
+	}
+
+	option = {
+		name = klv_darksaber.10.a
+		custom_effect_tooltip = klv_darksaber_duel_tt
+		hidden_effect = { MANDO_fight_bo_katan = yes }
+		ai_chance = { base = 80 }
+	}
+
+	option = {
+		name = klv_darksaber.10.b
+		custom_effect_tooltip = klv_darksaber_refuse_tt
+		add_stability = -0.1
+		hidden_effect = {
+			MANDO_duel_refused = yes
+			KLV = { country_event = { id = klv_darksaber.32 hours = 6 } }
+		}
+		ai_chance = { base = 20 }
+	}
+
+	option = {
+		name = klv_darksaber.10.c
+		trigger = { original_tag = KWN }
+		hidden_effect = { MANDO_ruler_KWN_joins_KLV = yes }
+		MANDO_unite_KLV_KWN = yes
+		hidden_effect = { KLV = { country_event = { id = klv_darksaber.33 hours = 6 } } }
+		ai_chance = { base = 60 }
+	}
+}
+
+# Bo-Katan venceu
+country_event = {
+	id = klv_darksaber.21
+	title = klv_darksaber.21.t
+	desc = klv_darksaber.21.d
+	picture = GFX_report_event_generic_darksaber
+	is_triggered_only = yes
+
+	trigger = {
+		country_exists = CRD
+	}
+
+	option = {
+		name = klv_darksaber.21.a
+		hidden_effect = {
+			if = {
+				limit = {
+					CRD = {
+						has_country_leader = {
+							character = CRI_maul
+							ruling_only = yes
+						}
+					}
+				}
+				CRD = { retire_character = CRI_maul }
+			}
+			else = { MANDO_ruler_CRD_joins_KLV = yes }
+		}
+		MANDO_unite_KLV_CRD = yes
+		add_war_support = 0.05
+	}
+}
+country_event = {
+	id = klv_darksaber.22
+	title = klv_darksaber.22.t
+	desc = klv_darksaber.22.d
+	picture = GFX_report_event_generic_darksaber
+	is_triggered_only = yes
+
+	trigger = {
+		country_exists = GRG
+	}
+
+	option = {
+		name = klv_darksaber.22.a
+		hidden_effect = { MANDO_ruler_GRG_joins_KLV = yes }
+		MANDO_unite_KLV_GRG = yes
+		add_war_support = 0.05
+	}
+}
+country_event = {
+	id = klv_darksaber.23
+	title = klv_darksaber.23.t
+	desc = klv_darksaber.23.d
+	picture = GFX_report_event_generic_darksaber
+	is_triggered_only = yes
+
+	trigger = {
+		country_exists = KWN
+	}
+
+	option = {
+		name = klv_darksaber.23.a
+		hidden_effect = { MANDO_ruler_KWN_joins_KLV = yes }
+		MANDO_unite_KLV_KWN = yes
+		add_war_support = 0.05
+	}
+}
+country_event = {
+	id = klv_darksaber.24
+	title = klv_darksaber.24.t
+	desc = klv_darksaber.24.d
+	picture = GFX_report_event_generic_darksaber
+	is_triggered_only = yes
+
+	trigger = {
+		country_exists = MDP
+	}
+
+	option = {
+		name = klv_darksaber.24.a
+		MDP = {
+			add_stability = -0.15
+			add_war_support = -0.1
+			if = {
+				limit = { has_idea = vode_an }
+				remove_ideas = vode_an
+			}
+		}
+		custom_effect_tooltip = klv_darksaber_deserters_tt
+		hidden_effect = {
+			if = {
+				limit = { NOT = { has_template = "Protectorate Deserters" } }
+				division_template = {
+					name = "Protectorate Deserters"
+					regiments = {
+						infantry = { x = 0 y = 0 }
+						infantry = { x = 0 y = 1 }
+						infantry = { x = 0 y = 2 }
+						infantry = { x = 1 y = 0 }
+						infantry = { x = 1 y = 1 }
+						infantry = { x = 1 y = 2 }
+					}
+					support = {
+						recon = { x = 0 y = 0 }
+					}
+				}
+			}
+			capital_scope = {
+				create_unit = {
+					division = "name = \"Protectorate Deserters\" division_template = \"Protectorate Deserters\" start_experience_factor = 0.4 start_equipment_factor = 1.0"
+					owner = KLV
+					count = 3
+				}
+			}
+		}
+	}
+}
+
+# Bo-Katan perdeu, recusa e juramento de Krownest
+country_event = {
+	id = klv_darksaber.30
+	title = klv_darksaber.30.t
+	desc = klv_darksaber.30.d
+	picture = GFX_report_event_generic_darksaber2
+	is_triggered_only = yes
+
+	option = {
+		name = klv_darksaber.30.a
+	}
+}
+country_event = {
+	id = klv_darksaber.31
+	title = klv_darksaber.31.t
+	desc = klv_darksaber.31.d
+	picture = GFX_report_event_generic_darksaber
+	is_triggered_only = yes
+
+	option = {
+		name = klv_darksaber.31.a
+	}
+}
+country_event = {
+	id = klv_darksaber.32
+	title = klv_darksaber.32.t
+	desc = klv_darksaber.32.d
+	picture = GFX_report_event_generic_darksaber
+	is_triggered_only = yes
+
+	option = {
+		name = klv_darksaber.32.a
+	}
+}
+country_event = {
+	id = klv_darksaber.33
+	title = klv_darksaber.33.t
+	desc = klv_darksaber.33.d
+	picture = GFX_report_event_generic_darksaber
+	is_triggered_only = yes
+
+	option = {
+		name = klv_darksaber.33.a
+	}
+}
+
+# os Protectors decidem se seguem a Bo-Katan (5 dias depois de ela ter o sabre)
+country_event = {
+	id = klv_darksaber.40
+	title = klv_darksaber.40.t
+	desc = klv_darksaber.40.d
+	picture = GFX_report_event_generic_darksaber
+	is_triggered_only = yes
+
+	trigger = {
+		country_exists = KLV
+		is_subject = no
+		NOT = { has_global_flag = boba_leader }
+		KLV = {
+			has_country_flag = darksaber_secured
+			is_subject = no
+		}
+	}
+
+	option = {
+		name = klv_darksaber.40.a
+		hidden_effect = { MANDO_ruler_MND_joins_KLV = yes }
+		MANDO_unite_KLV_MND = yes
+		hidden_effect = { KLV = { country_event = { id = klv_darksaber.41 hours = 6 } } }
+		ai_chance = { base = 70 }
+	}
+
+	option = {
+		name = klv_darksaber.40.b
+		send_equipment = {
+			equipment = infantry_equipment
+			amount = 2000
+			target = KLV
+		}
+		if = {
+			limit = { NOT = { has_war_with = KLV } }
+			diplomatic_relation = {
+				country = KLV
+				relation = non_aggression_pact
+				active = yes
+			}
+		}
+		KLV = { country_event = { id = klv_darksaber.42 hours = 6 } }
+		ai_chance = { base = 20 }
+	}
+
+	option = {
+		name = klv_darksaber.40.c
+		add_political_power = 50
+		KLV = { country_event = { id = klv_darksaber.43 hours = 6 } }
+		ai_chance = { base = 10 }
+	}
+}
+country_event = {
+	id = klv_darksaber.41
+	title = klv_darksaber.41.t
+	desc = klv_darksaber.41.d
+	picture = GFX_report_event_mandalorian_warrior
+	is_triggered_only = yes
+
+	option = {
+		name = klv_darksaber.41.a
+	}
+}
+country_event = {
+	id = klv_darksaber.42
+	title = klv_darksaber.42.t
+	desc = klv_darksaber.42.d
+	picture = GFX_report_event_mandalorian_warrior
+	is_triggered_only = yes
+
+	option = {
+		name = klv_darksaber.42.a
+	}
+}
+country_event = {
+	id = klv_darksaber.43
+	title = klv_darksaber.43.t
+	desc = klv_darksaber.43.d
+	picture = GFX_report_event_mandalorian_warrior
+	is_triggered_only = yes
+
+	option = {
+		name = klv_darksaber.43.a
+	}
+}

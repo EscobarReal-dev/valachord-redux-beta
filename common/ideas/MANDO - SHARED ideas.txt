@@ -1,6 +1,21 @@
 ideas = {
 
 	country = {		
+		# so do governo imperial: sai quando a guerra civil e vencida
+		MDP_hated_viceroyalty = {
+			picture = mandalore_civil_war
+			allowed = { always = no }
+			allowed_civil_war = { always = no }
+			removal_cost = -1
+			modifier = {
+				conscription_factor = -0.15
+				stability_factor = -0.2
+				political_power_factor = -0.2
+				industrial_capacity_factory = -0.15
+				army_org_factor = -0.1
+				army_morale_factor = -0.1
+			}
+		}
 		mandalore_civil_war_scars = {
 		
 			name = mandalore_civil_war_scars

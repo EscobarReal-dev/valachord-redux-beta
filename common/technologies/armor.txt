@@ -1928,25 +1928,9 @@ technologies = {
 
 	super_heavy_tank = { #Maus
 
-		path = {
-			leads_to_tech = sp_armored_lc_high_impact_obliterator_cannon_tech
-			research_cost_coeff = 1
-		}
 
-		path = {
-			leads_to_tech = sp_armored_lc_naval_engine_conversion_tech
-			research_cost_coeff = 1
-		}
 
-		path = {
-			leads_to_tech = sp_armored_lc_transmission_improvements_tech
-			research_cost_coeff = 1
-		}
 
-		path = {
-			leads_to_tech = sp_armored_lc_specialized_field_manuals_tech
-			research_cost_coeff = 1
-		}
 
 		enable_equipments = {
 			super_heavy_tank_equipment_1
@@ -1956,17 +1940,6 @@ technologies = {
 			super_heavy_armor
 		}
 
-		on_research_complete = {
-			if = {
-				limit = {
-					has_dlc = "Gotterdammerung"
-				}
-				custom_effect_tooltip = {
-					localization_key = SP_UNLOCK_PROJECT
-					PROJECT = sp_land_land_cruiser
-				}
-			}
-		}
 
 		research_cost = 3
 		start_year = 1000

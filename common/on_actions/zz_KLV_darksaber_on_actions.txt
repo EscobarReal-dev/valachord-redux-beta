@@ -1,0 +1,24 @@
+on_actions = {
+	# a Bo-Katan tem o darksaber: os Protectors decidem se a seguem
+	on_daily_KLV = {
+		effect = {
+			if = {
+				limit = {
+					has_country_flag = darksaber_secured
+					NOT = { has_country_flag = KLV_protectors_asked }
+					NOT = { has_country_flag = mandalore_formed }
+					NOT = { has_global_flag = boba_leader }
+					is_subject = no
+					country_exists = MND
+					MND = { is_subject = no }
+					has_country_leader = {
+						character = KLV_bo_katan
+						ruling_only = yes
+					}
+				}
+				set_country_flag = KLV_protectors_asked
+				MND = { country_event = { id = klv_darksaber.40 days = 5 } }
+			}
+		}
+	}
+}

@@ -5,20 +5,18 @@ units = {
 		task_force = {
 			name = "Mandalore Squadron"
 			location = 1140
-			
 			ship = {
 				name = "Emperor's Hand"
-				definition = battleship
+				definition = battle_cruiser
 				pride_of_the_fleet = yes
 				equipment = {
-					ship_hull_heavy_2 = {
+					ship_hull_heavy_1 = {
 						amount = 1
 						owner = EMP
-						version_name = "Imperial Class"
+						version_name = "Victory I Class"
 					}
 				}
 			}
-			
 			ship = {
 				name = "Occupier"
 				definition = light_cruiser
@@ -32,23 +30,34 @@ units = {
 			}
 			ship = {
 				name = "Pacify"
-				definition = light_cruiser
+				definition = destroyer
 				equipment = {
-					ship_hull_cruiser_2 = {
+					ship_hull_light_2 = {
 						amount = 1
-						owner = EMP
-						version_name = "Arquitens Class"
+						owner = MDP
+						version_name = "Broadside Class"
 					}
 				}
 			}
 			ship = {
 				name = "Ubiquity"
-				definition = light_cruiser
+				definition = destroyer
 				equipment = {
-					ship_hull_cruiser_2 = {
+					ship_hull_light_2 = {
 						amount = 1
-						owner = EMP
-						version_name = "Arquitens Class"
+						owner = MDP
+						version_name = "Broadside Class"
+					}
+				}
+			}
+			ship = {
+				name = "Subjugation"
+				definition = destroyer
+				equipment = {
+					ship_hull_light_2 = {
+						amount = 1
+						owner = MDP
+						version_name = "Broadside Class"
 					}
 				}
 			}
@@ -80,27 +89,37 @@ units = {
 			}
 			ship = {
 				name = "Indifference"
-				definition = light_cruiser
+				definition = destroyer
 				equipment = {
-					ship_hull_cruiser_2 = {
+					ship_hull_light_2 = {
 						amount = 1
-						owner = EMP
-						version_name = "Arquitens Class"
+						owner = MDP
+						version_name = "Broadside Class"
 					}
 				}
 			}
 			ship = {
 				name = "Hourglass"
-				definition = light_cruiser
+				definition = destroyer
 				equipment = {
-					ship_hull_cruiser_2 = {
+					ship_hull_light_2 = {
 						amount = 1
-						owner = EMP
-						version_name = "Arquitens Class"
+						owner = MDP
+						version_name = "Broadside Class"
+					}
+				}
+			}
+			ship = {
+				name = "Compliance"
+				definition = destroyer
+				equipment = {
+					ship_hull_light_2 = {
+						amount = 1
+						owner = MDP
+						version_name = "Broadside Class"
 					}
 				}
 			}
 		}
 	}
 }
-

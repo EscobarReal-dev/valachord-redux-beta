@@ -1,0 +1,352 @@
+# a IA da Outer Rim manda voluntarios para qualquer governo imperial em guerra com um inimigo nao imperial
+# (Mon Cala fica em zz_mon_cala_volunteers.txt; durante a guerra de Mimban as tropas ficam para Mimban)
+ORA_volunteers_to_MDP = {
+	allowed = { original_tag = ORA }
+	enable = {
+		has_government = imperial
+		country_exists = MDP
+		MDP = {
+			has_government = imperial
+			any_enemy_country = { NOT = { has_government = imperial } }
+		}
+		NOT = { has_war_with = MDP }
+		NOT = { has_war_with = MIM }
+	}
+	abort_when_not_enabled = yes
+
+	ai_strategy = {
+		type = send_volunteers_desire
+		id = MDP
+		value = 400
+	}
+	ai_strategy = {
+		type = support
+		id = MDP
+		value = 200
+	}
+}
+ORA_volunteers_to_RYE = {
+	allowed = { original_tag = ORA }
+	enable = {
+		has_government = imperial
+		country_exists = RYE
+		RYE = {
+			has_government = imperial
+			any_enemy_country = { NOT = { has_government = imperial } }
+		}
+		NOT = { has_war_with = RYE }
+		NOT = { has_war_with = MIM }
+	}
+	abort_when_not_enabled = yes
+
+	ai_strategy = {
+		type = send_volunteers_desire
+		id = RYE
+		value = 400
+	}
+	ai_strategy = {
+		type = support
+		id = RYE
+		value = 200
+	}
+}
+ORA_volunteers_to_LOT = {
+	allowed = { original_tag = ORA }
+	enable = {
+		has_government = imperial
+		country_exists = LOT
+		LOT = {
+			has_government = imperial
+			any_enemy_country = { NOT = { has_government = imperial } }
+		}
+		NOT = { has_war_with = LOT }
+		NOT = { has_war_with = MIM }
+	}
+	abort_when_not_enabled = yes
+
+	ai_strategy = {
+		type = send_volunteers_desire
+		id = LOT
+		value = 400
+	}
+	ai_strategy = {
+		type = support
+		id = LOT
+		value = 200
+	}
+}
+ORA_volunteers_to_KAE = {
+	allowed = { original_tag = ORA }
+	enable = {
+		has_government = imperial
+		country_exists = KAE
+		KAE = {
+			has_government = imperial
+			any_enemy_country = { NOT = { has_government = imperial } }
+		}
+		NOT = { has_war_with = KAE }
+		NOT = { has_war_with = MIM }
+	}
+	abort_when_not_enabled = yes
+
+	ai_strategy = {
+		type = send_volunteers_desire
+		id = KAE
+		value = 400
+	}
+	ai_strategy = {
+		type = support
+		id = KAE
+		value = 200
+	}
+}
+ORA_volunteers_to_KAM = {
+	allowed = { original_tag = ORA }
+	enable = {
+		has_government = imperial
+		country_exists = KAM
+		KAM = {
+			has_government = imperial
+			any_enemy_country = { NOT = { has_government = imperial } }
+		}
+		NOT = { has_war_with = KAM }
+		NOT = { has_war_with = MIM }
+	}
+	abort_when_not_enabled = yes
+
+	ai_strategy = {
+		type = send_volunteers_desire
+		id = KAM
+		value = 400
+	}
+	ai_strategy = {
+		type = support
+		id = KAM
+		value = 200
+	}
+}
+ORA_volunteers_to_SCA = {
+	allowed = { original_tag = ORA }
+	enable = {
+		has_government = imperial
+		country_exists = SCA
+		SCA = {
+			has_government = imperial
+			any_enemy_country = { NOT = { has_government = imperial } }
+		}
+		NOT = { has_war_with = SCA }
+		NOT = { has_war_with = MIM }
+	}
+	abort_when_not_enabled = yes
+
+	ai_strategy = {
+		type = send_volunteers_desire
+		id = SCA
+		value = 400
+	}
+	ai_strategy = {
+		type = support
+		id = SCA
+		value = 200
+	}
+}
+ORA_volunteers_to_SUL = {
+	allowed = { original_tag = ORA }
+	enable = {
+		has_government = imperial
+		country_exists = SUL
+		SUL = {
+			has_government = imperial
+			any_enemy_country = { NOT = { has_government = imperial } }
+		}
+		NOT = { has_war_with = SUL }
+		NOT = { has_war_with = MIM }
+	}
+	abort_when_not_enabled = yes
+
+	ai_strategy = {
+		type = send_volunteers_desire
+		id = SUL
+		value = 400
+	}
+	ai_strategy = {
+		type = support
+		id = SUL
+		value = 200
+	}
+}
+ORA_volunteers_to_FED = {
+	allowed = { original_tag = ORA }
+	enable = {
+		has_government = imperial
+		country_exists = FED
+		FED = {
+			has_government = imperial
+			any_enemy_country = { NOT = { has_government = imperial } }
+		}
+		NOT = { has_war_with = FED }
+		NOT = { has_war_with = MIM }
+	}
+	abort_when_not_enabled = yes
+
+	ai_strategy = {
+		type = send_volunteers_desire
+		id = FED
+		value = 400
+	}
+	ai_strategy = {
+		type = support
+		id = FED
+		value = 200
+	}
+}
+ORA_volunteers_to_NAB = {
+	allowed = { original_tag = ORA }
+	enable = {
+		has_government = imperial
+		country_exists = NAB
+		NAB = {
+			has_government = imperial
+			any_enemy_country = { NOT = { has_government = imperial } }
+		}
+		NOT = { has_war_with = NAB }
+		NOT = { has_war_with = MIM }
+	}
+	abort_when_not_enabled = yes
+
+	ai_strategy = {
+		type = send_volunteers_desire
+		id = NAB
+		value = 400
+	}
+	ai_strategy = {
+		type = support
+		id = NAB
+		value = 200
+	}
+}
+ORA_volunteers_to_WIL = {
+	allowed = { original_tag = ORA }
+	enable = {
+		has_government = imperial
+		country_exists = WIL
+		WIL = {
+			has_government = imperial
+			any_enemy_country = { NOT = { has_government = imperial } }
+		}
+		NOT = { has_war_with = WIL }
+		NOT = { has_war_with = MIM }
+	}
+	abort_when_not_enabled = yes
+
+	ai_strategy = {
+		type = send_volunteers_desire
+		id = WIL
+		value = 400
+	}
+	ai_strategy = {
+		type = support
+		id = WIL
+		value = 200
+	}
+}
+ORA_volunteers_to_JAB = {
+	allowed = { original_tag = ORA }
+	enable = {
+		has_government = imperial
+		country_exists = JAB
+		JAB = {
+			has_government = imperial
+			any_enemy_country = { NOT = { has_government = imperial } }
+		}
+		NOT = { has_war_with = JAB }
+		NOT = { has_war_with = MIM }
+	}
+	abort_when_not_enabled = yes
+
+	ai_strategy = {
+		type = send_volunteers_desire
+		id = JAB
+		value = 400
+	}
+	ai_strategy = {
+		type = support
+		id = JAB
+		value = 200
+	}
+}
+ORA_volunteers_to_MUN = {
+	allowed = { original_tag = ORA }
+	enable = {
+		has_government = imperial
+		country_exists = MUN
+		MUN = {
+			has_government = imperial
+			any_enemy_country = { NOT = { has_government = imperial } }
+		}
+		NOT = { has_war_with = MUN }
+		NOT = { has_war_with = MIM }
+	}
+	abort_when_not_enabled = yes
+
+	ai_strategy = {
+		type = send_volunteers_desire
+		id = MUN
+		value = 400
+	}
+	ai_strategy = {
+		type = support
+		id = MUN
+		value = 200
+	}
+}
+ORA_volunteers_to_VIE = {
+	allowed = { original_tag = ORA }
+	enable = {
+		has_government = imperial
+		country_exists = VIE
+		VIE = {
+			has_government = imperial
+			any_enemy_country = { NOT = { has_government = imperial } }
+		}
+		NOT = { has_war_with = VIE }
+		NOT = { has_war_with = MIM }
+	}
+	abort_when_not_enabled = yes
+
+	ai_strategy = {
+		type = send_volunteers_desire
+		id = VIE
+		value = 400
+	}
+	ai_strategy = {
+		type = support
+		id = VIE
+		value = 200
+	}
+}
+ORA_volunteers_to_EMP = {
+	allowed = { original_tag = ORA }
+	enable = {
+		has_government = imperial
+		country_exists = EMP
+		EMP = {
+			has_government = imperial
+			any_enemy_country = { NOT = { has_government = imperial } }
+		}
+		NOT = { has_war_with = EMP }
+		NOT = { has_war_with = MIM }
+	}
+	abort_when_not_enabled = yes
+
+	ai_strategy = {
+		type = send_volunteers_desire
+		id = EMP
+		value = 400
+	}
+	ai_strategy = {
+		type = support
+		id = EMP
+		value = 200
+	}
+}

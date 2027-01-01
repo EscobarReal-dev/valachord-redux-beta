@@ -1,5 +1,46 @@
 air_wings = {
-	"Emperor's Hand" = {
-		small_plane_airframe_1 = { owner = "MDP" version_name = "TIE Fighter" amount = 100 }
+	118 = {
+		small_plane_airframe_1 =  {
+			owner = "MDP" version_name = "TIE Fighter"
+			amount = 100
+		}
+		name = "Sundari Guard Wing"
+		small_plane_airframe_1 =  {
+			owner = "MDP" version_name = "TIE Fighter"
+			amount = 100
+		}
+		name = "Viceroy Wing"
+		small_plane_airframe_1 =  {
+			owner = "MDP" version_name = "TIE Fighter"
+			amount = 100
+		}
+		name = "Saxon Wing"
+		small_plane_airframe_1 =  {
+			owner = "MDP" version_name = "TIE Fighter"
+			amount = 100
+		}
+		name = "Supercommando Wing"
+	}
+	120 = {
+		small_plane_airframe_1 =  {
+			owner = "MDP" version_name = "TIE Fighter"
+			amount = 100
+		}
+		name = "Keldabe Garrison Wing"
+		small_plane_airframe_1 =  {
+			owner = "MDP" version_name = "TIE Fighter"
+			amount = 100
+		}
+		name = "Occupation Wing"
+		small_plane_airframe_1 =  {
+			owner = "MDP" version_name = "TIE Fighter"
+			amount = 100
+		}
+		name = "Subjugator Wing"
+		small_plane_airframe_1 =  {
+			owner = "MDP" version_name = "TIE Fighter"
+			amount = 100
+		}
+		name = "Beskar Wing"
 	}
 }

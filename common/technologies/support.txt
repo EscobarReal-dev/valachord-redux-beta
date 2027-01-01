@@ -461,10 +461,6 @@ technologies = {
 			research_cost_coeff = 1
 		}
 
-		path = {
-			leads_to_tech = sp_helicopter_artillery_observers_tech
-			research_cost_coeff = 1
-		}
 
 		research_cost = 1.25
 		start_year = 995
@@ -1071,10 +1067,6 @@ technologies = {
 			research_cost_coeff = 1
 		}
 
-		path = {
-			leads_to_tech = sp_helicopter_med_evac_tech
-			research_cost_coeff = 1
-		}
 
 		dependencies = {
 			motorised_infantry = 1
@@ -1340,10 +1332,6 @@ technologies = {
 			research_cost_coeff = 1
 		}
 
-		path = {
-			leads_to_tech = sp_helicopter_transport_pods_tech
-			research_cost_coeff = 1
-		}
 
 		dependencies = {
 			motorised_infantry = 1
@@ -2087,20 +2075,12 @@ technologies = {
 			 has_dlc = "Gotterdammerung"
 		}
 
-		allow = {
-	 		ROOT = {
-				#is_special_project_completed = sp:sp_air_helicopter
-			}
-		}
+		allow = { always = no }
 
 		is_special_project_tech = yes
 
 		research_cost = 2.0
 		start_year = 997
-		folder = {
-			name = support_folder
-			position = { x = 12 y = @997 }
-		}
 
 		categories = {
 			support_tech
@@ -2132,11 +2112,7 @@ technologies = {
 			 has_dlc = "Gotterdammerung"
 		}
 
-		allow = {
-	 		ROOT = {
-				#is_special_project_completed = sp:sp_air_helicopter
-			}
-		}
+		allow = { always = no }
 
 		is_special_project_tech = yes
 
@@ -2146,10 +2122,6 @@ technologies = {
 
 		research_cost = 2.0
 		start_year = 997
-		folder = {
-			name = support_folder
-			position = { x = 3 y = @997 }
-		}
 
 		categories = {
 			support_tech
@@ -2182,20 +2154,12 @@ technologies = {
 			 has_dlc = "Gotterdammerung"
 		}
 
-		allow = {
-	 		ROOT = {
-				#is_special_project_completed = sp:sp_air_helicopter
-			}
-		}
+		allow = { always = no }
 
 		is_special_project_tech = yes
 
 		research_cost = 2.0
 		start_year = 997
-		folder = {
-			name = support_folder
-			position = { x = 10 y = @997 }
-		}
 
 		categories = {
 			support_tech

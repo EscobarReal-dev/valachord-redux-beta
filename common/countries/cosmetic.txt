@@ -142,3 +142,7 @@ ORA_PENTASTAR = {
 	color = rgb { 58 84 140 }
 	color_ui = rgb { 58 84 140 }
 }
+CRD_shadow_syndicate = {
+	color = rgb { 168 31 34 }
+	color_ui = rgb { 168 31 34 }
+}

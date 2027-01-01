@@ -1,0 +1,29 @@
+ideas = {
+	country = {
+		# unioes de Kast e Gargon (events\zz_crd_grg_union.txt)
+		GRG_heirs_of_the_crusaders = {
+			allowed = { always = no }
+			allowed_civil_war = { always = no }
+			removal_cost = -1
+			picture = spirit_of_crusade
+			modifier = {
+				conscription = 0.02
+				army_attack_factor = 0.1
+				army_morale_factor = 0.1
+				special_forces_cap = 0.25
+			}
+		}
+		CRD_shadow_syndicate_spirit = {
+			allowed = { always = no }
+			allowed_civil_war = { always = no }
+			removal_cost = -1
+			picture = mauls_shadow
+			modifier = {
+				conscription = 0.02
+				industrial_capacity_factory = 0.1
+				political_power_factor = 0.15
+				breakthrough_factor = 0.1
+			}
+		}
+	}
+}

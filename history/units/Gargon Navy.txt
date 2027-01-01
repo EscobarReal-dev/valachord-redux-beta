@@ -3,6 +3,65 @@ units = {
 		name = "Gargon Spice Flotilla"
 		naval_base = 13126 # Bilbousa
 		task_force = {
+			name = "Bilbousa Squadron"
+			location = 13126
+			ship = {
+				name = "Bilbousa Fortune"
+				definition = heavy_cruiser
+				equipment = {
+					ship_hull_cruiser_2 = {
+						amount = 1
+						owner = GRG
+						version_name = "Dreadnought Class"
+					}
+				}
+			}
+			ship = {
+				name = "Crusader's Ghost"
+				definition = light_cruiser
+				equipment = {
+					ship_hull_cruiser_1 = {
+						amount = 1
+						owner = GRG
+						version_name = "Kiltirin Class"
+					}
+				}
+			}
+			ship = {
+				name = "Spice Runner"
+				definition = destroyer
+				equipment = {
+					ship_hull_light_1 = {
+						amount = 1
+						owner = GRG
+						version_name = "Crusader Class"
+					}
+				}
+			}
+			ship = {
+				name = "Phobium Edge"
+				definition = destroyer
+				equipment = {
+					ship_hull_light_1 = {
+						amount = 1
+						owner = GRG
+						version_name = "Crusader Class"
+					}
+				}
+			}
+			ship = {
+				name = "Bent Credit"
+				definition = destroyer
+				equipment = {
+					ship_hull_light_1 = {
+						amount = 1
+						owner = GRG
+						version_name = "Crusader Class"
+					}
+				}
+			}
+		}
+		task_force = {
 			name = "Dustrunner Group"
 			location = 13126
 			

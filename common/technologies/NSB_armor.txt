@@ -278,9 +278,6 @@ technologies = {
 			}
 		}
 
-		on_research_complete = {
-			
-		}
 
 		categories = {
 			armor
@@ -555,9 +552,6 @@ technologies = {
 			position = { x = 2 y = @999 }
 		}
 
-		on_research_complete = {
-			
-		}
 
 		ai_will_do = {
 			factor = 3
@@ -614,9 +608,6 @@ technologies = {
 			position = { x = 2 y = @1002 }
 		}
 
-		on_research_complete = {
-		
-		}
 
 		ai_will_do = {
 			factor = 1
@@ -802,9 +793,6 @@ technologies = {
 			position = { x = 5 y = @999 }
 		}
 
-		on_research_complete = {
-		
-		}
 
 		ai_will_do = {
 			factor = 0.8
@@ -856,9 +844,6 @@ technologies = {
 			position = { x = 5 y = @1002 }
 		}
 
-		on_research_complete = {
-			
-		}
 
 		ai_will_do = {
 			factor = 0.8
@@ -912,37 +897,10 @@ technologies = {
 			position = { x = 9 y = @1000 }
 		}
 
-		path = {
-			leads_to_tech = sp_armored_lc_high_impact_obliterator_cannon_tech
-			research_cost_coeff = 1
-		}
 
-		path = {
-			leads_to_tech = sp_armored_lc_naval_engine_conversion_tech
-			research_cost_coeff = 1
-		}
 
-		path = {
-			leads_to_tech = sp_armored_lc_transmission_improvements_tech
-			research_cost_coeff = 1
-		}
 
-		path = {
-			leads_to_tech = sp_armored_lc_specialized_field_manuals_tech
-			research_cost_coeff = 1
-		}
 
-		on_research_complete = {
-			if = {
-				limit = {
-					has_dlc = "Gotterdammerung"
-				}
-				custom_effect_tooltip = {
-					localization_key = SP_UNLOCK_PROJECT
-					PROJECT = sp_land_land_cruiser
-				}
-			}
-		}
 
 		ai_will_do = {
 			base = 0
@@ -1424,9 +1382,6 @@ technologies = {
 		path = {
 		}
 
-		on_research_complete = {
-
-		}
 
 		show_effect_as_desc = no
 
@@ -1564,16 +1519,8 @@ technologies = {
 			 has_dlc = "Gotterdammerung"
 		}
 
-		allow = {
-			ROOT = {
-				#is_special_project_completed = sp:sp_land_land_cruiser
-			}
-		}
+		allow = { always = no }
 
-		path = {
-			leads_to_tech = sp_armored_lc_weapon_fire_control_tech
-			research_cost_coeff = 1
-		}
 
 		is_special_project_tech = yes
 
@@ -1590,15 +1537,7 @@ technologies = {
 		research_cost = 1
 		start_year = 1002
 
-		folder = {
-			name = nsb_armour_folder
-			position = { x = 7 y = @1002 }
-		}
 
-		folder = {
-			name = armour_folder
-			position = { x = 7 y = @1002 }
-		}
 
 		show_effect_as_desc = yes
 		ai_will_do = {
@@ -1638,16 +1577,8 @@ technologies = {
 			 has_dlc = "Gotterdammerung"
 		}
 
-		allow = {
-			ROOT = {
-				#is_special_project_completed = sp:sp_land_land_cruiser
-			}
-		}
+		allow = { always = no }
 
-		path = {
-			leads_to_tech = sp_armored_lc_weapon_fire_control_tech
-			research_cost_coeff = 1
-		}
 
 		is_special_project_tech = yes
 
@@ -1684,15 +1615,7 @@ technologies = {
 		research_cost = 1
 		start_year = 1002
 
-		folder = {
-			name = nsb_armour_folder
-			position = { x = 9 y = @1002 }
-		}
 
-		folder = {
-			name = armour_folder
-			position = { x = 9 y = @1002 }
-		}
 
 		show_effect_as_desc = yes
 		ai_will_do = {
@@ -1732,16 +1655,8 @@ technologies = {
 			 has_dlc = "Gotterdammerung"
 		}
 
-		allow = {
-			ROOT = {
-				#is_special_project_completed = sp:sp_land_land_cruiser
-			}
-		}
+		allow = { always = no }
 
-		path = {
-			leads_to_tech = sp_armored_lc_weapon_fire_control_tech
-			research_cost_coeff = 1
-		}
 
 		is_special_project_tech = yes
 
@@ -1754,15 +1669,7 @@ technologies = {
 		research_cost = 1
 		start_year = 1002
 
-		folder = {
-			name = nsb_armour_folder
-			position = { x = 11 y = @1002 }
-		}
 
-		folder = {
-			name = armour_folder
-			position = { x = 11 y = @1002 }
-		}
 
 		show_effect_as_desc = yes
 		ai_will_do = {
@@ -1802,11 +1709,7 @@ technologies = {
 			 has_dlc = "Gotterdammerung"
 		}
 
-		allow = {
-			ROOT = {
-				#is_special_project_completed = sp:sp_land_land_cruiser
-			}
-		}
+		allow = { always = no }
 
 		is_special_project_tech = yes
 
@@ -1818,15 +1721,7 @@ technologies = {
 		research_cost = 1
 		start_year = 1004
 
-		folder = {
-			name = nsb_armour_folder
-			position = { x = 9 y = @1004 }
-		}
 
-		folder = {
-			name = armour_folder
-			position = { x = 9 y = @1004 }
-		}
 
 		show_effect_as_desc = yes
 		ai_will_do = {
@@ -1866,21 +1761,13 @@ technologies = {
 			 has_dlc = "Gotterdammerung"
 		}
 
-		allow = {
-			ROOT = {
-				#is_special_project_completed = sp:sp_land_land_cruiser
-			}
-		}
+		allow = { always = no }
 
 		is_special_project_tech = yes
 
 		research_cost = 1
 		start_year = 1002
 
-		folder = {
-			name = nsb_armour_folder
-			position = { x = 13 y = @1002 }
-		}
 
 		enable_equipment_modules = {
 			lc_high_impact_obliterator_cannon

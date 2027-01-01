@@ -1495,6 +1495,11 @@ equipments = {
 		}
 
 		module_count_limit = {
+			module = drop_tanks_medium
+			count < 2
+		}
+
+		module_count_limit = {
 			module = fixed_explosive_charge
 			count < 2
 		}

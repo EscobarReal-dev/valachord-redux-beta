@@ -849,6 +849,16 @@ DIPLOMACY_SEND_VOLUNTEERS_ENABLE_TRIGGER = {
 			always = no
 		}
 	}
+	# modo historico: a IA rebelde nao manda voluntarios para Mimban (o jogador pode)
+	else_if = {
+		limit = {
+			is_historical_focus_on = yes
+			is_ai = yes
+			NOT = { has_government = imperial }
+			FROM = { original_tag = MIM }
+		}
+		always = no
+	}
 	else_if = {
 		limit = {
 			has_game_rule = {

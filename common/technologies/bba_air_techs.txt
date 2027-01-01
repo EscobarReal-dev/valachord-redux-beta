@@ -236,12 +236,6 @@ technologies = {
 			leads_to_tech = advanced_small_airframe
 			research_cost_coeff = 1
 		}
-		on_research_complete = {
-			custom_effect_tooltip = {
-				localization_key = SP_UNLOCK_PROJECT
-				PROJECT = sp_air_jet_engine	
-			}
-		}				
 
 		research_cost = 2
 		start_year = 999
@@ -549,12 +543,6 @@ technologies = {
 			leads_to_tech = advanced_medium_airframe
 			research_cost_coeff = 1
 		}
-		on_research_complete = {
-			custom_effect_tooltip = {
-				localization_key = SP_UNLOCK_PROJECT
-				PROJECT = sp_air_jet_engine	
-			}
-		}		
 		research_cost = 2
 		start_year = 999
 		folder = {
@@ -611,12 +599,6 @@ technologies = {
 		path = {
 			leads_to_tech = modern_medium_airframe
 			research_cost_coeff = 1
-		}
-		on_research_complete = {
-			custom_effect_tooltip = {
-				localization_key = SP_UNLOCK_PROJECT
-				PROJECT = sp_air_axial_jet_engine	
-			}
 		}
 		research_cost = 2
 		start_year = 1003
@@ -776,19 +758,6 @@ technologies = {
 	
 	improved_large_airframe = {
 
-		on_research_complete = {
-			if = {
-				limit = { has_dlc = "Gotterdammerung"}
-				custom_effect_tooltip = {
-					localization_key = SP_UNLOCK_PROJECT
-					PROJECT = sp_air_intercontinental_bomber	
-				}
-				custom_effect_tooltip = {
-					localization_key = SP_UNLOCK_PROJECT
-					PROJECT = sp_air_mothership_aircraft	
-				}						
-			}
-		}
 		enable_equipments = {
 			large_plane_airframe_2
 			large_plane_maritime_patrol_plane_airframe_2
@@ -908,7 +877,7 @@ technologies = {
 		}
 			
 		research_cost = 1
-		start_year = 1922
+		start_year = 992
 
 		folder = {
 			name = bba_air_techs_folder
@@ -959,16 +928,6 @@ technologies = {
 			heavy_bomb_locks
 		}
 
-		on_research_complete = { 
-			custom_effect_tooltip = {
-				localization_key = SP_UNLOCK_PROJECT
-				PROJECT = sp_air_bouncing_bomb
-			}
-			custom_effect_tooltip = {
-				localization_key = SP_UNLOCK_PROJECT
-				PROJECT = sp_air_earthshaker_bomb	
-			}
-		}
 			
 		research_cost = 1
 		start_year = 999
@@ -1044,7 +1003,7 @@ technologies = {
 		}
 		
 		research_cost = 1
-		start_year = 1922
+		start_year = 992
 
 		folder = {
 			name = bba_air_techs_folder
@@ -1560,12 +1519,6 @@ technologies = {
 			engine_2_4x
 			engine_2_6x	
 		}
-		on_research_complete = {
-			custom_effect_tooltip = {
-				localization_key = SP_UNLOCK_PROJECT
-				PROJECT = sp_air_jet_engine	
-			}
-		}		
 		research_cost = 1
 		start_year = 995
 
@@ -1626,12 +1579,6 @@ technologies = {
 			engine_3_4x
 			engine_3_6x	
 		}
-		on_research_complete = {
-			custom_effect_tooltip = {
-				localization_key = SP_UNLOCK_PROJECT
-				PROJECT = sp_air_axial_jet_engine	
-			}
-		}		
 		research_cost = 1.5
 		start_year = 999
 
@@ -1701,10 +1648,6 @@ technologies = {
 			position = { x = 0 y = 8 }
 		}
 
-		path = {
-			leads_to_tech = sp_centrifugal_jet_tech
-			research_cost_coeff = 1
-		}
 
 		categories = {
 			air_equipment
@@ -1751,6 +1694,7 @@ technologies = {
 			fuel_tanks_medium
 			fuel_tanks_large
 			drop_tanks
+			drop_tanks_medium
 		}
 		
 		research_cost = 1
@@ -1869,26 +1813,14 @@ technologies = {
 			has_dlc = "Gotterdammerung"
 		}
 		
-		allow = {
-			ROOT = {
-				#is_special_project_completed = sp:sp_air_jet_engine
-			} 
-		}
+		allow = { always = no }
 
 		is_special_project_tech = yes
 
 		research_cost = 2
 		start_year = 1004
 		
-		folder = {
-			name = bba_air_techs_folder
-			position = { x = 0 y = 12 }
-		}
 
-		folder = {
-			name = air_techs_folder
-			position = { x = 4 y = 12 }
-		}
 		
 		categories = {
 			jet_technology

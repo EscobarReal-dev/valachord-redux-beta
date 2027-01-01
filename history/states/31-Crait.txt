@@ -10,6 +10,9 @@ state={
 		buildings = {
 			infrastructure = 1
 			air_base = 4
+			754 = {
+				land_facility = 1
+			}
 			1596 = {
 				naval_base = 1
 			}

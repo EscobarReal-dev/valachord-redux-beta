@@ -46,7 +46,7 @@ ideas = {
 			modifier = {
 				# e porcentagem: -100% = minimo de 0 divisoes
 				send_volunteer_divisions_required = -1
-				send_volunteer_size = 1
+				send_volunteer_size = 3
 			}
 		}
 		ORA_non_intervention = {

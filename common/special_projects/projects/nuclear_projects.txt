@@ -5,9 +5,7 @@ sp_nuclear_reactor = {
 
 	project_tags = sp_tag_nuclear_power
 
-	allowed = {
-		
-	}
+	allowed = { always = no } # nao combina com Star Wars
 	available = { 
 		FROM = { has_tech = atomic_research }
 	}
@@ -279,9 +277,7 @@ sp_commercial_nuclear_reactor = {
 			ROOT = { original_tag = USA }
 		}
 	}
-	allowed = {
-		has_dlc = "Gotterdammerung"
-	}
+	allowed = { always = no } # nao combina com Star Wars
 	available = { 
 		FROM = {
 			has_tech = construction4
@@ -423,9 +419,7 @@ sp_nuclear_engines = {
 	special_project_parent = {
 		sp_commercial_nuclear_reactor
 	}
-	allowed = {
-		has_dlc = "Gotterdammerung"
-	}
+	allowed = { always = no } # nao combina com Star Wars
 	available = { 
 		
 	}
@@ -478,9 +472,7 @@ sp_nuclear_bomb = {
 	special_project_parent = {
 		sp_nuclear_reactor
 	}
-	allowed = {
-		
-	}
+	allowed = { always = no } # nao combina com Star Wars
 	available = { 
 		
 	}
@@ -716,9 +708,7 @@ sp_thermo_nuclear_bomb = {
 	special_project_parent = {
 		sp_nuclear_bomb
 	}
-	allowed = {
-		has_dlc = "Gotterdammerung"
-	}
+	allowed = { always = no } # nao combina com Star Wars
 	available = { 
 		
 	}
@@ -819,9 +809,7 @@ sp_nuclear_warheads = {
 		# Country must have Medium range ballistic missiles to be able to start this project
 		sp_rockets_medium_range_ballistic_missile
 	}
-	allowed = {
-		has_dlc = "Gotterdammerung"
-	}
+	allowed = { always = no } # nao combina com Star Wars
 	available = {
 	}
 	

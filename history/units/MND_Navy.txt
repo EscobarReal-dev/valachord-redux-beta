@@ -1,0 +1,87 @@
+units = {
+	fleet = {
+		name = "Protectors' Fleet"
+		naval_base = 1205
+		task_force = {
+			name = "Concord Dawn Squadron"
+			location = 1205
+			ship = {
+				name = "Concord Dawn's Shield"
+				definition = heavy_cruiser
+				equipment = {
+					ship_hull_cruiser_2 = {
+						amount = 1
+						owner = MND
+						version_name = "Dreadnought Class"
+					}
+				}
+			}
+			ship = {
+				name = "Skull Guard"
+				definition = light_cruiser
+				equipment = {
+					ship_hull_cruiser_1 = {
+						amount = 1
+						owner = MND
+						version_name = "Kiltirin Class"
+					}
+				}
+			}
+			ship = {
+				name = "Journeyman"
+				definition = light_cruiser
+				equipment = {
+					ship_hull_cruiser_1 = {
+						amount = 1
+						owner = MND
+						version_name = "Kiltirin Class"
+					}
+				}
+			}
+			ship = {
+				name = "Fenn's Watch"
+				definition = destroyer
+				equipment = {
+					ship_hull_light_1 = {
+						amount = 1
+						owner = MND
+						version_name = "Crusader Class"
+					}
+				}
+			}
+			ship = {
+				name = "Protector's Vow"
+				definition = destroyer
+				equipment = {
+					ship_hull_light_1 = {
+						amount = 1
+						owner = MND
+						version_name = "Crusader Class"
+					}
+				}
+			}
+			ship = {
+				name = "Shysa's Luck"
+				definition = destroyer
+				equipment = {
+					ship_hull_light_1 = {
+						amount = 1
+						owner = MND
+						version_name = "Crusader Class"
+					}
+				}
+			}
+			ship = {
+				name = "Broken Moon"
+				definition = destroyer
+				equipment = {
+					ship_hull_light_1 = {
+						amount = 1
+						owner = MND
+						version_name = "Crusader Class"
+					}
+				}
+			}
+		}
+	}
+}

@@ -16,6 +16,7 @@ state={
 			1311 = {
 				naval_base = 3
 				coastal_bunker = 2 
+				air_facility = 1
 			}
 			238 = {
 				naval_base = 2

@@ -36,7 +36,10 @@ phantom_menace = {
 	}
 
 	happened = {
-         has_cosmetic_tag = CRD_maul_watch
+         OR = {
+             has_cosmetic_tag = CRD_maul_watch
+             has_cosmetic_tag = CRD_shadow_syndicate
+         }
          has_country_flag = mandalore_formed
          has_country_leader = {
                character = CRI_maul

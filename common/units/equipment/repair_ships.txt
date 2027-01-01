@@ -1,7 +1,7 @@
 equipments = {
 
 	repair_ship_hull = {
-		year = 1936
+		year = 995
 
 		can_be_produced = {
 			if = {
@@ -65,7 +65,7 @@ equipments = {
 
 	repair_ship_1 = {
 		abbreviation = "ZZZ"
-		year = 1936
+		year = 995
 		archetype = repair_ship_hull
 		priority = 2000
 		model = repair_ship
@@ -82,7 +82,7 @@ equipments = {
 	
 	repair_ship_2 = {
 		abbreviation = "ZZZ"
-		year = 1936
+		year = 995
 		parent = repair_ship_1
 		archetype = repair_ship_hull
 		priority = 2000

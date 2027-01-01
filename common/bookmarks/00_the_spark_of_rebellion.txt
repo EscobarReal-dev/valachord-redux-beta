@@ -58,6 +58,7 @@ bookmarks = {
 			}
 			ideas = {
 				mandalore_civil_war_scars
+				MDP_hated_viceroyalty
 				vode_an
 			}
 			history = "MDP_SPARK_OF_REBELLION_DESC"

@@ -15,6 +15,26 @@ air_wings = {
 			amount = 10
 		}
 		name = "Watch Squadron"
+		heavy_fighter_equipment_2 =  {
+			owner = "CRD"
+			amount = 100
+		}
+		name = "Horned Wing"
+		heavy_fighter_equipment_2 =  {
+			owner = "CRD"
+			amount = 100
+		}
+		name = "Concordia Wing"
+		heavy_fighter_equipment_2 =  {
+			owner = "CRD"
+			amount = 100
+		}
+		name = "Death Watch Wing"
+		heavy_fighter_equipment_2 =  {
+			owner = "CRD"
+			amount = 100
+		}
+		name = "Crimson Wing"
 	}
 }
 instant_effect = {
