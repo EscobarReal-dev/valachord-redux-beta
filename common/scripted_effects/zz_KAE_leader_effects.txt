@@ -72,3 +72,15 @@ KAE_install_ronko_bist = {
 		}
 	}
 }
+
+# o acidente de caca: Ronko Bist assume e o Tolruck sai de cena
+KAE_hunting_accident = {
+	KAE_install_ronko_bist = yes
+	set_country_flag = KAE_tolruck_dead
+	# sem ele, o evento da cacada particular nao tem mais sentido
+	set_country_flag = KAE_court_7_done
+	if = {
+		limit = { has_character = KAE_lozen_tolruck }
+		retire_character = KAE_lozen_tolruck
+	}
+}

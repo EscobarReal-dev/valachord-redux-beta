@@ -1334,7 +1334,13 @@ focus_tree = {
 			custom_effect_tooltip = KAE_chieftain_tt
 			hidden_effect = {
 				set_country_flag = KAE_no_trandoshan_limit
-				KAE_install_ronko_bist = yes
+				if = {
+					limit = { has_country_leader = { name = "Lozen Tolruck" ruling_only = yes } }
+					# o Ronko Bist toma posse no evento A Hunting Accident
+					set_country_flag = KAE_hunting_accident_coming
+					country_event = { id = kae_court.14 days = 3 }
+				}
+				else = { KAE_install_ronko_bist = yes }
 				KAE_update_division_limits = yes
 			}
 			add_ideas = KAE_chieftains_call

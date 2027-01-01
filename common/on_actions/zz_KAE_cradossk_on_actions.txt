@@ -67,6 +67,7 @@ on_actions = {
 				limit = {
 					has_completed_focus = KAE_a_chieftain_in_kachirho
 					NOT = { has_country_flag = KAE_ronko_bist_ok }
+					NOT = { has_country_flag = KAE_hunting_accident_coming }
 				}
 				KAE_install_ronko_bist = yes
 			}
