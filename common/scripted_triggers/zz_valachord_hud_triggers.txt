@@ -1,0 +1,122 @@
+# Qual barra de cima cada pais usa (so estetica).
+# Mandalorianos: vale primeiro o nome ganho na campanha, depois o pais. Os outros: republicanos e radicais = rebelde, resto = imperial.
+valachord_hud_m_nome = {
+	OR = {
+		has_cosmetic_tag = MND_shysa
+		has_cosmetic_tag = GRG_notimo_legion
+		has_cosmetic_tag = GRG_clan_beroya
+		has_cosmetic_tag = CRD_rook_watch
+		has_cosmetic_tag = CRD_maul_watch
+		has_cosmetic_tag = GRG_neo_crusaders
+		has_cosmetic_tag = CRD_shadow_syndicate
+		has_cosmetic_tag = notag_mandalore
+		has_cosmetic_tag = MANDO_confederation
+		has_cosmetic_tag = MANDO_new_mandalore
+		has_cosmetic_tag = MANDO_crusaders
+		has_cosmetic_tag = MANDO_mandalorian_legion
+		has_cosmetic_tag = MANDO_sith
+		has_cosmetic_tag = MANDO_watch
+		has_cosmetic_tag = MDP_EMP
+		has_cosmetic_tag = MDP_viceroyal
+	}
+}
+valachord_hud_m_MND_shysa = {
+	has_cosmetic_tag = MND_shysa
+}
+valachord_hud_m_GRG_notimo_legion = {
+	has_cosmetic_tag = GRG_notimo_legion
+}
+valachord_hud_m_GRG_clan_beroya = {
+	has_cosmetic_tag = GRG_clan_beroya
+}
+valachord_hud_m_CRD_rook_watch = {
+	has_cosmetic_tag = CRD_rook_watch
+}
+valachord_hud_m_CRD_maul_watch = {
+	has_cosmetic_tag = CRD_maul_watch
+}
+valachord_hud_m_GRG_neo_crusaders = {
+	has_cosmetic_tag = GRG_neo_crusaders
+}
+valachord_hud_m_CRD_shadow_syndicate = {
+	has_cosmetic_tag = CRD_shadow_syndicate
+}
+valachord_hud_m_notag_mandalore = {
+	has_cosmetic_tag = notag_mandalore
+}
+valachord_hud_m_MANDO_confederation = {
+	has_cosmetic_tag = MANDO_confederation
+}
+valachord_hud_m_MANDO_new_mandalore = {
+	has_cosmetic_tag = MANDO_new_mandalore
+}
+valachord_hud_m_MANDO_crusaders = {
+	has_cosmetic_tag = MANDO_crusaders
+}
+valachord_hud_m_MANDO_mandalorian_legion = {
+	has_cosmetic_tag = MANDO_mandalorian_legion
+}
+valachord_hud_m_MANDO_sith = {
+	has_cosmetic_tag = MANDO_sith
+}
+valachord_hud_m_MANDO_watch = {
+	has_cosmetic_tag = MANDO_watch
+}
+valachord_hud_m_MND = {
+	original_tag = MND
+	valachord_hud_m_nome = no
+}
+valachord_hud_m_GRG = {
+	original_tag = GRG
+	valachord_hud_m_nome = no
+}
+valachord_hud_m_KLV = {
+	original_tag = KLV
+	valachord_hud_m_nome = no
+}
+valachord_hud_m_KWN = {
+	original_tag = KWN
+	valachord_hud_m_nome = no
+}
+valachord_hud_m_CRD = {
+	original_tag = CRD
+	valachord_hud_m_nome = no
+}
+valachord_hud_m_MDP = {
+	OR = {
+		has_cosmetic_tag = MDP_EMP
+		has_cosmetic_tag = MDP_viceroyal
+		AND = {
+			original_tag = MDP
+			valachord_hud_m_nome = no
+		}
+	}
+}
+valachord_hud_m_REV = {
+	original_tag = REV
+	valachord_hud_m_nome = no
+}
+valachord_hud_mandaloriano = {
+	OR = {
+		valachord_hud_m_nome = yes
+		original_tag = MND
+		original_tag = GRG
+		original_tag = KLV
+		original_tag = KWN
+		original_tag = CRD
+		original_tag = MDP
+		original_tag = REV
+	}
+}
+valachord_hud_rebelde = {
+	valachord_hud_mandaloriano = no
+	OR = {
+		has_government = republican
+		has_government = radical
+	}
+}
+valachord_hud_imperio = {
+	valachord_hud_mandaloriano = no
+	NOT = { has_government = republican }
+	NOT = { has_government = radical }
+}

@@ -1,0 +1,153 @@
+# Botoes no estilo do menu: 3 quadros (normal, clicado, mouse em cima).
+spriteTypes = {
+	textSpriteType = {
+		name = "GFX_button_123x34"
+		texturefile = "gfx/interface/valachord_interface/button_123x34.dds"
+		noOfFrames = 3
+		effectFile = "gfx/FX/buttonstate_onlydisable.lua"
+	}
+	textSpriteType = {
+		name = "GFX_button_148x34"
+		texturefile = "gfx/interface/valachord_interface/button_148x34.dds"
+		noOfFrames = 3
+		effectFile = "gfx/FX/buttonstate_onlydisable.lua"
+	}
+	textSpriteType = {
+		name = "GFX_button_148x34_light"
+		texturefile = "gfx/interface/valachord_interface/button_148x34_light.dds"
+		noOfFrames = 3
+		effectFile = "gfx/FX/buttonstate_onlydisable.lua"
+	}
+	textSpriteType = {
+		name = "GFX_button_211x20"
+		texturefile = "gfx/interface/valachord_interface/button_211x20.dds"
+		noOfFrames = 3
+		effectFile = "gfx/FX/buttonstate_onlydisable.lua"
+	}
+	textSpriteType = {
+		name = "GFX_button_221x34"
+		texturefile = "gfx/interface/valachord_interface/button_221x34.dds"
+		noOfFrames = 3
+		effectFile = "gfx/FX/buttonstate_onlydisable.lua"
+	}
+	textSpriteType = {
+		name = "GFX_button_238x38"
+		texturefile = "gfx/interface/valachord_interface/button_238x38.dds"
+		noOfFrames = 3
+		effectFile = "gfx/FX/buttonstate_onlydisable.lua"
+	}
+	textSpriteType = {
+		name = "GFX_button_261x34"
+		texturefile = "gfx/interface/valachord_interface/button_261x34.dds"
+		noOfFrames = 3
+		effectFile = "gfx/FX/buttonstate_onlydisable.lua"
+	}
+	spriteType = {
+		name = "GFX_button_261x34_2"
+		texturefile = "gfx/interface/valachord_interface/button_261x34.dds"
+		noOfFrames = 3
+		effectFile = "gfx/FX/buttonstate_onlydisable.lua"
+	}
+	textSpriteType = {
+		name = "GFX_button_359x34"
+		texturefile = "gfx/interface/valachord_interface/button_359x34.dds"
+		noOfFrames = 3
+		effectFile = "gfx/FX/buttonstate_onlydisable.lua"
+	}
+	textSpriteType = {
+		name = "GFX_button_94x31"
+		texturefile = "gfx/interface/valachord_interface/button_94x31.dds"
+		noOfFrames = 3
+		effectFile = "gfx/FX/buttonstate_onlydisable.lua"
+	}
+	textSpriteType = {
+		name = "GFX_button_reset_123x34"
+		texturefile = "gfx/interface/valachord_interface/button_reset_123x34.dds"
+		noOfFrames = 3
+		effectFile = "gfx/FX/buttonstate_onlydisable.lua"
+	}
+	spriteType = {
+		name = "GFX_closebutton"
+		texturefile = "gfx/interface/valachord_interface/closebutton.dds"
+		noOfFrames = 3
+		effectFile = "gfx/FX/buttonstate_onlydisable.lua"
+	}
+	spriteType = {
+		name = "GFX_closebutton_16"
+		texturefile = "gfx/interface/valachord_interface/closebutton_16.dds"
+		noOfFrames = 3
+		effectFile = "gfx/FX/buttonstate_onlydisable.lua"
+	}
+	textSpriteType = {
+		name = "GFX_division_designer_button"
+		texturefile = "gfx/interface/valachord_interface/division_designer_button.dds"
+		noOfFrames = 3
+		effectFile = "gfx/FX/buttonstate_onlydisable.lua"
+	}
+	spriteType = {
+		name = "GFX_event_option_entry"
+		texturefile = "gfx/interface/valachord_interface/event_option_entry.dds"
+		noOfFrames = 3
+		effectFile = "gfx/FX/buttonstate_onlydisable.lua"
+	}
+	spriteType = {
+		name = "GFX_factions_button_collect_extra_long"
+		texturefile = "gfx/interface/valachord_interface/button_221x34.dds"
+		noOfFrames = 3
+		effectFile = "gfx/FX/buttonstate_onlydisable.lua"
+	}
+	spriteType = {
+		name = "GFX_launch_button"
+		texturefile = "gfx/interface/valachord_interface/launch_button.dds"
+		noOfFrames = 3
+		effectFile = "gfx/FX/buttonstate_onlydisable.lua"
+	}
+	spriteType = {
+		name = "GFX_occupation_release_button"
+		texturefile = "gfx/interface/valachord_interface/release_button.dds"
+		noOfFrames = 3
+		effectFile = "gfx/FX/buttonstate_onlydisable.lua"
+	}
+	textSpriteType = {
+		name = "GFX_small_button_71x26"
+		texturefile = "gfx/interface/valachord_interface/small_button_71x26.dds"
+		noOfFrames = 3
+		effectFile = "gfx/FX/buttonstate_onlydisable.lua"
+	}
+	textSpriteType = {
+		name = "button_type_1"
+		texturefile = "gfx/interface/valachord_interface/button_type_1.dds"
+		noOfFrames = 3
+		effectFile = "gfx/FX/buttonstate_onlydisable.lua"
+	}
+	textSpriteType = {
+		name = "button_type_5"
+		texturefile = "gfx/interface/valachord_interface/button_type_5.dds"
+		noOfFrames = 3
+		effectFile = "gfx/FX/buttonstate_onlydisable.lua"
+	}
+	textSpriteType = {
+		name = "button_type_6"
+		texturefile = "gfx/interface/valachord_interface/button_type_6.dds"
+		noOfFrames = 3
+		effectFile = "gfx/FX/buttonstate_onlydisable.lua"
+	}
+	textSpriteType = {
+		name = "button_type_7"
+		texturefile = "gfx/interface/valachord_interface/button_type_7.dds"
+		noOfFrames = 3
+		effectFile = "gfx/FX/buttonstate_onlydisable.lua"
+	}
+	textSpriteType = {
+		name = "largefloaterbutton"
+		texturefile = "gfx/interface/valachord_interface/button_type_1.dds"
+		noOfFrames = 3
+		effectFile = "gfx/FX/buttonstate_onlydisable.lua"
+	}
+	textSpriteType = {
+		name = "option_closebutton"
+		texturefile = "gfx/interface/valachord_interface/closebutton.dds"
+		noOfFrames = 3
+		effectFile = "gfx/FX/buttonstate_onlydisable.lua"
+	}
+}

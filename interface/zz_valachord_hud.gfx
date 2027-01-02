@@ -1,0 +1,186 @@
+spriteTypes = {
+	spriteType = {
+		name = "GFX_valachord_hud_imp_esquerda"
+		textureFile = "gfx/interface/topbar/valachord_hud/imp_esquerda.png"
+	}
+	spriteType = {
+		name = "GFX_valachord_hud_reb_esquerda"
+		textureFile = "gfx/interface/topbar/valachord_hud/reb_esquerda.png"
+	}
+	spriteType = {
+		name = "GFX_valachord_hud_m_MND_esquerda"
+		textureFile = "gfx/interface/topbar/valachord_hud/m_MND_esquerda.png"
+	}
+	spriteType = {
+		name = "GFX_valachord_hud_m_MND_shysa_esquerda"
+		textureFile = "gfx/interface/topbar/valachord_hud/m_MND_shysa_esquerda.png"
+	}
+	spriteType = {
+		name = "GFX_valachord_hud_m_GRG_esquerda"
+		textureFile = "gfx/interface/topbar/valachord_hud/m_GRG_esquerda.png"
+	}
+	spriteType = {
+		name = "GFX_valachord_hud_m_GRG_notimo_legion_esquerda"
+		textureFile = "gfx/interface/topbar/valachord_hud/m_GRG_notimo_legion_esquerda.png"
+	}
+	spriteType = {
+		name = "GFX_valachord_hud_m_GRG_clan_beroya_esquerda"
+		textureFile = "gfx/interface/topbar/valachord_hud/m_GRG_clan_beroya_esquerda.png"
+	}
+	spriteType = {
+		name = "GFX_valachord_hud_m_KLV_esquerda"
+		textureFile = "gfx/interface/topbar/valachord_hud/m_KLV_esquerda.png"
+	}
+	spriteType = {
+		name = "GFX_valachord_hud_m_KWN_esquerda"
+		textureFile = "gfx/interface/topbar/valachord_hud/m_KWN_esquerda.png"
+	}
+	spriteType = {
+		name = "GFX_valachord_hud_m_CRD_esquerda"
+		textureFile = "gfx/interface/topbar/valachord_hud/m_CRD_esquerda.png"
+	}
+	spriteType = {
+		name = "GFX_valachord_hud_m_CRD_rook_watch_esquerda"
+		textureFile = "gfx/interface/topbar/valachord_hud/m_CRD_rook_watch_esquerda.png"
+	}
+	spriteType = {
+		name = "GFX_valachord_hud_m_CRD_maul_watch_esquerda"
+		textureFile = "gfx/interface/topbar/valachord_hud/m_CRD_maul_watch_esquerda.png"
+	}
+	spriteType = {
+		name = "GFX_valachord_hud_m_MDP_esquerda"
+		textureFile = "gfx/interface/topbar/valachord_hud/m_MDP_esquerda.png"
+	}
+	spriteType = {
+		name = "GFX_valachord_hud_m_REV_esquerda"
+		textureFile = "gfx/interface/topbar/valachord_hud/m_REV_esquerda.png"
+	}
+	spriteType = {
+		name = "GFX_valachord_hud_m_GRG_neo_crusaders_esquerda"
+		textureFile = "gfx/interface/topbar/valachord_hud/m_GRG_neo_crusaders_esquerda.png"
+	}
+	spriteType = {
+		name = "GFX_valachord_hud_m_CRD_shadow_syndicate_esquerda"
+		textureFile = "gfx/interface/topbar/valachord_hud/m_CRD_shadow_syndicate_esquerda.png"
+	}
+	spriteType = {
+		name = "GFX_valachord_hud_m_notag_mandalore_esquerda"
+		textureFile = "gfx/interface/topbar/valachord_hud/m_notag_mandalore_esquerda.png"
+	}
+	spriteType = {
+		name = "GFX_valachord_hud_m_MANDO_confederation_esquerda"
+		textureFile = "gfx/interface/topbar/valachord_hud/m_MANDO_confederation_esquerda.png"
+	}
+	spriteType = {
+		name = "GFX_valachord_hud_m_MANDO_new_mandalore_esquerda"
+		textureFile = "gfx/interface/topbar/valachord_hud/m_MANDO_new_mandalore_esquerda.png"
+	}
+	spriteType = {
+		name = "GFX_valachord_hud_m_MANDO_crusaders_esquerda"
+		textureFile = "gfx/interface/topbar/valachord_hud/m_MANDO_crusaders_esquerda.png"
+	}
+	spriteType = {
+		name = "GFX_valachord_hud_m_MANDO_mandalorian_legion_esquerda"
+		textureFile = "gfx/interface/topbar/valachord_hud/m_MANDO_mandalorian_legion_esquerda.png"
+	}
+	spriteType = {
+		name = "GFX_valachord_hud_m_MANDO_sith_esquerda"
+		textureFile = "gfx/interface/topbar/valachord_hud/m_MANDO_sith_esquerda.png"
+	}
+	spriteType = {
+		name = "GFX_valachord_hud_m_MANDO_watch_esquerda"
+		textureFile = "gfx/interface/topbar/valachord_hud/m_MANDO_watch_esquerda.png"
+	}
+	spriteType = {
+		name = "GFX_valachord_hud_imp_direita"
+		textureFile = "gfx/interface/topbar/valachord_hud/imp_direita.png"
+	}
+	spriteType = {
+		name = "GFX_valachord_hud_reb_direita"
+		textureFile = "gfx/interface/topbar/valachord_hud/reb_direita.png"
+	}
+	spriteType = {
+		name = "GFX_valachord_hud_m_MND_direita"
+		textureFile = "gfx/interface/topbar/valachord_hud/m_MND_direita.png"
+	}
+	spriteType = {
+		name = "GFX_valachord_hud_m_MND_shysa_direita"
+		textureFile = "gfx/interface/topbar/valachord_hud/m_MND_shysa_direita.png"
+	}
+	spriteType = {
+		name = "GFX_valachord_hud_m_GRG_direita"
+		textureFile = "gfx/interface/topbar/valachord_hud/m_GRG_direita.png"
+	}
+	spriteType = {
+		name = "GFX_valachord_hud_m_GRG_notimo_legion_direita"
+		textureFile = "gfx/interface/topbar/valachord_hud/m_GRG_notimo_legion_direita.png"
+	}
+	spriteType = {
+		name = "GFX_valachord_hud_m_GRG_clan_beroya_direita"
+		textureFile = "gfx/interface/topbar/valachord_hud/m_GRG_clan_beroya_direita.png"
+	}
+	spriteType = {
+		name = "GFX_valachord_hud_m_KLV_direita"
+		textureFile = "gfx/interface/topbar/valachord_hud/m_KLV_direita.png"
+	}
+	spriteType = {
+		name = "GFX_valachord_hud_m_KWN_direita"
+		textureFile = "gfx/interface/topbar/valachord_hud/m_KWN_direita.png"
+	}
+	spriteType = {
+		name = "GFX_valachord_hud_m_CRD_direita"
+		textureFile = "gfx/interface/topbar/valachord_hud/m_CRD_direita.png"
+	}
+	spriteType = {
+		name = "GFX_valachord_hud_m_CRD_rook_watch_direita"
+		textureFile = "gfx/interface/topbar/valachord_hud/m_CRD_rook_watch_direita.png"
+	}
+	spriteType = {
+		name = "GFX_valachord_hud_m_CRD_maul_watch_direita"
+		textureFile = "gfx/interface/topbar/valachord_hud/m_CRD_maul_watch_direita.png"
+	}
+	spriteType = {
+		name = "GFX_valachord_hud_m_MDP_direita"
+		textureFile = "gfx/interface/topbar/valachord_hud/m_MDP_direita.png"
+	}
+	spriteType = {
+		name = "GFX_valachord_hud_m_REV_direita"
+		textureFile = "gfx/interface/topbar/valachord_hud/m_REV_direita.png"
+	}
+	spriteType = {
+		name = "GFX_valachord_hud_m_GRG_neo_crusaders_direita"
+		textureFile = "gfx/interface/topbar/valachord_hud/m_GRG_neo_crusaders_direita.png"
+	}
+	spriteType = {
+		name = "GFX_valachord_hud_m_CRD_shadow_syndicate_direita"
+		textureFile = "gfx/interface/topbar/valachord_hud/m_CRD_shadow_syndicate_direita.png"
+	}
+	spriteType = {
+		name = "GFX_valachord_hud_m_notag_mandalore_direita"
+		textureFile = "gfx/interface/topbar/valachord_hud/m_notag_mandalore_direita.png"
+	}
+	spriteType = {
+		name = "GFX_valachord_hud_m_MANDO_confederation_direita"
+		textureFile = "gfx/interface/topbar/valachord_hud/m_MANDO_confederation_direita.png"
+	}
+	spriteType = {
+		name = "GFX_valachord_hud_m_MANDO_new_mandalore_direita"
+		textureFile = "gfx/interface/topbar/valachord_hud/m_MANDO_new_mandalore_direita.png"
+	}
+	spriteType = {
+		name = "GFX_valachord_hud_m_MANDO_crusaders_direita"
+		textureFile = "gfx/interface/topbar/valachord_hud/m_MANDO_crusaders_direita.png"
+	}
+	spriteType = {
+		name = "GFX_valachord_hud_m_MANDO_mandalorian_legion_direita"
+		textureFile = "gfx/interface/topbar/valachord_hud/m_MANDO_mandalorian_legion_direita.png"
+	}
+	spriteType = {
+		name = "GFX_valachord_hud_m_MANDO_sith_direita"
+		textureFile = "gfx/interface/topbar/valachord_hud/m_MANDO_sith_direita.png"
+	}
+	spriteType = {
+		name = "GFX_valachord_hud_m_MANDO_watch_direita"
+		textureFile = "gfx/interface/topbar/valachord_hud/m_MANDO_watch_direita.png"
+	}
+}
