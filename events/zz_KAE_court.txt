@@ -796,23 +796,13 @@ country_event = {
 
 	option = {
 		name = kae_court.17.a
-		custom_effect_tooltip = KAE_court_lose_storm_4_tt
-		hidden_effect = {
-			random_country_division = {
-				limit = { division_has_majority_template = stormtrooper }
-				destroy_unit = yes
-			}
-			random_country_division = {
-				limit = { division_has_majority_template = stormtrooper }
-				destroy_unit = yes
-			}
-			random_country_division = {
-				limit = { division_has_majority_template = stormtrooper }
-				destroy_unit = yes
-			}
-			random_country_division = {
-				limit = { division_has_majority_template = stormtrooper }
-				destroy_unit = yes
+		custom_effect_tooltip = KAE_court_massacre_tt
+		hidden_effect = { KAE_massacre_imperial_units = yes }
+		capital_scope = {
+			create_unit = {
+				division = "name = \"Trandoshan Hunters\" division_template = \"Trandoshan Hunters\" start_experience_factor = 0.3 start_equipment_factor = 1.0"
+				owner = KAE
+				count = 4
 			}
 		}
 		add_equipment_to_stockpile = {
@@ -824,23 +814,13 @@ country_event = {
 	}
 	option = {
 		name = kae_court.17.b
-		custom_effect_tooltip = KAE_court_lose_storm_4_tt
-		hidden_effect = {
-			random_country_division = {
-				limit = { division_has_majority_template = stormtrooper }
-				destroy_unit = yes
-			}
-			random_country_division = {
-				limit = { division_has_majority_template = stormtrooper }
-				destroy_unit = yes
-			}
-			random_country_division = {
-				limit = { division_has_majority_template = stormtrooper }
-				destroy_unit = yes
-			}
-			random_country_division = {
-				limit = { division_has_majority_template = stormtrooper }
-				destroy_unit = yes
+		custom_effect_tooltip = KAE_court_massacre_tt
+		hidden_effect = { KAE_massacre_imperial_units = yes }
+		capital_scope = {
+			create_unit = {
+				division = "name = \"Trandoshan Hunters\" division_template = \"Trandoshan Hunters\" start_experience_factor = 0.3 start_equipment_factor = 1.0"
+				owner = KAE
+				count = 4
 			}
 		}
 		add_equipment_to_stockpile = {
@@ -849,6 +829,35 @@ country_event = {
 		}
 		add_political_power = -50
 		add_stability = 0.10
+	}
+}
+
+# noticia para a galaxia
+news_event = {
+	id = kae_court.18
+	title = kae_court.18.t
+	desc = kae_court.18.d
+	picture = GFX_event_valachord_010
+	major = yes
+	is_triggered_only = yes
+
+	option = {
+		name = kae_court.18.a
+		trigger = {
+			has_government = imperial
+			NOT = { original_tag = KAE }
+		}
+	}
+	option = {
+		name = kae_court.18.b
+		trigger = {
+			NOT = { has_government = imperial }
+			NOT = { original_tag = KAE }
+		}
+	}
+	option = {
+		name = kae_court.18.c
+		trigger = { original_tag = KAE }
 	}
 }
 

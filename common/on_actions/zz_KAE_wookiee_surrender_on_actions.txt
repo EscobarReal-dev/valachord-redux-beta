@@ -8,7 +8,10 @@ on_actions = {
 					country_exists = KAR
 					has_war_with = KAR
 					has_capitulated = no
-					has_government = imperial
+					OR = {
+						has_government = imperial
+						has_country_flag = KAE_cradossk_rule
+					}
 					KAR = {
 						has_capitulated = yes
 						is_in_faction = yes

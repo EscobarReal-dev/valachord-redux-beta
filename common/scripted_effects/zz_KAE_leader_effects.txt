@@ -89,13 +89,28 @@ KAE_hunting_accident = {
 KAE_cradossk_coup = {
 	set_country_flag = KAE_cradossk_rule
 	set_country_flag = KAE_no_trandoshan_limit
+	set_popularities = {
+		neutrality = 80
+		imperial = 20
+		republican = 0
+		radical = 0
+	}
+	set_politics = {
+		ruling_party = neutrality
+		elections_allowed = no
+	}
+	set_party_name = {
+		ideology = neutrality
+		long_name = KAE_bounty_hunters_guild_party_long
+		name = KAE_bounty_hunters_guild_party
+	}
 	if = {
 		limit = { has_character = KAE_cradossk }
 		add_country_leader_role = {
 			character = KAE_cradossk
 			promote_leader = yes
 			country_leader = {
-				ideology = tarkin_doctrine
+				ideology = crime_syndicate
 				traits = { KAE_master_of_the_guild }
 				desc = "POLITICS_CRADOSSK_DESC"
 			}
@@ -107,7 +122,7 @@ KAE_cradossk_coup = {
 			desc = "POLITICS_CRADOSSK_DESC"
 			picture = "GFX_portrait_KAE_cradossk"
 			expire = "1965.1.1"
-			ideology = tarkin_doctrine
+			ideology = crime_syndicate
 			traits = { KAE_master_of_the_guild }
 		}
 	}
@@ -120,4 +135,66 @@ KAE_cradossk_coup = {
 	KAE_ensure_hunter_template = yes
 	# o massacre das guarnicoes, dias depois
 	country_event = { id = kae_court.17 days = 5 }
+}
+
+# o massacre: somem os templates do mod que nao sao trandoshanos e toda divisao sem trandoshanos
+KAE_massacre_imperial_units = {
+	set_country_flag = KAE_only_trandoshans
+	if = {
+		limit = { has_template = "Imperial Police" }
+		delete_unit_template_and_units = { division_template = "Imperial Police" }
+	}
+	if = {
+		limit = { has_template = "Wet-Weather Legion" }
+		delete_unit_template_and_units = { division_template = "Wet-Weather Legion" }
+	}
+	if = {
+		limit = { has_template = "Palace Guard" }
+		delete_unit_template_and_units = { division_template = "Palace Guard" }
+	}
+	if = {
+		limit = { has_template = "Stormtrooper Legion" }
+		delete_unit_template_and_units = { division_template = "Stormtrooper Legion" }
+	}
+	if = {
+		limit = { has_template = "Imperial Regular" }
+		delete_unit_template_and_units = { division_template = "Imperial Regular" }
+	}
+	if = {
+		limit = { has_template = "Imperial Garrison" }
+		delete_unit_template_and_units = { division_template = "Imperial Garrison" }
+	}
+	if = {
+		limit = { has_template = "Stormtrooper Garrison" }
+		delete_unit_template_and_units = { division_template = "Stormtrooper Garrison" }
+	}
+	if = {
+		limit = { has_template = "Scout Walker Regiment" }
+		delete_unit_template_and_units = { division_template = "Scout Walker Regiment" }
+	}
+	if = {
+		limit = { has_template = "Wookiee Auxiliaries" }
+		delete_unit_template_and_units = { division_template = "Wookiee Auxiliaries" }
+	}
+	if = {
+		limit = { has_template = "Wookiee Warchiefs" }
+		delete_unit_template_and_units = { division_template = "Wookiee Warchiefs" }
+	}
+	if = {
+		limit = { has_template = "Outer Rim Volunteers" }
+		delete_unit_template_and_units = { division_template = "Outer Rim Volunteers" }
+	}
+	# divisoes de templates criados pelo jogador
+	for_loop_effect = {
+		start = 0
+		end = 60
+		random_country_division = {
+			limit = {
+				NOT = { division_has_battalion_in_template = trandoshan_hunter }
+				NOT = { division_has_battalion_in_template = heavy_trandoshan }
+			}
+			destroy_unit = yes
+		}
+	}
+	news_event = { id = kae_court.18 days = 2 }
 }

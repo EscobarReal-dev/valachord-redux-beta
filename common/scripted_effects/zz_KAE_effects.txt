@@ -2,7 +2,10 @@
 KAE_update_division_limits = {
 	KAE_ensure_hunter_template = yes
 	KAE_ensure_heavy_template = yes
-	KAE_ensure_stormtrooper_template = yes
+	if = {
+		limit = { NOT = { has_country_flag = KAE_only_trandoshans } }
+		KAE_ensure_stormtrooper_template = yes
+	}
 	# dominio trandoshano ou Ronko Bist no poder: sem limite
 	if = {
 		limit = {
@@ -63,7 +66,10 @@ KAE_update_division_limits = {
 	# stormtroopers: so os focos humanos aumentam
 	set_variable = { KAE_cap_storm = 10 }
 	add_to_variable = { KAE_cap_storm = KAE_storm_bonus }
-	set_division_template_cap = { division_template = "Stormtrooper Legion" division_cap = KAE_cap_storm }
+	if = {
+		limit = { NOT = { has_country_flag = KAE_only_trandoshans } }
+		set_division_template_cap = { division_template = "Stormtrooper Legion" division_cap = KAE_cap_storm }
+	}
 	# Wookiees: vantagem humana para os auxiliares, dominio humano para os chefes
 	if = {
 		limit = {
