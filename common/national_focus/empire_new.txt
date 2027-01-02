@@ -502,7 +502,7 @@ focus_tree = {
 		available = {
 			
 			has_idea = EMP_has_death_star
-			date > 999.01.01
+			custom_trigger_tooltip = { tooltip = VALACHORD_DATE_AFTER_999_1_1 date > 999.01.01 }
 			custom_trigger_tooltip = {
 				tooltip = day_long_remembered_tt
 				check_variable = {
@@ -624,7 +624,7 @@ focus_tree = {
 		
 		available = {
 			has_completed_focus = EMP_dissolve_senate
-			date > 1000.01.01
+			custom_trigger_tooltip = { tooltip = VALACHORD_DATE_AFTER_1000_1_1 date > 1000.01.01 }
 			has_idea = EMP_has_death_star
 			#has_country_flag = EMP_leia_captured #Perhaps another way to stall the Empire player? Could potentially be a pain in the ass though..
 		}
@@ -842,7 +842,7 @@ focus_tree = {
 		
 		available = {
 		
-			date > 1004.01.01
+			custom_trigger_tooltip = { tooltip = VALACHORD_DATE_AFTER_1004_1_1 date > 1004.01.01 }
 			controls_state = 55
 			controls_state = 56
 
@@ -3180,7 +3180,7 @@ focus_tree = {
 		}
 
 		available = {
-			date > 1000.01.01
+			custom_trigger_tooltip = { tooltip = VALACHORD_DATE_AFTER_1000_1_1 date > 1000.01.01 }
 			controls_state = 73
 			controls_state = 74
 			controls_state = 75

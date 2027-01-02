@@ -2909,7 +2909,7 @@ focus_tree = {
 				OR = {
 					has_completed_focus = EMP_a_day_long_remembered
 					AND = {
-						date > 999.01.01
+						custom_trigger_tooltip = { tooltip = VALACHORD_DATE_AFTER_999_1_1 date > 999.01.01 }
 						EMP = { 
 							has_idea = EMP_has_death_star
 							has_completed_focus = EMP_crystal_caves_of_jedha
@@ -3025,7 +3025,7 @@ focus_tree = {
 		prerequisite = { focus = REB_trust_her_with_my_life }
 		
 		available = {
-			date > 1000.01.01
+			custom_trigger_tooltip = { tooltip = VALACHORD_DATE_AFTER_1000_1_1 date > 1000.01.01 }
 			EMP = { has_idea = EMP_has_death_star }
 		}
 

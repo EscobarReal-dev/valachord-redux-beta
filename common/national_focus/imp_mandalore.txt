@@ -278,7 +278,7 @@ focus_tree = {
 		available = {
 			OR = {
 				has_global_flag = mandalore_provoked
-				date > 998.6.1
+				custom_trigger_tooltip = { tooltip = VALACHORD_DATE_AFTER_998_6_1 date > 998.6.1 }
 			}
 		}
 		
