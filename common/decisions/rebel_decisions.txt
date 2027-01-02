@@ -832,73 +832,6 @@ REB_expanding_the_movement_decisions = {
 		}
 	}
 
-	REB_integrate_the_wookie_rebellion = {
-		
-		allowed = {
-			tag = ALD
-		}
-		
-		visible = {
-			
-		}
-		
-		available = {
-			has_completed_focus = REB_kerrithrarr_of_kashyyyk
-			
-			145 = {
-				OR = {
-					is_controlled_by = KAR
-					is_controlled_by = ROOT
-				}
-			}
-			142 = {
-				OR = {
-					is_controlled_by = KAR
-					is_controlled_by = ROOT
-				}
-			}
-			144 = {
-				OR = {
-					is_controlled_by = KAR
-					is_controlled_by = ROOT
-				}
-			}
-			141 = {
-				OR = {
-					is_controlled_by = KAR
-					is_controlled_by = ROOT
-				}
-			}
-			143 = {
-				OR = {
-					is_controlled_by = KAR
-					is_controlled_by = ROOT
-				}
-			}
-			KAE = {
-				exists = no
-			}
-		}
-		
-		cost = 75
-		
-		days_remove = 180
-		
-		fire_only_once = yes
-		
-		complete_effect = {
-			
-		}
-		
-		remove_effect = {
-			#TODO: add event for kashyyyk
-			annex_country = {
-				target = KAR
-				transfer_troops = yes
-			}
-		}
-	}
-	
 	REB_uprising_on_duro = {
 		
 		allowed = {
@@ -1055,6 +988,7 @@ REB_expanding_the_movement_decisions = {
 				target = DRO
 				transfer_troops = yes
 			}
+			add_state_core = 181
 		}
 	}
 	
@@ -1249,6 +1183,11 @@ REB_expanding_the_movement_decisions = {
 				target = SLR
 				transfer_troops = yes
 			}
+			add_state_core = 21
+			add_state_core = 22
+			add_state_core = 23
+			add_state_core = 24
+			add_state_core = 25
 		}
 	}
 }
@@ -2739,7 +2678,17 @@ new_republic_formable = {
 		
 		cost = 500
 		
-		visible = {  }
+		visible = {
+			NOT = {
+				AND = {
+					21 = { is_core_of = ALD }
+					22 = { is_core_of = ALD }
+					23 = { is_core_of = ALD }
+					24 = { is_core_of = ALD }
+					25 = { is_core_of = ALD }
+				}
+			}
+		}
 		
 		available = {
 			custom_trigger_tooltip = {

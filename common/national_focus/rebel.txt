@@ -816,7 +816,6 @@ focus_tree = {
 		completion_reward = {
 			unlock_decision_tooltip = REB_send_alliance_engineers_to_kashyyyk
 			unlock_decision_tooltip = REB_reinforce_kashyyyk_with_infiltrators
-			unlock_decision_tooltip = REB_integrate_the_wookie_rebellion
 		}
 	}
 	
