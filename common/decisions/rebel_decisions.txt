@@ -1249,6 +1249,11 @@ REB_expanding_the_movement_decisions = {
 				target = SLR
 				transfer_troops = yes
 			}
+			add_state_core = 21
+			add_state_core = 22
+			add_state_core = 23
+			add_state_core = 24
+			add_state_core = 25
 		}
 	}
 }
@@ -2739,7 +2744,17 @@ new_republic_formable = {
 		
 		cost = 500
 		
-		visible = {  }
+		visible = {
+			NOT = {
+				AND = {
+					21 = { is_core_of = ALD }
+					22 = { is_core_of = ALD }
+					23 = { is_core_of = ALD }
+					24 = { is_core_of = ALD }
+					25 = { is_core_of = ALD }
+				}
+			}
+		}
 		
 		available = {
 			custom_trigger_tooltip = {
