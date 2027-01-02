@@ -111,7 +111,7 @@ KAE_cradossk_coup = {
 			promote_leader = yes
 			country_leader = {
 				ideology = crime_syndicate
-				traits = { KAE_master_of_the_guild }
+				traits = { KAE_master_of_the_guild KAE_the_true_hunter }
 				desc = "POLITICS_CRADOSSK_DESC"
 			}
 		}
@@ -123,7 +123,7 @@ KAE_cradossk_coup = {
 			picture = "GFX_portrait_KAE_cradossk"
 			expire = "1965.1.1"
 			ideology = crime_syndicate
-			traits = { KAE_master_of_the_guild }
+			traits = { KAE_master_of_the_guild KAE_the_true_hunter }
 		}
 	}
 	set_country_flag = KAE_tolruck_dead
