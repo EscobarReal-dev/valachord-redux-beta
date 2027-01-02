@@ -1827,6 +1827,7 @@ focus_tree = {
 						target = UMB
 						transfer_troops = yes
 					}
+					hidden_effect = { UMB_start_occupation = yes }
 				}
 			}
 			else_if = {

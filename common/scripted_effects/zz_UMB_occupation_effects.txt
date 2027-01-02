@@ -1,0 +1,208 @@
+# escopo: ORA, quando o foco do Imperio entrega Umbara
+UMB_start_occupation = {
+	set_country_flag = ORA_umbara_occupation
+	set_variable = { UMB_control = 50 }
+	set_variable = { UMB_militia = 2 }
+	set_variable = { UMB_occ_day = 0 }
+	set_variable = { UMB_occ_month = 0 }
+}
+
+# uma vez por dia
+UMB_occupation_tick = {
+	add_to_variable = { UMB_occ_day = 1 }
+	add_to_variable = { UMB_occ_month = 1 }
+	# a cada 30 dias a milicia corroi o controle: 1% para cada 4 divisoes
+	if = {
+		limit = { check_variable = { UMB_occ_month > 29 } }
+		set_variable = { UMB_occ_month = 0 }
+		set_temp_variable = { umb_loss = UMB_militia }
+		divide_temp_variable = { umb_loss = 4 }
+		subtract_from_variable = { UMB_control = umb_loss }
+		clamp_variable = { var = UMB_control min = 0 max = 100 }
+	}
+	if = {
+		limit = { check_variable = { UMB_occ_day = 10 } }
+		country_event = umb_occ.1
+	}
+	if = {
+		limit = { check_variable = { UMB_occ_day = 40 } }
+		country_event = umb_occ.2
+	}
+	if = {
+		limit = { check_variable = { UMB_occ_day = 60 } }
+		country_event = umb_occ.3
+	}
+	if = {
+		limit = { check_variable = { UMB_occ_day = 75 } }
+		country_event = umb_occ.4
+	}
+	if = {
+		limit = { check_variable = { UMB_occ_day = 110 } }
+		country_event = umb_occ.5
+	}
+	if = {
+		limit = { check_variable = { UMB_occ_day = 130 } }
+		country_event = umb_occ.6
+	}
+	if = {
+		limit = { check_variable = { UMB_occ_day = 150 } }
+		country_event = umb_occ.7
+	}
+	if = {
+		limit = { check_variable = { UMB_occ_day = 190 } }
+		country_event = umb_occ.8
+	}
+	if = {
+		limit = { check_variable = { UMB_occ_day = 210 } }
+		country_event = umb_occ.9
+	}
+	if = {
+		limit = { check_variable = { UMB_occ_day = 230 } }
+		country_event = umb_occ.10
+	}
+	if = {
+		limit = { check_variable = { UMB_occ_day = 280 } }
+		country_event = umb_occ.11
+	}
+	if = {
+		limit = { check_variable = { UMB_occ_day = 330 } }
+		country_event = umb_occ.12
+	}
+	if = {
+		limit = { check_variable = { UMB_occ_day = 340 } }
+		country_event = umb_occ.20
+	}
+}
+
+# a revolta: o controle decide quanto do planeta ela toma, a milicia decide o exercito
+UMB_start_shadow_war = {
+	clr_country_flag = ORA_umbara_occupation
+	set_country_flag = UMB_war_started
+	set_global_flag = UMB_shadow_war
+	set_variable = { UMB_days_expelled = 0 }
+	clamp_variable = { var = UMB_militia min = 3 max = 12 }
+	set_temp_variable = { umb_divisions = UMB_militia }
+	if = {
+		limit = { check_variable = { UMB_control < 30 } }
+		# guarnicoes pegas de surpresa
+		damage_units = {
+			state = 192
+			limit = { tag = ORA }
+			damage = 0.9
+			ratio = yes
+			army = yes
+		}
+		damage_units = {
+			state = 193
+			limit = { tag = ORA }
+			damage = 0.9
+			ratio = yes
+			army = yes
+		}
+		damage_units = {
+			state = 194
+			limit = { tag = ORA }
+			damage = 0.9
+			ratio = yes
+			army = yes
+		}
+		UMB = {
+			transfer_state = 192
+			transfer_state = 193
+		}
+	}
+	else_if = {
+		limit = { check_variable = { UMB_control < 60 } }
+		UMB = { transfer_state = 193 }
+	}
+	UMB = {
+		transfer_state = 194
+		set_capital = { state = 194 }
+		set_politics = {
+			ruling_party = neutrality
+			elections_allowed = no
+		}
+		set_popularities = {
+			neutrality = 80
+			radical = 17
+			imperial = 3
+			republican = 0
+		}
+		if = {
+			limit = { has_character = UMB_enodius }
+			promote_character = UMB_enodius
+		}
+		else_if = {
+			limit = { NOT = { has_country_leader = { name = "Enodius Farr-Nees" ruling_only = yes } } }
+			create_country_leader = {
+				name = "Enodius Farr-Nees"
+				desc = "POLITICS_ENODIUS_DESC"
+				picture = "GFX_portrait_UMB_enodius"
+				expire = "1965.1.1"
+				ideology = neutrality_subtype
+				traits = { }
+			}
+		}
+		if = {
+			limit = { NOT = { has_idea = shadow_world } }
+			add_ideas = shadow_world
+		}
+		if = {
+			limit = { NOT = { has_idea = UMB_children_of_the_dark } }
+			add_ideas = UMB_children_of_the_dark
+		}
+		set_technology = {
+			infantry_weapons = 1
+			tech_support = 1
+			tech_engineers = 1
+			popup = no
+		}
+		add_equipment_to_stockpile = {
+			type = infantry_equipment
+			amount = 4000
+		}
+		set_stability = 0.7
+		set_war_support = 0.9
+		if = {
+			limit = { NOT = { has_template = "Umbaran Militia" } }
+			division_template = {
+				name = "Umbaran Militia"
+				regiments = {
+					infantry = { x = 0 y = 0 }
+					infantry = { x = 0 y = 1 }
+					infantry = { x = 0 y = 2 }
+					infantry = { x = 1 y = 0 }
+					infantry = { x = 1 y = 1 }
+				}
+				support = {
+					engineer = { x = 0 y = 0 }
+				}
+			}
+		}
+		for_loop_effect = {
+			start = 0
+			end = umb_divisions
+			random_owned_state = {
+				create_unit = {
+					division = "name = \"Umbaran Militia\" division_template = \"Umbaran Militia\" start_experience_factor = 0.4 start_equipment_factor = 0.7"
+					owner = UMB
+					count = 1
+					allow_spawning_on_enemy_provs = yes
+				}
+			}
+		}
+		declare_war_on = {
+			target = ORA
+			type = take_core_state
+		}
+	}
+	country_event = { id = umb_occ.21 days = 1 }
+}
+
+# a ORA venceu a Shadow War
+UMB_shadow_war_won = {
+	clr_global_flag = UMB_shadow_war
+	clr_country_flag = UMB_war_started
+	set_global_flag = UMB_lost_shadow_war
+	country_event = { id = umb_occ.30 days = 5 }
+}

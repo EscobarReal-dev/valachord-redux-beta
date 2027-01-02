@@ -1,0 +1,384 @@
+add_namespace = umb_occ
+
+# a ocupacao de Umbara: uma opcao so, e so piora (ORA)
+country_event = {
+	id = umb_occ.1
+	title = umb_occ.1.t
+	desc = umb_occ.1.d
+	picture = GFX_report_event_generic_two_imperials
+	is_triggered_only = yes
+
+	option = {
+		name = umb_occ.1.a
+		custom_effect_tooltip = UMB_ctrl_m5_tt
+		hidden_effect = {
+			subtract_from_variable = { UMB_control = 5 }
+			clamp_variable = { var = UMB_control min = 0 max = 100 }
+		}
+		add_stability = -0.03
+	}
+}
+
+country_event = {
+	id = umb_occ.2
+	title = umb_occ.2.t
+	desc = umb_occ.2.d
+	picture = GFX_report_event_generic_blaster
+	is_triggered_only = yes
+
+	option = {
+		name = umb_occ.2.a
+		custom_effect_tooltip = UMB_ctrl_m10_tt
+		hidden_effect = {
+			subtract_from_variable = { UMB_control = 10 }
+			clamp_variable = { var = UMB_control min = 0 max = 100 }
+		}
+		add_manpower = -3000
+	}
+}
+
+country_event = {
+	id = umb_occ.3
+	title = umb_occ.3.t
+	desc = umb_occ.3.d
+	picture = GFX_report_event_generic_explosion
+	is_triggered_only = yes
+
+	option = {
+		name = umb_occ.3.a
+		custom_effect_tooltip = UMB_mil_p2_tt
+		hidden_effect = {
+			add_to_variable = { UMB_militia = 2 }
+			clamp_variable = { var = UMB_militia min = 2 max = 12 }
+		}
+	}
+}
+
+country_event = {
+	id = umb_occ.4
+	title = umb_occ.4.t
+	desc = umb_occ.4.d
+	picture = GFX_report_event_generic_fighting
+	is_triggered_only = yes
+
+	option = {
+		name = umb_occ.4.a
+		custom_effect_tooltip = UMB_ctrl_m10_tt
+		hidden_effect = {
+			subtract_from_variable = { UMB_control = 10 }
+			clamp_variable = { var = UMB_control min = 0 max = 100 }
+		}
+		custom_effect_tooltip = UMB_mil_p1_tt
+		hidden_effect = {
+			add_to_variable = { UMB_militia = 1 }
+			clamp_variable = { var = UMB_militia min = 2 max = 12 }
+		}
+		192 = { add_resistance = 10 }
+		193 = { add_resistance = 10 }
+		194 = { add_resistance = 10 }
+	}
+}
+
+country_event = {
+	id = umb_occ.5
+	title = umb_occ.5.t
+	desc = umb_occ.5.d
+	picture = GFX_report_event_generic_industry
+	is_triggered_only = yes
+
+	option = {
+		name = umb_occ.5.a
+		custom_effect_tooltip = UMB_ctrl_m5_tt
+		hidden_effect = {
+			subtract_from_variable = { UMB_control = 5 }
+			clamp_variable = { var = UMB_control min = 0 max = 100 }
+		}
+		193 = {
+			remove_building = {
+				type = arms_factory
+				level = 1
+			}
+		}
+	}
+}
+
+country_event = {
+	id = umb_occ.6
+	title = umb_occ.6.t
+	desc = umb_occ.6.d
+	picture = GFX_report_event_generic_comlink
+	is_triggered_only = yes
+
+	option = {
+		name = umb_occ.6.a
+		custom_effect_tooltip = UMB_mil_p1_tt
+		hidden_effect = {
+			add_to_variable = { UMB_militia = 1 }
+			clamp_variable = { var = UMB_militia min = 2 max = 12 }
+		}
+		add_equipment_to_stockpile = {
+			type = infantry_equipment
+			amount = -1500
+		}
+	}
+}
+
+country_event = {
+	id = umb_occ.7
+	title = umb_occ.7.t
+	desc = umb_occ.7.d
+	picture = GFX_report_event_generic_fighting
+	is_triggered_only = yes
+
+	option = {
+		name = umb_occ.7.a
+		custom_effect_tooltip = UMB_ctrl_m5_tt
+		hidden_effect = {
+			subtract_from_variable = { UMB_control = 5 }
+			clamp_variable = { var = UMB_control min = 0 max = 100 }
+		}
+		add_equipment_to_stockpile = {
+			type = infantry_equipment
+			amount = -2000
+		}
+		add_war_support = -0.03
+	}
+}
+
+country_event = {
+	id = umb_occ.8
+	title = umb_occ.8.t
+	desc = umb_occ.8.d
+	picture = GFX_report_event_generic_explosion
+	is_triggered_only = yes
+
+	option = {
+		name = umb_occ.8.a
+		custom_effect_tooltip = UMB_ctrl_m10_tt
+		hidden_effect = {
+			subtract_from_variable = { UMB_control = 10 }
+			clamp_variable = { var = UMB_control min = 0 max = 100 }
+		}
+		194 = {
+			damage_building = {
+				type = dockyard
+				damage = 2
+			}
+			damage_building = {
+				type = naval_base
+				province = 12710
+				damage = 3
+			}
+		}
+	}
+}
+
+country_event = {
+	id = umb_occ.9
+	title = umb_occ.9.t
+	desc = umb_occ.9.d
+	picture = GFX_report_event_generic_blaster
+	is_triggered_only = yes
+
+	option = {
+		name = umb_occ.9.a
+		custom_effect_tooltip = UMB_ctrl_m5_tt
+		hidden_effect = {
+			subtract_from_variable = { UMB_control = 5 }
+			clamp_variable = { var = UMB_control min = 0 max = 100 }
+		}
+		custom_effect_tooltip = UMB_mil_p2_tt
+		hidden_effect = {
+			add_to_variable = { UMB_militia = 2 }
+			clamp_variable = { var = UMB_militia min = 2 max = 12 }
+		}
+	}
+}
+
+country_event = {
+	id = umb_occ.10
+	title = umb_occ.10.t
+	desc = umb_occ.10.d
+	picture = GFX_report_event_generic_isb
+	is_triggered_only = yes
+
+	option = {
+		name = umb_occ.10.a
+		custom_effect_tooltip = UMB_ctrl_m15_tt
+		hidden_effect = {
+			subtract_from_variable = { UMB_control = 15 }
+			clamp_variable = { var = UMB_control min = 0 max = 100 }
+		}
+		add_political_power = -50
+	}
+}
+
+country_event = {
+	id = umb_occ.11
+	title = umb_occ.11.t
+	desc = umb_occ.11.d
+	picture = GFX_report_event_generic_comlink
+	is_triggered_only = yes
+
+	option = {
+		name = umb_occ.11.a
+		custom_effect_tooltip = UMB_ctrl_m10_tt
+		hidden_effect = {
+			subtract_from_variable = { UMB_control = 10 }
+			clamp_variable = { var = UMB_control min = 0 max = 100 }
+		}
+		add_manpower = -4000
+		add_stability = -0.03
+	}
+}
+
+country_event = {
+	id = umb_occ.12
+	title = umb_occ.12.t
+	desc = umb_occ.12.d
+	picture = GFX_report_event_generic_imperial_senate
+	is_triggered_only = yes
+
+	option = {
+		name = umb_occ.12.a
+		add_political_power = -100
+	}
+}
+
+# 10 dias depois de Questions from Coruscant
+country_event = {
+	id = umb_occ.20
+	title = umb_occ.20.t
+	desc = umb_occ.20.d
+	picture = GFX_report_event_generic_explosion
+	is_triggered_only = yes
+
+	option = {
+		name = umb_occ.20.a
+		if = {
+			limit = { check_variable = { UMB_control > 59.99 } }
+			custom_effect_tooltip = UMB_war_small_tt
+		}
+		else_if = {
+			limit = { check_variable = { UMB_control > 29.99 } }
+			custom_effect_tooltip = UMB_war_medium_tt
+		}
+		else = {
+			custom_effect_tooltip = UMB_war_large_tt
+		}
+		hidden_effect = { UMB_start_shadow_war = yes }
+	}
+}
+
+# escondido, 1 dia depois: a guerra fica so entre Umbara e a ORA
+country_event = {
+	id = umb_occ.21
+	hidden = yes
+	is_triggered_only = yes
+
+	immediate = {
+		if = {
+			limit = {
+				has_global_flag = UMB_shadow_war
+				country_exists = UMB
+			}
+			every_country = {
+				limit = {
+					has_war_with = UMB
+					NOT = { tag = ORA }
+					OR = {
+						tag = EMP
+						is_subject_of = EMP
+						is_subject_of = ORA
+						is_in_faction_with = EMP
+						is_in_faction_with = ORA
+					}
+				}
+				white_peace = UMB
+			}
+			if = {
+				limit = { NOT = { has_war_with = UMB } }
+				UMB = {
+					declare_war_on = {
+						target = ORA
+						type = take_core_state
+					}
+				}
+			}
+		}
+	}
+}
+
+# a ORA venceu
+country_event = {
+	id = umb_occ.30
+	title = umb_occ.30.t
+	desc = umb_occ.30.d
+	picture = GFX_report_event_generic_isd
+	is_triggered_only = yes
+
+	option = {
+		name = umb_occ.30.a
+		192 = {
+			add_manpower = -176000
+			remove_building = {
+				type = industrial_complex
+				level = 1
+			}
+			remove_building = {
+				type = arms_factory
+				level = 2
+			}
+			set_resistance = 0
+		}
+		193 = {
+			add_manpower = -91000
+			remove_building = {
+				type = arms_factory
+				level = 1
+			}
+			set_resistance = 0
+		}
+		194 = {
+			add_manpower = -56000
+			remove_building = {
+				type = dockyard
+				level = 1
+			}
+			set_resistance = 0
+		}
+		add_timed_idea = {
+			idea = ORA_example_of_umbara
+			days = 730
+		}
+		add_stability = -0.05
+		hidden_effect = { news_event = { id = umb_occ.31 days = 3 } }
+	}
+}
+
+news_event = {
+	id = umb_occ.31
+	title = umb_occ.31.t
+	desc = umb_occ.31.d
+	picture = GFX_event_valachord_010
+	major = yes
+	is_triggered_only = yes
+
+	option = {
+		name = umb_occ.31.a
+		trigger = { has_government = imperial }
+	}
+	option = {
+		name = umb_occ.31.b
+		trigger = {
+			OR = {
+				has_government = republican
+				has_government = radical
+			}
+		}
+	}
+	option = {
+		name = umb_occ.31.c
+		trigger = { has_government = neutrality }
+	}
+}

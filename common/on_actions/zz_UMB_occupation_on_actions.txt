@@ -1,0 +1,66 @@
+on_actions = {
+	on_daily_ORA = {
+		effect = {
+			if = {
+				limit = { has_country_flag = ORA_umbara_occupation }
+				if = {
+					limit = {
+						owns_state = 192
+						owns_state = 193
+						owns_state = 194
+						NOT = { country_exists = UMB }
+						has_capitulated = no
+					}
+					UMB_occupation_tick = yes
+				}
+				# perdeu o planeta de outro jeito: a ocupacao acaba
+				else_if = {
+					limit = {
+						NOT = { owns_state = 192 }
+						NOT = { owns_state = 193 }
+						NOT = { owns_state = 194 }
+					}
+					clr_country_flag = ORA_umbara_occupation
+				}
+			}
+			# fim da Shadow War (o tratado de 100 dias apaga a flag global antes disto)
+			if = {
+				limit = {
+					has_global_flag = UMB_shadow_war
+					has_country_flag = { flag = UMB_war_started days > 3 }
+				}
+				# capitulou dentro de uma faccao: nao sai conferencia de paz
+				if = {
+					limit = {
+						country_exists = UMB
+						has_war_with = UMB
+						UMB = {
+							has_capitulated = yes
+							is_in_faction = yes
+						}
+					}
+					annex_country = {
+						target = UMB
+						transfer_troops = no
+					}
+					UMB_shadow_war_won = yes
+				}
+				else_if = {
+					limit = { NOT = { has_war_with = UMB } }
+					if = {
+						limit = {
+							owns_state = 192
+							owns_state = 193
+							owns_state = 194
+						}
+						UMB_shadow_war_won = yes
+					}
+					else = {
+						clr_global_flag = UMB_shadow_war
+						clr_country_flag = UMB_war_started
+					}
+				}
+			}
+		}
+	}
+}

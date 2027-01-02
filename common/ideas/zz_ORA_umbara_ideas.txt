@@ -1,0 +1,13 @@
+ideas = {
+	country = {
+		ORA_example_of_umbara = {
+			allowed = { always = no }
+			allowed_civil_war = { always = yes }
+			removal_cost = -1
+			picture = imperial_officer_salute
+			modifier = {
+				resistance_growth_on_our_occupied_states = -0.25
+			}
+		}
+	}
+}

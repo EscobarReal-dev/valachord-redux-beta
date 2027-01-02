@@ -1,0 +1,46 @@
+defined_text = {
+	name = GetUMBControlBar
+	text = {
+		trigger = { check_variable = { UMB_control < 10 } }
+		localization_key = UMB_control_bar_0
+	}
+	text = {
+		trigger = { check_variable = { UMB_control < 20 } }
+		localization_key = UMB_control_bar_1
+	}
+	text = {
+		trigger = { check_variable = { UMB_control < 30 } }
+		localization_key = UMB_control_bar_2
+	}
+	text = {
+		trigger = { check_variable = { UMB_control < 40 } }
+		localization_key = UMB_control_bar_3
+	}
+	text = {
+		trigger = { check_variable = { UMB_control < 50 } }
+		localization_key = UMB_control_bar_4
+	}
+	text = {
+		trigger = { check_variable = { UMB_control < 60 } }
+		localization_key = UMB_control_bar_5
+	}
+	text = {
+		trigger = { check_variable = { UMB_control < 70 } }
+		localization_key = UMB_control_bar_6
+	}
+	text = {
+		trigger = { check_variable = { UMB_control < 80 } }
+		localization_key = UMB_control_bar_7
+	}
+	text = {
+		trigger = { check_variable = { UMB_control < 90 } }
+		localization_key = UMB_control_bar_8
+	}
+	text = {
+		trigger = { check_variable = { UMB_control < 100 } }
+		localization_key = UMB_control_bar_9
+	}
+	text = {
+		localization_key = UMB_control_bar_10
+	}
+}

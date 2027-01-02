@@ -1,0 +1,6 @@
+ORA_umbara_category = {
+	icon = GFX_Decision_Category_Icon_Stormtrooper
+	priority = 110
+	allowed = { original_tag = ORA }
+	visible = { has_country_flag = ORA_umbara_occupation }
+}

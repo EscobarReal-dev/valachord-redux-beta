@@ -1,0 +1,6 @@
+spriteTypes = {
+	spriteType = {
+		name = "GFX_portrait_UMB_enodius"
+		texturefile = "gfx/leaders/UMB/Umbaran_Fuck.png"
+	}
+}

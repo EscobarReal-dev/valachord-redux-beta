@@ -2,6 +2,7 @@
 UMB_shadow_war_treaty = {
 	clr_global_flag = UMB_shadow_war
 	set_global_flag = UMB_won_shadow_war
+	clr_country_flag = UMB_war_started
 	set_variable = { UMB_days_expelled = 0 }
 	UMB = { white_peace = ORA }
 	# quem entrou na guerra ao lado da ORA sai junto
