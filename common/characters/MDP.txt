@@ -206,6 +206,87 @@ characters = {
 			}
 		}
 	} 
+	MDP_mord_jayran = {
+		name = "Mord Jayran"
+		corps_commander = {
+			traits = { trait_reckless commando }
+			skill = 2
+			attack_skill = 3
+			defense_skill = 1
+			planning_skill = 1
+			logistics_skill = 2
+		}
+		portraits = {
+			army = {
+				large = "gfx/leaders/MDP/Mord_Jayran.png"
+			}
+		}
+	}
+	MDP_kro_lann = {
+		name = "Kro Lann"
+		corps_commander = {
+			traits = { infantry_leader }
+			skill = 2
+			attack_skill = 2
+			defense_skill = 2
+			planning_skill = 2
+			logistics_skill = 1
+		}
+		portraits = {
+			army = {
+				large = "gfx/leaders/MDP/Kro_Lann.png"
+			}
+		}
+	}
+	MDP_kherr_dawar = {
+		name = "Kherr Dawar"
+		gender = female
+		corps_commander = {
+			traits = { ambusher trickster }
+			skill = 1
+			attack_skill = 1
+			defense_skill = 2
+			planning_skill = 2
+			logistics_skill = 1
+		}
+		portraits = {
+			army = {
+				large = "gfx/leaders/MDP/Kherr_Dawar.png"
+			}
+		}
+	}
+	MDP_melkket = {
+		name = "Melkket"
+		corps_commander = {
+			traits = { career_officer infantry_officer }
+			skill = 2
+			attack_skill = 2
+			defense_skill = 2
+			planning_skill = 1
+			logistics_skill = 2
+		}
+		portraits = {
+			army = {
+				large = "gfx/leaders/MDP/Melkket.png"
+			}
+		}
+	}
+	MDP_vherr = {
+		name = "Vherr"
+		corps_commander = {
+			traits = { trait_cautious ranger }
+			skill = 1
+			attack_skill = 1
+			defense_skill = 3
+			planning_skill = 1
+			logistics_skill = 1
+		}
+		portraits = {
+			army = {
+				large = "gfx/leaders/MDP/Vherr.png"
+			}
+		}
+	}
 	MDP_swart_swifto = {
 		name = "Swart Swifto"
 		corps_commander = {

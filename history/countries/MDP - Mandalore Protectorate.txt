@@ -87,6 +87,11 @@ recruit_character = MDP_kilnstrider
 recruit_character = MDP_tristan_wren
 recruit_character = MDP_isabet_reau
 recruit_character = MDP_hayar_oyubaat
+recruit_character = MDP_mord_jayran
+recruit_character = MDP_kro_lann
+recruit_character = MDP_kherr_dawar
+recruit_character = MDP_melkket
+recruit_character = MDP_vherr
 
 #recruitables
 recruit_character = MDP_hark
