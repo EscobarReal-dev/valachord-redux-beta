@@ -1,0 +1,308 @@
+# conta os dias de cada fase da historia de Mon Cala e dispara os eventos dac_story
+on_actions = {
+	on_daily_MON = {
+		effect = {
+			# antes da guerra
+			if = {
+				limit = {
+					NOT = { has_global_flag = mon_cala_uprising }
+					NOT = { has_global_flag = mon_cala_uprising_fired }
+				}
+				add_to_variable = { dac_story_before = 1 }
+				if = {
+					limit = { check_variable = { dac_story_before = 20 } }
+					country_event = { id = dac_story.1 hours = 6 }
+				}
+				if = {
+					limit = { check_variable = { dac_story_before = 45 } }
+					country_event = { id = dac_story.2 hours = 6 }
+				}
+				if = {
+					limit = { check_variable = { dac_story_before = 75 } }
+					country_event = { id = dac_story.3 hours = 6 }
+				}
+				if = {
+					limit = { check_variable = { dac_story_before = 105 } }
+					country_event = { id = dac_story.4 hours = 6 }
+				}
+				if = {
+					limit = { check_variable = { dac_story_before = 135 } }
+					country_event = { id = dac_story.5 hours = 6 }
+				}
+				if = {
+					limit = { check_variable = { dac_story_before = 165 } }
+					country_event = { id = dac_story.6 hours = 6 }
+				}
+				if = {
+					limit = { check_variable = { dac_story_before = 195 } }
+					country_event = { id = dac_story.7 hours = 6 }
+				}
+				if = {
+					limit = { check_variable = { dac_story_before = 225 } }
+					country_event = { id = dac_story.8 hours = 6 }
+				}
+				if = {
+					limit = { check_variable = { dac_story_before = 255 } }
+					country_event = { id = dac_story.9 hours = 6 }
+				}
+				if = {
+					limit = { check_variable = { dac_story_before = 285 } }
+					country_event = { id = dac_story.10 hours = 6 }
+				}
+				if = {
+					limit = { check_variable = { dac_story_before = 315 } }
+					country_event = { id = dac_story.11 hours = 6 }
+				}
+				if = {
+					limit = { check_variable = { dac_story_before = 345 } }
+					country_event = { id = dac_story.12 hours = 6 }
+				}
+				if = {
+					limit = { check_variable = { dac_story_before = 420 } }
+					country_event = { id = dac_story.13 hours = 6 }
+				}
+				if = {
+					limit = { check_variable = { dac_story_before = 520 } }
+					country_event = { id = dac_story.14 hours = 6 }
+				}
+				if = {
+					limit = {
+						check_variable = { dac_story_before = 180 }
+						NOT = { has_global_flag = dac_story_news_61 }
+					}
+					set_global_flag = dac_story_news_61
+					news_event = { id = dac_story.61 hours = 6 }
+				}
+			}
+			# durante: os dois lados recebem. A conta nao zera, para uma segunda guerra continuar a historia sem repetir
+			else_if = {
+				limit = {
+					country_exists = MNR
+					has_war_with = MNR
+				}
+				add_to_variable = { dac_story_war = 1 }
+				if = {
+					limit = { check_variable = { dac_story_war = 10 } }
+					country_event = { id = dac_story.21 hours = 6 }
+					MNR = { country_event = { id = dac_story.21 hours = 6 } }
+				}
+				if = {
+					limit = { check_variable = { dac_story_war = 25 } }
+					country_event = { id = dac_story.22 hours = 6 }
+					MNR = { country_event = { id = dac_story.22 hours = 6 } }
+				}
+				if = {
+					limit = { check_variable = { dac_story_war = 45 } }
+					country_event = { id = dac_story.23 hours = 6 }
+					MNR = { country_event = { id = dac_story.23 hours = 6 } }
+				}
+				if = {
+					limit = { check_variable = { dac_story_war = 65 } }
+					country_event = { id = dac_story.24 hours = 6 }
+					MNR = { country_event = { id = dac_story.24 hours = 6 } }
+				}
+				if = {
+					limit = { check_variable = { dac_story_war = 90 } }
+					country_event = { id = dac_story.25 hours = 6 }
+					MNR = { country_event = { id = dac_story.25 hours = 6 } }
+				}
+				if = {
+					limit = { check_variable = { dac_story_war = 115 } }
+					country_event = { id = dac_story.26 hours = 6 }
+					MNR = { country_event = { id = dac_story.26 hours = 6 } }
+				}
+				if = {
+					limit = { check_variable = { dac_story_war = 140 } }
+					country_event = { id = dac_story.27 hours = 6 }
+					MNR = { country_event = { id = dac_story.27 hours = 6 } }
+				}
+				if = {
+					limit = { check_variable = { dac_story_war = 165 } }
+					country_event = { id = dac_story.28 hours = 6 }
+					MNR = { country_event = { id = dac_story.28 hours = 6 } }
+				}
+				if = {
+					limit = { check_variable = { dac_story_war = 190 } }
+					country_event = { id = dac_story.29 hours = 6 }
+					MNR = { country_event = { id = dac_story.29 hours = 6 } }
+				}
+				if = {
+					limit = { check_variable = { dac_story_war = 220 } }
+					country_event = { id = dac_story.30 hours = 6 }
+					MNR = { country_event = { id = dac_story.30 hours = 6 } }
+				}
+				if = {
+					limit = { check_variable = { dac_story_war = 250 } }
+					country_event = { id = dac_story.31 hours = 6 }
+					MNR = { country_event = { id = dac_story.31 hours = 6 } }
+				}
+				if = {
+					limit = { check_variable = { dac_story_war = 285 } }
+					country_event = { id = dac_story.32 hours = 6 }
+					MNR = { country_event = { id = dac_story.32 hours = 6 } }
+				}
+				if = {
+					limit = { check_variable = { dac_story_war = 320 } }
+					country_event = { id = dac_story.33 hours = 6 }
+					MNR = { country_event = { id = dac_story.33 hours = 6 } }
+				}
+				if = {
+					limit = { check_variable = { dac_story_war = 345 } }
+					country_event = { id = dac_story.34 hours = 6 }
+					MNR = { country_event = { id = dac_story.34 hours = 6 } }
+				}
+				if = {
+					limit = { check_variable = { dac_story_war = 400 } }
+					country_event = { id = dac_story.35 hours = 6 }
+					MNR = { country_event = { id = dac_story.35 hours = 6 } }
+				}
+				if = {
+					limit = { check_variable = { dac_story_war = 470 } }
+					country_event = { id = dac_story.36 hours = 6 }
+					MNR = { country_event = { id = dac_story.36 hours = 6 } }
+				}
+				if = {
+					limit = { check_variable = { dac_story_war = 560 } }
+					country_event = { id = dac_story.37 hours = 6 }
+					MNR = { country_event = { id = dac_story.37 hours = 6 } }
+				}
+				if = {
+					limit = {
+						check_variable = { dac_story_war = 205 }
+						NOT = { has_global_flag = dac_story_news_62 }
+					}
+					set_global_flag = dac_story_news_62
+					news_event = { id = dac_story.62 hours = 6 }
+				}
+			}
+			# reconstrucao, se o governo imperial venceu
+			else_if = {
+				limit = {
+					has_country_flag = MON_uprising_won
+					NOT = { country_exists = MNR }
+					NOT = { has_war_with = ORA }
+					NOT = { has_war_with = EMP }
+				}
+				add_to_variable = { dac_story_after = 1 }
+				if = {
+					limit = { check_variable = { dac_story_after = 7 } }
+					country_event = { id = dac_story.41 hours = 6 }
+				}
+				if = {
+					limit = { check_variable = { dac_story_after = 25 } }
+					country_event = { id = dac_story.42 hours = 6 }
+				}
+				if = {
+					limit = { check_variable = { dac_story_after = 50 } }
+					country_event = { id = dac_story.43 hours = 6 }
+				}
+				if = {
+					limit = { check_variable = { dac_story_after = 80 } }
+					country_event = { id = dac_story.44 hours = 6 }
+				}
+				if = {
+					limit = { check_variable = { dac_story_after = 110 } }
+					country_event = { id = dac_story.45 hours = 6 }
+				}
+				if = {
+					limit = { check_variable = { dac_story_after = 145 } }
+					country_event = { id = dac_story.46 hours = 6 }
+				}
+				if = {
+					limit = { check_variable = { dac_story_after = 180 } }
+					country_event = { id = dac_story.47 hours = 6 }
+				}
+				if = {
+					limit = { check_variable = { dac_story_after = 220 } }
+					country_event = { id = dac_story.48 hours = 6 }
+				}
+				if = {
+					limit = { check_variable = { dac_story_after = 260 } }
+					country_event = { id = dac_story.49 hours = 6 }
+				}
+				if = {
+					limit = { check_variable = { dac_story_after = 300 } }
+					country_event = { id = dac_story.51 hours = 6 }
+				}
+				if = {
+					limit = { check_variable = { dac_story_after = 365 } }
+					country_event = { id = dac_story.52 hours = 6 }
+				}
+				if = {
+					limit = {
+						check_variable = { dac_story_after = 120 }
+						NOT = { has_global_flag = dac_story_news_63 }
+					}
+					set_global_flag = dac_story_news_63
+					news_event = { id = dac_story.63 hours = 6 }
+				}
+			}
+		}
+	}
+	on_daily_MNR = {
+		effect = {
+			# reconstrucao, se a revolta venceu
+			if = {
+				limit = {
+					has_global_flag = { flag = mon_cala_uprising days > 3 }
+					controls_state = 9
+					NOT = { has_war_with = MON }
+					NOT = { has_war_with = ORA }
+				}
+				add_to_variable = { dac_story_after = 1 }
+				if = {
+					limit = { check_variable = { dac_story_after = 7 } }
+					country_event = { id = dac_story.41 hours = 6 }
+				}
+				if = {
+					limit = { check_variable = { dac_story_after = 25 } }
+					country_event = { id = dac_story.42 hours = 6 }
+				}
+				if = {
+					limit = { check_variable = { dac_story_after = 50 } }
+					country_event = { id = dac_story.43 hours = 6 }
+				}
+				if = {
+					limit = { check_variable = { dac_story_after = 80 } }
+					country_event = { id = dac_story.44 hours = 6 }
+				}
+				if = {
+					limit = { check_variable = { dac_story_after = 110 } }
+					country_event = { id = dac_story.45 hours = 6 }
+				}
+				if = {
+					limit = { check_variable = { dac_story_after = 145 } }
+					country_event = { id = dac_story.46 hours = 6 }
+				}
+				if = {
+					limit = { check_variable = { dac_story_after = 180 } }
+					country_event = { id = dac_story.47 hours = 6 }
+				}
+				if = {
+					limit = { check_variable = { dac_story_after = 220 } }
+					country_event = { id = dac_story.48 hours = 6 }
+				}
+				if = {
+					limit = { check_variable = { dac_story_after = 260 } }
+					country_event = { id = dac_story.49 hours = 6 }
+				}
+				if = {
+					limit = { check_variable = { dac_story_after = 300 } }
+					country_event = { id = dac_story.50 hours = 6 }
+				}
+				if = {
+					limit = { check_variable = { dac_story_after = 365 } }
+					country_event = { id = dac_story.52 hours = 6 }
+				}
+				if = {
+					limit = {
+						check_variable = { dac_story_after = 120 }
+						NOT = { has_global_flag = dac_story_news_63 }
+					}
+					set_global_flag = dac_story_news_63
+					news_event = { id = dac_story.63 hours = 6 }
+				}
+			}
+		}
+	}
+}

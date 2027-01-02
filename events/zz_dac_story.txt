@@ -1,0 +1,627 @@
+add_namespace = dac_story
+
+# historias da guerra de Mon Cala. 1-14: antes da guerra, 21-37: durante, 41-52: reconstrucao, 61-63: noticias para todos
+# disparados por common\on_actions\zz_dac_story_on_actions.txt
+country_event = {
+	id = dac_story.1
+	title = dac_story.1.t
+	desc = dac_story.1.d
+	picture = GFX_report_event_generic_industry
+	is_triggered_only = yes
+
+	option = {
+		name = dac_story.1.a
+	}
+}
+
+country_event = {
+	id = dac_story.2
+	title = dac_story.2.t
+	desc = dac_story.2.d
+	picture = GFX_report_event_martial_law_jedha
+	is_triggered_only = yes
+
+	option = {
+		name = dac_story.2.a
+	}
+}
+
+country_event = {
+	id = dac_story.3
+	title = dac_story.3.t
+	desc = dac_story.3.d
+	picture = GFX_report_event_shipyard
+	is_triggered_only = yes
+
+	option = {
+		name = dac_story.3.a
+		add_stability = -0.01
+	}
+}
+
+country_event = {
+	id = dac_story.4
+	title = dac_story.4.t
+	desc = dac_story.4.d
+	picture = GFX_report_event_generic_spaceport
+	is_triggered_only = yes
+
+	option = {
+		name = dac_story.4.a
+	}
+}
+
+country_event = {
+	id = dac_story.5
+	title = dac_story.5.t
+	desc = dac_story.5.d
+	picture = GFX_report_event_rebel_meeting
+	# o jogador escolhe com calma
+	timeout_days = 36500
+	is_triggered_only = yes
+
+	option = {
+		name = dac_story.5.a
+		add_political_power = 25
+		add_stability = -0.01
+	}
+
+	option = {
+		name = dac_story.5.b
+		add_political_power = 25
+		add_stability = -0.01
+	}
+
+	option = {
+		name = dac_story.5.c
+		add_stability = 0.01
+		add_political_power = -25
+	}
+}
+
+country_event = {
+	id = dac_story.6
+	title = dac_story.6.t
+	desc = dac_story.6.d
+	picture = GFX_report_event_hologram
+	is_triggered_only = yes
+
+	option = {
+		name = dac_story.6.a
+	}
+}
+
+country_event = {
+	id = dac_story.7
+	title = dac_story.7.t
+	desc = dac_story.7.d
+	picture = GFX_report_event_generic_isb
+	is_triggered_only = yes
+
+	option = {
+		name = dac_story.7.a
+	}
+}
+
+country_event = {
+	id = dac_story.8
+	title = dac_story.8.t
+	desc = dac_story.8.d
+	picture = GFX_report_event_generic_industry
+	is_triggered_only = yes
+
+	option = {
+		name = dac_story.8.a
+		add_stability = -0.01
+	}
+}
+
+country_event = {
+	id = dac_story.9
+	title = dac_story.9.t
+	desc = dac_story.9.d
+	picture = GFX_report_event_generic_two_imperials
+	is_triggered_only = yes
+
+	option = {
+		name = dac_story.9.a
+	}
+}
+
+country_event = {
+	id = dac_story.10
+	title = dac_story.10.t
+	desc = dac_story.10.d
+	picture = GFX_report_event_generic_comlink
+	is_triggered_only = yes
+
+	option = {
+		name = dac_story.10.a
+		add_war_support = 0.01
+	}
+}
+
+country_event = {
+	id = dac_story.11
+	title = dac_story.11.t
+	desc = dac_story.11.d
+	picture = GFX_report_event_generic_blaster
+	is_triggered_only = yes
+
+	option = {
+		name = dac_story.11.a
+		add_war_support = 0.01
+		add_stability = -0.01
+	}
+}
+
+country_event = {
+	id = dac_story.12
+	title = dac_story.12.t
+	desc = dac_story.12.d
+	picture = GFX_report_event_mon_cala_fleet
+	is_triggered_only = yes
+
+	option = {
+		name = dac_story.12.a
+	}
+}
+
+country_event = {
+	id = dac_story.13
+	title = dac_story.13.t
+	desc = dac_story.13.d
+	picture = GFX_report_event_generic_isd
+	is_triggered_only = yes
+
+	option = {
+		name = dac_story.13.a
+	}
+}
+
+country_event = {
+	id = dac_story.14
+	title = dac_story.14.t
+	desc = dac_story.14.d
+	picture = GFX_report_event_ferrix_incident
+	is_triggered_only = yes
+
+	option = {
+		name = dac_story.14.a
+	}
+}
+
+country_event = {
+	id = dac_story.21
+	title = dac_story.21.t
+	desc = dac_story.21.d
+	picture = GFX_report_event_generic_explosion
+	is_triggered_only = yes
+
+	option = {
+		name = dac_story.21.a
+	}
+}
+
+country_event = {
+	id = dac_story.22
+	title = dac_story.22.t
+	desc = dac_story.22.d
+	picture = GFX_report_event_generic_fighting
+	is_triggered_only = yes
+
+	option = {
+		name = dac_story.22.a
+	}
+}
+
+country_event = {
+	id = dac_story.23
+	title = dac_story.23.t
+	desc = dac_story.23.d
+	picture = GFX_report_event_generic_comlink
+	is_triggered_only = yes
+
+	option = {
+		name = dac_story.23.a
+	}
+}
+
+country_event = {
+	id = dac_story.24
+	title = dac_story.24.t
+	desc = dac_story.24.d
+	picture = GFX_report_event_generic_fighting
+	is_triggered_only = yes
+
+	option = {
+		name = dac_story.24.a
+		add_stability = -0.01
+	}
+}
+
+country_event = {
+	id = dac_story.25
+	title = dac_story.25.t
+	desc = dac_story.25.d
+	picture = GFX_report_event_hologram
+	is_triggered_only = yes
+
+	option = {
+		name = dac_story.25.a
+	}
+}
+
+country_event = {
+	id = dac_story.26
+	title = dac_story.26.t
+	desc = dac_story.26.d
+	picture = GFX_report_event_generic_comlink
+	# o jogador escolhe com calma
+	timeout_days = 36500
+	is_triggered_only = yes
+
+	option = {
+		name = dac_story.26.a
+		add_stability = 0.02
+		add_war_support = -0.01
+	}
+
+	option = {
+		name = dac_story.26.b
+		add_war_support = 0.01
+		add_stability = -0.01
+	}
+}
+
+country_event = {
+	id = dac_story.27
+	title = dac_story.27.t
+	desc = dac_story.27.d
+	picture = GFX_report_event_generic_industry
+	is_triggered_only = yes
+
+	option = {
+		name = dac_story.27.a
+	}
+}
+
+country_event = {
+	id = dac_story.28
+	title = dac_story.28.t
+	desc = dac_story.28.d
+	picture = GFX_report_event_generic_spaceport
+	is_triggered_only = yes
+
+	option = {
+		name = dac_story.28.a
+	}
+}
+
+country_event = {
+	id = dac_story.29
+	title = dac_story.29.t
+	desc = dac_story.29.d
+	picture = GFX_report_event_shipyard
+	is_triggered_only = yes
+
+	option = {
+		name = dac_story.29.a
+		add_stability = -0.01
+	}
+}
+
+country_event = {
+	id = dac_story.30
+	title = dac_story.30.t
+	desc = dac_story.30.d
+	picture = GFX_report_event_generic_spaceport
+	is_triggered_only = yes
+
+	option = {
+		name = dac_story.30.a
+	}
+}
+
+country_event = {
+	id = dac_story.31
+	title = dac_story.31.t
+	desc = dac_story.31.d
+	picture = GFX_report_event_rugosa_fall
+	is_triggered_only = yes
+
+	option = {
+		name = dac_story.31.a
+	}
+}
+
+country_event = {
+	id = dac_story.32
+	title = dac_story.32.t
+	desc = dac_story.32.d
+	picture = GFX_report_event_generic_isd
+	is_triggered_only = yes
+
+	option = {
+		name = dac_story.32.a
+	}
+}
+
+country_event = {
+	id = dac_story.33
+	title = dac_story.33.t
+	desc = dac_story.33.d
+	picture = GFX_report_event_hologram
+	is_triggered_only = yes
+
+	option = {
+		name = dac_story.33.a
+	}
+}
+
+country_event = {
+	id = dac_story.34
+	title = dac_story.34.t
+	desc = dac_story.34.d
+	picture = GFX_report_event_generic_blaster
+	is_triggered_only = yes
+
+	option = {
+		name = dac_story.34.a
+	}
+}
+
+country_event = {
+	id = dac_story.35
+	title = dac_story.35.t
+	desc = dac_story.35.d
+	picture = GFX_report_event_mon_cala_fleet
+	is_triggered_only = yes
+
+	option = {
+		name = dac_story.35.a
+	}
+}
+
+country_event = {
+	id = dac_story.36
+	title = dac_story.36.t
+	desc = dac_story.36.d
+	picture = GFX_report_event_generic_fighting
+	is_triggered_only = yes
+
+	option = {
+		name = dac_story.36.a
+		add_war_support = 0.01
+	}
+}
+
+country_event = {
+	id = dac_story.37
+	title = dac_story.37.t
+	desc = dac_story.37.d
+	picture = GFX_report_event_incursion_for_gerrera
+	is_triggered_only = yes
+
+	option = {
+		name = dac_story.37.a
+	}
+}
+
+country_event = {
+	id = dac_story.41
+	title = dac_story.41.t
+	desc = dac_story.41.d
+	picture = GFX_report_event_mon_cala_fleet
+	is_triggered_only = yes
+
+	option = {
+		name = dac_story.41.a
+		add_stability = 0.01
+	}
+}
+
+country_event = {
+	id = dac_story.42
+	title = dac_story.42.t
+	desc = dac_story.42.d
+	picture = GFX_report_event_hologram
+	is_triggered_only = yes
+
+	option = {
+		name = dac_story.42.a
+	}
+}
+
+country_event = {
+	id = dac_story.43
+	title = dac_story.43.t
+	desc = dac_story.43.d
+	picture = GFX_report_event_generic_spaceport
+	is_triggered_only = yes
+
+	option = {
+		name = dac_story.43.a
+	}
+}
+
+country_event = {
+	id = dac_story.44
+	title = dac_story.44.t
+	desc = dac_story.44.d
+	picture = GFX_report_event_generic_explosion
+	is_triggered_only = yes
+
+	option = {
+		name = dac_story.44.a
+	}
+}
+
+country_event = {
+	id = dac_story.45
+	title = dac_story.45.t
+	desc = dac_story.45.d
+	picture = GFX_report_event_generic_fighting
+	# o jogador escolhe com calma
+	timeout_days = 36500
+	is_triggered_only = yes
+
+	option = {
+		name = dac_story.45.a
+		add_political_power = -50
+		add_stability = 0.02
+	}
+
+	option = {
+		name = dac_story.45.b
+		add_political_power = 25
+		add_war_support = 0.01
+	}
+}
+
+country_event = {
+	id = dac_story.46
+	title = dac_story.46.t
+	desc = dac_story.46.d
+	picture = GFX_report_event_generic_industry
+	is_triggered_only = yes
+
+	option = {
+		name = dac_story.46.a
+		add_stability = 0.01
+	}
+}
+
+country_event = {
+	id = dac_story.47
+	title = dac_story.47.t
+	desc = dac_story.47.d
+	picture = GFX_report_event_rebel_meeting
+	is_triggered_only = yes
+
+	option = {
+		name = dac_story.47.a
+		add_stability = 0.01
+	}
+}
+
+country_event = {
+	id = dac_story.48
+	title = dac_story.48.t
+	desc = dac_story.48.d
+	picture = GFX_report_event_mon_cala_fleet
+	is_triggered_only = yes
+
+	option = {
+		name = dac_story.48.a
+	}
+}
+
+country_event = {
+	id = dac_story.49
+	title = dac_story.49.t
+	desc = dac_story.49.d
+	picture = GFX_report_event_shipyard
+	is_triggered_only = yes
+
+	option = {
+		name = dac_story.49.a
+		add_political_power = 25
+	}
+}
+
+country_event = {
+	id = dac_story.50
+	title = dac_story.50.t
+	desc = dac_story.50.d
+	picture = GFX_report_event_generic_isb
+	is_triggered_only = yes
+
+	option = {
+		name = dac_story.50.a
+		add_stability = 0.01
+	}
+}
+
+country_event = {
+	id = dac_story.51
+	title = dac_story.51.t
+	desc = dac_story.51.d
+	picture = GFX_report_event_martial_law_jedha
+	is_triggered_only = yes
+
+	option = {
+		name = dac_story.51.a
+	}
+}
+
+country_event = {
+	id = dac_story.52
+	title = dac_story.52.t
+	desc = dac_story.52.d
+	picture = GFX_report_event_generic_comlink
+	is_triggered_only = yes
+
+	option = {
+		name = dac_story.52.a
+		add_stability = 0.02
+	}
+}
+
+news_event = {
+	id = dac_story.61
+	title = dac_story.61.t
+	desc = dac_story.61.d
+	picture = GFX_event_valachord_007
+	major = yes
+	is_triggered_only = yes
+
+	option = {
+		name = dac_story.61.a
+		trigger = { has_government = imperial }
+	}
+
+	option = {
+		name = dac_story.61.b
+		trigger = { NOT = { has_government = imperial } }
+	}
+}
+
+news_event = {
+	id = dac_story.62
+	title = dac_story.62.t
+	desc = dac_story.62.d
+	picture = GFX_event_valachord_007
+	major = yes
+	is_triggered_only = yes
+
+	option = {
+		name = dac_story.62.a
+		trigger = { has_government = imperial }
+	}
+
+	option = {
+		name = dac_story.62.b
+		trigger = { NOT = { has_government = imperial } }
+	}
+}
+
+news_event = {
+	id = dac_story.63
+	title = dac_story.63.t
+	desc = dac_story.63.d
+	picture = GFX_event_valachord_007
+	major = yes
+	is_triggered_only = yes
+
+	option = {
+		name = dac_story.63.a
+		trigger = { has_government = imperial }
+	}
+
+	option = {
+		name = dac_story.63.b
+		trigger = { NOT = { has_government = imperial } }
+	}
+}
+
