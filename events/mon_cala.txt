@@ -12,23 +12,6 @@ country_event = {
 	is_triggered_only = yes
 	
 	option = {
-		name = moncal.1.a
-		hidden_effect = { mon_cala_start_civil_war = yes }
-		
-		if = {
-			limit = { is_ai = no }
-			MON = {
-				change_tag_from = ROOT
-			}
-		}
-		trigger = {
-			OR = {
-				tag = ORA
-				tag = EMP
-			}
-		}
-	}
-	option = {
 		name = moncal.1.b
 		hidden_effect = { mon_cala_start_civil_war = yes }
 		
