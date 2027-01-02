@@ -14,10 +14,12 @@ state={
 	history = {
 		owner = ALD
 		add_core_of = ALD
+		add_extra_state_shared_building_slots = 7
 		buildings = {
 			infrastructure = 3
 			dockyard = 1
-			industrial_complex = 4
+			industrial_complex = 6
+			arms_factory = 3
 			882 = {
 				naval_base = 2
 			}
