@@ -1,0 +1,63 @@
+# Chefes de guerra Wookiee (so a unidade wookiee_warchiefs): porrete e escudo, animacoes proprias. O porrete faz parte do modelo
+	entity = {
+		name = "wookiee_warchiefs_entity"
+		pdxmesh = "wookiee_warchief_mesh"
+
+		default_state = "idle"
+		state = { name = "attack"	animation = "smash"	animation_blend_time = 0.2 animation_speed = 1.0 looping = no next_state = "attack" chance = 1
+			event = { time = 0.9 sound = { soundeffect = "rock_impact" } }
+		}
+		state = { name = "attack"	animation = "sweep"	animation_blend_time = 0.2 animation_speed = 1.0 looping = no next_state = "attack" chance = 1
+			event = { time = 0.82 sound = { soundeffect = "rock_impact" } }
+		}
+		state = { name = "defend"	animation = "defend"	animation_blend_time = 0.2 animation_speed = 1.0 
+			event = { time = 0.55 sound = { soundeffect = "metal_impact" } }
+			event = { time = 0.96 sound = { soundeffect = "metal_impact" } }
+			event = { time = 1.56 sound = { soundeffect = "rock_impact" } }
+		}
+		state = { name = "support_attack"	animation = "smash"	animation_blend_time = 0.2 animation_speed = 1.0 
+			event = { time = 0.9 sound = { soundeffect = "rock_impact" } }
+		}
+		state = { name = "move"	animation = "move"	animation_blend_time = 0.2 animation_speed = 1.0 
+			event = { sound = { soundeffect = "infantry_move_animation" } }
+		}
+		state = { name = "retreat"	animation = "move"	animation_blend_time = 0.2 animation_speed = 1.35 
+			event = { sound = { soundeffect = "infantry_move_animation" } }
+		}
+		state = { name = "death"	animation = "death"	animation_blend_time = 0.3 animation_speed = 1.0  }
+		state = { name = "idle"	animation = "idle"	animation_blend_time = 0.3 animation_speed = 1.0 looping = no }
+		state = { name = "training"	animation = "smash"	animation_blend_time = 0.3 animation_speed = 0.8 chance = 1 looping = no }
+		state = { name = "training"	animation = "sweep"	animation_blend_time = 0.3 animation_speed = 0.8 chance = 1 looping = no }
+
+		scale = 1.1
+	}
+
+	entity = {
+		name = "KAR_wookiee_warchiefs_entity"
+		clone = "wookiee_warchiefs_entity"
+	}
+
+	entity = {
+		name = "KAE_wookiee_warchiefs_entity"
+		clone = "wookiee_warchiefs_entity"
+	}
+
+	entity = {
+		name = "imperial_gfx_wookiee_warchiefs_entity"
+		clone = "wookiee_warchiefs_entity"
+	}
+
+	entity = {
+		name = "rebel_gfx_wookiee_warchiefs_entity"
+		clone = "wookiee_warchiefs_entity"
+	}
+
+	entity = {
+		name = "galactic_gfx_wookiee_warchiefs_entity"
+		clone = "wookiee_warchiefs_entity"
+	}
+
+	entity = {
+		name = "mandalorian_gfx_wookiee_warchiefs_entity"
+		clone = "wookiee_warchiefs_entity"
+	}

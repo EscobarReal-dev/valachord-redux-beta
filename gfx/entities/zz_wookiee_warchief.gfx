@@ -1,0 +1,13 @@
+objectTypes = {
+	pdxmesh = {
+		name = "wookiee_warchief_mesh"
+		file = "gfx/models/units/wookiee_warchief/KAR_wookiee_warchief.mesh"
+
+		animation = { id = "smash"	type = "wookiee_club_smash_anim" }
+		animation = { id = "sweep"	type = "wookiee_club_sweep_anim" }
+		animation = { id = "defend"	type = "wookiee_club_defend_anim" }
+		animation = { id = "idle"	type = "wookiee_club_idle_anim" }
+		animation = { id = "move"	type = "wookiee_club_move_anim" }
+		animation = { id = "death"	type = "GER_infantry_mg_death_animation" }
+	}
+}

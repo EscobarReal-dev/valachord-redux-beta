@@ -1,0 +1,25 @@
+# golpes de porrete do chefe Wookiee
+animation = {
+	name = "wookiee_club_smash_anim"
+	file = "wookiee_club_smash.anim"
+}
+
+animation = {
+	name = "wookiee_club_sweep_anim"
+	file = "wookiee_club_sweep.anim"
+}
+
+animation = {
+	name = "wookiee_club_defend_anim"
+	file = "wookiee_club_defend.anim"
+}
+
+animation = {
+	name = "wookiee_club_idle_anim"
+	file = "wookiee_club_idle.anim"
+}
+
+animation = {
+	name = "wookiee_club_move_anim"
+	file = "wookiee_club_move.anim"
+}
