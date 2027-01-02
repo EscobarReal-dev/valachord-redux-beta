@@ -54,6 +54,7 @@ add_ideas = {
 	limited_exports
 	shadow_world
 	scars_from_republic
+	UMB_children_of_the_dark
 }
 
 recruit_character = UMB_enodius
