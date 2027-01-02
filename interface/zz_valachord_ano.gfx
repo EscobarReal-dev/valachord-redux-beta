@@ -7,4 +7,16 @@ spriteTypes = {
 		name = "GFX_valachord_ano_48"
 		textureFile = "gfx/interface/topbar/valachord_ano_48.png"
 	}
+	# barra da data sem clarear com o mouse em cima: o fundo preto do ano em BBY/ABY apareceria
+	spriteType = {
+		name = "GFX_valachord_date_bar"
+		textureFile = "gfx/interface/date_pause_button_bg.dds"
+		effectFile = "gfx/FX/buttonstate_onlydisable.lua"
+	}
+	spriteType = {
+		name = "GFX_valachord_date_bar_paused"
+		textureFile = "gfx/interface/date_pause_button.dds"
+		noOfFrames = 2
+		effectFile = "gfx/FX/buttonstate_onlydisable.lua"
+	}
 }

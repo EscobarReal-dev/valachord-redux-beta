@@ -569,7 +569,7 @@ guiTypes = {
 
 			buttonType = {
 				name = "pause_button_date"
-				quadTextureSprite ="GFX_date_pause_button_bg"
+				quadTextureSprite ="GFX_valachord_date_bar"
 				position = { x = -197 y = 0 }
 				Orientation = "UPPER_RIGHT"
 				shortcut = "SPACE" #Will be disabled in MP from code
@@ -578,7 +578,7 @@ guiTypes = {
 			
 			buttonType = {
 				name = "pause_button_date_paused"
-				quadTextureSprite ="GFX_date_pause_button"
+				quadTextureSprite ="GFX_valachord_date_bar_paused"
 				position = { x = -197 y = 0 }
 				Orientation = "UPPER_RIGHT"
 				shortcut = "SPACE" #Will be disabled in MP from code
