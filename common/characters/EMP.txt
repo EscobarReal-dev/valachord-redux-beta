@@ -1300,7 +1300,8 @@ characters = {
 				large = "gfx/leaders/EMP/Rohm_Moc.png"
 			}
 		}
-	}	EMP_hurst_romodi = {
+	}
+	EMP_hurst_romodi = {
 		name = "Hurst Romodi"
 		field_marshal = {
 			traits = { politically_connected old_guard land_clonewars_veteran tarkinist_officer }
@@ -1332,7 +1333,6 @@ characters = {
 			}
 		}
 	}
-
 
 	EMP_paltr_carvin = {
 		name = "Paltr Carvin"
