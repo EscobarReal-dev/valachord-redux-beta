@@ -43,35 +43,6 @@ characters = {
 			}
 		}
 	}
-	ORA_hurst_romodi = {
-		name = "Hurst Romodi"
-		field_marshal = {
-			traits = { politically_connected old_guard land_clonewars_veteran tarkinist_officer }
-			skill = 3
-			attack_skill = 3
-			defense_skill = 4
-			planning_skill = 3
-			logistics_skill = 2
-		}
-		advisor = {
-			slot = army_chief
-			idea_token = ORA_hurst_romodi_advisor
-			ledger = army
-			cost = 150
-				traits = {
-					army_chief_defensive_3
-				}
-				ai_will_do = {
-					factor = 15.000
-				}
-		}
-		portraits = {
-			army = {
-				large = "gfx/leaders/ORA/Hurst_Romodi.png"
-				small = "gfx/interface/ideas/ORA/Minister_Romodi.png"
-			}
-		}
-	}
 	ORA_josef_grunger = {
 		name = "Josef Grunger"
 		navy_leader = {

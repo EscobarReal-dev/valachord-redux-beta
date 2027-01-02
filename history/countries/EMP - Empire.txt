@@ -128,6 +128,7 @@ recruit_character = EMP_trech_molock
 recruit_character = EMP_lorth_needa
 recruit_character = EMP_siward_cass
 recruit_character = EMP_rom_mohc
+recruit_character = EMP_hurst_romodi
 recruit_character = EMP_pellaeon
 recruit_character = EMP_osvald_teshik
 recruit_character = EMP_rufaan_tigellinus

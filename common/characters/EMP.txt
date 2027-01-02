@@ -1268,8 +1268,8 @@ characters = {
 	EMP_rom_mohc = {
 		name = "Rom Mohc"
 		# heroi das Guerras Clonicas, ex-stormtrooper de assalto e criador dos dark troopers
-		field_marshal = {
-			traits = { land_clonewars_veteran war_hero stormtrooper_officer trait_reckless politically_connected aggressive_assaulter }
+		corps_commander = {
+			traits = { land_clonewars_veteran war_hero stormtrooper_officer trait_reckless politically_connected }
 			skill = 4
 			attack_skill = 4
 			defense_skill = 3
@@ -1300,7 +1300,39 @@ characters = {
 				large = "gfx/leaders/EMP/Rohm_Moc.png"
 			}
 		}
+	}	EMP_hurst_romodi = {
+		name = "Hurst Romodi"
+		field_marshal = {
+			traits = { politically_connected old_guard land_clonewars_veteran tarkinist_officer }
+			skill = 3
+			attack_skill = 3
+			defense_skill = 4
+			planning_skill = 3
+			logistics_skill = 2
+		}
+		advisor = {
+			slot = army_chief
+			idea_token = EMP_hurst_romodi_advisor
+			ledger = army
+			cost = 150
+				allowed = {
+					original_tag = EMP
+				}
+				traits = {
+					army_chief_defensive_3
+				}
+				ai_will_do = {
+					factor = 15.000
+				}
+		}
+		portraits = {
+			army = {
+				large = "gfx/leaders/ORA/Hurst_Romodi.png"
+				small = "gfx/interface/ideas/ORA/Minister_Romodi.png"
+			}
+		}
 	}
+
 
 	EMP_paltr_carvin = {
 		name = "Paltr Carvin"
