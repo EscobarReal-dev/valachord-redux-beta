@@ -1,0 +1,46 @@
+defined_text = {
+	name = GetKAEThirstBar
+	text = {
+		trigger = { check_variable = { KAE_thirst < 10 } }
+		localization_key = KAE_thirst_bar_0
+	}
+	text = {
+		trigger = { check_variable = { KAE_thirst < 20 } }
+		localization_key = KAE_thirst_bar_1
+	}
+	text = {
+		trigger = { check_variable = { KAE_thirst < 30 } }
+		localization_key = KAE_thirst_bar_2
+	}
+	text = {
+		trigger = { check_variable = { KAE_thirst < 40 } }
+		localization_key = KAE_thirst_bar_3
+	}
+	text = {
+		trigger = { check_variable = { KAE_thirst < 50 } }
+		localization_key = KAE_thirst_bar_4
+	}
+	text = {
+		trigger = { check_variable = { KAE_thirst < 60 } }
+		localization_key = KAE_thirst_bar_5
+	}
+	text = {
+		trigger = { check_variable = { KAE_thirst < 70 } }
+		localization_key = KAE_thirst_bar_6
+	}
+	text = {
+		trigger = { check_variable = { KAE_thirst < 80 } }
+		localization_key = KAE_thirst_bar_7
+	}
+	text = {
+		trigger = { check_variable = { KAE_thirst < 90 } }
+		localization_key = KAE_thirst_bar_8
+	}
+	text = {
+		trigger = { check_variable = { KAE_thirst < 100 } }
+		localization_key = KAE_thirst_bar_9
+	}
+	text = {
+		localization_key = KAE_thirst_bar_10
+	}
+}

@@ -1,0 +1,88 @@
+# a sede do Cradossk sobe 5 por semana (on_weekly); as cacadas baixam
+KAE_hunters_thirst_category = {
+	KAE_hunt_wild_beasts = {
+		icon = generic_operation
+		allowed = { original_tag = KAE }
+		available = { check_variable = { KAE_thirst > 0 } }
+		cost = 25
+		fire_only_once = no
+		days_re_enable = 30
+		ai_will_do = {
+			base = 0
+			modifier = {
+				add = 100
+				check_variable = { KAE_thirst > 39 }
+			}
+		}
+		complete_effect = {
+			custom_effect_tooltip = KAE_thirst_down_10_tt
+			hidden_effect = {
+				subtract_from_variable = { KAE_thirst = 10 }
+				clamp_variable = { var = KAE_thirst min = 0 max = 100 }
+			}
+		}
+	}
+	KAE_hunt_a_monster = {
+		icon = generic_assassination
+		allowed = { original_tag = KAE }
+		available = { check_variable = { KAE_thirst > 0 } }
+		cost = 50
+		fire_only_once = no
+		days_remove = 21
+		days_re_enable = 90
+		ai_will_do = {
+			base = 0
+			modifier = {
+				add = 110
+				check_variable = { KAE_thirst > 39 }
+			}
+		}
+		remove_effect = {
+			custom_effect_tooltip = KAE_thirst_down_25_tt
+			hidden_effect = {
+				subtract_from_variable = { KAE_thirst = 25 }
+				clamp_variable = { var = KAE_thirst min = 0 max = 100 }
+			}
+			army_experience = 20
+		}
+	}
+	KAE_hunt_people = {
+		icon = generic_handcuffs
+		allowed = { original_tag = KAE }
+		available = {
+			check_variable = { KAE_thirst > 0 }
+			has_manpower > 2999
+		}
+		cost = 0
+		fire_only_once = no
+		days_re_enable = 45
+		ai_will_do = {
+			base = 0
+			modifier = {
+				add = 120
+				check_variable = { KAE_thirst > 69 }
+			}
+		}
+		complete_effect = {
+			custom_effect_tooltip = KAE_thirst_down_20_tt
+			hidden_effect = {
+				subtract_from_variable = { KAE_thirst = 20 }
+				clamp_variable = { var = KAE_thirst min = 0 max = 100 }
+			}
+			add_manpower = -3000
+			add_stability = -0.02
+		}
+	}
+	# a ultima: aberta pelo foco The Greatest Hunt (flag KAE_last_hunt_open)
+	KAE_hunt_bossk = {
+		icon = generic_scorched_earth
+		allowed = { original_tag = KAE }
+		visible = { has_country_flag = KAE_last_hunt_open }
+		cost = 100
+		fire_only_once = yes
+		ai_will_do = { base = 50 }
+		complete_effect = {
+			country_event = { id = kae_thirst.4 days = 3 }
+		}
+	}
+}

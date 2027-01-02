@@ -1,0 +1,98 @@
+# uma vez por semana
+KAE_thirst_tick = {
+	add_to_variable = { KAE_thirst = 5 }
+	clamp_variable = { var = KAE_thirst min = 0 max = 100 }
+	if = {
+		limit = { check_variable = { KAE_thirst > 99 } }
+		set_variable = { KAE_thirst = 50 }
+		random_list = {
+			1 = {
+				modifier = {
+					factor = 0
+					NOT = { any_country_division = { division_has_majority_template = trandoshan_hunter } }
+				}
+				country_event = kae_thirst.1
+			}
+			1 = {
+				country_event = kae_thirst.2
+			}
+			1 = {
+				modifier = {
+					factor = 0
+					NOT = { any_army_leader = { KAE_can_be_hunted = yes } }
+				}
+				country_event = kae_thirst.3
+			}
+		}
+	}
+}
+
+# uma divisao ao acaso perde 10% da forca. O jogo so fere por estado ou por template,
+# entao ela troca por um instante para um template igual, so dela
+KAE_thirst_hunt_division = {
+	division_template = {
+		name = "Hunted Pack"
+		is_locked = yes
+		regiments = {
+			trandoshan_hunter = { x = 0 y = 0 }
+			trandoshan_hunter = { x = 0 y = 1 }
+			trandoshan_hunter = { x = 0 y = 2 }
+			trandoshan_hunter = { x = 0 y = 3 }
+			trandoshan_hunter = { x = 0 y = 4 }
+			trandoshan_hunter = { x = 1 y = 0 }
+			trandoshan_hunter = { x = 1 y = 1 }
+			trandoshan_hunter = { x = 1 y = 2 }
+			trandoshan_hunter = { x = 1 y = 3 }
+			trandoshan_hunter = { x = 1 y = 4 }
+		}
+		support = {
+			engineer = { x = 0 y = 0 }
+			recon = { x = 0 y = 1 }
+		}
+	}
+	KAE_ensure_hunter_template = yes
+	random_country_division = {
+		limit = { division_has_majority_template = trandoshan_hunter }
+		change_division_template = { division_template = "Hunted Pack" }
+		every_state = {
+			damage_units = {
+				state = THIS
+				limit = { tag = KAE }
+				str_damage = 0.1
+				ratio = yes
+				template = "Hunted Pack"
+				army = yes
+			}
+		}
+		change_division_template = { division_template = "Trandoshan Hunters" }
+	}
+	delete_unit_template_and_units = {
+		division_template = "Hunted Pack"
+		disband = yes
+	}
+}
+
+# Cradossk morre na ultima cacada e Bossk assume
+KAE_bossk_takes_over = {
+	set_country_flag = KAE_cradossk_dead
+	set_country_flag = KAE_cradossk_gone
+	set_variable = { KAE_thirst = 0 }
+	create_country_leader = {
+		name = "Bossk"
+		desc = "POLITICS_KAE_BOSSK_DESC"
+		picture = "GFX_portrait_KAE_bossk"
+		expire = "1965.1.1"
+		ideology = crime_syndicate
+		traits = { KAE_master_of_the_guild KAE_his_fathers_killer }
+	}
+	if = {
+		limit = { has_character = KAE_cradossk }
+		retire_character = KAE_cradossk
+	}
+	else = {
+		random_army_leader = {
+			limit = { KAE_is_cradossk_marshal = yes }
+			retire = yes
+		}
+	}
+}

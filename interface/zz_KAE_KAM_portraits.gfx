@@ -23,4 +23,8 @@ spriteTypes = {
 		name = "GFX_portrait_KAM_edda_morvane"
 		texturefile = "gfx/leaders/EMP/Generic_Imperial_Female_1.png"
 	}
+	SpriteType = {
+		name = "GFX_portrait_KAE_bossk"
+		texturefile = "gfx/leaders/Bounty_Hunters/Bossk.png"
+	}
 }

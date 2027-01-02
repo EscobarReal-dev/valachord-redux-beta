@@ -85,6 +85,23 @@ KAE_hunting_accident = {
 	}
 }
 
+# so quando a KAE perde a guerra e fica com Trandosha (puppet_war_treaty_kashyyyk)
+KAE_try_cradossk_coup = {
+	if = {
+		limit = {
+			owns_state = 153
+			has_country_flag = KAE_cradossk_commander
+			NOT = { has_country_flag = KAE_cradossk_coup_done }
+			NOT = { has_completed_focus = KAE_a_chieftain_in_kachirho }
+			NOT = { has_completed_focus = KAE_a_proper_governor }
+			has_power_balance = { id = KAE_power_balance }
+			power_balance_value = { id = KAE_power_balance value < -0.2 }
+		}
+		set_country_flag = KAE_cradossk_coup_done
+		country_event = { id = kae_court.16 days = 5 }
+	}
+}
+
 # caminho secreto: Cradossk derruba o Tolruck
 KAE_cradossk_coup = {
 	set_country_flag = KAE_cradossk_rule

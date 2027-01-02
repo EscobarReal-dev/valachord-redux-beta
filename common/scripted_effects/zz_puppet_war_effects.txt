@@ -262,6 +262,7 @@ puppet_war_treaty_kashyyyk = {
 			limit = { owns_state = 153 }
 			set_capital = { state = 153 }
 		}
+		KAE_try_cradossk_coup = yes
 		country_event = { id = puppet_war.2 }
 	}
 	KAR = { country_event = { id = puppet_war.2 } }

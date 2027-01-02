@@ -1,0 +1,11 @@
+# escopo: personagem
+KAE_is_cradossk_marshal = {
+	has_trait = old_guard
+	has_trait = harsh_leader
+	has_trait = exotic_hunter
+	has_trait = offensive_doctrine
+}
+KAE_can_be_hunted = {
+	is_country_leader = no
+	NOT = { KAE_is_cradossk_marshal = yes }
+}

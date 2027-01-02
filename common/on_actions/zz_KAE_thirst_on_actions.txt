@@ -1,0 +1,14 @@
+on_actions = {
+	on_weekly_KAE = {
+		effect = {
+			if = {
+				limit = {
+					has_country_flag = KAE_cradossk_rule
+					NOT = { has_country_flag = KAE_cradossk_dead }
+					has_capitulated = no
+				}
+				KAE_thirst_tick = yes
+			}
+		}
+	}
+}

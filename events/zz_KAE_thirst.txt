@@ -1,0 +1,98 @@
+add_namespace = kae_thirst
+
+# a sede chegou a 100: um destes, ao acaso
+country_event = {
+	id = kae_thirst.1
+	title = kae_thirst.1.t
+	desc = kae_thirst.1.d
+	picture = GFX_report_event_generic_fighting
+	is_triggered_only = yes
+
+	option = {
+		name = kae_thirst.1.a
+		custom_effect_tooltip = KAE_thirst_division_tt
+		hidden_effect = { KAE_thirst_hunt_division = yes }
+	}
+}
+
+country_event = {
+	id = kae_thirst.2
+	title = kae_thirst.2.t
+	desc = kae_thirst.2.d
+	picture = GFX_report_event_generic_explosion
+	is_triggered_only = yes
+
+	option = {
+		name = kae_thirst.2.a
+		add_stability = -0.03
+		add_manpower = -2000
+		custom_effect_tooltip = KAE_thirst_building_tt
+		hidden_effect = {
+			random_owned_controlled_state = {
+				limit = {
+					OR = {
+						industrial_complex > 0
+						arms_factory > 0
+						dockyard > 0
+					}
+				}
+				if = {
+					limit = { industrial_complex > 0 }
+					damage_building = {
+						type = industrial_complex
+						damage = 1
+					}
+				}
+				else_if = {
+					limit = { arms_factory > 0 }
+					damage_building = {
+						type = arms_factory
+						damage = 1
+					}
+				}
+				else = {
+					damage_building = {
+						type = dockyard
+						damage = 1
+					}
+				}
+			}
+		}
+	}
+}
+
+country_event = {
+	id = kae_thirst.3
+	title = kae_thirst.3.t
+	desc = kae_thirst.3.d
+	picture = GFX_report_event_generic_blaster
+	is_triggered_only = yes
+
+	option = {
+		name = kae_thirst.3.a
+		custom_effect_tooltip = KAE_thirst_commander_tt
+		hidden_effect = {
+			random_army_leader = {
+				limit = { KAE_can_be_hunted = yes }
+				retire = yes
+			}
+		}
+	}
+}
+
+# a ultima cacada
+country_event = {
+	id = kae_thirst.4
+	title = kae_thirst.4.t
+	desc = kae_thirst.4.d
+	picture = GFX_report_event_generic_planet_dagobah
+	is_triggered_only = yes
+
+	option = {
+		name = kae_thirst.4.a
+		custom_effect_tooltip = KAE_bossk_takes_over_tt
+		hidden_effect = { KAE_bossk_takes_over = yes }
+		add_stability = 0.10
+		add_war_support = 0.10
+	}
+}

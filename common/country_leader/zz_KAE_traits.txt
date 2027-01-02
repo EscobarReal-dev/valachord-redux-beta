@@ -15,4 +15,11 @@ leader_traits = {
 		recon_factor = 0.1
 		terrain_penalty_reduction = 0.1
 	}
+	KAE_his_fathers_killer = {
+		random = no
+		sprite = 5
+		army_attack_factor = 0.1
+		stability_factor = 0.05
+		political_power_factor = 0.1
+	}
 }
