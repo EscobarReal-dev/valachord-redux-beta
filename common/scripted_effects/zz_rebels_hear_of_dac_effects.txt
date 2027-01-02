@@ -1,0 +1,79 @@
+# manda o evento a todos os paises rebeldes
+rebels_hear_of_dac_1 = {
+	every_country = {
+		limit = { hears_of_dac = yes }
+		country_event = { id = dac_news.1 hours = 12 }
+	}
+}
+rebels_hear_of_dac_2 = {
+	every_country = {
+		limit = { hears_of_dac = yes }
+		country_event = { id = dac_news.2 hours = 12 }
+	}
+}
+rebels_hear_of_dac_3 = {
+	every_country = {
+		limit = { hears_of_dac = yes }
+		country_event = { id = dac_news.3 hours = 12 }
+	}
+}
+rebels_hear_of_dac_4 = {
+	every_country = {
+		limit = { hears_of_dac = yes }
+		country_event = { id = dac_news.4 hours = 12 }
+	}
+}
+rebels_hear_of_dac_5 = {
+	every_country = {
+		limit = { hears_of_dac = yes }
+		country_event = { id = dac_news.5 hours = 12 }
+	}
+}
+rebels_hear_of_dac_6 = {
+	every_country = {
+		limit = { hears_of_dac = yes }
+		country_event = { id = dac_news.6 hours = 12 }
+	}
+}
+rebels_hear_of_dac_7 = {
+	every_country = {
+		limit = { hears_of_dac = yes }
+		country_event = { id = dac_news.7 hours = 12 }
+	}
+}
+rebels_hear_of_dac_11 = {
+	every_country = {
+		limit = { hears_of_dac = yes }
+		country_event = { id = dac_news.11 hours = 12 }
+	}
+}
+rebels_hear_of_dac_12 = {
+	every_country = {
+		limit = { hears_of_dac = yes }
+		country_event = { id = dac_news.12 hours = 12 }
+	}
+}
+rebels_hear_of_dac_13 = {
+	every_country = {
+		limit = { hears_of_dac = yes }
+		country_event = { id = dac_news.13 hours = 12 }
+	}
+}
+rebels_hear_of_dac_14 = {
+	every_country = {
+		limit = { hears_of_dac = yes }
+		country_event = { id = dac_news.14 hours = 12 }
+	}
+}
+rebels_hear_of_dac_15 = {
+	every_country = {
+		limit = { hears_of_dac = yes }
+		country_event = { id = dac_news.15 hours = 12 }
+	}
+}
+rebels_hear_of_dac_16 = {
+	every_country = {
+		limit = { hears_of_dac = yes }
+		country_event = { id = dac_news.16 hours = 12 }
+	}
+}

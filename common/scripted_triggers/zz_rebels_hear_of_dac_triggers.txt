@@ -1,0 +1,28 @@
+# paises rebeldes que recebem noticias da guerra de Mon Cala
+hears_of_dac = {
+	exists = yes
+	NOT = { tag = MNR }
+	NOT = { tag = MON }
+	NOT = { has_government = imperial }
+	OR = {
+		original_tag = ALD
+		original_tag = KOT
+		original_tag = CHA
+		original_tag = CRL
+		original_tag = MAS
+		original_tag = SPE
+		original_tag = VIR
+		original_tag = PAR
+		original_tag = KAR
+		original_tag = RYL
+		original_tag = MIM
+		original_tag = BIX
+		original_tag = BOT
+		original_tag = OND
+		original_tag = SLR
+		has_idea = resistance_cell
+		has_idea = rebel_cell
+		has_idea = rebel_cell_ii
+		is_in_faction_with = ALD
+	}
+}

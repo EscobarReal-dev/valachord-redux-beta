@@ -1,0 +1,171 @@
+add_namespace = dac_news
+
+# o sofrimento de Mon Cala, contado aos paises rebeldes. 1-7: decisoes da Outer Rim. 11-16: a guerra se estende
+country_event = {
+	id = dac_news.1
+	title = dac_news.1.t
+	desc = dac_news.1.d
+	picture = GFX_report_event_generic_blaster
+	is_triggered_only = yes
+
+	option = {
+		name = dac_news.1.a
+		add_war_support = 0.02
+	}
+}
+
+country_event = {
+	id = dac_news.2
+	title = dac_news.2.t
+	desc = dac_news.2.d
+	picture = GFX_report_event_generic_two_imperials
+	is_triggered_only = yes
+
+	option = {
+		name = dac_news.2.a
+		add_war_support = 0.02
+	}
+}
+
+country_event = {
+	id = dac_news.3
+	title = dac_news.3.t
+	desc = dac_news.3.d
+	picture = GFX_report_event_mon_cala_fleet
+	is_triggered_only = yes
+
+	option = {
+		name = dac_news.3.a
+		add_war_support = 0.03
+	}
+}
+
+country_event = {
+	id = dac_news.4
+	title = dac_news.4.t
+	desc = dac_news.4.d
+	picture = GFX_report_event_generic_isd
+	is_triggered_only = yes
+
+	option = {
+		name = dac_news.4.a
+		add_war_support = 0.03
+	}
+}
+
+country_event = {
+	id = dac_news.5
+	title = dac_news.5.t
+	desc = dac_news.5.d
+	picture = GFX_report_event_generic_explosion
+	is_triggered_only = yes
+
+	option = {
+		name = dac_news.5.a
+		add_war_support = 0.05
+	}
+}
+
+country_event = {
+	id = dac_news.6
+	title = dac_news.6.t
+	desc = dac_news.6.d
+	picture = GFX_report_event_generic_industry
+	is_triggered_only = yes
+
+	option = {
+		name = dac_news.6.a
+		add_war_support = 0.04
+	}
+}
+
+country_event = {
+	id = dac_news.7
+	title = dac_news.7.t
+	desc = dac_news.7.d
+	picture = GFX_report_event_generic_isd
+	is_triggered_only = yes
+
+	option = {
+		name = dac_news.7.a
+		add_war_support = 0.05
+	}
+}
+
+country_event = {
+	id = dac_news.11
+	title = dac_news.11.t
+	desc = dac_news.11.d
+	picture = GFX_report_event_generic_comlink
+	is_triggered_only = yes
+
+	option = {
+		name = dac_news.11.a
+		add_war_support = 0.02
+	}
+}
+
+country_event = {
+	id = dac_news.12
+	title = dac_news.12.t
+	desc = dac_news.12.d
+	picture = GFX_report_event_hologram
+	is_triggered_only = yes
+
+	option = {
+		name = dac_news.12.a
+		add_war_support = 0.03
+	}
+}
+
+country_event = {
+	id = dac_news.13
+	title = dac_news.13.t
+	desc = dac_news.13.d
+	picture = GFX_report_event_generic_comlink
+	is_triggered_only = yes
+
+	option = {
+		name = dac_news.13.a
+		add_war_support = 0.03
+	}
+}
+
+country_event = {
+	id = dac_news.14
+	title = dac_news.14.t
+	desc = dac_news.14.d
+	picture = GFX_report_event_mon_cala_fleet
+	is_triggered_only = yes
+
+	option = {
+		name = dac_news.14.a
+		add_war_support = 0.04
+	}
+}
+
+country_event = {
+	id = dac_news.15
+	title = dac_news.15.t
+	desc = dac_news.15.d
+	picture = GFX_report_event_hologram
+	is_triggered_only = yes
+
+	option = {
+		name = dac_news.15.a
+		add_war_support = 0.05
+	}
+}
+
+country_event = {
+	id = dac_news.16
+	title = dac_news.16.t
+	desc = dac_news.16.d
+	picture = GFX_report_event_generic_fighting
+	is_triggered_only = yes
+
+	option = {
+		name = dac_news.16.a
+		add_war_support = 0.05
+	}
+}

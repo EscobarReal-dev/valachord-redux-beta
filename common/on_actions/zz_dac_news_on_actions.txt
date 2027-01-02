@@ -1,0 +1,42 @@
+# quanto mais a guerra de Mon Cala dura, mais apoio a guerra os paises rebeldes ganham
+on_actions = {
+	on_daily_MON = {
+		effect = {
+			if = {
+				limit = {
+					country_exists = MNR
+					has_war_with = MNR
+				}
+				add_to_variable = { MON_war_days = 1 }
+				if = {
+					limit = { check_variable = { MON_war_days = 60 } }
+					rebels_hear_of_dac_11 = yes
+				}
+				if = {
+					limit = { check_variable = { MON_war_days = 150 } }
+					rebels_hear_of_dac_12 = yes
+				}
+				if = {
+					limit = { check_variable = { MON_war_days = 240 } }
+					rebels_hear_of_dac_13 = yes
+				}
+				if = {
+					limit = { check_variable = { MON_war_days = 330 } }
+					rebels_hear_of_dac_14 = yes
+				}
+				if = {
+					limit = { check_variable = { MON_war_days = 450 } }
+					rebels_hear_of_dac_15 = yes
+				}
+				if = {
+					limit = { check_variable = { MON_war_days = 600 } }
+					rebels_hear_of_dac_16 = yes
+				}
+			}
+			else_if = {
+				limit = { check_variable = { MON_war_days > 0 } }
+				set_variable = { MON_war_days = 0 }
+			}
+		}
+	}
+}

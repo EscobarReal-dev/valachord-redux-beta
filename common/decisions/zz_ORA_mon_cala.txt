@@ -24,6 +24,8 @@ ORA_mon_cala_category = {
 				amount = 2500
 				target = MON
 			}
+			custom_effect_tooltip = rebels_hear_of_dac_1_tt
+			hidden_effect = { rebels_hear_of_dac_1 = yes }
 			hidden_effect = { set_variable = { ORA_dac_stage = 1 } }
 		}
 	}
@@ -51,6 +53,8 @@ ORA_mon_cala_category = {
 					days = 180
 				}
 			}
+			custom_effect_tooltip = rebels_hear_of_dac_2_tt
+			hidden_effect = { rebels_hear_of_dac_2 = yes }
 			hidden_effect = { set_variable = { ORA_dac_stage = 2 } }
 		}
 	}
@@ -74,6 +78,8 @@ ORA_mon_cala_category = {
 		remove_effect = {
 			custom_effect_tooltip = ORA_dac_blockade_tt
 			MNR = { add_ideas = MNR_outer_rim_blockade }
+			custom_effect_tooltip = rebels_hear_of_dac_3_tt
+			hidden_effect = { rebels_hear_of_dac_3 = yes }
 			hidden_effect = { set_variable = { ORA_dac_stage = 3 } }
 		}
 	}
@@ -132,6 +138,8 @@ ORA_mon_cala_category = {
 					}
 				}
 			}
+			custom_effect_tooltip = rebels_hear_of_dac_4_tt
+			hidden_effect = { rebels_hear_of_dac_4 = yes }
 			hidden_effect = { set_variable = { ORA_dac_stage = 4 } }
 		}
 	}
@@ -175,6 +183,8 @@ ORA_mon_cala_category = {
 					country_event = { id = moncal.33 }
 				}
 			}
+			custom_effect_tooltip = rebels_hear_of_dac_5_tt
+			hidden_effect = { rebels_hear_of_dac_5 = yes }
 			hidden_effect = { set_variable = { ORA_dac_stage = 5 } }
 		}
 	}
@@ -202,6 +212,8 @@ ORA_mon_cala_category = {
 				country_event = { id = moncal.34 }
 			}
 			hidden_effect = { MON = { set_country_flag = MON_shipyards_sabotaged } }
+			custom_effect_tooltip = rebels_hear_of_dac_6_tt
+			hidden_effect = { rebels_hear_of_dac_6 = yes }
 			hidden_effect = { set_variable = { ORA_dac_stage = 6 } }
 		}
 	}
@@ -234,6 +246,8 @@ ORA_mon_cala_category = {
 				single_target_only = yes
 			}
 			hidden_effect = { MNR = { country_event = { id = moncal.35 } } }
+			custom_effect_tooltip = rebels_hear_of_dac_7_tt
+			hidden_effect = { rebels_hear_of_dac_7 = yes }
 		}
 	}
 }
