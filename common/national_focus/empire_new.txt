@@ -1828,9 +1828,6 @@ focus_tree = {
 						transfer_troops = yes
 					}
 				}
-				192 = { add_core_of = ORA }
-				193 = { add_core_of = ORA }
-				194 = { add_core_of = ORA }
 			}
 			else_if = {
 				limit = { country_exists = UMB }
@@ -1840,9 +1837,6 @@ focus_tree = {
 						transfer_troops = yes
 					}
 				}
-				192 = { add_core_of = EMP }
-				193 = { add_core_of = EMP }
-				194 = { add_core_of = EMP }
 			}
 		}
 	}
