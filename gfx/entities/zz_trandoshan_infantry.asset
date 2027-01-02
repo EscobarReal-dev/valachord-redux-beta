@@ -1,4 +1,4 @@
-# Trandoshans (Hunters, Heavy e Scouts). Sem as pausas de guardar a arma nas costas: o rifle e comprido e atravessaria o corpo
+# Trandoshan Hunters (so eles). Sem as pausas de guardar a arma nas costas: o rifle e comprido e atravessaria o corpo
 	entity = {
 		name = "infantry_weapon_trandoshan_rifle_right_entity"
 		pdxmesh = "infantry_weapon_trandoshan_rifle_mesh"
@@ -77,61 +77,5 @@
 	}
 	entity = {
 		name = "mandalorian_gfx_trandoshan_hunter_entity"
-		clone = "trandoshan_hunter_entity"
-	}
-	entity = {
-		name = "heavy_trandoshan_entity"
-		clone = "trandoshan_hunter_entity"
-	}
-	entity = {
-		name = "KAE_heavy_trandoshan_entity"
-		clone = "trandoshan_hunter_entity"
-	}
-	entity = {
-		name = "ORA_heavy_trandoshan_entity"
-		clone = "trandoshan_hunter_entity"
-	}
-	entity = {
-		name = "imperial_gfx_heavy_trandoshan_entity"
-		clone = "trandoshan_hunter_entity"
-	}
-	entity = {
-		name = "rebel_gfx_heavy_trandoshan_entity"
-		clone = "trandoshan_hunter_entity"
-	}
-	entity = {
-		name = "galactic_gfx_heavy_trandoshan_entity"
-		clone = "trandoshan_hunter_entity"
-	}
-	entity = {
-		name = "mandalorian_gfx_heavy_trandoshan_entity"
-		clone = "trandoshan_hunter_entity"
-	}
-	entity = {
-		name = "trandoshan_scouts_entity"
-		clone = "trandoshan_hunter_entity"
-	}
-	entity = {
-		name = "KAE_trandoshan_scouts_entity"
-		clone = "trandoshan_hunter_entity"
-	}
-	entity = {
-		name = "ORA_trandoshan_scouts_entity"
-		clone = "trandoshan_hunter_entity"
-	}
-	entity = {
-		name = "imperial_gfx_trandoshan_scouts_entity"
-		clone = "trandoshan_hunter_entity"
-	}
-	entity = {
-		name = "rebel_gfx_trandoshan_scouts_entity"
-		clone = "trandoshan_hunter_entity"
-	}
-	entity = {
-		name = "galactic_gfx_trandoshan_scouts_entity"
-		clone = "trandoshan_hunter_entity"
-	}
-	entity = {
-		name = "mandalorian_gfx_trandoshan_scouts_entity"
 		clone = "trandoshan_hunter_entity"
 	}
