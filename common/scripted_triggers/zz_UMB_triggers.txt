@@ -13,4 +13,34 @@ UMB_side_controls_umbara = {
 	192 = { UMB_side_controls_state = yes }
 	193 = { UMB_side_controls_state = yes }
 	194 = { UMB_side_controls_state = yes }
+	# nem um porto sobrou
+	ORA = {
+		NOT = {
+			OR = {
+				controls_province = 12726
+				controls_province = 12733
+				controls_province = 12734
+				controls_province = 12738
+				controls_province = 12739
+				controls_province = 12740
+				controls_province = 12743
+				controls_province = 12745
+				controls_province = 12748
+				controls_province = 12731
+				controls_province = 12736
+				controls_province = 12742
+				controls_province = 12744
+				controls_province = 12747
+				controls_province = 12710
+				controls_province = 12711
+				controls_province = 12712
+				controls_province = 12716
+				controls_province = 12718
+				controls_province = 12721
+				controls_province = 12724
+				controls_province = 12725
+				controls_province = 12727
+			}
+		}
+	}
 }

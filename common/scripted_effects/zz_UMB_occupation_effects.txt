@@ -1,8 +1,8 @@
 # escopo: ORA, quando o foco do Imperio entrega Umbara
 UMB_start_occupation = {
 	set_country_flag = ORA_umbara_occupation
-	set_variable = { UMB_control = 50 }
-	set_variable = { UMB_militia = 2 }
+	set_variable = { UMB_control = 20 }
+	set_variable = { UMB_militia = 10 }
 	set_variable = { UMB_occ_day = 0 }
 	set_variable = { UMB_occ_month = 0 }
 }
@@ -80,32 +80,157 @@ UMB_start_shadow_war = {
 	set_country_flag = UMB_war_started
 	set_global_flag = UMB_shadow_war
 	set_variable = { UMB_days_expelled = 0 }
-	clamp_variable = { var = UMB_militia min = 3 max = 12 }
+	clamp_variable = { var = UMB_militia min = 3 max = 20 }
 	set_temp_variable = { umb_divisions = UMB_militia }
 	if = {
 		limit = { check_variable = { UMB_control < 30 } }
-		# guarnicoes pegas de surpresa
+		# guarnicoes pegas de surpresa, menos as que estao no porto de Zabrakia e em volta
 		damage_units = {
-			state = 192
+			province = 12726
 			limit = { tag = ORA }
 			damage = 0.9
 			ratio = yes
 			army = yes
 		}
 		damage_units = {
-			state = 193
+			province = 12733
 			limit = { tag = ORA }
 			damage = 0.9
 			ratio = yes
 			army = yes
 		}
 		damage_units = {
-			state = 194
+			province = 12734
 			limit = { tag = ORA }
 			damage = 0.9
 			ratio = yes
 			army = yes
 		}
+		damage_units = {
+			province = 12738
+			limit = { tag = ORA }
+			damage = 0.9
+			ratio = yes
+			army = yes
+		}
+		damage_units = {
+			province = 12739
+			limit = { tag = ORA }
+			damage = 0.9
+			ratio = yes
+			army = yes
+		}
+		damage_units = {
+			province = 12740
+			limit = { tag = ORA }
+			damage = 0.9
+			ratio = yes
+			army = yes
+		}
+		damage_units = {
+			province = 12745
+			limit = { tag = ORA }
+			damage = 0.9
+			ratio = yes
+			army = yes
+		}
+		damage_units = {
+			province = 12731
+			limit = { tag = ORA }
+			damage = 0.9
+			ratio = yes
+			army = yes
+		}
+		damage_units = {
+			province = 12736
+			limit = { tag = ORA }
+			damage = 0.9
+			ratio = yes
+			army = yes
+		}
+		damage_units = {
+			province = 12710
+			limit = { tag = ORA }
+			damage = 0.9
+			ratio = yes
+			army = yes
+		}
+		damage_units = {
+			province = 12711
+			limit = { tag = ORA }
+			damage = 0.9
+			ratio = yes
+			army = yes
+		}
+		damage_units = {
+			province = 12712
+			limit = { tag = ORA }
+			damage = 0.9
+			ratio = yes
+			army = yes
+		}
+		damage_units = {
+			province = 12716
+			limit = { tag = ORA }
+			damage = 0.9
+			ratio = yes
+			army = yes
+		}
+		damage_units = {
+			province = 12718
+			limit = { tag = ORA }
+			damage = 0.9
+			ratio = yes
+			army = yes
+		}
+		damage_units = {
+			province = 12721
+			limit = { tag = ORA }
+			damage = 0.9
+			ratio = yes
+			army = yes
+		}
+		damage_units = {
+			province = 12724
+			limit = { tag = ORA }
+			damage = 0.9
+			ratio = yes
+			army = yes
+		}
+		damage_units = {
+			province = 12725
+			limit = { tag = ORA }
+			damage = 0.9
+			ratio = yes
+			army = yes
+		}
+		damage_units = {
+			province = 12727
+			limit = { tag = ORA }
+			damage = 0.9
+			ratio = yes
+			army = yes
+		}
+		# quem sobrou recua para o porto
+		192 = {
+			teleport_armies = {
+				limit = { tag = ORA }
+				to_province = 12747
+			}
+		}
+		193 = {
+			teleport_armies = {
+				limit = { tag = ORA }
+				to_province = 12747
+			}
+		}
+		194 = {
+			teleport_armies = {
+				limit = { tag = ORA }
+				to_province = 12747
+			}
+		}
+		set_country_flag = UMB_beachhead
 		UMB = {
 			transfer_state = 192
 			transfer_state = 193
@@ -182,12 +307,194 @@ UMB_start_shadow_war = {
 		for_loop_effect = {
 			start = 0
 			end = umb_divisions
-			random_owned_state = {
-				create_unit = {
-					division = "name = \"Umbaran Militia\" division_template = \"Umbaran Militia\" start_experience_factor = 0.4 start_equipment_factor = 0.7"
-					owner = UMB
-					count = 1
-					allow_spawning_on_enemy_provs = yes
+			if = {
+				limit = { ORA = { has_country_flag = UMB_beachhead } }
+				random_list = {
+					1 = {
+						capital_scope = {
+							create_unit = {
+								division = "name = \"Umbaran Militia\" division_template = \"Umbaran Militia\" start_experience_factor = 0.4 start_equipment_factor = 0.7"
+								owner = UMB
+								count = 1
+								prioritize_location = 12745
+								allow_spawning_on_enemy_provs = yes
+							}
+						}
+					}
+					1 = {
+						capital_scope = {
+							create_unit = {
+								division = "name = \"Umbaran Militia\" division_template = \"Umbaran Militia\" start_experience_factor = 0.4 start_equipment_factor = 0.7"
+								owner = UMB
+								count = 1
+								prioritize_location = 12740
+								allow_spawning_on_enemy_provs = yes
+							}
+						}
+					}
+					1 = {
+						capital_scope = {
+							create_unit = {
+								division = "name = \"Umbaran Militia\" division_template = \"Umbaran Militia\" start_experience_factor = 0.4 start_equipment_factor = 0.7"
+								owner = UMB
+								count = 1
+								prioritize_location = 12738
+								allow_spawning_on_enemy_provs = yes
+							}
+						}
+					}
+					1 = {
+						capital_scope = {
+							create_unit = {
+								division = "name = \"Umbaran Militia\" division_template = \"Umbaran Militia\" start_experience_factor = 0.4 start_equipment_factor = 0.7"
+								owner = UMB
+								count = 1
+								prioritize_location = 12731
+								allow_spawning_on_enemy_provs = yes
+							}
+						}
+					}
+					1 = {
+						capital_scope = {
+							create_unit = {
+								division = "name = \"Umbaran Militia\" division_template = \"Umbaran Militia\" start_experience_factor = 0.4 start_equipment_factor = 0.7"
+								owner = UMB
+								count = 1
+								prioritize_location = 12736
+								allow_spawning_on_enemy_provs = yes
+							}
+						}
+					}
+					1 = {
+						capital_scope = {
+							create_unit = {
+								division = "name = \"Umbaran Militia\" division_template = \"Umbaran Militia\" start_experience_factor = 0.4 start_equipment_factor = 0.7"
+								owner = UMB
+								count = 1
+								prioritize_location = 12710
+								allow_spawning_on_enemy_provs = yes
+							}
+						}
+					}
+				}
+			}
+			else_if = {
+				limit = { owns_state = 193 }
+				random_list = {
+					1 = {
+						capital_scope = {
+							create_unit = {
+								division = "name = \"Umbaran Militia\" division_template = \"Umbaran Militia\" start_experience_factor = 0.4 start_equipment_factor = 0.7"
+								owner = UMB
+								count = 1
+								prioritize_location = 12747
+								allow_spawning_on_enemy_provs = yes
+							}
+						}
+					}
+					1 = {
+						capital_scope = {
+							create_unit = {
+								division = "name = \"Umbaran Militia\" division_template = \"Umbaran Militia\" start_experience_factor = 0.4 start_equipment_factor = 0.7"
+								owner = UMB
+								count = 1
+								prioritize_location = 12736
+								allow_spawning_on_enemy_provs = yes
+							}
+						}
+					}
+					1 = {
+						capital_scope = {
+							create_unit = {
+								division = "name = \"Umbaran Militia\" division_template = \"Umbaran Militia\" start_experience_factor = 0.4 start_equipment_factor = 0.7"
+								owner = UMB
+								count = 1
+								prioritize_location = 12742
+								allow_spawning_on_enemy_provs = yes
+							}
+						}
+					}
+					1 = {
+						capital_scope = {
+							create_unit = {
+								division = "name = \"Umbaran Militia\" division_template = \"Umbaran Militia\" start_experience_factor = 0.4 start_equipment_factor = 0.7"
+								owner = UMB
+								count = 1
+								prioritize_location = 12731
+								allow_spawning_on_enemy_provs = yes
+							}
+						}
+					}
+					1 = {
+						capital_scope = {
+							create_unit = {
+								division = "name = \"Umbaran Militia\" division_template = \"Umbaran Militia\" start_experience_factor = 0.4 start_equipment_factor = 0.7"
+								owner = UMB
+								count = 1
+								prioritize_location = 12710
+								allow_spawning_on_enemy_provs = yes
+							}
+						}
+					}
+					1 = {
+						capital_scope = {
+							create_unit = {
+								division = "name = \"Umbaran Militia\" division_template = \"Umbaran Militia\" start_experience_factor = 0.4 start_equipment_factor = 0.7"
+								owner = UMB
+								count = 1
+								prioritize_location = 12712
+								allow_spawning_on_enemy_provs = yes
+							}
+						}
+					}
+				}
+			}
+			else = {
+				random_list = {
+					1 = {
+						capital_scope = {
+							create_unit = {
+								division = "name = \"Umbaran Militia\" division_template = \"Umbaran Militia\" start_experience_factor = 0.4 start_equipment_factor = 0.7"
+								owner = UMB
+								count = 1
+								prioritize_location = 12710
+								allow_spawning_on_enemy_provs = yes
+							}
+						}
+					}
+					1 = {
+						capital_scope = {
+							create_unit = {
+								division = "name = \"Umbaran Militia\" division_template = \"Umbaran Militia\" start_experience_factor = 0.4 start_equipment_factor = 0.7"
+								owner = UMB
+								count = 1
+								prioritize_location = 12721
+								allow_spawning_on_enemy_provs = yes
+							}
+						}
+					}
+					1 = {
+						capital_scope = {
+							create_unit = {
+								division = "name = \"Umbaran Militia\" division_template = \"Umbaran Militia\" start_experience_factor = 0.4 start_equipment_factor = 0.7"
+								owner = UMB
+								count = 1
+								prioritize_location = 12712
+								allow_spawning_on_enemy_provs = yes
+							}
+						}
+					}
+					1 = {
+						capital_scope = {
+							create_unit = {
+								division = "name = \"Umbaran Militia\" division_template = \"Umbaran Militia\" start_experience_factor = 0.4 start_equipment_factor = 0.7"
+								owner = UMB
+								count = 1
+								prioritize_location = 12725
+								allow_spawning_on_enemy_provs = yes
+							}
+						}
+					}
 				}
 			}
 		}
@@ -195,6 +502,11 @@ UMB_start_shadow_war = {
 			target = ORA
 			type = take_core_state
 		}
+	}
+	if = {
+		limit = { has_country_flag = UMB_beachhead }
+		UMB_hold_beachhead = yes
+		UMB_beachhead_garrison = yes
 	}
 	country_event = { id = umb_occ.21 days = 1 }
 }
@@ -205,4 +517,40 @@ UMB_shadow_war_won = {
 	clr_country_flag = UMB_war_started
 	set_global_flag = UMB_lost_shadow_war
 	country_event = { id = umb_occ.30 days = 5 }
+}
+
+# escopo: ORA. O porto de Zabrakia e as 4 provincias vizinhas ficam com ela
+UMB_hold_beachhead = {
+	set_province_controller = 12747
+	set_province_controller = 12742
+	set_province_controller = 12743
+	set_province_controller = 12744
+	set_province_controller = 12748
+}
+
+# 2 divisoes, para o porto nunca comecar vazio
+UMB_beachhead_garrison = {
+	if = {
+		limit = { NOT = { has_template = "Umbara Garrison" } }
+		division_template = {
+			name = "Umbara Garrison"
+			regiments = {
+				infantry = { x = 0 y = 0 }
+				infantry = { x = 0 y = 1 }
+				infantry = { x = 0 y = 2 }
+				infantry = { x = 1 y = 0 }
+				infantry = { x = 1 y = 1 }
+				infantry = { x = 1 y = 2 }
+			}
+		}
+	}
+	193 = {
+		create_unit = {
+			division = "name = \"Umbara Garrison\" division_template = \"Umbara Garrison\" start_experience_factor = 0.2 start_equipment_factor = 0.8"
+			owner = ORA
+			count = 2
+			prioritize_location = 12747
+			allow_spawning_on_enemy_provs = yes
+		}
+	}
 }

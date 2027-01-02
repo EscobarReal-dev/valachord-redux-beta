@@ -49,7 +49,7 @@ country_event = {
 		custom_effect_tooltip = UMB_mil_p2_tt
 		hidden_effect = {
 			add_to_variable = { UMB_militia = 2 }
-			clamp_variable = { var = UMB_militia min = 2 max = 12 }
+			clamp_variable = { var = UMB_militia min = 2 max = 20 }
 		}
 	}
 }
@@ -71,7 +71,7 @@ country_event = {
 		custom_effect_tooltip = UMB_mil_p1_tt
 		hidden_effect = {
 			add_to_variable = { UMB_militia = 1 }
-			clamp_variable = { var = UMB_militia min = 2 max = 12 }
+			clamp_variable = { var = UMB_militia min = 2 max = 20 }
 		}
 		192 = { add_resistance = 10 }
 		193 = { add_resistance = 10 }
@@ -114,7 +114,7 @@ country_event = {
 		custom_effect_tooltip = UMB_mil_p1_tt
 		hidden_effect = {
 			add_to_variable = { UMB_militia = 1 }
-			clamp_variable = { var = UMB_militia min = 2 max = 12 }
+			clamp_variable = { var = UMB_militia min = 2 max = 20 }
 		}
 		add_equipment_to_stockpile = {
 			type = infantry_equipment
@@ -190,7 +190,7 @@ country_event = {
 		custom_effect_tooltip = UMB_mil_p2_tt
 		hidden_effect = {
 			add_to_variable = { UMB_militia = 2 }
-			clamp_variable = { var = UMB_militia min = 2 max = 12 }
+			clamp_variable = { var = UMB_militia min = 2 max = 20 }
 		}
 	}
 }
@@ -304,6 +304,11 @@ country_event = {
 						type = take_core_state
 					}
 				}
+			}
+			if = {
+				limit = { has_country_flag = UMB_beachhead }
+				UMB_hold_beachhead = yes
+				clr_country_flag = UMB_beachhead
 			}
 		}
 	}
