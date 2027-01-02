@@ -1,0 +1,26 @@
+# Shadow War (flag global UMB_shadow_war, posta pelo evento que comeca a guerra):
+# 100 dias seguidos sem a ORA em Umbara e sai o tratado
+on_actions = {
+	on_daily_ORA = {
+		effect = {
+			if = {
+				limit = {
+					has_global_flag = UMB_shadow_war
+					country_exists = UMB
+					has_war_with = UMB
+				}
+				if = {
+					limit = { UMB_side_controls_umbara = yes }
+					add_to_variable = { UMB_days_expelled = 1 }
+					if = {
+						limit = { check_variable = { UMB_days_expelled > 99 } }
+						UMB_shadow_war_treaty = yes
+					}
+				}
+				else = {
+					set_variable = { UMB_days_expelled = 0 }
+				}
+			}
+		}
+	}
+}

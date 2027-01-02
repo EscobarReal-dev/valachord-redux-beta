@@ -1,0 +1,22 @@
+ideas = {
+	country = {
+		# reforco da Resistance Cell: um espirito ao lado, porque varios focos conferem has_idea = resistance_cell
+		resistance_cell_illusion_broken = {
+			allowed = { always = no }
+			allowed_civil_war = { always = yes }
+			removal_cost = -1
+			picture = rebel_cell
+			modifier = {
+				war_support_factor = 0.15
+				army_attack_factor = 0.05
+				weekly_manpower = 500
+				production_factory_efficiency_gain_factor = 0.10
+				send_volunteer_size = 2
+			}
+			equipment_bonus = {
+				infantry_equipment = { build_cost_ic = -0.1 instant = yes }
+				support_equipment = { build_cost_ic = -0.1 instant = yes }
+			}
+		}
+	}
+}

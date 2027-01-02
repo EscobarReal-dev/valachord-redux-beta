@@ -1,0 +1,12 @@
+﻿l_english:
+ umb_shadow.1.t:0 "The Treaty of Umbara"
+ umb_shadow.1.d:0 "No Imperial soldier has set foot on Umbara for one hundred days, and no one at the Outer Rim Authority is willing to lead the next landing.\n\nThe treaty was signed aboard a ship with its lights turned off, at the request of the Umbarans. The Authority gives up every claim to the planet. The Shadow War is over."
+ umb_shadow.1.a:0 "Nobody will speak of this."
+ umb_shadow.1.b:0 "The dark belongs to us."
+ umb_shadow.2.t:0 "The Illusion Is Broken"
+ umb_shadow.2.d:0 "The Empire promised that its rule could not be challenged. Umbara, a single world of miners and militia, challenged it and won.\n\nThe HoloNet was ordered to say nothing, so the news travelled by smuggler, by pilot and by whisper. In hidden hangars and cellars across the galaxy, people who had only dreamed of fighting the Empire have begun to count their weapons."
+ umb_shadow.2.a:0 "Then they will learn to fear us again."
+ umb_shadow.2.b:0 "If Umbara can do it, so can we."
+ umb_shadow.2.c:0 "Nobody expected this."
+ resistance_cell_illusion_broken:0 "Resistance Cell: The Illusion Is Broken"
+ resistance_cell_illusion_broken_desc:0 "Umbara drove the Empire off its soil. Every cell in the galaxy has heard the story, and recruits no longer ask whether the Empire can be beaten. They ask when."

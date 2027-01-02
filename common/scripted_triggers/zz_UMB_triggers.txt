@@ -1,0 +1,16 @@
+# escopo: estado
+UMB_side_controls_state = {
+	CONTROLLER = {
+		OR = {
+			tag = UMB
+			is_in_faction_with = UMB
+			is_subject_of = UMB
+		}
+	}
+}
+# a ORA foi expulsa do planeta
+UMB_side_controls_umbara = {
+	192 = { UMB_side_controls_state = yes }
+	193 = { UMB_side_controls_state = yes }
+	194 = { UMB_side_controls_state = yes }
+}

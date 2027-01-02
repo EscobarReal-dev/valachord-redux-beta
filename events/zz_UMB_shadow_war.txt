@@ -1,0 +1,59 @@
+add_namespace = umb_shadow
+
+# o tratado
+country_event = {
+	id = umb_shadow.1
+	title = umb_shadow.1.t
+	desc = umb_shadow.1.d
+	picture = GFX_report_event_hologram
+	is_triggered_only = yes
+
+	option = {
+		name = umb_shadow.1.a
+		trigger = { NOT = { tag = UMB } }
+		add_stability = -0.10
+		add_war_support = -0.10
+	}
+	option = {
+		name = umb_shadow.1.b
+		trigger = { tag = UMB }
+	}
+}
+
+# a quebra da ilusao de controle
+news_event = {
+	id = umb_shadow.2
+	title = umb_shadow.2.t
+	desc = umb_shadow.2.d
+	picture = GFX_event_valachord_007
+	major = yes
+	is_triggered_only = yes
+
+	option = {
+		name = umb_shadow.2.a
+		trigger = { original_tag = EMP }
+		if = {
+			limit = { has_idea = EMP_illusion_of_order }
+			remove_ideas = EMP_illusion_of_order
+		}
+	}
+	option = {
+		name = umb_shadow.2.b
+		trigger = {
+			NOT = { original_tag = EMP }
+			OR = {
+				has_idea = resistance_cell
+				has_idea = rebel_cell
+			}
+		}
+		add_ideas = resistance_cell_illusion_broken
+	}
+	option = {
+		name = umb_shadow.2.c
+		trigger = {
+			NOT = { original_tag = EMP }
+			NOT = { has_idea = resistance_cell }
+			NOT = { has_idea = rebel_cell }
+		}
+	}
+}

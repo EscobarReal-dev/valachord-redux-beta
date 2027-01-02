@@ -1,0 +1,38 @@
+# escopo: ORA. Umbara fica livre
+UMB_shadow_war_treaty = {
+	clr_global_flag = UMB_shadow_war
+	set_global_flag = UMB_won_shadow_war
+	set_variable = { UMB_days_expelled = 0 }
+	UMB = { white_peace = ORA }
+	# quem entrou na guerra ao lado da ORA sai junto
+	every_country = {
+		limit = {
+			has_war_with = UMB
+			OR = {
+				is_in_faction_with = ORA
+				is_subject_of = ORA
+				ORA = { is_subject_of = PREV }
+			}
+		}
+		white_peace = UMB
+	}
+	UMB = {
+		if = {
+			limit = { NOT = { owns_state = 192 } }
+			transfer_state = 192
+		}
+		if = {
+			limit = { NOT = { owns_state = 193 } }
+			transfer_state = 193
+		}
+		if = {
+			limit = { NOT = { owns_state = 194 } }
+			transfer_state = 194
+		}
+		country_event = { id = umb_shadow.1 }
+	}
+	ORA = {
+		country_event = { id = umb_shadow.1 }
+		news_event = { id = umb_shadow.2 days = 3 }
+	}
+}
