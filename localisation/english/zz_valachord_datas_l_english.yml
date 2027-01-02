@@ -1,4 +1,5 @@
 ﻿l_english:
+ # Datas dos focos em BBY/ABY. Foco novo com data precisa de uma linha aqui: regra completa em AGENTS.md
  VALACHORD_DATE_AFTER_1000_1_1:0 "After §H1 January, 0 BBY§!"
  VALACHORD_DATE_AFTER_1004_1_1:0 "After §H1 January, 4 ABY§!"
  VALACHORD_DATE_AFTER_998_6_1:0 "After §H1 June, 2 BBY§!"
