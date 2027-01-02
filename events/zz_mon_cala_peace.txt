@@ -1,0 +1,68 @@
+add_namespace = moncal_peace
+
+# 1 ano sem nenhum estado mudar de lado: a revolta oferece a paz. ROOT = MNR
+country_event = {
+	id = moncal_peace.1
+	title = moncal_peace.1.t
+	desc = moncal_peace.1.d
+	picture = GFX_report_event_generic_planet_mimban
+	# o jogador decide com calma: o jogo nunca escolhe por ele
+	timeout_days = 36500
+	is_triggered_only = yes
+
+	option = {
+		name = moncal_peace.1.a
+		ai_chance = { base = 0 }
+		custom_effect_tooltip = moncal_peace_war_goes_on_tt
+	}
+	option = {
+		name = moncal_peace.1.b
+		ai_chance = { base = 100 }
+		custom_effect_tooltip = moncal_peace_offer_tt
+		hidden_effect = { MON = { country_event = { id = moncal_peace.2 hours = 6 } } }
+	}
+}
+
+# a resposta da Mon Cala imperial. ROOT = MON
+country_event = {
+	id = moncal_peace.2
+	title = moncal_peace.2.t
+	desc = moncal_peace.2.d
+	picture = GFX_report_event_hologram
+	timeout_days = 36500
+	is_triggered_only = yes
+	trigger = {
+		country_exists = MNR
+		has_war_with = MNR
+	}
+
+	option = {
+		name = moncal_peace.2.a
+		ai_chance = { base = 100 }
+		custom_effect_tooltip = moncal_peace_accept_tt
+		hidden_effect = { MON_accept_rebel_peace = yes }
+	}
+	option = {
+		name = moncal_peace.2.b
+		ai_chance = { base = 0 }
+		custom_effect_tooltip = moncal_peace_war_goes_on_tt
+	}
+}
+
+news_event = {
+	id = moncal_peace.3
+	title = moncal_peace.3.t
+	desc = moncal_peace.3.d
+	picture = GFX_event_valachord_007
+	major = yes
+	is_triggered_only = yes
+
+	option = {
+		name = moncal_peace.3.a
+		trigger = { has_government = imperial }
+	}
+	option = {
+		name = moncal_peace.3.b
+		trigger = { NOT = { has_government = imperial } }
+	}
+}

@@ -1,0 +1,35 @@
+# escopo: MON. A revolta entrega as armas em troca da seguranca dos civis
+# MON_uprising_victory / MON_second_uprising_victory rodam sozinhos quando a MNR deixa de existir
+MON_accept_rebel_peace = {
+	if = {
+		limit = {
+			country_exists = MNR
+			has_war_with = MNR
+		}
+		# quem lutava ao lado da revolta sai da guerra
+		every_country = {
+			limit = {
+				has_war_with = MON
+				NOT = { tag = MNR }
+				OR = {
+					is_in_faction_with = MNR
+					is_subject_of = MNR
+				}
+			}
+			white_peace = MON
+		}
+		annex_country = {
+			target = MNR
+			transfer_troops = no
+		}
+		every_owned_state = {
+			limit = {
+				is_core_of = MON
+				NOT = { is_controlled_by = MON }
+			}
+			set_state_controller_to = MON
+		}
+		set_variable = { MON_stalemate_days = 0 }
+		news_event = { id = moncal_peace.3 hours = 6 }
+	}
+}

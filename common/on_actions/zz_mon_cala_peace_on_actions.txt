@@ -1,0 +1,59 @@
+# guerra parada: 365 dias seguidos sem nenhum dos 7 estados de Mon Cala mudar de lado
+on_actions = {
+	on_daily_MON = {
+		effect = {
+			if = {
+				limit = {
+					country_exists = MNR
+					has_war_with = MNR
+				}
+				set_temp_variable = { mc_front = 0 }
+				if = {
+					limit = { 7 = { MNR_side_controls_state = yes } }
+					add_to_temp_variable = { mc_front = 1 }
+				}
+				if = {
+					limit = { 8 = { MNR_side_controls_state = yes } }
+					add_to_temp_variable = { mc_front = 1 }
+				}
+				if = {
+					limit = { 9 = { MNR_side_controls_state = yes } }
+					add_to_temp_variable = { mc_front = 1 }
+				}
+				if = {
+					limit = { 10 = { MNR_side_controls_state = yes } }
+					add_to_temp_variable = { mc_front = 1 }
+				}
+				if = {
+					limit = { 11 = { MNR_side_controls_state = yes } }
+					add_to_temp_variable = { mc_front = 1 }
+				}
+				if = {
+					limit = { 238 = { MNR_side_controls_state = yes } }
+					add_to_temp_variable = { mc_front = 1 }
+				}
+				if = {
+					limit = { 239 = { MNR_side_controls_state = yes } }
+					add_to_temp_variable = { mc_front = 1 }
+				}
+				if = {
+					limit = { check_variable = { mc_front = MON_front_states } }
+					add_to_variable = { MON_stalemate_days = 1 }
+				}
+				else = {
+					set_variable = { MON_front_states = mc_front }
+					set_variable = { MON_stalemate_days = 0 }
+				}
+				if = {
+					limit = { check_variable = { MON_stalemate_days > 364 } }
+					set_variable = { MON_stalemate_days = 0 }
+					MNR = { country_event = { id = moncal_peace.1 } }
+				}
+			}
+			else_if = {
+				limit = { check_variable = { MON_stalemate_days > 0 } }
+				set_variable = { MON_stalemate_days = 0 }
+			}
+		}
+	}
+}

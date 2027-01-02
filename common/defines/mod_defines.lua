@@ -59,3 +59,5 @@ NDefines.NAI.ASSIGN_INVASION_AMPHIBIOUS_ATTACK_FACTOR = 250.0	-- 50.0: marines p
 -- HQ dos usuarios de sabre: um espaco so no editor, para nao ser alterado (jogo original: 4)
 NDefines.NMilitary.MAX_HQ_BATTALION_HEIGHT = 1
 NDefines.NMilitary.MAX_HQ_SUPPORT_HEIGHT = 1
+-- combustivel por petroleo: 1,5x o do jogo (2)
+NDefines.NCountry.BASE_FUEL_GAIN_PER_OIL = 3
