@@ -6622,8 +6622,7 @@ leader_traits = {
 		random = no
 		sprite = 13
 		political_power_factor = 0.1
-		imperial_drift = 0.1
-		neutrality_drift = 0.05
+		imperial_drift = 0.15
 		imperial_acceptance = 40
 	}
 
@@ -6669,8 +6668,7 @@ leader_traits = {
 		sprite = 13
 		political_power_factor = 0.15
 		political_advisor_cost_factor = -0.1
-		neutrality_drift = 0.1
-		republican_drift = 0.05
+		republican_drift = 0.15
 	}
 
 	subservient_democrat_democratic = {

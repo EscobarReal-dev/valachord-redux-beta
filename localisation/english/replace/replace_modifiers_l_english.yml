@@ -4,4 +4,5 @@
  MODIFIER_ARMY_GROUP_LEADER_MAX_ARMY_SIZE:0 "Major Hero Max Army Size"
  MODIFIER_ARMY_LEADER_MAX_ARMY_GROUP_SIZE:0 "Ground Hero Max Army Group Size"
  MODIFIER_ARMY_GROUP_LEADER_MAX_ARMY_GROUP_SIZE:0 "Major Hero Max Army Group Size"
- 
+ neutrality_drift:0 "Daily Neutral Support"
+ neutrality_acceptance:0 "Acceptance of Neutral Diplomacy"
