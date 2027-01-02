@@ -1,0 +1,339 @@
+# Moldura da barra de cima por povo (so estetica). Nao recebe clique: tudo passa para a barra do jogo.
+guiTypes = {
+	containerWindowType = {
+		name = "valachord_hud_esquerda_window"
+		position = { x = 0 y = 0 }
+		size = { width = 4 height = 4 }
+		Orientation = UPPER_LEFT
+		clipping = no
+		iconType = {
+			name = "hud_imp_esquerda"
+			spriteType = "GFX_valachord_hud_imp_esquerda"
+			position = { x = 0 y = 0 }
+			scale = 0.5
+			alwaystransparent = yes
+		}
+		iconType = {
+			name = "hud_reb_esquerda"
+			spriteType = "GFX_valachord_hud_reb_esquerda"
+			position = { x = 0 y = 0 }
+			scale = 0.5
+			alwaystransparent = yes
+		}
+		iconType = {
+			name = "hud_m_MND_esquerda"
+			spriteType = "GFX_valachord_hud_m_MND_esquerda"
+			position = { x = 0 y = 0 }
+			scale = 0.5
+			alwaystransparent = yes
+		}
+		iconType = {
+			name = "hud_m_MND_shysa_esquerda"
+			spriteType = "GFX_valachord_hud_m_MND_shysa_esquerda"
+			position = { x = 0 y = 0 }
+			scale = 0.5
+			alwaystransparent = yes
+		}
+		iconType = {
+			name = "hud_m_GRG_esquerda"
+			spriteType = "GFX_valachord_hud_m_GRG_esquerda"
+			position = { x = 0 y = 0 }
+			scale = 0.5
+			alwaystransparent = yes
+		}
+		iconType = {
+			name = "hud_m_GRG_notimo_legion_esquerda"
+			spriteType = "GFX_valachord_hud_m_GRG_notimo_legion_esquerda"
+			position = { x = 0 y = 0 }
+			scale = 0.5
+			alwaystransparent = yes
+		}
+		iconType = {
+			name = "hud_m_GRG_clan_beroya_esquerda"
+			spriteType = "GFX_valachord_hud_m_GRG_clan_beroya_esquerda"
+			position = { x = 0 y = 0 }
+			scale = 0.5
+			alwaystransparent = yes
+		}
+		iconType = {
+			name = "hud_m_KLV_esquerda"
+			spriteType = "GFX_valachord_hud_m_KLV_esquerda"
+			position = { x = 0 y = 0 }
+			scale = 0.5
+			alwaystransparent = yes
+		}
+		iconType = {
+			name = "hud_m_KWN_esquerda"
+			spriteType = "GFX_valachord_hud_m_KWN_esquerda"
+			position = { x = 0 y = 0 }
+			scale = 0.5
+			alwaystransparent = yes
+		}
+		iconType = {
+			name = "hud_m_CRD_esquerda"
+			spriteType = "GFX_valachord_hud_m_CRD_esquerda"
+			position = { x = 0 y = 0 }
+			scale = 0.5
+			alwaystransparent = yes
+		}
+		iconType = {
+			name = "hud_m_CRD_rook_watch_esquerda"
+			spriteType = "GFX_valachord_hud_m_CRD_rook_watch_esquerda"
+			position = { x = 0 y = 0 }
+			scale = 0.5
+			alwaystransparent = yes
+		}
+		iconType = {
+			name = "hud_m_CRD_maul_watch_esquerda"
+			spriteType = "GFX_valachord_hud_m_CRD_maul_watch_esquerda"
+			position = { x = 0 y = 0 }
+			scale = 0.5
+			alwaystransparent = yes
+		}
+		iconType = {
+			name = "hud_m_MDP_esquerda"
+			spriteType = "GFX_valachord_hud_m_MDP_esquerda"
+			position = { x = 0 y = 0 }
+			scale = 0.5
+			alwaystransparent = yes
+		}
+		iconType = {
+			name = "hud_m_REV_esquerda"
+			spriteType = "GFX_valachord_hud_m_REV_esquerda"
+			position = { x = 0 y = 0 }
+			scale = 0.5
+			alwaystransparent = yes
+		}
+		iconType = {
+			name = "hud_m_GRG_neo_crusaders_esquerda"
+			spriteType = "GFX_valachord_hud_m_GRG_neo_crusaders_esquerda"
+			position = { x = 0 y = 0 }
+			scale = 0.5
+			alwaystransparent = yes
+		}
+		iconType = {
+			name = "hud_m_CRD_shadow_syndicate_esquerda"
+			spriteType = "GFX_valachord_hud_m_CRD_shadow_syndicate_esquerda"
+			position = { x = 0 y = 0 }
+			scale = 0.5
+			alwaystransparent = yes
+		}
+		iconType = {
+			name = "hud_m_notag_mandalore_esquerda"
+			spriteType = "GFX_valachord_hud_m_notag_mandalore_esquerda"
+			position = { x = 0 y = 0 }
+			scale = 0.5
+			alwaystransparent = yes
+		}
+		iconType = {
+			name = "hud_m_MANDO_confederation_esquerda"
+			spriteType = "GFX_valachord_hud_m_MANDO_confederation_esquerda"
+			position = { x = 0 y = 0 }
+			scale = 0.5
+			alwaystransparent = yes
+		}
+		iconType = {
+			name = "hud_m_MANDO_new_mandalore_esquerda"
+			spriteType = "GFX_valachord_hud_m_MANDO_new_mandalore_esquerda"
+			position = { x = 0 y = 0 }
+			scale = 0.5
+			alwaystransparent = yes
+		}
+		iconType = {
+			name = "hud_m_MANDO_crusaders_esquerda"
+			spriteType = "GFX_valachord_hud_m_MANDO_crusaders_esquerda"
+			position = { x = 0 y = 0 }
+			scale = 0.5
+			alwaystransparent = yes
+		}
+		iconType = {
+			name = "hud_m_MANDO_mandalorian_legion_esquerda"
+			spriteType = "GFX_valachord_hud_m_MANDO_mandalorian_legion_esquerda"
+			position = { x = 0 y = 0 }
+			scale = 0.5
+			alwaystransparent = yes
+		}
+		iconType = {
+			name = "hud_m_MANDO_sith_esquerda"
+			spriteType = "GFX_valachord_hud_m_MANDO_sith_esquerda"
+			position = { x = 0 y = 0 }
+			scale = 0.5
+			alwaystransparent = yes
+		}
+		iconType = {
+			name = "hud_m_MANDO_watch_esquerda"
+			spriteType = "GFX_valachord_hud_m_MANDO_watch_esquerda"
+			position = { x = 0 y = 0 }
+			scale = 0.5
+			alwaystransparent = yes
+		}
+	}
+	containerWindowType = {
+		name = "valachord_hud_direita_window"
+		position = { x = -399 y = -2 }
+		size = { width = 4 height = 4 }
+		Orientation = UPPER_RIGHT
+		clipping = no
+		iconType = {
+			name = "hud_imp_direita"
+			spriteType = "GFX_valachord_hud_imp_direita"
+			position = { x = 0 y = 0 }
+			scale = 0.5
+			alwaystransparent = yes
+		}
+		iconType = {
+			name = "hud_reb_direita"
+			spriteType = "GFX_valachord_hud_reb_direita"
+			position = { x = 0 y = 0 }
+			scale = 0.5
+			alwaystransparent = yes
+		}
+		iconType = {
+			name = "hud_m_MND_direita"
+			spriteType = "GFX_valachord_hud_m_MND_direita"
+			position = { x = 0 y = 0 }
+			scale = 0.5
+			alwaystransparent = yes
+		}
+		iconType = {
+			name = "hud_m_MND_shysa_direita"
+			spriteType = "GFX_valachord_hud_m_MND_shysa_direita"
+			position = { x = 0 y = 0 }
+			scale = 0.5
+			alwaystransparent = yes
+		}
+		iconType = {
+			name = "hud_m_GRG_direita"
+			spriteType = "GFX_valachord_hud_m_GRG_direita"
+			position = { x = 0 y = 0 }
+			scale = 0.5
+			alwaystransparent = yes
+		}
+		iconType = {
+			name = "hud_m_GRG_notimo_legion_direita"
+			spriteType = "GFX_valachord_hud_m_GRG_notimo_legion_direita"
+			position = { x = 0 y = 0 }
+			scale = 0.5
+			alwaystransparent = yes
+		}
+		iconType = {
+			name = "hud_m_GRG_clan_beroya_direita"
+			spriteType = "GFX_valachord_hud_m_GRG_clan_beroya_direita"
+			position = { x = 0 y = 0 }
+			scale = 0.5
+			alwaystransparent = yes
+		}
+		iconType = {
+			name = "hud_m_KLV_direita"
+			spriteType = "GFX_valachord_hud_m_KLV_direita"
+			position = { x = 0 y = 0 }
+			scale = 0.5
+			alwaystransparent = yes
+		}
+		iconType = {
+			name = "hud_m_KWN_direita"
+			spriteType = "GFX_valachord_hud_m_KWN_direita"
+			position = { x = 0 y = 0 }
+			scale = 0.5
+			alwaystransparent = yes
+		}
+		iconType = {
+			name = "hud_m_CRD_direita"
+			spriteType = "GFX_valachord_hud_m_CRD_direita"
+			position = { x = 0 y = 0 }
+			scale = 0.5
+			alwaystransparent = yes
+		}
+		iconType = {
+			name = "hud_m_CRD_rook_watch_direita"
+			spriteType = "GFX_valachord_hud_m_CRD_rook_watch_direita"
+			position = { x = 0 y = 0 }
+			scale = 0.5
+			alwaystransparent = yes
+		}
+		iconType = {
+			name = "hud_m_CRD_maul_watch_direita"
+			spriteType = "GFX_valachord_hud_m_CRD_maul_watch_direita"
+			position = { x = 0 y = 0 }
+			scale = 0.5
+			alwaystransparent = yes
+		}
+		iconType = {
+			name = "hud_m_MDP_direita"
+			spriteType = "GFX_valachord_hud_m_MDP_direita"
+			position = { x = 0 y = 0 }
+			scale = 0.5
+			alwaystransparent = yes
+		}
+		iconType = {
+			name = "hud_m_REV_direita"
+			spriteType = "GFX_valachord_hud_m_REV_direita"
+			position = { x = 0 y = 0 }
+			scale = 0.5
+			alwaystransparent = yes
+		}
+		iconType = {
+			name = "hud_m_GRG_neo_crusaders_direita"
+			spriteType = "GFX_valachord_hud_m_GRG_neo_crusaders_direita"
+			position = { x = 0 y = 0 }
+			scale = 0.5
+			alwaystransparent = yes
+		}
+		iconType = {
+			name = "hud_m_CRD_shadow_syndicate_direita"
+			spriteType = "GFX_valachord_hud_m_CRD_shadow_syndicate_direita"
+			position = { x = 0 y = 0 }
+			scale = 0.5
+			alwaystransparent = yes
+		}
+		iconType = {
+			name = "hud_m_notag_mandalore_direita"
+			spriteType = "GFX_valachord_hud_m_notag_mandalore_direita"
+			position = { x = 0 y = 0 }
+			scale = 0.5
+			alwaystransparent = yes
+		}
+		iconType = {
+			name = "hud_m_MANDO_confederation_direita"
+			spriteType = "GFX_valachord_hud_m_MANDO_confederation_direita"
+			position = { x = 0 y = 0 }
+			scale = 0.5
+			alwaystransparent = yes
+		}
+		iconType = {
+			name = "hud_m_MANDO_new_mandalore_direita"
+			spriteType = "GFX_valachord_hud_m_MANDO_new_mandalore_direita"
+			position = { x = 0 y = 0 }
+			scale = 0.5
+			alwaystransparent = yes
+		}
+		iconType = {
+			name = "hud_m_MANDO_crusaders_direita"
+			spriteType = "GFX_valachord_hud_m_MANDO_crusaders_direita"
+			position = { x = 0 y = 0 }
+			scale = 0.5
+			alwaystransparent = yes
+		}
+		iconType = {
+			name = "hud_m_MANDO_mandalorian_legion_direita"
+			spriteType = "GFX_valachord_hud_m_MANDO_mandalorian_legion_direita"
+			position = { x = 0 y = 0 }
+			scale = 0.5
+			alwaystransparent = yes
+		}
+		iconType = {
+			name = "hud_m_MANDO_sith_direita"
+			spriteType = "GFX_valachord_hud_m_MANDO_sith_direita"
+			position = { x = 0 y = 0 }
+			scale = 0.5
+			alwaystransparent = yes
+		}
+		iconType = {
+			name = "hud_m_MANDO_watch_direita"
+			spriteType = "GFX_valachord_hud_m_MANDO_watch_direita"
+			position = { x = 0 y = 0 }
+			scale = 0.5
+			alwaystransparent = yes
+		}
+	}
+}

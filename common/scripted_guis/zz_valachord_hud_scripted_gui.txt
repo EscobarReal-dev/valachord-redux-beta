@@ -1,0 +1,68 @@
+scripted_gui = {
+	valachord_hud_esquerda_scripted_gui = {
+		context_type = player_context
+		window_name = "valachord_hud_esquerda_window"
+		parent_window_token = top_bar
+
+		visible = { always = yes }
+
+		triggers = {
+			hud_imp_esquerda_visible = { valachord_hud_imperio = yes }
+			hud_reb_esquerda_visible = { valachord_hud_rebelde = yes }
+			hud_m_MND_esquerda_visible = { valachord_hud_m_MND = yes }
+			hud_m_MND_shysa_esquerda_visible = { valachord_hud_m_MND_shysa = yes }
+			hud_m_GRG_esquerda_visible = { valachord_hud_m_GRG = yes }
+			hud_m_GRG_notimo_legion_esquerda_visible = { valachord_hud_m_GRG_notimo_legion = yes }
+			hud_m_GRG_clan_beroya_esquerda_visible = { valachord_hud_m_GRG_clan_beroya = yes }
+			hud_m_KLV_esquerda_visible = { valachord_hud_m_KLV = yes }
+			hud_m_KWN_esquerda_visible = { valachord_hud_m_KWN = yes }
+			hud_m_CRD_esquerda_visible = { valachord_hud_m_CRD = yes }
+			hud_m_CRD_rook_watch_esquerda_visible = { valachord_hud_m_CRD_rook_watch = yes }
+			hud_m_CRD_maul_watch_esquerda_visible = { valachord_hud_m_CRD_maul_watch = yes }
+			hud_m_MDP_esquerda_visible = { valachord_hud_m_MDP = yes }
+			hud_m_REV_esquerda_visible = { valachord_hud_m_REV = yes }
+			hud_m_GRG_neo_crusaders_esquerda_visible = { valachord_hud_m_GRG_neo_crusaders = yes }
+			hud_m_CRD_shadow_syndicate_esquerda_visible = { valachord_hud_m_CRD_shadow_syndicate = yes }
+			hud_m_notag_mandalore_esquerda_visible = { valachord_hud_m_notag_mandalore = yes }
+			hud_m_MANDO_confederation_esquerda_visible = { valachord_hud_m_MANDO_confederation = yes }
+			hud_m_MANDO_new_mandalore_esquerda_visible = { valachord_hud_m_MANDO_new_mandalore = yes }
+			hud_m_MANDO_crusaders_esquerda_visible = { valachord_hud_m_MANDO_crusaders = yes }
+			hud_m_MANDO_mandalorian_legion_esquerda_visible = { valachord_hud_m_MANDO_mandalorian_legion = yes }
+			hud_m_MANDO_sith_esquerda_visible = { valachord_hud_m_MANDO_sith = yes }
+			hud_m_MANDO_watch_esquerda_visible = { valachord_hud_m_MANDO_watch = yes }
+		}
+	}
+	valachord_hud_direita_scripted_gui = {
+		context_type = player_context
+		window_name = "valachord_hud_direita_window"
+		parent_window_token = top_bar
+
+		visible = { always = yes }
+
+		triggers = {
+			hud_imp_direita_visible = { valachord_hud_imperio = yes }
+			hud_reb_direita_visible = { valachord_hud_rebelde = yes }
+			hud_m_MND_direita_visible = { valachord_hud_m_MND = yes }
+			hud_m_MND_shysa_direita_visible = { valachord_hud_m_MND_shysa = yes }
+			hud_m_GRG_direita_visible = { valachord_hud_m_GRG = yes }
+			hud_m_GRG_notimo_legion_direita_visible = { valachord_hud_m_GRG_notimo_legion = yes }
+			hud_m_GRG_clan_beroya_direita_visible = { valachord_hud_m_GRG_clan_beroya = yes }
+			hud_m_KLV_direita_visible = { valachord_hud_m_KLV = yes }
+			hud_m_KWN_direita_visible = { valachord_hud_m_KWN = yes }
+			hud_m_CRD_direita_visible = { valachord_hud_m_CRD = yes }
+			hud_m_CRD_rook_watch_direita_visible = { valachord_hud_m_CRD_rook_watch = yes }
+			hud_m_CRD_maul_watch_direita_visible = { valachord_hud_m_CRD_maul_watch = yes }
+			hud_m_MDP_direita_visible = { valachord_hud_m_MDP = yes }
+			hud_m_REV_direita_visible = { valachord_hud_m_REV = yes }
+			hud_m_GRG_neo_crusaders_direita_visible = { valachord_hud_m_GRG_neo_crusaders = yes }
+			hud_m_CRD_shadow_syndicate_direita_visible = { valachord_hud_m_CRD_shadow_syndicate = yes }
+			hud_m_notag_mandalore_direita_visible = { valachord_hud_m_notag_mandalore = yes }
+			hud_m_MANDO_confederation_direita_visible = { valachord_hud_m_MANDO_confederation = yes }
+			hud_m_MANDO_new_mandalore_direita_visible = { valachord_hud_m_MANDO_new_mandalore = yes }
+			hud_m_MANDO_crusaders_direita_visible = { valachord_hud_m_MANDO_crusaders = yes }
+			hud_m_MANDO_mandalorian_legion_direita_visible = { valachord_hud_m_MANDO_mandalorian_legion = yes }
+			hud_m_MANDO_sith_direita_visible = { valachord_hud_m_MANDO_sith = yes }
+			hud_m_MANDO_watch_direita_visible = { valachord_hud_m_MANDO_watch = yes }
+		}
+	}
+}
