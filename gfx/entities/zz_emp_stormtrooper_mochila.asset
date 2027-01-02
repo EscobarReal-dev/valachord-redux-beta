@@ -1,4 +1,4 @@
-# Stormtrooper do Imperio com mochila: so vale para EMP, os outros paises seguem com os deles
+# Stormtrooper do Imperio com mochila: vale para todos os paises imperiais (os outros estao em EMP_infantry.asset)
 	entity = {
 		name = "EMP_stormtrooper_entity"
 		pdxmesh = "EMP_stormtrooper_mochila_mesh"
@@ -26,4 +26,14 @@
 		attach = { 	name = "rifle4"	Root_node_2 = "infantry_weapon_weapon_e11_right_entity" }
 
 		scale = 0.8
+	}
+	# imperiais sem entidade propria: FED, THG, WIL, GAR, MUN
+	entity = {
+		name = "imperial_gfx_stormtrooper_entity"
+		clone = "EMP_stormtrooper_entity"
+	}
+	# Mon Cala imperial usa galactic_gfx
+	entity = {
+		name = "MON_stormtrooper_entity"
+		clone = "EMP_stormtrooper_entity"
 	}

@@ -133,7 +133,7 @@
 
 	entity = {
 		name = "imperial_gfx_marine_entity"
-		pdxmesh = "Genericstormtrooper2_infantry_mesh"
+		pdxmesh = "EMP_stormtrooper_mochila_mesh"
 		
 		default_state = "idle"
 		state = { name = "attack"			animation = "charge_mg" 					animation_blend_time = 0.0  animation_speed = 1.0 looping = no next_state = "attack" chance = 2 propagate_state = { rifle1 = "idle" } }
@@ -254,10 +254,6 @@ entity = {
 		scale = 0.8
 	}
 	entity = {
-		name = "imperial_gfx_stormtrooper_entity"
-		clone = "stormtrooper_entity"	
-	}
-	entity = {
 		name = "clonetrooper_entity"
 		clone = "stormtrooper_entity"	
 	}
@@ -342,7 +338,7 @@ entity = {
 
 	entity = {
 		name = "SUL_stormtrooper_entity"
-		pdxmesh = "SULstormtrooper1_infantry_mesh"
+		pdxmesh = "EMP_stormtrooper_mochila_mesh"
 		
 		default_state = "idle"
 		state = { name = "attack"			animation = "charge_mg" 					animation_blend_time = 0.0  animation_speed = 1.0 looping = no next_state = "attack" chance = 2 propagate_state = { rifle1 = "idle" } }
@@ -377,7 +373,7 @@ entity = {
 	
 	entity = {
 		name = "MDP_stormtrooper_entity"
-		pdxmesh = "SULstormtrooper1_infantry_mesh"
+		pdxmesh = "EMP_stormtrooper_mochila_mesh"
 		
 		default_state = "idle"
 		state = { name = "attack"			animation = "charge_mg" 					animation_blend_time = 0.0  animation_speed = 1.0 looping = no next_state = "attack" chance = 2 propagate_state = { rifle1 = "idle" } }
@@ -415,7 +411,7 @@ entity = {
 
 	entity = {
 		name = "KAE_stormtrooper_entity"
-		pdxmesh = "KAEstormtrooper1_infantry_mesh"
+		pdxmesh = "EMP_stormtrooper_mochila_mesh"
 		
 		default_state = "idle"
 		state = { name = "attack"			animation = "charge_mg" 					animation_blend_time = 0.0  animation_speed = 1.0 looping = no next_state = "attack" chance = 2 propagate_state = { rifle1 = "idle" } }
@@ -452,7 +448,7 @@ entity = {
 
 	entity = {
 		name = "ORA_stormtrooper_entity"
-		pdxmesh = "ORAstormtrooper1_infantry_mesh"
+		pdxmesh = "EMP_stormtrooper_mochila_mesh"
 		
 		default_state = "idle"
 		state = { name = "attack"			animation = "charge_mg" 					animation_blend_time = 0.0  animation_speed = 1.0 looping = no next_state = "attack" chance = 2 propagate_state = { rifle1 = "idle" } }
@@ -489,7 +485,7 @@ entity = {
 
 	entity = {
 		name = "RYE_stormtrooper_entity"
-		pdxmesh = "RYEstormtrooper1_infantry_mesh"
+		pdxmesh = "EMP_stormtrooper_mochila_mesh"
 		
 		default_state = "idle"
 		state = { name = "attack"			animation = "charge_mg" 					animation_blend_time = 0.0  animation_speed = 1.0 looping = no next_state = "attack" chance = 2 propagate_state = { rifle1 = "idle" } }
@@ -526,7 +522,7 @@ entity = {
 
 	entity = {
 		name = "LOT_stormtrooper_entity"
-		pdxmesh = "LOTstormtrooper1_infantry_mesh"
+		pdxmesh = "EMP_stormtrooper_mochila_mesh"
 		
 		default_state = "idle"
 		state = { name = "attack"			animation = "charge_mg" 					animation_blend_time = 0.0  animation_speed = 1.0 looping = no next_state = "attack" chance = 2 propagate_state = { rifle1 = "idle" } }
@@ -563,7 +559,7 @@ entity = {
 
 	entity = {
 		name = "SCA_stormtrooper_entity"
-		pdxmesh = "SCAstormtrooper1_infantry_mesh"
+		pdxmesh = "EMP_stormtrooper_mochila_mesh"
 		
 		default_state = "idle"
 		state = { name = "attack"			animation = "charge_mg" 					animation_blend_time = 0.0  animation_speed = 1.0 looping = no next_state = "attack" chance = 2 propagate_state = { rifle1 = "idle" } }
@@ -600,7 +596,7 @@ entity = {
 
 	entity = {
 		name = "KAM_stormtrooper_entity"
-		pdxmesh = "KAMstormtrooper1_infantry_mesh"
+		pdxmesh = "EMP_stormtrooper_mochila_mesh"
 		
 		default_state = "idle"
 		state = { name = "attack"			animation = "charge_mg" 					animation_blend_time = 0.0  animation_speed = 1.0 looping = no next_state = "attack" chance = 2 propagate_state = { rifle1 = "idle" } }
