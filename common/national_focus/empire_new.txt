@@ -1815,15 +1815,34 @@ focus_tree = {
 		}
 
 		completion_reward = {
-			set_variable = {
-				var = imp_occupy_uta
-				value = UMB
-			}
-			UMB = {
-				country_event = {
-					id = empire.19
-					days = 3
+			# Umbara vai sempre para a Outer Rim; o Imperio so fica com ela se a ORA nao existir ou for inimiga
+			if = {
+				limit = {
+					country_exists = UMB
+					country_exists = ORA
+					NOT = { has_war_with = ORA }
 				}
+				ORA = {
+					annex_country = {
+						target = UMB
+						transfer_troops = yes
+					}
+				}
+				192 = { add_core_of = ORA }
+				193 = { add_core_of = ORA }
+				194 = { add_core_of = ORA }
+			}
+			else_if = {
+				limit = { country_exists = UMB }
+				EMP = {
+					annex_country = {
+						target = UMB
+						transfer_troops = yes
+					}
+				}
+				192 = { add_core_of = EMP }
+				193 = { add_core_of = EMP }
+				194 = { add_core_of = EMP }
 			}
 		}
 	}
