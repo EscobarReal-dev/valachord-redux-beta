@@ -53,6 +53,8 @@ focus_tree = {
 			custom_trigger_tooltip = {
 				tooltip = EMP_mimban_disaster_bypass_tt
 				ORA = { has_country_flag = ORA_mimban_disaster }
+				# nunca durante a guerra, so depois dela
+				NOT = { ORA = { has_war_with = MIM } }
 			}
 		}
 		
