@@ -16,6 +16,7 @@ state={
 			infrastructure = 1
 			arms_factory = 3
 			industrial_complex = 2
+			air_base = 4
 			1251 = {
 				bunker = 3
 			}

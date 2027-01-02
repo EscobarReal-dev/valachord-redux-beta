@@ -1,0 +1,15 @@
+# favores no Senado: so enquanto ha Senado e Alderaan nao esta em guerra com o Imperio
+ALD_senate_favors_category = {
+	icon = GFX_Decision_Category_Icon_Senate
+	picture = GFX_decision_category_senate_pod
+	priority = 150
+	allowed = { original_tag = ALD }
+	visible = {
+		country_exists = EMP
+		NOT = { has_war_with = EMP }
+		EMP = {
+			NOT = { has_country_flag = empire_disband_senate }
+			NOT = { has_completed_focus = EMP_dissolve_senate }
+		}
+	}
+}
